@@ -25,21 +25,21 @@
   "exits": [
     {
       "ref": "e5288b6372a4",
-      "step": 6
+      "step": "a09da240"
     },
     {
       "ref": "339938e47a1f",
-      "step": 6
+      "step": "a09da240"
     },
     {
       "ref": "12dd6a24f370",
-      "step": 12
+      "step": "71728d31"
     }
   ],
   "guesses": [
     {
       "ref": "607b011a59a5",
-      "step": 1
+      "step": "a8987ec8"
     }
   ],
   "handled": [],
@@ -50,7 +50,7 @@
   "links": [
     {
       "ref": "e07f76d30a52",
-      "step": 17
+      "step": "b298d117"
     }
   ],
   "name": "Remove Root Folder",
@@ -177,95 +177,95 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a8987ec8",
       "ref": "8d56b9901a38"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "a8987ec8",
+      "id": "c8a87afc",
       "ref": "da48df47b731"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "c8a87afc",
+      "id": "2a9f2574",
       "ref": "d0d1e894f074"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "2a9f2574",
+      "id": "ea3df7ca",
       "ref": "dbd609a284ac"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "ea3df7ca",
+      "id": "a13d6456",
       "ref": "d9b21982eea1"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "ea3df7ca",
+      "id": "a09da240",
       "ref": "3c146beb5ab0"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "a09da240",
+      "id": "2b71d48f",
       "ref": "7345f2cfa2df"
     },
     {
-      "from": 6,
-      "n": 8,
+      "from": "a09da240",
+      "id": "794f6d09",
       "ref": "d1293b6f1ebb"
     },
     {
-      "from": 6,
-      "n": 9,
+      "from": "a09da240",
+      "id": "502301a8",
       "ref": "223e475cc3f6"
     },
     {
-      "from": 6,
-      "n": 10,
+      "from": "a09da240",
+      "id": "d9098385",
       "ref": "dcb83b0f4e23"
     },
     {
-      "from": 6,
-      "n": 11,
+      "from": "a09da240",
+      "id": "3d0382b8",
       "ref": "28539640a7fe"
     },
     {
-      "from": 4,
-      "n": 12,
+      "from": "ea3df7ca",
+      "id": "71728d31",
       "ref": "67b0b465fd40"
     },
     {
-      "from": 4,
-      "n": 13,
+      "from": "ea3df7ca",
+      "id": "c798a12b",
       "ref": "f6bb1145571e"
     },
     {
-      "from": 4,
-      "n": 14,
+      "from": "ea3df7ca",
+      "id": "e3818b64",
       "ref": "8aec2330d84b"
     },
     {
-      "from": 3,
-      "n": 15,
+      "from": "2a9f2574",
+      "id": "f8d48379",
       "ref": "f400f9bc95b1"
     },
     {
-      "from": 15,
-      "n": 16,
+      "from": "f8d48379",
+      "id": "b224dc40",
       "ref": "150b21b6e956"
     },
     {
-      "from": 15,
-      "n": 17,
+      "from": "f8d48379",
+      "id": "b298d117",
       "ref": "40274c59cb36"
     },
     {
-      "from": 3,
-      "n": 18,
+      "from": "2a9f2574",
+      "id": "e372c538",
       "ref": "c68807cfad15"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

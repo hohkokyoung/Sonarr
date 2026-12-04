@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "e29dff2ac496",
-      "step": 1
+      "step": "b4eb8b1b"
     },
     {
       "ref": "ace0822ca223",
-      "step": 2
+      "step": "00bf12d5"
     },
     {
       "ref": "f7cc17bf89b8",
-      "step": 4
+      "step": "5f68e2e8"
     }
   ],
   "name": "TransmissionProxy.BuildRequest",
@@ -52,23 +52,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b4eb8b1b",
       "ref": "b46718c11eb7"
     },
     {
-      "n": 2,
+      "id": "00bf12d5",
       "ref": "c5ac51069423"
     },
     {
-      "n": 3,
+      "id": "983a3401",
       "ref": "16f4a80f2f8c"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "983a3401",
+      "id": "5f68e2e8",
       "ref": "c72246c08a85"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

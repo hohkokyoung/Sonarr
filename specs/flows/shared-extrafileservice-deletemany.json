@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "86c3a7501d3f",
-      "step": 2
+      "step": "cfa524f0"
     }
   ],
   "name": "ExtraFileService.DeleteMany",
@@ -44,15 +44,15 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "346ad965",
       "ref": "d38ccc6787fb"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "346ad965",
+      "id": "cfa524f0",
       "ref": "62ff4b049799"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

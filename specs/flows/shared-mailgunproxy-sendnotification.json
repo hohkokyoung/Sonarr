@@ -28,31 +28,31 @@
   "links": [
     {
       "ref": "3f28209e2bea",
-      "step": 1
+      "step": "e7c45e83"
     },
     {
       "ref": "8a327db5d081",
-      "step": 3
+      "step": "38432f96"
     },
     {
       "ref": "dfd8f8982245",
-      "step": 4
+      "step": "8f7b7f63"
     },
     {
       "ref": "399d3ea7a95f",
-      "step": 5
+      "step": "395d0017"
     },
     {
       "ref": "a3ef803f418f",
-      "step": 6
+      "step": "e3c983ad"
     },
     {
       "ref": "06ebbc644bb2",
-      "step": 7
+      "step": "15db0698"
     },
     {
       "ref": "ea4d5f8b9ce8",
-      "step": 8
+      "step": "61135fe3"
     }
   ],
   "name": "MailgunProxy.SendNotification",
@@ -119,52 +119,52 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e7c45e83",
       "ref": "c7077f385eb0"
     },
     {
-      "n": 2,
+      "id": "07d16626",
       "ref": "aa71e98866c5"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "07d16626",
+      "id": "38432f96",
       "ref": "cfb979421f9c"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "07d16626",
+      "id": "8f7b7f63",
       "ref": "34861dcba830"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "07d16626",
+      "id": "395d0017",
       "ref": "34faf8fb40f4"
     },
     {
-      "from": 2,
-      "n": 6,
+      "from": "07d16626",
+      "id": "e3c983ad",
       "ref": "625d92daf9c5"
     },
     {
-      "from": 2,
-      "n": 7,
+      "from": "07d16626",
+      "id": "15db0698",
       "ref": "7b5cc5298592"
     },
     {
-      "n": 8,
+      "id": "61135fe3",
       "ref": "5f547073cedb"
     },
     {
-      "n": 9,
+      "id": "9e3832b8",
       "ref": "1e07e1663423"
     }
   ],
   "unknowns": [
     {
       "ref": "b42d651dca95",
-      "step": 9
+      "step": "9e3832b8"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "35cb6e4e519a",
-      "step": 1
+      "step": "f6e6e086"
     },
     {
       "ref": "3c1dbc3e5492",
-      "step": 2
+      "step": "fff15992"
     }
   ],
   "name": "Slack.CreatePayload",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f6e6e086",
       "ref": "378bc59497a0"
     },
     {
-      "n": 2,
+      "id": "fff15992",
       "ref": "e307b8af0593"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

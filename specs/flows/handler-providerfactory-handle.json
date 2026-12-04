@@ -13,19 +13,19 @@
   "guesses": [
     {
       "ref": "da068fd4349f",
-      "step": 6
+      "step": "4b4bb380"
     },
     {
       "ref": "fd72032006ef",
-      "step": 7
+      "step": "e1c01759"
     },
     {
       "ref": "e69381c97a64",
-      "step": 8
+      "step": "ab307025"
     },
     {
       "ref": "141f0b74eaa8",
-      "step": 10
+      "step": "8561b4fe"
     }
   ],
   "handled": [],
@@ -36,15 +36,15 @@
   "links": [
     {
       "ref": "53213dde4e30",
-      "step": 2
+      "step": "ed651b39"
     },
     {
       "ref": "755320709492",
-      "step": 5
+      "step": "f5314e64"
     },
     {
       "ref": "5021daa16f23",
-      "step": 9
+      "step": "c501ab3e"
     }
   ],
   "name": "ProviderFactory.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -73,53 +73,53 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "06f31fe2",
       "ref": "fbf70faef707"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "06f31fe2",
+      "id": "ed651b39",
       "ref": "5b96d712865f"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "06f31fe2",
+      "id": "cc1da87d",
       "ref": "457407ea1f6a"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "06f31fe2",
+      "id": "196f9fb9",
       "ref": "50c6ba4caeef"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "196f9fb9",
+      "id": "f5314e64",
       "ref": "bc6fd6c46130"
     },
     {
-      "n": 6,
+      "id": "4b4bb380",
       "ref": "259dc2cf3bdf"
     },
     {
-      "n": 7,
+      "id": "e1c01759",
       "ref": "9e88c04a1b4c"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "e1c01759",
+      "id": "ab307025",
       "ref": "6b320a0c8cff"
     },
     {
-      "from": 7,
-      "n": 9,
+      "from": "e1c01759",
+      "id": "c501ab3e",
       "ref": "23e74fa106f6"
     },
     {
-      "from": 7,
-      "n": 10,
+      "from": "e1c01759",
+      "id": "8561b4fe",
       "ref": "ed931fac010c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

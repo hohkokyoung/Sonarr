@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "bdab9ec622e0",
-      "step": 1
+      "step": "776e5e55"
     },
     {
       "ref": "2aefa1c77a66",
-      "step": 2
+      "step": "d19baf24"
     },
     {
       "ref": "0ce8894743f3",
-      "step": 4
+      "step": "04c23759"
     },
     {
       "ref": "18409130c9d6",
-      "step": 5
+      "step": "c8dc6ed6"
     },
     {
       "ref": "95048266a5eb",
-      "step": 6
+      "step": "6cd08c84"
     }
   ],
   "name": "NewznabRequestGenerator.GetRecentRequests",
@@ -60,37 +60,37 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "776e5e55",
       "ref": "ed0a6d7f49ef"
     },
     {
-      "n": 2,
+      "id": "d19baf24",
       "ref": "1b78bfbc7a83"
     },
     {
-      "n": 3,
+      "id": "fb4b891e",
       "ref": "d72d41f8c471"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "fb4b891e",
+      "id": "04c23759",
       "ref": "4fd29dc01f92"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "fb4b891e",
+      "id": "c8dc6ed6",
       "ref": "42e794a6cdd0"
     },
     {
-      "n": 6,
+      "id": "6cd08c84",
       "ref": "5f6c73f8835b"
     },
     {
-      "n": 7,
+      "id": "38df6805",
       "ref": "4eca639d3b72",
-      "sameAs": 3
+      "sameAs": "fb4b891e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

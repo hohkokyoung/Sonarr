@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "f8f40ed28d20",
-      "step": 4
+      "step": "72db90e0"
     },
     {
       "ref": "3864f05ffdac",
-      "step": 5
+      "step": "84fac23f"
     }
   ],
   "name": "FullSeasonSpecification.AllowedWithoutAllEpisodesAired",
@@ -48,29 +48,29 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "14998849",
       "ref": "bd5eace6a7a5"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "14998849",
+      "id": "b69715e4",
       "ref": "f88b38d04b59"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "b69715e4",
+      "id": "e108b176",
       "ref": "baea5bdf001b"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "14998849",
+      "id": "72db90e0",
       "ref": "25dde06f1d49"
     },
     {
-      "n": 5,
+      "id": "84fac23f",
       "ref": "8e3f8d5eccb3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

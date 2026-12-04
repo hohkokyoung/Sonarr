@@ -7,7 +7,7 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesEditedEvent is sent, `src/Sonarr.Api.V5/Series/SeriesController.cs:386`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesEditedEvent
-- **Shared steps:** 2–85 in [`part-e6601cb33865`](pieces/part-e6601cb33865.md); each part lists their guesses and links too
+- **Shared steps:** under `0ce17a38` in [`part-ea9067ef`](pieces/part-ea9067ef.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -15,13 +15,13 @@
 
 ## Steps
 
-- 1. calls SeriesController.GetSeriesResource (`src/Sonarr.Api.V5/Series/SeriesController.cs:388`)
-  - steps 2–85: the same in other flows, written once in [`part-e6601cb33865`](pieces/part-e6601cb33865.md), where step 1 is step 2 here
-- 86. calls RestControllerWithSignalR.BroadcastResourceChange, only if `resource == null` is false (an earlier guard) — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:396`)
+- `0ce17a38` calls SeriesController.GetSeriesResource (`src/Sonarr.Api.V5/Series/SeriesController.cs:388`)
+  - the steps under `0ce17a38` are the same in other flows, written once in [`part-ea9067ef`](pieces/part-ea9067ef.md)
+- `81c6ef7e` calls RestControllerWithSignalR.BroadcastResourceChange, only if `resource == null` is false (an earlier guard) — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:396`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 76 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

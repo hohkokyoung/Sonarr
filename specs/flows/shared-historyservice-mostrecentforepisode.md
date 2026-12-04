@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls HistoryRepository.MostRecentForEpisode (`src/NzbDrone.Core/History/HistoryService.cs:58`)
-  - 2. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:35`)
+- `596eec2e` calls HistoryRepository.MostRecentForEpisode (`src/NzbDrone.Core/History/HistoryService.cs:58`)
+  - `9f21df7e` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:35`)
 
 ## Scenarios
 

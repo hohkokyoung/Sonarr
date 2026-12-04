@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
+- `63dbc835` reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
 
 ## Scenarios
 

@@ -7,11 +7,11 @@
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Inputs:** CommandResource.Body, CommandResource.ClientUserAgent, CommandResource.CommandName, CommandResource.CompletionMessage, CommandResource.Duration, CommandResource.Ended, CommandResource.Exception, CommandResource.LastExecutionTime, CommandResource.Message, CommandResource.Name, CommandResource.Priority, CommandResource.Queued, CommandResource.Result, CommandResource.SendUpdatesToClient, CommandResource.Started, CommandResource.StateChangeTime, CommandResource.Status, CommandResource.Trigger, CommandResource.UpdateScheduledTask
-- **Shared steps:** 4–13 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `06ec582f` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 17: queues work through IManageCommandQueue.Push whose type is known only at runtime: command (`src/Sonarr.Api.V5/Commands/CommandController.cs:73`)
+- ❓ step `d998c1cb`: queues work through IManageCommandQueue.Push whose type is known only at runtime: command (`src/Sonarr.Api.V5/Commands/CommandController.cs:73`)
 
 ## Checks
 
@@ -24,23 +24,23 @@
 
 ## Steps
 
-- 1. calls POST {base}/api/v5/command, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Commands/useCommands.ts:46`)
-  - 2. runs CommandController.StartCommand (`src/Sonarr.Api.V5/Commands/CommandController.cs:51`)
-    - 3. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-      - steps 4–13: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 4 here
-    - 14. calls KnownTypes.GetImplementations (`src/Sonarr.Api.V5/Commands/CommandController.cs:54`)
-    - 15. calls STJson.Deserialize (`src/Sonarr.Api.V5/Commands/CommandController.cs:62`)
-    - 16. saves Commands through IManageCommandQueue.Push, only if `command == null` is false (an earlier guard) — ends: database, Commands (IManageCommandQueue.Push, shared code used by 14 places) (`src/Sonarr.Api.V5/Commands/CommandController.cs:73`)
-    - 17. can't be followed: queues work through IManageCommandQueue.Push whose type is known only at runtime: command — ends: unknown, queues work through IManageCommandQueue.Push whose type is known only at runtime: command (`src/Sonarr.Api.V5/Commands/CommandController.cs:73`)
-    - 18. calls RestController.TypedCreated, only if `command == null` is false (an earlier guard) — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/Commands/CommandController.cs:75`)
-- 19. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
+- `a38b8a42` calls POST {base}/api/v5/command, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Commands/useCommands.ts:46`)
+  - `72b08df1` runs CommandController.StartCommand (`src/Sonarr.Api.V5/Commands/CommandController.cs:51`)
+    - `06ec582f` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+      - the steps under `06ec582f` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+    - `4d71e0ec` calls KnownTypes.GetImplementations (`src/Sonarr.Api.V5/Commands/CommandController.cs:54`)
+    - `edf7191d` calls STJson.Deserialize (`src/Sonarr.Api.V5/Commands/CommandController.cs:62`)
+    - `f2990309` saves Commands through IManageCommandQueue.Push, only if `command == null` is false (an earlier guard) — ends: database, Commands (IManageCommandQueue.Push, shared code used by 14 places) (`src/Sonarr.Api.V5/Commands/CommandController.cs:73`)
+    - `d998c1cb` can't be followed: queues work through IManageCommandQueue.Push whose type is known only at runtime: command — ends: unknown, queues work through IManageCommandQueue.Push whose type is known only at runtime: command (`src/Sonarr.Api.V5/Commands/CommandController.cs:73`)
+    - `229aad70` calls RestController.TypedCreated, only if `command == null` is false (an earlier guard) — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/Commands/CommandController.cs:75`)
+- `3381f7e4` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
 
 ## Early exits
 
-- throws BadRequestException, only if `command == null`, in step 2 (`src/Sonarr.Api.V5/Commands/CommandController.cs:66`)
-- throws BadRequestException, only if `resource == null`, in step 5 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 5 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `command == null`, in step `72b08df1` (`src/Sonarr.Api.V5/Commands/CommandController.cs:66`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

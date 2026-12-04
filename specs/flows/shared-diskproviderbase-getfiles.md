@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:168`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:168`)
+- `6b850b33` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:168`)
+- `860363cd` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:168`)
 
 ## Scenarios
 

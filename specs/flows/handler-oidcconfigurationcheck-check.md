@@ -10,29 +10,29 @@
 
 ## Can't be followed
 
-- ❓ step 16: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
+- ❓ step `2c364a46`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
 
 ## Steps
 
-- 1. calls AuthenticationConfigurationExtensions.HasOidcSettings, only if `_configFileProvider.AuthenticationMethod != AuthenticationType.Oidc` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:33`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:18`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:19`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:20`)
-  - 5. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:21`)
-  - 6. calls AuthenticationConfigurationExtensions.GetOidcScopes (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:22`)
-- 7. calls ILocalizationService.GetLocalizedString, only if `!_configFileProvider.HasOidcSettings()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:38`)
-- 8. calls AuthenticationConfigurationExtensions.IsOidcAuthoritySecure, only if `!_configFileProvider.HasOidcSettings()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:42`)
-  - 9. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:27`)
-- 10. calls ILocalizationService.GetLocalizedString, only if `!_configFileProvider.IsOidcAuthoritySecure()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:47`)
-- 11. calls OidcDiscoveryService.IsDiscoverable, only if `!_configFileProvider.IsOidcAuthoritySecure()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:51`)
-  - 12. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:29`)
-  - 13. calls HttpRequestBuilder.Build, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:36`)
-  - 14. calls HttpRequestBuilder.Resource, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:36`)
-  - 15. calls IHttpClient.Get, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
-  - 16. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
-  - 17. calls StringExtensions.IsNullOrWhiteSpace, only if `document == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:61`)
-  - 18. calls StringExtensions.IsNullOrWhiteSpace, only if `document == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:61`)
-- 19. calls ILocalizationService.GetLocalizedString, only if `!_oidcDiscoveryService.IsDiscoverable(_configFileProvider.OidcAuthority)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:56`)
+- `2597bde4` calls AuthenticationConfigurationExtensions.HasOidcSettings, only if `_configFileProvider.AuthenticationMethod != AuthenticationType.Oidc` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:33`)
+  - `24fb96e8` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:18`)
+  - `16c8e5c7` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:19`)
+  - `38ec10aa` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:20`)
+  - `495f9827` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:21`)
+  - `cb433952` calls AuthenticationConfigurationExtensions.GetOidcScopes (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:22`)
+- `6c6526b7` calls ILocalizationService.GetLocalizedString, only if `!_configFileProvider.HasOidcSettings()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:38`)
+- `26829762` calls AuthenticationConfigurationExtensions.IsOidcAuthoritySecure, only if `!_configFileProvider.HasOidcSettings()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:42`)
+  - `3a4adc3f` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Authentication/AuthenticationConfigurationExtensions.cs:27`)
+- `af509dfb` calls ILocalizationService.GetLocalizedString, only if `!_configFileProvider.IsOidcAuthoritySecure()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:47`)
+- `2fc133cf` calls OidcDiscoveryService.IsDiscoverable, only if `!_configFileProvider.IsOidcAuthoritySecure()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:51`)
+  - `209b029d` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:29`)
+  - `9df35de8` calls HttpRequestBuilder.Build, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:36`)
+  - `43b3dd4f` calls HttpRequestBuilder.Resource, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:36`)
+  - `eb209ba6` calls IHttpClient.Get, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
+  - `2c364a46` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `authority.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
+  - `35f6da6d` calls StringExtensions.IsNullOrWhiteSpace, only if `document == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:61`)
+  - `13b73d9a` calls StringExtensions.IsNullOrWhiteSpace, only if `document == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:61`)
+- `91829f7a` calls ILocalizationService.GetLocalizedString, only if `!_oidcDiscoveryService.IsDiscoverable(_configFileProvider.OidcAuthority)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/OidcConfigurationCheck.cs:56`)
 
 ## Scenarios
 

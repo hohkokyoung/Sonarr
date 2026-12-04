@@ -7,16 +7,16 @@
 - **Who:** system (runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent, `src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:29`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Lifecycle.ApplicationStartedEvent
-- **Shared steps:** 7–17 in [`part-b82df6a4778c`](pieces/part-b82df6a4778c.md); each part lists their guesses and links too
+- **Shared steps:** under `21069842` in [`part-c624c578`](pieces/part-c624c578.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 5 guesses, each because: handlers found by the event's type
-  - step 18: Sends ConfigFileSavedEvent, handled by AllowedHostsCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 18: Sends ConfigFileSavedEvent, handled by OidcConfigurationCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 18: Sends ConfigFileSavedEvent, handled by UpdateCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 18: Sends ConfigFileSavedEvent, handled by ReconfigureLogging.HandleAsync (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 18: Sends ConfigFileSavedEvent, handled by OidcOptionsChangeTokenSource.Handle (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by AllowedHostsCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by OidcConfigurationCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by UpdateCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by ReconfigureLogging.HandleAsync (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by OidcOptionsChangeTokenSource.Handle (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
 
 ## Checks
 
@@ -26,26 +26,26 @@
 
 ## Steps
 
-- 1. calls UpdaterConfigProvider.ChangeUpdateMechanism, only if `(packageUpdateMechanism != externalMechanism && updateMechanism == externalMechanism) ||
+- `2543dbb7` calls UpdaterConfigProvider.ChangeUpdateMechanism, only if `(packageUpdateMechanism != externalMechanism && updateMechanism == externalMechanism) ||
                     (packageUpdateMechanism == externalMechanism && updateMechanism == UpdateMechanism.BuiltIn)` (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:45`)
-  - 2. calls ConfigFileProvider.SaveConfigDictionary (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:68`)
-    - 3. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:143`)
-    - 4. calls ConfigFileProvider.GetConfigDictionary (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:145`)
-    - 5. calls StringExtensions.FirstCharToUpper, only if `!equal` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
-    - 6. calls ConfigFileProvider.SetValue, only if `!equal` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
-      - steps 7–17: the same in other flows, written once in [`part-b82df6a4778c`](pieces/part-b82df6a4778c.md), where step 1 is step 7 here
-    - 18. sends ConfigFileSavedEvent, only if `hasUpdated` — ends: message, ConfigFileSavedEvent (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
-    - 19. calls IEventAggregator.PublishEvent, only if `hasUpdated` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
-- 20. calls StringExtensions.IsNotNullOrWhiteSpace, only if `_deploymentInfoProvider.IsExternalUpdateMechanism` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:54`)
-- 21. calls UpdaterConfigProvider.ChangeBranch, only if `packageBranch.IsNotNullOrWhiteSpace() && packageBranch != currentBranch` (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:57`)
-  - 22. calls ConfigFileProvider.SaveConfigDictionary — as in step 2 (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:77`)
+  - `73174c36` calls ConfigFileProvider.SaveConfigDictionary (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:68`)
+    - `6670a74c` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:143`)
+    - `ae067bc6` calls ConfigFileProvider.GetConfigDictionary (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:145`)
+    - `a07adb43` calls StringExtensions.FirstCharToUpper, only if `!equal` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
+    - `21069842` calls ConfigFileProvider.SetValue, only if `!equal` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
+      - the steps under `21069842` are the same in other flows, written once in [`part-c624c578`](pieces/part-c624c578.md)
+    - `31be21fb` sends ConfigFileSavedEvent, only if `hasUpdated` — ends: message, ConfigFileSavedEvent (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
+    - `e1a46dae` calls IEventAggregator.PublishEvent, only if `hasUpdated` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
+- `d65fed77` calls StringExtensions.IsNotNullOrWhiteSpace, only if `_deploymentInfoProvider.IsExternalUpdateMechanism` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:54`)
+- `b4c78eb7` calls UpdaterConfigProvider.ChangeBranch, only if `packageBranch.IsNotNullOrWhiteSpace() && packageBranch != currentBranch` (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:57`)
+  - `65ff136f` calls ConfigFileProvider.SaveConfigDictionary — as in step `73174c36` (`src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:77`)
 
 ## Early exits
 
-- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step 7 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
-- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step 7 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
-- throws InvalidConfigFileException, only if `config.Count != 1`, in step 7 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
-- throws InvalidConfigFileException, only if `(XmlException ex)`, in step 7 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
+- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
+- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
+- throws InvalidConfigFileException, only if `config.Count != 1`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
+- throws InvalidConfigFileException, only if `(XmlException ex)`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
 
 ## Scenarios
 

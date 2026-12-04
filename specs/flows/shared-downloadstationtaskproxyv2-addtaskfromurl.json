@@ -17,31 +17,31 @@
   "links": [
     {
       "ref": "8b5823489b54",
-      "step": 1
+      "step": "809ad618"
     },
     {
       "ref": "b90ddeeef429",
-      "step": 2
+      "step": "f437ed50"
     },
     {
       "ref": "5a7db80e5319",
-      "step": 3
+      "step": "586c90a5"
     },
     {
       "ref": "87cdef548fbc",
-      "step": 4
+      "step": "de37922e"
     },
     {
       "ref": "95a02420c87f",
-      "step": 5
+      "step": "d7a4070d"
     },
     {
       "ref": "47c536a95f7c",
-      "step": 6
+      "step": "6b12cbd3"
     },
     {
       "ref": "462d521a8ff8",
-      "step": 7
+      "step": "bc6a386b"
     }
   ],
   "name": "DownloadStationTaskProxyV2.AddTaskFromUrl",
@@ -68,34 +68,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "809ad618",
       "ref": "1fdfc05e70fe"
     },
     {
-      "n": 2,
+      "id": "f437ed50",
       "ref": "cd131e0681eb"
     },
     {
-      "n": 3,
+      "id": "586c90a5",
       "ref": "7edfb5a36c68"
     },
     {
-      "n": 4,
+      "id": "de37922e",
       "ref": "640cebb10b49"
     },
     {
-      "n": 5,
+      "id": "d7a4070d",
       "ref": "7b96b575f894"
     },
     {
-      "n": 6,
+      "id": "6b12cbd3",
       "ref": "2666fb3e868e"
     },
     {
-      "n": 7,
+      "id": "bc6a386b",
       "ref": "330f17a956f4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

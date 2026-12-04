@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
-  - 2. calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
+- `eddcd414` calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
+  - `1d7f6872` calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 2 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `1d7f6872` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

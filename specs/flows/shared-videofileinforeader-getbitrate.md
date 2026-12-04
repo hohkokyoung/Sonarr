@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace, only if `mediaStream?.BitRate is > 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:212`)
+- `c36874bd` calls StringExtensions.IsNotNullOrWhiteSpace, only if `mediaStream?.BitRate is > 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:212`)
 
 ## Scenarios
 

@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:184`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–8 in [`part-5e17b3bcd788`](pieces/part-5e17b3bcd788.md); each part lists their guesses and links too
+- **Shared steps:** under `01079103` in [`part-b80c910f`](pieces/part-b80c910f.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:186`)
-  - steps 2–8: the same in other flows, written once in [`part-5e17b3bcd788`](pieces/part-5e17b3bcd788.md), where step 1 is step 2 here
-- 9. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
-- 10. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
-- 11. calls UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:189`)
-  - 12. calls Revision.CompareTo — as in step 8 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `01079103` calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:186`)
+  - the steps under `01079103` are the same in other flows, written once in [`part-b80c910f`](pieces/part-b80c910f.md)
+- `f6f0f1d5` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
+- `45494356` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
+- `45709e0d` calls UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:189`)
+  - `bcaf5103` calls Revision.CompareTo — as in step `6cbb8c5f` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
 
 ## Scenarios
 

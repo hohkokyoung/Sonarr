@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "dd8f5a3812e6",
-      "step": 1
+      "step": "713937d0"
     },
     {
       "ref": "2445ba2d77cb",
-      "step": 3
+      "step": "624e3c1b"
     }
   ],
   "name": "ReleaseComparer.SameTorrent",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "713937d0",
       "ref": "2997c20291fc"
     },
     {
-      "n": 2,
+      "id": "c809a962",
       "ref": "bec2c2023e72"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "c809a962",
+      "id": "624e3c1b",
       "ref": "446cffeb7a05"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

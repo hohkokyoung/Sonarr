@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `!cdhEnabled` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:36`)
-- 2. calls HistoryService.FindByEpisodeId, only if `!episode.HasFile` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:48`)
-  - 3. calls HistoryRepository.FindByEpisodeId (`src/NzbDrone.Core/History/HistoryService.cs:63`)
-    - 4. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
-- 5. calls QualityModel.Equals, only if `imported == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:68`)
-  - 6. calls Quality.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
-  - 7. calls Revision.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
-- 8. calls DownloadSpecDecision.Reject, only if `torrentInfo?.InfoHash != null && torrentInfo.InfoHash.ToUpper() == lastGrabbed.DownloadId` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:82`)
-- 9. calls DownloadSpecDecision.Reject, only if `release.Title.Equals(lastGrabbed.SourceTitle, StringComparison.InvariantCultureIgnoreCase)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:92`)
-- 10. calls DownloadSpecDecision.Accept, only if `!cdhEnabled` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:96`)
+- `0ae3b608` calls DownloadSpecDecision.Accept, only if `!cdhEnabled` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:36`)
+- `9bb5c7c4` calls HistoryService.FindByEpisodeId, only if `!episode.HasFile` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:48`)
+  - `489388df` calls HistoryRepository.FindByEpisodeId (`src/NzbDrone.Core/History/HistoryService.cs:63`)
+    - `99b4ccf5` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
+- `021fa45a` calls QualityModel.Equals, only if `imported == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:68`)
+  - `e5a8c079` calls Quality.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
+  - `e832ad08` calls Revision.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
+- `3fbe22f0` calls DownloadSpecDecision.Reject, only if `torrentInfo?.InfoHash != null && torrentInfo.InfoHash.ToUpper() == lastGrabbed.DownloadId` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:82`)
+- `1fba847b` calls DownloadSpecDecision.Reject, only if `release.Title.Equals(lastGrabbed.SourceTitle, StringComparison.InvariantCultureIgnoreCase)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:92`)
+- `714170eb` calls DownloadSpecDecision.Accept, only if `!cdhEnabled` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:96`)
 
 ## Scenarios
 

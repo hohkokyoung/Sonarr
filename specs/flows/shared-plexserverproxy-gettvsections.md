@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 17: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
+- ❓ step `cad0bdf6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
 
 ## Checks
 
@@ -19,38 +19,38 @@
 
 ## Steps
 
-- 1. calls PlexServerProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:36`)
-  - 2. calls StringExtensions.ToUrlHost (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-    - 3. calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
-    - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
-  - 5. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 6. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 7. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 8. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 9. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 10. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 11. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
-  - 12. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:106`)
-  - 13. calls HttpRequestBuilder.AddQueryParam, only if `settings.AuthToken.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:108`)
-- 14. calls PlexServerProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:37`)
-  - 15. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:119`)
-  - 16. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
-  - 17. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
-- 18. calls PlexServerProxy.CheckForError (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:39`)
-  - 19. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:155`)
-  - 20. calls Json.Deserialize, only if `response.Contains("_children")` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:162`)
-  - 21. calls Json.Deserialize, only if `response.Contains("_children")` is false — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:163`)
-  - 22. calls StringExtensions.IsNullOrWhiteSpace, only if `response.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:165`)
-- 23. calls Json.Deserialize, only if `response.Contains("_children")` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:43`)
-- 24. calls Json.Deserialize, only if `response.Contains("_children")` is false (an earlier guard) — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:56`)
+- `80f64679` calls PlexServerProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:36`)
+  - `a3f32e1f` calls StringExtensions.ToUrlHost (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+    - `16c8af46` calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+    - `3762cd17` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+  - `b9f4dbbf` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `a0c41eb6` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `0e1d2fd8` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `fe6cdbae` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `58c1d4de` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `f25bc2f7` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `a8267013` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:97`)
+  - `15b87355` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:106`)
+  - `146b3f10` calls HttpRequestBuilder.AddQueryParam, only if `settings.AuthToken.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:108`)
+- `66c43989` calls PlexServerProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:37`)
+  - `2207c926` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:119`)
+  - `ea77b1e5` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
+  - `cad0bdf6` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
+- `8eed0d72` calls PlexServerProxy.CheckForError (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:39`)
+  - `b0346fde` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:155`)
+  - `ea0d2bcd` calls Json.Deserialize, only if `response.Contains("_children")` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:162`)
+  - `d012ffff` calls Json.Deserialize, only if `response.Contains("_children")` is false — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:163`)
+  - `e28f32ad` calls StringExtensions.IsNullOrWhiteSpace, only if `response.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:165`)
+- `b1b42820` calls Json.Deserialize, only if `response.Contains("_children")` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:43`)
+- `b2ed57ea` calls Json.Deserialize, only if `response.Contains("_children")` is false (an earlier guard) — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:56`)
 
 ## Early exits
 
-- throws PlexAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 14 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133`)
-- throws PlexException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 14 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136`)
-- throws PlexException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 14 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142`)
-- throws PlexException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 14 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145`)
-- throws PlexException, only if `error != null && !error.Error.IsNullOrWhiteSpace()`, in step 18 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167`)
+- throws PlexAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `66c43989` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133`)
+- throws PlexException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `66c43989` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136`)
+- throws PlexException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `66c43989` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142`)
+- throws PlexException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `66c43989` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145`)
+- throws PlexException, only if `error != null && !error.Error.IsNullOrWhiteSpace()`, in step `8eed0d72` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167`)
 
 ## Scenarios
 

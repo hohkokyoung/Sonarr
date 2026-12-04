@@ -11,17 +11,17 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CachedDictionary.ClearExpired, Cached.ClearExpired; which one runs depends on the ICached the call is made on at run time
-  - step 2: calls CachedDictionary.ClearExpired
-  - step 5: calls Cached.ClearExpired
+  - step `a30a0af9`: calls CachedDictionary.ClearExpired
+  - step `73d4b210`: calls Cached.ClearExpired
 
 ## Steps
 
-- 1. calls CacheManager.ClearExpired (`src/NzbDrone.Core/Caching/ClearExpiredCacheService.cs:17`)
-  - 2. calls CachedDictionary.ClearExpired 🟡, only if `foreach (var cache in _cache.Values)` (`src/NzbDrone.Common/Cache/CacheManager.cs:36`)
-    - 3. calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:114`)
-    - 4. calls CachedDictionary.Clear, only if `_ttl.HasValue && IsExpired(_ttl.Value)` — ends: hub, CachedDictionary.Clear: shared code used by 31 places (`src/NzbDrone.Common/Cache/CachedDictionary.cs:116`)
-  - 5. calls Cached.ClearExpired 🟡, only if `foreach (var cache in _cache.Values)` (`src/NzbDrone.Common/Cache/CacheManager.cs:36`)
-    - 6. calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:121`)
+- `eecd49d0` calls CacheManager.ClearExpired (`src/NzbDrone.Core/Caching/ClearExpiredCacheService.cs:17`)
+  - `a30a0af9` calls CachedDictionary.ClearExpired 🟡, only if `foreach (var cache in _cache.Values)` (`src/NzbDrone.Common/Cache/CacheManager.cs:36`)
+    - `f361e3cb` calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:114`)
+    - `476b865d` calls CachedDictionary.Clear, only if `_ttl.HasValue && IsExpired(_ttl.Value)` — ends: hub, CachedDictionary.Clear: shared code used by 31 places (`src/NzbDrone.Common/Cache/CachedDictionary.cs:116`)
+  - `73d4b210` calls Cached.ClearExpired 🟡, only if `foreach (var cache in _cache.Values)` (`src/NzbDrone.Common/Cache/CacheManager.cs:36`)
+    - `fe70f85f` calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:121`)
 
 ## Scenarios
 

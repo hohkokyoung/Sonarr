@@ -19,27 +19,27 @@
   "links": [
     {
       "ref": "acec0f8a36e5",
-      "step": 1
+      "step": "5917d8bf"
     },
     {
       "ref": "a58d0f2fda2a",
-      "step": 3
+      "step": "c1bdc841"
     },
     {
       "ref": "44b7b95156b2",
-      "step": 4
+      "step": "61e2cd84"
     },
     {
       "ref": "1981d29e320c",
-      "step": 6
+      "step": "dcae9ec0"
     },
     {
       "ref": "9bd9de2860b4",
-      "step": 7
+      "step": "163416e6"
     },
     {
       "ref": "29e56b8462ac",
-      "step": 10
+      "step": "451cfedc"
     }
   ],
   "name": "RecyclingBinCheck.Check on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
@@ -69,53 +69,53 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5917d8bf",
       "ref": "cb62762d44a2"
     },
     {
-      "n": 2,
+      "id": "29335637",
       "ref": "e96ee85f621e"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "29335637",
+      "id": "c1bdc841",
       "ref": "df581a18a8fa"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "29335637",
+      "id": "61e2cd84",
       "ref": "d01db6a7e4c5"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "29335637",
+      "id": "c6d8207c",
       "ref": "4a7618200ee8"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "c6d8207c",
+      "id": "dcae9ec0",
       "ref": "12a351a6a1bf"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "c6d8207c",
+      "id": "163416e6",
       "ref": "d82b706e83ae"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "c6d8207c",
+      "id": "eb4b4e75",
       "ref": "68dfa04fb9fc"
     },
     {
-      "from": 2,
-      "n": 9,
+      "from": "29335637",
+      "id": "e9d50ef2",
       "ref": "f4c335dd7d3b"
     },
     {
-      "n": 10,
+      "id": "451cfedc",
       "ref": "9b6190cc6a0d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

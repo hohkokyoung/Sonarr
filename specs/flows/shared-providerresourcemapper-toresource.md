@@ -10,26 +10,26 @@
 ## Guesses
 
 - 🟡 6 guesses, each because: one of 6: ProviderResourceMapper.ToResource, ConnectionResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 1: runs ProviderResourceMapper.ToResource
-  - step 2: runs ConnectionResourceMapper.ToResource
-  - step 4: runs DownloadClientResourceMapper.ToResource
-  - step 6: runs ImportListResourceMapper.ToResource
-  - step 8: runs IndexerResourceMapper.ToResource
-  - step 10: runs MetadataResourceMapper.ToResource
+  - step `166f6e15`: runs ProviderResourceMapper.ToResource
+  - step `1f441555`: runs ConnectionResourceMapper.ToResource
+  - step `6d1c515f`: runs DownloadClientResourceMapper.ToResource
+  - step `5e31c782`: runs ImportListResourceMapper.ToResource
+  - step `5f9b2a85`: runs IndexerResourceMapper.ToResource
+  - step `0544dd11`: runs MetadataResourceMapper.ToResource
 
 ## Steps
 
-- 1. runs ProviderResourceMapper.ToResource 🟡 — goes back to the start (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:25`)
-- 2. runs ConnectionResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:41`)
-  - 3. calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
-- 4. runs DownloadClientResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:18`)
-  - 5. calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
-- 6. runs ImportListResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:27`)
-  - 7. calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
-- 8. runs IndexerResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:21`)
-  - 9. calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
-- 10. runs MetadataResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:13`)
-  - 11. calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
+- `166f6e15` runs ProviderResourceMapper.ToResource 🟡 — goes back to the start (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:25`)
+- `1f441555` runs ConnectionResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:41`)
+  - `48372211` calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
+- `6d1c515f` runs DownloadClientResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:18`)
+  - `3e6e072d` calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
+- `5e31c782` runs ImportListResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:27`)
+  - `1bd34e65` calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
+- `5f9b2a85` runs IndexerResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:21`)
+  - `f7b2be6f` calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
+- `0544dd11` runs MetadataResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:13`)
+  - `5806a0b4` calls ProviderResourceMapper.ToResource — goes back to the start (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
 
 ## Scenarios
 

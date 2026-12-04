@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "d6e729f49951",
-      "step": 6
+      "step": "aa48e31c"
     }
   ],
   "name": "FileNameBuilder.RequiresEpisodeTitle",
@@ -44,54 +44,54 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "50600ef1",
       "ref": "ebd073053ba2"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "50600ef1",
+      "id": "89bec8f4",
       "ref": "0dc43ff268c7"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "50600ef1",
+      "id": "e1cbb340",
       "ref": "88c3eae7229c"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "50600ef1",
+      "id": "5144e165",
       "ref": "a7058e09fe34"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "50600ef1",
+      "id": "f1958349",
       "ref": "19d24ae5fd15"
     },
     {
-      "n": 6,
+      "id": "aa48e31c",
       "ref": "ea5b62bdcdf4"
     },
     {
-      "n": 7,
+      "id": "6f264787",
       "ref": "3e7c674e9e55"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "6f264787",
+      "id": "6b3f08d0",
       "ref": "172576d46f33"
     },
     {
-      "from": 7,
-      "n": 9,
+      "from": "6f264787",
+      "id": "0eb3854a",
       "ref": "172576d46f33",
-      "sameAs": 8
+      "sameAs": "6b3f08d0"
     },
     {
-      "n": 10,
+      "id": "e8511665",
       "ref": "5878d81810c4",
-      "sameAs": 7
+      "sameAs": "6f264787"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

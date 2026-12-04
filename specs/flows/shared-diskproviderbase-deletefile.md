@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:225`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:225`)
-- 3. calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:228`)
-- 4. deletes a file through File.Delete — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:230`)
+- `68896fa8` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:225`)
+- `be0ddd82` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:225`)
+- `7fba926c` calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:228`)
+- `c39fe1da` deletes a file through File.Delete — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:230`)
 
 ## Scenarios
 

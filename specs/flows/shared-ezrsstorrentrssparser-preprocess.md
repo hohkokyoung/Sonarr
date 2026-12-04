@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:19`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–13 in [`part-297e3698bd79`](pieces/part-297e3698bd79.md); each part lists their guesses and links too
+- **Shared steps:** under `c20265e1` in [`part-731c8092`](pieces/part-731c8092.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -17,20 +17,20 @@
 
 ## Steps
 
-- 1. calls RssParser.PreProcess (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
-- 2. calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
-  - steps 3–13: the same in other flows, written once in [`part-297e3698bd79`](pieces/part-297e3698bd79.md), where step 1 is step 3 here
-- 14. calls RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
-- 15. calls RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
-  - 16. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
+- `7d64ab7e` calls RssParser.PreProcess (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
+- `c20265e1` calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
+  - the steps under `c20265e1` are the same in other flows, written once in [`part-731c8092`](pieces/part-731c8092.md)
+- `f8e8f3d0` calls RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
+- `946d1f32` calls RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
+  - `bd99cb0c` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
 
 ## Early exits
 
 - throws IndexerException, only if `items.Count == 1 && GetTitle(items.First()).Equals("No items exist - Try again later")` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`)
-- throws IndexerException, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
+- throws IndexerException, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step `7d64ab7e` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
 - throws IndexerException, only if `indexerResponse.HttpResponse.Headers.ContentType != null && indexerResponse.HttpResponse.Headers.ContentType.Contains("text/html") &&
-                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
-- throws an exception, only if `(XmlException ex)`, in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
+                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step `7d64ab7e` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
+- throws an exception, only if `(XmlException ex)`, in step `c20265e1` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
 
 ## Scenarios
 

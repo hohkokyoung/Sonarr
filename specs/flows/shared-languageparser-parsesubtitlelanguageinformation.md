@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/LanguageParser.cs:274`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–7 in [`part-9572d75e9da4`](pieces/part-9572d75e9da4.md); each part lists their guesses and links too
+- **Shared steps:** under `cb07f7de` in [`part-d3a04e68`](pieces/part-d3a04e68.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls LanguageParser.ParseBasicSubtitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:283`)
-  - steps 2–7: the same in other flows, written once in [`part-9572d75e9da4`](pieces/part-9572d75e9da4.md), where step 1 is step 2 here
-- 8. calls IsoLanguages.Find, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/Parser/LanguageParser.cs:287`)
-- 9. calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:294`)
-- 10. calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:300`)
-- 11. calls LanguageParser.UpdateTitleAndCopyFromTitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/LanguageParser.cs:306`)
+- `cb07f7de` calls LanguageParser.ParseBasicSubtitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:283`)
+  - the steps under `cb07f7de` are the same in other flows, written once in [`part-d3a04e68`](pieces/part-d3a04e68.md)
+- `98768e35` calls IsoLanguages.Find, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — as in step `0acb72bd` (`src/NzbDrone.Core/Parser/LanguageParser.cs:287`)
+- `db516988` calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:294`)
+- `e3aee8e5` calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:300`)
+- `f1531083` calls LanguageParser.UpdateTitleAndCopyFromTitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/LanguageParser.cs:306`)
 
 ## Scenarios
 

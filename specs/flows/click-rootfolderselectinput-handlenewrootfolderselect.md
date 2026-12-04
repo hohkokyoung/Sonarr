@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** FileBrowserModal onChange (frontend/src/Components/Form/Select/RootFolderSelectInput.tsx:208)
 - **Inputs:** RootFolderResource.Accessible, RootFolderResource.FreeSpace, RootFolderResource.IsEmpty, RootFolderResource.Path, RootFolderResource.TotalSpace, RootFolderResource.UnmappedFolders
-- **Shared steps:** 2–105 in [`part-11a1fe41adb2`](pieces/part-11a1fe41adb2.md); each part lists their guesses and links too
+- **Shared steps:** under `18b2d138` in [`part-6b4f08ec`](pieces/part-6b4f08ec.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useAddRootFolder: calls a value taken from useAddRootFolder's result; what it runs isn't known, so useAddRootFolder stands for it
+- 🟡 step `18b2d138`: calls useAddRootFolder: calls a value taken from useAddRootFolder's result; what it runs isn't known, so useAddRootFolder stands for it
 
 ## Checks
 
@@ -36,21 +36,21 @@
 
 ## Steps
 
-- 1. calls useAddRootFolder 🟡 (`frontend/src/Components/Form/Select/RootFolderSelectInput.tsx:135`)
-  - steps 2–105: the same in other flows, written once in [`part-11a1fe41adb2`](pieces/part-11a1fe41adb2.md), where step 1 is step 2 here
+- `18b2d138` calls useAddRootFolder 🟡 (`frontend/src/Components/Form/Select/RootFolderSelectInput.tsx:135`)
+  - the steps under `18b2d138` are the same in other flows, written once in [`part-6b4f08ec`](pieces/part-6b4f08ec.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ArgumentException, only if `string.IsNullOrWhiteSpace(rootFolder.Path) || !Path.IsPathRooted(rootFolder.Path)`, in step 16 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:104`)
-- throws DirectoryNotFoundException, only if `!_diskProvider.FolderExists(rootFolder.Path)`, in step 16 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:109`)
-- throws InvalidOperationException, only if `all.Exists(r => r.Path.PathEquals(rootFolder.Path))`, in step 16 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:114`)
-- throws UnauthorizedAccessException, only if `!_diskProvider.FolderWritable(rootFolder.Path)`, in step 16 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:119`)
-- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step 64 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`)
-- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step 83 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`)
-- throws ArgumentException, only if `string.IsNullOrEmpty(path)`, in step 92 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:143`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ArgumentException, only if `string.IsNullOrWhiteSpace(rootFolder.Path) || !Path.IsPathRooted(rootFolder.Path)`, in step `b0e1bffc` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:104`)
+- throws DirectoryNotFoundException, only if `!_diskProvider.FolderExists(rootFolder.Path)`, in step `b0e1bffc` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:109`)
+- throws InvalidOperationException, only if `all.Exists(r => r.Path.PathEquals(rootFolder.Path))`, in step `b0e1bffc` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:114`)
+- throws UnauthorizedAccessException, only if `!_diskProvider.FolderWritable(rootFolder.Path)`, in step `b0e1bffc` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:119`)
+- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step `00de88d5` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`)
+- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step `30bb75e3` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`)
+- throws ArgumentException, only if `string.IsNullOrEmpty(path)`, in step `fbda42c1` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:143`)
 
 ## Scenarios
 

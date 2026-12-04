@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "cd350694dcf9",
-      "step": 1
+      "step": "0a0dd4cc"
     }
   ],
   "guesses": [],
@@ -26,11 +26,11 @@
   "links": [
     {
       "ref": "2ca389339cf8",
-      "step": 2
+      "step": "62a7bb84"
     },
     {
       "ref": "48a6cbf5f085",
-      "step": 6
+      "step": "20454a04"
     }
   ],
   "name": "Aria2Proxy.GetFromGID",
@@ -72,49 +72,49 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0a0dd4cc",
       "ref": "aef175a5f689"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "0a0dd4cc",
+      "id": "62a7bb84",
       "ref": "c3ab62b51864"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "0a0dd4cc",
+      "id": "f0547233",
       "ref": "459ca4a2d972"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "f0547233",
+      "id": "133cbf56",
       "ref": "5c56abbd63db"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "133cbf56",
+      "id": "22b636b2",
       "ref": "3618c2a8e629"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "0a0dd4cc",
+      "id": "20454a04",
       "ref": "b3d760fdeded"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "0a0dd4cc",
+      "id": "a5cd6d64",
       "ref": "195716d35b5c"
     },
     {
-      "n": 8,
+      "id": "f79ac288",
       "ref": "e932b8fd2618"
     }
   ],
   "unknowns": [
     {
       "ref": "1fd38ec66826",
-      "step": 7
+      "step": "a5cd6d64"
     }
   ],
-  "version": 8
+  "version": 9
 }

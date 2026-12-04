@@ -6,26 +6,26 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:109`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–295 in [`part-05cd93f2bdb1`](pieces/part-05cd93f2bdb1.md), 306–309 in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), 311–315 in [`part-b16f53d7b1bd`](pieces/part-b16f53d7b1bd.md), 325–337 in [`part-9b877e3dee57`](pieces/part-9b877e3dee57.md), 360–406 in [`part-a7a62f4be747`](pieces/part-a7a62f4be747.md), 418–422 in [`part-dc3ad39b10f5`](pieces/part-dc3ad39b10f5.md), 425–427 in [`part-d21fc5dff2b5`](pieces/part-d21fc5dff2b5.md), 431–433 in [`part-db83292fd034`](pieces/part-db83292fd034.md), 444–446 in [`part-c67cfdecea28`](pieces/part-c67cfdecea28.md), 455–477 in [`part-b34bee7c9026`](pieces/part-b34bee7c9026.md), 479–483 in [`part-5f190e7967a4`](pieces/part-5f190e7967a4.md), 504–509 in [`part-82376191c8ae`](pieces/part-82376191c8ae.md), 531–540 in [`part-f256b2bf7efc`](pieces/part-f256b2bf7efc.md), 560–605 in [`part-6ab270921039`](pieces/part-6ab270921039.md), 607–609 in [`part-899eab9262f0`](pieces/part-899eab9262f0.md), 611–613 in [`part-65defe66f891`](pieces/part-65defe66f891.md), 638–645 in [`part-a9d9f5900e69`](pieces/part-a9d9f5900e69.md), 682–688 in [`part-b08edefe3a0a`](pieces/part-b08edefe3a0a.md), 692–699 in [`part-a9db72f935ef`](pieces/part-a9db72f935ef.md), 701–705 in [`part-11e63aaf5a00`](pieces/part-11e63aaf5a00.md), 707–713 in [`part-0cda770f3e69`](pieces/part-0cda770f3e69.md), 715–717 in [`part-8c00e891dd1e`](pieces/part-8c00e891dd1e.md), 719–721 in [`part-ec9c27370801`](pieces/part-ec9c27370801.md), 724–728 in [`part-7287a24145ae`](pieces/part-7287a24145ae.md); each part lists their guesses and links too
+- **Shared steps:** under `c4b73419` in [`part-96e44f5f-127669`](pieces/part-96e44f5f-127669.md), under `a7178d4c` in [`part-2effcfbb-37b892`](pieces/part-2effcfbb-37b892.md), under `b84f5f76` in [`part-0b70f8a4`](pieces/part-0b70f8a4.md), under `5cfd4bcb` in [`part-ebe0b446`](pieces/part-ebe0b446.md), under `f0fc56d6` in [`part-9768b076`](pieces/part-9768b076.md), under `5b007e88` in [`part-66c92d69`](pieces/part-66c92d69.md), under `975750dd` in [`part-61cd9e1c`](pieces/part-61cd9e1c.md), under `93b942d4` in [`part-14777eeb`](pieces/part-14777eeb.md), under `ce2fce04` in [`part-7fd0770e`](pieces/part-7fd0770e.md), under `f385b1cb` in [`part-7901e016`](pieces/part-7901e016.md), under `e1d75a2c` in [`part-09e6b645-2c6971`](pieces/part-09e6b645-2c6971.md), under `5c6aafaa` in [`part-eb0cb552`](pieces/part-eb0cb552.md), under `9df56878` in [`part-f64a4c99`](pieces/part-f64a4c99.md), under `56fa1eb7` in [`part-c4876baf`](pieces/part-c4876baf.md), under `d3ee2829` in [`part-19021d66`](pieces/part-19021d66.md), under `dd5ca6b7` in [`part-b22e21a1`](pieces/part-b22e21a1.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 15 guesses, each because: one of 15: AbsoluteEpisodeNumberSpecification.IsSatisfiedBy, AlreadyImportedSpecification.IsSatisfiedBy, EpisodeTitleSpecification.IsSatisfiedBy, FreeSpaceSpecification.IsSatisfiedBy, FullSeasonSpecification.IsSatisfiedBy, HasAudioTrackSpecification.IsSatisfiedBy, MatchesFolderSpecification.IsSatisfiedBy, MatchesGrabSpecification.IsSatisfiedBy, MultiSeasonPackSpecification.IsSatisfiedBy, NotSampleSpecification.IsSatisfiedBy, NotUnpackingSpecification.IsSatisfiedBy, SameEpisodesImportSpecification.IsSatisfiedBy, SplitEpisodeSpecification.IsSatisfiedBy, UnverifiedSceneNumberingSpecification.IsSatisfiedBy, UpgradeSpecification.IsSatisfiedBy; which one runs depends on the IImportDecisionEngineSpecification the call is made on at run time
-  - step 523: calls AbsoluteEpisodeNumberSpecification.IsSatisfiedBy
-  - step 530: calls AlreadyImportedSpecification.IsSatisfiedBy
-  - step 541: calls EpisodeTitleSpecification.IsSatisfiedBy
-  - step 559: calls FreeSpaceSpecification.IsSatisfiedBy
-  - step 606: calls FullSeasonSpecification.IsSatisfiedBy
-  - step 610: calls HasAudioTrackSpecification.IsSatisfiedBy
-  - step 614: calls MatchesFolderSpecification.IsSatisfiedBy
-  - step 664: calls MatchesGrabSpecification.IsSatisfiedBy
-  - step 674: calls MultiSeasonPackSpecification.IsSatisfiedBy
-  - step 691: calls NotSampleSpecification.IsSatisfiedBy
-  - step 700: calls NotUnpackingSpecification.IsSatisfiedBy
-  - step 706: calls SameEpisodesImportSpecification.IsSatisfiedBy
-  - step 714: calls SplitEpisodeSpecification.IsSatisfiedBy
-  - step 718: calls UnverifiedSceneNumberingSpecification.IsSatisfiedBy
-  - step 722: calls UpgradeSpecification.IsSatisfiedBy
+  - step `b84f5f76`: calls AbsoluteEpisodeNumberSpecification.IsSatisfiedBy
+  - step `5cfd4bcb`: calls AlreadyImportedSpecification.IsSatisfiedBy
+  - step `b0ef60a5`: calls EpisodeTitleSpecification.IsSatisfiedBy
+  - step `f0fc56d6`: calls FreeSpaceSpecification.IsSatisfiedBy
+  - step `5b007e88`: calls FullSeasonSpecification.IsSatisfiedBy
+  - step `975750dd`: calls HasAudioTrackSpecification.IsSatisfiedBy
+  - step `5cfb19bc`: calls MatchesFolderSpecification.IsSatisfiedBy
+  - step `ce2fce04`: calls MatchesGrabSpecification.IsSatisfiedBy
+  - step `f385b1cb`: calls MultiSeasonPackSpecification.IsSatisfiedBy
+  - step `e1d75a2c`: calls NotSampleSpecification.IsSatisfiedBy
+  - step `5c6aafaa`: calls NotUnpackingSpecification.IsSatisfiedBy
+  - step `9df56878`: calls SameEpisodesImportSpecification.IsSatisfiedBy
+  - step `56fa1eb7`: calls SplitEpisodeSpecification.IsSatisfiedBy
+  - step `d3ee2829`: calls UnverifiedSceneNumberingSpecification.IsSatisfiedBy
+  - step `dd5ca6b7`: calls UpgradeSpecification.IsSatisfiedBy
 
 ## Checks
 
@@ -38,294 +38,125 @@
 
 ## Steps
 
-- 1. calls Parser.ParsePath — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:115`)
-- 2. calls IDiskProvider.GetFileSize — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:118`)
-- 3. calls AggregationService.Augment (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:124`)
-  - steps 4–295: the same in other flows, written once in [`part-05cd93f2bdb1`](pieces/part-05cd93f2bdb1.md), where step 1 is step 4 here
-- 296. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:126`)
-- 297. calls ImportDecisionMaker.IsPartialSeason, only if `localEpisode.Episodes.Empty()` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:128`)
-- 298. calls ImportDecisionMaker.IsSeasonExtra, only if `IsPartialSeason(localEpisode)` is false (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:132`)
-- 299. calls StringExtensions.IsNotNullOrWhiteSpace, only if `downloadClientItem` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:143`)
-- 300. calls TrackedDownloadService.Find, only if `downloadClientItem?.DownloadId.IsNotNullOrWhiteSpace() == true` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:145`)
-  - 301. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:73`)
-- 302. calls LocalEpisodeCustomFormatCalculationService.UpdateEpisodeCustomFormats, only if `localEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:153`)
-  - 303. calls FileNameBuilder.BuildFileName (`src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:34`)
-    - 304. calls FileNameBuilder.BuildFileName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:229`)
-      - 305. calls NamingConfigService.GetConfig, only if `namingConfig == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:141`)
-        - steps 306–309: the same in other flows, written once in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), where step 1 is step 306 here
-      - 310. calls FileNameBuilder.GetOriginalTitle, only if `!namingConfig.RenameEpisodes` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:146`)
-        - steps 311–315: the same in other flows, written once in [`part-b16f53d7b1bd`](pieces/part-b16f53d7b1bd.md), where step 1 is step 311 here
-      - 316. calls StringExtensions.IsNullOrWhiteSpace, only if `!namingConfig.RenameEpisodes` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:149`)
-      - 317. calls StringExtensions.IsNullOrWhiteSpace, only if `namingConfig.StandardEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Standard` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:154`)
-      - 318. calls StringExtensions.IsNullOrWhiteSpace, only if `namingConfig.DailyEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Daily` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:159`)
-      - 319. calls FileNameBuilder.RequiresAbsoluteEpisodeNumber, only if `namingConfig.AnimeEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Anime` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:175`)
-        - 320. calls NamingConfigService.GetConfig — as in step 305 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:448`)
-        - 321. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:451`)
-      - 322. calls FileNameBuilder.GetPatternHasEpisodeIdentifier, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:187`)
-        - 323. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1009`)
-      - 324. calls FileNameBuilder.AddSeasonEpisodeNumberingTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:189`)
-        - steps 325–337: the same in other flows, written once in [`part-9b877e3dee57`](pieces/part-9b877e3dee57.md), where step 1 is step 325 here
-      - 338. calls FileNameBuilder.AddAbsoluteNumberingTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:190`)
-        - 339. calls FileNameBuilder.GetAbsoluteFormat (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:542`)
-          - 340. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:999`)
-          - 341. calls StringExtensions.IsNotNullOrWhiteSpace, only if `_absoluteEpisodeFormatCache.Get` finds nothing stored for the key — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1002`)
-        - 342. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:560`)
-          - 343. calls FileNameBuilder.ReplaceNumberToken, only if `for (var i = 0; i < episodes.Count; i++)` — as in step 328 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:951`)
-          - 344. calls FileNameBuilder.ReplaceSeasonTokens — as in step 329 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:954`)
-        - 345. calls StringExtensions.IsNullOrWhiteSpace, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:564`)
-        - 346. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 342 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:567`)
-        - 347. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 342 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:572`)
-        - 348. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 342 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:585`)
-        - 349. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 342 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:591`)
-      - 350. calls FileNameBuilder.UpdateMediaInfoIfNeeded, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:193`)
-        - 351. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:832`)
-        - 352. calls UpdateMediaInfoService.Update, only if `shouldUpdateMediaInfo` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:846`)
-          - 353. calls UpdateMediaInfoService.UpdateMediaInfo, only if `!_configService.EnableMediaInfo` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:67`)
-            - 354. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:72`)
-            - 355. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:74`)
-            - 356. calls VideoFileInfoReader.GetMediaInfo, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — as in step 17 (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:80`)
-            - 357. calls MediaFileService.Update, only if `episodeFile.Id != 0` (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:91`)
-              - 358. saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:52`)
-      - 359. calls FileNameBuilder.AddSeriesTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:195`)
-        - steps 360–406: the same in other flows, written once in [`part-a7a62f4be747`](pieces/part-a7a62f4be747.md), where step 1 is step 360 here
-      - 407. calls FileNameBuilder.AddIdTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:196`)
-      - 408. calls FileNameBuilder.AddEpisodeTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:197`)
-        - 409. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:616`)
-      - 410. calls FileNameBuilder.AddEpisodeTitlePlaceholderTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:198`)
-      - 411. calls FileNameBuilder.AddEpisodeFileTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:199`)
-        - 412. calls FileNameBuilder.GetOriginalTitle — as in step 310 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:640`)
-        - 413. calls FileNameBuilder.GetOriginalFileName — as in step 313 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:641`)
-        - 414. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
-        - 415. calls FileNameBuilder.Truncate, only if `episodeFile.ReleaseGroup.IsNullOrWhiteSpace()` is false — as in step 360 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
-        - 416. calls TokenMatch.DefaultValue, only if `episodeFile.ReleaseGroup.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
-      - 417. calls FileNameBuilder.AddQualityTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:200`)
-        - steps 418–422: the same in other flows, written once in [`part-dc3ad39b10f5`](pieces/part-dc3ad39b10f5.md), where step 1 is step 418 here
-      - 423. calls FileNameBuilder.AddMediaInfoTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:201`)
-        - 424. calls EpisodeFile.GetSceneOrFileName, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:674`)
-          - steps 425–427: the same in other flows, written once in [`part-d21fc5dff2b5`](pieces/part-d21fc5dff2b5.md), where step 1 is step 425 here
-        - 428. calls MediaInfoFormatter.FormatVideoCodec, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:676`)
-          - 429. calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
-          - 430. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
-            - steps 431–433: the same in other flows, written once in [`part-db83292fd034`](pieces/part-db83292fd034.md), where step 1 is step 431 here
-          - 434. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step 430 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
-          - 435. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step 430 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
-          - 436. calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
-                videoFormat == "rpza" ||
-                videoFormat == "rv10" ||
-                videoFormat == "rv20" ||
-                videoFormat == "rv30" ||
-                videoFormat == "rv40" ||
-                videoFormat == "cinepak" ||
-                videoFormat == "rawvideo" ||
-                videoFormat == "msvideo1"` is false (an earlier guard) — as in step 132 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:271`)
-        - 437. calls MediaInfoFormatter.FormatAudioCodec, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:677`)
-          - 438. calls StringExtensions.IsNullOrWhiteSpace, only if `audioStream?.Format == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43`)
-          - 439. calls SentryLoggerExtensions.WriteSentryWarn, only if `audioFormat == "wmav1" ||
-                audioFormat == "wmav2" ||
-                audioFormat == "wmapro"` is false (an earlier guard) — as in step 132 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:148`)
-        - 440. calls MediaInfoFormatter.FormatAudioChannels, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:678`)
-          - 441. calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
-            - 442. calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
-        - 443. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:694`)
-          - steps 444–446: the same in other flows, written once in [`part-c67cfdecea28`](pieces/part-c67cfdecea28.md), where step 1 is step 444 here
-        - 447. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 443 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:695`)
-        - 448. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 443 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:697`)
-        - 449. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 443 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:698`)
-        - 450. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 443 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:702`)
-        - 451. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 443 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:702`)
-        - 452. calls MediaInfoFormatter.FormatVideoDynamicRange, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:705`)
-        - 453. calls MediaInfoFormatter.FormatVideoDynamicRangeType, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:707`)
-      - 454. calls FileNameBuilder.AddCustomFormats, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:202`)
-        - steps 455–477: the same in other flows, written once in [`part-b34bee7c9026`](pieces/part-b34bee7c9026.md), where step 1 is step 455 here
-      - 478. calls FileNameBuilder.ReplaceTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:204`)
-        - steps 479–483: the same in other flows, written once in [`part-5f190e7967a4`](pieces/part-5f190e7967a4.md), where step 1 is step 479 here
-      - 484. calls Fluent.GetByteCount, only if `i == splitPatterns.Length - 1` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:208`)
-      - 485. calls FileNameBuilder.GetLengthWithoutEpisodeTitle, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:211`)
-        - 486. calls FileNameBuilder.ReplaceTokens — as in step 478 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1162`)
-        - 487. calls Fluent.GetByteCount — as in step 484 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1164`)
-      - 488. calls FileNameBuilder.AddEpisodeTitleTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:213`)
-        - 489. calls FileNameBuilder.GetEpisodeTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:634`)
-          - 490. calls FileNameBuilder.GetMaxLengthFromFormatter — as in step 362 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1057`)
-          - 491. calls Fluent.GetByteCount — as in step 484 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1068`)
-          - 492. calls Fluent.GetByteCount, only if `joined.GetByteCount() <= maxLength` is false (an earlier guard) — as in step 484 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1074`)
-          - 493. calls Fluent.GetByteCount, only if `titles.Count >= 2` — as in step 484 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1079`)
-          - 494. calls Fluent.Truncate, only if `titles.Count == 1 && firstTitleLength <= maxLength` is false (an earlier guard) — as in step 365 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1096`)
-        - 495. calls FileNameBuilder.GetEpisodeTitles (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:634`)
-          - 496. calls StringExtensions.IsNullOrWhiteSpace, only if `episodes.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1045`)
-        - 497. calls FileNameBuilder.GetEpisodeTitle — as in step 489 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:635`)
-        - 498. calls FileNameBuilder.GetEpisodeTitles — as in step 495 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:635`)
-      - 499. calls FileNameBuilder.ReplaceTokens, only if `for (var i = 0; i < splitPatterns.Length; i++)` — as in step 478 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:214`)
-      - 500. calls FileNameBuilder.ReplaceReservedDeviceNames, only if `for (var i = 0; i < splitPatterns.Length; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:219`)
-  - 501. calls LocalEpisode.ToEpisodeFile (`src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:34`)
-    - 502. calls PathExtensions.CleanFilePath — as in step 7 (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:97`)
-    - 503. calls LocalEpisode.GetOriginalFilePath (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:109`)
-      - steps 504–509: the same in other flows, written once in [`part-82376191c8ae`](pieces/part-82376191c8ae.md), where step 1 is step 504 here
-    - 510. calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:112`)
-    - 511. calls PathExtensions.CleanFilePath, only if `Series.Path.IsParentPath(episodeFile.Path)` — as in step 7 (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114`)
-    - 512. calls PathExtensions.GetRelativePath, only if `Series.Path.IsParentPath(episodeFile.Path)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114`)
-  - 513. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:35`)
-    - 514. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:122`)
-    - 515. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:139`)
-      - 516. calls CustomFormatCalculationService.ParseCustomFormat — as in step 460 (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144`)
-      - 517. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144`)
-  - 518. calls QualityProfile.CalculateCustomFormatScore, only if `localEpisode.Series.QualityProfile` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:37`)
-  - 519. calls CustomFormatCalculationService.ParseCustomFormat — as in step 513 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:39`)
-  - 520. calls QualityProfile.CalculateCustomFormatScore, only if `localEpisode.Series.QualityProfile` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:40`)
-- 521. calls ImportDecisionMaker.GetDecision, only if `localEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:155`)
-  - 522. calls ImportDecisionMaker.EvaluateSpec (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:103`)
-    - 523. calls AbsoluteEpisodeNumberSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - 524. calls ImportSpecDecision.Accept, only if `localEpisode.Series.SeriesType != SeriesTypes.Anime` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:27`)
-      - 525. calls FileNameBuilder.RequiresAbsoluteEpisodeNumber, only if `localEpisode.Series.SeriesType != SeriesTypes.Anime` is false (an earlier guard) — as in step 319 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:30`)
-      - 526. calls ImportSpecDecision.Accept, only if `!_buildFileNames.RequiresAbsoluteEpisodeNumber()` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:33`)
-      - 527. calls DateTimeExtensions.Before, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:41`)
-      - 528. calls ImportSpecDecision.Reject, only if `!absoluteEpisodeNumber.HasValue` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:51`)
-      - 529. calls ImportSpecDecision.Accept, only if `!_buildFileNames.RequiresAbsoluteEpisodeNumber()` is false (an earlier guard) — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:55`)
-    - 530. calls AlreadyImportedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 531–540: the same in other flows, written once in [`part-f256b2bf7efc`](pieces/part-f256b2bf7efc.md), where step 1 is step 531 here
-    - 541. calls EpisodeTitleSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - 542. calls ImportSpecDecision.Accept, only if `localEpisode.ExistingFile` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:36`)
-      - 543. calls ImportSpecDecision.Accept, only if `episodeTitleRequired == EpisodeTitleRequiredType.Never` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:44`)
-      - 544. calls FileNameBuilder.RequiresEpisodeTitle, only if `episodeTitleRequired == EpisodeTitleRequiredType.Never` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:47`)
-        - 545. calls NamingConfigService.GetConfig — as in step 305 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:409`)
-        - 546. calls ICached.Get, only if `!namingConfig.RenameEpisodes` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:427`)
-        - 547. calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:435`)
-          - 548. calls FileNameBuilderTokenEqualityComparer.SimplifyToken (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
-          - 549. calls FileNameBuilderTokenEqualityComparer.SimplifyToken — as in step 548 (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
-        - 550. calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` — as in step 547 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:436`)
-      - 551. calls ImportSpecDecision.Accept, only if `!_buildFileNames.RequiresEpisodeTitle(localEpisode.Series, localEpisode.Episodes)` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:50`)
-      - 552. calls EpisodeService.GetEpisodesBySeason, only if `!_buildFileNames.RequiresEpisodeTitle(localEpisode.Series, localEpisode.Episodes)` is false (an earlier guard) — as in step 193 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:55`)
-      - 553. calls ImportSpecDecision.Accept, only if `episodeTitleRequired == EpisodeTitleRequiredType.BulkSeasonReleases &&
+- `a9d8a0d1` calls Parser.ParsePath — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:115`)
+- `a5ca5127` calls IDiskProvider.GetFileSize — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:118`)
+- `c4b73419` calls AggregationService.Augment (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:124`)
+  - the steps under `c4b73419` are the same in other flows, written once in [`part-96e44f5f-127669`](pieces/part-96e44f5f-127669.md)
+- `289a0b84` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:126`)
+- `1e402537` calls ImportDecisionMaker.IsPartialSeason, only if `localEpisode.Episodes.Empty()` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:128`)
+- `2a8a3e79` calls ImportDecisionMaker.IsSeasonExtra, only if `IsPartialSeason(localEpisode)` is false (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:132`)
+- `4c605d29` calls StringExtensions.IsNotNullOrWhiteSpace, only if `downloadClientItem` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:143`)
+- `b44dc62c` calls TrackedDownloadService.Find, only if `downloadClientItem?.DownloadId.IsNotNullOrWhiteSpace() == true` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:145`)
+  - `632d600e` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:73`)
+- `a7178d4c` calls LocalEpisodeCustomFormatCalculationService.UpdateEpisodeCustomFormats, only if `localEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:153`)
+  - the steps under `a7178d4c` are the same in other flows, written once in [`part-2effcfbb-37b892`](pieces/part-2effcfbb-37b892.md)
+- `8cfd6c03` calls ImportDecisionMaker.GetDecision, only if `localEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:155`)
+  - `2abfb6f0` calls ImportDecisionMaker.EvaluateSpec (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:103`)
+    - `b84f5f76` calls AbsoluteEpisodeNumberSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `b84f5f76` are the same in other flows, written once in [`part-0b70f8a4`](pieces/part-0b70f8a4.md)
+    - `5cfd4bcb` calls AlreadyImportedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `5cfd4bcb` are the same in other flows, written once in [`part-ebe0b446`](pieces/part-ebe0b446.md)
+    - `b0ef60a5` calls EpisodeTitleSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - `d72dabf5` calls ImportSpecDecision.Accept, only if `localEpisode.ExistingFile` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:36`)
+      - `7a87a61a` calls ImportSpecDecision.Accept, only if `episodeTitleRequired == EpisodeTitleRequiredType.Never` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:44`)
+      - `58b23e2c` calls FileNameBuilder.RequiresEpisodeTitle, only if `episodeTitleRequired == EpisodeTitleRequiredType.Never` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:47`)
+        - `e38045f0` calls NamingConfigService.GetConfig — as in step `72ce7bd5` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:409`)
+        - `664f6660` calls ICached.Get, only if `!namingConfig.RenameEpisodes` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:427`)
+        - `389aef43` calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:435`)
+          - `6b3f08d0` calls FileNameBuilderTokenEqualityComparer.SimplifyToken (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
+          - `0eb3854a` calls FileNameBuilderTokenEqualityComparer.SimplifyToken — as in step `6b3f08d0` (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
+        - `810ac741` calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` — as in step `389aef43` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:436`)
+      - `10bb9930` calls ImportSpecDecision.Accept, only if `!_buildFileNames.RequiresEpisodeTitle(localEpisode.Series, localEpisode.Episodes)` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:50`)
+      - `acf609a2` calls EpisodeService.GetEpisodesBySeason, only if `!_buildFileNames.RequiresEpisodeTitle(localEpisode.Series, localEpisode.Episodes)` is false (an earlier guard) — as in step `9e19f898` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:55`)
+      - `66d8da54` calls ImportSpecDecision.Accept, only if `episodeTitleRequired == EpisodeTitleRequiredType.BulkSeasonReleases &&
                 allEpisodesOnTheSameDay &&
                 episodesInSeason.Count(e => !e.AirDateUtc.HasValue ||
                                             e.AirDateUtc.Value == firstEpisode.AirDateUtc.Value) < 4` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:66`)
-      - 554. calls DateTimeExtensions.Before, only if `foreach (var episode in episodes)` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:74`)
-      - 555. calls StringExtensions.IsNullOrWhiteSpace, only if `airDateUtc.HasValue && airDateUtc.Value.Before(DateTime.UtcNow.AddHours(-48))` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:80`)
-      - 556. calls ImportSpecDecision.Reject, only if `title.IsNullOrWhiteSpace()` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:84`)
-      - 557. calls ImportSpecDecision.Reject, only if `title.Equals("TBA")` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:91`)
-      - 558. calls ImportSpecDecision.Accept, only if `episodeTitleRequired == EpisodeTitleRequiredType.BulkSeasonReleases &&
+      - `dbe7b162` calls DateTimeExtensions.Before, only if `foreach (var episode in episodes)` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:74`)
+      - `63b0e217` calls StringExtensions.IsNullOrWhiteSpace, only if `airDateUtc.HasValue && airDateUtc.Value.Before(DateTime.UtcNow.AddHours(-48))` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:80`)
+      - `aa89e08c` calls ImportSpecDecision.Reject, only if `title.IsNullOrWhiteSpace()` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:84`)
+      - `42e5d1db` calls ImportSpecDecision.Reject, only if `title.Equals("TBA")` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:91`)
+      - `3214d0ff` calls ImportSpecDecision.Accept, only if `episodeTitleRequired == EpisodeTitleRequiredType.BulkSeasonReleases &&
                 allEpisodesOnTheSameDay &&
                 episodesInSeason.Count(e => !e.AirDateUtc.HasValue ||
                                             e.AirDateUtc.Value == firstEpisode.AirDateUtc.Value) < 4` is false (an earlier guard) — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:95`)
-    - 559. calls FreeSpaceSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 560–605: the same in other flows, written once in [`part-6ab270921039`](pieces/part-6ab270921039.md), where step 1 is step 560 here
-    - 606. calls FullSeasonSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 607–609: the same in other flows, written once in [`part-899eab9262f0`](pieces/part-899eab9262f0.md), where step 1 is step 607 here
-    - 610. calls HasAudioTrackSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 611–613: the same in other flows, written once in [`part-65defe66f891`](pieces/part-65defe66f891.md), where step 1 is step 611 here
-    - 614. calls MatchesFolderSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - 615. calls ImportSpecDecision.Accept, only if `localEpisode.ExistingFile` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:27`)
-      - 616. calls ParsingService.ParseSpecialEpisodeTitle, only if `fileInfo != null && fileInfo.IsPossibleSceneSeasonSpecial` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:35`)
-        - 617. calls ParsingService.ParseSpecialEpisodeTitle, only if `tvdbId != 0 && tvdbId == searchCriteria.Series.TvdbId` — as in step 50 (`src/NzbDrone.Core/Parser/ParsingService.cs:347`)
-        - 618. calls ParsingService.ParseSpecialEpisodeTitle, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` — as in step 50 (`src/NzbDrone.Core/Parser/ParsingService.cs:352`)
-        - 619. calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:355`)
-        - 620. calls ParsingService.ParseSpecialEpisodeTitle, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal)` — as in step 50 (`src/NzbDrone.Core/Parser/ParsingService.cs:357`)
-        - 621. calls ParsingService.GetSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:361`)
-          - 622. calls ParsingService.GetSeriesMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:46`)
-            - 623. calls ParsingService.FindSeriesByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:52`)
-              - 624. calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/ParsingService.cs:65`)
-              - 625. calls ParsingService.CreateResult, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
-              - 626. calls ParsingService.SelectTitleMatch, only if `parsedEpisodeInfo == null` — as in step 139 (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
-              - 627. calls SeriesService.FindAllByTitle, only if `parsedEpisodeInfo == null` — as in step 141 (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
-              - 628. calls SceneMappingService.FindTvdbId, only if `parsedEpisodeInfo == null` is false (an earlier guard) — as in step 155 (`src/NzbDrone.Core/Parser/ParsingService.cs:72`)
-              - 629. calls ParsingService.CreateResult, only if `tvdbId.HasValue` — as in step 625 (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
-              - 630. calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` — as in step 126 (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
-              - 631. calls ParsingService.SelectTitleMatch, only if `tvdbId.HasValue` is false (an earlier guard) — as in step 139 (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
-              - 632. calls SeriesService.FindAllByTitle, only if `tvdbId.HasValue` is false (an earlier guard) — as in step 141 (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
-              - 633. calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` — as in step 146 (`src/NzbDrone.Core/Parser/ParsingService.cs:83`)
-              - 634. calls ParsingService.SelectTitleMatch, only if `series == null` — as in step 139 (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
-              - 635. calls SeriesService.FindAllByTitle, only if `series == null` — as in step 148 (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
-              - 636. calls ParsingService.CreateResult, only if `tvdbId.HasValue` is false (an earlier guard) — as in step 625 (`src/NzbDrone.Core/Parser/ParsingService.cs:91`)
-        - 637. calls SeriesService.FindByTitleInexact, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:365`)
-          - steps 638–645: the same in other flows, written once in [`part-a9d9f5900e69`](pieces/part-a9d9f5900e69.md), where step 1 is step 638 here
-        - 646. calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — as in step 126 (`src/NzbDrone.Core/Parser/ParsingService.cs:370`)
-        - 647. calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0` — as in step 165 (`src/NzbDrone.Core/Parser/ParsingService.cs:375`)
-        - 648. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:378`)
-        - 649. calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace()` — as in step 174 (`src/NzbDrone.Core/Parser/ParsingService.cs:380`)
-        - 650. calls ParsingService.ParseSpecialEpisodeTitle, only if `series == null` is false (an earlier guard) — as in step 50 (`src/NzbDrone.Core/Parser/ParsingService.cs:389`)
-      - 651. calls ParsingService.ParseSpecialEpisodeTitle, only if `folderInfo != null && folderInfo.IsPossibleSceneSeasonSpecial` — as in step 616 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:40`)
-      - 652. calls ImportSpecDecision.Accept, only if `folderInfo == null` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:46`)
-      - 653. calls ImportSpecDecision.Accept, only if `fileInfo == null` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:52`)
-      - 654. calls ParsingService.GetEpisodes, only if `fileInfo == null` is false (an earlier guard) — as in step 103 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:55`)
-      - 655. calls ParsingService.GetEpisodes, only if `fileInfo == null` is false (an earlier guard) — as in step 103 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:56`)
-      - 656. calls EnumerableExtensions.Empty, only if `fileInfo == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:58`)
-      - 657. calls ImportSpecDecision.Accept, only if `folderEpisodes.Empty()` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:61`)
-      - 658. calls MatchesFolderSpecification.FormatEpisode, only if `unexpected.Any()` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:68`)
-      - 659. calls ImportSpecDecision.Reject, only if `unexpected.Count == 1` — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:72`)
-      - 660. calls MatchesFolderSpecification.FormatEpisode, only if `unexpected.Count == 1` — as in step 658 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:72`)
-      - 661. calls ImportSpecDecision.Reject, only if `unexpected.Count == 1` is false (an earlier guard) — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:75`)
-      - 662. calls MatchesFolderSpecification.FormatEpisode, only if `unexpected.Count == 1` is false (an earlier guard) — as in step 658 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:75`)
-      - 663. calls ImportSpecDecision.Accept, only if `unexpected.Any()` is false (an earlier guard) — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:78`)
-    - 664. calls MatchesGrabSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - 665. calls ImportSpecDecision.Accept, only if `localEpisode.ExistingFile` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:24`)
-      - 666. calls EnumerableExtensions.Empty, only if `localEpisode.ExistingFile` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:29`)
-      - 667. calls ImportSpecDecision.Accept, only if `releaseInfo == null || releaseInfo.EpisodeIds.Empty()` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:31`)
-      - 668. calls MatchesGrabSpecification.FormatEpisode, only if `unexpected.Any()` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:38`)
-      - 669. calls ImportSpecDecision.Reject, only if `unexpected.Count == 1` — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:42`)
-      - 670. calls MatchesGrabSpecification.FormatEpisode, only if `unexpected.Count == 1` — as in step 668 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:42`)
-      - 671. calls ImportSpecDecision.Reject, only if `unexpected.Count == 1` is false (an earlier guard) — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:45`)
-      - 672. calls MatchesGrabSpecification.FormatEpisode, only if `unexpected.Count == 1` is false (an earlier guard) — as in step 668 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:45`)
-      - 673. calls ImportSpecDecision.Accept, only if `unexpected.Any()` is false (an earlier guard) — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:48`)
-    - 674. calls MultiSeasonPackSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - 675. calls ImportSpecDecision.Accept, only if `localEpisode.ExistingFile` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:26`)
-      - 676. calls ImportSpecDecision.Accept, only if `!isMultiSeasonPack` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:34`)
-      - 677. calls MultiSeasonPackSpecification.HasOwnSeason, only if `!isMultiSeasonPack` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:37`)
-        - 678. calls MultiSeasonPackSpecification.IsAbsoluteOnly, only if `fileEpisodeInfo.IsDaily` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:72`)
-      - 679. calls ImportSpecDecision.Reject, only if `!HasOwnSeason(localEpisode.FileEpisodeInfo, localEpisode.Series)` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:41`)
-      - 680. calls MultiSeasonPackSpecification.IsAbsoluteOnly, only if `!HasOwnSeason(localEpisode.FileEpisodeInfo, localEpisode.Series)` is false (an earlier guard) — as in step 678 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:44`)
-      - 681. calls MultiSeasonPackSpecification.GetFolderSeason, only if `IsAbsoluteOnly(localEpisode.FileEpisodeInfo)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:47`)
-        - steps 682–688: the same in other flows, written once in [`part-b08edefe3a0a`](pieces/part-b08edefe3a0a.md), where step 1 is step 682 here
-      - 689. calls ImportSpecDecision.Reject, only if `folderSeason.HasValue && !localEpisode.Episodes.All(e => e.SeasonNumber == folderSeason || e.SceneSeasonNumber == folderSeason)` — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:53`)
-      - 690. calls ImportSpecDecision.Accept, only if `!HasOwnSeason(localEpisode.FileEpisodeInfo, localEpisode.Series)` is false (an earlier guard) — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:57`)
-    - 691. calls NotSampleSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 692–699: the same in other flows, written once in [`part-a9db72f935ef`](pieces/part-a9db72f935ef.md), where step 1 is step 692 here
-    - 700. calls NotUnpackingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 701–705: the same in other flows, written once in [`part-11e63aaf5a00`](pieces/part-11e63aaf5a00.md), where step 1 is step 701 here
-    - 706. calls SameEpisodesImportSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 707–713: the same in other flows, written once in [`part-0cda770f3e69`](pieces/part-0cda770f3e69.md), where step 1 is step 707 here
-    - 714. calls SplitEpisodeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 715–717: the same in other flows, written once in [`part-8c00e891dd1e`](pieces/part-8c00e891dd1e.md), where step 1 is step 715 here
-    - 718. calls UnverifiedSceneNumberingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - steps 719–721: the same in other flows, written once in [`part-ec9c27370801`](pieces/part-ec9c27370801.md), where step 1 is step 719 here
-    - 722. calls UpgradeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
-      - 723. calls QualityModelComparer.Compare, only if `episodeFile == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:43`)
-        - steps 724–728: the same in other flows, written once in [`part-7287a24145ae`](pieces/part-7287a24145ae.md), where step 1 is step 724 here
-      - 729. calls ImportSpecDecision.Reject, only if `qualityCompare < 0` — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:48`)
-      - 730. calls Revision.CompareTo, only if `qualityCompare < 0` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:55`)
-      - 731. calls ImportSpecDecision.Reject, only if `qualityCompare == 0 &&
-                    downloadPropersAndRepacks != ProperDownloadTypes.DoNotPrefer &&
-                    localEpisode.Quality.Revision.CompareTo(episodeFile.Quality.Revision) < 0` — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:58`)
-      - 732. calls CustomFormatCalculationService.ParseCustomFormat, only if `qualityCompare == 0 &&
-                    downloadPropersAndRepacks != ProperDownloadTypes.DoNotPrefer &&
-                    localEpisode.Quality.Revision.CompareTo(episodeFile.Quality.Revision) < 0` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:61`)
-        - 733. calls CustomFormatCalculationService.ParseCustomFormat — as in step 456 (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58`)
-        - 734. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58`)
-      - 735. calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare == 0 &&
-                    downloadPropersAndRepacks != ProperDownloadTypes.DoNotPrefer &&
-                    localEpisode.Quality.Revision.CompareTo(episodeFile.Quality.Revision) < 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:62`)
-      - 736. calls EnumerableExtensions.ConcatToString, only if `newFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:71`)
-      - 737. calls EnumerableExtensions.ConcatToString, only if `currentFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:73`)
-      - 738. calls ImportSpecDecision.Reject, only if `newFormatScoreBeforeRename > currentFormatScore` — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:78`)
-      - 739. calls EnumerableExtensions.ConcatToString, only if `newFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:80`)
-      - 740. calls EnumerableExtensions.ConcatToString, only if `currentFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:82`)
-      - 741. calls EnumerableExtensions.ConcatToString, only if `newFormatsBeforeRename != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:84`)
-      - 742. calls ImportSpecDecision.Reject, only if `newFormatScoreBeforeRename > currentFormatScore` is false (an earlier guard) — as in step 537 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:88`)
-      - 743. calls EnumerableExtensions.ConcatToString, only if `newFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:90`)
-      - 744. calls EnumerableExtensions.ConcatToString, only if `currentFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:92`)
-      - 745. calls EnumerableExtensions.ConcatToString, only if `newFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:97`)
-      - 746. calls EnumerableExtensions.ConcatToString, only if `currentFormats != null` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:99`)
-      - 747. calls ImportSpecDecision.Accept — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:103`)
+    - `f0fc56d6` calls FreeSpaceSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `f0fc56d6` are the same in other flows, written once in [`part-9768b076`](pieces/part-9768b076.md)
+    - `5b007e88` calls FullSeasonSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `5b007e88` are the same in other flows, written once in [`part-66c92d69`](pieces/part-66c92d69.md)
+    - `975750dd` calls HasAudioTrackSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `975750dd` are the same in other flows, written once in [`part-61cd9e1c`](pieces/part-61cd9e1c.md)
+    - `5cfb19bc` calls MatchesFolderSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - `692b0be9` calls ImportSpecDecision.Accept, only if `localEpisode.ExistingFile` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:27`)
+      - `37246078` calls ParsingService.ParseSpecialEpisodeTitle, only if `fileInfo != null && fileInfo.IsPossibleSceneSeasonSpecial` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:35`)
+        - `d535ead8` calls ParsingService.ParseSpecialEpisodeTitle, only if `tvdbId != 0 && tvdbId == searchCriteria.Series.TvdbId` — as in step `faea28bf` (`src/NzbDrone.Core/Parser/ParsingService.cs:347`)
+        - `429bdeec` calls ParsingService.ParseSpecialEpisodeTitle, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` — as in step `faea28bf` (`src/NzbDrone.Core/Parser/ParsingService.cs:352`)
+        - `dccf3cf4` calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:355`)
+        - `37a3af2b` calls ParsingService.ParseSpecialEpisodeTitle, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal)` — as in step `faea28bf` (`src/NzbDrone.Core/Parser/ParsingService.cs:357`)
+        - `86763a22` calls ParsingService.GetSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:361`)
+          - `7c6f5187` calls ParsingService.GetSeriesMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:46`)
+            - `96c9588c` calls ParsingService.FindSeriesByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:52`)
+              - `8d44ae2c` calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/ParsingService.cs:65`)
+              - `7f825664` calls ParsingService.CreateResult, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
+              - `caf1828d` calls ParsingService.SelectTitleMatch, only if `parsedEpisodeInfo == null` — as in step `21d2f0eb` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
+              - `57168cb8` calls SeriesService.FindAllByTitle, only if `parsedEpisodeInfo == null` — as in step `cdfab8f8` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
+              - `b9baf2af` calls SceneMappingService.FindTvdbId, only if `parsedEpisodeInfo == null` is false (an earlier guard) — as in step `492b40e3` (`src/NzbDrone.Core/Parser/ParsingService.cs:72`)
+              - `13dcaf68` calls ParsingService.CreateResult, only if `tvdbId.HasValue` — as in step `7f825664` (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
+              - `5fe184f3` calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` — as in step `b15d571d` (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
+              - `9c3ab585` calls ParsingService.SelectTitleMatch, only if `tvdbId.HasValue` is false (an earlier guard) — as in step `21d2f0eb` (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
+              - `dbd20a5f` calls SeriesService.FindAllByTitle, only if `tvdbId.HasValue` is false (an earlier guard) — as in step `cdfab8f8` (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
+              - `da932166` calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` — as in step `c1d3df42` (`src/NzbDrone.Core/Parser/ParsingService.cs:83`)
+              - `5407c8f1` calls ParsingService.SelectTitleMatch, only if `series == null` — as in step `21d2f0eb` (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
+              - `0344cf55` calls SeriesService.FindAllByTitle, only if `series == null` — as in step `baccc59d` (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
+              - `dedf797a` calls ParsingService.CreateResult, only if `tvdbId.HasValue` is false (an earlier guard) — as in step `7f825664` (`src/NzbDrone.Core/Parser/ParsingService.cs:91`)
+        - `93b942d4` calls SeriesService.FindByTitleInexact, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:365`)
+          - the steps under `93b942d4` are the same in other flows, written once in [`part-14777eeb`](pieces/part-14777eeb.md)
+        - `2462fcdc` calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — as in step `b15d571d` (`src/NzbDrone.Core/Parser/ParsingService.cs:370`)
+        - `80996976` calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0` — as in step `283b243b` (`src/NzbDrone.Core/Parser/ParsingService.cs:375`)
+        - `59a631eb` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:378`)
+        - `6acc50e3` calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace()` — as in step `21ea590c` (`src/NzbDrone.Core/Parser/ParsingService.cs:380`)
+        - `aeb675ac` calls ParsingService.ParseSpecialEpisodeTitle, only if `series == null` is false (an earlier guard) — as in step `faea28bf` (`src/NzbDrone.Core/Parser/ParsingService.cs:389`)
+      - `a9ac448b` calls ParsingService.ParseSpecialEpisodeTitle, only if `folderInfo != null && folderInfo.IsPossibleSceneSeasonSpecial` — as in step `37246078` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:40`)
+      - `6938ea40` calls ImportSpecDecision.Accept, only if `folderInfo == null` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:46`)
+      - `51e763ce` calls ImportSpecDecision.Accept, only if `fileInfo == null` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:52`)
+      - `14c9a4e5` calls ParsingService.GetEpisodes, only if `fileInfo == null` is false (an earlier guard) — as in step `3f3e5b90` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:55`)
+      - `78635ec1` calls ParsingService.GetEpisodes, only if `fileInfo == null` is false (an earlier guard) — as in step `3f3e5b90` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:56`)
+      - `5a0b8beb` calls EnumerableExtensions.Empty, only if `fileInfo == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:58`)
+      - `6c91a051` calls ImportSpecDecision.Accept, only if `folderEpisodes.Empty()` — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:61`)
+      - `d64a71f4` calls MatchesFolderSpecification.FormatEpisode, only if `unexpected.Any()` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:68`)
+      - `86f634a4` calls ImportSpecDecision.Reject, only if `unexpected.Count == 1` — as in step `b5e82bce` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:72`)
+      - `ca3f4c46` calls MatchesFolderSpecification.FormatEpisode, only if `unexpected.Count == 1` — as in step `d64a71f4` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:72`)
+      - `2019955d` calls ImportSpecDecision.Reject, only if `unexpected.Count == 1` is false (an earlier guard) — as in step `b5e82bce` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:75`)
+      - `d9cad4c0` calls MatchesFolderSpecification.FormatEpisode, only if `unexpected.Count == 1` is false (an earlier guard) — as in step `d64a71f4` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:75`)
+      - `c19c7953` calls ImportSpecDecision.Accept, only if `unexpected.Any()` is false (an earlier guard) — ends: hub, ImportSpecDecision.Accept: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:78`)
+    - `ce2fce04` calls MatchesGrabSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `ce2fce04` are the same in other flows, written once in [`part-7fd0770e`](pieces/part-7fd0770e.md)
+    - `f385b1cb` calls MultiSeasonPackSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `f385b1cb` are the same in other flows, written once in [`part-7901e016`](pieces/part-7901e016.md)
+    - `e1d75a2c` calls NotSampleSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `e1d75a2c` are the same in other flows, written once in [`part-09e6b645-2c6971`](pieces/part-09e6b645-2c6971.md)
+    - `5c6aafaa` calls NotUnpackingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `5c6aafaa` are the same in other flows, written once in [`part-eb0cb552`](pieces/part-eb0cb552.md)
+    - `9df56878` calls SameEpisodesImportSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `9df56878` are the same in other flows, written once in [`part-f64a4c99`](pieces/part-f64a4c99.md)
+    - `56fa1eb7` calls SplitEpisodeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `56fa1eb7` are the same in other flows, written once in [`part-c4876baf`](pieces/part-c4876baf.md)
+    - `d3ee2829` calls UnverifiedSceneNumberingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `d3ee2829` are the same in other flows, written once in [`part-19021d66`](pieces/part-19021d66.md)
+    - `dd5ca6b7` calls UpgradeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:189`)
+      - the steps under `dd5ca6b7` are the same in other flows, written once in [`part-b22e21a1`](pieces/part-b22e21a1.md)
 
 ## Handled errors
 
-- throws AugmentingFailedException, in step 3 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:51`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:158`
-- throws FileNotFoundException, in step 17 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
-- throws ArgumentNullException, in step 92 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
-- throws InvalidSceneMappingException, in step 105 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
-- throws NamingFormatException, in step 304 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:151`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
-- throws NamingFormatException, in step 304 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:156`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
-- throws NamingFormatException, in step 304 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:161`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
-- throws DirectoryNotFoundException, in step 587 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/FreeSpaceSpecification.cs:56`, which returns Accept(…)
-- throws FormatException, in step 685 (`src/NzbDrone.Core/Parser/Parser.cs:1354`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:196`, which returns new ImportRejection(…)
+- throws AugmentingFailedException, in step `c4b73419` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:51`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:158`
+- throws FileNotFoundException, in step `08212056` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
+- throws ArgumentNullException, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
+- throws InvalidSceneMappingException, in step `eba73a7c` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
+- throws NamingFormatException, in step `79834fa3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:151`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
+- throws NamingFormatException, in step `79834fa3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:156`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
+- throws NamingFormatException, in step `79834fa3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:161`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:162`
+- throws DirectoryNotFoundException, in step `5415b35f` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/FreeSpaceSpecification.cs:56`, which returns Accept(…)
+- throws FormatException, in step `75cda3aa` (`src/NzbDrone.Core/Parser/Parser.cs:1354`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:196`, which returns new ImportRejection(…)
 
 ## Scenarios
 
@@ -338,33 +169,6 @@
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:126) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:143) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 34 places; ICached.Find's own walk continues it (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:73) → [`shared-cached-find`](shared-cached-find.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:149) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:154) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:159) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:451) → [`shared-cached-get`](shared-cached-get.md)
-- Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1009) → [`shared-cached-get`](shared-cached-get.md)
-- Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:999) → [`shared-cached-get`](shared-cached-get.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1002) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:564) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:832) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:72) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:74) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:616) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1045) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 22 places; PathExtensions.IsParentPath's own walk continues it (src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:112) → [`shared-pathextensions-isparentpath`](shared-pathextensions-isparentpath.md)
-- Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:122) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 13 places; ICustomFormatService.All's own walk continues it (src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144) → [`shared-customformatservice-all`](shared-customformatservice-all.md)
-- Stops here: shared code used by 21 places; QualityProfile.CalculateCustomFormatScore's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:37) → [`shared-qualityprofile-calculatecustomformatscore`](shared-qualityprofile-calculatecustomformatscore.md)
-- Stops here: shared code used by 21 places; QualityProfile.CalculateCustomFormatScore's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/LocalEpisodeCustomFormatCalculationService.cs:40) → [`shared-qualityprofile-calculatecustomformatscore`](shared-qualityprofile-calculatecustomformatscore.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:27) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:33) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 11 places; DateTimeExtensions.Before's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:41) → [`shared-datetimeextensions-before`](shared-datetimeextensions-before.md)
-- Stops here: shared code used by 13 places; ImportSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:51) → [`shared-importspecdecision-reject`](shared-importspecdecision-reject.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/AbsoluteEpisodeNumberSpecification.cs:55) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
 - Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:36) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
 - Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/EpisodeTitleSpecification.cs:44) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
 - Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:427) → [`shared-cached-get`](shared-cached-get.md)
@@ -384,24 +188,3 @@
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:58) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:61) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
 - Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesFolderSpecification.cs:78) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:24) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:29) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:31) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MatchesGrabSpecification.cs:48) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:26) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:34) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 13 places; ImportSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:41) → [`shared-importspecdecision-reject`](shared-importspecdecision-reject.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:57) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)
-- Stops here: shared code used by 13 places; ImportSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:58) → [`shared-importspecdecision-reject`](shared-importspecdecision-reject.md)
-- Stops here: shared code used by 13 places; ICustomFormatService.All's own walk continues it (src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58) → [`shared-customformatservice-all`](shared-customformatservice-all.md)
-- Stops here: shared code used by 21 places; QualityProfile.CalculateCustomFormatScore's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:62) → [`shared-qualityprofile-calculatecustomformatscore`](shared-qualityprofile-calculatecustomformatscore.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:71) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:73) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:80) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:82) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:84) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:90) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:92) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:97) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:99) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 15 places; ImportSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/UpgradeSpecification.cs:103) → [`shared-importspecdecision-accept`](shared-importspecdecision-accept.md)

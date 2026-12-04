@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "4c570c53915c",
-      "step": 2
+      "step": "ba212303"
     },
     {
       "ref": "e0c5af288c2f",
-      "step": 3
+      "step": "343e5832"
     }
   ],
   "name": "NotSampleSpecification.IsSatisfiedBy",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "407b66ac",
       "ref": "fcefb26d29e9"
     },
     {
-      "n": 2,
+      "id": "ba212303",
       "ref": "f928c4adf07a"
     },
     {
-      "n": 3,
+      "id": "343e5832",
       "ref": "f71aefce83e6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

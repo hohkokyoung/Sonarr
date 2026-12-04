@@ -6,31 +6,31 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:31`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-7287a24145ae`](pieces/part-7287a24145ae.md); each part lists their guesses and links too
+- **Shared steps:** under `839fdce9` in [`part-34090d47`](pieces/part-34090d47.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:34`)
-  - steps 2–6: the same in other flows, written once in [`part-7287a24145ae`](pieces/part-7287a24145ae.md), where step 1 is step 2 here
-- 7. calls UpgradableSpecification.QualityCutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:37`)
-  - 8. calls QualityProfile.FirststAllowedQuality, only if `profile.UpgradeAllowed` is false (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:126`)
-  - 9. calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:127`)
-    - 10. calls QualityProfile.GetIndex — as in step 4 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:21`)
-    - 11. calls QualityProfile.GetIndex — as in step 4 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:22`)
-    - 12. calls QualityIndex.CompareTo — as in step 6 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:24`)
-  - 13. calls UpgradableSpecification.IsRevisionUpgrade, only if `cutoffCompare < 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:134`)
-    - 14. calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
-- 15. calls Revision.CompareTo, only if `newQuality` is set — as in step 14 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:49`)
-- 16. calls QualityProfile.GetIndex, only if `qualityCompare > 0` — as in step 4 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:79`)
-- 17. calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare > 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:83`)
-- 18. calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare > 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:84`)
-- 19. calls EnumerableExtensions.ConcatToString, only if `newFormatScore <= currentFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:89`)
-- 20. calls EnumerableExtensions.ConcatToString, only if `newFormatScore <= currentFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:91`)
-- 21. calls EnumerableExtensions.ConcatToString, only if `currentFormatScore >= qualityProfile.CutoffFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:99`)
-- 22. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:108`)
-- 23. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:111`)
-- 24. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:117`)
-- 25. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:119`)
+- `839fdce9` calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:34`)
+  - the steps under `839fdce9` are the same in other flows, written once in [`part-34090d47`](pieces/part-34090d47.md)
+- `fbe0eac4` calls UpgradableSpecification.QualityCutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:37`)
+  - `fea013c2` calls QualityProfile.FirststAllowedQuality, only if `profile.UpgradeAllowed` is false (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:126`)
+  - `a85968a5` calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:127`)
+    - `7754c4d9` calls QualityProfile.GetIndex — as in step `3efe188c` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:21`)
+    - `c2453e4f` calls QualityProfile.GetIndex — as in step `3efe188c` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:22`)
+    - `3e664969` calls QualityIndex.CompareTo — as in step `06f4fea3` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:24`)
+  - `2dc06fae` calls UpgradableSpecification.IsRevisionUpgrade, only if `cutoffCompare < 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:134`)
+    - `bcaf5103` calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `bef45100` calls Revision.CompareTo, only if `newQuality` is set — as in step `bcaf5103` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:49`)
+- `9e75fa96` calls QualityProfile.GetIndex, only if `qualityCompare > 0` — as in step `3efe188c` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:79`)
+- `5defed2e` calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare > 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:83`)
+- `e423d84d` calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare > 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:84`)
+- `b51b7690` calls EnumerableExtensions.ConcatToString, only if `newFormatScore <= currentFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:89`)
+- `d6df1305` calls EnumerableExtensions.ConcatToString, only if `newFormatScore <= currentFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:91`)
+- `40913e36` calls EnumerableExtensions.ConcatToString, only if `currentFormatScore >= qualityProfile.CutoffFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:99`)
+- `1fe39cfd` calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:108`)
+- `8e726663` calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:111`)
+- `8e5b4379` calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:117`)
+- `69f58cde` calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:119`)
 
 ## Scenarios
 

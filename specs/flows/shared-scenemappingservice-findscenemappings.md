@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:128`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–26 in [`part-41295a20ad03`](pieces/part-41295a20ad03.md); each part lists their guesses and links too
+- **Shared steps:** under `898a15ba` in [`part-c9b8d41f`](pieces/part-c9b8d41f.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,15 +14,15 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:132`)
-- 2. calls SceneMappingService.FindMappings, only if `seriesTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:137`)
-  - steps 3–26: the same in other flows, written once in [`part-41295a20ad03`](pieces/part-41295a20ad03.md), where step 1 is step 3 here
-- 27. calls EnumerableExtensions.Empty, only if `seriesTitle.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:139`)
-- 28. calls SceneMappingService.FilterSceneMappings, only if `foreach (var sceneSeasonNumber in sceneSeasonNumbers)` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:146`)
+- `6a90d630` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:132`)
+- `898a15ba` calls SceneMappingService.FindMappings, only if `seriesTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:137`)
+  - the steps under `898a15ba` are the same in other flows, written once in [`part-c9b8d41f`](pieces/part-c9b8d41f.md)
+- `ba46703d` calls EnumerableExtensions.Empty, only if `seriesTitle.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:139`)
+- `fe749aa2` calls SceneMappingService.FilterSceneMappings, only if `foreach (var sceneSeasonNumber in sceneSeasonNumbers)` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:146`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 12 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

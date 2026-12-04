@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "9cc5f83462b3",
-      "step": 1
+      "step": "cc5e3e41"
     }
   ],
   "name": "DownloadMonitoringService.Handle on NzbDrone.Core.Download.ManualInteractionRequiredEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cc5e3e41",
       "ref": "380a42ab17f2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

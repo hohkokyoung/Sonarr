@@ -17,35 +17,35 @@
   "links": [
     {
       "ref": "0ab63e08a1c0",
-      "step": 1
+      "step": "2b1c8b2d"
     },
     {
       "ref": "fc412801e8a6",
-      "step": 2
+      "step": "719ec5f7"
     },
     {
       "ref": "e9ad525ab8da",
-      "step": 3
+      "step": "ad1bf432"
     },
     {
       "ref": "86fcb80347f9",
-      "step": 4
+      "step": "584aecce"
     },
     {
       "ref": "09efe25cab0d",
-      "step": 5
+      "step": "6a8c15d9"
     },
     {
       "ref": "599777af6ec4",
-      "step": 6
+      "step": "05ee3558"
     },
     {
       "ref": "4ea371fea00c",
-      "step": 7
+      "step": "6741d316"
     },
     {
       "ref": "e388364068ca",
-      "step": 8
+      "step": "8b978d40"
     }
   ],
   "name": "TelegramProxy.SendNotification",
@@ -72,47 +72,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2b1c8b2d",
       "ref": "0f7fc9c0235b"
     },
     {
-      "n": 2,
+      "id": "719ec5f7",
       "ref": "f2d35fc004c7"
     },
     {
-      "n": 3,
+      "id": "ad1bf432",
       "ref": "87d755c2c92d"
     },
     {
-      "n": 4,
+      "id": "584aecce",
       "ref": "6824945acf7e"
     },
     {
-      "n": 5,
+      "id": "6a8c15d9",
       "ref": "ca0851bf898d"
     },
     {
-      "n": 6,
+      "id": "05ee3558",
       "ref": "5b01100903b1"
     },
     {
-      "n": 7,
+      "id": "6741d316",
       "ref": "d863f3888a0c"
     },
     {
-      "n": 8,
+      "id": "8b978d40",
       "ref": "69d45bb7fbfd"
     },
     {
-      "n": 9,
+      "id": "f9981e12",
       "ref": "32873a3545d3"
     }
   ],
   "unknowns": [
     {
       "ref": "8146dc983a53",
-      "step": 9
+      "step": "f9981e12"
     }
   ],
-  "version": 8
+  "version": 9
 }

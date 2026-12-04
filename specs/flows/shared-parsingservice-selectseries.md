@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls Parser.CleanSeriesTitle, only if `seriesTitle` is set — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:699`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `matches.Count <= 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:701`)
-- 3. calls ParsingService.AddAmbiguousSeries, only if `matches.Count <= 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:713`)
+- `3baa098b` calls Parser.CleanSeriesTitle, only if `seriesTitle` is set — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:699`)
+- `0d35bf33` calls StringExtensions.IsNotNullOrWhiteSpace, only if `matches.Count <= 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:701`)
+- `a37260bf` calls ParsingService.AddAmbiguousSeries, only if `matches.Count <= 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:713`)
 
 ## Scenarios
 

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "e255ecc4b01b",
-      "step": 1
+      "step": "48eb648a"
     },
     {
       "ref": "e94984849c70",
-      "step": 4
+      "step": "3762cd17"
     }
   ],
   "name": "HttpRequestBuilder.BuildBaseUrl",
@@ -48,24 +48,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "48eb648a",
       "ref": "64d840cbcb70"
     },
     {
-      "n": 2,
+      "id": "90c0c90d",
       "ref": "c35fceda7c7e"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "90c0c90d",
+      "id": "16c8af46",
       "ref": "976271f0cbfa"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "90c0c90d",
+      "id": "3762cd17",
       "ref": "0e9025e3e143"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

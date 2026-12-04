@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "9578b5bc5dcd",
-      "step": 6
+      "step": "f3c64220"
     }
   ],
   "name": "FileNameBuilder.RequiresAbsoluteEpisodeNumber",
@@ -44,34 +44,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "69ed8807",
       "ref": "6bc5e027627f"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "69ed8807",
+      "id": "89bec8f4",
       "ref": "0dc43ff268c7"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "69ed8807",
+      "id": "e1cbb340",
       "ref": "88c3eae7229c"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "69ed8807",
+      "id": "5144e165",
       "ref": "a7058e09fe34"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "69ed8807",
+      "id": "f1958349",
       "ref": "19d24ae5fd15"
     },
     {
-      "n": 6,
+      "id": "f3c64220",
       "ref": "ab72ade00557"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

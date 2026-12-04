@@ -7,12 +7,12 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesUpdatedEvent is sent, `src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:242`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesUpdatedEvent
-- **Shared steps:** 3–13 in [`part-f0a163408700`](pieces/part-f0a163408700.md), 34–64 in [`part-ce8653d125da`](pieces/part-ce8653d125da.md); each part lists their guesses and links too
+- **Shared steps:** under `5d8a8054` in [`part-78d0b0e7`](pieces/part-78d0b0e7.md), under `d62b08b9` in [`part-7be24e12`](pieces/part-7be24e12.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:47`)
-- ❓ step 28: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67`)
+- ❓ step `171de48b`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:47`)
+- ❓ step `fdf01cba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67`)
 
 ## Checks
 
@@ -22,38 +22,38 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.IsExpired (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:244`)
-- 2. calls XemService.UpdateXemSeriesIds, only if `_cache.IsExpired(TimeSpan.FromHours(3))` (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:246`)
-  - steps 3–13: the same in other flows, written once in [`part-f0a163408700`](pieces/part-f0a163408700.md), where step 1 is step 3 here
-- 14. calls CachedDictionary.Find, only if `_cache.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:255`)
-  - 15. calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
-    - 16. calls CachedDictionary.RefreshIfExpired, only if `_ttl.HasValue && _fetchFunc != null` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:31`)
-      - 17. calls CachedDictionary.IsExpired — as in step 1 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
-      - 18. calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
-        - 19. calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) — as in step 10 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
-        - 20. calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step 11 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
-- 21. calls XemService.PerformUpdate, only if `!_cache.Find(message.Series.TvdbId.ToString()) && !message.Series.UseSceneNumbering` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:261`)
-  - 22. calls XemProxy.GetSceneTvdbMappings, only if `series.SeasonType != SeasonType.Official` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:47`)
-    - 23. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
-    - 24. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
-    - 25. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
-    - 26. calls IHttpRequestBuilderFactory.Create — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
-    - 27. calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67`)
-    - 28. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67`)
-  - 29. calls IEpisodeService.GetEpisodeBySeries, only if `!mappings.Any() && !series.UseSceneNumbering` is false (an earlier guard) — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:55`)
-  - 30. calls XemService.ExtrapolateMappings, only if `episodes.Any(v => v.SceneEpisodeNumber.HasValue && v.SceneSeasonNumber != 0)` (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:92`)
-  - 31. calls EpisodeService.UpdateEpisodes, only if `!mappings.Any() && !series.UseSceneNumbering` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:95`)
-    - 32. saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:212`)
-  - 33. calls SeriesService.UpdateSeries, only if `!mappings.Any() && !series.UseSceneNumbering` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:97`)
-    - steps 34–64: the same in other flows, written once in [`part-ce8653d125da`](pieces/part-ce8653d125da.md), where step 1 is step 34 here
+- `179bcb54` calls CachedDictionary.IsExpired (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:244`)
+- `5d8a8054` calls XemService.UpdateXemSeriesIds, only if `_cache.IsExpired(TimeSpan.FromHours(3))` (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:246`)
+  - the steps under `5d8a8054` are the same in other flows, written once in [`part-78d0b0e7`](pieces/part-78d0b0e7.md)
+- `d71c9ef5` calls CachedDictionary.Find, only if `_cache.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:255`)
+  - `8ee83ced` calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
+    - `55e217f6` calls CachedDictionary.RefreshIfExpired, only if `_ttl.HasValue && _fetchFunc != null` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:31`)
+      - `ed2f639b` calls CachedDictionary.IsExpired — as in step `179bcb54` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
+      - `c9320846` calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
+        - `7569a25d` calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) — as in step `b91e3029` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
+        - `cb616ae0` calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step `f02acf7f` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
+- `3c063c6d` calls XemService.PerformUpdate, only if `!_cache.Find(message.Series.TvdbId.ToString()) && !message.Series.UseSceneNumbering` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:261`)
+  - `535a25d7` calls XemProxy.GetSceneTvdbMappings, only if `series.SeasonType != SeasonType.Official` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:47`)
+    - `5dc34d27` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
+    - `58b8021b` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
+    - `63e53438` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
+    - `4861e3eb` calls IHttpRequestBuilderFactory.Create — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:62`)
+    - `73e6d950` calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67`)
+    - `fdf01cba` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67`)
+  - `689c76fd` calls IEpisodeService.GetEpisodeBySeries, only if `!mappings.Any() && !series.UseSceneNumbering` is false (an earlier guard) — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:55`)
+  - `36c09398` calls XemService.ExtrapolateMappings, only if `episodes.Any(v => v.SceneEpisodeNumber.HasValue && v.SceneSeasonNumber != 0)` (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:92`)
+  - `010de215` calls EpisodeService.UpdateEpisodes, only if `!mappings.Any() && !series.UseSceneNumbering` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:95`)
+    - `cb71e906` saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:212`)
+  - `d62b08b9` calls SeriesService.UpdateSeries, only if `!mappings.Any() && !series.UseSceneNumbering` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:97`)
+    - the steps under `d62b08b9` are the same in other flows, written once in [`part-7be24e12`](pieces/part-7be24e12.md)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 18 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Handled errors
 
-- throws Exception, in step 9 (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:122`), caught by `src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:228`
+- throws Exception, in step `fdda26f0` (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:122`), caught by `src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:228`
 
 ## Scenarios
 

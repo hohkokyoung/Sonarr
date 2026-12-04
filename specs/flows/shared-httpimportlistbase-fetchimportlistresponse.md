@@ -9,14 +9,14 @@
 
 ## Can't be followed
 
-- ❓ step 4: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- ❓ step `42ab6979`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
 
 ## Steps
 
-- 1. calls HttpRequest.ToString (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:195`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequest.cs:73`)
-- 3. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
-- 4. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- `2effa37a` calls HttpRequest.ToString (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:195`)
+  - `8a2cdd79` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequest.cs:73`)
+- `1dd381d9` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- `42ab6979` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
 
 ## Scenarios
 

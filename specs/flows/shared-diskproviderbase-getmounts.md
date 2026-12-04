@@ -10,23 +10,23 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.GetAllMounts, DiskProvider.GetAllMounts; which one runs depends on the DiskProviderBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 1: calls DiskProviderBase.GetAllMounts
-  - step 3: calls DiskProvider.GetAllMounts
+  - step `d5f97330`: calls DiskProviderBase.GetAllMounts
+  - step `8222dd7c`: calls DiskProvider.GetAllMounts
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.IsSpecialMount, DiskProvider.IsSpecialMount; which one runs depends on the DiskProviderBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 8: calls DiskProviderBase.IsSpecialMount
-  - step 9: calls DiskProvider.IsSpecialMount
+  - step `25215d13`: calls DiskProviderBase.IsSpecialMount
+  - step `f2a87660`: calls DiskProvider.IsSpecialMount
 
 ## Steps
 
-- 1. calls DiskProviderBase.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-  - 2. calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:482`)
-- 3. calls DiskProvider.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-  - 4. calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
-  - 5. calls DiskProviderBase.GetDriveInfoMounts — as in step 2 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
-  - 6. calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
-    - 7. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
-- 8. calls DiskProviderBase.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-- 9. calls DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+- `d5f97330` calls DiskProviderBase.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+  - `7a4e7131` calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:482`)
+- `8222dd7c` calls DiskProvider.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+  - `afe2675a` calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
+  - `4471e9ad` calls DiskProviderBase.GetDriveInfoMounts — as in step `7a4e7131` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
+  - `d8887931` calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
+    - `6c532e9e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
+- `25215d13` calls DiskProviderBase.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+- `f2a87660` calls DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
 
 ## Scenarios
 

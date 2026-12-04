@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "3113a31231a1",
-      "step": 1
+      "step": "e3fe6dd3"
     },
     {
       "ref": "cc89b82c9cc8",
-      "step": 2
+      "step": "1a1fd3e3"
     }
   ],
   "name": "Discord.CreatePayload",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e3fe6dd3",
       "ref": "d67cffa2ddc4"
     },
     {
-      "n": 2,
+      "id": "1a1fd3e3",
       "ref": "a5b41e441025"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

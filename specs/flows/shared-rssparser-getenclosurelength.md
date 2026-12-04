@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls RssParser.GetEnclosure (`src/NzbDrone.Core/Indexers/RssParser.cs:254`)
-  - 2. calls RssParser.GetEnclosures (`src/NzbDrone.Core/Indexers/RssParser.cs:293`)
-    - 3. calls TryParseExtensions.ParseInt64, only if `v.Attribute("length")?.Value` is set (`src/NzbDrone.Core/Indexers/RssParser.cs:275`)
-    - 4. calls XElementExtensions.Title, only if `(Exception ex)` (`src/NzbDrone.Core/Indexers/RssParser.cs:280`)
-      - 5. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
-  - 6. calls RssParser.GetEnclosure (`src/NzbDrone.Core/Indexers/RssParser.cs:295`)
+- `52c2a2d5` calls RssParser.GetEnclosure (`src/NzbDrone.Core/Indexers/RssParser.cs:254`)
+  - `61d5b56a` calls RssParser.GetEnclosures (`src/NzbDrone.Core/Indexers/RssParser.cs:293`)
+    - `d5974983` calls TryParseExtensions.ParseInt64, only if `v.Attribute("length")?.Value` is set (`src/NzbDrone.Core/Indexers/RssParser.cs:275`)
+    - `52e6a882` calls XElementExtensions.Title, only if `(Exception ex)` (`src/NzbDrone.Core/Indexers/RssParser.cs:280`)
+      - `dcfe9d8b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+  - `17994286` calls RssParser.GetEnclosure (`src/NzbDrone.Core/Indexers/RssParser.cs:295`)
 
 ## Scenarios
 

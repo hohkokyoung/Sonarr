@@ -10,21 +10,21 @@
 
 ## Steps
 
-- 1. calls ReconfigureLogging.Reconfigure (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:160`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:33`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:46`)
-  - 4. calls ReconfigureLogging.SetSyslogParameters, only if `_configFileProvider.SyslogServer.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:49`)
-  - 5. calls ReconfigureLogging.ReconfigureConsole (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:55`)
-    - 6. calls NzbDroneLogger.ConfigureConsoleLayout, only if `consoleTarget != null` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:123`)
-  - 7. calls ReconfigureLogging.SetMinimumLogLevel (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:56`)
-    - 8. calls ReconfigureLogging.SetMinimumLogLevel, only if `foreach (var rule in rules.Where(v => v.Targets.Any(t => t.Name == target)))` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:77`)
-      - 9. calls ReconfigureLogging.GetLogLevels (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:83`)
-  - 10. calls ReconfigureLogging.SetMinimumLogLevel — as in step 7 (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:59`)
-  - 11. calls ReconfigureLogging.SetMinimumLogLevel — as in step 7 (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:60`)
-  - 12. calls ReconfigureLogging.SetMinimumLogLevel — as in step 7 (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:61`)
-  - 13. calls ReconfigureLogging.ReconfigureFile (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:62`)
-    - 14. calls NumberExtensions.Megabytes, only if `foreach (var target in LogManager.Configuration.AllTargets.OfType<CleansingFileTarget>())` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:101`)
-  - 15. calls ReconfigureLogging.ReconfigureSentry (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:68`)
+- `105e0ac9` calls ReconfigureLogging.Reconfigure (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:160`)
+  - `9189af4a` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:33`)
+  - `61a67ec2` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:46`)
+  - `a2ce06cd` calls ReconfigureLogging.SetSyslogParameters, only if `_configFileProvider.SyslogServer.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:49`)
+  - `5ad655be` calls ReconfigureLogging.ReconfigureConsole (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:55`)
+    - `6aa2c791` calls NzbDroneLogger.ConfigureConsoleLayout, only if `consoleTarget != null` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:123`)
+  - `936716a4` calls ReconfigureLogging.SetMinimumLogLevel (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:56`)
+    - `c7ba96fa` calls ReconfigureLogging.SetMinimumLogLevel, only if `foreach (var rule in rules.Where(v => v.Targets.Any(t => t.Name == target)))` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:77`)
+      - `cb9874b2` calls ReconfigureLogging.GetLogLevels (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:83`)
+  - `a0179e8a` calls ReconfigureLogging.SetMinimumLogLevel — as in step `936716a4` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:59`)
+  - `f63b1e1e` calls ReconfigureLogging.SetMinimumLogLevel — as in step `936716a4` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:60`)
+  - `20f0a887` calls ReconfigureLogging.SetMinimumLogLevel — as in step `936716a4` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:61`)
+  - `4738eef5` calls ReconfigureLogging.ReconfigureFile (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:62`)
+    - `5c8507f3` calls NumberExtensions.Megabytes, only if `foreach (var target in LogManager.Configuration.AllTargets.OfType<CleansingFileTarget>())` (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:101`)
+  - `3c219cd5` calls ReconfigureLogging.ReconfigureSentry (`src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:68`)
 
 ## Scenarios
 

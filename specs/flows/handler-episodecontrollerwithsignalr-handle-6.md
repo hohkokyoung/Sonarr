@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `foreach (var episode in message.EpisodeInfo.Episodes)` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:139`)
+- `c935186e` calls RestControllerWithSignalR.BroadcastResourceChange, only if `foreach (var episode in message.EpisodeInfo.Episodes)` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:139`)
 
 ## Scenarios
 

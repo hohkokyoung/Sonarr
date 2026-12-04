@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `episodes.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1045`)
+- `314b1943` calls StringExtensions.IsNullOrWhiteSpace, only if `episodes.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1045`)
 
 ## Scenarios
 

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "f525573184bd",
-      "step": 1
+      "step": "610ace07"
     },
     {
       "ref": "1bf56b013975",
-      "step": 2
+      "step": "13ac0628"
     }
   ],
   "name": "TmdbAccountRequestGenerator.CreateSeriesRequestsBuilder",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "610ace07",
       "ref": "55ddb3dd8afc"
     },
     {
-      "n": 2,
+      "id": "13ac0628",
       "ref": "fab254942e7a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

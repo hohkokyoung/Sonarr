@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Api.V3/Queue/QueueController.cs:412`)
+- `161ee9d5` calls RestControllerWithSignalR.BroadcastResourceChange — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Api.V3/Queue/QueueController.cs:412`)
 
 ## Scenarios
 

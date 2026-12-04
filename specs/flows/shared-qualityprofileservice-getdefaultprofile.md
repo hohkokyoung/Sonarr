@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:253`)
+- `00982102` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:253`)
 
 ## Scenarios
 

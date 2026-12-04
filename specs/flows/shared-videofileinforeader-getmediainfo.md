@@ -13,43 +13,43 @@
 
 ## Steps
 
-- 1. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:43`)
-- 2. calls FFProbe.Analyse in the package FFMpegCore, only if `MediaFileExtensions.DiskExtensions
+- `a2f7a313` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:43`)
+- `d638d42d` calls FFProbe.Analyse in the package FFMpegCore, only if `MediaFileExtensions.DiskExtensions
                 .Concat(MediaFileExtensions.StreamingExtensions)
                 .Contains(Path.GetExtension(filename))` is false (an earlier guard) — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:61`)
-- 3. calls VideoFileInfoReader.GetPrimaryVideoStream, only if `MediaFileExtensions.DiskExtensions
+- `0995e2db` calls VideoFileInfoReader.GetPrimaryVideoStream, only if `MediaFileExtensions.DiskExtensions
                 .Concat(MediaFileExtensions.StreamingExtensions)
                 .Contains(Path.GetExtension(filename))` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:62`)
-- 4. calls StringExtensions.IsNullOrWhiteSpace, only if `analysis.PrimaryAudioStream` is set — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:64`)
-- 5. calls FFProbe.Analyse in the package FFMpegCore, only if `analysis.PrimaryAudioStream?.ChannelLayout.IsNullOrWhiteSpace() ?? true` — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:66`)
-- 6. calls VideoFileInfoReader.GetBitrate, only if `MediaFileExtensions.DiskExtensions
+- `2427a108` calls StringExtensions.IsNullOrWhiteSpace, only if `analysis.PrimaryAudioStream` is set — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:64`)
+- `82ac096d` calls FFProbe.Analyse in the package FFMpegCore, only if `analysis.PrimaryAudioStream?.ChannelLayout.IsNullOrWhiteSpace() ?? true` — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:66`)
+- `60713f9e` calls VideoFileInfoReader.GetBitrate, only if `MediaFileExtensions.DiskExtensions
                 .Concat(MediaFileExtensions.StreamingExtensions)
                 .Contains(Path.GetExtension(filename))` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:74`)
-  - 7. calls StringExtensions.IsNotNullOrWhiteSpace, only if `mediaStream?.BitRate is > 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:212`)
-- 8. calls VideoFileInfoReader.GetPixelFormat, only if `MediaFileExtensions.DiskExtensions
+  - `8c78b8be` calls StringExtensions.IsNotNullOrWhiteSpace, only if `mediaStream?.BitRate is > 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:212`)
+- `610df0a2` calls VideoFileInfoReader.GetPixelFormat, only if `MediaFileExtensions.DiskExtensions
                 .Concat(MediaFileExtensions.StreamingExtensions)
                 .Contains(Path.GetExtension(filename))` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:75`)
-  - 9. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:235`)
-  - 10. calls FFProbe.TryGetPixelFormat in the package FFMpegCore, only if `format.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:240`)
-- 11. calls VideoFileInfoReader.GetBestRuntime, only if `MediaFileExtensions.DiskExtensions
+  - `d35cf7d4` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:235`)
+  - `a708a240` calls FFProbe.TryGetPixelFormat in the package FFMpegCore, only if `format.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:240`)
+- `27206fec` calls VideoFileInfoReader.GetBestRuntime, only if `MediaFileExtensions.DiskExtensions
                 .Concat(MediaFileExtensions.StreamingExtensions)
                 .Contains(Path.GetExtension(filename))` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:80`)
-- 12. calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.AudioStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:95`)
-- 13. calls VideoFileInfoReader.GetBitrate, only if `analysis.AudioStreams` is set — as in step 6 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:99`)
-- 14. calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.AudioStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:104`)
-- 15. calls StringExtensions.IsNotNullOrWhiteSpace, only if `(stream.Tags?.TryGetValue("title", out var audioTitle) ?? false) && audioTitle.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:108`)
-- 16. calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.SubtitleStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:118`)
-- 17. calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.SubtitleStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:128`)
-- 18. calls StringExtensions.IsNotNullOrWhiteSpace, only if `(stream.Tags?.TryGetValue("title", out var subtitleTitle) ?? false) && subtitleTitle.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:132`)
-- 19. calls FFProbe.GetFrames in the package FFMpegCore, only if `PqTransferFunctions.Contains(mediaInfoModel.VideoTransferCharacteristics)` — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:164`)
-- 20. calls VideoFileInfoReader.GetHdrFormat, only if `MediaFileExtensions.DiskExtensions
+- `5886d160` calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.AudioStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:95`)
+- `b5bbc5e3` calls VideoFileInfoReader.GetBitrate, only if `analysis.AudioStreams` is set — as in step `60713f9e` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:99`)
+- `d74329b5` calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.AudioStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:104`)
+- `28e626c9` calls StringExtensions.IsNotNullOrWhiteSpace, only if `(stream.Tags?.TryGetValue("title", out var audioTitle) ?? false) && audioTitle.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:108`)
+- `2b6f84fa` calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.SubtitleStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:118`)
+- `4aa64694` calls StringExtensions.IsNotNullOrWhiteSpace, only if `analysis.SubtitleStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:128`)
+- `ff237c6e` calls StringExtensions.IsNotNullOrWhiteSpace, only if `(stream.Tags?.TryGetValue("title", out var subtitleTitle) ?? false) && subtitleTitle.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:132`)
+- `5be3e869` calls FFProbe.GetFrames in the package FFMpegCore, only if `PqTransferFunctions.Contains(mediaInfoModel.VideoTransferCharacteristics)` — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:164`)
+- `e71cda8f` calls VideoFileInfoReader.GetHdrFormat, only if `MediaFileExtensions.DiskExtensions
                 .Concat(MediaFileExtensions.StreamingExtensions)
                 .Contains(Path.GetExtension(filename))` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:171`)
-  - 21. calls VideoFileInfoReader.TryGetSideData, only if `bitDepth < 10` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:250`)
-  - 22. calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.DoviConfigurationRecordSideData, out var dovi)` — as in step 21 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:252`)
-  - 23. calls VideoFileInfoReader.TryGetSideData, only if `PqTransferFunctions.Contains(transferFunction)` — as in step 21 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:278`)
-  - 24. calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step 21 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:283`)
-  - 25. calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step 21 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:284`)
+  - `fde4dd96` calls VideoFileInfoReader.TryGetSideData, only if `bitDepth < 10` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:250`)
+  - `d7103432` calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.DoviConfigurationRecordSideData, out var dovi)` — as in step `fde4dd96` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:252`)
+  - `58087104` calls VideoFileInfoReader.TryGetSideData, only if `PqTransferFunctions.Contains(transferFunction)` — as in step `fde4dd96` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:278`)
+  - `84e8f140` calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step `fde4dd96` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:283`)
+  - `4381ac9a` calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step `fde4dd96` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:284`)
 
 ## Early exits
 

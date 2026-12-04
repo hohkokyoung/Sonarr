@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "49621a8e569c",
-      "step": 2
+      "step": "a8670a69"
     }
   ],
   "name": "ExtraFileService.HandleAsync on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
@@ -48,15 +48,15 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e3004776",
       "ref": "8192c1155d73"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "e3004776",
+      "id": "a8670a69",
       "ref": "e7a972439cde"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

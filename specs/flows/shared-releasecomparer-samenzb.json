@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "2445ba2d77cb",
-      "step": 2
+      "step": "624e3c1b"
     }
   ],
   "name": "ReleaseComparer.SameNzb",
@@ -44,15 +44,15 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f9a64cc3",
       "ref": "9d87617ce429"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "f9a64cc3",
+      "id": "624e3c1b",
       "ref": "446cffeb7a05"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

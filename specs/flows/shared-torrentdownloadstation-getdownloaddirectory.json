@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "22e56d361b80",
-      "step": 1
+      "step": "0b1626b5"
     },
     {
       "ref": "3b36d35d68fa",
-      "step": 4
+      "step": "b2e561ff"
     },
     {
       "ref": "5288df22bdd0",
-      "step": 5
+      "step": "594bbaf5"
     },
     {
       "ref": "f7abb693f8e8",
-      "step": 6
+      "step": "88f0df61"
     },
     {
       "ref": "f7abb693f8e8",
-      "step": 7
+      "step": "ac87c988"
     }
   ],
   "name": "TorrentDownloadStation.GetDownloadDirectory",
@@ -60,37 +60,37 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0b1626b5",
       "ref": "58066b28d6a3"
     },
     {
-      "n": 2,
+      "id": "fba29c96",
       "ref": "106a1142e751"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "fba29c96",
+      "id": "71775c90",
       "ref": "a1a2c218ad91"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "71775c90",
+      "id": "b2e561ff",
       "ref": "c2f4c9ee23a4"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "71775c90",
+      "id": "594bbaf5",
       "ref": "20eaf122a04f"
     },
     {
-      "n": 6,
+      "id": "88f0df61",
       "ref": "e493bc135028"
     },
     {
-      "n": 7,
+      "id": "ac87c988",
       "ref": "e493bc135028"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

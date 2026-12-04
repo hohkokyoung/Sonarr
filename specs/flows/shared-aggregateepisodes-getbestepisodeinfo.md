@@ -6,22 +6,22 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:29`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–57 in [`part-815dfb35c310`](pieces/part-815dfb35c310.md); each part lists their guesses and links too
+- **Shared steps:** under `39367efa` in [`part-faea28bf`](pieces/part-faea28bf.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SceneChecker.IsSceneTitle (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:35`)
-  - 2. calls Parser.ParseTitle, only if `title.Contains(' ')` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/SceneChecker.cs:19`)
-- 3. calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `!localEpisode.OtherVideoFiles && !SceneChecker.IsSceneTitle(Path.GetFileNameWithoutExtension(localEpisode.Path))` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:39`)
-- 4. calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `downloadClientEpisodeInfo != null &&
+- `096a2587` calls SceneChecker.IsSceneTitle (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:35`)
+  - `7b53545f` calls Parser.ParseTitle, only if `title.Contains(' ')` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/SceneChecker.cs:19`)
+- `b0b9d30c` calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `!localEpisode.OtherVideoFiles && !SceneChecker.IsSceneTitle(Path.GetFileNameWithoutExtension(localEpisode.Path))` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:39`)
+- `aac8dc33` calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `downloadClientEpisodeInfo != null &&
                     !downloadClientEpisodeInfo.FullSeason &&
-                    PreferOtherEpisodeInfo(parsedEpisodeInfo, downloadClientEpisodeInfo)` is false — as in step 3 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:45`)
-- 5. calls AggregateEpisodes.GetSpecialEpisodeInfo, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:53`)
-  - steps 6–57: the same in other flows, written once in [`part-815dfb35c310`](pieces/part-815dfb35c310.md), where step 1 is step 6 here
+                    PreferOtherEpisodeInfo(parsedEpisodeInfo, downloadClientEpisodeInfo)` is false — as in step `b0b9d30c` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:45`)
+- `39367efa` calls AggregateEpisodes.GetSpecialEpisodeInfo, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:53`)
+  - the steps under `39367efa` are the same in other flows, written once in [`part-faea28bf`](pieces/part-faea28bf.md)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 48 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
 
 ## Scenarios
 

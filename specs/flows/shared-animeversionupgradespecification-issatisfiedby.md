@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `subject.Series.SeriesType != SeriesTypes.Anime` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:33`)
-- 2. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:41`)
-- 3. calls UpgradableSpecification.IsRevisionUpgrade, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:51`)
-  - 4. calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
-- 5. calls StringExtensions.IsNullOrWhiteSpace, only if `_upgradableSpecification.IsRevisionUpgrade(file.Quality, subject.ParsedEpisodeInfo.Quality)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:53`)
-- 6. calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:56`)
-- 7. calls StringExtensions.IsNullOrWhiteSpace, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:59`)
-- 8. calls DownloadSpecDecision.Reject, only if `releaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:62`)
-- 9. calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup != releaseGroup` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:68`)
-- 10. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:73`)
+- `9be44a78` calls DownloadSpecDecision.Accept, only if `subject.Series.SeriesType != SeriesTypes.Anime` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:33`)
+- `bb536219` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:41`)
+- `2aef1ca8` calls UpgradableSpecification.IsRevisionUpgrade, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:51`)
+  - `bcaf5103` calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `67a1c1af` calls StringExtensions.IsNullOrWhiteSpace, only if `_upgradableSpecification.IsRevisionUpgrade(file.Quality, subject.ParsedEpisodeInfo.Quality)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:53`)
+- `cf6324aa` calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:56`)
+- `16a21dfc` calls StringExtensions.IsNullOrWhiteSpace, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:59`)
+- `349f5638` calls DownloadSpecDecision.Reject, only if `releaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:62`)
+- `5bd82a21` calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup != releaseGroup` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:68`)
+- `ad936726` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:73`)
 
 ## Scenarios
 

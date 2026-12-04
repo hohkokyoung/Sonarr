@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls BlocklistRepository.DeleteForSeriesIds (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:162`)
-  - 2. saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:41`)
+- `1435d572` calls BlocklistRepository.DeleteForSeriesIds (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:162`)
+  - `6ea32335` saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:41`)
 
 ## Scenarios
 

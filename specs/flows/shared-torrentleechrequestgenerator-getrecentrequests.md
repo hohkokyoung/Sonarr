@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Torrentleech/TorrentleechRequestGenerator.cs:15`)
-- 2. calls TorrentleechRequestGenerator.GetRssRequests (`src/NzbDrone.Core/Indexers/Torrentleech/TorrentleechRequestGenerator.cs:15`)
+- `7f634ecb` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Torrentleech/TorrentleechRequestGenerator.cs:15`)
+- `30d89310` calls TorrentleechRequestGenerator.GetRssRequests (`src/NzbDrone.Core/Indexers/Torrentleech/TorrentleechRequestGenerator.cs:15`)
 
 ## Scenarios
 

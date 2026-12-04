@@ -7,138 +7,150 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /settings/metadata
-- **Shared steps:** 40–45 in [`part-b420cc738f6f`](pieces/part-b420cc738f6f.md), 87–91 in [`part-b4319a79a053`](pieces/part-b4319a79a053.md); each part lists their guesses and links too
+- **Shared steps:** under `34443b00` in [`part-8d9c6858-7082a3`](pieces/part-8d9c6858-7082a3.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 8 guesses, each because: 8 endpoints fit (GET /api/v5/AutoTagging/schema and GET /api/v5/Connection/schema and GET /api/v5/CustomFormat/schema …)
-  - step 23: calls GET {base}/api/v5/{*}/schema
-  - step 34: calls GET {base}/api/v5/{*}/schema
-  - step 68: calls GET {base}/api/v5/{*}/schema
-  - step 78: calls GET {base}/api/v5/{*}/schema
-  - step 80: calls GET {base}/api/v5/{*}/schema
-  - step 82: calls GET {base}/api/v5/{*}/schema
-  - step 84: calls GET {base}/api/v5/{*}/schema
-  - step 86: calls GET {base}/api/v5/{*}/schema
+  - step `3d728c4c`: calls GET {base}/api/v5/{*}/schema
+  - step `39520692`: calls GET {base}/api/v5/{*}/schema
+  - step `1e74f351`: calls GET {base}/api/v5/{*}/schema
+  - step `7f83d8cb`: calls GET {base}/api/v5/{*}/schema
+  - step `086e7d41`: calls GET {base}/api/v5/{*}/schema
+  - step `b6e6fb02`: calls GET {base}/api/v5/{*}/schema
+  - step `7c5f4428`: calls GET {base}/api/v5/{*}/schema
+  - step `34443b00`: calls GET {base}/api/v5/{*}/schema
 - 🟡 2 guesses, each because: one of 2: IndexerFactory.GetDefaultDefinitions, ProviderFactory.GetDefaultDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 37: calls IndexerFactory.GetDefaultDefinitions
-  - step 39: calls ProviderFactory.GetDefaultDefinitions
+  - step `2b49a68b`: calls IndexerFactory.GetDefaultDefinitions
+  - step `9c186bd4`: calls ProviderFactory.GetDefaultDefinitions
+- 🟡 step `1999171f`: makes an instance of a type it is given, as IProviderConfig: one of 84: Aria2Settings, TorrentBlackholeSettings, UsenetBlackholeSettings, DelugeSettings, DownloadClientSettingsBase<TSettings>, DownloadStationSettings, FloodSettings, FreeboxDownloadSettings, HadoukenSettings, NzbVortexSettings, NzbgetSettings, PneumaticSettings, QBittorrentSettings, RQbitSettings, RTorrentSettings, SabnzbdSettings, TransmissionSettings, TriblerDownloadSettings, UTorrentSettings, PlexMetadataSettings, RoksboxMetadataSettings, WdtvMetadataSettings, XbmcMetadataSettings, AniListSettingsBase<TSettings>, AniListSettings, CustomSettings, IImportListSettings, ImportListSettingsBase<TSettings>, MyAnimeListSettings, PlexListSettings, PlexRssImportSettings, RssImportBaseSettings<TSettings>, SimklSettingsBase<TSettings>, SimklUserSettings, SonarrSettings, TmdbAccountSettings, TmdbDiscoverSettings, TmdbListSettings, TmdbPersonSettings, TmdbSettingsBase<TSettings>, TraktListSettings, TraktPopularSettings, TraktSmartListSettings, TraktSettingsBase<TSettings>, TraktUserSettings, BroadcastheNetSettings, FanzubSettings, FileListSettings, HDBitsSettings, IIndexerSettings, IPTorrentsSettings, ITorrentIndexerSettings, NewznabSettings, NyaaSettings, TorrentRssIndexerSettings, TorrentleechSettings, TorznabSettings, AppriseSettings, CustomScriptSettings, DiscordSettings, EmailSettings, MediaBrowserSettings, GotifySettings, JoinSettings, MailgunSettings, NotifiarrSettings, NotificationSettingsBase<TSettings>, NtfySettings, PlexServerSettings, ProwlSettings, PushBulletSettings, PushcutSettings, PushoverSettings, SendGridSettings, SignalSettings, SimplepushSettings, SlackSettings, SynologyIndexerSettings, TelegramSettings, TraktSettings, TwitterSettings, WebhookSettings, XbmcSettings, NullConfig; which one runs depends on the type it is given at run time
+- 🟡 5 guesses, each because: one of 5: ProviderFactory.SetProviderCharacteristics, DownloadClientFactory.SetProviderCharacteristics, ImportListFactory.SetProviderCharacteristics, IndexerFactory.SetProviderCharacteristics, NotificationFactory.SetProviderCharacteristics; which one runs depends on the ProviderFactory the call is made on at run time; it is called on `this`, and which class the object is isn't known here
+  - step `8822299c`: calls ProviderFactory.SetProviderCharacteristics
+  - step `dda29e8e`: calls DownloadClientFactory.SetProviderCharacteristics
+  - step `273500f0`: calls ImportListFactory.SetProviderCharacteristics
+  - step `930fcf69`: calls IndexerFactory.SetProviderCharacteristics
+  - step `8964a8b5`: calls NotificationFactory.SetProviderCharacteristics
 - 🟡 12 guesses, each because: one of 6: ProviderResourceMapper.ToResource, ConnectionResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 46: calls ProviderResourceMapper.ToResource
-  - step 48: calls ConnectionResourceMapper.ToResource
-  - step 50: calls DownloadClientResourceMapper.ToResource
-  - step 52: calls ImportListResourceMapper.ToResource
-  - step 54: calls IndexerResourceMapper.ToResource
-  - step 56: calls MetadataResourceMapper.ToResource
-  - step 61: calls ProviderResourceMapper.ToResource
-  - step 62: calls ConnectionResourceMapper.ToResource
-  - step 63: calls DownloadClientResourceMapper.ToResource
-  - step 64: calls ImportListResourceMapper.ToResource
-  - step 65: calls IndexerResourceMapper.ToResource
-  - step 66: calls MetadataResourceMapper.ToResource
+  - step `182d1cc2`: calls ProviderResourceMapper.ToResource
+  - step `4a137840`: calls ConnectionResourceMapper.ToResource
+  - step `9073db65`: calls DownloadClientResourceMapper.ToResource
+  - step `4b2f95eb`: calls ImportListResourceMapper.ToResource
+  - step `1d0aa5c1`: calls IndexerResourceMapper.ToResource
+  - step `9b3c0e9b`: calls MetadataResourceMapper.ToResource
+  - step `52e35311`: calls ProviderResourceMapper.ToResource
+  - step `c7703dcf`: calls ConnectionResourceMapper.ToResource
+  - step `b8ea3afc`: calls DownloadClientResourceMapper.ToResource
+  - step `7b6222b8`: calls ImportListResourceMapper.ToResource
+  - step `4e995d16`: calls IndexerResourceMapper.ToResource
+  - step `94a898dc`: calls MetadataResourceMapper.ToResource
 - 🟡 2 guesses, each because: one of 2: IndexerFactory.GetPresetDefinitions, ProviderFactory.GetPresetDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 58: calls IndexerFactory.GetPresetDefinitions
-  - step 60: calls ProviderFactory.GetPresetDefinitions
+  - step `be204e80`: calls IndexerFactory.GetPresetDefinitions
+  - step `721de660`: calls ProviderFactory.GetPresetDefinitions
 
 ## Steps
 
-- 1. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:12`)
-- 2. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:16`)
-- 3. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:17`)
-- 4. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:22`)
-- 5. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:23`)
-- 6. shows Metadatas (`frontend/src/Settings/Metadata/MetadataSettings.tsx:26`)
-  - 7. runs on open: useSortedMetadata (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/Metadatas.tsx:9`)
-    - 8. calls useMetadata (`frontend/src/Settings/Metadata/useMetadata.ts:45`)
-      - 9. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Metadata/useMetadata.ts:59`)
-    - 10. calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/Metadata/useMetadata.ts:48`)
-  - 11. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadatas.tsx:14`)
-  - 12. shows Metadata (`frontend/src/Settings/Metadata/Metadata/Metadatas.tsx:20`)
-    - 13. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:48`)
-    - 14. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:53`)
-    - 15. calls translate, only if `enable && metadataFields.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:58`)
-    - 16. calls translate, only if `enable && imageFields.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:83`)
-    - 17. shows EditMetadataModal (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:106`)
-      - 18. runs on open: useShowAdvancedSettings (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModal.tsx:19`)
-      - 19. shows EditMetadataModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModal.tsx:23`)
-        - 20. runs on open: useManageMetadata (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:42`)
-          - 21. calls useSelectedSchema (`frontend/src/Settings/Metadata/useMetadata.ts:68`)
-            - 22. calls useProviderSchema (`frontend/src/Settings/useProviderSchema.ts:39`)
-              - 23. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 24. runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
-                  - 25. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 26. calls RouteValueDictionary.TryGetValue in the package Microsoft.AspNetCore.Http.Abstractions, only if `foreach (var resource in resourceArgs)` — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:100`)
-                    - 27. calls RestController.ValidateResource, only if `foreach (var resource in resourceArgs)` — ends: depth, 8 real calls; not walked: RestController.ValidateResource (`src/Sonarr.Http/REST/RestController.cs:105`)
-                    - 28. calls RestController.ValidateId, only if `context.ActionArguments.TryGetValue("id", out var idObj)` — ends: depth, 8 real calls; not walked: RestController.ValidateId (`src/Sonarr.Http/REST/RestController.cs:113`)
-                    - 29. calls StringValues.ToString in the package Microsoft.Extensions.Primitives, only if `controllerAttributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE) || attributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE)` — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Http/REST/RestController.cs:120`)
-                    - 30. calls Controller.OnActionExecuting in the package Microsoft.AspNetCore.Mvc.ViewFeatures — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.ViewFeatures), not walked (`src/Sonarr.Http/REST/RestController.cs:124`)
-                  - 31. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                  - 32. calls AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                    - 33. calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingSpecificationSchema.cs:28`)
-              - 34. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 35. runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                  - 36. runs first: RestController.OnActionExecuting — as in step 25 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                  - 37. calls IndexerFactory.GetDefaultDefinitions 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - 38. calls ProviderFactory.GetDefaultDefinitions — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
-                  - 39. calls ProviderFactory.GetDefaultDefinitions 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - steps 40–45: the same in other flows, written once in [`part-b420cc738f6f`](pieces/part-b420cc738f6f.md), where step 1 is step 40 here
-                  - 46. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 47. calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:37`)
-                  - 48. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 49. calls ProviderResourceMapper.ToResource — as in step 46 (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
-                  - 50. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 51. calls ProviderResourceMapper.ToResource — as in step 46 (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
-                  - 52. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 53. calls ProviderResourceMapper.ToResource — as in step 46 (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
-                  - 54. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 55. calls ProviderResourceMapper.ToResource — as in step 46 (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
-                  - 56. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 57. calls ProviderResourceMapper.ToResource — as in step 46 (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
-                  - 58. calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                    - 59. calls ProviderFactory.GetPresetDefinitions — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
-                  - 60. calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                  - 61. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 46 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 62. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 48 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 63. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 50 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 64. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 52 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 65. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 54 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 66. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 56 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 67. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
-              - 68. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 69. runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
-                  - 70. runs first: RestController.OnActionExecuting — as in step 25 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                  - 71. calls CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
-                    - 72. calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31`)
-                  - 73. calls CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
-                    - 74. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:192`)
-                    - 75. calls CustomFormatSpecificationBase.Clone, only if `foreach (var condition in format.Specifications)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationBase.Clone (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:197`)
-                  - 76. calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — as in step 71 (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
-                  - 77. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
-              - 78. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 79. runs ProviderControllerBase.GetTemplates — as in step 35 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 80. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 81. runs ProviderControllerBase.GetTemplates — as in step 35 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 82. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 83. runs ProviderControllerBase.GetTemplates — as in step 35 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 84. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 85. runs ProviderControllerBase.GetTemplates — as in step 35 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 86. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - steps 87–91: the same in other flows, written once in [`part-b4319a79a053`](pieces/part-b4319a79a053.md), where step 1 is step 87 here
-          - 92. calls useManageProviderSettings, only if `selectedSchema && !schema` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/Metadata/useMetadata.ts:74`)
-        - 93. runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:44`)
-          - 94. runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
-        - 95. runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:68`)
-        - 96. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:77`)
-        - 97. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:88`)
-        - 98. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:89`)
-        - 99. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:113`)
-        - 100. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:120`)
+- `5f415192` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:12`)
+- `2045ee44` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:16`)
+- `ac80755c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:17`)
+- `3bd427d9` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:22`)
+- `9c2b0235` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/MetadataSettings.tsx:23`)
+- `e142ad83` shows Metadatas (`frontend/src/Settings/Metadata/MetadataSettings.tsx:26`)
+  - `27bd420c` runs on open: useSortedMetadata (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/Metadatas.tsx:9`)
+    - `130dbdc2` calls useMetadata (`frontend/src/Settings/Metadata/useMetadata.ts:45`)
+      - `83a751da` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Metadata/useMetadata.ts:59`)
+    - `da5c5adc` calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/Metadata/useMetadata.ts:48`)
+  - `44907f14` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadatas.tsx:14`)
+  - `a2fbfb9c` shows Metadata (`frontend/src/Settings/Metadata/Metadata/Metadatas.tsx:20`)
+    - `e0241ff3` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:48`)
+    - `456c9146` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:53`)
+    - `98af77a5` calls translate, only if `enable && metadataFields.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:58`)
+    - `ac131b2b` calls translate, only if `enable && imageFields.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:83`)
+    - `a5d78101` shows EditMetadataModal (`frontend/src/Settings/Metadata/Metadata/Metadata.tsx:106`)
+      - `a4a95592` runs on open: useShowAdvancedSettings (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModal.tsx:19`)
+      - `60b219ae` shows EditMetadataModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModal.tsx:23`)
+        - `5a94d64f` runs on open: useManageMetadata (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:42`)
+          - `c52c8baf` calls useSelectedSchema (`frontend/src/Settings/Metadata/useMetadata.ts:68`)
+            - `e8b97ee7` calls useProviderSchema (`frontend/src/Settings/useProviderSchema.ts:39`)
+              - `3d728c4c` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `e597115a` runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
+                  - `8f72a105` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `a13d6456` calls RouteValueDictionary.TryGetValue in the package Microsoft.AspNetCore.Http.Abstractions, only if `foreach (var resource in resourceArgs)` — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:100`)
+                    - `a09da240` calls RestController.ValidateResource, only if `foreach (var resource in resourceArgs)` — ends: depth, 8 real calls; not walked: RestController.ValidateResource (`src/Sonarr.Http/REST/RestController.cs:105`)
+                    - `71728d31` calls RestController.ValidateId, only if `context.ActionArguments.TryGetValue("id", out var idObj)` — ends: depth, 8 real calls; not walked: RestController.ValidateId (`src/Sonarr.Http/REST/RestController.cs:113`)
+                    - `c798a12b` calls StringValues.ToString in the package Microsoft.Extensions.Primitives, only if `controllerAttributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE) || attributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE)` — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Http/REST/RestController.cs:120`)
+                    - `e3818b64` calls Controller.OnActionExecuting in the package Microsoft.AspNetCore.Mvc.ViewFeatures — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.ViewFeatures), not walked (`src/Sonarr.Http/REST/RestController.cs:124`)
+                  - `b79e7abe` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
+                  - `a422cac3` calls AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
+                    - `33a8b3b6` calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingSpecificationSchema.cs:28`)
+              - `39520692` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `cc7a21e8` runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                  - `ba9e9a73` runs first: RestController.OnActionExecuting — as in step `8f72a105` (`src/Sonarr.Http/REST/RestController.cs:74`)
+                  - `2b49a68b` calls IndexerFactory.GetDefaultDefinitions 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
+                    - `75559e75` calls ProviderFactory.GetDefaultDefinitions — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
+                  - `9c186bd4` calls ProviderFactory.GetDefaultDefinitions 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
+                    - `1999171f` makes an instance of a type it is given, as IProviderConfig 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:57`)
+                    - `8822299c` calls ProviderFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` — ends: depth, 8 real calls; not walked: ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+                    - `dda29e8e` calls DownloadClientFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` — ends: depth, 8 real calls; not walked: DownloadClientFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+                    - `273500f0` calls ImportListFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` — ends: depth, 8 real calls; not walked: ImportListFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+                    - `930fcf69` calls IndexerFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` — ends: depth, 8 real calls; not walked: IndexerFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+                    - `8964a8b5` calls NotificationFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` — ends: depth, 8 real calls; not walked: NotificationFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+                  - `182d1cc2` calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `7844f5cc` calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:37`)
+                  - `4a137840` calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `48372211` calls ProviderResourceMapper.ToResource — as in step `182d1cc2` (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
+                  - `9073db65` calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `3e6e072d` calls ProviderResourceMapper.ToResource — as in step `182d1cc2` (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
+                  - `4b2f95eb` calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `1bd34e65` calls ProviderResourceMapper.ToResource — as in step `182d1cc2` (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
+                  - `1d0aa5c1` calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `f7b2be6f` calls ProviderResourceMapper.ToResource — as in step `182d1cc2` (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
+                  - `9b3c0e9b` calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `5806a0b4` calls ProviderResourceMapper.ToResource — as in step `182d1cc2` (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
+                  - `be204e80` calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
+                    - `ed52e9a1` calls ProviderFactory.GetPresetDefinitions — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
+                  - `721de660` calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
+                  - `52e35311` calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step `182d1cc2` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                  - `c7703dcf` calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step `4a137840` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                  - `b8ea3afc` calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step `9073db65` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                  - `7b6222b8` calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step `4b2f95eb` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                  - `4e995d16` calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step `1d0aa5c1` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                  - `94a898dc` calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step `9b3c0e9b` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                  - `7e706db3` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
+              - `1e74f351` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `3545502c` runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
+                  - `6f82ce84` runs first: RestController.OnActionExecuting — as in step `8f72a105` (`src/Sonarr.Http/REST/RestController.cs:74`)
+                  - `c5c92e69` calls CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
+                    - `1077cd6f` calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31`)
+                  - `9a26e782` calls CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
+                    - `d3305763` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:192`)
+                    - `ef676ce6` calls CustomFormatSpecificationBase.Clone, only if `foreach (var condition in format.Specifications)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationBase.Clone (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:197`)
+                  - `e97c6be4` calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — as in step `c5c92e69` (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
+                  - `6b6be9b5` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
+              - `7f83d8cb` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `2301b80c` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+              - `086e7d41` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `9066ceac` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+              - `b6e6fb02` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `6d6af2fc` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+              - `7c5f4428` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - `7f51f93a` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+              - `34443b00` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                - the steps under `34443b00` are the same in other flows, written once in [`part-8d9c6858-7082a3`](pieces/part-8d9c6858-7082a3.md)
+          - `2d8ff9af` calls useManageProviderSettings, only if `selectedSchema && !schema` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/Metadata/useMetadata.ts:74`)
+        - `3cb93d7e` runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:44`)
+          - `47cd4c9e` runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
+        - `de21461b` runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:68`)
+        - `dd1d1401` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:77`)
+        - `d8723a5c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:88`)
+        - `43d52270` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:89`)
+        - `218bbe67` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:113`)
+        - `3f1ab368` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Metadata/Metadata/EditMetadataModalContent.tsx:120`)
 
 ## Early exits
 
-- throws Error, only if `selectedSchema && !schema`, in step 20 (`frontend/src/Settings/Metadata/useMetadata.ts:71`)
-- throws Error, only if `!selected`, in step 21 (`frontend/src/Settings/useProviderSchema.ts:51`)
-- throws Error, only if `!preset`, in step 21 (`frontend/src/Settings/useProviderSchema.ts:68`)
+- throws Error, only if `selectedSchema && !schema`, in step `5a94d64f` (`frontend/src/Settings/Metadata/useMetadata.ts:71`)
+- throws Error, only if `!selected`, in step `c52c8baf` (`frontend/src/Settings/useProviderSchema.ts:51`)
+- throws Error, only if `!preset`, in step `c52c8baf` (`frontend/src/Settings/useProviderSchema.ts:68`)
 
 ## Scenarios
 
@@ -165,6 +177,11 @@
 - Stops here: 8 calls deep; RestController.ValidateId's own walk continues it (src/Sonarr.Http/REST/RestController.cs:113) → [`shared-restcontroller-validateid`](shared-restcontroller-validateid.md)
 - Stops here: 8 calls deep; SchemaBuilder.ToSchema's own walk continues it (src/Sonarr.Api.V5/AutoTagging/AutoTaggingSpecificationSchema.cs:28) → [`shared-schemabuilder-toschema`](shared-schemabuilder-toschema.md)
 - Stops here: 8 calls deep; ProviderFactory.GetDefaultDefinitions's own walk continues it (src/NzbDrone.Core/Indexers/IndexerFactory.cs:47) → [`shared-providerfactory-getdefaultdefinitions`](shared-providerfactory-getdefaultdefinitions.md)
+- Stops here: 8 calls deep; ProviderFactory.SetProviderCharacteristics's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61) → [`shared-providerfactory-setprovidercharacteristics`](shared-providerfactory-setprovidercharacteristics.md)
+- Stops here: 8 calls deep; DownloadClientFactory.SetProviderCharacteristics's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61) → [`shared-downloadclientfactory-setprovidercharacteristics`](shared-downloadclientfactory-setprovidercharacteristics.md)
+- Stops here: 8 calls deep; ImportListFactory.SetProviderCharacteristics's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61) → [`shared-importlistfactory-setprovidercharacteristics`](shared-importlistfactory-setprovidercharacteristics.md)
+- Stops here: 8 calls deep; IndexerFactory.SetProviderCharacteristics's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61) → [`shared-indexerfactory-setprovidercharacteristics`](shared-indexerfactory-setprovidercharacteristics.md)
+- Stops here: 8 calls deep; NotificationFactory.SetProviderCharacteristics's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61) → [`shared-notificationfactory-setprovidercharacteristics`](shared-notificationfactory-setprovidercharacteristics.md)
 - Stops here: 8 calls deep; SchemaBuilder.ToSchema's own walk continues it (src/Sonarr.Api.V5/Provider/ProviderResource.cs:37) → [`shared-schemabuilder-toschema`](shared-schemabuilder-toschema.md)
 - Stops here: 8 calls deep; ProviderFactory.GetPresetDefinitions's own walk continues it (src/NzbDrone.Core/Indexers/IndexerFactory.cs:52) → [`shared-providerfactory-getpresetdefinitions`](shared-providerfactory-getpresetdefinitions.md)
 - Stops here: 8 calls deep; SchemaBuilder.ToSchema's own walk continues it (src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31) → [`shared-schemabuilder-toschema`](shared-schemabuilder-toschema.md)

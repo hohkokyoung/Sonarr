@@ -40,19 +40,19 @@
   "links": [
     {
       "ref": "e81e1aff118a",
-      "step": 1
+      "step": "1b0e855b"
     },
     {
       "ref": "c37c38ecdbbc",
-      "step": 3
+      "step": "91b545c3"
     },
     {
       "ref": "d1586c64b9ab",
-      "step": 5
+      "step": "4553b10d"
     },
     {
       "ref": "a091ebaac395",
-      "step": 7
+      "step": "d7ad01b0"
     }
   ],
   "name": "FreeboxDownloadProxy.ProcessRequest",
@@ -199,44 +199,44 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1b0e855b",
       "ref": "696f91d0add1"
     },
     {
-      "n": 2,
+      "id": "075296b7",
       "ref": "b2f43853034b"
     },
     {
-      "n": 3,
+      "id": "91b545c3",
       "ref": "95c9042cc0c2"
     },
     {
-      "n": 4,
+      "id": "d302b0d0",
       "ref": "76fc1417faaa"
     },
     {
-      "n": 5,
+      "id": "4553b10d",
       "ref": "4c8e1fb9ca93"
     },
     {
-      "n": 6,
+      "id": "86499711",
       "ref": "484ce760902b"
     },
     {
-      "n": 7,
+      "id": "d7ad01b0",
       "ref": "cca368c471ca"
     },
     {
-      "n": 8,
+      "id": "ae6a6915",
       "ref": "5f5c91900d72",
-      "sameAs": 6
+      "sameAs": "86499711"
     }
   ],
   "unknowns": [
     {
       "ref": "7b33d0131a33",
-      "step": 2
+      "step": "075296b7"
     }
   ],
-  "version": 8
+  "version": 9
 }

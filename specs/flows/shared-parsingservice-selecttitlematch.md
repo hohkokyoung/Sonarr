@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ParsingService.AddAmbiguousSeries, only if `titleMatches.Count == 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:725`)
+- `0b53058a` calls ParsingService.AddAmbiguousSeries, only if `titleMatches.Count == 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:725`)
 
 ## Scenarios
 

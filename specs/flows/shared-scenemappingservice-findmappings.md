@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:249`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-6687b59a7a4b`](pieces/part-6687b59a7a4b.md); each part lists their guesses and links too
+- **Shared steps:** under `d361e17c` in [`part-9f2e7928`](pieces/part-9f2e7928.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,31 +14,31 @@
 
 ## Steps
 
-- 1. calls SceneMappingService.RefreshCache, only if `_getTvdbIdCache.Count == 0` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:253`)
-  - steps 2–5: the same in other flows, written once in [`part-6687b59a7a4b`](pieces/part-6687b59a7a4b.md), where step 1 is step 2 here
-- 6. calls CachedDictionary.Find (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:256`)
-  - 7. calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
-    - 8. calls CachedDictionary.RefreshIfExpired, only if `_ttl.HasValue && _fetchFunc != null` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:31`)
-      - 9. calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
-      - 10. calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
-        - 11. calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
-        - 12. calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
-- 13. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:256`)
-- 14. calls SceneMappingService.FilterSceneMappings, only if `candidates == null` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:263`)
-  - 15. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:296`)
-  - 16. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:299`)
-  - 17. calls Parser.SimplifyTitle, only if `releaseTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:304`)
-    - 18. calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:676`)
-      - 19. calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
-    - 20. calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:685`)
-    - 21. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:695`)
-    - 22. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 21 (`src/NzbDrone.Core/Parser/Parser.cs:696`)
-    - 23. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 21 (`src/NzbDrone.Core/Parser/Parser.cs:697`)
-- 24. calls LevenstheinExtensions.LevenshteinDistance, only if `exactMatch.Any()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:279`)
+- `d361e17c` calls SceneMappingService.RefreshCache, only if `_getTvdbIdCache.Count == 0` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:253`)
+  - the steps under `d361e17c` are the same in other flows, written once in [`part-9f2e7928`](pieces/part-9f2e7928.md)
+- `b6f6c5b3` calls CachedDictionary.Find (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:256`)
+  - `8ee83ced` calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
+    - `55e217f6` calls CachedDictionary.RefreshIfExpired, only if `_ttl.HasValue && _fetchFunc != null` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:31`)
+      - `ed2f639b` calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
+      - `c9320846` calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
+        - `7569a25d` calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) — as in step `46144105` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
+        - `cb616ae0` calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step `f02acf7f` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
+- `4be59542` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:256`)
+- `cbf5d919` calls SceneMappingService.FilterSceneMappings, only if `candidates == null` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:263`)
+  - `03f1af18` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:296`)
+  - `12f2686e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:299`)
+  - `aa8cd97f` calls Parser.SimplifyTitle, only if `releaseTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:304`)
+    - `a03f9e3a` calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:676`)
+      - `dda6c041` calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
+    - `4fbfca8a` calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:685`)
+    - `f2f4edc1` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:695`)
+    - `3aed52e3` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `f2f4edc1` (`src/NzbDrone.Core/Parser/Parser.cs:696`)
+    - `aaee93ee` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `f2f4edc1` (`src/NzbDrone.Core/Parser/Parser.cs:697`)
+- `40f27f61` calls LevenstheinExtensions.LevenshteinDistance, only if `exactMatch.Any()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:279`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 10 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

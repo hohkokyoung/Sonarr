@@ -6,20 +6,20 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:24`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–10 in [`part-9572d75e9da4`](pieces/part-9572d75e9da4.md); each part lists their guesses and links too
+- **Shared steps:** under `59a66730` in [`part-d3a04e68`](pieces/part-d3a04e68.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls EnumerableExtensions.Empty, only if `!isSubtitleFile` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:34`)
-- 2. calls AggregateSubtitleInfo.CleanSubtitleTitleInfo, only if `localEpisode.Episodes.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:41`)
-  - 3. calls LanguageParser.ParseSubtitleLanguageInformation (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:48`)
-    - 4. calls LanguageParser.ParseBasicSubtitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:283`)
-      - steps 5–10: the same in other flows, written once in [`part-9572d75e9da4`](pieces/part-9572d75e9da4.md), where step 1 is step 5 here
-    - 11. calls IsoLanguages.Find, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — as in step 8 (`src/NzbDrone.Core/Parser/LanguageParser.cs:287`)
-    - 12. calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:294`)
-    - 13. calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:300`)
-    - 14. calls LanguageParser.UpdateTitleAndCopyFromTitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/LanguageParser.cs:306`)
-  - 15. calls LanguageParser.ParseBasicSubtitle, only if `subtitleTitleInfo.TitleFirst && (episodeFileTitle.Contains(subtitleTitleInfo.RawTitle, StringComparison.OrdinalIgnoreCase) || originalEpisodeFileTitle.Contains(subtitleTitleInfo.RawTitle, StringComparison.OrdinalIgnoreCase))` — as in step 4 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:57`)
+- `d97d05ed` calls EnumerableExtensions.Empty, only if `!isSubtitleFile` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:34`)
+- `e9e69ee9` calls AggregateSubtitleInfo.CleanSubtitleTitleInfo, only if `localEpisode.Episodes.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:41`)
+  - `82c5363c` calls LanguageParser.ParseSubtitleLanguageInformation (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:48`)
+    - `59a66730` calls LanguageParser.ParseBasicSubtitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:283`)
+      - the steps under `59a66730` are the same in other flows, written once in [`part-d3a04e68`](pieces/part-d3a04e68.md)
+    - `f4502e87` calls IsoLanguages.Find, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — as in step `0acb72bd` (`src/NzbDrone.Core/Parser/LanguageParser.cs:287`)
+    - `9892e052` calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:294`)
+    - `d120dc93` calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:300`)
+    - `073ae45d` calls LanguageParser.UpdateTitleAndCopyFromTitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/LanguageParser.cs:306`)
+  - `399a4b76` calls LanguageParser.ParseBasicSubtitle, only if `subtitleTitleInfo.TitleFirst && (episodeFileTitle.Contains(subtitleTitleInfo.RawTitle, StringComparison.OrdinalIgnoreCase) || originalEpisodeFileTitle.Contains(subtitleTitleInfo.RawTitle, StringComparison.OrdinalIgnoreCase))` — as in step `59a66730` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:57`)
 
 ## Scenarios
 

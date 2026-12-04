@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
-- 2. calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
-- 3. calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
-- 4. calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
-- 5. calls SqlBuilderExtensions.Where, only if `eventType.HasValue` — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:99`)
-- 6. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:102`)
+- `cb57d591` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
+- `070e9d26` calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
+- `e1226f38` calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
+- `77c95d03` calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:92`)
+- `ed43b4c2` calls SqlBuilderExtensions.Where, only if `eventType.HasValue` — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:99`)
+- `cc1f7e2e` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:102`)
 
 ## Scenarios
 

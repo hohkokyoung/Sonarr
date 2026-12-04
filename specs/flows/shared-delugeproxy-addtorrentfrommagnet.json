@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "963625e1c5ab",
-      "step": 1
+      "step": "5d89e1e8"
     },
     {
       "ref": "275834634bb9",
-      "step": 2
+      "step": "b0baea4d"
     },
     {
       "ref": "3b3e74a461d6",
-      "step": 3
+      "step": "df0c7e32"
     }
   ],
   "name": "DelugeProxy.AddTorrentFromMagnet",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5d89e1e8",
       "ref": "d587dc4c2322"
     },
     {
-      "n": 2,
+      "id": "b0baea4d",
       "ref": "1e53b84cfb4a"
     },
     {
-      "n": 3,
+      "id": "df0c7e32",
       "ref": "c9dea12f5c94"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. saves History, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:299`)
+- `e2852087` saves History, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:299`)
 
 ## Scenarios
 

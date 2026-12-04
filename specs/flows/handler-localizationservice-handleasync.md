@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:210`)
+- `2e4c0d1f` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:210`)
 
 ## Scenarios
 

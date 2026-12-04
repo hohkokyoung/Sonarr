@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "70659440bcc4",
-      "step": 1
+      "step": "6bd92ae9"
     },
     {
       "ref": "d1ea01acaa23",
-      "step": 2
+      "step": "78c17dac"
     },
     {
       "ref": "b81412dba993",
-      "step": 3
+      "step": "b6e6cb07"
     }
   ],
   "name": "DownloadStationTaskProxyV1.GetTasks",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6bd92ae9",
       "ref": "b808abaf4104"
     },
     {
-      "n": 2,
+      "id": "78c17dac",
       "ref": "123c0b562c0b"
     },
     {
-      "n": 3,
+      "id": "b6e6cb07",
       "ref": "5f609b5947e7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

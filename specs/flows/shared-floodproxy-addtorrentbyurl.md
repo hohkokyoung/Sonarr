@@ -6,30 +6,30 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:143`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–30 in [`part-28558adaef20`](pieces/part-28558adaef20.md); each part lists their guesses and links too
+- **Shared steps:** under `0b8998fa` in [`part-09357197`](pieces/part-09357197.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 24: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-- 2. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-- 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-- 4. calls FloodProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-  - steps 5–30: the same in other flows, written once in [`part-28558adaef20`](pieces/part-28558adaef20.md), where step 1 is step 5 here
-- 31. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
-- 32. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
-- 33. calls FloodProxy.HandleRequest — as in step 22 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:165`)
+- `bb1d6d31` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+- `815c1159` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+- `1ec0d52e` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+- `0b8998fa` calls FloodProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+  - the steps under `0b8998fa` are the same in other flows, written once in [`part-09357197`](pieces/part-09357197.md)
+- `a9d7fa20` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
+- `bf2957bc` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
+- `06016298` calls FloodProxy.HandleRequest — as in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:165`)
 
 ## Early exits
 
 - throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 22 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
 - throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 22 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
-- throws DownloadClientException, only if ``, in step 22 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
+- throws DownloadClientException, only if ``, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
 
 ## Scenarios
 

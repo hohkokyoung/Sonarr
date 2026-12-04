@@ -7,12 +7,12 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent, `src/NzbDrone.Core/Tv/SeriesScannedHandler.cs:76`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent
-- **Shared steps:** 2–82 in [`part-d742252abb2e`](pieces/part-d742252abb2e.md); each part lists their guesses and links too
+- **Shared steps:** under `7e09dd05` in [`part-718d23bb`](pieces/part-718d23bb.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SeriesScannedHandler.HandleScanEvents (`src/NzbDrone.Core/Tv/SeriesScannedHandler.cs:78`)
-  - steps 2–82: the same in other flows, written once in [`part-d742252abb2e`](pieces/part-d742252abb2e.md), where step 1 is step 2 here
+- `7e09dd05` calls SeriesScannedHandler.HandleScanEvents (`src/NzbDrone.Core/Tv/SeriesScannedHandler.cs:78`)
+  - the steps under `7e09dd05` are the same in other flows, written once in [`part-718d23bb`](pieces/part-718d23bb.md)
 
 ## Scenarios
 

@@ -6,20 +6,20 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Queue/QueueResource.cs:95`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–47 in [`part-0a9d3dc51a69`](pieces/part-0a9d3dc51a69.md); each part lists their guesses and links too
+- **Shared steps:** under `525a0077` in [`part-b8eb6ff7-1a300c`](pieces/part-b8eb6ff7-1a300c.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls QueueResourceMapper.ToResource (`src/Sonarr.Api.V5/Queue/QueueResource.cs:97`)
-  - 2. calls QualityProfile.CalculateCustomFormatScore, only if `model.Series?.QualityProfile?.Value` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V5/Queue/QueueResource.cs:50`)
-  - 3. calls SeriesResourceMapper.ToResource, only if `includeSeries && model.Series != null` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V5/Queue/QueueResource.cs:67`)
-  - 4. calls EpisodeResourceMapper.ToResource, only if `model.Episodes` is set (`src/Sonarr.Api.V5/Queue/QueueResource.cs:68`)
-  - 5. calls CustomFormatResourceMapper.ToResource, only if `customFormats` is set (`src/Sonarr.Api.V5/Queue/QueueResource.cs:71`)
-    - steps 6–47: the same in other flows, written once in [`part-0a9d3dc51a69`](pieces/part-0a9d3dc51a69.md), where step 1 is step 6 here
+- `678d094b` calls QueueResourceMapper.ToResource (`src/Sonarr.Api.V5/Queue/QueueResource.cs:97`)
+  - `5a7f2602` calls QualityProfile.CalculateCustomFormatScore, only if `model.Series?.QualityProfile?.Value` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V5/Queue/QueueResource.cs:50`)
+  - `e98738dd` calls SeriesResourceMapper.ToResource, only if `includeSeries && model.Series != null` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V5/Queue/QueueResource.cs:67`)
+  - `971c38d6` calls EpisodeResourceMapper.ToResource, only if `model.Episodes` is set (`src/Sonarr.Api.V5/Queue/QueueResource.cs:68`)
+  - `525a0077` calls CustomFormatResourceMapper.ToResource, only if `customFormats` is set (`src/Sonarr.Api.V5/Queue/QueueResource.cs:71`)
+    - the steps under `525a0077` are the same in other flows, written once in [`part-b8eb6ff7-1a300c`](pieces/part-b8eb6ff7-1a300c.md)
 
 ## Early exits
 
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 28 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

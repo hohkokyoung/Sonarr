@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:193`)
+- `600ba889` calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:193`)
 
 ## Scenarios
 

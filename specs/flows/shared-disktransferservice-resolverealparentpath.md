@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/DiskTransferService.cs:29`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–8 in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md); each part lists their guesses and links too
+- **Shared steps:** under `c702c574` in [`part-03dc137c`](pieces/part-03dc137c.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:31`)
-- 2. calls PathExtensions.GetParentPath (`src/NzbDrone.Common/Disk/DiskTransferService.cs:31`)
-- 3. calls PathExtensions.GetCleanPath, only if `!_diskProvider.FolderExists(path.GetParentPath())` is false (an earlier guard) (`src/NzbDrone.Common/Disk/DiskTransferService.cs:36`)
-- 4. calls PathExtensions.GetParentPath, only if `!_diskProvider.FolderExists(path.GetParentPath())` is false (an earlier guard) — as in step 2 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:37`)
-- 5. calls PathExtensions.GetActualCasing, only if `!_diskProvider.FolderExists(path.GetParentPath())` is false (an earlier guard) (`src/NzbDrone.Common/Disk/DiskTransferService.cs:38`)
-  - steps 6–8: the same in other flows, written once in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md), where step 1 is step 6 here
+- `6f1a3e68` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:31`)
+- `1885d6c8` calls PathExtensions.GetParentPath (`src/NzbDrone.Common/Disk/DiskTransferService.cs:31`)
+- `78610e01` calls PathExtensions.GetCleanPath, only if `!_diskProvider.FolderExists(path.GetParentPath())` is false (an earlier guard) (`src/NzbDrone.Common/Disk/DiskTransferService.cs:36`)
+- `7cc8b034` calls PathExtensions.GetParentPath, only if `!_diskProvider.FolderExists(path.GetParentPath())` is false (an earlier guard) — as in step `1885d6c8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:37`)
+- `c702c574` calls PathExtensions.GetActualCasing, only if `!_diskProvider.FolderExists(path.GetParentPath())` is false (an earlier guard) (`src/NzbDrone.Common/Disk/DiskTransferService.cs:38`)
+  - the steps under `c702c574` are the same in other flows, written once in [`part-03dc137c`](pieces/part-03dc137c.md)
 
 ## Scenarios
 

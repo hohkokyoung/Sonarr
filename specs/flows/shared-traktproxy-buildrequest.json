@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "4cda105d6270",
-      "step": 1
+      "step": "1195932f"
     },
     {
       "ref": "09af41177f27",
-      "step": 2
+      "step": "8b916181"
     },
     {
       "ref": "832af8da7bc7",
-      "step": 3
+      "step": "47b515e8"
     }
   ],
   "name": "TraktProxy.BuildRequest",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1195932f",
       "ref": "aec4986f8e9c"
     },
     {
-      "n": 2,
+      "id": "8b916181",
       "ref": "8fdeb54bafdf"
     },
     {
-      "n": 3,
+      "id": "47b515e8",
       "ref": "a0a76a2665df"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

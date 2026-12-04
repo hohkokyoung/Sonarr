@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "145c2b848ae7",
-      "step": 6
+      "step": "27cedf95"
     }
   ],
   "name": "PendingReleaseService.Handle on NzbDrone.Core.Indexers.RssSyncCompleteEvent",
@@ -48,34 +48,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8ef1a37e",
       "ref": "a3c4cc5e8bb3"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8ef1a37e",
+      "id": "c0854642",
       "ref": "6abb3af7aea9"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8ef1a37e",
+      "id": "9dc4f465",
       "ref": "2ebc7a1efd85"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "8ef1a37e",
+      "id": "bbc13008",
       "ref": "533db69a62a7"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "bbc13008",
+      "id": "69f6f43c",
       "ref": "90bec024b6ac"
     },
     {
-      "n": 6,
+      "id": "27cedf95",
       "ref": "cb95426750b9"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

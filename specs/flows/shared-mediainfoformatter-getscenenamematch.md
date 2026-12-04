@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
-- 2. calls FileExtensions.RemoveFileExtension, only if `sceneName.IsNotNullOrWhiteSpace()` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
-- 3. calls StringExtensions.ContainsIgnoreCase, only if `foreach (var token in tokens)` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:301`)
+- `4a194807` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
+- `42450db2` calls FileExtensions.RemoveFileExtension, only if `sceneName.IsNotNullOrWhiteSpace()` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
+- `a7952965` calls StringExtensions.ContainsIgnoreCase, only if `foreach (var token in tokens)` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:301`)
 
 ## Scenarios
 

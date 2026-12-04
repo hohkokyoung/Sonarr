@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `frontend/src/Commands/useCommands.ts:162`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–15 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `5a11f7af` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -17,22 +17,22 @@
 
 ## Steps
 
-- 1. calls useCommand (`frontend/src/Commands/useCommands.ts:166`)
-  - 2. calls useCommands (`frontend/src/Commands/useCommands.ts:128`)
-    - 3. calls GET {base}/api/v5/command (`frontend/src/Commands/useCommands.ts:23`)
-      - 4. runs CommandController.GetStartedCommands (`src/Sonarr.Api.V5/Commands/CommandController.cs:81`)
-        - 5. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-          - steps 6–15: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 6 here
-        - 16. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
-        - 17. calls CommandResourceMapper.ToResource (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
-        - 18. calls CommandQueueManager.All (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
-          - 19. calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
+- `1f04f912` calls useCommand (`frontend/src/Commands/useCommands.ts:166`)
+  - `6bc8f56c` calls useCommands (`frontend/src/Commands/useCommands.ts:128`)
+    - `66dfbaff` calls GET {base}/api/v5/command (`frontend/src/Commands/useCommands.ts:23`)
+      - `d65799f4` runs CommandController.GetStartedCommands (`src/Sonarr.Api.V5/Commands/CommandController.cs:81`)
+        - `5a11f7af` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+          - the steps under `5a11f7af` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+        - `5bfa4a0a` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
+        - `6d7dd279` calls CommandResourceMapper.ToResource (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
+        - `51d783bc` calls CommandQueueManager.All (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
+          - `01b361f4` calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

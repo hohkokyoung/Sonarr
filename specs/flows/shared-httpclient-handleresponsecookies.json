@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "08800ce2364d",
-      "step": 2
+      "step": "d06a7863"
     },
     {
       "ref": "6a5d4113b4c2",
-      "step": 4
+      "step": "cc6a056a"
     }
   ],
   "name": "HttpClient.HandleResponseCookies",
@@ -48,27 +48,27 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "24c11612",
       "ref": "e5b1473516fd"
     },
     {
-      "n": 2,
+      "id": "d06a7863",
       "ref": "e6927f548a9f"
     },
     {
-      "n": 3,
+      "id": "3e195ef2",
       "ref": "608654362f63"
     },
     {
-      "n": 4,
+      "id": "cc6a056a",
       "ref": "7690f4530960"
     },
     {
-      "n": 5,
+      "id": "e2c74fa0",
       "ref": "3b69eb8ac546",
-      "sameAs": 3
+      "sameAs": "3e195ef2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

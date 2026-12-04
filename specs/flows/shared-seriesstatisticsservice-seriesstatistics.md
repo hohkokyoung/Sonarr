@@ -6,35 +6,30 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:30`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–10 in [`part-f1169b9de9c3`](pieces/part-f1169b9de9c3.md), 15–23 in [`part-391703b772e9`](pieces/part-391703b772e9.md), 35–37 in [`part-56063789105b`](pieces/part-56063789105b.md); each part lists their guesses and links too
+- **Shared steps:** under `28d46106` in [`part-9ec599fb-4d07e3`](pieces/part-9ec599fb-4d07e3.md), under `ddc87273` in [`part-898aa208`](pieces/part-898aa208.md), under `512adae6` in [`part-e650525d-d413df`](pieces/part-e650525d-d413df.md), under `bb85caa2` in [`part-c803cfb7`](pieces/part-c803cfb7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SeriesStatisticsRepository.SeriesStatistics (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:32`)
-  - 2. calls SeriesStatisticsRepository.EpisodesBuilder (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:32`)
-    - steps 3–10: the same in other flows, written once in [`part-f1169b9de9c3`](pieces/part-f1169b9de9c3.md), where step 1 is step 3 here
-  - 11. calls SeriesStatisticsRepository.MapResults (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:32`)
-  - 12. calls SeriesStatisticsRepository.Query (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:32`)
-    - 13. calls SqlBuilder.AddTemplate (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:61`)
-    - 14. calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:61`)
-      - steps 15–23: the same in other flows, written once in [`part-391703b772e9`](pieces/part-391703b772e9.md), where step 1 is step 15 here
-    - 24. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:63`)
-    - 25. calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:65`)
-  - 26. calls SeriesStatisticsRepository.EpisodeFilesBuilder (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:33`)
-    - 27. calls SqlBuilder.Select, only if `_database.DatabaseType == DatabaseType.SQLite` — ends: hub, SqlBuilder.Select: shared code used by 15 places (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:97`)
-    - 28. calls SqlBuilderExtensions.GroupBy, only if `_database.DatabaseType == DatabaseType.SQLite` — as in step 5 (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:97`)
-    - 29. calls SqlBuilderExtensions.GroupBy, only if `_database.DatabaseType == DatabaseType.SQLite` — as in step 5 (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:97`)
-    - 30. calls SqlBuilder.Select, only if `_database.DatabaseType == DatabaseType.SQLite` is false (an earlier guard) — ends: hub, SqlBuilder.Select: shared code used by 15 places (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:108`)
-    - 31. calls SqlBuilderExtensions.GroupBy, only if `_database.DatabaseType == DatabaseType.SQLite` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:108`)
-    - 32. calls SqlBuilderExtensions.GroupBy, only if `_database.DatabaseType == DatabaseType.SQLite` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:108`)
-  - 33. calls SeriesStatisticsRepository.Query — as in step 12 (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:33`)
-- 34. calls SeriesService.GetAllSeriesQualityProfiles (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:33`)
-  - steps 35–37: the same in other flows, written once in [`part-56063789105b`](pieces/part-56063789105b.md), where step 1 is step 35 here
-- 38. calls QualityProfileService.All (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:34`)
-  - 39. reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
-- 40. calls SeriesStatisticsService.MapSeriesStatistics (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:42`)
-  - 41. calls SeriesStatisticsService.SortQualities (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:74`)
-    - 42. calls QualityProfile.GetIndex, only if `profile == null` is false (an earlier guard) (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:95`)
+- `be2983b0` calls SeriesStatisticsRepository.SeriesStatistics (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:32`)
+  - `28d46106` calls SeriesStatisticsRepository.EpisodesBuilder (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:32`)
+    - the steps under `28d46106` are the same in other flows, written once in [`part-9ec599fb-4d07e3`](pieces/part-9ec599fb-4d07e3.md)
+  - `8dba1914` calls SeriesStatisticsRepository.MapResults (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:32`)
+  - `03a4a028` calls SeriesStatisticsRepository.Query (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:32`)
+    - `3c577c78` calls SqlBuilder.AddTemplate (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:61`)
+    - `ddc87273` calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:61`)
+      - the steps under `ddc87273` are the same in other flows, written once in [`part-898aa208`](pieces/part-898aa208.md)
+    - `f52b5b96` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:63`)
+    - `fadf16ae` calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:65`)
+  - `512adae6` calls SeriesStatisticsRepository.EpisodeFilesBuilder (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:33`)
+    - the steps under `512adae6` are the same in other flows, written once in [`part-e650525d-d413df`](pieces/part-e650525d-d413df.md)
+  - `b6a2b3d9` calls SeriesStatisticsRepository.Query — as in step `03a4a028` (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:33`)
+- `bb85caa2` calls SeriesService.GetAllSeriesQualityProfiles (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:33`)
+  - the steps under `bb85caa2` are the same in other flows, written once in [`part-c803cfb7`](pieces/part-c803cfb7.md)
+- `a445794e` calls QualityProfileService.All (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:34`)
+  - `bdc5abe4` reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
+- `c37eb763` calls SeriesStatisticsService.MapSeriesStatistics (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:42`)
+  - `707a795d` calls SeriesStatisticsService.SortQualities (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:74`)
+    - `ee29880a` calls QualityProfile.GetIndex, only if `profile == null` is false (an earlier guard) (`src/NzbDrone.Core/SeriesStats/SeriesStatisticsService.cs:95`)
 
 ## Scenarios
 
@@ -43,5 +38,3 @@
 ## Links
 
 - Stops here: shared code used by 58 places; IDatabase.OpenConnection's own walk continues it (src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:63) → [`shared-idatabase-openconnection`](shared-idatabase-openconnection.md)
-- Stops here: shared code used by 15 places; SqlBuilder.Select's own walk continues it (src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:97) → [`shared-sqlbuilder-select`](shared-sqlbuilder-select.md)
-- Stops here: shared code used by 15 places; SqlBuilder.Select's own walk continues it (src/NzbDrone.Core/SeriesStats/SeriesStatisticsRepository.cs:108) → [`shared-sqlbuilder-select`](shared-sqlbuilder-select.md)

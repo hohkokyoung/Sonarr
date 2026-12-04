@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:676`)
-  - 2. calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
-- 3. calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:685`)
-- 4. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:695`)
-- 5. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Core/Parser/Parser.cs:696`)
-- 6. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Core/Parser/Parser.cs:697`)
+- `287f0e39` calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:676`)
+  - `dda6c041` calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
+- `6668897e` calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:685`)
+- `11e7fbbb` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:695`)
+- `09724c1f` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `11e7fbbb` (`src/NzbDrone.Core/Parser/Parser.cs:696`)
+- `4d505cf3` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `11e7fbbb` (`src/NzbDrone.Core/Parser/Parser.cs:697`)
 
 ## Scenarios
 

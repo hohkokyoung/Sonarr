@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:987`)
+- `575f0629` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:987`)
 
 ## Scenarios
 

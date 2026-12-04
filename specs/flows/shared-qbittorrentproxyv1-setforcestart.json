@@ -17,27 +17,27 @@
   "links": [
     {
       "ref": "283182ca1a1e",
-      "step": 1
+      "step": "63240d1c"
     },
     {
       "ref": "283182ca1a1e",
-      "step": 2
+      "step": "3eb2501f"
     },
     {
       "ref": "489a189fd959",
-      "step": 3
+      "step": "a8764748"
     },
     {
       "ref": "9e484bc19270",
-      "step": 4
+      "step": "87ebf5ad"
     },
     {
       "ref": "e69b89c40167",
-      "step": 5
+      "step": "1871a07d"
     },
     {
       "ref": "9ca8f105abeb",
-      "step": 6
+      "step": "33e8ab2d"
     }
   ],
   "name": "QBittorrentProxyV1.SetForceStart",
@@ -64,30 +64,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "63240d1c",
       "ref": "c3ccf4bdc6e5"
     },
     {
-      "n": 2,
+      "id": "3eb2501f",
       "ref": "c3ccf4bdc6e5"
     },
     {
-      "n": 3,
+      "id": "a8764748",
       "ref": "e7668d088b76"
     },
     {
-      "n": 4,
+      "id": "87ebf5ad",
       "ref": "092aa47a938f"
     },
     {
-      "n": 5,
+      "id": "1871a07d",
       "ref": "36bdf01feeb1"
     },
     {
-      "n": 6,
+      "id": "33e8ab2d",
       "ref": "0b83d29ef8d5"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

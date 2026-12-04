@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls RateLimitService.GetDelay (`src/NzbDrone.Common/TPL/RateLimitService.cs:52`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/TPL/RateLimitService.cs:65`)
+- `ce6648bd` calls RateLimitService.GetDelay (`src/NzbDrone.Common/TPL/RateLimitService.cs:52`)
+  - `8949734e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/TPL/RateLimitService.cs:65`)
 
 ## Scenarios
 

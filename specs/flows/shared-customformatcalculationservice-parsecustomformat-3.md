@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:56`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–22 in [`part-2f5e2bee5139`](pieces/part-2f5e2bee5139.md); each part lists their guesses and links too
+- **Shared steps:** under `eb3ea32a` in [`part-cffbe8bb`](pieces/part-cffbe8bb.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58`)
-  - steps 2–22: the same in other flows, written once in [`part-2f5e2bee5139`](pieces/part-2f5e2bee5139.md), where step 1 is step 2 here
-- 23. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58`)
+- `eb3ea32a` calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58`)
+  - the steps under `eb3ea32a` are the same in other flows, written once in [`part-cffbe8bb`](pieces/part-cffbe8bb.md)
+- `c1043a33` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:58`)
 
 ## Scenarios
 

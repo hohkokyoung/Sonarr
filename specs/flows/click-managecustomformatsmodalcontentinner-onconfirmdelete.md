@@ -8,13 +8,13 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:239)
 - **Inputs:** CustomFormatBulkResource.Ids, CustomFormatBulkResource.IncludeCustomFormatWhenRenaming
-- **Shared steps:** 6–15 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `f923627f` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
-- 🟡 step 2: calls useBulkDeleteCustomFormats: calls a value taken from useBulkDeleteCustomFormats's result; what it runs isn't known, so useBulkDeleteCustomFormats stands for it
-- 🟡 step 18: Sends CustomFormatDeletedEvent, handled by QualityProfileService.Handle (src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:91): handlers found by the event's type
+- 🟡 step `e481b3ae`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `2f1f658d`: calls useBulkDeleteCustomFormats: calls a value taken from useBulkDeleteCustomFormats's result; what it runs isn't known, so useBulkDeleteCustomFormats stands for it
+- 🟡 step `e43fdd99`: Sends CustomFormatDeletedEvent, handled by QualityProfileService.Handle (src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:91): handlers found by the event's type
 
 ## Checks
 
@@ -40,25 +40,25 @@
 
 ## Steps
 
-- 1. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:144`)
-- 2. calls useBulkDeleteCustomFormats 🟡 (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:144`)
-  - 3. calls DELETE {base}/api/v5/customformat/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:253`)
-    - 4. runs CustomFormatController.DeleteBulk (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:113`)
-      - 5. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 6–15: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 6 here
-      - 16. calls CustomFormatService.Delete (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:115`)
-        - 17. reads CustomFormats, only if `foreach (var id in ids)` — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:88`)
-        - 18. sends CustomFormatDeletedEvent, only if `foreach (var id in ids)` — ends: message, CustomFormatDeletedEvent (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:91`)
-        - 19. calls IEventAggregator.PublishEvent, only if `foreach (var id in ids)` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:91`)
-        - 20. saves CustomFormats, only if `foreach (var id in ids)` — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:93`)
-        - 21. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:96`)
-      - 22. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:117`)
+- `e481b3ae` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:144`)
+- `2f1f658d` calls useBulkDeleteCustomFormats 🟡 (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:144`)
+  - `564c2afd` calls DELETE {base}/api/v5/customformat/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:253`)
+    - `8fc5ec2b` runs CustomFormatController.DeleteBulk (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:113`)
+      - `f923627f` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `f923627f` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `4b16bd34` calls CustomFormatService.Delete (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:115`)
+        - `88ded26c` reads CustomFormats, only if `foreach (var id in ids)` — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:88`)
+        - `e43fdd99` sends CustomFormatDeletedEvent, only if `foreach (var id in ids)` — ends: message, CustomFormatDeletedEvent (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:91`)
+        - `d847db89` calls IEventAggregator.PublishEvent, only if `foreach (var id in ids)` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:91`)
+        - `ad87ca03` saves CustomFormats, only if `foreach (var id in ids)` — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:93`)
+        - `bb856eed` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:96`)
+      - `5ad2f2b4` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:117`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

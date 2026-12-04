@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "004df20c561e",
-      "step": 1
+      "step": "8779a92e"
     }
   ],
   "guesses": [],
@@ -26,15 +26,15 @@
   "links": [
     {
       "ref": "b9d8df6f8083",
-      "step": 2
+      "step": "2cece013"
     },
     {
       "ref": "7a7a0c066b98",
-      "step": 3
+      "step": "8a204d12"
     },
     {
       "ref": "2f7c569f5878",
-      "step": 4
+      "step": "8848a351"
     }
   ],
   "name": "DiskProviderBase.FileGetLastWrite",
@@ -76,25 +76,25 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8779a92e",
       "ref": "65af85773818"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8779a92e",
+      "id": "2cece013",
       "ref": "d3a1e76f5ce2"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8779a92e",
+      "id": "8a204d12",
       "ref": "968a1b7836f6"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "8779a92e",
+      "id": "8848a351",
       "ref": "1bd8f9c62978"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

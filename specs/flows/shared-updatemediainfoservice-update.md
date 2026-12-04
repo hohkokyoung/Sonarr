@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:59`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–31 in [`part-54c66dda2de1`](pieces/part-54c66dda2de1.md); each part lists their guesses and links too
+- **Shared steps:** under `f362411d` in [`part-5b0c3efe`](pieces/part-5b0c3efe.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,12 +14,12 @@
 
 ## Steps
 
-- 1. calls UpdateMediaInfoService.UpdateMediaInfo, only if `!_configService.EnableMediaInfo` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:67`)
-  - steps 2–31: the same in other flows, written once in [`part-54c66dda2de1`](pieces/part-54c66dda2de1.md), where step 1 is step 2 here
+- `f362411d` calls UpdateMediaInfoService.UpdateMediaInfo, only if `!_configService.EnableMediaInfo` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:67`)
+  - the steps under `f362411d` are the same in other flows, written once in [`part-5b0c3efe`](pieces/part-5b0c3efe.md)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 4 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `85c10ffc` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 

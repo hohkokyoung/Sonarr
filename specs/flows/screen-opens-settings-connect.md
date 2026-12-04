@@ -7,38 +7,7 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /settings/connect
-- **Shared steps:** 15–32 in [`part-2650c4307e71`](pieces/part-2650c4307e71.md), 68–73 in [`part-b420cc738f6f`](pieces/part-b420cc738f6f.md), 115–119 in [`part-b4319a79a053`](pieces/part-b4319a79a053.md); each part lists their guesses and links too
-
-## Guesses
-
-- 🟡 8 guesses, each because: 8 endpoints fit (GET /api/v5/AutoTagging/schema and GET /api/v5/Connection/schema and GET /api/v5/CustomFormat/schema …)
-  - step 56: calls GET {base}/api/v5/{*}/schema
-  - step 62: calls GET {base}/api/v5/{*}/schema
-  - step 96: calls GET {base}/api/v5/{*}/schema
-  - step 106: calls GET {base}/api/v5/{*}/schema
-  - step 108: calls GET {base}/api/v5/{*}/schema
-  - step 110: calls GET {base}/api/v5/{*}/schema
-  - step 112: calls GET {base}/api/v5/{*}/schema
-  - step 114: calls GET {base}/api/v5/{*}/schema
-- 🟡 2 guesses, each because: one of 2: IndexerFactory.GetDefaultDefinitions, ProviderFactory.GetDefaultDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 65: calls IndexerFactory.GetDefaultDefinitions
-  - step 67: calls ProviderFactory.GetDefaultDefinitions
-- 🟡 12 guesses, each because: one of 6: ProviderResourceMapper.ToResource, ConnectionResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 74: calls ProviderResourceMapper.ToResource
-  - step 76: calls ConnectionResourceMapper.ToResource
-  - step 78: calls DownloadClientResourceMapper.ToResource
-  - step 80: calls ImportListResourceMapper.ToResource
-  - step 82: calls IndexerResourceMapper.ToResource
-  - step 84: calls MetadataResourceMapper.ToResource
-  - step 89: calls ProviderResourceMapper.ToResource
-  - step 90: calls ConnectionResourceMapper.ToResource
-  - step 91: calls DownloadClientResourceMapper.ToResource
-  - step 92: calls ImportListResourceMapper.ToResource
-  - step 93: calls IndexerResourceMapper.ToResource
-  - step 94: calls MetadataResourceMapper.ToResource
-- 🟡 2 guesses, each because: one of 2: IndexerFactory.GetPresetDefinitions, ProviderFactory.GetPresetDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 86: calls IndexerFactory.GetPresetDefinitions
-  - step 88: calls ProviderFactory.GetPresetDefinitions
+- **Shared steps:** under `60a2e5a5` in [`part-b30e5ef5`](pieces/part-b30e5ef5.md), under `c0e304c6` in [`part-e8b97ee7`](pieces/part-e8b97ee7.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -49,128 +18,73 @@
 
 ## Steps
 
-- 1. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:12`)
-- 2. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:16`)
-- 3. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:17`)
-- 4. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:22`)
-- 5. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:23`)
-- 6. shows Notifications (`frontend/src/Settings/Notifications/NotificationSettings.tsx:26`)
-  - 7. runs on open: useConnections (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:13`)
-    - 8. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Notifications/useConnections.ts:80`)
-  - 9. runs on open: useSortedConnections (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:14`)
-    - 10. calls useConnections — as in step 7 (`frontend/src/Settings/Notifications/useConnections.ts:74`)
-    - 11. calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/Notifications/useConnections.ts:76`)
-  - 12. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:46`)
-  - 13. shows Notification (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:53`)
-    - 14. runs on open: useTagList (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:45`)
-      - steps 15–32: the same in other flows, written once in [`part-2650c4307e71`](pieces/part-2650c4307e71.md), where step 1 is step 15 here
-    - 33. runs on open: useDeleteConnection (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:46`)
-      - 34. calls useDeleteProvider — ends: hub, useDeleteProvider: shared code used by 11 places (`frontend/src/Settings/Notifications/useConnections.ts:123`)
-    - 35. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:90`)
-    - 36. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:95`)
-    - 37. calls translate, only if `supportsOnGrab && onGrab` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:101`)
-    - 38. calls translate, only if `supportsOnDownload && onDownload` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:107`)
-    - 39. calls translate, only if `supportsOnUpgrade && onDownload && onUpgrade` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:113`)
-    - 40. calls translate, only if `supportsOnImportComplete && onImportComplete` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:119`)
-    - 41. calls translate, only if `supportsOnRename && onRename` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:125`)
-    - 42. calls translate, only if `supportsOnHealthIssue && onHealthIssue` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:131`)
-    - 43. calls translate, only if `supportsOnHealthRestored && onHealthRestored` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:137`)
-    - 44. calls translate, only if `supportsOnApplicationUpdate && onApplicationUpdate` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:143`)
-    - 45. calls translate, only if `supportsOnSeriesAdd && onSeriesAdd` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:149`)
-    - 46. calls translate, only if `supportsOnSeriesDelete && onSeriesDelete` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:155`)
-    - 47. calls translate, only if `supportsOnEpisodeFileDelete && onEpisodeFileDelete` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:161`)
-    - 48. calls translate, only if `supportsOnEpisodeFileDeleteForUpgrade &&
+- `404c8dc7` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:12`)
+- `1a059e80` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:16`)
+- `dc62e510` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:17`)
+- `843cdbcb` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:22`)
+- `25c2c8fa` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/NotificationSettings.tsx:23`)
+- `a1d733e3` shows Notifications (`frontend/src/Settings/Notifications/NotificationSettings.tsx:26`)
+  - `71d86c90` runs on open: useConnections (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:13`)
+    - `8c68c3c8` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Notifications/useConnections.ts:80`)
+  - `dbaba1e8` runs on open: useSortedConnections (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:14`)
+    - `882c8902` calls useConnections — as in step `71d86c90` (`frontend/src/Settings/Notifications/useConnections.ts:74`)
+    - `a1e0d8be` calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/Notifications/useConnections.ts:76`)
+  - `6627d438` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:46`)
+  - `4d972569` shows Notification (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:53`)
+    - `60a2e5a5` runs on open: useTagList (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:45`)
+      - the steps under `60a2e5a5` are the same in other flows, written once in [`part-b30e5ef5`](pieces/part-b30e5ef5.md)
+    - `f20475ba` runs on open: useDeleteConnection (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:46`)
+      - `47cd5445` calls useDeleteProvider — ends: hub, useDeleteProvider: shared code used by 11 places (`frontend/src/Settings/Notifications/useConnections.ts:123`)
+    - `a4d5a052` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:90`)
+    - `9213c92f` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:95`)
+    - `8b3f1daf` calls translate, only if `supportsOnGrab && onGrab` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:101`)
+    - `a99da925` calls translate, only if `supportsOnDownload && onDownload` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:107`)
+    - `d44d1d0f` calls translate, only if `supportsOnUpgrade && onDownload && onUpgrade` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:113`)
+    - `c2cb58a8` calls translate, only if `supportsOnImportComplete && onImportComplete` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:119`)
+    - `5c95668f` calls translate, only if `supportsOnRename && onRename` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:125`)
+    - `5503e1eb` calls translate, only if `supportsOnHealthIssue && onHealthIssue` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:131`)
+    - `d57bade0` calls translate, only if `supportsOnHealthRestored && onHealthRestored` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:137`)
+    - `dbf5481c` calls translate, only if `supportsOnApplicationUpdate && onApplicationUpdate` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:143`)
+    - `a16ca34e` calls translate, only if `supportsOnSeriesAdd && onSeriesAdd` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:149`)
+    - `b370553d` calls translate, only if `supportsOnSeriesDelete && onSeriesDelete` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:155`)
+    - `30581fc4` calls translate, only if `supportsOnEpisodeFileDelete && onEpisodeFileDelete` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:161`)
+    - `73452ebb` calls translate, only if `supportsOnEpisodeFileDeleteForUpgrade &&
         onEpisodeFileDelete &&
         onEpisodeFileDeleteForUpgrade` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:169`)
-    - 49. calls translate, only if `supportsOnManualInteractionRequired && onManualInteractionRequired` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:175`)
-    - 50. shows EditNotificationModal (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:182`)
-      - 51. shows EditNotificationModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModal.tsx:19`)
-        - 52. runs on open: useShowAdvancedSettings (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:39`)
-        - 53. runs on open: useManageConnection (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:52`)
-          - 54. calls useSelectedSchema (`frontend/src/Settings/Notifications/useConnections.ts:89`)
-            - 55. calls useProviderSchema (`frontend/src/Settings/useProviderSchema.ts:39`)
-              - 56. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 57. runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
-                  - 58. runs first: RestController.OnActionExecuting — as in step 18 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                  - 59. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                  - 60. calls AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                    - 61. calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingSpecificationSchema.cs:28`)
-              - 62. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 63. runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                  - 64. runs first: RestController.OnActionExecuting — as in step 18 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                  - 65. calls IndexerFactory.GetDefaultDefinitions 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - 66. calls ProviderFactory.GetDefaultDefinitions — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
-                  - 67. calls ProviderFactory.GetDefaultDefinitions 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - steps 68–73: the same in other flows, written once in [`part-b420cc738f6f`](pieces/part-b420cc738f6f.md), where step 1 is step 68 here
-                  - 74. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 75. calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:37`)
-                  - 76. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 77. calls ProviderResourceMapper.ToResource — as in step 74 (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
-                  - 78. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 79. calls ProviderResourceMapper.ToResource — as in step 74 (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
-                  - 80. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 81. calls ProviderResourceMapper.ToResource — as in step 74 (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
-                  - 82. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 83. calls ProviderResourceMapper.ToResource — as in step 74 (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
-                  - 84. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 85. calls ProviderResourceMapper.ToResource — as in step 74 (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
-                  - 86. calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                    - 87. calls ProviderFactory.GetPresetDefinitions — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
-                  - 88. calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                  - 89. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 74 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 90. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 76 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 91. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 78 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 92. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 80 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 93. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 82 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 94. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — as in step 84 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                  - 95. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
-              - 96. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 97. runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
-                  - 98. runs first: RestController.OnActionExecuting — as in step 18 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                  - 99. calls CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
-                    - 100. calls SchemaBuilder.ToSchema — ends: depth, 8 real calls; not walked: SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31`)
-                  - 101. calls CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
-                    - 102. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:192`)
-                    - 103. calls CustomFormatSpecificationBase.Clone, only if `foreach (var condition in format.Specifications)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationBase.Clone (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:197`)
-                  - 104. calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — as in step 99 (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
-                  - 105. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
-              - 106. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 107. runs ProviderControllerBase.GetTemplates — as in step 63 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 108. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 109. runs ProviderControllerBase.GetTemplates — as in step 63 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 110. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 111. runs ProviderControllerBase.GetTemplates — as in step 63 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 112. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - 113. runs ProviderControllerBase.GetTemplates — as in step 63 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-              - 114. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                - steps 115–119: the same in other flows, written once in [`part-b4319a79a053`](pieces/part-b4319a79a053.md), where step 1 is step 115 here
-          - 120. calls useManageProviderSettings, only if `selectedSchema && !schema` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/Notifications/useConnections.ts:95`)
-        - 121. runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:54`)
-          - 122. runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
-        - 123. runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:85`)
-        - 124. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:95`)
-        - 125. calls translate, only if `id` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:96`)
-        - 126. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:110`)
-        - 127. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:139`)
-        - 128. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:141`)
-        - 129. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:159`)
-        - 130. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:170`)
-        - 131. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:173`)
-        - 132. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:180`)
-    - 133. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:192`)
-    - 134. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:193`)
-    - 135. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:194`)
-  - 136. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:57`)
-  - 137. shows EditNotificationModal — as in step 50 (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:68`)
+    - `7a260a19` calls translate, only if `supportsOnManualInteractionRequired && onManualInteractionRequired` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:175`)
+    - `b7423c4c` shows EditNotificationModal (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:182`)
+      - `c03277ee` shows EditNotificationModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModal.tsx:19`)
+        - `b8514566` runs on open: useShowAdvancedSettings (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:39`)
+        - `1c00181f` runs on open: useManageConnection (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:52`)
+          - `c0e304c6` calls useSelectedSchema (`frontend/src/Settings/Notifications/useConnections.ts:89`)
+            - the steps under `c0e304c6` are the same in other flows, written once in [`part-e8b97ee7`](pieces/part-e8b97ee7.md)
+          - `127458e6` calls useManageProviderSettings, only if `selectedSchema && !schema` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/Notifications/useConnections.ts:95`)
+        - `64881582` runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:54`)
+          - `47cd4c9e` runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
+        - `218b10b7` runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:85`)
+        - `167ec367` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:95`)
+        - `cd9ad2f4` calls translate, only if `id` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:96`)
+        - `ebbb474c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:110`)
+        - `0f6d0b7f` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:139`)
+        - `249482b6` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:141`)
+        - `0a4f5537` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:159`)
+        - `1299a4d4` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:170`)
+        - `6f10156b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:173`)
+        - `6527a8b9` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:180`)
+    - `056d35b1` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:192`)
+    - `1b82fc0b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:193`)
+    - `15656a99` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notification.tsx:194`)
+  - `8c1769b1` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:57`)
+  - `f2767d0e` shows EditNotificationModal — as in step `b7423c4c` (`frontend/src/Settings/Notifications/Notifications/Notifications.tsx:68`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 20 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 20 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 26 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws Error, only if `selectedSchema && !schema`, in step 53 (`frontend/src/Settings/Notifications/useConnections.ts:92`)
-- throws Error, only if `!selected`, in step 54 (`frontend/src/Settings/useProviderSchema.ts:51`)
-- throws Error, only if `!preset`, in step 54 (`frontend/src/Settings/useProviderSchema.ts:68`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws Error, only if `selectedSchema && !schema`, in step `1c00181f` (`frontend/src/Settings/Notifications/useConnections.ts:92`)
+- throws Error, only if `!selected`, in step `c0e304c6` (`frontend/src/Settings/useProviderSchema.ts:51`)
+- throws Error, only if `!preset`, in step `c0e304c6` (`frontend/src/Settings/useProviderSchema.ts:68`)
 
 ## Scenarios
 
@@ -208,13 +122,6 @@
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Settings/Notifications/Notifications/Notification.tsx:161) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Settings/Notifications/Notifications/Notification.tsx:169) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Settings/Notifications/Notifications/Notification.tsx:175) → [`shared-translate`](shared-translate.md)
-- Stops here: 8 calls deep; SchemaBuilder.ToSchema's own walk continues it (src/Sonarr.Api.V5/AutoTagging/AutoTaggingSpecificationSchema.cs:28) → [`shared-schemabuilder-toschema`](shared-schemabuilder-toschema.md)
-- Stops here: 8 calls deep; ProviderFactory.GetDefaultDefinitions's own walk continues it (src/NzbDrone.Core/Indexers/IndexerFactory.cs:47) → [`shared-providerfactory-getdefaultdefinitions`](shared-providerfactory-getdefaultdefinitions.md)
-- Stops here: 8 calls deep; SchemaBuilder.ToSchema's own walk continues it (src/Sonarr.Api.V5/Provider/ProviderResource.cs:37) → [`shared-schemabuilder-toschema`](shared-schemabuilder-toschema.md)
-- Stops here: 8 calls deep; ProviderFactory.GetPresetDefinitions's own walk continues it (src/NzbDrone.Core/Indexers/IndexerFactory.cs:52) → [`shared-providerfactory-getpresetdefinitions`](shared-providerfactory-getpresetdefinitions.md)
-- Stops here: 8 calls deep; SchemaBuilder.ToSchema's own walk continues it (src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31) → [`shared-schemabuilder-toschema`](shared-schemabuilder-toschema.md)
-- Stops here: shared code used by 13 places; ICustomFormatService.All's own walk continues it (src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:192) → [`shared-customformatservice-all`](shared-customformatservice-all.md)
-- Stops here: 8 calls deep; CustomFormatSpecificationBase.Clone's own walk continues it (src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:197) → [`shared-customformatspecificationbase-clone`](shared-customformatspecificationbase-clone.md)
 - Stops here: shared code used by 11 places; useManageProviderSettings's own walk continues it (frontend/src/Settings/Notifications/useConnections.ts:95) → [`shared-usemanageprovidersettings--declared`](shared-usemanageprovidersettings--declared.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:95) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:96) → [`shared-translate`](shared-translate.md)

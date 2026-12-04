@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "7e8da1e715a8",
-      "step": 2
+      "step": "352fa92c"
     }
   ],
   "name": "TorznabRssParser.GetSeeders",
@@ -44,23 +44,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e76b1d5f",
       "ref": "f2037f0ce847"
     },
     {
-      "n": 2,
+      "id": "352fa92c",
       "ref": "036fddcc4ac6"
     },
     {
-      "n": 3,
+      "id": "b7ad49c2",
       "ref": "2a06a492885c"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "b7ad49c2",
+      "id": "8b0d0b8f",
       "ref": "1cad829722cf"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

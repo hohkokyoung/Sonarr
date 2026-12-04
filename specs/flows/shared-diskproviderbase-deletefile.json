@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "f0b7e3320e64",
-      "step": 1
+      "step": "68896fa8"
     },
     {
       "ref": "00cc8ea38a41",
-      "step": 2
+      "step": "be0ddd82"
     }
   ],
   "name": "DiskProviderBase.DeleteFile",
@@ -48,22 +48,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "68896fa8",
       "ref": "68d6ec5bee7b"
     },
     {
-      "n": 2,
+      "id": "be0ddd82",
       "ref": "568b8c1a3b32"
     },
     {
-      "n": 3,
+      "id": "7fba926c",
       "ref": "5bf29772ddc6"
     },
     {
-      "n": 4,
+      "id": "c39fe1da",
       "ref": "5a86ca485c53"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

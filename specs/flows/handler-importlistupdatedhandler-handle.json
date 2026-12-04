@@ -13,11 +13,11 @@
   "guesses": [
     {
       "ref": "630ac4afee43",
-      "step": 1
+      "step": "3cebcd1f"
     },
     {
       "ref": "9d2a5763faf9",
-      "step": 1
+      "step": "3cebcd1f"
     }
   ],
   "handled": [],
@@ -28,7 +28,7 @@
   "links": [
     {
       "ref": "f1f61c3f6abe",
-      "step": 1
+      "step": "3cebcd1f"
     }
   ],
   "name": "ImportListUpdatedHandler.Handle on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -57,10 +57,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3cebcd1f",
       "ref": "1528a224dd83"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

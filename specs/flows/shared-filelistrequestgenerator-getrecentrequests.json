@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "0dba04746459",
-      "step": 2
+      "step": "4a12cb94"
     },
     {
       "ref": "ed0be3b7efc7",
-      "step": 3
+      "step": "df59d5c6"
     }
   ],
   "name": "FileListRequestGenerator.GetRecentRequests",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6978be55",
       "ref": "df24f2f4958d"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "6978be55",
+      "id": "4a12cb94",
       "ref": "fc81461c3d63"
     },
     {
-      "n": 3,
+      "id": "df59d5c6",
       "ref": "e776466e347d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -8,20 +8,20 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerErrorButton onPress (frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:168)
 - **Inputs:** ConnectionResource.IncludeHealthWarnings, ConnectionResource.Link, ConnectionResource.OnApplicationUpdate, ConnectionResource.OnDownload, ConnectionResource.OnEpisodeFileDelete, ConnectionResource.OnEpisodeFileDeleteForUpgrade, ConnectionResource.OnGrab, ConnectionResource.OnHealthIssue, ConnectionResource.OnHealthRestored, ConnectionResource.OnImportComplete, ConnectionResource.OnManualInteractionRequired, ConnectionResource.OnRename, ConnectionResource.OnSeriesAdd, ConnectionResource.OnSeriesDelete, ConnectionResource.OnUpgrade, ConnectionResource.SupportsOnApplicationUpdate, ConnectionResource.SupportsOnDownload, ConnectionResource.SupportsOnEpisodeFileDelete, ConnectionResource.SupportsOnEpisodeFileDeleteForUpgrade, ConnectionResource.SupportsOnGrab, ConnectionResource.SupportsOnHealthIssue, ConnectionResource.SupportsOnHealthRestored, ConnectionResource.SupportsOnImportComplete, ConnectionResource.SupportsOnManualInteractionRequired, ConnectionResource.SupportsOnRename, ConnectionResource.SupportsOnSeriesAdd, ConnectionResource.SupportsOnSeriesDelete, ConnectionResource.SupportsOnUpgrade, ConnectionResource.TestCommand, DownloadClientResource.Enable, DownloadClientResource.Priority, DownloadClientResource.Protocol, DownloadClientResource.RemoveCompletedDownloads, DownloadClientResource.RemoveFailedDownloads, ImportListResource.EnableAutomaticAdd, ImportListResource.Language, ImportListResource.ListOrder, ImportListResource.ListType, ImportListResource.MinRefreshInterval, ImportListResource.MonitorNewItems, ImportListResource.QualityProfileId, ImportListResource.RootFolderPath, ImportListResource.SearchForMissingEpisodes, ImportListResource.SeasonFolder, ImportListResource.SeriesType, ImportListResource.ShouldMonitor, ImportListResource.TagExisting, IndexerResource.DownloadClientId, IndexerResource.EnableAutomaticSearch, IndexerResource.EnableInteractiveSearch, IndexerResource.EnableRss, IndexerResource.Priority, IndexerResource.Protocol, IndexerResource.SeasonSearchMaximumSingleEpisodeAge, IndexerResource.SupportsRss, IndexerResource.SupportsSearch, MetadataResource.Enable
-- **Shared steps:** 7–966 in [`part-bccb7c117815`](pieces/part-bccb7c117815.md); each part lists their guesses and links too
+- **Shared steps:** under `2685d965` in [`part-1a515cd4`](pieces/part-1a515cd4.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 5: runs useTestProvider's own work, through a library callback: useTestProvider.test reaches no server work itself; what useTestProvider hands a library (a mutation's function) may run when it's called
-- 🟡 step 6: calls POST {base}/api/v5/connection/test: the URL is a parameter: one of 11 values its callers pass, this one given in useManageConnection
+- 🟡 step `149d3f29`: runs useTestProvider's own work, through a library callback: useTestProvider.test reaches no server work itself; what useTestProvider hands a library (a mutation's function) may run when it's called
+- 🟡 step `2685d965`: calls POST {base}/api/v5/connection/test: the URL is a parameter: one of 11 values its callers pass, this one given in useManageConnection
 
 ## Can't be followed
 
-- ❓ step 23: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
-- ❓ step 63: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
-- ❓ step 765: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27`)
-- ❓ step 783: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
-- ❓ step 917: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
+- ❓ step `b185a448`: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
+- ❓ step `a4f108dd`: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
+- ❓ step `fd86f353`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27`)
+- ❓ step `82dee28c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
+- ❓ step `497609ba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
 
 ## Checks
 
@@ -382,32 +382,32 @@
 
 ## Steps
 
-- 1. calls useManageProviderSettings.testProvider (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:78`)
-  - 2. calls isProviderWithFields (`frontend/src/Settings/useProviderSettings.ts:328`)
-  - 3. calls getValidationFailures (`frontend/src/Settings/useProviderSettings.ts:349`)
-  - 4. calls useTestProvider.test (`frontend/src/Settings/useProviderSettings.ts:355`)
-    - 5. runs useTestProvider's own work, through a library callback 🟡 (`frontend/src/Settings/useProviderSettings.ts:355`)
-      - 6. calls POST {base}/api/v5/connection/test 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:159`)
-        - steps 7–966: the same in other flows, written once in [`part-bccb7c117815`](pieces/part-bccb7c117815.md), where step 1 is step 7 here
-      - 967. calls getQueryPath, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:160`)
-      - 968. calls getQueryString, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:160`)
+- `1cdd9989` calls useManageProviderSettings.testProvider (`frontend/src/Settings/Notifications/Notifications/EditNotificationModalContent.tsx:78`)
+  - `6a29dbec` calls isProviderWithFields (`frontend/src/Settings/useProviderSettings.ts:328`)
+  - `f16e2fe2` calls getValidationFailures (`frontend/src/Settings/useProviderSettings.ts:349`)
+  - `ef5a00ab` calls useTestProvider.test (`frontend/src/Settings/useProviderSettings.ts:355`)
+    - `149d3f29` runs useTestProvider's own work, through a library callback 🟡 (`frontend/src/Settings/useProviderSettings.ts:355`)
+      - `2685d965` calls POST {base}/api/v5/connection/test 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:159`)
+        - the steps under `2685d965` are the same in other flows, written once in [`part-1a515cd4`](pieces/part-1a515cd4.md)
+      - `e9d7f456` calls getQueryPath, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:160`)
+      - `40a39c8e` calls getQueryString, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:160`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 10 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 10 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 16 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 44 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
-- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step 222 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
-- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step 222 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
-- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.NotFound`, in step 760 (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:99`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
+- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
+- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.NotFound`, in step `1785a5ba` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:99`)
 
 ## Handled errors
 
-- throws DownloadClientAuthenticationException, in step 343 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:45`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
-- throws an exception, in step 512 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:434`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
-- throws GotifyException, in step 774 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
-- throws GotifyException, in step 774 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
+- throws DownloadClientAuthenticationException, in step `8fa43103` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:45`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
+- throws an exception, in step `fa23c3f1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:434`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
+- throws GotifyException, in step `e338919d` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
+- throws GotifyException, in step `e338919d` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
 
 ## Scenarios
 

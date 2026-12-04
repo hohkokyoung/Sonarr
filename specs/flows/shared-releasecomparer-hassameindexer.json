@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "2445ba2d77cb",
-      "step": 1
+      "step": "ac5077cc"
     }
   ],
   "name": "ReleaseComparer.HasSameIndexer",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ac5077cc",
       "ref": "446cffeb7a05"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

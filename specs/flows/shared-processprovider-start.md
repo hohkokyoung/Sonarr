@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
+- `0323c2b3` calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
 
 ## Early exits
 

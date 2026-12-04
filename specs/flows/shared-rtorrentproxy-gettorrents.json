@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "d3b82c258ccd",
-      "step": 1
+      "step": "da25bf46"
     }
   ],
   "guesses": [],
@@ -26,15 +26,15 @@
   "links": [
     {
       "ref": "2055f6be0f8f",
-      "step": 2
+      "step": "8ac72684"
     },
     {
       "ref": "b888e23fe537",
-      "step": 3
+      "step": "d0d51d77"
     },
     {
       "ref": "25bb312a63f3",
-      "step": 7
+      "step": "2c560aa2"
     }
   ],
   "name": "RTorrentProxy.GetTorrents",
@@ -76,50 +76,50 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "da25bf46",
       "ref": "99163a38de8d"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "da25bf46",
+      "id": "8ac72684",
       "ref": "d71432baf60c"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "da25bf46",
+      "id": "d0d51d77",
       "ref": "cc6b7eb3d5e9"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "da25bf46",
+      "id": "f84a7539",
       "ref": "1115b09a2ea2"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "f84a7539",
+      "id": "133cbf56",
       "ref": "5c56abbd63db"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "133cbf56",
+      "id": "22b636b2",
       "ref": "3618c2a8e629"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "da25bf46",
+      "id": "2c560aa2",
       "ref": "4bfcf1e96ee9"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "da25bf46",
+      "id": "91395662",
       "ref": "9d4ab4e5e733"
     }
   ],
   "unknowns": [
     {
       "ref": "1fd525a745fe",
-      "step": 8
+      "step": "91395662"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:28`)
-- 2. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:38`)
-- 3. calls ILocalizationService.GetLocalizedString, only if `jackettAllProviders.Empty()` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:46`)
+- `0fe50867` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:28`)
+- `c455f335` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:38`)
+- `8ee84b51` calls ILocalizationService.GetLocalizedString, only if `jackettAllProviders.Empty()` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:46`)
 
 ## Scenarios
 

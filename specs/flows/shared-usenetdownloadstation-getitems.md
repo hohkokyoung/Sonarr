@@ -6,11 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:60`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–11 in [`part-fdc04c094150`](pieces/part-fdc04c094150.md), 13–63 in [`part-b882b7f79d66`](pieces/part-b882b7f79d66.md), 83–88 in [`part-3b46633f17d3`](pieces/part-3b46633f17d3.md); each part lists their guesses and links too
+- **Shared steps:** under `368acf5e` in [`part-c4524ee8`](pieces/part-c4524ee8.md), under `0e6d7505` in [`part-3427729b`](pieces/part-3427729b.md); each part lists their guesses and links too
+
+## Guesses
+
+- 🟡 2 guesses, each because: one of 2: DownloadStationTaskProxyV1.GetTasks, DownloadStationTaskProxyV2.GetTasks; which one runs depends on the IDownloadStationTaskProxy the call is made on at run time
+  - step `2cc5348f`: calls DownloadStationTaskProxyV1.GetTasks
+  - step `8c2b11f9`: calls DownloadStationTaskProxyV2.GetTasks
 
 ## Can't be followed
 
-- ❓ step 52: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
+- ❓ step `d4f6b599`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
 
 ## Checks
 
@@ -19,44 +25,53 @@
 
 ## Steps
 
-- 1. calls UsenetDownloadStation.GetTasks (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:62`)
-  - steps 2–11: the same in other flows, written once in [`part-fdc04c094150`](pieces/part-fdc04c094150.md), where step 1 is step 2 here
-- 12. calls SerialNumberProvider.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:63`)
-  - steps 13–63: the same in other flows, written once in [`part-b882b7f79d66`](pieces/part-b882b7f79d66.md), where step 1 is step 13 here
-- 64. calls UsenetDownloadStation.GetRemainingSize, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:76`)
-  - 65. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:363`)
-- 66. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var nzb in nzbTasks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:83`)
-- 67. calls OsPath.Contains, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:85`)
-  - 68. calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) (`src/NzbDrone.Common/Disk/OsPath.cs:351`)
-  - 69. calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) — as in step 68 (`src/NzbDrone.Common/Disk/OsPath.cs:352`)
-- 70. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:90`)
-- 71. calls DownloadClientItemClientInfo.FromDownloadClient, only if `foreach (var nzb in nzbTasks)` — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:102`)
-- 72. calls UsenetDownloadStation.CreateDownloadId, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:103`)
-- 73. calls UsenetDownloadStation.GetStatus, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:107`)
-  - 74. calls UsenetDownloadStation.GetRemainingSize, only if `task.Status` — as in step 64 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:346`)
-- 75. calls UsenetDownloadStation.GetMessage, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:108`)
-  - 76. calls ILocalizationService.GetLocalizedString, only if `task.Status == DownloadStationTaskStatus.Extracting` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:325`)
-- 77. calls UsenetDownloadStation.GetRemainingTime, only if `item.Status != DownloadItemStatus.Paused` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:115`)
-- 78. calls UsenetDownloadStation.GetOutputPath, only if `item.Status == DownloadItemStatus.Completed || item.Status == DownloadItemStatus.Failed` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:120`)
-  - 79. calls SharedFolderResolver.RemapToFullPath (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:131`)
-    - 80. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
-    - 81. calls SharedFolderResolver.GetPhysicalPath, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
-      - 82. calls FileStationProxy.GetSharedFolderMapping (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:34`)
-        - steps 83–88: the same in other flows, written once in [`part-3b46633f17d3`](pieces/part-3b46633f17d3.md), where step 1 is step 83 here
-  - 89. calls IRemotePathMappingService.RemapRemoteToLocal — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:133`)
+- `ab1d7a5f` calls UsenetDownloadStation.GetTasks (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:62`)
+  - `2cc5348f` calls DownloadStationTaskProxyV1.GetTasks 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:57`)
+    - `474c3a87` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:55`)
+    - `bc6fcbef` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:56`)
+    - `2b743295` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:58`)
+  - `8c2b11f9` calls DownloadStationTaskProxyV2.GetTasks 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:57`)
+    - `564f2b2f` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:65`)
+    - `37eda47a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:66`)
+    - `8427111c` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:68`)
+    - `0e2b0f6c` calls HttpRequestBuilder.AddQueryParam, only if `response.Success && response.Data.Total > 0` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:72`)
+    - `7ec7ffef` calls DiskStationProxyBase.ProcessRequest, only if `response.Success && response.Data.Total > 0` — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:73`)
+- `368acf5e` calls SerialNumberProvider.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:63`)
+  - the steps under `368acf5e` are the same in other flows, written once in [`part-c4524ee8`](pieces/part-c4524ee8.md)
+- `0f2ca84a` calls UsenetDownloadStation.GetRemainingSize, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:76`)
+  - `66c13267` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:363`)
+- `2b72bbc5` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var nzb in nzbTasks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:83`)
+- `24a4fa13` calls OsPath.Contains, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:85`)
+  - `52357f41` calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) (`src/NzbDrone.Common/Disk/OsPath.cs:351`)
+  - `c150e8d1` calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) — as in step `52357f41` (`src/NzbDrone.Common/Disk/OsPath.cs:352`)
+- `63e87d67` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:90`)
+- `4ab831db` calls DownloadClientItemClientInfo.FromDownloadClient, only if `foreach (var nzb in nzbTasks)` — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:102`)
+- `fe29b8d3` calls UsenetDownloadStation.CreateDownloadId, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:103`)
+- `334a81f2` calls UsenetDownloadStation.GetStatus, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:107`)
+  - `610507d4` calls UsenetDownloadStation.GetRemainingSize, only if `task.Status` — as in step `0f2ca84a` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:346`)
+- `3ebb18a7` calls UsenetDownloadStation.GetMessage, only if `foreach (var nzb in nzbTasks)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:108`)
+  - `595e6ea0` calls ILocalizationService.GetLocalizedString, only if `task.Status == DownloadStationTaskStatus.Extracting` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:325`)
+- `7a971131` calls UsenetDownloadStation.GetRemainingTime, only if `item.Status != DownloadItemStatus.Paused` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:115`)
+- `3bf7f5b2` calls UsenetDownloadStation.GetOutputPath, only if `item.Status == DownloadItemStatus.Completed || item.Status == DownloadItemStatus.Failed` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:120`)
+  - `35470964` calls SharedFolderResolver.RemapToFullPath (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:131`)
+    - `b3b8cd25` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
+    - `e2013aa7` calls SharedFolderResolver.GetPhysicalPath, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
+      - `0e6d7505` calls FileStationProxy.GetSharedFolderMapping (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:34`)
+        - the steps under `0e6d7505` are the same in other flows, written once in [`part-3427729b`](pieces/part-3427729b.md)
+  - `933b9349` calls IRemotePathMappingService.RemapRemoteToLocal — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:133`)
 
 ## Early exits
 
-- throws an exception, only if `(Exception ex)`, in step 12 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`)
-- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step 17 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
-- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step 21 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
-- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
-- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
-- throws an exception, only if `(Exception ex)`, in step 81 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`)
+- throws an exception, only if `(Exception ex)`, in step `368acf5e` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`)
+- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step `ecb0771f` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
+- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
+- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
+- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
+- throws an exception, only if `(Exception ex)`, in step `e2013aa7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`)
 
 ## Scenarios
 
@@ -74,6 +89,14 @@
 
 ## Links
 
+- Stops here: shared code used by 11 places; DiskStationProxyBase.BuildRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:55) → [`shared-diskstationproxybase-buildrequest`](shared-diskstationproxybase-buildrequest.md)
+- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:56) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
+- Stops here: shared code used by 11 places; DiskStationProxyBase.ProcessRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:58) → [`shared-diskstationproxybase-processrequest-2`](shared-diskstationproxybase-processrequest-2.md)
+- Stops here: shared code used by 11 places; DiskStationProxyBase.BuildRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:65) → [`shared-diskstationproxybase-buildrequest`](shared-diskstationproxybase-buildrequest.md)
+- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:66) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
+- Stops here: shared code used by 11 places; DiskStationProxyBase.ProcessRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:68) → [`shared-diskstationproxybase-processrequest-2`](shared-diskstationproxybase-processrequest-2.md)
+- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:72) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
+- Stops here: shared code used by 11 places; DiskStationProxyBase.ProcessRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:73) → [`shared-diskstationproxybase-processrequest-2`](shared-diskstationproxybase-processrequest-2.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:363) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:83) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:90) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)

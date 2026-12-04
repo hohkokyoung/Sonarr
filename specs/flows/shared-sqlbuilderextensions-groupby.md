@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls TableMapper.TableNameMapping — ends: hub, TableMapper.TableNameMapping: shared code used by 15 places (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:90`)
-- 2. calls MappingExtensions.GetMemberName (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:91`)
-- 3. calls SqlBuilder.GroupBy (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:92`)
-  - 4. calls SqlBuilder.AddClause — ends: hub, SqlBuilder.AddClause: shared code used by 12 places (`src/NzbDrone.Core/Datastore/SqlBuilder.cs:56`)
+- `cdcf1934` calls TableMapper.TableNameMapping — ends: hub, TableMapper.TableNameMapping: shared code used by 15 places (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:90`)
+- `453bae7e` calls MappingExtensions.GetMemberName (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:91`)
+- `f7e0e407` calls SqlBuilder.GroupBy (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:92`)
+  - `0021519c` calls SqlBuilder.AddClause — ends: hub, SqlBuilder.AddClause: shared code used by 12 places (`src/NzbDrone.Core/Datastore/SqlBuilder.cs:56`)
 
 ## Scenarios
 

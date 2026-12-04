@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "e4329527fc13",
-      "step": 1
+      "step": "e747b2a0"
     }
   ],
   "name": "Nzbget.GetCategories",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e747b2a0",
       "ref": "92c215b20b32"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

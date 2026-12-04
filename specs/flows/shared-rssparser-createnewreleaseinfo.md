@@ -10,13 +10,13 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: RssParser.CreateNewReleaseInfo, TorrentRssParser.CreateNewReleaseInfo; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.CreateNewReleaseInfo
-  - step 2: runs TorrentRssParser.CreateNewReleaseInfo
+  - step `5b7911d1`: runs RssParser.CreateNewReleaseInfo
+  - step `a795627e`: runs TorrentRssParser.CreateNewReleaseInfo
 
 ## Steps
 
-- 1. runs RssParser.CreateNewReleaseInfo 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:117`)
-- 2. runs TorrentRssParser.CreateNewReleaseInfo 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:47`)
+- `5b7911d1` runs RssParser.CreateNewReleaseInfo 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:117`)
+- `a795627e` runs TorrentRssParser.CreateNewReleaseInfo 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:47`)
 
 ## Scenarios
 

@@ -6,16 +6,18 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:156`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–5 in [`part-db83292fd034`](pieces/part-db83292fd034.md), 9–11 in [`part-a5923801db96`](pieces/part-a5923801db96.md); each part lists their guesses and links too
+- **Shared steps:** under `2a848955` in [`part-c92444b5`](pieces/part-c92444b5.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
-- 2. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
-  - steps 3–5: the same in other flows, written once in [`part-db83292fd034`](pieces/part-db83292fd034.md), where step 1 is step 3 here
-- 6. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step 2 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
-- 7. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step 2 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
-- 8. calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
+- `c7e45133` calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
+- `2ea6f31f` calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
+  - `d3c22dca` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
+  - `61c5988e` calls FileExtensions.RemoveFileExtension, only if `sceneName.IsNotNullOrWhiteSpace()` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
+  - `830d6d59` calls StringExtensions.ContainsIgnoreCase, only if `foreach (var token in tokens)` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:301`)
+- `ffc706e2` calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step `2ea6f31f` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
+- `5f57c3b7` calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step `2ea6f31f` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
+- `2a848955` calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
                 videoFormat == "rpza" ||
                 videoFormat == "rv10" ||
                 videoFormat == "rv20" ||
@@ -24,7 +26,7 @@
                 videoFormat == "cinepak" ||
                 videoFormat == "rawvideo" ||
                 videoFormat == "msvideo1"` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:271`)
-  - steps 9–11: the same in other flows, written once in [`part-a5923801db96`](pieces/part-a5923801db96.md), where step 1 is step 9 here
+  - the steps under `2a848955` are the same in other flows, written once in [`part-c92444b5`](pieces/part-c92444b5.md)
 
 ## Scenarios
 
@@ -33,3 +35,6 @@
 ## Links
 
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
+- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
+- Stops here: shared code used by 10 places; FileExtensions.RemoveFileExtension's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297) → [`shared-fileextensions-removefileextension`](shared-fileextensions-removefileextension.md)
+- Stops here: shared code used by 13 places; StringExtensions.ContainsIgnoreCase's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:301) → [`shared-stringextensions-containsignorecase-2`](shared-stringextensions-containsignorecase-2.md)

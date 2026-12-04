@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "5363b2f33e8d",
-      "step": 1
+      "step": "4a194807"
     },
     {
       "ref": "206f502aacab",
-      "step": 2
+      "step": "42450db2"
     },
     {
       "ref": "d54c19ae1113",
-      "step": 3
+      "step": "a7952965"
     }
   ],
   "name": "MediaInfoFormatter.GetSceneNameMatch",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4a194807",
       "ref": "d09f5c212a37"
     },
     {
-      "n": 2,
+      "id": "42450db2",
       "ref": "0d7442785b5a"
     },
     {
-      "n": 3,
+      "id": "a7952965",
       "ref": "f70deeee1d78"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -10,7 +10,7 @@
   "exits": [
     {
       "ref": "a5a9bf96b5e9",
-      "step": 1
+      "step": "909c856d"
     }
   ],
   "guesses": [],
@@ -22,7 +22,7 @@
   "links": [
     {
       "ref": "844fc79247bc",
-      "step": 3
+      "step": "c7e57495"
     }
   ],
   "name": "Parser.ParseSeasonFolder",
@@ -74,19 +74,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "909c856d",
       "ref": "02fd1af59b85"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "909c856d",
+      "id": "8cbde823",
       "ref": "02f8ea44fc4f"
     },
     {
-      "n": 3,
+      "id": "c7e57495",
       "ref": "b6d561e02f8e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

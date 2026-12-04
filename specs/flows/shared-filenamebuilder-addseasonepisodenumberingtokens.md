@@ -6,21 +6,21 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:477`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–6 in [`part-92a8dd40a913`](pieces/part-92a8dd40a913.md); each part lists their guesses and links too
+- **Shared steps:** under `005b4eb2` in [`part-e2786bd7`](pieces/part-e2786bd7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FileNameBuilder.GetEpisodeFormat (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:479`)
-  - 2. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:987`)
-- 3. calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:491`)
-  - steps 4–6: the same in other flows, written once in [`part-92a8dd40a913`](pieces/part-92a8dd40a913.md), where step 1 is step 4 here
-- 7. calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:496`)
-- 8. calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:501`)
-- 9. calls FileNameBuilder.FormatRangeNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:506`)
-  - 10. calls FileNameBuilder.FormatNumberTokens — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:966`)
-- 11. calls FileNameBuilder.FormatRangeNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 9 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:511`)
-- 12. calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:517`)
-- 13. calls FileNameBuilder.AddSeasonNumberToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:526`)
+- `d46199f6` calls FileNameBuilder.GetEpisodeFormat (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:479`)
+  - `2c682043` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:987`)
+- `005b4eb2` calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:491`)
+  - the steps under `005b4eb2` are the same in other flows, written once in [`part-e2786bd7`](pieces/part-e2786bd7.md)
+- `768f2d75` calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `005b4eb2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:496`)
+- `cad7e7d6` calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `005b4eb2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:501`)
+- `a9569075` calls FileNameBuilder.FormatRangeNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:506`)
+  - `6b286135` calls FileNameBuilder.FormatNumberTokens — as in step `005b4eb2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:966`)
+- `eebeaeca` calls FileNameBuilder.FormatRangeNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `a9569075` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:511`)
+- `3dbe6195` calls FileNameBuilder.FormatNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `005b4eb2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:517`)
+- `baeafefd` calls FileNameBuilder.AddSeasonNumberToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:526`)
 
 ## Scenarios
 

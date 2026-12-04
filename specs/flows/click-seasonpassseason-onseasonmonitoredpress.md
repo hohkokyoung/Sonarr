@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** MonitorToggleButton onPress (frontend/src/Series/Index/Select/SeasonPass/SeasonPassSeason.tsx:43)
 - **Inputs:** SeasonResource.Images, SeasonResource.Monitored, SeasonResource.SeasonNumber, SeasonResource.Statistics, SeasonResource.Title
-- **Shared steps:** 2–136 in [`part-ebe0f943b1c9`](pieces/part-ebe0f943b1c9.md); each part lists their guesses and links too
+- **Shared steps:** under `167ed528` in [`part-fabf911c`](pieces/part-fabf911c.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useToggleSeasonMonitored: calls a value taken from useToggleSeasonMonitored's result; what it runs isn't known, so useToggleSeasonMonitored stands for it
+- 🟡 step `167ed528`: calls useToggleSeasonMonitored: calls a value taken from useToggleSeasonMonitored's result; what it runs isn't known, so useToggleSeasonMonitored stands for it
 
 ## Checks
 
@@ -48,16 +48,16 @@
 
 ## Steps
 
-- 1. calls useToggleSeasonMonitored 🟡 (`frontend/src/Series/Index/Select/SeasonPass/SeasonPassSeason.tsx:34`)
-  - steps 2–136: the same in other flows, written once in [`part-ebe0f943b1c9`](pieces/part-ebe0f943b1c9.md), where step 1 is step 2 here
+- `167ed528` calls useToggleSeasonMonitored 🟡 (`frontend/src/Series/Index/Select/SeasonPass/SeasonPassSeason.tsx:34`)
+  - the steps under `167ed528` are the same in other flows, written once in [`part-fabf911c`](pieces/part-fabf911c.md)
 
 ## Early exits
 
-- answers NotFound, only if `season == null`, in step 3 (`src/Sonarr.Api.V5/Series/SeriesController.cs:231`)
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 124 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- answers NotFound, only if `season == null`, in step `cb5ed0a1` (`src/Sonarr.Api.V5/Series/SeriesController.cs:231`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

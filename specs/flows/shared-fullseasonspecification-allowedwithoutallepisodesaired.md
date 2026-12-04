@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:40`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md); each part lists their guesses and links too
+- **Shared steps:** under `14998849` in [`part-b69715e4`](pieces/part-b69715e4.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:42`)
-  - steps 2–4: the same in other flows, written once in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md), where step 1 is step 2 here
-- 5. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:44`)
+- `14998849` calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:42`)
+  - the steps under `14998849` are the same in other flows, written once in [`part-b69715e4`](pieces/part-b69715e4.md)
+- `84fac23f` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:44`)
 
 ## Scenarios
 

@@ -10,12 +10,12 @@
 
 ## Steps
 
-- 1. calls TaskManager.GetBackupInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:133`)
-- 2. calls TaskManager.GetRssSyncInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:139`)
-- 3. reads ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:144`)
-- 4. saves ScheduledTasks, only if `!defaultTasks.Any(c => c.TypeName == job.TypeName)` — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:153`)
-- 5. calls ICached.Set, only if `foreach (var defaultTask in defaultTasks)` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:170`)
-- 6. saves ScheduledTasks, only if `foreach (var defaultTask in defaultTasks)` — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:171`)
+- `d12c372c` calls TaskManager.GetBackupInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:133`)
+- `e0d77f5d` calls TaskManager.GetRssSyncInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:139`)
+- `b448e52d` reads ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:144`)
+- `ef0a01fe` saves ScheduledTasks, only if `!defaultTasks.Any(c => c.TypeName == job.TypeName)` — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:153`)
+- `7a07dbc9` calls ICached.Set, only if `foreach (var defaultTask in defaultTasks)` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:170`)
+- `0c9c7303` saves ScheduledTasks, only if `foreach (var defaultTask in defaultTasks)` — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:171`)
 
 ## Scenarios
 

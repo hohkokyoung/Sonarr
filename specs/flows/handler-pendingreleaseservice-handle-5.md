@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:676`)
+- `cb8340c8` reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:676`)
 
 ## Scenarios
 

@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "2df424de2490",
-      "step": 2
+      "step": "cb68dca5"
     },
     {
       "ref": "c7f21ec1c09b",
-      "step": 3
+      "step": "6ebdf31f"
     },
     {
       "ref": "77a6ab1ebe23",
-      "step": 4
+      "step": "4dfb5dd5"
     },
     {
       "ref": "6bd075ec40b8",
-      "step": 5
+      "step": "056fa34c"
     },
     {
       "ref": "eecb625dc853",
-      "step": 8
+      "step": "e048b37c"
     }
   ],
   "name": "HDBitsRequestGenerator.GetRecentRequests",
@@ -60,44 +60,44 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "83ff767e",
       "ref": "b132cfb5f36e"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "83ff767e",
+      "id": "cb68dca5",
       "ref": "35f282ecefe6"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "83ff767e",
+      "id": "6ebdf31f",
       "ref": "cce16ab951cd"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "83ff767e",
+      "id": "4dfb5dd5",
       "ref": "d06cae14a4e1"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "83ff767e",
+      "id": "056fa34c",
       "ref": "86412c36318a"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "83ff767e",
+      "id": "9d0fd8c9",
       "ref": "c5b198849e88"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "9d0fd8c9",
+      "id": "04e5f325",
       "ref": "9a8390720666"
     },
     {
-      "n": 8,
+      "id": "e048b37c",
       "ref": "04597de15084"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

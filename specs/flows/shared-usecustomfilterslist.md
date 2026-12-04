@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `frontend/src/Filters/useCustomFilters.ts:26`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `7a8fbc16` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -17,22 +17,22 @@
 
 ## Steps
 
-- 1. calls useCustomFilters (`frontend/src/Filters/useCustomFilters.ts:27`)
-  - 2. calls GET {base}/api/v5/customFilter (`frontend/src/Filters/useCustomFilters.ts:11`)
-    - 3. runs CustomFilterController.GetCustomFilters (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:28`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:30`)
-      - 16. calls CustomFilterResourceMapper.ToResource (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:30`)
-      - 17. calls CustomFilterService.All (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:30`)
-        - 18. reads CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:46`)
-- 19. calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Filters/useCustomFilters.ts:30`)
+- `fabf78dd` calls useCustomFilters (`frontend/src/Filters/useCustomFilters.ts:27`)
+  - `e7e15ebc` calls GET {base}/api/v5/customFilter (`frontend/src/Filters/useCustomFilters.ts:11`)
+    - `f72a2aa2` runs CustomFilterController.GetCustomFilters (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:28`)
+      - `7a8fbc16` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `7a8fbc16` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `522e000b` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:30`)
+      - `00669f97` calls CustomFilterResourceMapper.ToResource (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:30`)
+      - `b999b3e4` calls CustomFilterService.All (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:30`)
+        - `f3a5e9a4` reads CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:46`)
+- `f19982d1` calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Filters/useCustomFilters.ts:30`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

@@ -6,220 +6,160 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:96`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 11–32 in [`part-7a12f7228d60`](pieces/part-7a12f7228d60.md), 36–38 in [`part-85aea8fbbea9`](pieces/part-85aea8fbbea9.md), 69–72 in [`part-2d47431f834c`](pieces/part-2d47431f834c.md), 74–78 in [`part-f0731a3a56d0`](pieces/part-f0731a3a56d0.md), 87–94 in [`part-a9d9f5900e69`](pieces/part-a9d9f5900e69.md), 99–104 in [`part-42044c769d0a`](pieces/part-42044c769d0a.md), 121–123 in [`part-68d74dfb001c`](pieces/part-68d74dfb001c.md), 238–241 in [`part-2d4f8b06959e`](pieces/part-2d4f8b06959e.md), 268–271 in [`part-ee798616b6c7`](pieces/part-ee798616b6c7.md), 307–313 in [`part-4283d9bab18d`](pieces/part-4283d9bab18d.md), 334–336 in [`part-c9acafb510d2`](pieces/part-c9acafb510d2.md), 386–390 in [`part-72a3faf36553`](pieces/part-72a3faf36553.md), 409–416 in [`part-3e9482759b65`](pieces/part-3e9482759b65.md), 418–422 in [`part-e7685650bcb2`](pieces/part-e7685650bcb2.md), 424–427 in [`part-227587bcf372`](pieces/part-227587bcf372.md), 429–431 in [`part-0e50541163dc`](pieces/part-0e50541163dc.md), 438–441 in [`part-1e17f796a07c`](pieces/part-1e17f796a07c.md), 480–483 in [`part-214691f86b97`](pieces/part-214691f86b97.md), 521–537 in [`part-17c8986edb52`](pieces/part-17c8986edb52.md), 540–543 in [`part-a2583374d1ac`](pieces/part-a2583374d1ac.md), 639–641 in [`part-7061cf2627c4`](pieces/part-7061cf2627c4.md), 693–703 in [`part-f0a18bcd7538`](pieces/part-f0a18bcd7538.md), 705–709 in [`part-7fa28c29a69c`](pieces/part-7fa28c29a69c.md), 711–719 in [`part-532c2e889ca0`](pieces/part-532c2e889ca0.md), 721–732 in [`part-bc1f947f3c4e`](pieces/part-bc1f947f3c4e.md), 735–758 in [`part-44e1df49dfba`](pieces/part-44e1df49dfba.md), 760–764 in [`part-07bd0b977435`](pieces/part-07bd0b977435.md), 895–898 in [`part-821ab671eaf1`](pieces/part-821ab671eaf1.md); each part lists their guesses and links too
+- **Shared steps:** under `fb5753ed` in [`part-5b162461`](pieces/part-5b162461.md), under `3b85c25e` in [`part-0a29a6b2`](pieces/part-0a29a6b2.md), under `93b942d4` in [`part-14777eeb`](pieces/part-14777eeb.md), under `80996976` in [`part-2a89c92f-4c3f25`](pieces/part-2a89c92f-4c3f25.md), under `6acc50e3` in [`part-8b07a6f8-47e5ba`](pieces/part-8b07a6f8-47e5ba.md), under `dd50e09e` in [`part-d020c52c`](pieces/part-d020c52c.md), under `eba73a7c` in [`part-5abbfbf2-e2be9b`](pieces/part-5abbfbf2-e2be9b.md), under `afe244ca` in [`part-b85dd8b5-617995`](pieces/part-b85dd8b5-617995.md), under `00fe1358` in [`part-bf7cd8c8-304246`](pieces/part-bf7cd8c8-304246.md), under `910f31bf` in [`part-c5585e86`](pieces/part-c5585e86.md), under `aa743107` in [`part-1feb4df8`](pieces/part-1feb4df8.md), under `d48a102f` in [`part-2e1e64bc`](pieces/part-2e1e64bc.md), under `7f060b68` in [`part-4605d020`](pieces/part-4605d020.md), under `d7f8779b` in [`part-1370e9d1`](pieces/part-1370e9d1.md), under `3bda540e` in [`part-980d193d`](pieces/part-980d193d.md), under `97c07e06` in [`part-d4380eb4`](pieces/part-d4380eb4.md), under `6aab77b0` in [`part-90071fb8`](pieces/part-90071fb8.md), under `490a3a20` in [`part-2f1ffe4a`](pieces/part-2f1ffe4a.md), under `96c2008e` in [`part-cef508c9`](pieces/part-cef508c9.md), under `3700dc0e` in [`part-07f6fa17-739f42`](pieces/part-07f6fa17-739f42.md), under `7314624f` in [`part-6b8d4696`](pieces/part-6b8d4696.md), under `d8f51a1b` in [`part-2433bd41`](pieces/part-2433bd41.md), under `bc377ff1` in [`part-9591a078`](pieces/part-9591a078.md), under `811459bc` in [`part-e7aacc23`](pieces/part-e7aacc23.md), under `7ad1da3a` in [`part-8765add6`](pieces/part-8765add6.md), under `096a5598` in [`part-f8a6df95`](pieces/part-f8a6df95.md), under `b682c6ad` in [`part-90d5c6e8`](pieces/part-90d5c6e8.md), under `61289406` in [`part-88b85286`](pieces/part-88b85286.md), under `003c9b12` in [`part-37ce721f`](pieces/part-37ce721f.md), under `a147f64f` in [`part-c140c2f9`](pieces/part-c140c2f9.md), under `a12a6ed6` in [`part-a76ea0c7`](pieces/part-a76ea0c7.md), under `963cc73e` in [`part-2b86b288`](pieces/part-2b86b288.md), under `4219e05c` in [`part-f34a4ff2`](pieces/part-f34a4ff2.md), under `43bfd6fc` in [`part-c34cb6fc`](pieces/part-c34cb6fc.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CustomFormatSpecificationBase.IsSatisfiedBy, LanguageSpecification.IsSatisfiedBy; which one runs depends on the ICustomFormatSpecification the call is made on at run time
-  - step 181: calls CustomFormatSpecificationBase.IsSatisfiedBy
-  - step 182: calls LanguageSpecification.IsSatisfiedBy
+  - step `d88e5c91`: calls CustomFormatSpecificationBase.IsSatisfiedBy
+  - step `6aed434b`: calls LanguageSpecification.IsSatisfiedBy
 - 🟡 38 guesses, each because: one of 38: AcceptableSizeSpecification.IsSatisfiedBy, AirDateSpecification.IsSatisfiedBy, AlreadyImportedSpecification.IsSatisfiedBy, AnimeVersionUpgradeSpecification.IsSatisfiedBy, BlockedIndexerSpecification.IsSatisfiedBy, BlocklistSpecification.IsSatisfiedBy, CustomFormatAllowedbyProfileSpecification.IsSatisfiedBy, FreeSpaceSpecification.IsSatisfiedBy, FullSeasonSpecification.IsSatisfiedBy, MaximumSizeSpecification.IsSatisfiedBy, MinimumAgeSpecification.IsSatisfiedBy, MultiSeasonSpecification.IsSatisfiedBy, NotSampleSpecification.IsSatisfiedBy, ProtocolSpecification.IsSatisfiedBy, QualityAllowedByProfileSpecification.IsSatisfiedBy, QueueSpecification.IsSatisfiedBy, RawDiskSpecification.IsSatisfiedBy, ReleaseRestrictionsSpecification.IsSatisfiedBy, RepackSpecification.IsSatisfiedBy, RetentionSpecification.IsSatisfiedBy, DelaySpecification.IsSatisfiedBy, DeletedEpisodeFileSpecification.IsSatisfiedBy, HistorySpecification.IsSatisfiedBy, IndexerTagSpecification.IsSatisfiedBy, MonitoredEpisodeSpecification.IsSatisfiedBy, PendingSpecification.IsSatisfiedBy, ProperSpecification.IsSatisfiedBy, SameEpisodesGrabSpecification.IsSatisfiedBy, SceneMappingSpecification.IsSatisfiedBy, EpisodeRequestedSpecification.IsSatisfiedBy, SeasonMatchSpecification.IsSatisfiedBy, SeriesSpecification.IsSatisfiedBy, SingleEpisodeSearchMatchSpecification.IsSatisfiedBy, SeasonPackOnlySpecification.IsSatisfiedBy, SplitEpisodeSpecification.IsSatisfiedBy, TorrentSeedingSpecification.IsSatisfiedBy, UpgradeAllowedSpecification.IsSatisfiedBy, UpgradeDiskSpecification.IsSatisfiedBy; which one runs depends on the IDownloadDecisionEngineSpecification the call is made on at run time
-  - step 188: calls AcceptableSizeSpecification.IsSatisfiedBy
-  - step 204: calls AirDateSpecification.IsSatisfiedBy
-  - step 212: calls AlreadyImportedSpecification.IsSatisfiedBy
-  - step 219: calls AnimeVersionUpgradeSpecification.IsSatisfiedBy
-  - step 229: calls BlockedIndexerSpecification.IsSatisfiedBy
-  - step 233: calls BlocklistSpecification.IsSatisfiedBy
-  - step 237: calls CustomFormatAllowedbyProfileSpecification.IsSatisfiedBy
-  - step 242: calls FreeSpaceSpecification.IsSatisfiedBy
-  - step 253: calls FullSeasonSpecification.IsSatisfiedBy
-  - step 258: calls MaximumSizeSpecification.IsSatisfiedBy
-  - step 267: calls MinimumAgeSpecification.IsSatisfiedBy
-  - step 272: calls MultiSeasonSpecification.IsSatisfiedBy
-  - step 275: calls NotSampleSpecification.IsSatisfiedBy
-  - step 279: calls ProtocolSpecification.IsSatisfiedBy
-  - step 284: calls QualityAllowedByProfileSpecification.IsSatisfiedBy
-  - step 288: calls QueueSpecification.IsSatisfiedBy
-  - step 306: calls RawDiskSpecification.IsSatisfiedBy
-  - step 314: calls ReleaseRestrictionsSpecification.IsSatisfiedBy
-  - step 322: calls RepackSpecification.IsSatisfiedBy
-  - step 333: calls RetentionSpecification.IsSatisfiedBy
-  - step 337: calls DelaySpecification.IsSatisfiedBy
-  - step 353: calls DeletedEpisodeFileSpecification.IsSatisfiedBy
-  - step 359: calls HistorySpecification.IsSatisfiedBy
-  - step 378: calls IndexerTagSpecification.IsSatisfiedBy
-  - step 385: calls MonitoredEpisodeSpecification.IsSatisfiedBy
-  - step 391: calls PendingSpecification.IsSatisfiedBy
-  - step 397: calls ProperSpecification.IsSatisfiedBy
-  - step 404: calls SameEpisodesGrabSpecification.IsSatisfiedBy
-  - step 408: calls SceneMappingSpecification.IsSatisfiedBy
-  - step 417: calls EpisodeRequestedSpecification.IsSatisfiedBy
-  - step 423: calls SeasonMatchSpecification.IsSatisfiedBy
-  - step 428: calls SeriesSpecification.IsSatisfiedBy
-  - step 432: calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy
-  - step 437: calls SeasonPackOnlySpecification.IsSatisfiedBy
-  - step 442: calls SplitEpisodeSpecification.IsSatisfiedBy
-  - step 445: calls TorrentSeedingSpecification.IsSatisfiedBy
-  - step 451: calls UpgradeAllowedSpecification.IsSatisfiedBy
-  - step 456: calls UpgradeDiskSpecification.IsSatisfiedBy
+  - step `b80fb372`: calls AcceptableSizeSpecification.IsSatisfiedBy
+  - step `221f1352`: calls AirDateSpecification.IsSatisfiedBy
+  - step `214adc88`: calls AlreadyImportedSpecification.IsSatisfiedBy
+  - step `0a0783f3`: calls AnimeVersionUpgradeSpecification.IsSatisfiedBy
+  - step `00fe1358`: calls BlockedIndexerSpecification.IsSatisfiedBy
+  - step `88617b63`: calls BlocklistSpecification.IsSatisfiedBy
+  - step `910f31bf`: calls CustomFormatAllowedbyProfileSpecification.IsSatisfiedBy
+  - step `cbd85e89`: calls FreeSpaceSpecification.IsSatisfiedBy
+  - step `f889d6c0`: calls FullSeasonSpecification.IsSatisfiedBy
+  - step `11691b97`: calls MaximumSizeSpecification.IsSatisfiedBy
+  - step `aa743107`: calls MinimumAgeSpecification.IsSatisfiedBy
+  - step `75d54537`: calls MultiSeasonSpecification.IsSatisfiedBy
+  - step `b4379b73`: calls NotSampleSpecification.IsSatisfiedBy
+  - step `e9250336`: calls ProtocolSpecification.IsSatisfiedBy
+  - step `040e7994`: calls QualityAllowedByProfileSpecification.IsSatisfiedBy
+  - step `ac9bc3d8`: calls QueueSpecification.IsSatisfiedBy
+  - step `d48a102f`: calls RawDiskSpecification.IsSatisfiedBy
+  - step `0c21da51`: calls ReleaseRestrictionsSpecification.IsSatisfiedBy
+  - step `5d4228c4`: calls RepackSpecification.IsSatisfiedBy
+  - step `7f060b68`: calls RetentionSpecification.IsSatisfiedBy
+  - step `93e58324`: calls DelaySpecification.IsSatisfiedBy
+  - step `a3589203`: calls DeletedEpisodeFileSpecification.IsSatisfiedBy
+  - step `815d2379`: calls HistorySpecification.IsSatisfiedBy
+  - step `834c7645`: calls IndexerTagSpecification.IsSatisfiedBy
+  - step `d7f8779b`: calls MonitoredEpisodeSpecification.IsSatisfiedBy
+  - step `957607f8`: calls PendingSpecification.IsSatisfiedBy
+  - step `d44ccb81`: calls ProperSpecification.IsSatisfiedBy
+  - step `3b10a1e9`: calls SameEpisodesGrabSpecification.IsSatisfiedBy
+  - step `3bda540e`: calls SceneMappingSpecification.IsSatisfiedBy
+  - step `97c07e06`: calls EpisodeRequestedSpecification.IsSatisfiedBy
+  - step `6aab77b0`: calls SeasonMatchSpecification.IsSatisfiedBy
+  - step `490a3a20`: calls SeriesSpecification.IsSatisfiedBy
+  - step `b291dbf0`: calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy
+  - step `96c2008e`: calls SeasonPackOnlySpecification.IsSatisfiedBy
+  - step `8365947f`: calls SplitEpisodeSpecification.IsSatisfiedBy
+  - step `50ea27cb`: calls TorrentSeedingSpecification.IsSatisfiedBy
+  - step `b35b5999`: calls UpgradeAllowedSpecification.IsSatisfiedBy
+  - step `3dcb3d8e`: calls UpgradeDiskSpecification.IsSatisfiedBy
 - 🟡 10 guesses, each because: one of 10: BroadcastheNet.GetRequestGenerator, Fanzub.GetRequestGenerator, FileList.GetRequestGenerator, HDBits.GetRequestGenerator, IPTorrents.GetRequestGenerator, Newznab.GetRequestGenerator, Nyaa.GetRequestGenerator, TorrentRssIndexer.GetRequestGenerator, Torrentleech.GetRequestGenerator, Torznab.GetRequestGenerator; which one runs depends on the HttpIndexerBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 479: calls BroadcastheNet.GetRequestGenerator
-  - step 484: calls Fanzub.GetRequestGenerator
-  - step 485: calls FileList.GetRequestGenerator
-  - step 486: calls HDBits.GetRequestGenerator
-  - step 487: calls IPTorrents.GetRequestGenerator
-  - step 488: calls Newznab.GetRequestGenerator
-  - step 489: calls Nyaa.GetRequestGenerator
-  - step 490: calls TorrentRssIndexer.GetRequestGenerator
-  - step 491: calls Torrentleech.GetRequestGenerator
-  - step 492: calls Torznab.GetRequestGenerator
+  - step `93b2fa4b`: calls BroadcastheNet.GetRequestGenerator
+  - step `c7de3042`: calls Fanzub.GetRequestGenerator
+  - step `0b1809f1`: calls FileList.GetRequestGenerator
+  - step `d9c9fdc3`: calls HDBits.GetRequestGenerator
+  - step `6b6fe899`: calls IPTorrents.GetRequestGenerator
+  - step `490ccfbd`: calls Newznab.GetRequestGenerator
+  - step `03181105`: calls Nyaa.GetRequestGenerator
+  - step `a8b01c78`: calls TorrentRssIndexer.GetRequestGenerator
+  - step `fd674ade`: calls Torrentleech.GetRequestGenerator
+  - step `12fbf169`: calls Torznab.GetRequestGenerator
 - 🟡 10 guesses, each because: one of 10: BroadcastheNet.GetParser, Fanzub.GetParser, FileList.GetParser, HDBits.GetParser, IPTorrents.GetParser, Newznab.GetParser, Nyaa.GetParser, TorrentRssIndexer.GetParser, Torrentleech.GetParser, Torznab.GetParser; which one runs depends on the HttpIndexerBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 493: calls BroadcastheNet.GetParser
-  - step 494: calls Fanzub.GetParser
-  - step 495: calls FileList.GetParser
-  - step 496: calls HDBits.GetParser
-  - step 497: calls IPTorrents.GetParser
-  - step 498: calls Newznab.GetParser
-  - step 499: calls Nyaa.GetParser
-  - step 500: calls TorrentRssIndexer.GetParser
-  - step 512: calls Torrentleech.GetParser
-  - step 513: calls Torznab.GetParser
+  - step `8b3e1560`: calls BroadcastheNet.GetParser
+  - step `650b87fa`: calls Fanzub.GetParser
+  - step `093095f2`: calls FileList.GetParser
+  - step `cd0020c3`: calls HDBits.GetParser
+  - step `c8de1b07`: calls IPTorrents.GetParser
+  - step `7963a446`: calls Newznab.GetParser
+  - step `62481a25`: calls Nyaa.GetParser
+  - step `e6e4c5a8`: calls TorrentRssIndexer.GetParser
+  - step `9541c839`: calls Torrentleech.GetParser
+  - step `83466192`: calls Torznab.GetParser
 - 🟡 4 guesses, each because: one of 4: BroadcastheNetParser.ParseResponse, FileListParser.ParseResponse, HDBitsParser.ParseResponse, RssParser.ParseResponse; which one runs depends on the IParseIndexerResponse the call is made on at run time
-  - step 539: calls BroadcastheNetParser.ParseResponse
-  - step 544: calls FileListParser.ParseResponse
-  - step 557: calls HDBitsParser.ParseResponse
-  - step 568: calls RssParser.ParseResponse
+  - step `7314624f`: calls BroadcastheNetParser.ParseResponse
+  - step `c509375a`: calls FileListParser.ParseResponse
+  - step `d8f51a1b`: calls HDBitsParser.ParseResponse
+  - step `0d6e50f6`: calls RssParser.ParseResponse
 - 🟡 4 guesses, each because: one of 4: RssParser.PreProcess, EzrssTorrentRssParser.PreProcess, NewznabRssParser.PreProcess, TorznabRssParser.PreProcess; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 569: calls RssParser.PreProcess
-  - step 570: calls EzrssTorrentRssParser.PreProcess
-  - step 579: calls NewznabRssParser.PreProcess
-  - step 583: calls TorznabRssParser.PreProcess
+  - step `2c99f4bd`: calls RssParser.PreProcess
+  - step `a02c3f1b`: calls EzrssTorrentRssParser.PreProcess
+  - step `bc377ff1`: calls NewznabRssParser.PreProcess
+  - step `2f27fe51`: calls TorznabRssParser.PreProcess
 - 🟡 2 guesses, each because: one of 2: RssParser.CreateNewReleaseInfo, TorrentRssParser.CreateNewReleaseInfo; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 589: calls RssParser.CreateNewReleaseInfo
-  - step 590: calls TorrentRssParser.CreateNewReleaseInfo
+  - step `50f540e5`: calls RssParser.CreateNewReleaseInfo
+  - step `dbad6df6`: calls TorrentRssParser.CreateNewReleaseInfo
 - 🟡 4 guesses, each because: one of 4: RssParser.ProcessItem, NewznabRssParser.ProcessItem, TorrentRssParser.ProcessItem, TorznabRssParser.ProcessItem; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 591: calls RssParser.ProcessItem
-  - step 612: calls NewznabRssParser.ProcessItem
-  - step 618: calls TorrentRssParser.ProcessItem
-  - step 630: calls TorznabRssParser.ProcessItem
+  - step `c47354d6`: calls RssParser.ProcessItem
+  - step `17d8a021`: calls NewznabRssParser.ProcessItem
+  - step `b24f6f42`: calls TorrentRssParser.ProcessItem
+  - step `b123fa9f`: calls TorznabRssParser.ProcessItem
 - 🟡 3 guesses, each because: one of 3: RssParser.GetPublishDate, NewznabRssParser.GetPublishDate, TorznabRssParser.GetPublishDate; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 594: calls RssParser.GetPublishDate
-  - step 595: calls NewznabRssParser.GetPublishDate
-  - step 596: calls TorznabRssParser.GetPublishDate
+  - step `602e0370`: calls RssParser.GetPublishDate
+  - step `46491b79`: calls NewznabRssParser.GetPublishDate
+  - step `597d9ce3`: calls TorznabRssParser.GetPublishDate
 - 🟡 2 guesses, each because: one of 2: RssParser.GetDownloadUrl, TorznabRssParser.GetDownloadUrl; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 597: calls RssParser.GetDownloadUrl
-  - step 598: calls TorznabRssParser.GetDownloadUrl
+  - step `19864ef2`: calls RssParser.GetDownloadUrl
+  - step `44358eee`: calls TorznabRssParser.GetDownloadUrl
 - 🟡 3 guesses, each because: one of 3: RssParser.GetInfoUrl, NewznabRssParser.GetInfoUrl, TorznabRssParser.GetInfoUrl; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 599: calls RssParser.GetInfoUrl
-  - step 600: calls NewznabRssParser.GetInfoUrl
-  - step 601: calls TorznabRssParser.GetInfoUrl
+  - step `262fd3fd`: calls RssParser.GetInfoUrl
+  - step `3a4e62f6`: calls NewznabRssParser.GetInfoUrl
+  - step `bece3afc`: calls TorznabRssParser.GetInfoUrl
 - 🟡 3 guesses, each because: one of 3: RssParser.GetCommentUrl, NewznabRssParser.GetCommentUrl, TorznabRssParser.GetCommentUrl; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 602: calls RssParser.GetCommentUrl
-  - step 603: calls NewznabRssParser.GetCommentUrl
-  - step 604: calls TorznabRssParser.GetCommentUrl
+  - step `5bc73238`: calls RssParser.GetCommentUrl
+  - step `b9ba15f7`: calls NewznabRssParser.GetCommentUrl
+  - step `3b7509a5`: calls TorznabRssParser.GetCommentUrl
 - 🟡 3 guesses, each because: one of 3: RssParser.GetLanguages, NewznabRssParser.GetLanguages, TorznabRssParser.GetLanguages; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 605: calls RssParser.GetLanguages
-  - step 606: calls NewznabRssParser.GetLanguages
-  - step 607: calls TorznabRssParser.GetLanguages
+  - step `5f7761f0`: calls RssParser.GetLanguages
+  - step `5b2695ed`: calls NewznabRssParser.GetLanguages
+  - step `8b83b66b`: calls TorznabRssParser.GetLanguages
 - 🟡 4 guesses, each because: one of 4: RssParser.GetSize, NewznabRssParser.GetSize, TorrentRssParser.GetSize, TorznabRssParser.GetSize; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 608: calls RssParser.GetSize
-  - step 609: calls NewznabRssParser.GetSize
-  - step 610: calls TorrentRssParser.GetSize
-  - step 611: calls TorznabRssParser.GetSize
+  - step `f55f0a07`: calls RssParser.GetSize
+  - step `308ade5f`: calls NewznabRssParser.GetSize
+  - step `056bdb63`: calls TorrentRssParser.GetSize
+  - step `26409252`: calls TorznabRssParser.GetSize
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetInfoHash, TorznabRssParser.GetInfoHash; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 620: calls TorrentRssParser.GetInfoHash
-  - step 621: calls TorznabRssParser.GetInfoHash
+  - step `3c26e584`: calls TorrentRssParser.GetInfoHash
+  - step `69c6a3fd`: calls TorznabRssParser.GetInfoHash
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetMagnetUrl, TorznabRssParser.GetMagnetUrl; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 622: calls TorrentRssParser.GetMagnetUrl
-  - step 623: calls TorznabRssParser.GetMagnetUrl
+  - step `0d363e68`: calls TorrentRssParser.GetMagnetUrl
+  - step `6b90c2f4`: calls TorznabRssParser.GetMagnetUrl
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetSeeders, TorznabRssParser.GetSeeders; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 624: calls TorrentRssParser.GetSeeders
-  - step 625: calls TorznabRssParser.GetSeeders
+  - step `d3834ad7`: calls TorrentRssParser.GetSeeders
+  - step `32aff7d4`: calls TorznabRssParser.GetSeeders
 - 🟡 4 guesses, each because: one of 2: TorrentRssParser.GetPeers, TorznabRssParser.GetPeers; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 626: calls TorrentRssParser.GetPeers
-  - step 627: calls TorznabRssParser.GetPeers
-  - step 628: calls TorrentRssParser.GetPeers
-  - step 629: calls TorznabRssParser.GetPeers
+  - step `b912b336`: calls TorrentRssParser.GetPeers
+  - step `b4fc2db6`: calls TorznabRssParser.GetPeers
+  - step `c2ac2193`: calls TorrentRssParser.GetPeers
+  - step `d4d29b9b`: calls TorznabRssParser.GetPeers
 - 🟡 3 guesses, each because: one of 3: RssParser.PostProcess, NewznabRssParser.PostProcess, TorznabRssParser.PostProcess; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 649: calls RssParser.PostProcess
-  - step 650: calls NewznabRssParser.PostProcess
-  - step 652: calls TorznabRssParser.PostProcess
-- 🟡 70 guesses, each because: one of 10: BroadcastheNetRequestGenerator.GetSearchRequests, FanzubRequestGenerator.GetSearchRequests, FileListRequestGenerator.GetSearchRequests, HDBitsRequestGenerator.GetSearchRequests, IPTorrentsRequestGenerator.GetSearchRequests, NewznabRequestGenerator.GetSearchRequests, NyaaRequestGenerator.GetSearchRequests, RssIndexerRequestGenerator.GetSearchRequests, TorrentRssIndexerRequestGenerator.GetSearchRequests, TorrentleechRequestGenerator.GetSearchRequests; which one runs depends on the IIndexerRequestGenerator the call is made on at run time
-  - step 692: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 704: calls FanzubRequestGenerator.GetSearchRequests
-  - step 710: calls FileListRequestGenerator.GetSearchRequests
-  - step 720: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 733: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 734: calls NewznabRequestGenerator.GetSearchRequests
-  - step 759: calls NyaaRequestGenerator.GetSearchRequests
-  - step 765: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 766: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 767: calls TorrentleechRequestGenerator.GetSearchRequests
-  - step 775: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 783: calls FanzubRequestGenerator.GetSearchRequests
-  - step 790: calls FileListRequestGenerator.GetSearchRequests
-  - step 798: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 801: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 802: calls NewznabRequestGenerator.GetSearchRequests
-  - step 813: calls NyaaRequestGenerator.GetSearchRequests
-  - step 820: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 821: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 822: calls TorrentleechRequestGenerator.GetSearchRequests
-  - step 831: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 839: calls FanzubRequestGenerator.GetSearchRequests
-  - step 840: calls FileListRequestGenerator.GetSearchRequests
-  - step 841: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 845: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 846: calls NewznabRequestGenerator.GetSearchRequests
-  - step 856: calls NyaaRequestGenerator.GetSearchRequests
-  - step 857: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 858: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 859: calls TorrentleechRequestGenerator.GetSearchRequests
-  - step 865: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 873: calls FanzubRequestGenerator.GetSearchRequests
-  - step 874: calls FileListRequestGenerator.GetSearchRequests
-  - step 875: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 879: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 880: calls NewznabRequestGenerator.GetSearchRequests
-  - step 885: calls NyaaRequestGenerator.GetSearchRequests
-  - step 886: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 887: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 888: calls TorrentleechRequestGenerator.GetSearchRequests
-  - step 902: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 908: calls FanzubRequestGenerator.GetSearchRequests
-  - step 909: calls FileListRequestGenerator.GetSearchRequests
-  - step 910: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 911: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 912: calls NewznabRequestGenerator.GetSearchRequests
-  - step 916: calls NyaaRequestGenerator.GetSearchRequests
-  - step 920: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 921: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 922: calls TorrentleechRequestGenerator.GetSearchRequests
-  - step 931: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 936: calls FanzubRequestGenerator.GetSearchRequests
-  - step 937: calls FileListRequestGenerator.GetSearchRequests
-  - step 942: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 947: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 948: calls NewznabRequestGenerator.GetSearchRequests
-  - step 957: calls NyaaRequestGenerator.GetSearchRequests
-  - step 960: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 961: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 962: calls TorrentleechRequestGenerator.GetSearchRequests
-  - step 972: calls BroadcastheNetRequestGenerator.GetSearchRequests
-  - step 980: calls FanzubRequestGenerator.GetSearchRequests
-  - step 984: calls FileListRequestGenerator.GetSearchRequests
-  - step 989: calls HDBitsRequestGenerator.GetSearchRequests
-  - step 994: calls IPTorrentsRequestGenerator.GetSearchRequests
-  - step 995: calls NewznabRequestGenerator.GetSearchRequests
-  - step 1003: calls NyaaRequestGenerator.GetSearchRequests
-  - step 1006: calls RssIndexerRequestGenerator.GetSearchRequests
-  - step 1007: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
-  - step 1008: calls TorrentleechRequestGenerator.GetSearchRequests
+  - step `3fd79384`: calls RssParser.PostProcess
+  - step `04db664d`: calls NewznabRssParser.PostProcess
+  - step `327df122`: calls TorznabRssParser.PostProcess
+- 🟡 10 guesses, each because: one of 10: BroadcastheNetRequestGenerator.GetSearchRequests, FanzubRequestGenerator.GetSearchRequests, FileListRequestGenerator.GetSearchRequests, HDBitsRequestGenerator.GetSearchRequests, IPTorrentsRequestGenerator.GetSearchRequests, NewznabRequestGenerator.GetSearchRequests, NyaaRequestGenerator.GetSearchRequests, RssIndexerRequestGenerator.GetSearchRequests, TorrentRssIndexerRequestGenerator.GetSearchRequests, TorrentleechRequestGenerator.GetSearchRequests; which one runs depends on the IIndexerRequestGenerator the call is made on at run time
+  - step `7ad1da3a`: calls BroadcastheNetRequestGenerator.GetSearchRequests
+  - step `096a5598`: calls FanzubRequestGenerator.GetSearchRequests
+  - step `b682c6ad`: calls FileListRequestGenerator.GetSearchRequests
+  - step `61289406`: calls HDBitsRequestGenerator.GetSearchRequests
+  - step `3d66114e`: calls IPTorrentsRequestGenerator.GetSearchRequests
+  - step `003c9b12`: calls NewznabRequestGenerator.GetSearchRequests
+  - step `a147f64f`: calls NyaaRequestGenerator.GetSearchRequests
+  - step `a78a1b16`: calls RssIndexerRequestGenerator.GetSearchRequests
+  - step `8d36f277`: calls TorrentRssIndexerRequestGenerator.GetSearchRequests
+  - step `da9c9b48`: calls TorrentleechRequestGenerator.GetSearchRequests
 - 🟡 9 guesses, each because: handlers found by the event's type
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by ImportListStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerJackettAllCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerLongTermStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerRssCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerSearchCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
-  - step 677: Sends ProviderStatusChangedEvent<TProvider>, handled by NotificationStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by ImportListStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerJackettAllCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerLongTermStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerRssCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerSearchCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
+  - step `3efe313f`: Sends ProviderStatusChangedEvent<TProvider>, handled by NotificationStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138)
 
 ## Can't be followed
 
-- ❓ step 509: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
-- ❓ step 538: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
+- ❓ step `45cc38e2`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
+- ❓ step `ffd56cca`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
 
 ## Checks
 
@@ -251,912 +191,677 @@
 
 ## Steps
 
-- 1. calls EpisodeService.GetEpisodesBySeason (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:98`)
-  - 2. calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:113`)
-    - 3. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
-- 4. calls ReleaseSearchService.SeasonSearch, only if `episodes.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:111`)
-  - 5. reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:116`)
-  - 6. calls ReleaseSearchService.SearchAnimeSeason, only if `series.SeriesType == SeriesTypes.Anime` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:120`)
-    - 7. calls DateTimeExtensions.Before — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:418`)
-    - 8. calls EpisodeService.GetEpisodesBySeason — as in step 1 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:422`)
-    - 9. calls DateTimeExtensions.After (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:425`)
-    - 10. calls ReleaseSearchService.GetSceneSeasonMappings (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:427`)
-      - steps 11–32: the same in other flows, written once in [`part-7a12f7228d60`](pieces/part-7a12f7228d60.md), where step 1 is step 11 here
-    - 33. calls ReleaseSearchService.Get, only if `foreach (var season in seasonsToSearch)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:436`)
-    - 34. calls ReleaseSearchService.Dispatch, only if `foreach (var season in seasonsToSearch)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:451`)
-      - 35. calls IndexerFactory.InteractiveSearchEnabled, only if `criteriaBase.InteractiveSearch` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:554`)
-        - steps 36–38: the same in other flows, written once in [`part-85aea8fbbea9`](pieces/part-85aea8fbbea9.md), where step 1 is step 36 here
-      - 39. calls IndexerFactory.AutomaticSearchEnabled, only if `criteriaBase.InteractiveSearch` is false (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:555`)
-        - 40. calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:78`)
-        - 41. calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` — as in step 37 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:82`)
-      - 42. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:558`)
-      - 43. calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:560`)
-      - 44. calls ReleaseSearchService.DispatchIndexer (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:562`)
-      - 45. calls LoggerExtensions.ProgressDebug — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:568`)
-      - 46. calls EpisodeService.UpdateLastSearchTime, only if `indexers.Any()` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:577`)
-        - 47. saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:217`)
-      - 48. calls DownloadDecisionMaker.GetSearchDecision (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:580`)
-        - 49. calls DownloadDecisionMaker.GetDecisions (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:55`)
-          - 50. calls LoggerExtensions.ProgressInfo, only if `reports.Any()` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:62`)
-          - 51. calls LoggerExtensions.ProgressInfo, only if `reports.Any()` is false — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:66`)
-          - 52. calls LoggerExtensions.ProgressTrace, only if `foreach (var report in reports)` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:75`)
-            - 53. calls LoggerExtensions.LogProgressMessage (`src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:22`)
-          - 54. calls Parser.ParseTitle, only if `foreach (var report in reports)` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:80`)
-          - 55. calls ParsingService.ParseSpecialEpisodeTitle, only if `parsedEpisodeInfo == null || parsedEpisodeInfo.IsPossibleSpecialEpisode` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:84`)
-            - 56. calls ParsingService.ParseSpecialEpisodeTitle, only if `tvdbId != 0 && tvdbId == searchCriteria.Series.TvdbId` (`src/NzbDrone.Core/Parser/ParsingService.cs:347`)
-              - 57. calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo != null && parsedEpisodeInfo.IsPossibleSceneSeasonSpecial && series.UseSceneNumbering` (`src/NzbDrone.Core/Parser/ParsingService.cs:481`)
-                - 58. calls EpisodeRepository.FindEpisodesBySceneNumbering — ends: depth, 8 real calls; not walked: EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
-              - 59. calls EpisodeService.FindEpisodeByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:488`)
-                - 60. calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:124`)
-                - 61. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:125`)
-                - 62. calls EpisodeRepository.GetEpisodes — as in step 2 (`src/NzbDrone.Core/Tv/EpisodeService.cs:126`)
-                - 63. calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:133`)
-                - 64. calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:134`)
-                - 65. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
-                - 66. calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
-                - 67. calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:140`)
-              - 68. calls QualityParser.ParseQuality, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:504`)
-                - steps 69–72: the same in other flows, written once in [`part-2d47431f834c`](pieces/part-2d47431f834c.md), where step 1 is step 69 here
-              - 73. calls ReleaseGroupParser.ParseReleaseGroup, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:505`)
-                - steps 74–78: the same in other flows, written once in [`part-f0731a3a56d0`](pieces/part-f0731a3a56d0.md), where step 1 is step 74 here
-              - 79. calls LanguageParser.ParseLanguages, only if `episode != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/ParsingService.cs:506`)
-            - 80. calls ParsingService.ParseSpecialEpisodeTitle, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` — as in step 56 (`src/NzbDrone.Core/Parser/ParsingService.cs:352`)
-            - 81. calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:355`)
-            - 82. calls ParsingService.ParseSpecialEpisodeTitle, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal)` — as in step 56 (`src/NzbDrone.Core/Parser/ParsingService.cs:357`)
-            - 83. calls ParsingService.GetSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:361`)
-              - 84. calls ParsingService.GetSeriesMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:46`)
-                - 85. calls ParsingService.FindSeriesByTitle — ends: depth, 8 real calls; not walked: ParsingService.FindSeriesByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:52`)
-            - 86. calls SeriesService.FindByTitleInexact, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:365`)
-              - steps 87–94: the same in other flows, written once in [`part-a9d9f5900e69`](pieces/part-a9d9f5900e69.md), where step 1 is step 87 here
-            - 95. calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:370`)
-              - 96. calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
-                - 97. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
-            - 98. calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:375`)
-              - steps 99–104: the same in other flows, written once in [`part-42044c769d0a`](pieces/part-42044c769d0a.md), where step 1 is step 99 here
-            - 105. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:378`)
-            - 106. calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Parser/ParsingService.cs:380`)
-              - 107. calls ParsingService.SelectSeries — as in step 99 (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
-              - 108. calls SeriesService.FindByImdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
-                - 109. calls SeriesRepository.FindByImdbId — ends: depth, 8 real calls; not walked: SeriesRepository.FindByImdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:118`)
-            - 110. calls ParsingService.ParseSpecialEpisodeTitle, only if `series == null` is false (an earlier guard) — as in step 56 (`src/NzbDrone.Core/Parser/ParsingService.cs:389`)
-          - 111. calls Parser.ParseSeasonTitle, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:95`)
-            - 112. calls FileExtensions.RemoveFileExtension — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:853`)
-            - 113. calls StringExtensions.IsNullOrWhiteSpace, only if `AnimeSpecialMarkerRegex.IsMatch(releaseTitle)` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:868`)
-            - 114. calls LanguageParser.ParseLanguages, only if `seriesTitle.IsNullOrWhiteSpace() || seriesTitle.IndexOfAny(['[', ']', '(', ')', '{', '}']) >= 0` is false (an earlier guard) — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/Parser.cs:886`)
-            - 115. calls QualityParser.ParseQuality, only if `seriesTitle.IsNullOrWhiteSpace() || seriesTitle.IndexOfAny(['[', ']', '(', ')', '{', '}']) >= 0` is false (an earlier guard) — as in step 68 (`src/NzbDrone.Core/Parser/Parser.cs:887`)
-            - 116. calls ReleaseGroupParser.ParseReleaseGroup, only if `seriesTitle.IsNullOrWhiteSpace() || seriesTitle.IndexOfAny(['[', ']', '(', ')', '{', '}']) >= 0` is false (an earlier guard) — as in step 73 (`src/NzbDrone.Core/Parser/Parser.cs:888`)
-          - 117. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var report in reports)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:98`)
-          - 118. calls ParsingService.Map, only if `parsedEpisodeInfo != null && !parsedEpisodeInfo.SeriesTitle.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:100`)
-            - 119. calls ParsingService.Map (`src/NzbDrone.Core/Parser/ParsingService.cs:182`)
-              - 120. calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/Parser/ParsingService.cs:203`)
-                - steps 121–123: the same in other flows, written once in [`part-68d74dfb001c`](pieces/part-68d74dfb001c.md), where step 1 is step 121 here
-              - 124. calls ParsingService.MapSeasonNumber, only if `sceneMapping != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:216`)
-                - 125. calls NullableExtensions.NonNegative, only if `isSeasonTitle` — as in step 25 (`src/NzbDrone.Core/Parser/ParsingService.cs:455`)
-                - 126. calls NullableExtensions.NonNegative, only if `isSeasonTitle` — as in step 25 (`src/NzbDrone.Core/Parser/ParsingService.cs:455`)
-                - 127. calls NullableExtensions.NonNegative — as in step 25 (`src/NzbDrone.Core/Parser/ParsingService.cs:466`)
-              - 128. calls ParsingService.FindSeries, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:226`)
-                - 129. calls SeriesService.FindByTvdbId, only if `searchCriteria != null && searchCriteria.Series.TvdbId == sceneMapping.TvdbId` is false (an earlier guard) — as in step 95 (`src/NzbDrone.Core/Parser/ParsingService.cs:528`)
-                - 130. calls StringExtensions.IsNotNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:541`)
-                - 131. calls Parser.CleanSeriesTitle, only if `searchCriteria != null` — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:542`)
-                - 132. calls Parser.CleanSeriesTitle, only if `searchCriteria.Series.CleanOriginalTitle.IsNotNullOrWhiteSpace() &&
+- `5e147f0b` calls EpisodeService.GetEpisodesBySeason (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:98`)
+  - `0e4a28f7` calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:113`)
+    - `8dd1a242` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
+- `b602d34d` calls ReleaseSearchService.SeasonSearch, only if `episodes.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:111`)
+  - `439d566d` reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:116`)
+  - `10d2d20c` calls ReleaseSearchService.SearchAnimeSeason, only if `series.SeriesType == SeriesTypes.Anime` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:120`)
+    - `369892e7` calls DateTimeExtensions.Before — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:418`)
+    - `d01af354` calls EpisodeService.GetEpisodesBySeason — as in step `5e147f0b` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:422`)
+    - `7dc48264` calls DateTimeExtensions.After (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:425`)
+    - `fb5753ed` calls ReleaseSearchService.GetSceneSeasonMappings (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:427`)
+      - the steps under `fb5753ed` are the same in other flows, written once in [`part-5b162461`](pieces/part-5b162461.md)
+    - `12fb7fe3` calls ReleaseSearchService.Get, only if `foreach (var season in seasonsToSearch)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:436`)
+    - `5878f6eb` calls ReleaseSearchService.Dispatch, only if `foreach (var season in seasonsToSearch)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:451`)
+      - `3b85c25e` calls IndexerFactory.InteractiveSearchEnabled, only if `criteriaBase.InteractiveSearch` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:554`)
+        - the steps under `3b85c25e` are the same in other flows, written once in [`part-0a29a6b2`](pieces/part-0a29a6b2.md)
+      - `01c45b14` calls IndexerFactory.AutomaticSearchEnabled, only if `criteriaBase.InteractiveSearch` is false (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:555`)
+        - `71558401` calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:78`)
+        - `12b82ea8` calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` — as in step `2d8169bd` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:82`)
+      - `753dc67e` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:558`)
+      - `68083a0a` calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:560`)
+      - `3da0314a` calls ReleaseSearchService.DispatchIndexer (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:562`)
+      - `3cc247a0` calls LoggerExtensions.ProgressDebug — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:568`)
+      - `cbdc206f` calls EpisodeService.UpdateLastSearchTime, only if `indexers.Any()` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:577`)
+        - `2901da66` saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:217`)
+      - `2ff36118` calls DownloadDecisionMaker.GetSearchDecision (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:580`)
+        - `4d97362f` calls DownloadDecisionMaker.GetDecisions (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:55`)
+          - `1d46640d` calls LoggerExtensions.ProgressInfo, only if `reports.Any()` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:62`)
+          - `67a05c32` calls LoggerExtensions.ProgressInfo, only if `reports.Any()` is false — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:66`)
+          - `68cae059` calls LoggerExtensions.ProgressTrace, only if `foreach (var report in reports)` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:75`)
+            - `b83f7a69` calls LoggerExtensions.LogProgressMessage (`src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:22`)
+          - `bb35384e` calls Parser.ParseTitle, only if `foreach (var report in reports)` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:80`)
+          - `ed62917b` calls ParsingService.ParseSpecialEpisodeTitle, only if `parsedEpisodeInfo == null || parsedEpisodeInfo.IsPossibleSpecialEpisode` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:84`)
+            - `d535ead8` calls ParsingService.ParseSpecialEpisodeTitle, only if `tvdbId != 0 && tvdbId == searchCriteria.Series.TvdbId` (`src/NzbDrone.Core/Parser/ParsingService.cs:347`)
+              - `286af153` calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo != null && parsedEpisodeInfo.IsPossibleSceneSeasonSpecial && series.UseSceneNumbering` (`src/NzbDrone.Core/Parser/ParsingService.cs:481`)
+                - `8fc4b256` calls EpisodeRepository.FindEpisodesBySceneNumbering — ends: depth, 8 real calls; not walked: EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
+              - `35494bae` calls EpisodeService.FindEpisodeByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:488`)
+                - `c6f229d0` calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:124`)
+                - `12176196` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:125`)
+                - `846424be` calls EpisodeRepository.GetEpisodes — as in step `0e4a28f7` (`src/NzbDrone.Core/Tv/EpisodeService.cs:126`)
+                - `49921359` calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:133`)
+                - `60728a86` calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:134`)
+                - `93fccfb2` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
+                - `54357028` calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
+                - `d5c847bd` calls Parser.NormalizeEpisodeTitle — ends: depth, 8 real calls; not walked: Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:140`)
+              - `67db6fb8` calls QualityParser.ParseQuality, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:504`)
+                - `3d5d7a8d` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/QualityParser.cs:72`)
+                - `59d33ec0` calls QualityParser.ParseQualityName, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: depth, 8 real calls; not walked: QualityParser.ParseQualityName (`src/NzbDrone.Core/Parser/QualityParser.cs:79`)
+                - `a200ab1f` calls PathExtensions.ContainsInvalidPathChars, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: depth, 8 real calls; not walked: PathExtensions.ContainsInvalidPathChars (`src/NzbDrone.Core/Parser/QualityParser.cs:82`)
+                - `62db178c` calls MediaFileExtensions.GetQualityForExtension, only if `result.Quality == Quality.Unknown && !name.ContainsInvalidPathChars()` — ends: depth, 8 real calls; not walked: MediaFileExtensions.GetQualityForExtension (`src/NzbDrone.Core/Parser/QualityParser.cs:86`)
+              - `3b431218` calls ReleaseGroupParser.ParseReleaseGroup, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:505`)
+                - `6aa49089` calls FileExtensions.RemoveFileExtension — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:31`)
+                - `ee462857` calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` — ends: depth, 8 real calls; not walked: RegexReplace.TryReplace (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:34`)
+                - `e2a3a74c` calls RegexReplace.Replace — ends: depth, 8 real calls; not walked: RegexReplace.Replace (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:40`)
+                - `df70b62e` calls RegexReplace.Replace — ends: depth, 8 real calls; not walked: RegexReplace.Replace (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:41`)
+                - `bb858969` calls RegexReplace.Replace, only if `animeMatch.Success` is false (an earlier guard) — ends: depth, 8 real calls; not walked: RegexReplace.Replace (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:50`)
+              - `f0ea8e58` calls LanguageParser.ParseLanguages, only if `episode != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/ParsingService.cs:506`)
+            - `429bdeec` calls ParsingService.ParseSpecialEpisodeTitle, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` — as in step `d535ead8` (`src/NzbDrone.Core/Parser/ParsingService.cs:352`)
+            - `dccf3cf4` calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId != 0 && tvRageId == searchCriteria.Series.TvRageId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:355`)
+            - `37a3af2b` calls ParsingService.ParseSpecialEpisodeTitle, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal)` — as in step `d535ead8` (`src/NzbDrone.Core/Parser/ParsingService.cs:357`)
+            - `86763a22` calls ParsingService.GetSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:361`)
+              - `7c6f5187` calls ParsingService.GetSeriesMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:46`)
+                - `96c9588c` calls ParsingService.FindSeriesByTitle — ends: depth, 8 real calls; not walked: ParsingService.FindSeriesByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:52`)
+            - `93b942d4` calls SeriesService.FindByTitleInexact, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:365`)
+              - the steps under `93b942d4` are the same in other flows, written once in [`part-14777eeb`](pieces/part-14777eeb.md)
+            - `2462fcdc` calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:370`)
+              - `46b6544f` calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
+                - `ca7e4bec` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
+            - `80996976` calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:375`)
+              - the steps under `80996976` are the same in other flows, written once in [`part-2a89c92f-4c3f25`](pieces/part-2a89c92f-4c3f25.md)
+            - `59a631eb` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:378`)
+            - `6acc50e3` calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Parser/ParsingService.cs:380`)
+              - the steps under `6acc50e3` are the same in other flows, written once in [`part-8b07a6f8-47e5ba`](pieces/part-8b07a6f8-47e5ba.md)
+            - `aeb675ac` calls ParsingService.ParseSpecialEpisodeTitle, only if `series == null` is false (an earlier guard) — as in step `d535ead8` (`src/NzbDrone.Core/Parser/ParsingService.cs:389`)
+          - `dd50e09e` calls Parser.ParseSeasonTitle, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:95`)
+            - the steps under `dd50e09e` are the same in other flows, written once in [`part-d020c52c`](pieces/part-d020c52c.md)
+          - `655de4d0` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var report in reports)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:98`)
+          - `672901b5` calls ParsingService.Map, only if `parsedEpisodeInfo != null && !parsedEpisodeInfo.SeriesTitle.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:100`)
+            - `814a3ae5` calls ParsingService.Map (`src/NzbDrone.Core/Parser/ParsingService.cs:182`)
+              - `eba73a7c` calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/Parser/ParsingService.cs:203`)
+                - the steps under `eba73a7c` are the same in other flows, written once in [`part-5abbfbf2-e2be9b`](pieces/part-5abbfbf2-e2be9b.md)
+              - `afe244ca` calls ParsingService.MapSeasonNumber, only if `sceneMapping != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:216`)
+                - the steps under `afe244ca` are the same in other flows, written once in [`part-b85dd8b5-617995`](pieces/part-b85dd8b5-617995.md)
+              - `ae39eb9a` calls ParsingService.FindSeries, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:226`)
+                - `b15d571d` calls SeriesService.FindByTvdbId, only if `searchCriteria != null && searchCriteria.Series.TvdbId == sceneMapping.TvdbId` is false (an earlier guard) — as in step `2462fcdc` (`src/NzbDrone.Core/Parser/ParsingService.cs:528`)
+                - `bb966e68` calls StringExtensions.IsNotNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:541`)
+                - `aef5844a` calls Parser.CleanSeriesTitle, only if `searchCriteria != null` — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:542`)
+                - `e0bf5577` calls Parser.CleanSeriesTitle, only if `searchCriteria.Series.CleanOriginalTitle.IsNotNullOrWhiteSpace() &&
                     searchCriteria.Series.CleanOriginalTitle == parsedEpisodeInfo.SeriesTitle.CleanSeriesTitle()` is false (an earlier guard) — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:547`)
-                - 133. calls SentryLoggerExtensions.WriteSentryWarn, only if `tvdbId > 0 && tvdbId == searchCriteria.Series.TvdbId` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:554`)
-                - 134. calls SentryLoggerExtensions.WriteSentryWarn, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:566`)
-                - 135. calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:576`)
-                - 136. calls SentryLoggerExtensions.WriteSentryWarn, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal) && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:578`)
-                - 137. calls ParsingService.SelectTitleMatch, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
-                - 138. calls SeriesService.FindAllByTitle, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
-                - 139. calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesByAllTitles (`src/NzbDrone.Core/Parser/ParsingService.cs:600`)
-                - 140. calls ParsingService.SelectTitleMatch, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
-                - 141. calls SeriesService.FindAllByTitle, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
-                - 142. calls ParsingService.GetSeriesAliasTitleAndYear, only if `series == null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesAliasTitleAndYear (`src/NzbDrone.Core/Parser/ParsingService.cs:611`)
-                - 143. calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — as in step 95 (`src/NzbDrone.Core/Parser/ParsingService.cs:618`)
-                - 144. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:622`)
-                - 145. calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0 && tvdbId <= 0` — as in step 98 (`src/NzbDrone.Core/Parser/ParsingService.cs:635`)
-                - 146. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:639`)
-                - 147. calls StringExtensions.IsNotNullOrWhiteSpace, only if `sceneMapping != null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:650`)
-                - 148. calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace() && tvdbId <= 0` — as in step 106 (`src/NzbDrone.Core/Parser/ParsingService.cs:652`)
-                - 149. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:656`)
-              - 150. calls ValidateParsedEpisodeInfo.ValidateForSeriesType, only if `series != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:254`)
-              - 151. calls ParsingService.GetEpisodes, only if `remoteEpisode.MappedSeasonNumber.HasValue &&
+                - `e3a41b39` calls SentryLoggerExtensions.WriteSentryWarn, only if `tvdbId > 0 && tvdbId == searchCriteria.Series.TvdbId` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:554`)
+                - `a6842bc1` calls SentryLoggerExtensions.WriteSentryWarn, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:566`)
+                - `0946eaf4` calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:576`)
+                - `6736c8ba` calls SentryLoggerExtensions.WriteSentryWarn, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal) && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:578`)
+                - `21d2f0eb` calls ParsingService.SelectTitleMatch, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
+                - `cdfab8f8` calls SeriesService.FindAllByTitle, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
+                - `c1d3df42` calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesByAllTitles (`src/NzbDrone.Core/Parser/ParsingService.cs:600`)
+                - `92891828` calls ParsingService.SelectTitleMatch, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
+                - `a0e8aecf` calls SeriesService.FindAllByTitle, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
+                - `ffb574ae` calls ParsingService.GetSeriesAliasTitleAndYear, only if `series == null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesAliasTitleAndYear (`src/NzbDrone.Core/Parser/ParsingService.cs:611`)
+                - `faa071e0` calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — as in step `2462fcdc` (`src/NzbDrone.Core/Parser/ParsingService.cs:618`)
+                - `3cc9a02e` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:622`)
+                - `283b243b` calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0 && tvdbId <= 0` — as in step `80996976` (`src/NzbDrone.Core/Parser/ParsingService.cs:635`)
+                - `e2bd9ed0` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:639`)
+                - `f7a99d42` calls StringExtensions.IsNotNullOrWhiteSpace, only if `sceneMapping != null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:650`)
+                - `21ea590c` calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace() && tvdbId <= 0` — as in step `6acc50e3` (`src/NzbDrone.Core/Parser/ParsingService.cs:652`)
+                - `e319ee65` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:656`)
+              - `8893d167` calls ValidateParsedEpisodeInfo.ValidateForSeriesType, only if `series != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:254`)
+              - `9652a62f` calls ParsingService.GetEpisodes, only if `remoteEpisode.MappedSeasonNumber.HasValue &&
                     ValidateParsedEpisodeInfo.ValidateForSeriesType(parsedEpisodeInfo, series)` (`src/NzbDrone.Core/Parser/ParsingService.cs:256`)
-                - 152. calls ParsingService.GetMultiSeasonEpisodes, only if `parsedEpisodeInfo.IsMultiSeason` — ends: depth, 8 real calls; not walked: ParsingService.GetMultiSeasonEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:299`)
-                - 153. calls ParsingService.GetSeasonEpisodes, only if `parsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.GetSeasonEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:302`)
-                - 154. calls ParsingService.GetDailyEpisode, only if `parsedEpisodeInfo.IsDaily` — ends: depth, 8 real calls; not walked: ParsingService.GetDailyEpisode (`src/NzbDrone.Core/Parser/ParsingService.cs:307`)
-                - 155. calls ParsingService.GetAnimeEpisodes, only if `parsedEpisodeInfo.IsAbsoluteNumbering` — ends: depth, 8 real calls; not walked: ParsingService.GetAnimeEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:319`)
-                - 156. calls ParsingService.ParseSpecialEpisodeTitle, only if `parsedEpisodeInfo.IsPossibleSceneSeasonSpecial` — as in step 56 (`src/NzbDrone.Core/Parser/ParsingService.cs:324`)
-                - 157. calls ParsingService.GetStandardEpisodes, only if `parsedSpecialEpisodeInfo != null` — ends: depth, 8 real calls; not walked: ParsingService.GetStandardEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:329`)
-                - 158. calls ParsingService.GetStandardEpisodes, only if `parsedEpisodeInfo.Special && mappedSeasonNumber != 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.GetStandardEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:338`)
-              - 159. calls EnumerableExtensions.ToDictionaryIgnoreDuplicates, only if `searchCriteria != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:269`)
-          - 160. calls DownloadDecisionMaker.GetReleaseSource, only if `parsedEpisodeInfo != null && !parsedEpisodeInfo.SeriesTitle.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:102`)
-          - 161. calls SceneMappingService.FindTvdbId, only if `remoteEpisode.Series == null` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:106`)
-            - 162. calls SceneMappingService.FindSceneMapping — as in step 120 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:75`)
-          - 163. calls AmbiguousSeriesExtensions.IsAmbiguous, only if `remoteEpisode.Series == null` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:108`)
-          - 164. calls AmbiguousSeriesExtensions.ToAmbiguousSeriesMessage, only if `remoteEpisode.AmbiguousSeries.IsAmbiguous()` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:110`)
-          - 165. calls EnumerableExtensions.Empty, only if `remoteEpisode.Series == null` is false — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:121`)
-          - 166. calls RemoteEpisodeAggregationService.Augment, only if `remoteEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:127`)
-            - 167. calls AggregateLanguages.Aggregate, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/Download/Aggregation/RemoteEpisodeAggregationService.cs:37`)
-              - 168. calls Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:32`)
-              - 169. calls LanguageParser.ParseLanguages, only if `foreach (var episode in remoteEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:56`)
-              - 170. calls Parser.NormalizeEpisodeTitle, only if `!episodeTitleLanguage.Contains(Language.Unknown)` — as in step 168 (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:60`)
-              - 171. calls LanguageParser.ParseLanguages, only if `releaseInfo != null && releaseInfo.Languages.Any()` is false — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:73`)
-              - 172. calls StringExtensions.IsNotNullOrWhiteSpace, only if `releaseInfo?.Title` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:79`)
-              - 173. calls IProviderFactory.Find, only if `releaseInfo is { IndexerId: > 0 }` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:85`)
-              - 174. calls StringExtensions.IsNotNullOrWhiteSpace, only if `releaseInfo.Indexer` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:88`)
-              - 175. calls IndexerFactory.FindByName, only if `indexer == null && releaseInfo.Indexer?.IsNotNullOrWhiteSpace() == true` (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:90`)
-                - 176. calls IndexerRepository.FindByName — ends: depth, 8 real calls; not walked: IndexerRepository.FindByName (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:102`)
-              - 177. calls Parser.HasMultipleLanguages, only if `releaseInfo?.Title?.IsNotNullOrWhiteSpace() == true` (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:93`)
-          - 178. calls CustomFormatCalculationService.ParseCustomFormat, only if `remoteEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:129`)
-            - 179. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:48`)
-              - 180. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144`)
-                - 181. calls CustomFormatSpecificationBase.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationBase.IsSatisfiedBy (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
-                - 182. calls LanguageSpecification.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` — ends: depth, 8 real calls; not walked: LanguageSpecification.IsSatisfiedBy (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
-              - 183. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144`)
-          - 184. calls QualityProfile.CalculateCustomFormatScore, only if `remoteEpisode?.Series?.QualityProfile` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:130`)
-          - 185. calls EnumerableExtensions.ConcatToString, only if `remoteEpisode.CustomFormats` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:132`)
-          - 186. calls DownloadDecisionMaker.GetDecisionForReport, only if `remoteEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:135`)
-            - 187. calls DownloadDecisionMaker.EvaluateSpec, only if `foreach (var specifications in _specifications.GroupBy(v => v.Priority).OrderBy(v => v.Key))` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:209`)
-              - 188. calls AcceptableSizeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 189. calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.Special` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:32`)
-                - 190. calls DownloadSpecDecision.Accept, only if `subject.Release.Size == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:38`)
-                - 191. calls EpisodeService.GetEpisodesBySeason, only if `seriesRuntime == 0` — as in step 1 (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:47`)
-                - 192. calls DateTimeExtensions.Before, only if `subject.Episodes.First().SeasonNumber == pilotEpisode.SeasonNumber` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:55`)
-                - 193. calls DownloadSpecDecision.Reject, only if `runtime == 0` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:74`)
-                - 194. calls QualityProfile.GetIndex, only if `runtime == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:78`)
-                - 195. calls NumberExtensions.Megabytes, only if `item.MinSize.HasValue` — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:84`)
-                - 196. calls NumberExtensions.SizeSuffix, only if `subject.Release.Size < minSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:95`)
-                - 197. calls NumberExtensions.SizeSuffix, only if `subject.Release.Size < minSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:95`)
-                - 198. calls DownloadSpecDecision.Reject, only if `subject.Release.Size < minSize` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:95`)
-                - 199. calls NumberExtensions.Megabytes, only if `!item.MaxSize.HasValue || item.MaxSize.Value == 0` is false — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:105`)
-                - 200. calls NumberExtensions.SizeSuffix, only if `subject.Release.Size > maxSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:116`)
-                - 201. calls NumberExtensions.SizeSuffix, only if `subject.Release.Size > maxSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:116`)
-                - 202. calls DownloadSpecDecision.Reject, only if `subject.Release.Size > maxSize` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:116`)
-                - 203. calls DownloadSpecDecision.Accept, only if `runtime == 0` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:121`)
-              - 204. calls AirDateSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 205. calls ReleaseProfileService.EnabledForTags — ends: depth, 8 real calls; not walked: ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:29`)
-                - 206. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:31`)
-                - 207. calls DownloadSpecDecision.Accept, only if `releaseProfiles.Empty()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:34`)
-                - 208. calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:45`)
-                - 209. calls DownloadSpecDecision.Reject, only if `!airDate.HasValue` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:58`)
-                - 210. calls DownloadSpecDecision.Reject, only if `releaseDate < adjustedAirDate` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:65`)
-                - 211. calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:70`)
-              - 212. calls AlreadyImportedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 213. calls DownloadSpecDecision.Accept, only if `!cdhEnabled` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:36`)
-                - 214. calls HistoryService.FindByEpisodeId, only if `!episode.HasFile` is false (an earlier guard) — ends: depth, 8 real calls; not walked: HistoryService.FindByEpisodeId (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:48`)
-                - 215. calls QualityModel.Equals, only if `imported == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: QualityModel.Equals (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:68`)
-                - 216. calls DownloadSpecDecision.Reject, only if `torrentInfo?.InfoHash != null && torrentInfo.InfoHash.ToUpper() == lastGrabbed.DownloadId` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:82`)
-                - 217. calls DownloadSpecDecision.Reject, only if `release.Title.Equals(lastGrabbed.SourceTitle, StringComparison.InvariantCultureIgnoreCase)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:92`)
-                - 218. calls DownloadSpecDecision.Accept, only if `!cdhEnabled` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:96`)
-              - 219. calls AnimeVersionUpgradeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 220. calls DownloadSpecDecision.Accept, only if `subject.Series.SeriesType != SeriesTypes.Anime` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:33`)
-                - 221. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:41`)
-                - 222. calls UpgradableSpecification.IsRevisionUpgrade, only if `file == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:51`)
-                - 223. calls StringExtensions.IsNullOrWhiteSpace, only if `_upgradableSpecification.IsRevisionUpgrade(file.Quality, subject.ParsedEpisodeInfo.Quality)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:53`)
-                - 224. calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:56`)
-                - 225. calls StringExtensions.IsNullOrWhiteSpace, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:59`)
-                - 226. calls DownloadSpecDecision.Reject, only if `releaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:62`)
-                - 227. calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup != releaseGroup` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:68`)
-                - 228. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:73`)
-              - 229. calls BlockedIndexerSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 230. calls CachedDictionary.Find — as in step 17 (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:31`)
-                - 231. calls DownloadSpecDecision.Reject, only if `status != null` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:34`)
-                - 232. calls DownloadSpecDecision.Accept, only if `status != null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:37`)
-              - 233. calls BlocklistSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 234. calls BlocklistService.Blocklisted — ends: depth, 8 real calls; not walked: BlocklistService.Blocklisted (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:23`)
-                - 235. calls DownloadSpecDecision.Reject, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:26`)
-                - 236. calls DownloadSpecDecision.Accept, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:29`)
-              - 237. calls CustomFormatAllowedbyProfileSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 238–241: the same in other flows, written once in [`part-2d4f8b06959e`](pieces/part-2d4f8b06959e.md), where step 1 is step 238 here
-              - 242. calls FreeSpaceSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 243. calls DownloadSpecDecision.Accept, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:37`)
-                - 244. calls ICached.Get, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
-                - 245. calls FreeSpaceSpecification.GetFreeSpaceForPath, only if `_cache.Get` finds nothing stored for the key — ends: depth, 8 real calls; not walked: FreeSpaceSpecification.GetFreeSpaceForPath (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
-                - 246. calls DownloadSpecDecision.Accept, only if `!freeSpace.HasValue` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:48`)
-                - 247. calls NumberExtensions.Megabytes, only if `!freeSpace.HasValue` is false (an earlier guard) — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:51`)
-                - 248. calls DownloadSpecDecision.Reject, only if `remainingSpace <= 0` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:59`)
-                - 249. calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
-                - 250. calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
-                - 251. calls DownloadSpecDecision.Reject, only if `remainingSpace < minimumSpace` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:67`)
-                - 252. calls DownloadSpecDecision.Accept, only if `remainingSpace < minimumSpace` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:70`)
-              - 253. calls FullSeasonSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 254. calls FullSeasonSpecification.AllowedWithoutAllEpisodesAired — ends: depth, 8 real calls; not walked: FullSeasonSpecification.AllowedWithoutAllEpisodesAired (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:26`)
-                - 255. calls DateTimeExtensions.After, only if `subject.ParsedEpisodeInfo.FullSeason && !AllowedWithoutAllEpisodesAired(subject)` — as in step 9 (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:30`)
-                - 256. calls DownloadSpecDecision.Reject, only if `subject.Episodes.Any(e => !e.AirDateUtc.HasValue || e.AirDateUtc.Value.After(DateTime.UtcNow.AddHours(24)))` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:33`)
-                - 257. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:37`)
-              - 258. calls MaximumSizeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 259. calls NumberExtensions.Megabytes — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:25`)
-                - 260. calls DownloadSpecDecision.Accept, only if `maximumSize == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:30`)
-                - 261. calls DownloadSpecDecision.Accept, only if `size == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:36`)
-                - 262. calls NumberExtensions.SizeSuffix, only if `size == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:39`)
-                - 263. calls NumberExtensions.SizeSuffix, only if `size > maximumSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:43`)
-                - 264. calls NumberExtensions.SizeSuffix, only if `size > maximumSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:43`)
-                - 265. calls DownloadSpecDecision.Reject, only if `size > maximumSize` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:46`)
-                - 266. calls DownloadSpecDecision.Accept, only if `size > maximumSize` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:49`)
-              - 267. calls MinimumAgeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 268–271: the same in other flows, written once in [`part-ee798616b6c7`](pieces/part-ee798616b6c7.md), where step 1 is step 268 here
-              - 272. calls MultiSeasonSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 273. calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsMultiSeason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:23`)
-                - 274. calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:26`)
-              - 275. calls NotSampleSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 276. calls NumberExtensions.Megabytes — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:21`)
-                - 277. calls DownloadSpecDecision.Reject, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:24`)
-                - 278. calls DownloadSpecDecision.Accept, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:27`)
-              - 279. calls ProtocolSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 280. calls DelayProfileService.BestForTags — ends: depth, 8 real calls; not walked: DelayProfileService.BestForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:25`)
-                - 281. calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Usenet && !delayProfile.EnableUsenet` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:30`)
-                - 282. calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:36`)
-                - 283. calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:39`)
-              - 284. calls QualityAllowedByProfileSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 285. calls QualityProfile.GetIndex — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:23`)
-                - 286. calls DownloadSpecDecision.Reject, only if `!qualityOrGroup.Allowed` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:29`)
-                - 287. calls DownloadSpecDecision.Accept, only if `!qualityOrGroup.Allowed` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:32`)
-              - 288. calls QueueSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 289. calls QueueService.GetQueue — ends: depth, 8 real calls; not walked: QueueService.GetQueue (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:38`)
-                - 290. calls CustomFormatCalculationService.ParseCustomFormat, only if `queueItem.TrackedDownloadState == TrackedDownloadState.FailedPending` is false (an earlier guard) — as in step 178 (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:58`)
-                - 291. calls UpgradableSpecification.CutoffNotMet, only if `queueItem.TrackedDownloadState == TrackedDownloadState.FailedPending` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.CutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:62`)
-                - 292. calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                - `816226f1` calls ParsingService.GetMultiSeasonEpisodes, only if `parsedEpisodeInfo.IsMultiSeason` — ends: depth, 8 real calls; not walked: ParsingService.GetMultiSeasonEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:299`)
+                - `1adf5bde` calls ParsingService.GetSeasonEpisodes, only if `parsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.GetSeasonEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:302`)
+                - `10cde881` calls ParsingService.GetDailyEpisode, only if `parsedEpisodeInfo.IsDaily` — ends: depth, 8 real calls; not walked: ParsingService.GetDailyEpisode (`src/NzbDrone.Core/Parser/ParsingService.cs:307`)
+                - `bcb55278` calls ParsingService.GetAnimeEpisodes, only if `parsedEpisodeInfo.IsAbsoluteNumbering` — ends: depth, 8 real calls; not walked: ParsingService.GetAnimeEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:319`)
+                - `750e47f9` calls ParsingService.ParseSpecialEpisodeTitle, only if `parsedEpisodeInfo.IsPossibleSceneSeasonSpecial` — as in step `d535ead8` (`src/NzbDrone.Core/Parser/ParsingService.cs:324`)
+                - `91c08622` calls ParsingService.GetStandardEpisodes, only if `parsedSpecialEpisodeInfo != null` — ends: depth, 8 real calls; not walked: ParsingService.GetStandardEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:329`)
+                - `759e45ac` calls ParsingService.GetStandardEpisodes, only if `parsedEpisodeInfo.Special && mappedSeasonNumber != 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.GetStandardEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:338`)
+              - `bdea3742` calls EnumerableExtensions.ToDictionaryIgnoreDuplicates, only if `searchCriteria != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:269`)
+          - `e5c38d15` calls DownloadDecisionMaker.GetReleaseSource, only if `parsedEpisodeInfo != null && !parsedEpisodeInfo.SeriesTitle.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:102`)
+          - `79a24a1f` calls SceneMappingService.FindTvdbId, only if `remoteEpisode.Series == null` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:106`)
+            - `5deb9490` calls SceneMappingService.FindSceneMapping — as in step `eba73a7c` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:75`)
+          - `4c0a36c0` calls AmbiguousSeriesExtensions.IsAmbiguous, only if `remoteEpisode.Series == null` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:108`)
+          - `f3a2e764` calls AmbiguousSeriesExtensions.ToAmbiguousSeriesMessage, only if `remoteEpisode.AmbiguousSeries.IsAmbiguous()` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:110`)
+          - `95cc2fba` calls EnumerableExtensions.Empty, only if `remoteEpisode.Series == null` is false — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:121`)
+          - `cbe74f3e` calls RemoteEpisodeAggregationService.Augment, only if `remoteEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:127`)
+            - `cb538cb2` calls AggregateLanguages.Aggregate, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/Download/Aggregation/RemoteEpisodeAggregationService.cs:37`)
+              - `b787d9bf` calls Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:32`)
+              - `bd8dfbca` calls LanguageParser.ParseLanguages, only if `foreach (var episode in remoteEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:56`)
+              - `f01aaa1c` calls Parser.NormalizeEpisodeTitle, only if `!episodeTitleLanguage.Contains(Language.Unknown)` — as in step `b787d9bf` (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:60`)
+              - `88af0f02` calls LanguageParser.ParseLanguages, only if `releaseInfo != null && releaseInfo.Languages.Any()` is false — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:73`)
+              - `4a0cff01` calls StringExtensions.IsNotNullOrWhiteSpace, only if `releaseInfo?.Title` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:79`)
+              - `a6e3b61f` calls IProviderFactory.Find, only if `releaseInfo is { IndexerId: > 0 }` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:85`)
+              - `d4a17ed7` calls StringExtensions.IsNotNullOrWhiteSpace, only if `releaseInfo.Indexer` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:88`)
+              - `ac3fa32a` calls IndexerFactory.FindByName, only if `indexer == null && releaseInfo.Indexer?.IsNotNullOrWhiteSpace() == true` (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:90`)
+                - `44002dc7` calls IndexerRepository.FindByName — ends: depth, 8 real calls; not walked: IndexerRepository.FindByName (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:102`)
+              - `82cb0b8e` calls Parser.HasMultipleLanguages, only if `releaseInfo?.Title?.IsNotNullOrWhiteSpace() == true` (`src/NzbDrone.Core/Download/Aggregation/Aggregators/AggregateLanguages.cs:93`)
+          - `278b8516` calls CustomFormatCalculationService.ParseCustomFormat, only if `remoteEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:129`)
+            - `0b395b5f` calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:48`)
+              - `6577bda7` calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144`)
+                - `d88e5c91` calls CustomFormatSpecificationBase.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationBase.IsSatisfiedBy (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
+                - `6aed434b` calls LanguageSpecification.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` — ends: depth, 8 real calls; not walked: LanguageSpecification.IsSatisfiedBy (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
+              - `29bc5dc4` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:144`)
+          - `f6b9a388` calls QualityProfile.CalculateCustomFormatScore, only if `remoteEpisode?.Series?.QualityProfile` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:130`)
+          - `00e25c34` calls EnumerableExtensions.ConcatToString, only if `remoteEpisode.CustomFormats` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:132`)
+          - `dc567780` calls DownloadDecisionMaker.GetDecisionForReport, only if `remoteEpisode.Episodes.Empty()` is false (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:135`)
+            - `51674106` calls DownloadDecisionMaker.EvaluateSpec, only if `foreach (var specifications in _specifications.GroupBy(v => v.Priority).OrderBy(v => v.Key))` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:209`)
+              - `b80fb372` calls AcceptableSizeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `1e394013` calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.Special` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:32`)
+                - `972ad3db` calls DownloadSpecDecision.Accept, only if `subject.Release.Size == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:38`)
+                - `6a72a422` calls EpisodeService.GetEpisodesBySeason, only if `seriesRuntime == 0` — as in step `5e147f0b` (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:47`)
+                - `e01d383c` calls DateTimeExtensions.Before, only if `subject.Episodes.First().SeasonNumber == pilotEpisode.SeasonNumber` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:55`)
+                - `7391f4f7` calls DownloadSpecDecision.Reject, only if `runtime == 0` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:74`)
+                - `30418584` calls QualityProfile.GetIndex, only if `runtime == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:78`)
+                - `441d3fad` calls NumberExtensions.Megabytes, only if `item.MinSize.HasValue` — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:84`)
+                - `3dd5144b` calls NumberExtensions.SizeSuffix, only if `subject.Release.Size < minSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:95`)
+                - `2f30ae88` calls NumberExtensions.SizeSuffix, only if `subject.Release.Size < minSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:95`)
+                - `31ac7205` calls DownloadSpecDecision.Reject, only if `subject.Release.Size < minSize` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:95`)
+                - `987485f2` calls NumberExtensions.Megabytes, only if `!item.MaxSize.HasValue || item.MaxSize.Value == 0` is false — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:105`)
+                - `32412bc3` calls NumberExtensions.SizeSuffix, only if `subject.Release.Size > maxSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:116`)
+                - `c481fcd9` calls NumberExtensions.SizeSuffix, only if `subject.Release.Size > maxSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:116`)
+                - `6687a40d` calls DownloadSpecDecision.Reject, only if `subject.Release.Size > maxSize` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:116`)
+                - `eb441ff0` calls DownloadSpecDecision.Accept, only if `runtime == 0` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:121`)
+              - `221f1352` calls AirDateSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `b1b548e4` calls ReleaseProfileService.EnabledForTags — ends: depth, 8 real calls; not walked: ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:29`)
+                - `f3cf557a` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:31`)
+                - `be186b71` calls DownloadSpecDecision.Accept, only if `releaseProfiles.Empty()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:34`)
+                - `fbc63c5a` calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:45`)
+                - `d7a83881` calls DownloadSpecDecision.Reject, only if `!airDate.HasValue` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:58`)
+                - `da62a829` calls DownloadSpecDecision.Reject, only if `releaseDate < adjustedAirDate` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:65`)
+                - `78d9a4ed` calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:70`)
+              - `214adc88` calls AlreadyImportedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `f2a07a37` calls DownloadSpecDecision.Accept, only if `!cdhEnabled` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:36`)
+                - `044f9f82` calls HistoryService.FindByEpisodeId, only if `!episode.HasFile` is false (an earlier guard) — ends: depth, 8 real calls; not walked: HistoryService.FindByEpisodeId (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:48`)
+                - `9ac8ec24` calls QualityModel.Equals, only if `imported == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: QualityModel.Equals (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:68`)
+                - `21609297` calls DownloadSpecDecision.Reject, only if `torrentInfo?.InfoHash != null && torrentInfo.InfoHash.ToUpper() == lastGrabbed.DownloadId` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:82`)
+                - `3f241bf7` calls DownloadSpecDecision.Reject, only if `release.Title.Equals(lastGrabbed.SourceTitle, StringComparison.InvariantCultureIgnoreCase)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:92`)
+                - `2974a676` calls DownloadSpecDecision.Accept, only if `!cdhEnabled` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AlreadyImportedSpecification.cs:96`)
+              - `0a0783f3` calls AnimeVersionUpgradeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `7c507a88` calls DownloadSpecDecision.Accept, only if `subject.Series.SeriesType != SeriesTypes.Anime` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:33`)
+                - `ad693326` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:41`)
+                - `1ced13fe` calls UpgradableSpecification.IsRevisionUpgrade, only if `file == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:51`)
+                - `e620cd19` calls StringExtensions.IsNullOrWhiteSpace, only if `_upgradableSpecification.IsRevisionUpgrade(file.Quality, subject.ParsedEpisodeInfo.Quality)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:53`)
+                - `42f08037` calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:56`)
+                - `0d9a1a84` calls StringExtensions.IsNullOrWhiteSpace, only if `file.ReleaseGroup.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:59`)
+                - `23859f64` calls DownloadSpecDecision.Reject, only if `releaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:62`)
+                - `4c659a0d` calls DownloadSpecDecision.Reject, only if `file.ReleaseGroup != releaseGroup` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:68`)
+                - `0d026212` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:73`)
+              - `00fe1358` calls BlockedIndexerSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `00fe1358` are the same in other flows, written once in [`part-bf7cd8c8-304246`](pieces/part-bf7cd8c8-304246.md)
+              - `88617b63` calls BlocklistSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `a2e738e7` calls BlocklistService.Blocklisted — ends: depth, 8 real calls; not walked: BlocklistService.Blocklisted (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:23`)
+                - `75fce5ca` calls DownloadSpecDecision.Reject, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:26`)
+                - `b1656c41` calls DownloadSpecDecision.Accept, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:29`)
+              - `910f31bf` calls CustomFormatAllowedbyProfileSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `910f31bf` are the same in other flows, written once in [`part-c5585e86`](pieces/part-c5585e86.md)
+              - `cbd85e89` calls FreeSpaceSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `cc8882a7` calls DownloadSpecDecision.Accept, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:37`)
+                - `2614dccc` calls ICached.Get, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
+                - `18a96061` calls FreeSpaceSpecification.GetFreeSpaceForPath, only if `_cache.Get` finds nothing stored for the key — ends: depth, 8 real calls; not walked: FreeSpaceSpecification.GetFreeSpaceForPath (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
+                - `b0957120` calls DownloadSpecDecision.Accept, only if `!freeSpace.HasValue` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:48`)
+                - `ae376dda` calls NumberExtensions.Megabytes, only if `!freeSpace.HasValue` is false (an earlier guard) — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:51`)
+                - `f59e53e7` calls DownloadSpecDecision.Reject, only if `remainingSpace <= 0` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:59`)
+                - `e9f5aec1` calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
+                - `f97d1945` calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
+                - `c783403a` calls DownloadSpecDecision.Reject, only if `remainingSpace < minimumSpace` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:67`)
+                - `6b6ac641` calls DownloadSpecDecision.Accept, only if `remainingSpace < minimumSpace` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:70`)
+              - `f889d6c0` calls FullSeasonSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `64e34d42` calls FullSeasonSpecification.AllowedWithoutAllEpisodesAired — ends: depth, 8 real calls; not walked: FullSeasonSpecification.AllowedWithoutAllEpisodesAired (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:26`)
+                - `8fbdbf0f` calls DateTimeExtensions.After, only if `subject.ParsedEpisodeInfo.FullSeason && !AllowedWithoutAllEpisodesAired(subject)` — as in step `7dc48264` (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:30`)
+                - `286222fe` calls DownloadSpecDecision.Reject, only if `subject.Episodes.Any(e => !e.AirDateUtc.HasValue || e.AirDateUtc.Value.After(DateTime.UtcNow.AddHours(24)))` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:33`)
+                - `b57e2774` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:37`)
+              - `11691b97` calls MaximumSizeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `c0e6a030` calls NumberExtensions.Megabytes — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:25`)
+                - `0b3429af` calls DownloadSpecDecision.Accept, only if `maximumSize == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:30`)
+                - `91b39575` calls DownloadSpecDecision.Accept, only if `size == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:36`)
+                - `ecb29dbd` calls NumberExtensions.SizeSuffix, only if `size == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:39`)
+                - `ab18ddeb` calls NumberExtensions.SizeSuffix, only if `size > maximumSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:43`)
+                - `56643647` calls NumberExtensions.SizeSuffix, only if `size > maximumSize` — ends: depth, 8 real calls; not walked: NumberExtensions.SizeSuffix (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:43`)
+                - `4fd29c26` calls DownloadSpecDecision.Reject, only if `size > maximumSize` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:46`)
+                - `86fee747` calls DownloadSpecDecision.Accept, only if `size > maximumSize` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:49`)
+              - `aa743107` calls MinimumAgeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `aa743107` are the same in other flows, written once in [`part-1feb4df8`](pieces/part-1feb4df8.md)
+              - `75d54537` calls MultiSeasonSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `3f3235c3` calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsMultiSeason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:23`)
+                - `8ffe3116` calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:26`)
+              - `b4379b73` calls NotSampleSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `2649b854` calls NumberExtensions.Megabytes — ends: depth, 8 real calls; not walked: NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:21`)
+                - `82ba1d71` calls DownloadSpecDecision.Reject, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:24`)
+                - `e8531592` calls DownloadSpecDecision.Accept, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:27`)
+              - `e9250336` calls ProtocolSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `fd234c64` calls DelayProfileService.BestForTags — ends: depth, 8 real calls; not walked: DelayProfileService.BestForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:25`)
+                - `79aa808b` calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Usenet && !delayProfile.EnableUsenet` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:30`)
+                - `617ebf06` calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:36`)
+                - `f99c89b5` calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:39`)
+              - `040e7994` calls QualityAllowedByProfileSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `6dff3696` calls QualityProfile.GetIndex — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:23`)
+                - `8511abff` calls DownloadSpecDecision.Reject, only if `!qualityOrGroup.Allowed` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:29`)
+                - `d1f5797d` calls DownloadSpecDecision.Accept, only if `!qualityOrGroup.Allowed` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:32`)
+              - `ac9bc3d8` calls QueueSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `f8e7b825` calls QueueService.GetQueue — ends: depth, 8 real calls; not walked: QueueService.GetQueue (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:38`)
+                - `e2231fab` calls CustomFormatCalculationService.ParseCustomFormat, only if `queueItem.TrackedDownloadState == TrackedDownloadState.FailedPending` is false (an earlier guard) — as in step `278b8516` (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:58`)
+                - `8880e394` calls UpgradableSpecification.CutoffNotMet, only if `queueItem.TrackedDownloadState == TrackedDownloadState.FailedPending` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.CutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:62`)
+                - `ecf91699` calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     remoteEpisode.ParsedEpisodeInfo.Quality,
                     queuedItemCustomFormats,
                     subject.ParsedEpisodeInfo.Quality)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:67`)
-                - 293. calls UpgradableSpecification.IsUpgradable, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                - `ce93e27f` calls UpgradableSpecification.IsUpgradable, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     remoteEpisode.ParsedEpisodeInfo.Quality,
                     queuedItemCustomFormats,
                     subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsUpgradable (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:72`)
-                - 294. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:81`)
-                - 295. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:84`)
-                - 296. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:87`)
-                - 297. calls QualityProfile.GetIndex, only if `upgradeableRejectReason` — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:87`)
-                - 298. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:90`)
-                - 299. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:93`)
-                - 300. calls QualityProfile.CalculateCustomFormatScore, only if `upgradeableRejectReason` — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:93`)
-                - 301. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:96`)
-                - 302. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:99`)
-                - 303. calls UpgradableSpecification.IsRevisionUpgrade, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                - `1c081829` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:81`)
+                - `0e95f91a` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:84`)
+                - `61a08de4` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:87`)
+                - `57afc3a2` calls QualityProfile.GetIndex, only if `upgradeableRejectReason` — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:87`)
+                - `db6e961a` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:90`)
+                - `4953c1d1` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:93`)
+                - `974347fd` calls QualityProfile.CalculateCustomFormatScore, only if `upgradeableRejectReason` — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:93`)
+                - `c4f55671` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:96`)
+                - `0283065f` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:99`)
+                - `4f8917c3` calls UpgradableSpecification.IsRevisionUpgrade, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     remoteEpisode.ParsedEpisodeInfo.Quality,
                     queuedItemCustomFormats,
                     subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:102`)
-                - 304. calls DownloadSpecDecision.Reject, only if `_configService.DownloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:107`)
-                - 305. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:112`)
-              - 306. calls RawDiskSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 307–313: the same in other flows, written once in [`part-4283d9bab18d`](pieces/part-4283d9bab18d.md), where step 1 is step 307 here
-              - 314. calls ReleaseRestrictionsSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 315. calls ReleaseProfileService.EnabledForTags — ends: depth, 8 real calls; not walked: ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:31`)
-                - 316. calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in required)` — ends: depth, 8 real calls; not walked: ReleaseRestrictionsSpecification.ContainsAny (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:40`)
-                - 317. calls EnumerableExtensions.Empty, only if `foreach (var r in required)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:41`)
-                - 318. calls DownloadSpecDecision.Reject, only if `foundTerms.Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:45`)
-                - 319. calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in ignored)` — ends: depth, 8 real calls; not walked: ReleaseRestrictionsSpecification.ContainsAny (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:53`)
-                - 320. calls DownloadSpecDecision.Reject, only if `foundTerms.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:58`)
-                - 321. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:63`)
-              - 322. calls RepackSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 323. calls DownloadSpecDecision.Accept, only if `!subject.ParsedEpisodeInfo.Quality.Revision.IsRepack` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:31`)
-                - 324. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:39`)
-                - 325. calls UpgradableSpecification.IsRevisionUpgrade, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:44`)
-                - 326. calls DownloadSpecDecision.Reject, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:49`)
-                - 327. calls StringExtensions.IsNullOrWhiteSpace, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:55`)
-                - 328. calls DownloadSpecDecision.Reject, only if `fileReleaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:57`)
-                - 329. calls StringExtensions.IsNullOrWhiteSpace, only if `fileReleaseGroup.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:60`)
-                - 330. calls DownloadSpecDecision.Reject, only if `releaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:62`)
-                - 331. calls DownloadSpecDecision.Reject, only if `!fileReleaseGroup.Equals(releaseGroup, StringComparison.InvariantCultureIgnoreCase)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:71`)
-                - 332. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:80`)
-              - 333. calls RetentionSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 334–336: the same in other flows, written once in [`part-c9acafb510d2`](pieces/part-c9acafb510d2.md), where step 1 is step 334 here
-              - 337. calls DelaySpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 338. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:37`)
-                - 339. calls DelayProfileService.BestForTags, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) — ends: depth, 8 real calls; not walked: DelayProfileService.BestForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:41`)
-                - 340. calls DelayProfile.GetProtocolDelay, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) — ends: depth, 8 real calls; not walked: DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:42`)
-                - 341. calls DownloadSpecDecision.Accept, only if `delay == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:49`)
-                - 342. calls QualityModelComparer.Compare, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:62`)
-                - 343. calls Revision.CompareTo, only if `newQuality` is set — ends: depth, 8 real calls; not walked: Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:64`)
-                - 344. calls DownloadSpecDecision.Accept, only if `qualityCompare == 0 && newQuality?.Revision.CompareTo(currentQuality.Revision) > 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:67`)
-                - 345. calls QualityProfile.LastAllowedQuality, only if `delayProfile.BypassIfHighestQuality` — ends: depth, 8 real calls; not walked: QualityProfile.LastAllowedQuality (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:75`)
-                - 346. calls QualityModelComparer.Compare, only if `delayProfile.BypassIfHighestQuality` — ends: depth, 8 real calls; not walked: QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:76`)
-                - 347. calls DownloadSpecDecision.Accept, only if `isBestInProfile && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:81`)
-                - 348. calls DownloadSpecDecision.Accept, only if `score >= minimum && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:94`)
-                - 349. calls PendingReleaseService.OldestPendingRelease, only if `delay == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: PendingReleaseService.OldestPendingRelease (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:100`)
-                - 350. calls DownloadSpecDecision.Accept, only if `oldest != null && oldest.Release.AgeMinutes > delay` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:105`)
-                - 351. calls DownloadSpecDecision.Reject, only if `subject.Release.AgeMinutes < delay` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:111`)
-                - 352. calls DownloadSpecDecision.Accept, only if `subject.Release.AgeMinutes < delay` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:114`)
-              - 353. calls DeletedEpisodeFileSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 354. calls DownloadSpecDecision.Accept, only if `!_configService.AutoUnmonitorPreviouslyDownloadedEpisodes` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:32`)
-                - 355. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:38`)
-                - 356. calls DeletedEpisodeFileSpecification.IsEpisodeFileMissing, only if `information.SearchCriteria != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: DeletedEpisodeFileSpecification.IsEpisodeFileMissing (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:45`)
-                - 357. calls DownloadSpecDecision.Reject, only if `missingEpisodeFiles.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:56`)
-                - 358. calls DownloadSpecDecision.Accept, only if `missingEpisodeFiles.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:59`)
-              - 359. calls HistorySpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 360. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:40`)
-                - 361. calls HistoryService.MostRecentForEpisode, only if `foreach (var episode in subject.Episodes)` — ends: depth, 8 real calls; not walked: HistoryService.MostRecentForEpisode (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:51`)
-                - 362. calls DateTimeExtensions.After, only if `mostRecent != null && mostRecent.EventType == EpisodeHistoryEventType.Grabbed` — as in step 9 (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:55`)
-                - 363. calls CustomFormatCalculationService.ParseCustomFormat, only if `!recent && cdhEnabled` is false (an earlier guard) — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:62`)
-                - 364. calls UpgradableSpecification.CutoffNotMet, only if `!recent && cdhEnabled` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.CutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:66`)
-                - 365. calls UpgradableSpecification.IsUpgradable, only if `!recent && cdhEnabled` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsUpgradable (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:72`)
-                - 366. calls DownloadSpecDecision.Reject, only if `recent` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:83`)
-                - 367. calls DownloadSpecDecision.Reject, only if `recent` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:86`)
-                - 368. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:97`)
-                - 369. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:100`)
-                - 370. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:103`)
-                - 371. calls QualityProfile.GetIndex, only if `upgradeableRejectReason` — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:103`)
-                - 372. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:106`)
-                - 373. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:109`)
-                - 374. calls QualityProfile.CalculateCustomFormatScore, only if `upgradeableRejectReason` — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:109`)
-                - 375. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:112`)
-                - 376. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:115`)
-                - 377. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:120`)
-              - 378. calls IndexerTagSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 379. calls DownloadSpecDecision.Accept, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:28`)
-                - 380. calls ProviderFactory.Get, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ProviderFactory.Get (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:34`)
-                - 381. calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:39`)
-                - 382. calls EnumerableExtensions.Empty, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:45`)
-                - 383. calls DownloadSpecDecision.Reject, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:49`)
-                - 384. calls DownloadSpecDecision.Accept, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:52`)
-              - 385. calls MonitoredEpisodeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 386–390: the same in other flows, written once in [`part-72a3faf36553`](pieces/part-72a3faf36553.md), where step 1 is step 386 here
-              - 391. calls PendingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 392. calls DownloadSpecDecision.Accept, only if `subject.ReleaseSource == ReleaseSourceType.Rss` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:29`)
-                - 393. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:35`)
-                - 394. calls PendingReleaseService.GetPendingQueue, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) — ends: depth, 8 real calls; not walked: PendingReleaseService.GetPendingQueue (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:38`)
-                - 395. calls DownloadSpecDecision.Reject, only if `matchingEpisode.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:48`)
-                - 396. calls DownloadSpecDecision.Accept, only if `matchingEpisode.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:51`)
-              - 397. calls ProperSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 398. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:30`)
-                - 399. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:38`)
-                - 400. calls UpgradableSpecification.IsRevisionUpgrade, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:43`)
-                - 401. calls DownloadSpecDecision.Reject, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:48`)
-                - 402. calls DownloadSpecDecision.Reject, only if `file.DateAdded < DateTime.Today.AddDays(-7)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:54`)
-                - 403. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:59`)
-              - 404. calls SameEpisodesGrabSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 405. calls SameEpisodesSpecification.IsSatisfiedBy — ends: depth, 8 real calls; not walked: SameEpisodesSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:22`)
-                - 406. calls DownloadSpecDecision.Accept, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:24`)
-                - 407. calls DownloadSpecDecision.Reject, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:28`)
-              - 408. calls SceneMappingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 409–416: the same in other flows, written once in [`part-3e9482759b65`](pieces/part-3e9482759b65.md), where step 1 is step 409 here
-              - 417. calls EpisodeRequestedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 418–422: the same in other flows, written once in [`part-e7685650bcb2`](pieces/part-e7685650bcb2.md), where step 1 is step 418 here
-              - 423. calls SeasonMatchSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 424–427: the same in other flows, written once in [`part-227587bcf372`](pieces/part-227587bcf372.md), where step 1 is step 424 here
-              - 428. calls SeriesSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 429–431: the same in other flows, written once in [`part-0e50541163dc`](pieces/part-0e50541163dc.md), where step 1 is step 429 here
-              - 432. calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 433. calls DownloadSpecDecision.Accept, only if `searchCriteria == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:29`)
-                - 434. calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy, only if `searchCriteria is SingleEpisodeSearchCriteria singleEpisodeSpec` — ends: depth, 8 real calls; not walked: SingleEpisodeSearchMatchSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:34`)
-                - 435. calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy, only if `searchCriteria is AnimeEpisodeSearchCriteria animeEpisodeSpec` — ends: depth, 8 real calls; not walked: SingleEpisodeSearchMatchSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:39`)
-                - 436. calls DownloadSpecDecision.Accept, only if `searchCriteria is AnimeEpisodeSearchCriteria animeEpisodeSpec` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:42`)
-              - 437. calls SeasonPackOnlySpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - steps 438–441: the same in other flows, written once in [`part-1e17f796a07c`](pieces/part-1e17f796a07c.md), where step 1 is step 438 here
-              - 442. calls SplitEpisodeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 443. calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:23`)
-                - 444. calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:26`)
-              - 445. calls TorrentSeedingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 446. calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:28`)
-                - 447. calls ProviderFactory.Get, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ProviderFactory.Get (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:34`)
-                - 448. calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:39`)
-                - 449. calls DownloadSpecDecision.Reject, only if `torrentInfo.Seeders.HasValue && torrentInfo.Seeders.Value < minimumSeeders` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:51`)
-                - 450. calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:55`)
-              - 451. calls UpgradeAllowedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 452. calls CustomFormatCalculationService.ParseCustomFormat, only if `file == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:38`)
-                - 453. calls UpgradableSpecification.IsUpgradeAllowed, only if `file == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsUpgradeAllowed (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:42`)
-                - 454. calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.IsUpgradeAllowed(qualityProfile,
+                - `8e9fa6c4` calls DownloadSpecDecision.Reject, only if `_configService.DownloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:107`)
+                - `e3b2f8d7` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QueueSpecification.cs:112`)
+              - `d48a102f` calls RawDiskSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `d48a102f` are the same in other flows, written once in [`part-2e1e64bc`](pieces/part-2e1e64bc.md)
+              - `0c21da51` calls ReleaseRestrictionsSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `17f4f986` calls ReleaseProfileService.EnabledForTags — ends: depth, 8 real calls; not walked: ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:31`)
+                - `1df4b8d7` calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in required)` — ends: depth, 8 real calls; not walked: ReleaseRestrictionsSpecification.ContainsAny (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:40`)
+                - `833c7919` calls EnumerableExtensions.Empty, only if `foreach (var r in required)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:41`)
+                - `8efbc011` calls DownloadSpecDecision.Reject, only if `foundTerms.Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:45`)
+                - `e5d70830` calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in ignored)` — ends: depth, 8 real calls; not walked: ReleaseRestrictionsSpecification.ContainsAny (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:53`)
+                - `348bd717` calls DownloadSpecDecision.Reject, only if `foundTerms.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:58`)
+                - `27e48052` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:63`)
+              - `5d4228c4` calls RepackSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `161513f3` calls DownloadSpecDecision.Accept, only if `!subject.ParsedEpisodeInfo.Quality.Revision.IsRepack` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:31`)
+                - `d0af9302` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:39`)
+                - `ca489e6c` calls UpgradableSpecification.IsRevisionUpgrade, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:44`)
+                - `38419f9d` calls DownloadSpecDecision.Reject, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:49`)
+                - `5c0cdafe` calls StringExtensions.IsNullOrWhiteSpace, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:55`)
+                - `473ba184` calls DownloadSpecDecision.Reject, only if `fileReleaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:57`)
+                - `8163889a` calls StringExtensions.IsNullOrWhiteSpace, only if `fileReleaseGroup.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:60`)
+                - `cdaea829` calls DownloadSpecDecision.Reject, only if `releaseGroup.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:62`)
+                - `0bdbad25` calls DownloadSpecDecision.Reject, only if `!fileReleaseGroup.Equals(releaseGroup, StringComparison.InvariantCultureIgnoreCase)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:71`)
+                - `50079c5f` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:80`)
+              - `7f060b68` calls RetentionSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `7f060b68` are the same in other flows, written once in [`part-4605d020`](pieces/part-4605d020.md)
+              - `93e58324` calls DelaySpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `e4bb3348` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:37`)
+                - `41135f71` calls DelayProfileService.BestForTags, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) — ends: depth, 8 real calls; not walked: DelayProfileService.BestForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:41`)
+                - `b386d1ce` calls DelayProfile.GetProtocolDelay, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) — ends: depth, 8 real calls; not walked: DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:42`)
+                - `70ce5c8a` calls DownloadSpecDecision.Accept, only if `delay == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:49`)
+                - `9e25f990` calls QualityModelComparer.Compare, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:62`)
+                - `b5dac7a8` calls Revision.CompareTo, only if `newQuality` is set — ends: depth, 8 real calls; not walked: Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:64`)
+                - `ec8d6941` calls DownloadSpecDecision.Accept, only if `qualityCompare == 0 && newQuality?.Revision.CompareTo(currentQuality.Revision) > 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:67`)
+                - `c39508e4` calls QualityProfile.LastAllowedQuality, only if `delayProfile.BypassIfHighestQuality` — ends: depth, 8 real calls; not walked: QualityProfile.LastAllowedQuality (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:75`)
+                - `bce6c79a` calls QualityModelComparer.Compare, only if `delayProfile.BypassIfHighestQuality` — ends: depth, 8 real calls; not walked: QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:76`)
+                - `b7fd5d54` calls DownloadSpecDecision.Accept, only if `isBestInProfile && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:81`)
+                - `aa24be72` calls DownloadSpecDecision.Accept, only if `score >= minimum && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:94`)
+                - `e423618f` calls PendingReleaseService.OldestPendingRelease, only if `delay == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: PendingReleaseService.OldestPendingRelease (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:100`)
+                - `4bfa6749` calls DownloadSpecDecision.Accept, only if `oldest != null && oldest.Release.AgeMinutes > delay` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:105`)
+                - `b0fd4b0b` calls DownloadSpecDecision.Reject, only if `subject.Release.AgeMinutes < delay` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:111`)
+                - `d0224249` calls DownloadSpecDecision.Accept, only if `subject.Release.AgeMinutes < delay` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:114`)
+              - `a3589203` calls DeletedEpisodeFileSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `bc925529` calls DownloadSpecDecision.Accept, only if `!_configService.AutoUnmonitorPreviouslyDownloadedEpisodes` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:32`)
+                - `902e9848` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:38`)
+                - `462ff636` calls DeletedEpisodeFileSpecification.IsEpisodeFileMissing, only if `information.SearchCriteria != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: DeletedEpisodeFileSpecification.IsEpisodeFileMissing (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:45`)
+                - `aaaffb35` calls DownloadSpecDecision.Reject, only if `missingEpisodeFiles.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:56`)
+                - `e71ea091` calls DownloadSpecDecision.Accept, only if `missingEpisodeFiles.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:59`)
+              - `815d2379` calls HistorySpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `026d0d36` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:40`)
+                - `d207f278` calls HistoryService.MostRecentForEpisode, only if `foreach (var episode in subject.Episodes)` — ends: depth, 8 real calls; not walked: HistoryService.MostRecentForEpisode (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:51`)
+                - `ed8548cb` calls DateTimeExtensions.After, only if `mostRecent != null && mostRecent.EventType == EpisodeHistoryEventType.Grabbed` — as in step `7dc48264` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:55`)
+                - `84a87d25` calls CustomFormatCalculationService.ParseCustomFormat, only if `!recent && cdhEnabled` is false (an earlier guard) — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:62`)
+                - `bf6846f8` calls UpgradableSpecification.CutoffNotMet, only if `!recent && cdhEnabled` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.CutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:66`)
+                - `c13a80a0` calls UpgradableSpecification.IsUpgradable, only if `!recent && cdhEnabled` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsUpgradable (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:72`)
+                - `461c8b92` calls DownloadSpecDecision.Reject, only if `recent` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:83`)
+                - `6622fa9a` calls DownloadSpecDecision.Reject, only if `recent` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:86`)
+                - `1b75b4a7` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:97`)
+                - `7c625a8d` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:100`)
+                - `db9012a8` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:103`)
+                - `60af6ca9` calls QualityProfile.GetIndex, only if `upgradeableRejectReason` — ends: depth, 8 real calls; not walked: QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:103`)
+                - `43cb4368` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:106`)
+                - `61f7dbdb` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:109`)
+                - `f98510f4` calls QualityProfile.CalculateCustomFormatScore, only if `upgradeableRejectReason` — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:109`)
+                - `758e482f` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:112`)
+                - `983ca478` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:115`)
+                - `dabe437f` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/HistorySpecification.cs:120`)
+              - `834c7645` calls IndexerTagSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `3eb886e8` calls DownloadSpecDecision.Accept, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:28`)
+                - `dc23b881` calls ProviderFactory.Get, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ProviderFactory.Get (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:34`)
+                - `784ab7dc` calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:39`)
+                - `5a757768` calls EnumerableExtensions.Empty, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:45`)
+                - `1a56b3d4` calls DownloadSpecDecision.Reject, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:49`)
+                - `90a8746d` calls DownloadSpecDecision.Accept, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:52`)
+              - `d7f8779b` calls MonitoredEpisodeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `d7f8779b` are the same in other flows, written once in [`part-1370e9d1`](pieces/part-1370e9d1.md)
+              - `957607f8` calls PendingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `bc3a65a3` calls DownloadSpecDecision.Accept, only if `subject.ReleaseSource == ReleaseSourceType.Rss` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:29`)
+                - `8cb87108` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:35`)
+                - `dfec1de3` calls PendingReleaseService.GetPendingQueue, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) — ends: depth, 8 real calls; not walked: PendingReleaseService.GetPendingQueue (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:38`)
+                - `0be75197` calls DownloadSpecDecision.Reject, only if `matchingEpisode.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:48`)
+                - `cc88425f` calls DownloadSpecDecision.Accept, only if `matchingEpisode.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:51`)
+              - `d44ccb81` calls ProperSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `31a50447` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:30`)
+                - `12347f04` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:38`)
+                - `c8b45bf7` calls UpgradableSpecification.IsRevisionUpgrade, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:43`)
+                - `7947175e` calls DownloadSpecDecision.Reject, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:48`)
+                - `1045bcb5` calls DownloadSpecDecision.Reject, only if `file.DateAdded < DateTime.Today.AddDays(-7)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:54`)
+                - `29ac635e` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:59`)
+              - `3b10a1e9` calls SameEpisodesGrabSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `30d91281` calls SameEpisodesSpecification.IsSatisfiedBy — ends: depth, 8 real calls; not walked: SameEpisodesSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:22`)
+                - `26790a52` calls DownloadSpecDecision.Accept, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:24`)
+                - `477bfbc1` calls DownloadSpecDecision.Reject, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:28`)
+              - `3bda540e` calls SceneMappingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `3bda540e` are the same in other flows, written once in [`part-980d193d`](pieces/part-980d193d.md)
+              - `97c07e06` calls EpisodeRequestedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `97c07e06` are the same in other flows, written once in [`part-d4380eb4`](pieces/part-d4380eb4.md)
+              - `6aab77b0` calls SeasonMatchSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `6aab77b0` are the same in other flows, written once in [`part-90071fb8`](pieces/part-90071fb8.md)
+              - `490a3a20` calls SeriesSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `490a3a20` are the same in other flows, written once in [`part-2f1ffe4a`](pieces/part-2f1ffe4a.md)
+              - `b291dbf0` calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `3ebb9ec0` calls DownloadSpecDecision.Accept, only if `searchCriteria == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:29`)
+                - `43387369` calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy, only if `searchCriteria is SingleEpisodeSearchCriteria singleEpisodeSpec` — ends: depth, 8 real calls; not walked: SingleEpisodeSearchMatchSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:34`)
+                - `2e298712` calls SingleEpisodeSearchMatchSpecification.IsSatisfiedBy, only if `searchCriteria is AnimeEpisodeSearchCriteria animeEpisodeSpec` — ends: depth, 8 real calls; not walked: SingleEpisodeSearchMatchSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:39`)
+                - `eeacde45` calls DownloadSpecDecision.Accept, only if `searchCriteria is AnimeEpisodeSearchCriteria animeEpisodeSpec` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:42`)
+              - `96c2008e` calls SeasonPackOnlySpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - the steps under `96c2008e` are the same in other flows, written once in [`part-cef508c9`](pieces/part-cef508c9.md)
+              - `8365947f` calls SplitEpisodeSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `18636685` calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:23`)
+                - `e11a7a79` calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:26`)
+              - `50ea27cb` calls TorrentSeedingSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `cef7b927` calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:28`)
+                - `2eb54a45` calls ProviderFactory.Get, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ProviderFactory.Get (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:34`)
+                - `23f200aa` calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:39`)
+                - `80d74fca` calls DownloadSpecDecision.Reject, only if `torrentInfo.Seeders.HasValue && torrentInfo.Seeders.Value < minimumSeeders` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:51`)
+                - `080213e7` calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:55`)
+              - `b35b5999` calls UpgradeAllowedSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `51df831a` calls CustomFormatCalculationService.ParseCustomFormat, only if `file == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:38`)
+                - `0e004d8a` calls UpgradableSpecification.IsUpgradeAllowed, only if `file == null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsUpgradeAllowed (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:42`)
+                - `58c652c2` calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.IsUpgradeAllowed(qualityProfile,
                                                                file.Quality,
                                                                fileCustomFormats,
                                                                subject.ParsedEpisodeInfo.Quality,
                                                                subject.CustomFormats)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:50`)
-                - 455. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:54`)
-              - 456. calls UpgradeDiskSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
-                - 457. calls DownloadSpecDecision.Accept, only if `totalEpisodesInPack == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:42`)
-                - 458. calls DownloadSpecDecision.Accept, only if `!existingEpisodeFiles.Any()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:59`)
-                - 459. calls UpgradableSpecification.CutoffNotMet, only if `foreach (var file in existingEpisodeFiles)` — ends: depth, 8 real calls; not walked: UpgradableSpecification.CutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:67`)
-                - 460. calls CustomFormatCalculationService.ParseCustomFormat, only if `foreach (var file in existingEpisodeFiles)` — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:69`)
-                - 461. calls CustomFormatCalculationService.ParseCustomFormat, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                - `d08fc70b` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:54`)
+              - `3dcb3d8e` calls UpgradeDiskSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:226`)
+                - `b645e81e` calls DownloadSpecDecision.Accept, only if `totalEpisodesInPack == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:42`)
+                - `e2287516` calls DownloadSpecDecision.Accept, only if `!existingEpisodeFiles.Any()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:59`)
+                - `4fde7e4a` calls UpgradableSpecification.CutoffNotMet, only if `foreach (var file in existingEpisodeFiles)` — ends: depth, 8 real calls; not walked: UpgradableSpecification.CutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:67`)
+                - `4aaf11e7` calls CustomFormatCalculationService.ParseCustomFormat, only if `foreach (var file in existingEpisodeFiles)` — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:69`)
+                - `e02f4530` calls CustomFormatCalculationService.ParseCustomFormat, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                             file.Quality,
                             _formatService.ParseCustomFormat(file),
                             subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:76`)
-                - 462. calls UpgradableSpecification.IsUpgradable, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                - `255fb1ca` calls UpgradableSpecification.IsUpgradable, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                             file.Quality,
                             _formatService.ParseCustomFormat(file),
                             subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: UpgradableSpecification.IsUpgradable (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:78`)
-                - 463. calls DownloadSpecDecision.Accept, only if `upgradedCount > 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:99`)
-                - 464. calls DownloadSpecDecision.Accept, only if `upgradablePercentage >= threshold` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:109`)
-                - 465. calls DownloadSpecDecision.Reject, only if `!existingEpisodeFiles.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:113`)
-                - 466. calls UpgradeDiskSpecification.CheckUpgradeSpecification, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: UpgradeDiskSpecification.CheckUpgradeSpecification (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:118`)
-                - 467. calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.FullSeason` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:125`)
-              - 468. calls Json.ToJson, only if `(Exception e)` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:235`)
-              - 469. calls Json.ToJson, only if `(Exception e)` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:236`)
-          - 470. calls LanguageParser.ParseLanguages, only if `parsedEpisodeInfo == null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:145`)
-          - 471. calls QualityParser.ParseQuality, only if `parsedEpisodeInfo == null` — as in step 68 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:146`)
-          - 472. calls StringExtensions.IsNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:150`)
-          - 473. calls DownloadDecisionMaker.GetReleaseSource, only if `parsedEpisodeInfo.SeriesTitle.IsNullOrWhiteSpace()` — as in step 160 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:155`)
-          - 474. calls LanguageParser.ParseLanguages, only if `(Exception e)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:170`)
-          - 475. calls QualityParser.ParseQuality, only if `(Exception e)` — as in step 68 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:171`)
-          - 476. calls DownloadDecisionMaker.GetReleaseSource, only if `(Exception e)` — as in step 160 (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:177`)
-    - 477. calls HttpIndexerBase.Fetch, only if `foreach (var season in seasonsToSearch)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:451`)
-      - 478. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - 479. calls BroadcastheNet.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-          - steps 480–483: the same in other flows, written once in [`part-214691f86b97`](pieces/part-214691f86b97.md), where step 1 is step 480 here
-        - 484. calls Fanzub.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 485. calls FileList.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 486. calls HDBits.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 487. calls IPTorrents.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 488. calls Newznab.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 489. calls Nyaa.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 490. calls TorrentRssIndexer.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 491. calls Torrentleech.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 492. calls Torznab.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
-        - 493. calls BroadcastheNet.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 494. calls Fanzub.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 495. calls FileList.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 496. calls HDBits.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 497. calls IPTorrents.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 498. calls Newznab.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 499. calls Nyaa.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 500. calls TorrentRssIndexer.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-          - 501. calls TorrentRssParserFactory.GetParser (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexer.cs:34`)
-            - 502. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:31`)
-            - 503. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
-            - 504. calls TorrentRssParserFactory.DetectParserSettings, only if `_settingsCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
-              - 505. calls TorrentRssSettingsDetector.Detect (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:55`)
-                - 506. calls IndexerPageableRequestChain.GetAllTiers — ends: depth, 8 real calls; not walked: IndexerPageableRequestChain.GetAllTiers (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
-                - 507. calls TorrentRssIndexerRequestGenerator.GetRecentRequests — ends: depth, 8 real calls; not walked: TorrentRssIndexerRequestGenerator.GetRecentRequests (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
-                - 508. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
-                - 509. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
-                - 510. calls TorrentRssSettingsDetector.GetParserSettings — ends: depth, 8 real calls; not walked: TorrentRssSettingsDetector.GetParserSettings (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:59`)
-                - 511. calls ExceptionExtensions.WithData, only if `(Exception ex)` — ends: depth, 8 real calls; not walked: ExceptionExtensions.WithData (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:63`)
-        - 512. calls Torrentleech.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 513. calls Torznab.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
-        - 514. calls IndexerStatusService.GetLastRssSyncReleaseInfo, only if `isRecent` — as in step 480 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:146`)
-        - 515. calls IndexerPageableRequestChain.GetTier, only if `for (var i = 0; i < pageableRequestChain.Tiers; i++)` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:151`)
-        - 516. calls HttpIndexerBase.FetchPage, only if `foreach (var request in pageableRequest)` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:161`)
-          - 517. calls HttpIndexerBase.FetchIndexerResponse (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:335`)
-            - 518. calls HttpRequest.ToString (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:351`)
-              - 519. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequest.cs:73`)
-            - 520. calls HttpClient.ExecuteAsync (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
-              - steps 521–537: the same in other flows, written once in [`part-17c8986edb52`](pieces/part-17c8986edb52.md), where step 1 is step 521 here
-            - 538. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
-          - 539. calls BroadcastheNetParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
-            - steps 540–543: the same in other flows, written once in [`part-a2583374d1ac`](pieces/part-a2583374d1ac.md), where step 1 is step 540 here
-          - 544. calls FileListParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
-            - 545. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:35`)
-            - 546. calls FileListParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:46`)
-              - 547. calls HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
-                - 548. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
-                - 549. calls HttpUri.SetQuery — ends: depth, 8 real calls; not walked: HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
-              - 550. calls HttpUri.AddQueryParam — as in step 547 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
-              - 551. calls HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
-                - 552. calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Common/Http/HttpUri.cs:140`)
-            - 553. calls FileListParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:47`)
-              - 554. calls HttpUri.AddQueryParam — as in step 547 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
-              - 555. calls HttpUri.CombinePath — as in step 551 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
-            - 556. calls FileListParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:51`)
-          - 557. calls HDBitsParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
-            - 558. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:31`)
-            - 559. calls JToken.ToObject in the package Newtonsoft.Json, only if `jsonResponse.Data is not JArray responseData` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:47`)
-            - 560. calls HDBitsParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:59`)
-              - 561. calls HttpUri.AddQueryParam — as in step 547 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
-              - 562. calls HttpUri.AddQueryParam — as in step 547 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
-              - 563. calls HttpUri.CombinePath — as in step 551 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
-            - 564. calls HDBitsParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:60`)
-              - 565. calls HttpUri.AddQueryParam — as in step 547 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
-              - 566. calls HttpUri.CombinePath — as in step 551 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
-            - 567. calls HDBitsParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:65`)
-          - 568. calls RssParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
-            - 569. calls RssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-            - 570. calls EzrssTorrentRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-              - 571. calls RssParser.PreProcess — as in step 569 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
-              - 572. calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
-                - 573. calls XmlCleaner.ReplaceEntities — ends: depth, 8 real calls; not walked: XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/Indexers/RssParser.cs:98`)
-                - 574. calls XmlCleaner.ReplaceUnicode — ends: depth, 8 real calls; not walked: XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/Indexers/RssParser.cs:99`)
-                - 575. calls ExceptionExtensions.WithData, only if `(XmlException ex)` — ends: depth, 8 real calls; not walked: ExceptionExtensions.WithData (`src/NzbDrone.Core/Indexers/RssParser.cs:111`)
-              - 576. calls RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
-              - 577. calls RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
-                - 578. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
-            - 579. calls NewznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-              - 580. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
-                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step 569 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:58`)
-              - 581. calls RssParser.LoadXmlDocument — as in step 572 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
-              - 582. calls NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
-            - 583. calls TorznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-              - 584. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
-                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step 569 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:27`)
-              - 585. calls RssParser.LoadXmlDocument — as in step 572 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
-            - 586. calls RssParser.LoadXmlDocument, only if `!PreProcess(indexerResponse)` is false (an earlier guard) — as in step 572 (`src/NzbDrone.Core/Indexers/RssParser.cs:61`)
-            - 587. calls RssParser.GetItems, only if `!PreProcess(indexerResponse)` is false (an earlier guard) — as in step 576 (`src/NzbDrone.Core/Indexers/RssParser.cs:62`)
-            - 588. calls RssParser.ProcessItem, only if `foreach (var item in items)` (`src/NzbDrone.Core/Indexers/RssParser.cs:68`)
-              - 589. calls RssParser.CreateNewReleaseInfo 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
-              - 590. calls TorrentRssParser.CreateNewReleaseInfo 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
-              - 591. calls RssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 592. calls RssParser.GetGuid — ends: depth, 8 real calls; not walked: RssParser.GetGuid (`src/NzbDrone.Core/Indexers/RssParser.cs:157`)
-                - 593. calls RssParser.GetTitle — as in step 577 (`src/NzbDrone.Core/Indexers/RssParser.cs:158`)
-                - 594. calls RssParser.GetPublishDate 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/RssParser.cs:159`)
-                - 595. calls NewznabRssParser.GetPublishDate 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/RssParser.cs:159`)
-                - 596. calls TorznabRssParser.GetPublishDate 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/RssParser.cs:159`)
-                - 597. calls RssParser.GetDownloadUrl 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetDownloadUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:160`)
-                - 598. calls TorznabRssParser.GetDownloadUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetDownloadUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:160`)
-                - 599. calls RssParser.GetInfoUrl 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetInfoUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:161`)
-                - 600. calls NewznabRssParser.GetInfoUrl 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetInfoUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:161`)
-                - 601. calls TorznabRssParser.GetInfoUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetInfoUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:161`)
-                - 602. calls RssParser.GetCommentUrl 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetCommentUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:162`)
-                - 603. calls NewznabRssParser.GetCommentUrl 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetCommentUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:162`)
-                - 604. calls TorznabRssParser.GetCommentUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetCommentUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:162`)
-                - 605. calls RssParser.GetLanguages 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetLanguages (`src/NzbDrone.Core/Indexers/RssParser.cs:163`)
-                - 606. calls NewznabRssParser.GetLanguages 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetLanguages (`src/NzbDrone.Core/Indexers/RssParser.cs:163`)
-                - 607. calls TorznabRssParser.GetLanguages 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetLanguages (`src/NzbDrone.Core/Indexers/RssParser.cs:163`)
-                - 608. calls RssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
-                - 609. calls NewznabRssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
-                - 610. calls TorrentRssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
-                - 611. calls TorznabRssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
-              - 612. calls NewznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 613. calls RssParser.ProcessItem — as in step 591 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:89`)
-                - 614. calls NewznabRssParser.GetTvdbId — ends: depth, 8 real calls; not walked: NewznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:91`)
-                - 615. calls NewznabRssParser.GetTvRageId — ends: depth, 8 real calls; not walked: NewznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:92`)
-                - 616. calls NewznabRssParser.GetImdbId — ends: depth, 8 real calls; not walked: NewznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:93`)
-                - 617. calls NewznabRssParser.GetFlags — ends: depth, 8 real calls; not walked: NewznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:94`)
-              - 618. calls TorrentRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 619. calls RssParser.ProcessItem — as in step 591 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:54`)
-                - 620. calls TorrentRssParser.GetInfoHash 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetInfoHash (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
-                - 621. calls TorznabRssParser.GetInfoHash 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetInfoHash (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
-                - 622. calls TorrentRssParser.GetMagnetUrl 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetMagnetUrl (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
-                - 623. calls TorznabRssParser.GetMagnetUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetMagnetUrl (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
-                - 624. calls TorrentRssParser.GetSeeders 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetSeeders (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
-                - 625. calls TorznabRssParser.GetSeeders 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetSeeders (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
-                - 626. calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` — ends: depth, 8 real calls; not walked: TorrentRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
-                - 627. calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
-                - 628. calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — ends: depth, 8 real calls; not walked: TorrentRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
-                - 629. calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — ends: depth, 8 real calls; not walked: TorznabRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
-              - 630. calls TorznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 631. calls TorrentRssParser.ProcessItem — as in step 618 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:80`)
-                - 632. calls TorznabRssParser.GetTvdbId, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:84`)
-                - 633. calls TorznabRssParser.GetTvRageId, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:85`)
-                - 634. calls TorznabRssParser.GetImdbId, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:86`)
-                - 635. calls TorznabRssParser.GetFlags, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:87`)
-              - 636. calls RssParser.PostProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:152`)
-            - 637. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Indexers/RssParser.cs:70`)
-            - 638. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:74`)
-              - steps 639–641: the same in other flows, written once in [`part-7061cf2627c4`](pieces/part-7061cf2627c4.md), where step 1 is step 639 here
-            - 642. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
-              - 643. calls ExceptionExtensions.AddData — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
-            - 644. calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
-              - 645. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
-            - 646. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 638 (`src/NzbDrone.Core/Indexers/RssParser.cs:80`)
-            - 647. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 642 (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
-            - 648. calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step 644 (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
-            - 649. calls RssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
-            - 650. calls NewznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
-              - 651. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:72`)
-            - 652. calls TorznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
-              - 653. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
-          - 654. calls ExceptionExtensions.WithData, only if `(Exception ex)` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:343`)
-            - 655. calls ExceptionExtensions.AddData, only if `response.Request != null` — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
-            - 656. calls HttpUri.ToString, only if `response.Request != null` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
-            - 657. calls ExceptionExtensions.AddData, only if `response.Request.ContentSummary != null` — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:47`)
-            - 658. calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:51`)
-            - 659. calls ExceptionExtensions.AddData, only if `response.Headers != null` — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:55`)
-            - 660. calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:58`)
-            - 661. calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step 639 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:59`)
-        - 662. calls HttpIndexerBase.IsFullPage, only if `pagedReleases.Count >= MaxNumResultsPerQuery` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:192`)
-        - 663. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:207`)
-        - 664. calls IndexerStatusService.UpdateRssSyncStatus, only if `isRecent && !releases.Empty()` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:219`)
-          - 665. calls ProviderStatusServiceBase.GetProviderStatus — as in step 481 (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:32`)
-          - 666. saves IndexerStatus — ends: database, IndexerStatus (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:36`)
-        - 667. calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:222`)
-        - 668. calls ProviderStatusServiceBase.RecordConnectionFailure, only if `webException.Status is WebExceptionStatus.NameResolutionFailure or WebExceptionStatus.ConnectFailure` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:228`)
-          - 669. calls ProviderStatusServiceBase.RecordFailure (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:149`)
-            - 670. calls ProviderStatusServiceBase.GetProviderStatus, only if `providerId <= 0` is false (an earlier guard) — as in step 481 (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:94`)
-            - 671. calls ProviderStatusServiceBase.CalculateBackOffPeriod, only if `minimumBackOff != TimeSpan.Zero` (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:116`)
-            - 672. calls ProviderStatusServiceBase.CalculateBackOffPeriod, only if `!inGracePeriod || minimumBackOff != TimeSpan.Zero` — as in step 671 (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:124`)
-            - 673. calls BasicRepository.Upsert, only if `providerId <= 0` is false (an earlier guard) (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:136`)
-              - 674. calls BasicRepository.Insert, only if `model.Id == 0` — ends: hub, BasicRepository.Insert: shared code used by 34 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:318`)
-              - 675. calls BasicRepository.Update, only if `model.Id == 0` is false (an earlier guard) — ends: hub, BasicRepository.Update: shared code used by 19 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:322`)
-            - 676. calls IEventAggregator.PublishEvent, only if `providerId <= 0` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138`)
-            - 677. sends ProviderStatusChangedEvent<TProvider>, only if `providerId <= 0` is false (an earlier guard) — ends: message, ProviderStatusChangedEvent<TProvider> (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138`)
-        - 678. calls IProviderStatusServiceBase.RecordFailure, only if `webException.Status is WebExceptionStatus.NameResolutionFailure or WebExceptionStatus.ConnectFailure` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:232`)
-        - 679. calls IProviderStatusServiceBase.RecordFailure, only if `(TooManyRequestsException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:248`)
-        - 680. calls IProviderStatusServiceBase.RecordFailure, only if `(HttpException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:254`)
-        - 681. calls IProviderStatusServiceBase.RecordFailure, only if `(RequestLimitReachedException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:267`)
-        - 682. calls IProviderStatusServiceBase.RecordFailure, only if `(ApiKeyException)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:273`)
-        - 683. calls IProviderStatusServiceBase.RecordFailure, only if `(CloudFlareCaptchaException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:278`)
-        - 684. calls ExceptionExtensions.WithData, only if `(CloudFlareCaptchaException ex)` — as in step 642 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:279`)
-        - 685. calls IProviderStatusServiceBase.RecordFailure, only if `(TaskCanceledException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:291`)
-        - 686. calls IProviderStatusServiceBase.RecordFailure, only if `(IndexerException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:296`)
-        - 687. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:301`)
-        - 688. calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step 642 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:302`)
-        - 689. calls IndexerBase.CleanupReleases (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:306`)
-          - 690. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/IndexerBase.cs:95`)
-          - 691. calls Parser.HasMultipleLanguages — as in step 177 (`src/NzbDrone.Core/Indexers/IndexerBase.cs:95`)
-      - 692. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - steps 693–703: the same in other flows, written once in [`part-f0a18bcd7538`](pieces/part-f0a18bcd7538.md), where step 1 is step 693 here
-      - 704. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - steps 705–709: the same in other flows, written once in [`part-7fa28c29a69c`](pieces/part-7fa28c29a69c.md), where step 1 is step 705 here
-      - 710. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - steps 711–719: the same in other flows, written once in [`part-532c2e889ca0`](pieces/part-532c2e889ca0.md), where step 1 is step 711 here
-      - 720. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - steps 721–732: the same in other flows, written once in [`part-bc1f947f3c4e`](pieces/part-bc1f947f3c4e.md), where step 1 is step 721 here
-      - 733. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-      - 734. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - steps 735–758: the same in other flows, written once in [`part-44e1df49dfba`](pieces/part-44e1df49dfba.md), where step 1 is step 735 here
-      - 759. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-        - steps 760–764: the same in other flows, written once in [`part-07bd0b977435`](pieces/part-07bd0b977435.md), where step 1 is step 760 here
-      - 765. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-      - 766. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-      - 767. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
-    - 768. calls ReleaseSearchService.SearchAnime, only if `foreach (var episode in episodesToSearch.Where(ep => !allEpisodesAiredOrAiringSoon))` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:457`)
-      - 769. calls ReleaseSearchService.Get (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:367`)
-        - 770. calls SceneMappingService.GetSceneNames (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:500`)
-          - 771. calls SceneMappingService.FindByTvdbId — as in step 11 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:56`)
-      - 772. calls ReleaseSearchService.Dispatch — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:375`)
-      - 773. calls HttpIndexerBase.Fetch (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:375`)
-        - 774. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) — as in step 478 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-        - 775. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-          - 776. calls BroadcastheNetRequestGenerator.AddSeriesSearchParameters — as in step 693 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:154`)
-          - 777. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:158`)
-          - 778. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:165`)
-          - 779. calls IndexerPageableRequestChain.Add, only if `foreach (var episode in searchCriteria.Episodes)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:165`)
-          - 780. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:170`)
-          - 781. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:175`)
-          - 782. calls IndexerPageableRequestChain.Add, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:175`)
-        - 783. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-          - 784. calls FanzubRequestGenerator.GetTitleSearchStrings (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:64`)
-            - 785. calls FanzubRequestGenerator.CleanTitle — as in step 706 (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:118`)
-          - 786. calls FanzubRequestGenerator.GetTitleSearchStrings, only if `Settings.AnimeStandardFormatSearch && searchCriteria.SeasonNumber > 0 && searchCriteria.EpisodeNumber > 0` (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:68`)
-            - 787. calls FanzubRequestGenerator.CleanTitle — as in step 706 (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:125`)
-          - 788. calls FanzubRequestGenerator.GetPagedRequests — as in step 707 (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:71`)
-          - 789. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:71`)
-        - 790. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-          - 791. calls FileListRequestGenerator.AddImdbRequests — as in step 711 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:87`)
-          - 792. calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:88`)
-          - 793. calls FileListRequestGenerator.AddImdbRequests, only if `foreach (var eps in searchCriteria.Episodes)` — as in step 711 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:91`)
-          - 794. calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:94`)
-          - 795. calls FileListRequestGenerator.AddNameRequests — as in step 717 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:96`)
-          - 796. calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:97`)
-          - 797. calls FileListRequestGenerator.AddNameRequests, only if `foreach (var eps in searchCriteria.Episodes)` — as in step 717 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:100`)
-        - 798. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-          - 799. calls HDBitsRequestGenerator.TryAddSearchParameters — as in step 721 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:29`)
-          - 800. calls TorrentQuery.Clone, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 722 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:33`)
-        - 801. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-        - 802. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-          - 803. calls NewznabRequestGenerator.AddTvIdPageableRequests, only if `SupportsSearch` — as in step 735 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:410`)
-          - 804. calls NewznabRequestGenerator.AddTvIdPageableRequests, only if `includeAnimeStandardFormatSearch && SupportsEpisodeSearch` — as in step 735 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:421`)
-          - 805. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `includeAnimeStandardFormatSearch && SupportsEpisodeSearch` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:424`)
-          - 806. calls IndexerPageableRequestChain.Add, only if `foreach (var queryTitle in queryTitles)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:431`)
-          - 807. calls NewznabRequestGenerator.GetPagedRequests, only if `foreach (var queryTitle in queryTitles)` — as in step 738 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:431`)
-          - 808. calls NewznabRequestGenerator.NewsnabifyTitle, only if `foreach (var queryTitle in queryTitles)` — as in step 754 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:434`)
-          - 809. calls IndexerPageableRequestChain.Add, only if `includeAnimeStandardFormatSearch && SupportsEpisodeSearch` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:438`)
-          - 810. calls NewznabRequestGenerator.GetPagedRequests, only if `includeAnimeStandardFormatSearch && SupportsEpisodeSearch` — as in step 738 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:438`)
-          - 811. calls NewznabRequestGenerator.NewsnabifyTitle, only if `includeAnimeStandardFormatSearch && SupportsEpisodeSearch` — as in step 754 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:441`)
-          - 812. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `includeAnimeStandardFormatSearch && SupportsEpisodeSearch` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:441`)
-        - 813. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-          - 814. calls IndexerPageableRequestChain.Add, only if `searchCriteria.AbsoluteEpisodeNumber > 0` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:70`)
-          - 815. calls NyaaRequestGenerator.GetPagedRequests, only if `searchCriteria.AbsoluteEpisodeNumber > 0` — as in step 762 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:70`)
-          - 816. calls IndexerPageableRequestChain.Add, only if `searchCriteria.AbsoluteEpisodeNumber < 10` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:74`)
-          - 817. calls NyaaRequestGenerator.GetPagedRequests, only if `searchCriteria.AbsoluteEpisodeNumber < 10` — as in step 762 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:74`)
-          - 818. calls IndexerPageableRequestChain.Add, only if `Settings.AnimeStandardFormatSearch && searchCriteria.SeasonNumber > 0 && searchCriteria.EpisodeNumber > 0` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:80`)
-          - 819. calls NyaaRequestGenerator.GetPagedRequests, only if `Settings.AnimeStandardFormatSearch && searchCriteria.SeasonNumber > 0 && searchCriteria.EpisodeNumber > 0` — as in step 762 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:80`)
-        - 820. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-        - 821. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-        - 822. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:101`)
-      - 823. calls ReleaseSearchService.DeDupeDecisions (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:377`)
-    - 824. calls ReleaseSearchService.DeDupeDecisions — as in step 823 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:460`)
-  - 825. calls ReleaseSearchService.SearchDailySeason, only if `series.SeriesType == SeriesTypes.Daily` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:125`)
-    - 826. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:471`)
-    - 827. calls ReleaseSearchService.Get, only if `yearEpisodes.Count > 1` — as in step 769 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:480`)
-    - 828. calls ReleaseSearchService.Dispatch, only if `yearEpisodes.Count > 1` — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:483`)
-    - 829. calls HttpIndexerBase.Fetch, only if `yearEpisodes.Count > 1` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:483`)
-      - 830. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) — as in step 478 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 831. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-        - 832. calls BroadcastheNetRequestGenerator.AddSeriesSearchParameters — as in step 693 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:126`)
-        - 833. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:131`)
-        - 834. calls IndexerPageableRequestChain.Add, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:131`)
-        - 835. calls IndexerPageableRequestChain.AddTier, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:133`)
-        - 836. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:137`)
-        - 837. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:142`)
-        - 838. calls IndexerPageableRequestChain.Add, only if `foreach (var episode in searchCriteria.Episodes)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:142`)
-      - 839. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 840. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 841. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-        - 842. calls HDBitsRequestGenerator.TryAddSearchParameters — as in step 721 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:88`)
-        - 843. calls HDBitsRequestGenerator.GetRequest, only if `TryAddSearchParameters(query, searchCriteria)` — as in step 725 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:92`)
-        - 844. calls IndexerPageableRequestChain.Add, only if `TryAddSearchParameters(query, searchCriteria)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:92`)
-      - 845. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 846. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-        - 847. calls NewznabRequestGenerator.AddTvIdPageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 735 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:377`)
-        - 848. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:385`)
-          - 849. calls IndexerPageableRequestChain.Add, only if `foreach (var searchTerm in searchCriteria.SceneTitles)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:599`)
-          - 850. calls NewznabRequestGenerator.GetPagedRequests, only if `foreach (var searchTerm in searchCriteria.SceneTitles)` — as in step 738 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:599`)
-          - 851. calls IndexerPageableRequestChain.Add, only if `foreach (var queryTitle in queryTitles)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:610`)
-          - 852. calls NewznabRequestGenerator.GetPagedRequests, only if `foreach (var queryTitle in queryTitles)` — as in step 738 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:610`)
-          - 853. calls NewznabRequestGenerator.NewsnabifyTitle, only if `foreach (var queryTitle in queryTitles)` — as in step 754 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:613`)
-        - 854. calls IndexerPageableRequestChain.AddTier, only if `!SupportsTvTextSearches && !SupportsTvIdSearches` is false (an earlier guard) — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:391`)
-        - 855. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:395`)
-      - 856. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 857. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 858. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-      - 859. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:91`)
-    - 860. calls ReleaseSearchService.SearchDaily, only if `yearEpisodes.Count > 1` is false (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:487`)
-      - 861. calls ReleaseSearchService.Get — as in step 769 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:357`)
-      - 862. calls ReleaseSearchService.Dispatch — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:360`)
-      - 863. calls HttpIndexerBase.Fetch (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:360`)
-        - 864. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) — as in step 478 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 865. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-          - 866. calls BroadcastheNetRequestGenerator.AddSeriesSearchParameters — as in step 693 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:98`)
-          - 867. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:103`)
-          - 868. calls IndexerPageableRequestChain.Add, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:103`)
-          - 869. calls IndexerPageableRequestChain.AddTier, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:105`)
-          - 870. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:109`)
-          - 871. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:114`)
-          - 872. calls IndexerPageableRequestChain.Add, only if `foreach (var episode in searchCriteria.Episodes)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:114`)
-        - 873. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 874. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 875. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-          - 876. calls HDBitsRequestGenerator.TryAddSearchParameters — as in step 721 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:73`)
-          - 877. calls HDBitsRequestGenerator.GetRequest, only if `TryAddSearchParameters(query, searchCriteria)` — as in step 725 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:77`)
-          - 878. calls IndexerPageableRequestChain.Add, only if `TryAddSearchParameters(query, searchCriteria)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:77`)
-        - 879. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 880. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-          - 881. calls NewznabRequestGenerator.AddTvIdPageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 735 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:330`)
-          - 882. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:338`)
-          - 883. calls IndexerPageableRequestChain.AddTier, only if `!SupportsTvTextSearches && !SupportsTvIdSearches` is false (an earlier guard) — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:344`)
-          - 884. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:348`)
-        - 885. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 886. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 887. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-        - 888. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:81`)
-      - 889. calls ReleaseSearchService.DeDupeDecisions — as in step 823 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:362`)
-    - 890. calls ReleaseSearchService.DeDupeDecisions — as in step 823 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:491`)
-  - 891. calls ReleaseSearchService.GetSceneSeasonMappings, only if `series.SeriesType == SeriesTypes.Daily` is false (an earlier guard) — as in step 10 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:128`)
-  - 892. calls ReleaseSearchService.SearchSpecial, only if `mapping.SeasonNumber == 0` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:137`)
-    - 893. calls ReleaseSearchService.Get — as in step 769 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:384`)
-    - 894. calls SearchCriteriaBase.GetCleanSceneTitle (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:389`)
-      - steps 895–898: the same in other flows, written once in [`part-821ab671eaf1`](pieces/part-821ab671eaf1.md), where step 1 is step 895 here
-    - 899. calls ReleaseSearchService.Dispatch — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:393`)
-    - 900. calls HttpIndexerBase.Fetch (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:393`)
-      - 901. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) — as in step 478 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 902. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-        - 903. calls BroadcastheNetRequestGenerator.AddSeriesSearchParameters — as in step 693 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:215`)
-        - 904. calls SearchCriteriaBase.GetCleanSceneTitle, only if `AddSeriesSearchParameters(parameters, searchCriteria)` — as in step 894 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:218`)
-        - 905. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var queryTitle in episodeQueryTitle)` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:223`)
-        - 906. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var queryTitle in episodeQueryTitle)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:228`)
-        - 907. calls IndexerPageableRequestChain.Add, only if `foreach (var queryTitle in episodeQueryTitle)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:228`)
-      - 908. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 909. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 910. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 911. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 912. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-        - 913. calls NewznabRequestGenerator.GetSearchCategories, only if `SupportsSearch` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:497`)
-        - 914. calls IndexerPageableRequestChain.Add, only if `foreach (var queryTitle in searchCriteria.EpisodeQueryTitles)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:504`)
-        - 915. calls NewznabRequestGenerator.GetPagedRequests, only if `foreach (var queryTitle in searchCriteria.EpisodeQueryTitles)` — as in step 738 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:504`)
-      - 916. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-        - 917. calls IndexerPageableRequestChain.Add, only if `foreach (var queryTitle in searchCriteria.EpisodeQueryTitles)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:115`)
-        - 918. calls NyaaRequestGenerator.GetPagedRequests, only if `foreach (var queryTitle in searchCriteria.EpisodeQueryTitles)` — as in step 762 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:115`)
-        - 919. calls NyaaRequestGenerator.PrepareQuery, only if `foreach (var queryTitle in searchCriteria.EpisodeQueryTitles)` — as in step 760 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:115`)
-      - 920. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 921. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-      - 922. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:121`)
-    - 923. calls ReleaseSearchService.SearchSingle, only if `!interactiveSearch && monitoredOnly && !episode.Monitored` is false (an earlier guard) (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:404`)
-      - 924. calls ReleaseSearchService.GetSceneEpisodeMappings (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:337`)
-        - 925. calls SceneMappingService.FindByTvdbId — as in step 11 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:215`)
-        - 926. calls ReleaseSearchService.GetSceneEpisodeMappings — as in step 24 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:217`)
-      - 927. calls ReleaseSearchService.Get, only if `foreach (var mapping in mappings)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:343`)
-      - 928. calls ReleaseSearchService.Dispatch, only if `foreach (var mapping in mappings)` — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:347`)
-      - 929. calls HttpIndexerBase.Fetch, only if `foreach (var mapping in mappings)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:347`)
-        - 930. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) — as in step 478 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-        - 931. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-          - 932. calls BroadcastheNetRequestGenerator.AddSeriesSearchParameters — as in step 693 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:47`)
-          - 933. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:51`)
-          - 934. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:58`)
-          - 935. calls IndexerPageableRequestChain.Add, only if `foreach (var episode in searchCriteria.Episodes)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:58`)
-        - 936. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-        - 937. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-          - 938. calls FileListRequestGenerator.AddImdbRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 711 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:30`)
-          - 939. calls FileListRequestGenerator.AddNameRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 717 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:35`)
-          - 940. calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:38`)
-          - 941. calls FileListRequestGenerator.AddNameRequests, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 717 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:42`)
-        - 942. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-          - 943. calls HDBitsRequestGenerator.TryAddSearchParameters — as in step 721 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:123`)
-          - 944. calls TorrentQuery.Clone, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 722 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:127`)
-          - 945. calls HDBitsRequestGenerator.GetRequest, only if `foreach (var episode in searchCriteria.Episodes)` — as in step 725 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:132`)
-          - 946. calls IndexerPageableRequestChain.Add, only if `foreach (var episode in searchCriteria.Episodes)` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:132`)
-        - 947. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-        - 948. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-          - 949. calls NewznabRequestGenerator.GetSearchCategories, only if `!SupportsTvTextSearches && !SupportsTvIdSearches` is false (an earlier guard) — as in step 913 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:232`)
-          - 950. calls NewznabRequestGenerator.AddTvIdPageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 735 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:236`)
-          - 951. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:239`)
-          - 952. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:244`)
-          - 953. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:247`)
-          - 954. calls IndexerPageableRequestChain.AddTier, only if `!SupportsTvTextSearches && !SupportsTvIdSearches` is false (an earlier guard) — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:250`)
-          - 955. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:254`)
-          - 956. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:257`)
-        - 957. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-          - 958. calls IndexerPageableRequestChain.Add, only if `foreach (var searchTitle in searchCriteria.SceneTitles.Select(PrepareQuery))` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:30`)
-          - 959. calls NyaaRequestGenerator.GetPagedRequests, only if `foreach (var searchTitle in searchCriteria.SceneTitles.Select(PrepareQuery))` — as in step 762 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:30`)
-        - 960. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-        - 961. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-        - 962. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:61`)
-      - 963. calls ReleaseSearchService.DeDupeDecisions — as in step 823 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:351`)
-    - 964. calls ReleaseSearchService.DeDupeDecisions — as in step 823 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:407`)
-  - 965. calls ReleaseSearchService.Get, only if `mapping.Episodes.Count == 1` — as in step 33 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:143`)
-  - 966. calls ReleaseSearchService.Dispatch, only if `mapping.Episodes.Count == 1` — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:147`)
-  - 967. calls HttpIndexerBase.Fetch, only if `mapping.Episodes.Count == 1` — as in step 929 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:147`)
-  - 968. calls ReleaseSearchService.Get, only if `mapping.Episodes.Count == 1` is false — as in step 33 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:152`)
-  - 969. calls ReleaseSearchService.Dispatch, only if `mapping.Episodes.Count == 1` is false — as in step 34 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:155`)
-  - 970. calls HttpIndexerBase.Fetch, only if `mapping.Episodes.Count == 1` is false (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:155`)
-    - 971. calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) — as in step 478 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-    - 972. calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-      - 973. calls BroadcastheNetRequestGenerator.AddSeriesSearchParameters — as in step 693 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:70`)
-      - 974. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:74`)
-      - 975. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:79`)
-      - 976. calls IndexerPageableRequestChain.Add, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:79`)
-      - 977. calls BroadcastheNetTorrentQuery.Clone, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — as in step 694 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:81`)
-      - 978. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — as in step 695 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:86`)
-      - 979. calls IndexerPageableRequestChain.Add, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(v => v.SeasonNumber).Distinct())` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:86`)
-    - 980. calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-      - 981. calls FanzubRequestGenerator.GetSeasonSearchStrings, only if `Settings.AnimeStandardFormatSearch && searchCriteria.SeasonNumber > 0` — as in step 705 (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:43`)
-      - 982. calls FanzubRequestGenerator.GetPagedRequests, only if `Settings.AnimeStandardFormatSearch && searchCriteria.SeasonNumber > 0` — as in step 707 (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:44`)
-      - 983. calls IndexerPageableRequestChain.Add, only if `Settings.AnimeStandardFormatSearch && searchCriteria.SeasonNumber > 0` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:44`)
-    - 984. calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-      - 985. calls FileListRequestGenerator.AddImdbRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 711 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:54`)
-      - 986. calls FileListRequestGenerator.AddNameRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 717 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:59`)
-      - 987. calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:62`)
-      - 988. calls FileListRequestGenerator.AddNameRequests, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 717 (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:66`)
-    - 989. calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-      - 990. calls HDBitsRequestGenerator.TryAddSearchParameters — as in step 721 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:103`)
-      - 991. calls TorrentQuery.Clone, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(e => e.SeasonNumber).Distinct())` — as in step 722 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:107`)
-      - 992. calls HDBitsRequestGenerator.GetRequest, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(e => e.SeasonNumber).Distinct())` — as in step 725 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:111`)
-      - 993. calls IndexerPageableRequestChain.Add, only if `foreach (var seasonNumber in searchCriteria.Episodes.Select(e => e.SeasonNumber).Distinct())` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:111`)
-    - 994. calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-    - 995. calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-      - 996. calls NewznabRequestGenerator.AddTvIdPageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 735 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:283`)
-      - 997. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchID) || searchCriteria.SearchMode == SearchMode.Default` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:286`)
-      - 998. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:291`)
-      - 999. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `searchCriteria.SearchMode.HasFlag(SearchMode.SearchTitle)` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:294`)
-      - 1000. calls IndexerPageableRequestChain.AddTier, only if `!SupportsTvTextSearches && !SupportsTvIdSearches` is false (an earlier guard) — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:297`)
-      - 1001. calls NewznabRequestGenerator.AddTitlePageableRequests, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 848 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:301`)
-      - 1002. calls NewznabRequestGenerator.NewznabifySeasonNumber, only if `searchCriteria.SearchMode == SearchMode.Default` — as in step 751 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:304`)
-    - 1003. calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-      - 1004. calls IndexerPageableRequestChain.Add, only if `foreach (var searchTitle in searchCriteria.SceneTitles.Select(PrepareQuery))` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:45`)
-      - 1005. calls NyaaRequestGenerator.GetPagedRequests, only if `foreach (var searchTitle in searchCriteria.SceneTitles.Select(PrepareQuery))` — as in step 762 (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:45`)
-    - 1006. calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-    - 1007. calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-    - 1008. calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:71`)
-  - 1009. calls ReleaseSearchService.DeDupeDecisions, only if `series.SeriesType == SeriesTypes.Daily` is false (an earlier guard) — as in step 823 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:160`)
+                - `bad19972` calls DownloadSpecDecision.Accept, only if `upgradedCount > 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:99`)
+                - `5a6fbb53` calls DownloadSpecDecision.Accept, only if `upgradablePercentage >= threshold` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:109`)
+                - `a5d07948` calls DownloadSpecDecision.Reject, only if `!existingEpisodeFiles.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:113`)
+                - `0690fd68` calls UpgradeDiskSpecification.CheckUpgradeSpecification, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` — ends: depth, 8 real calls; not walked: UpgradeDiskSpecification.CheckUpgradeSpecification (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:118`)
+                - `a052855a` calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.FullSeason` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:125`)
+              - `9e15b873` calls Json.ToJson, only if `(Exception e)` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:235`)
+              - `2ea113a2` calls Json.ToJson, only if `(Exception e)` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:236`)
+          - `1195d7f9` calls LanguageParser.ParseLanguages, only if `parsedEpisodeInfo == null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:145`)
+          - `dc89982d` calls QualityParser.ParseQuality, only if `parsedEpisodeInfo == null` — as in step `67db6fb8` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:146`)
+          - `d6dbb6c8` calls StringExtensions.IsNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:150`)
+          - `5ce312c7` calls DownloadDecisionMaker.GetReleaseSource, only if `parsedEpisodeInfo.SeriesTitle.IsNullOrWhiteSpace()` — as in step `e5c38d15` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:155`)
+          - `c006450b` calls LanguageParser.ParseLanguages, only if `(Exception e)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:170`)
+          - `f6da82db` calls QualityParser.ParseQuality, only if `(Exception e)` — as in step `67db6fb8` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:171`)
+          - `3d9d15e1` calls DownloadDecisionMaker.GetReleaseSource, only if `(Exception e)` — as in step `e5c38d15` (`src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:177`)
+    - `da57748c` calls HttpIndexerBase.Fetch, only if `foreach (var season in seasonsToSearch)` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:451`)
+      - `b0cf4b05` calls HttpIndexerBase.FetchReleases, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - `93b2fa4b` calls BroadcastheNet.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+          - `d931528f` calls IndexerStatusService.GetLastRssSyncReleaseInfo (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNet.cs:29`)
+            - `e1f30fa8` calls ProviderStatusServiceBase.GetProviderStatus (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:25`)
+              - `2f9b02ed` calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
+                - `d51dee4f` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
+        - `c7de3042` calls Fanzub.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `0b1809f1` calls FileList.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `d9c9fdc3` calls HDBits.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `6b6fe899` calls IPTorrents.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `490ccfbd` calls Newznab.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `03181105` calls Nyaa.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `a8b01c78` calls TorrentRssIndexer.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `fd674ade` calls Torrentleech.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `12fbf169` calls Torznab.GetRequestGenerator 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:137`)
+        - `8b3e1560` calls BroadcastheNet.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `650b87fa` calls Fanzub.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `093095f2` calls FileList.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `cd0020c3` calls HDBits.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `c8de1b07` calls IPTorrents.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `7963a446` calls Newznab.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `62481a25` calls Nyaa.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `e6e4c5a8` calls TorrentRssIndexer.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+          - `d9a1a12d` calls TorrentRssParserFactory.GetParser (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexer.cs:34`)
+            - `14a8871b` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:31`)
+            - `745223fd` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
+            - `8152478c` calls TorrentRssParserFactory.DetectParserSettings, only if `_settingsCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
+              - `bc35c019` calls TorrentRssSettingsDetector.Detect (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:55`)
+                - `521fce46` calls IndexerPageableRequestChain.GetAllTiers — ends: depth, 8 real calls; not walked: IndexerPageableRequestChain.GetAllTiers (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
+                - `9d639dfe` calls TorrentRssIndexerRequestGenerator.GetRecentRequests — ends: depth, 8 real calls; not walked: TorrentRssIndexerRequestGenerator.GetRecentRequests (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
+                - `97d561ca` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
+                - `45cc38e2` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
+                - `d8b2010e` calls TorrentRssSettingsDetector.GetParserSettings — ends: depth, 8 real calls; not walked: TorrentRssSettingsDetector.GetParserSettings (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:59`)
+                - `c911f478` calls ExceptionExtensions.WithData, only if `(Exception ex)` — ends: depth, 8 real calls; not walked: ExceptionExtensions.WithData (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:63`)
+        - `9541c839` calls Torrentleech.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `83466192` calls Torznab.GetParser 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:138`)
+        - `edc6e698` calls IndexerStatusService.GetLastRssSyncReleaseInfo, only if `isRecent` — as in step `d931528f` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:146`)
+        - `c3f9df50` calls IndexerPageableRequestChain.GetTier, only if `for (var i = 0; i < pageableRequestChain.Tiers; i++)` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:151`)
+        - `67f4bbc4` calls HttpIndexerBase.FetchPage, only if `foreach (var request in pageableRequest)` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:161`)
+          - `703d7a4f` calls HttpIndexerBase.FetchIndexerResponse (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:335`)
+            - `213086c7` calls HttpRequest.ToString (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:351`)
+              - `8a2cdd79` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequest.cs:73`)
+            - `3700dc0e` calls HttpClient.ExecuteAsync (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
+              - the steps under `3700dc0e` are the same in other flows, written once in [`part-07f6fa17-739f42`](pieces/part-07f6fa17-739f42.md)
+            - `ffd56cca` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
+          - `7314624f` calls BroadcastheNetParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
+            - the steps under `7314624f` are the same in other flows, written once in [`part-6b8d4696`](pieces/part-6b8d4696.md)
+          - `c509375a` calls FileListParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
+            - `b9be58d9` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:35`)
+            - `34f743f5` calls FileListParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:46`)
+              - `ab693759` calls HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
+                - `3acaea31` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
+                - `99d7f5f1` calls HttpUri.SetQuery — ends: depth, 8 real calls; not walked: HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
+              - `625857c7` calls HttpUri.AddQueryParam — as in step `ab693759` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
+              - `b7106565` calls HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
+                - `02c3ee2d` calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Common/Http/HttpUri.cs:140`)
+            - `b528a43a` calls FileListParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:47`)
+              - `a7314a10` calls HttpUri.AddQueryParam — as in step `ab693759` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
+              - `81009d9c` calls HttpUri.CombinePath — as in step `b7106565` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
+            - `7bd89d1d` calls FileListParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:51`)
+          - `d8f51a1b` calls HDBitsParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
+            - the steps under `d8f51a1b` are the same in other flows, written once in [`part-2433bd41`](pieces/part-2433bd41.md)
+          - `0d6e50f6` calls RssParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:339`)
+            - `2c99f4bd` calls RssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+            - `a02c3f1b` calls EzrssTorrentRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+              - `fa4865ad` calls RssParser.PreProcess — as in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
+              - `e564c317` calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
+                - `731c8092` calls XmlCleaner.ReplaceEntities — ends: depth, 8 real calls; not walked: XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/Indexers/RssParser.cs:98`)
+                - `756f35ae` calls XmlCleaner.ReplaceUnicode — ends: depth, 8 real calls; not walked: XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/Indexers/RssParser.cs:99`)
+                - `9311a01b` calls ExceptionExtensions.WithData, only if `(XmlException ex)` — ends: depth, 8 real calls; not walked: ExceptionExtensions.WithData (`src/NzbDrone.Core/Indexers/RssParser.cs:111`)
+              - `66d5d683` calls RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
+              - `c93dc366` calls RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
+                - `bd99cb0c` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
+            - `bc377ff1` calls NewznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+              - the steps under `bc377ff1` are the same in other flows, written once in [`part-9591a078`](pieces/part-9591a078.md)
+            - `2f27fe51` calls TorznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+              - `2feb2992` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:27`)
+              - `abfb0275` calls RssParser.LoadXmlDocument — as in step `e564c317` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
+            - `31a6e608` calls RssParser.LoadXmlDocument, only if `!PreProcess(indexerResponse)` is false (an earlier guard) — as in step `e564c317` (`src/NzbDrone.Core/Indexers/RssParser.cs:61`)
+            - `563416ed` calls RssParser.GetItems, only if `!PreProcess(indexerResponse)` is false (an earlier guard) — as in step `66d5d683` (`src/NzbDrone.Core/Indexers/RssParser.cs:62`)
+            - `eaf14818` calls RssParser.ProcessItem, only if `foreach (var item in items)` (`src/NzbDrone.Core/Indexers/RssParser.cs:68`)
+              - `50f540e5` calls RssParser.CreateNewReleaseInfo 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
+              - `dbad6df6` calls TorrentRssParser.CreateNewReleaseInfo 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
+              - `c47354d6` calls RssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `93797310` calls RssParser.GetGuid — ends: depth, 8 real calls; not walked: RssParser.GetGuid (`src/NzbDrone.Core/Indexers/RssParser.cs:157`)
+                - `787480dd` calls RssParser.GetTitle — as in step `c93dc366` (`src/NzbDrone.Core/Indexers/RssParser.cs:158`)
+                - `602e0370` calls RssParser.GetPublishDate 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/RssParser.cs:159`)
+                - `46491b79` calls NewznabRssParser.GetPublishDate 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/RssParser.cs:159`)
+                - `597d9ce3` calls TorznabRssParser.GetPublishDate 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/RssParser.cs:159`)
+                - `19864ef2` calls RssParser.GetDownloadUrl 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetDownloadUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:160`)
+                - `44358eee` calls TorznabRssParser.GetDownloadUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetDownloadUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:160`)
+                - `262fd3fd` calls RssParser.GetInfoUrl 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetInfoUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:161`)
+                - `3a4e62f6` calls NewznabRssParser.GetInfoUrl 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetInfoUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:161`)
+                - `bece3afc` calls TorznabRssParser.GetInfoUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetInfoUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:161`)
+                - `5bc73238` calls RssParser.GetCommentUrl 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetCommentUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:162`)
+                - `b9ba15f7` calls NewznabRssParser.GetCommentUrl 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetCommentUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:162`)
+                - `3b7509a5` calls TorznabRssParser.GetCommentUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetCommentUrl (`src/NzbDrone.Core/Indexers/RssParser.cs:162`)
+                - `5f7761f0` calls RssParser.GetLanguages 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetLanguages (`src/NzbDrone.Core/Indexers/RssParser.cs:163`)
+                - `5b2695ed` calls NewznabRssParser.GetLanguages 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetLanguages (`src/NzbDrone.Core/Indexers/RssParser.cs:163`)
+                - `8b83b66b` calls TorznabRssParser.GetLanguages 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetLanguages (`src/NzbDrone.Core/Indexers/RssParser.cs:163`)
+                - `f55f0a07` calls RssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: RssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
+                - `308ade5f` calls NewznabRssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
+                - `056bdb63` calls TorrentRssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
+                - `26409252` calls TorznabRssParser.GetSize 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetSize (`src/NzbDrone.Core/Indexers/RssParser.cs:167`)
+              - `17d8a021` calls NewznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `5698371b` calls RssParser.ProcessItem — as in step `c47354d6` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:89`)
+                - `73ad646b` calls NewznabRssParser.GetTvdbId — ends: depth, 8 real calls; not walked: NewznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:91`)
+                - `39a33394` calls NewznabRssParser.GetTvRageId — ends: depth, 8 real calls; not walked: NewznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:92`)
+                - `24d801fa` calls NewznabRssParser.GetImdbId — ends: depth, 8 real calls; not walked: NewznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:93`)
+                - `49417fd5` calls NewznabRssParser.GetFlags — ends: depth, 8 real calls; not walked: NewznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:94`)
+              - `b24f6f42` calls TorrentRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `2060a7d5` calls RssParser.ProcessItem — as in step `c47354d6` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:54`)
+                - `3c26e584` calls TorrentRssParser.GetInfoHash 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetInfoHash (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
+                - `69c6a3fd` calls TorznabRssParser.GetInfoHash 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetInfoHash (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
+                - `0d363e68` calls TorrentRssParser.GetMagnetUrl 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetMagnetUrl (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
+                - `6b90c2f4` calls TorznabRssParser.GetMagnetUrl 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetMagnetUrl (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
+                - `d3834ad7` calls TorrentRssParser.GetSeeders 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.GetSeeders (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
+                - `32aff7d4` calls TorznabRssParser.GetSeeders 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.GetSeeders (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
+                - `b912b336` calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` — ends: depth, 8 real calls; not walked: TorrentRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
+                - `b4fc2db6` calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
+                - `c2ac2193` calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — ends: depth, 8 real calls; not walked: TorrentRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
+                - `d4d29b9b` calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — ends: depth, 8 real calls; not walked: TorznabRssParser.GetPeers (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
+              - `b123fa9f` calls TorznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `7a4a3b01` calls TorrentRssParser.ProcessItem — as in step `b24f6f42` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:80`)
+                - `c4767ce0` calls TorznabRssParser.GetTvdbId, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:84`)
+                - `b1a5091e` calls TorznabRssParser.GetTvRageId, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:85`)
+                - `079fef71` calls TorznabRssParser.GetImdbId, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:86`)
+                - `0a1dc0cd` calls TorznabRssParser.GetFlags, only if `torrentInfo != null` — ends: depth, 8 real calls; not walked: TorznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:87`)
+              - `4240e61a` calls RssParser.PostProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:152`)
+            - `f5111f44` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Indexers/RssParser.cs:70`)
+            - `811459bc` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:74`)
+              - the steps under `811459bc` are the same in other flows, written once in [`part-e7aacc23`](pieces/part-e7aacc23.md)
+            - `5c4c5ee6` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
+              - `5d626fa8` calls ExceptionExtensions.AddData — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
+            - `265d504c` calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
+              - `dcfe9d8b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+            - `937565ae` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `811459bc` (`src/NzbDrone.Core/Indexers/RssParser.cs:80`)
+            - `893c7413` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `5c4c5ee6` (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
+            - `dd34e364` calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step `265d504c` (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
+            - `3fd79384` calls RssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
+            - `04db664d` calls NewznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
+              - `ad38aedd` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:72`)
+            - `327df122` calls TorznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
+              - `c0bd1db6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
+          - `8b5d6ab7` calls ExceptionExtensions.WithData, only if `(Exception ex)` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:343`)
+            - `d3e55339` calls ExceptionExtensions.AddData, only if `response.Request != null` — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
+            - `32f4e528` calls HttpUri.ToString, only if `response.Request != null` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
+            - `8832d166` calls ExceptionExtensions.AddData, only if `response.Request.ContentSummary != null` — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:47`)
+            - `0e89fc6f` calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:51`)
+            - `5ad8d585` calls ExceptionExtensions.AddData, only if `response.Headers != null` — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:55`)
+            - `f6651d39` calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:58`)
+            - `4ff6f1e2` calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:59`)
+        - `0f1d9def` calls HttpIndexerBase.IsFullPage, only if `pagedReleases.Count >= MaxNumResultsPerQuery` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:192`)
+        - `3677023b` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:207`)
+        - `a17188b0` calls IndexerStatusService.UpdateRssSyncStatus, only if `isRecent && !releases.Empty()` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:219`)
+          - `24796cbe` calls ProviderStatusServiceBase.GetProviderStatus — as in step `e1f30fa8` (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:32`)
+          - `db4e68ad` saves IndexerStatus — ends: database, IndexerStatus (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:36`)
+        - `be3080b4` calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:222`)
+        - `d30dde7b` calls ProviderStatusServiceBase.RecordConnectionFailure, only if `webException.Status is WebExceptionStatus.NameResolutionFailure or WebExceptionStatus.ConnectFailure` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:228`)
+          - `e160f9f9` calls ProviderStatusServiceBase.RecordFailure (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:149`)
+            - `c914417c` calls ProviderStatusServiceBase.GetProviderStatus, only if `providerId <= 0` is false (an earlier guard) — as in step `e1f30fa8` (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:94`)
+            - `cc3ddb1c` calls ProviderStatusServiceBase.CalculateBackOffPeriod, only if `minimumBackOff != TimeSpan.Zero` (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:116`)
+            - `1f713a5f` calls ProviderStatusServiceBase.CalculateBackOffPeriod, only if `!inGracePeriod || minimumBackOff != TimeSpan.Zero` — as in step `cc3ddb1c` (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:124`)
+            - `1ff6e362` calls BasicRepository.Upsert, only if `providerId <= 0` is false (an earlier guard) (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:136`)
+              - `c692ec98` calls BasicRepository.Insert, only if `model.Id == 0` — ends: hub, BasicRepository.Insert: shared code used by 34 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:318`)
+              - `d5188c38` calls BasicRepository.Update, only if `model.Id == 0` is false (an earlier guard) — ends: hub, BasicRepository.Update: shared code used by 19 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:322`)
+            - `84cbdfc8` calls IEventAggregator.PublishEvent, only if `providerId <= 0` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138`)
+            - `3efe313f` sends ProviderStatusChangedEvent<TProvider>, only if `providerId <= 0` is false (an earlier guard) — ends: message, ProviderStatusChangedEvent<TProvider> (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:138`)
+        - `4cc74c4d` calls IProviderStatusServiceBase.RecordFailure, only if `webException.Status is WebExceptionStatus.NameResolutionFailure or WebExceptionStatus.ConnectFailure` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:232`)
+        - `5ba27cbe` calls IProviderStatusServiceBase.RecordFailure, only if `(TooManyRequestsException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:248`)
+        - `7ca11d9b` calls IProviderStatusServiceBase.RecordFailure, only if `(HttpException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:254`)
+        - `1d30884b` calls IProviderStatusServiceBase.RecordFailure, only if `(RequestLimitReachedException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:267`)
+        - `4c555ede` calls IProviderStatusServiceBase.RecordFailure, only if `(ApiKeyException)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:273`)
+        - `11868da8` calls IProviderStatusServiceBase.RecordFailure, only if `(CloudFlareCaptchaException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:278`)
+        - `aaea385e` calls ExceptionExtensions.WithData, only if `(CloudFlareCaptchaException ex)` — as in step `5c4c5ee6` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:279`)
+        - `74bb8808` calls IProviderStatusServiceBase.RecordFailure, only if `(TaskCanceledException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:291`)
+        - `c3aa2556` calls IProviderStatusServiceBase.RecordFailure, only if `(IndexerException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:296`)
+        - `24c7a621` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:301`)
+        - `1f780c78` calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step `5c4c5ee6` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:302`)
+        - `d5451d81` calls IndexerBase.CleanupReleases (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:306`)
+          - `6aacb001` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/IndexerBase.cs:95`)
+          - `080df208` calls Parser.HasMultipleLanguages — as in step `82cb0b8e` (`src/NzbDrone.Core/Indexers/IndexerBase.cs:95`)
+      - `7ad1da3a` calls BroadcastheNetRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - the steps under `7ad1da3a` are the same in other flows, written once in [`part-8765add6`](pieces/part-8765add6.md)
+      - `096a5598` calls FanzubRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - the steps under `096a5598` are the same in other flows, written once in [`part-f8a6df95`](pieces/part-f8a6df95.md)
+      - `b682c6ad` calls FileListRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - the steps under `b682c6ad` are the same in other flows, written once in [`part-90d5c6e8`](pieces/part-90d5c6e8.md)
+      - `61289406` calls HDBitsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - the steps under `61289406` are the same in other flows, written once in [`part-88b85286`](pieces/part-88b85286.md)
+      - `3d66114e` calls IPTorrentsRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+      - `003c9b12` calls NewznabRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - the steps under `003c9b12` are the same in other flows, written once in [`part-37ce721f`](pieces/part-37ce721f.md)
+      - `a147f64f` calls NyaaRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+        - the steps under `a147f64f` are the same in other flows, written once in [`part-c140c2f9`](pieces/part-c140c2f9.md)
+      - `a78a1b16` calls RssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+      - `8d36f277` calls TorrentRssIndexerRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+      - `da9c9b48` calls TorrentleechRequestGenerator.GetSearchRequests 🟡, only if `!SupportsSearch` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:111`)
+    - `a12a6ed6` calls ReleaseSearchService.SearchAnime, only if `foreach (var episode in episodesToSearch.Where(ep => !allEpisodesAiredOrAiringSoon))` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:457`)
+      - the steps under `a12a6ed6` are the same in other flows, written once in [`part-a76ea0c7`](pieces/part-a76ea0c7.md)
+    - `0d1aa5b4` calls ReleaseSearchService.DeDupeDecisions — as in step `2dc3dfbf` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:460`)
+  - `963cc73e` calls ReleaseSearchService.SearchDailySeason, only if `series.SeriesType == SeriesTypes.Daily` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:125`)
+    - the steps under `963cc73e` are the same in other flows, written once in [`part-2b86b288`](pieces/part-2b86b288.md)
+  - `18a84a64` calls ReleaseSearchService.GetSceneSeasonMappings, only if `series.SeriesType == SeriesTypes.Daily` is false (an earlier guard) — as in step `fb5753ed` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:128`)
+  - `4219e05c` calls ReleaseSearchService.SearchSpecial, only if `mapping.SeasonNumber == 0` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:137`)
+    - the steps under `4219e05c` are the same in other flows, written once in [`part-f34a4ff2`](pieces/part-f34a4ff2.md)
+  - `b45c2188` calls ReleaseSearchService.Get, only if `mapping.Episodes.Count == 1` — as in step `12fb7fe3` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:143`)
+  - `e0a69695` calls ReleaseSearchService.Dispatch, only if `mapping.Episodes.Count == 1` — as in step `5878f6eb` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:147`)
+  - `a8e2bb6a` calls HttpIndexerBase.Fetch, only if `mapping.Episodes.Count == 1` — as in step `aaf570ff` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:147`)
+  - `38165997` calls ReleaseSearchService.Get, only if `mapping.Episodes.Count == 1` is false — as in step `12fb7fe3` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:152`)
+  - `8231a8ba` calls ReleaseSearchService.Dispatch, only if `mapping.Episodes.Count == 1` is false — as in step `5878f6eb` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:155`)
+  - `43bfd6fc` calls HttpIndexerBase.Fetch, only if `mapping.Episodes.Count == 1` is false (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:155`)
+    - the steps under `43bfd6fc` are the same in other flows, written once in [`part-c34cb6fc`](pieces/part-c34cb6fc.md)
+  - `d24fb2f3` calls ReleaseSearchService.DeDupeDecisions, only if `series.SeriesType == SeriesTypes.Daily` is false (an earlier guard) — as in step `2dc3dfbf` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:160`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 21 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Handled errors
 
-- throws InvalidSceneMappingException, in step 120 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:164`
-- throws UnsupportedFeedException, in step 504 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws an exception, in step 505 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:64`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws an exception, in step 516 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws WebException, in step 520 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:224`, which returns CleanupReleases(…)
-- throws TooManyRequestsException, in step 520 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:245`, which returns CleanupReleases(…)
-- throws HttpException, in step 520 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:252`, which returns CleanupReleases(…)
-- throws ApplicationException, in step 532 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws IndexerException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws IndexerException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws IndexerException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 539 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 544 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 544 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 557 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 557 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 557 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws an exception, in step 568 (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws IndexerException, in step 569 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 569 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 570 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws an exception, in step 572 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 582 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 582 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 582 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws NewznabException, in step 582 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 583 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 583 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 583 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws TorznabException, in step 583 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws SizeParsingException, in step 591 (`src/NzbDrone.Core/Indexers/RssParser.cs:171`), caught by `src/NzbDrone.Core/Indexers/RssParser.cs:78`
+- throws InvalidSceneMappingException, in step `eba73a7c` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:164`
+- throws UnsupportedFeedException, in step `8152478c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws an exception, in step `bc35c019` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:64`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws an exception, in step `67f4bbc4` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws WebException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:224`, which returns CleanupReleases(…)
+- throws TooManyRequestsException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:245`, which returns CleanupReleases(…)
+- throws HttpException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:252`, which returns CleanupReleases(…)
+- throws ApplicationException, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws an exception, in step `0d6e50f6` (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws IndexerException, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `a02c3f1b` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws an exception, in step `e564c317` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws NewznabException, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws TorznabException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws SizeParsingException, in step `c47354d6` (`src/NzbDrone.Core/Indexers/RssParser.cs:171`), caught by `src/NzbDrone.Core/Indexers/RssParser.cs:78`
 
 ## Scenarios
 
@@ -1182,14 +887,19 @@
 - Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Tv/EpisodeService.cs:139) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
 - Stops here: 8 calls deep; Parser.NormalizeEpisodeTitle's own walk continues it (src/NzbDrone.Core/Tv/EpisodeService.cs:139) → [`shared-parser-normalizeepisodetitle`](shared-parser-normalizeepisodetitle.md)
 - Stops here: 8 calls deep; Parser.NormalizeEpisodeTitle's own walk continues it (src/NzbDrone.Core/Tv/EpisodeService.cs:140) → [`shared-parser-normalizeepisodetitle`](shared-parser-normalizeepisodetitle.md)
+- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/QualityParser.cs:72) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
+- Stops here: 8 calls deep; QualityParser.ParseQualityName's own walk continues it (src/NzbDrone.Core/Parser/QualityParser.cs:79) → [`shared-qualityparser-parsequalityname`](shared-qualityparser-parsequalityname.md)
+- Stops here: 8 calls deep; PathExtensions.ContainsInvalidPathChars's own walk continues it (src/NzbDrone.Core/Parser/QualityParser.cs:82) → [`shared-pathextensions-containsinvalidpathchars`](shared-pathextensions-containsinvalidpathchars.md)
+- Stops here: 8 calls deep; MediaFileExtensions.GetQualityForExtension's own walk continues it (src/NzbDrone.Core/Parser/QualityParser.cs:86) → [`shared-mediafileextensions-getqualityforextension`](shared-mediafileextensions-getqualityforextension.md)
+- Stops here: shared code used by 10 places; FileExtensions.RemoveFileExtension's own walk continues it (src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:31) → [`shared-fileextensions-removefileextension`](shared-fileextensions-removefileextension.md)
+- Stops here: 8 calls deep; RegexReplace.TryReplace's own walk continues it (src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:34) → [`shared-regexreplace-tryreplace`](shared-regexreplace-tryreplace.md)
+- Stops here: 8 calls deep; RegexReplace.Replace's own walk continues it (src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:40) → [`shared-regexreplace-replace`](shared-regexreplace-replace.md)
+- Stops here: 8 calls deep; RegexReplace.Replace's own walk continues it (src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:41) → [`shared-regexreplace-replace`](shared-regexreplace-replace.md)
+- Stops here: 8 calls deep; RegexReplace.Replace's own walk continues it (src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:50) → [`shared-regexreplace-replace`](shared-regexreplace-replace.md)
 - Stops here: shared code used by 11 places; LanguageParser.ParseLanguages's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:506) → [`shared-languageparser-parselanguages`](shared-languageparser-parselanguages.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:355) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: 8 calls deep; ParsingService.FindSeriesByTitle's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:52) → [`shared-parsingservice-findseriesbytitle`](shared-parsingservice-findseriesbytitle.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:378) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: 8 calls deep; SeriesRepository.FindByImdbId's own walk continues it (src/NzbDrone.Core/Tv/SeriesService.cs:118) → [`shared-seriesrepository-findbyimdbid`](shared-seriesrepository-findbyimdbid.md)
-- Stops here: shared code used by 10 places; FileExtensions.RemoveFileExtension's own walk continues it (src/NzbDrone.Core/Parser/Parser.cs:853) → [`shared-fileextensions-removefileextension`](shared-fileextensions-removefileextension.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/Parser.cs:868) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 11 places; LanguageParser.ParseLanguages's own walk continues it (src/NzbDrone.Core/Parser/Parser.cs:886) → [`shared-languageparser-parselanguages`](shared-languageparser-parselanguages.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:98) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:541) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:542) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
@@ -1262,8 +972,6 @@
 - Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:62) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
 - Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:68) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)
 - Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:73) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
-- Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:34) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
-- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:37) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
 - Stops here: 8 calls deep; BlocklistService.Blocklisted's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:23) → [`shared-blocklistservice-blocklisted`](shared-blocklistservice-blocklisted.md)
 - Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:26) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
 - Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:29) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
@@ -1421,6 +1129,7 @@
 - Stops here: shared code used by 11 places; LanguageParser.ParseLanguages's own walk continues it (src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:145) → [`shared-languageparser-parselanguages`](shared-languageparser-parselanguages.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:150) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 11 places; LanguageParser.ParseLanguages's own walk continues it (src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:170) → [`shared-languageparser-parselanguages`](shared-languageparser-parselanguages.md)
+- Stops here: shared code used by 60 places; BasicRepository.Query's own walk continues it (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24) → [`shared-basicrepository-query--providerstatusrepository`](shared-basicrepository-query--providerstatusrepository.md)
 - Stops here: shared code used by 68 places; Json.ToJson's own walk continues it (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:31) → [`shared-json-tojson`](shared-json-tojson.md)
 - Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32) → [`shared-cached-get`](shared-cached-get.md)
 - Stops here: 8 calls deep; IndexerPageableRequestChain.GetAllTiers's own walk continues it (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45) → [`shared-indexerpageablerequestchain-getalltiers`](shared-indexerpageablerequestchain-getalltiers.md)
@@ -1502,42 +1211,3 @@
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordFailure's own walk continues it (src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:296) → [`shared-providerstatusservicebase-recordfailure`](shared-providerstatusservicebase-recordfailure.md)
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordFailure's own walk continues it (src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:301) → [`shared-providerstatusservicebase-recordfailure`](shared-providerstatusservicebase-recordfailure.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Indexers/IndexerBase.cs:95) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:165) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:175) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:71) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:88) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:94) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:97) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:431) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:438) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:70) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:74) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:80) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:471) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:131) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:133) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:142) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:92) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:599) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:610) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:391) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:103) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:105) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:114) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:77) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:344) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:228) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:504) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:115) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:58) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:38) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:132) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:250) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:30) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:79) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:86) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:44) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:62) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:111) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)
-- Stops here: shared code used by 11 places; IndexerPageableRequestChain.AddTier's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:297) → [`shared-indexerpageablerequestchain-addtier`](shared-indexerpageablerequestchain-addtier.md)
-- Stops here: shared code used by 38 places; IndexerPageableRequestChain.Add's own walk continues it (src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:45) → [`shared-indexerpageablerequestchain-add`](shared-indexerpageablerequestchain-add.md)

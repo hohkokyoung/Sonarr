@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
-- 2. calls MyAnimeListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
-  - 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:33`)
-  - 4. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:34`)
-  - 5. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:35`)
-  - 6. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:36`)
-  - 7. calls HttpRequestBuilder.AddQueryParam, only if `status != MyAnimeListStatus.All && StatusMapping.TryGetValue(status, out var statusName)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:40`)
-  - 8. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:43`)
+- `d44b9759` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
+- `18144faf` calls MyAnimeListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
+  - `8cf2d4da` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:33`)
+  - `bbeafb83` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:34`)
+  - `8641263a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:35`)
+  - `8552ef59` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:36`)
+  - `5193d411` calls HttpRequestBuilder.AddQueryParam, only if `status != MyAnimeListStatus.All && StatusMapping.TryGetValue(status, out var statusName)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:40`)
+  - `9bf602f4` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:43`)
 
 ## Scenarios
 

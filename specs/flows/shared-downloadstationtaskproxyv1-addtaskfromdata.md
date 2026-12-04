@@ -13,15 +13,15 @@
 
 ## Steps
 
-- 1. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:26`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:28`)
-- 3. calls HttpRequestBuilder.AddFormParameter, only if `downloadDirectory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:30`)
-- 4. calls HttpRequestBuilder.AddFormUpload (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:33`)
-- 5. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:35`)
+- `d27e3150` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:26`)
+- `409b4af7` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:28`)
+- `3eb73711` calls HttpRequestBuilder.AddFormParameter, only if `downloadDirectory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:30`)
+- `583278ab` calls HttpRequestBuilder.AddFormUpload (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:33`)
+- `f1a769f0` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:35`)
 
 ## Early exits
 
-- throws NotSupportedException, only if `Method != HttpMethod.Post`, in step 4 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383`)
+- throws NotSupportedException, only if `Method != HttpMethod.Post`, in step `583278ab` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383`)
 
 ## Scenarios
 

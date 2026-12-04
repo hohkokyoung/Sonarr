@@ -7,21 +7,21 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ToolbarItem onPress (frontend/src/System/Events/LogsTable.tsx:123)
-- **Shared steps:** 3–12 in [`part-ecbb403e7d5b`](pieces/part-ecbb403e7d5b.md); each part lists their guesses and links too
+- **Shared steps:** under `8f58b9f0` in [`part-033b11fa`](pieces/part-033b11fa.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
+- 🟡 step `34faca24`: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
 - 🟡 2 guesses, each because: calls a value taken from useEvents's result; what it runs isn't known, so useEvents stands for it
-  - step 2: calls useEvents
-  - step 13: calls useEvents
+  - step `8f58b9f0`: calls useEvents
+  - step `48e548e5`: calls useEvents
 
 ## Steps
 
-- 1. calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/System/Events/LogsTable.tsx:86`)
-- 2. calls useEvents 🟡 (`frontend/src/System/Events/LogsTable.tsx:87`)
-  - steps 3–12: the same in other flows, written once in [`part-ecbb403e7d5b`](pieces/part-ecbb403e7d5b.md), where step 1 is step 3 here
-- 13. calls useEvents 🟡 — as in step 2 (`frontend/src/System/Events/LogsTable.tsx:88`)
+- `34faca24` calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/System/Events/LogsTable.tsx:86`)
+- `8f58b9f0` calls useEvents 🟡 (`frontend/src/System/Events/LogsTable.tsx:87`)
+  - the steps under `8f58b9f0` are the same in other flows, written once in [`part-033b11fa`](pieces/part-033b11fa.md)
+- `48e548e5` calls useEvents 🟡 — as in step `8f58b9f0` (`frontend/src/System/Events/LogsTable.tsx:88`)
 
 ## Scenarios
 

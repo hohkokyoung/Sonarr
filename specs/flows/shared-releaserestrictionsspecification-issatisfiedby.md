@@ -6,24 +6,24 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:26`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md), 7–14 in [`part-9c042403ad4f`](pieces/part-9c042403ad4f.md); each part lists their guesses and links too
+- **Shared steps:** under `6c947ae2` in [`part-b69715e4`](pieces/part-b69715e4.md), under `380570bb` in [`part-99d699ec`](pieces/part-99d699ec.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:31`)
-  - steps 2–4: the same in other flows, written once in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md), where step 1 is step 2 here
-- 5. calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in required)` (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:40`)
-  - 6. calls TermMatcherService.IsMatch (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:68`)
-    - steps 7–14: the same in other flows, written once in [`part-9c042403ad4f`](pieces/part-9c042403ad4f.md), where step 1 is step 7 here
-- 15. calls EnumerableExtensions.Empty, only if `foreach (var r in required)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:41`)
-- 16. calls DownloadSpecDecision.Reject, only if `foundTerms.Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:45`)
-- 17. calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in ignored)` — as in step 5 (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:53`)
-- 18. calls DownloadSpecDecision.Reject, only if `foundTerms.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:58`)
-- 19. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:63`)
+- `6c947ae2` calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:31`)
+  - the steps under `6c947ae2` are the same in other flows, written once in [`part-b69715e4`](pieces/part-b69715e4.md)
+- `75e35cc1` calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in required)` (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:40`)
+  - `380570bb` calls TermMatcherService.IsMatch (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:68`)
+    - the steps under `380570bb` are the same in other flows, written once in [`part-99d699ec`](pieces/part-99d699ec.md)
+- `f6027b7a` calls EnumerableExtensions.Empty, only if `foreach (var r in required)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:41`)
+- `e277face` calls DownloadSpecDecision.Reject, only if `foundTerms.Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:45`)
+- `e0dcd147` calls ReleaseRestrictionsSpecification.ContainsAny, only if `foreach (var r in ignored)` — as in step `75e35cc1` (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:53`)
+- `b33ae96b` calls DownloadSpecDecision.Reject, only if `foundTerms.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:58`)
+- `a75da887` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:63`)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 12 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `1d7f6872` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

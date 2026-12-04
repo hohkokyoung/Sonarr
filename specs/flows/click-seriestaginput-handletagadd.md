@@ -8,14 +8,14 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** TagInput onTagAdd (frontend/src/Components/Form/Tag/SeriesTagInput.tsx:134)
 - **Inputs:** TagResource.Label
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `9853ea17` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useAddTag: calls a value taken from useAddTag's result; what it runs isn't known, so useAddTag stands for it
+- 🟡 step `4bd69be6`: calls useAddTag: calls a value taken from useAddTag's result; what it runs isn't known, so useAddTag stands for it
 - 🟡 2 guesses, each because: handlers found by the event's type
-  - step 21: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:170)
-  - step 21: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:170)
+  - step `8b81b069`: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:170)
+  - step `8b81b069`: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:170)
 
 ## Checks
 
@@ -28,27 +28,27 @@
 
 ## Steps
 
-- 1. calls useAddTag 🟡, only if `!existingTag` (`frontend/src/Components/Form/Tag/SeriesTagInput.tsx:101`)
-  - 2. calls POST {base}/api/v5/tag, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Tags/useTags.ts:51`)
-    - 3. runs TagController.Create (`src/Sonarr.Api.V5/Tags/TagController.cs:50`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls TagResourceMapper.ToModel (`src/Sonarr.Api.V5/Tags/TagController.cs:52`)
-      - 16. calls TagService.Add (`src/Sonarr.Api.V5/Tags/TagController.cs:52`)
-        - 17. calls TagRepository.FindByLabel (`src/NzbDrone.Core/Tags/TagService.cs:160`)
-          - 18. reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:37`)
-        - 19. saves Tags, only if `existingTag != null` is false (an earlier guard) — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:169`)
-        - 20. calls IEventAggregator.PublishEvent, only if `existingTag != null` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tags/TagService.cs:170`)
-        - 21. sends TagsUpdatedEvent, only if `existingTag != null` is false (an earlier guard) — ends: message, TagsUpdatedEvent (`src/NzbDrone.Core/Tags/TagService.cs:170`)
-      - 22. calls RestController.TypedCreated — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/Tags/TagController.cs:52`)
-  - 23. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Tags/useTags.ts:60`)
-  - 24. leaves code for later (onError): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onError, run by a later call (`frontend/src/Tags/useTags.ts:66`)
+- `4bd69be6` calls useAddTag 🟡, only if `!existingTag` (`frontend/src/Components/Form/Tag/SeriesTagInput.tsx:101`)
+  - `5412e20d` calls POST {base}/api/v5/tag, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Tags/useTags.ts:51`)
+    - `af370918` runs TagController.Create (`src/Sonarr.Api.V5/Tags/TagController.cs:50`)
+      - `9853ea17` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `9853ea17` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `e9532bac` calls TagResourceMapper.ToModel (`src/Sonarr.Api.V5/Tags/TagController.cs:52`)
+      - `e8fff65c` calls TagService.Add (`src/Sonarr.Api.V5/Tags/TagController.cs:52`)
+        - `5c99961c` calls TagRepository.FindByLabel (`src/NzbDrone.Core/Tags/TagService.cs:160`)
+          - `23e960b4` reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:37`)
+        - `46a83cb7` saves Tags, only if `existingTag != null` is false (an earlier guard) — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:169`)
+        - `7962268c` calls IEventAggregator.PublishEvent, only if `existingTag != null` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tags/TagService.cs:170`)
+        - `8b81b069` sends TagsUpdatedEvent, only if `existingTag != null` is false (an earlier guard) — ends: message, TagsUpdatedEvent (`src/NzbDrone.Core/Tags/TagService.cs:170`)
+      - `f5a1a11f` calls RestController.TypedCreated — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/Tags/TagController.cs:52`)
+  - `024f27b7` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Tags/useTags.ts:60`)
+  - `eb01e89e` leaves code for later (onError): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onError, run by a later call (`frontend/src/Tags/useTags.ts:66`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

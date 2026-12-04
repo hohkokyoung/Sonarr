@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Mono/Disk/DiskProvider.cs:241`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 12–19 in [`part-54c8a91334e7`](pieces/part-54c8a91334e7.md); each part lists their guesses and links too
+- **Shared steps:** under `c5327e19` in [`part-87b0600f-e88d1e`](pieces/part-87b0600f-e88d1e.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,25 +14,25 @@
 
 ## Steps
 
-- 1. calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:243`)
-- 2. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:247`)
-- 3. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:247`)
-- 4. calls DiskProviderBase.FileExists, only if `sourceInfo.IsSymbolicLink` — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:253`)
-- 5. calls DiskProviderBase.DeleteFile, only if `FileExists(destination) && overwrite` — ends: hub, DiskProviderBase.DeleteFile: shared code used by 26 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:255`)
-- 6. calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:261`)
-- 7. calls UnixPath.Combine in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:265`)
-- 8. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:265`)
-- 9. calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:266`)
-- 10. calls DiskProviderBase.FileExists, only if `sourceInfo.IsSymbolicLink` is false — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:269`)
-- 11. calls DiskProvider.TransferFilePatched, only if `!FileExists(destination) || overwrite` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:271`)
-  - steps 12–19: the same in other flows, written once in [`part-54c8a91334e7`](pieces/part-54c8a91334e7.md), where step 1 is step 12 here
-- 20. calls DiskProviderBase.CopyFileInternal, only if `!FileExists(destination) || overwrite` is false — as in step 17 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:275`)
+- `535b8e5b` calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:243`)
+- `43806bc0` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:247`)
+- `c883c545` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:247`)
+- `58acab99` calls DiskProviderBase.FileExists, only if `sourceInfo.IsSymbolicLink` — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:253`)
+- `2577975f` calls DiskProviderBase.DeleteFile, only if `FileExists(destination) && overwrite` — ends: hub, DiskProviderBase.DeleteFile: shared code used by 26 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:255`)
+- `0890f72e` calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:261`)
+- `568e64dd` calls UnixPath.Combine in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:265`)
+- `c90994b8` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:265`)
+- `ffa3cab5` calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:266`)
+- `f0c80c1e` calls DiskProviderBase.FileExists, only if `sourceInfo.IsSymbolicLink` is false — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:269`)
+- `c5327e19` calls DiskProvider.TransferFilePatched, only if `!FileExists(destination) || overwrite` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:271`)
+  - the steps under `c5327e19` are the same in other flows, written once in [`part-87b0600f-e88d1e`](pieces/part-87b0600f-e88d1e.md)
+- `1de57fdb` calls DiskProviderBase.CopyFileInternal, only if `!FileExists(destination) || overwrite` is false — as in step `d0f5051b` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:275`)
 
 ## Early exits
 
-- throws an exception, only if `srcData[i] != dstData[i]`, in step 11 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
-- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step 11 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 15 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception, only if `srcData[i] != dstData[i]`, in step `c5327e19` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
+- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step `c5327e19` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `3174e6a8` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
 
 ## Scenarios
 

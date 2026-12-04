@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls EpisodeResourceMapper.ToResource, only if `foreach (var episode in message.Episode.Episodes)` (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:127`)
-- 2. calls RestControllerWithSignalR.BroadcastResourceChange, only if `foreach (var episode in message.Episode.Episodes)` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:130`)
+- `90f5bca1` calls EpisodeResourceMapper.ToResource, only if `foreach (var episode in message.Episode.Episodes)` (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:127`)
+- `dd07e147` calls RestControllerWithSignalR.BroadcastResourceChange, only if `foreach (var episode in message.Episode.Episodes)` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:130`)
 
 ## Scenarios
 

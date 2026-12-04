@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Action == ModelAction.Deleted || message.Action == ModelAction.Sync` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:46`)
-- 2. calls RestControllerWithSignalR.BroadcastResourceChange, only if `!_signalRBroadcaster.IsConnected` is false (an earlier guard) — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:49`)
+- `0dc4fdf9` calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Action == ModelAction.Deleted || message.Action == ModelAction.Sync` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:46`)
+- `fe517ec4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `!_signalRBroadcaster.IsConnected` is false (an earlier guard) — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:49`)
 
 ## Scenarios
 

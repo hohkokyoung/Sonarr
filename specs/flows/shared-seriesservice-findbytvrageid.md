@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls SeriesRepository.FindByTvRageId (`src/NzbDrone.Core/Tv/SeriesService.cs:113`)
-  - 2. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:77`)
+- `9e48d415` calls SeriesRepository.FindByTvRageId (`src/NzbDrone.Core/Tv/SeriesService.cs:113`)
+  - `e98bf649` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:77`)
 
 ## Scenarios
 

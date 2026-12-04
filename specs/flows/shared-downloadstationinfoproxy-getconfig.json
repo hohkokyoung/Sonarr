@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "3b36d35d68fa",
-      "step": 1
+      "step": "a96a3637"
     },
     {
       "ref": "5288df22bdd0",
-      "step": 2
+      "step": "c3b28615"
     }
   ],
   "name": "DownloadStationInfoProxy.GetConfig",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a96a3637",
       "ref": "c2f4c9ee23a4"
     },
     {
-      "n": 2,
+      "id": "c3b28615",
       "ref": "20eaf122a04f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

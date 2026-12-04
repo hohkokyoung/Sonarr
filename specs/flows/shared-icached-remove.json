@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "bbe833ff82d3",
-      "step": 1
+      "step": "299f0eff"
     },
     {
       "ref": "2518bf375303",
-      "step": 2
+      "step": "a20a7d9f"
     }
   ],
   "handled": [],
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "299f0eff",
       "ref": "76a9cd8eeaae"
     },
     {
-      "n": 2,
+      "id": "a20a7d9f",
       "ref": "dde0e2763162"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

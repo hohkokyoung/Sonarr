@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "32204493bf13",
-      "step": 1
+      "step": "5348409b"
     },
     {
       "ref": "16234018c903",
-      "step": 3
+      "step": "c31c2e2e"
     },
     {
       "ref": "467db721df72",
-      "step": 4
+      "step": "ae5a9e7f"
     },
     {
       "ref": "e06f6c98ac8e",
-      "step": 5
+      "step": "bffbaba1"
     },
     {
       "ref": "caa78d1fa6a6",
-      "step": 6
+      "step": "0a07bf67"
     }
   ],
   "name": "TorrentSeedingSpecification.IsSatisfiedBy",
@@ -60,31 +60,31 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5348409b",
       "ref": "550322175183"
     },
     {
-      "n": 2,
+      "id": "64bbce5f",
       "ref": "6b9528eed96c"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "64bbce5f",
+      "id": "c31c2e2e",
       "ref": "0fccdd798d76"
     },
     {
-      "n": 4,
+      "id": "ae5a9e7f",
       "ref": "dcad994c9c80"
     },
     {
-      "n": 5,
+      "id": "bffbaba1",
       "ref": "1234b73c9989"
     },
     {
-      "n": 6,
+      "id": "0a07bf67",
       "ref": "b7547533cd0d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

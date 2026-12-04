@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "8d2fc63f9de6",
-      "step": 1
+      "step": "26f036be"
     }
   ],
   "name": "CustomFormatController.GetPresets",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "26f036be",
       "ref": "0c8ac548e3f8"
     },
     {
-      "n": 2,
+      "id": "fac18ef0",
       "ref": "f5717cc68c77"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

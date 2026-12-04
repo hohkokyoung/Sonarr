@@ -9,21 +9,21 @@
 
 ## Guesses
 
-- 🟡 step 4: makes an instance of a type it is given, as ISelectOptionsConverter: one of 3: LanguageFieldConverter, OriginalLanguageFieldConverter, RealLanguageFieldConverter; which one runs depends on the type it is given at run time
+- 🟡 step `8d80b952`: makes an instance of a type it is given, as ISelectOptionsConverter: one of 3: LanguageFieldConverter, OriginalLanguageFieldConverter, RealLanguageFieldConverter; which one runs depends on the type it is given at run time
 - 🟡 3 guesses, each because: one of 3: LanguageFieldConverter.GetSelectOptions, OriginalLanguageFieldConverter.GetSelectOptions, RealLanguageFieldConverter.GetSelectOptions; which one runs depends on the ISelectOptionsConverter the call is made on at run time
-  - step 5: calls LanguageFieldConverter.GetSelectOptions
-  - step 6: calls OriginalLanguageFieldConverter.GetSelectOptions
-  - step 7: calls RealLanguageFieldConverter.GetSelectOptions
+  - step `4b49b21d`: calls LanguageFieldConverter.GetSelectOptions
+  - step `9746a19a`: calls OriginalLanguageFieldConverter.GetSelectOptions
+  - step `93811fd5`: calls RealLanguageFieldConverter.GetSelectOptions
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace, only if `attrib != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:231`)
-- 2. calls ILocalizationService.GetLocalizedString, only if `attrib.Label.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:232`)
-- 3. calls SchemaBuilder.GetTokens, only if `attrib.Label.IsNotNullOrWhiteSpace()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:233`)
-- 4. makes an instance of a type it is given, as ISelectOptionsConverter 🟡 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:258`)
-- 5. calls LanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
-- 6. calls OriginalLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
-- 7. calls RealLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
+- `7e0a296c` calls StringExtensions.IsNotNullOrWhiteSpace, only if `attrib != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:231`)
+- `2af02a52` calls ILocalizationService.GetLocalizedString, only if `attrib.Label.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:232`)
+- `7289378f` calls SchemaBuilder.GetTokens, only if `attrib.Label.IsNotNullOrWhiteSpace()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:233`)
+- `8d80b952` makes an instance of a type it is given, as ISelectOptionsConverter 🟡 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:258`)
+- `4b49b21d` calls LanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
+- `9746a19a` calls OriginalLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
+- `93811fd5` calls RealLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
 
 ## Early exits
 

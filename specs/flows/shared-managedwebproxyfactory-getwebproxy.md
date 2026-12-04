@@ -10,21 +10,21 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CachedDictionary.ClearExpired, Cached.ClearExpired; which one runs depends on the ICached the call is made on at run time
-  - step 6: calls CachedDictionary.ClearExpired
-  - step 9: calls Cached.ClearExpired
+  - step `f630cce2`: calls CachedDictionary.ClearExpired
+  - step `996af11d`: calls Cached.ClearExpired
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:24`)
-- 2. calls ManagedWebProxyFactory.CreateWebProxy, only if `_webProxyCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:24`)
-  - 3. calls ManagedWebProxyFactory.GetProxyUri (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:33`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
-  - 5. calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
-- 6. calls CachedDictionary.ClearExpired 🟡 (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:26`)
-  - 7. calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:114`)
-  - 8. calls CachedDictionary.Clear, only if `_ttl.HasValue && IsExpired(_ttl.Value)` — ends: hub, CachedDictionary.Clear: shared code used by 31 places (`src/NzbDrone.Common/Cache/CachedDictionary.cs:116`)
-- 9. calls Cached.ClearExpired 🟡 (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:26`)
-  - 10. calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:121`)
+- `c1384d0d` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:24`)
+- `96e444d3` calls ManagedWebProxyFactory.CreateWebProxy, only if `_webProxyCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:24`)
+  - `e2de0d8c` calls ManagedWebProxyFactory.GetProxyUri (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:33`)
+  - `5f2da38a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
+  - `ffa52eb7` calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
+- `f630cce2` calls CachedDictionary.ClearExpired 🟡 (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:26`)
+  - `f361e3cb` calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:114`)
+  - `476b865d` calls CachedDictionary.Clear, only if `_ttl.HasValue && IsExpired(_ttl.Value)` — ends: hub, CachedDictionary.Clear: shared code used by 31 places (`src/NzbDrone.Common/Cache/CachedDictionary.cs:116`)
+- `996af11d` calls Cached.ClearExpired 🟡 (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:26`)
+  - `fe70f85f` calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:121`)
 
 ## Scenarios
 

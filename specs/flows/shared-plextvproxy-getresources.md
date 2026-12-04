@@ -6,28 +6,28 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:67`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–8 in [`part-d2b481e329c3`](pieces/part-d2b481e329c3.md), 15–17 in [`part-e6f7c598fb5e`](pieces/part-e6f7c598fb5e.md); each part lists their guesses and links too
+- **Shared steps:** under `21abef9c` in [`part-0885d046`](pieces/part-0885d046.md), under `868e3ba0` in [`part-d91e96f4`](pieces/part-d91e96f4.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 17: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
 
 ## Steps
 
-- 1. calls PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:73`)
-  - steps 2–8: the same in other flows, written once in [`part-d2b481e329c3`](pieces/part-d2b481e329c3.md), where step 1 is step 2 here
-- 9. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:76`)
-- 10. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:77`)
-- 11. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:78`)
-- 12. calls Json.TryDeserialize (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:80`)
-  - 13. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
-- 14. calls PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:80`)
-  - steps 15–17: the same in other flows, written once in [`part-e6f7c598fb5e`](pieces/part-e6f7c598fb5e.md), where step 1 is step 15 here
+- `21abef9c` calls PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:73`)
+  - the steps under `21abef9c` are the same in other flows, written once in [`part-0885d046`](pieces/part-0885d046.md)
+- `0ff2fb06` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:76`)
+- `f4e312e1` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:77`)
+- `54e99e05` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:78`)
+- `0cd93889` calls Json.TryDeserialize (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:80`)
+  - `86f2f42e` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
+- `868e3ba0` calls PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:80`)
+  - the steps under `868e3ba0` are the same in other flows, written once in [`part-d91e96f4`](pieces/part-d91e96f4.md)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 14 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:85`, which returns new List<PlexTvResource>(…)
-- throws NzbDroneClientException, in step 14 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:85`, which returns new List<PlexTvResource>(…)
+- throws NzbDroneClientException, in step `868e3ba0` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:85`, which returns new List<PlexTvResource>(…)
+- throws NzbDroneClientException, in step `868e3ba0` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:85`, which returns new List<PlexTvResource>(…)
 
 ## Scenarios
 

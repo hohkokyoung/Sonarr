@@ -10,12 +10,12 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `!message.NewDownload` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:136`)
-- 2. calls HistoryService.FindDownloadId, only if `downloadId.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:138`)
-  - 3. calls HistoryRepository.FindDownloadHistory (`src/NzbDrone.Core/History/HistoryService.cs:106`)
-    - 4. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:107`)
-- 5. calls StringExtensions.IsNullOrWhiteSpace, only if `!message.NewDownload` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:141`)
-- 6. saves DownloadHistory, only if `downloadId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:162`)
+- `29bd8a7f` calls StringExtensions.IsNullOrWhiteSpace, only if `!message.NewDownload` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:136`)
+- `b02b87db` calls HistoryService.FindDownloadId, only if `downloadId.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:138`)
+  - `e1ee5f1e` calls HistoryRepository.FindDownloadHistory (`src/NzbDrone.Core/History/HistoryService.cs:106`)
+    - `bc012250` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:107`)
+- `9f37c305` calls StringExtensions.IsNullOrWhiteSpace, only if `!message.NewDownload` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:141`)
+- `1d48da4c` saves DownloadHistory, only if `downloadId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:162`)
 
 ## Scenarios
 

@@ -6,45 +6,45 @@
 - **Starts:** shared code, walked for the flows that run it on ProviderControllerBase (D310), at `src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–17 in [`part-08913e926851`](pieces/part-08913e926851.md), 20–58 in [`part-23e2655a3d37`](pieces/part-23e2655a3d37.md); each part lists their guesses and links too
+- **Shared steps:** under `ca990995` in [`part-a09ceb42`](pieces/part-a09ceb42.md), under `48f0b2c5` in [`part-fd0d9621`](pieces/part-fd0d9621.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 6 guesses, each because: one of 6: ProviderResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource, NotificationResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 18: calls ProviderResourceMapper.ToResource
-  - step 59: calls DownloadClientResourceMapper.ToResource
-  - step 61: calls ImportListResourceMapper.ToResource
-  - step 63: calls IndexerResourceMapper.ToResource
-  - step 65: calls MetadataResourceMapper.ToResource
-  - step 67: calls NotificationResourceMapper.ToResource
+  - step `a52a64aa`: calls ProviderResourceMapper.ToResource
+  - step `a242c48d`: calls DownloadClientResourceMapper.ToResource
+  - step `037b8e9b`: calls ImportListResourceMapper.ToResource
+  - step `1bb2796a`: calls IndexerResourceMapper.ToResource
+  - step `215d3b40`: calls MetadataResourceMapper.ToResource
+  - step `e5fb69b3`: calls NotificationResourceMapper.ToResource
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
-- 2. calls ProviderControllerBase.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
-  - 3. calls ProviderFactory.Get (`src/Sonarr.Api.V3/ProviderControllerBase.cs:54`)
-    - 4. calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
-  - 5. calls ProviderFactory.SetProviderCharacteristics (`src/Sonarr.Api.V3/ProviderControllerBase.cs:55`)
-    - steps 6–17: the same in other flows, written once in [`part-08913e926851`](pieces/part-08913e926851.md), where step 1 is step 6 here
-  - 18. calls ProviderResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
-    - 19. calls SchemaBuilder.ToSchema (`src/Sonarr.Api.V3/ProviderResource.cs:39`)
-      - steps 20–58: the same in other flows, written once in [`part-23e2655a3d37`](pieces/part-23e2655a3d37.md), where step 1 is step 20 here
-  - 59. calls DownloadClientResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
-    - 60. calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step 18 (`src/Sonarr.Api.V3/DownloadClient/DownloadClientResource.cs:24`)
-  - 61. calls ImportListResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
-    - 62. calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step 18 (`src/Sonarr.Api.V3/ImportLists/ImportListResource.cs:34`)
-  - 63. calls IndexerResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
-    - 64. calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step 18 (`src/Sonarr.Api.V3/Indexers/IndexerResource.cs:27`)
-  - 65. calls MetadataResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
-    - 66. calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step 18 (`src/Sonarr.Api.V3/Metadata/MetadataResource.cs:19`)
-  - 67. calls NotificationResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
-    - 68. calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step 18 (`src/Sonarr.Api.V3/Notifications/NotificationResource.cs:47`)
-- 69. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
+- `343dad69` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
+- `240597c9` calls ProviderControllerBase.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
+  - `cb2ba2b8` calls ProviderFactory.Get (`src/Sonarr.Api.V3/ProviderControllerBase.cs:54`)
+    - `c31c2e2e` calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
+  - `ca990995` calls ProviderFactory.SetProviderCharacteristics (`src/Sonarr.Api.V3/ProviderControllerBase.cs:55`)
+    - the steps under `ca990995` are the same in other flows, written once in [`part-a09ceb42`](pieces/part-a09ceb42.md)
+  - `a52a64aa` calls ProviderResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
+    - `48f0b2c5` calls SchemaBuilder.ToSchema (`src/Sonarr.Api.V3/ProviderResource.cs:39`)
+      - the steps under `48f0b2c5` are the same in other flows, written once in [`part-fd0d9621`](pieces/part-fd0d9621.md)
+  - `a242c48d` calls DownloadClientResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
+    - `bf4c4486` calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step `a52a64aa` (`src/Sonarr.Api.V3/DownloadClient/DownloadClientResource.cs:24`)
+  - `037b8e9b` calls ImportListResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
+    - `ffcdc9e5` calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step `a52a64aa` (`src/Sonarr.Api.V3/ImportLists/ImportListResource.cs:34`)
+  - `1bb2796a` calls IndexerResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
+    - `9b969abd` calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step `a52a64aa` (`src/Sonarr.Api.V3/Indexers/IndexerResource.cs:27`)
+  - `215d3b40` calls MetadataResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
+    - `72516d95` calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step `a52a64aa` (`src/Sonarr.Api.V3/Metadata/MetadataResource.cs:19`)
+  - `e5fb69b3` calls NotificationResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:57`)
+    - `3825b489` calls ProviderResourceMapper.ToResource, only if `definition == null` is false (an earlier guard) — as in step `a52a64aa` (`src/Sonarr.Api.V3/Notifications/NotificationResource.cs:47`)
+- `74c085d4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 25 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 39 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

@@ -14,11 +14,11 @@
   "exits": [
     {
       "ref": "8aa5d2794b95",
-      "step": 5
+      "step": "e13bcc1c"
     },
     {
       "ref": "18e1d4348583",
-      "step": 5
+      "step": "e13bcc1c"
     }
   ],
   "guesses": [],
@@ -30,39 +30,39 @@
   "links": [
     {
       "ref": "3892997767a3",
-      "step": 2
+      "step": "e5ba5b7b"
     },
     {
       "ref": "7fe53523de30",
-      "step": 6
+      "step": "eebd6be3"
     },
     {
       "ref": "cd41dd84c2df",
-      "step": 7
+      "step": "b519c1ff"
     },
     {
       "ref": "40f3e74b257d",
-      "step": 8
+      "step": "cd5fa53c"
     },
     {
       "ref": "b2a18b0f2f81",
-      "step": 9
+      "step": "25c84284"
     },
     {
       "ref": "9ebbc23ecd5c",
-      "step": 10
+      "step": "6d949788"
     },
     {
       "ref": "22e43afb503d",
-      "step": 11
+      "step": "c0018c3b"
     },
     {
       "ref": "ce8ebd6fe375",
-      "step": 12
+      "step": "7500e9ef"
     },
     {
       "ref": "ca71d419b324",
-      "step": 13
+      "step": "5fbfdce0"
     }
   ],
   "name": "Gotify.SendNotification",
@@ -129,76 +129,76 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3b611c62",
       "ref": "e822d92cc630"
     },
     {
-      "n": 2,
+      "id": "e5ba5b7b",
       "ref": "5d67b29439c6"
     },
     {
-      "n": 3,
+      "id": "94b9fbd1",
       "ref": "ace908264a2a"
     },
     {
-      "n": 4,
+      "id": "fd58a1f0",
       "ref": "2367a6c5354a"
     },
     {
-      "n": 5,
+      "id": "e13bcc1c",
       "ref": "a1c39c874449"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "e13bcc1c",
+      "id": "eebd6be3",
       "ref": "d4f2be719994"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "e13bcc1c",
+      "id": "b519c1ff",
       "ref": "ed613b9b45e9"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "e13bcc1c",
+      "id": "cd5fa53c",
       "ref": "9e1aa427627c"
     },
     {
-      "from": 5,
-      "n": 9,
+      "from": "e13bcc1c",
+      "id": "25c84284",
       "ref": "1e72dd13fedf"
     },
     {
-      "from": 5,
-      "n": 10,
+      "from": "e13bcc1c",
+      "id": "6d949788",
       "ref": "5166a5de8e99"
     },
     {
-      "from": 5,
-      "n": 11,
+      "from": "e13bcc1c",
+      "id": "c0018c3b",
       "ref": "d554d9e21e4d"
     },
     {
-      "from": 5,
-      "n": 12,
+      "from": "e13bcc1c",
+      "id": "7500e9ef",
       "ref": "da512fcf2183"
     },
     {
-      "from": 5,
-      "n": 13,
+      "from": "e13bcc1c",
+      "id": "5fbfdce0",
       "ref": "00684bdff475"
     },
     {
-      "from": 5,
-      "n": 14,
+      "from": "e13bcc1c",
+      "id": "82dee28c",
       "ref": "b9ae76216173"
     }
   ],
   "unknowns": [
     {
       "ref": "c8b523cb62e9",
-      "step": 14
+      "step": "82dee28c"
     }
   ],
-  "version": 8
+  "version": 9
 }

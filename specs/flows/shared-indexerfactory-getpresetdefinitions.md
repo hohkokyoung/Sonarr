@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.GetPresetDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
+- `91ce074c` calls ProviderFactory.GetPresetDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
 
 ## Scenarios
 

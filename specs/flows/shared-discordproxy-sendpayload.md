@@ -9,16 +9,16 @@
 
 ## Can't be followed
 
-- ❓ step 6: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37`)
+- ❓ step `40a33cde`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:29`)
-- 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:29`)
-- 3. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:35`)
-- 4. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:35`)
-- 5. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37`)
-- 6. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37`)
+- `634b8085` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:29`)
+- `50b9ab14` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:29`)
+- `2e27a47f` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:35`)
+- `0accfb07` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:35`)
+- `87463d8c` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37`)
+- `40a33cde` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37`)
 
 ## Early exits
 

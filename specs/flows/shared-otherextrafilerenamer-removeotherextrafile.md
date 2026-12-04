@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:61`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–148 in [`part-e253446784cd`](pieces/part-e253446784cd.md); each part lists their guesses and links too
+- **Shared steps:** under `6e64c0be` in [`part-0b1d24c0`](pieces/part-0b1d24c0.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -19,33 +19,33 @@
 
 ## Steps
 
-- 1. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:63`)
-- 2. calls PathExtensions.GetRelativePath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:68`)
-- 3. calls ExtraFileService.FindByPath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:69`)
-  - 4. calls ExtraFileRepository.FindByPath (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:64`)
-    - 5. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
-- 6. calls RecycleBinProvider.DeleteFile, only if `otherExtraFile != null` (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:74`)
-  - steps 7–148: the same in other flows, written once in [`part-e253446784cd`](pieces/part-e253446784cd.md), where step 1 is step 7 here
+- `e3b1f0ac` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:63`)
+- `b34083f0` calls PathExtensions.GetRelativePath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:68`)
+- `1c4f7261` calls ExtraFileService.FindByPath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:69`)
+  - `e98583b7` calls ExtraFileRepository.FindByPath (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:64`)
+    - `0cbdd622` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
+- `6e64c0be` calls RecycleBinProvider.DeleteFile, only if `otherExtraFile != null` (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:74`)
+  - the steps under `6e64c0be` are the same in other flows, written once in [`part-0b1d24c0`](pieces/part-0b1d24c0.md)
 
 ## Early exits
 
-- throws RecycleBinException, only if `(IOException e)`, in step 6 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`)
-- throws RecycleBinException, only if `(IOException e)`, in step 6 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath == targetPath`, in step 15 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step 15 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
-- throws an exception ❓, only if ``, in step 15 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath.IsParentPath(targetPath)`, in step 15 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.Copy)`, in step 15 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step 32 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 41 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception ❓, only if ``, in step 43 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step 53 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step 53 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `overwrite`, in step 61 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
-- throws an exception ❓, only if `(Exception ex)`, in step 70 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `targetSize == originalSize`, in step 72 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
-- throws an exception ❓, only if ``, in step 116 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step 117 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
+- throws RecycleBinException, only if `(IOException e)`, in step `6e64c0be` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`)
+- throws RecycleBinException, only if `(IOException e)`, in step `6e64c0be` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath == targetPath`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
+- throws an exception ❓, only if ``, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath.IsParentPath(targetPath)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.Copy)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception ❓, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `overwrite`, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
+- throws an exception ❓, only if `(Exception ex)`, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `targetSize == originalSize`, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
+- throws an exception ❓, only if ``, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
 
 ## Scenarios
 

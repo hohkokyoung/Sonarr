@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
-  - 2. calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
-    - 3. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
-- 4. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
-- 5. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:332`)
+- `57145d03` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
+  - `d8c11b6e` calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
+    - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+- `9c2391c5` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step `57145d03` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
+- `6e1e9589` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` is false (an earlier guard) — as in step `57145d03` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:332`)
 
 ## Scenarios
 

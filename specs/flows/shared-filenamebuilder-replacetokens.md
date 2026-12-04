@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.ReplaceToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:852`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:883`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace, only if `replacementText == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:909`)
-  - 4. calls FileNameBuilder.CleanFileName, only if `replacementText == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:914`)
-  - 5. calls StringExtensions.IsNullOrWhiteSpace, only if `replacementText == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:916`)
+- `26962d74` calls FileNameBuilder.ReplaceToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:852`)
+  - `3f6e50c3` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:883`)
+  - `9148d8e0` calls StringExtensions.IsNullOrWhiteSpace, only if `replacementText == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:909`)
+  - `39361224` calls FileNameBuilder.CleanFileName, only if `replacementText == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:914`)
+  - `e97a5e76` calls StringExtensions.IsNullOrWhiteSpace, only if `replacementText == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:916`)
 
 ## Scenarios
 

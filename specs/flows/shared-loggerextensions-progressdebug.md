@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls LoggerExtensions.LogProgressMessage (`src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:16`)
+- `e83198ba` calls LoggerExtensions.LogProgressMessage (`src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:16`)
 
 ## Scenarios
 

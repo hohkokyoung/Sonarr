@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "d7542b000887",
-      "step": 2
+      "step": "eb6aeb56"
     },
     {
       "ref": "bfc39aeb3074",
-      "step": 4
+      "step": "f06b0afe"
     },
     {
       "ref": "420c6325574e",
-      "step": 6
+      "step": "24cfba52"
     },
     {
       "ref": "450cec27705f",
-      "step": 8
+      "step": "688dfa7c"
     }
   ],
   "name": "AggregateReleaseGroup.Aggregate",
@@ -56,46 +56,46 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f7f039ae",
       "ref": "4231e569825f"
     },
     {
-      "n": 2,
+      "id": "eb6aeb56",
       "ref": "aea442e78ce1"
     },
     {
-      "n": 3,
+      "id": "a879e330",
       "ref": "8005f76f0da4",
-      "sameAs": 1
+      "sameAs": "f7f039ae"
     },
     {
-      "n": 4,
+      "id": "f06b0afe",
       "ref": "7fc546bfec7b"
     },
     {
-      "n": 5,
+      "id": "6a408b27",
       "ref": "8ef803e66daa",
-      "sameAs": 1
+      "sameAs": "f7f039ae"
     },
     {
-      "n": 6,
+      "id": "24cfba52",
       "ref": "83efe99314b2"
     },
     {
-      "n": 7,
+      "id": "3ae85ae3",
       "ref": "4e87d3cecce2",
-      "sameAs": 1
+      "sameAs": "f7f039ae"
     },
     {
-      "n": 8,
+      "id": "688dfa7c",
       "ref": "f8610b7da2ca"
     },
     {
-      "n": 9,
+      "id": "4f696315",
       "ref": "38c7692cb7f8",
-      "sameAs": 1
+      "sameAs": "f7f039ae"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

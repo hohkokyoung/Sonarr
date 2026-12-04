@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:638`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-b16f53d7b1bd`](pieces/part-b16f53d7b1bd.md), 10–15 in [`part-3e7114434f64`](pieces/part-3e7114434f64.md); each part lists their guesses and links too
+- **Shared steps:** under `d4f5bca9` in [`part-5f59c44f`](pieces/part-5f59c44f.md), under `c35cde8f` in [`part-bf6dfc84`](pieces/part-bf6dfc84.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FileNameBuilder.GetOriginalTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:640`)
-  - steps 2–6: the same in other flows, written once in [`part-b16f53d7b1bd`](pieces/part-b16f53d7b1bd.md), where step 1 is step 2 here
-- 7. calls FileNameBuilder.GetOriginalFileName — as in step 4 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:641`)
-- 8. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
-- 9. calls FileNameBuilder.Truncate, only if `episodeFile.ReleaseGroup.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
-  - steps 10–15: the same in other flows, written once in [`part-3e7114434f64`](pieces/part-3e7114434f64.md), where step 1 is step 10 here
-- 16. calls TokenMatch.DefaultValue, only if `episodeFile.ReleaseGroup.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
+- `d4f5bca9` calls FileNameBuilder.GetOriginalTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:640`)
+  - the steps under `d4f5bca9` are the same in other flows, written once in [`part-5f59c44f`](pieces/part-5f59c44f.md)
+- `1cef9473` calls FileNameBuilder.GetOriginalFileName — as in step `cda45e91` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:641`)
+- `184d1ca9` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
+- `c35cde8f` calls FileNameBuilder.Truncate, only if `episodeFile.ReleaseGroup.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
+  - the steps under `c35cde8f` are the same in other flows, written once in [`part-bf6dfc84`](pieces/part-bf6dfc84.md)
+- `20b69cd6` calls TokenMatch.DefaultValue, only if `episodeFile.ReleaseGroup.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:642`)
 
 ## Scenarios
 

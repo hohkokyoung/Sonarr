@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
+- `beb342fd` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
 
 ## Scenarios
 

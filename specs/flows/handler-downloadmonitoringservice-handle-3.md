@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls Debouncer.Execute — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:180`)
+- `cc5e3e41` calls Debouncer.Execute — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:180`)
 
 ## Scenarios
 

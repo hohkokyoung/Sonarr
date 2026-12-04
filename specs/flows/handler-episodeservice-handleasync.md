@@ -10,10 +10,10 @@
 
 ## Steps
 
-- 1. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:334`)
-- 2. calls EpisodeRepository.SetMonitored, only if `ids?.Any() == true` (`src/NzbDrone.Core/Tv/EpisodeService.cs:338`)
-  - 3. saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:191`)
-- 4. calls ICached.Remove — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:341`)
+- `ecd1df53` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:334`)
+- `19a9e3eb` calls EpisodeRepository.SetMonitored, only if `ids?.Any() == true` (`src/NzbDrone.Core/Tv/EpisodeService.cs:338`)
+  - `cb63f368` saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:191`)
+- `4f0c7b76` calls ICached.Remove — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:341`)
 
 ## Scenarios
 

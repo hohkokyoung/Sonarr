@@ -6267,5 +6267,5 @@
       "what": "calls MyAnimeListRequestGenerator.GetListItems"
     }
   },
-  "version": 8
+  "version": 9
 }

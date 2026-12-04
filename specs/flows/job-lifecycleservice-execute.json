@@ -13,19 +13,19 @@
   "guesses": [
     {
       "ref": "601bdfb16a94",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "7187ff9cc499",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "476bd42427cd",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "6713489156dc",
-      "step": 2
+      "step": "febd74d3"
     }
   ],
   "handled": [],
@@ -36,23 +36,23 @@
   "links": [
     {
       "ref": "54efcc45b4f2",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "896dfa25c005",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "ece7b955055d",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "69956fb13810",
-      "step": 2
+      "step": "febd74d3"
     },
     {
       "ref": "6cccdcf5d8fc",
-      "step": 3
+      "step": "7567ef92"
     }
   ],
   "name": "NzbDrone.Core.Lifecycle.Commands.RestartCommand",
@@ -81,20 +81,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "386b4b57",
       "ref": "8b7e7852fb1a"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "386b4b57",
+      "id": "febd74d3",
       "ref": "b80f353cba34"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "386b4b57",
+      "id": "7567ef92",
       "ref": "d4cfe43cabe6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:337`)
+- `32e03182` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:337`)
 
 ## Scenarios
 

@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "958c71fae13c",
-      "step": 1
+      "step": "42aad52f"
     }
   ],
   "name": "DownloadHistoryService.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "42aad52f",
       "ref": "b4d909069385"
     },
     {
-      "n": 2,
+      "id": "a236cbad",
       "ref": "30b7437a2bb9"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

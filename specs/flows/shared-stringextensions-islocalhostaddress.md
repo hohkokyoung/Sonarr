@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:240`)
-- 2. calls StringExtensions.FromUrlHost, only if `input.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Common/Extensions/StringExtensions.cs:245`)
-  - 3. calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:267`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:267`)
+- `87b67a7a` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:240`)
+- `fe9281ca` calls StringExtensions.FromUrlHost, only if `input.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Common/Extensions/StringExtensions.cs:245`)
+  - `75d64b90` calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:267`)
+  - `334b4fcc` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:267`)
 
 ## Scenarios
 

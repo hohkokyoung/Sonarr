@@ -9,15 +9,15 @@
 
 ## Steps
 
-- 1. calls SymbolicLinkResolver.GetPathComponents (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:86`)
-- 2. calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `for (var i = 0; i < lastIndex; ++i)` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:97`)
-- 3. calls SymbolicLinkResolver.TryFollowSymbolicLink, only if `for (var i = 0; i < lastIndex; ++i)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:106`)
-  - 4. calls UnixFileSystemInfo.TryGetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:127`)
-  - 5. calls UnixPath.TryReadLink in the package Openur.Mono.Unix, only if `!fsentry.IsSymbolicLink` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:139`)
-  - 6. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `link == null` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:143`)
-  - 7. calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `link == null` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:154`)
-  - 8. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:160`)
-  - 9. calls UnixPath.GetCanonicalPath in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:161`)
+- `6734f8f8` calls SymbolicLinkResolver.GetPathComponents (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:86`)
+- `b1e71956` calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `for (var i = 0; i < lastIndex; ++i)` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:97`)
+- `81dd1235` calls SymbolicLinkResolver.TryFollowSymbolicLink, only if `for (var i = 0; i < lastIndex; ++i)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:106`)
+  - `8c3d335d` calls UnixFileSystemInfo.TryGetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:127`)
+  - `54b05e14` calls UnixPath.TryReadLink in the package Openur.Mono.Unix, only if `!fsentry.IsSymbolicLink` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:139`)
+  - `ca79eb38` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `link == null` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:143`)
+  - `aee3cd6a` calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `link == null` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:154`)
+  - `0c11dc56` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:160`)
+  - `e99e8b1b` calls UnixPath.GetCanonicalPath in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:161`)
 
 ## Scenarios
 

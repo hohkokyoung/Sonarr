@@ -10,14 +10,14 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetMagnetUrl, TorznabRssParser.GetMagnetUrl; which one runs depends on the TorrentRssParser the call is made on at run time
-  - step 1: runs TorrentRssParser.GetMagnetUrl
-  - step 2: runs TorznabRssParser.GetMagnetUrl
+  - step `8d5e3b49`: runs TorrentRssParser.GetMagnetUrl
+  - step `694076c2`: runs TorznabRssParser.GetMagnetUrl
 
 ## Steps
 
-- 1. runs TorrentRssParser.GetMagnetUrl 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:95`)
-- 2. runs TorznabRssParser.GetMagnetUrl 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:198`)
-  - 3. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:200`)
+- `8d5e3b49` runs TorrentRssParser.GetMagnetUrl 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:95`)
+- `694076c2` runs TorznabRssParser.GetMagnetUrl 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:198`)
+  - `4023d25b` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:200`)
 
 ## Scenarios
 

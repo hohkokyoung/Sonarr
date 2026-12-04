@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
+- `47430e92` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
 
 ## Scenarios
 

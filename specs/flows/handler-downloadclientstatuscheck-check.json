@@ -19,23 +19,23 @@
   "links": [
     {
       "ref": "280b56169584",
-      "step": 1
+      "step": "c31f876a"
     },
     {
       "ref": "796f3895815d",
-      "step": 2
+      "step": "57e70084"
     },
     {
       "ref": "28a883b4c867",
-      "step": 3
+      "step": "f5c39689"
     },
     {
       "ref": "bbcd9cc04081",
-      "step": 4
+      "step": "5666e847"
     },
     {
       "ref": "8fc70f2b6fcf",
-      "step": 5
+      "step": "4fd2e99f"
     }
   ],
   "name": "DownloadClientStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -66,26 +66,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c31f876a",
       "ref": "517d8768a8be"
     },
     {
-      "n": 2,
+      "id": "57e70084",
       "ref": "8a92445d86f9"
     },
     {
-      "n": 3,
+      "id": "f5c39689",
       "ref": "47ca3c222712"
     },
     {
-      "n": 4,
+      "id": "5666e847",
       "ref": "8ea933c8e27e"
     },
     {
-      "n": 5,
+      "id": "4fd2e99f",
       "ref": "78c91eb702fb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -11,12 +11,12 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: a queued command matched to its job by type
-  - step 1: queues ImportListSyncCommand, which runs later, in the background
-  - step 1: Queues the job ImportListSyncCommand, which runs later, in the background (src/NzbDrone.Core/ImportLists/ImportListUpdatedHandler.cs:18)
+  - step `3cebcd1f`: queues ImportListSyncCommand, which runs later, in the background
+  - step `3cebcd1f`: Queues the job ImportListSyncCommand, which runs later, in the background (src/NzbDrone.Core/ImportLists/ImportListUpdatedHandler.cs:18)
 
 ## Steps
 
-- 1. queues ImportListSyncCommand, which runs later, in the background 🟡 (`src/NzbDrone.Core/ImportLists/ImportListUpdatedHandler.cs:18`)
+- `3cebcd1f` queues ImportListSyncCommand, which runs later, in the background 🟡 (`src/NzbDrone.Core/ImportLists/ImportListUpdatedHandler.cs:18`)
 
 ## Scenarios
 

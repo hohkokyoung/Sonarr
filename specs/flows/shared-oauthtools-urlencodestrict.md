@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls OAuthTools.PercentEncode (`src/NzbDrone.Common/OAuth/OAuthTools.cs:160`)
+- `5f988a4a` calls OAuthTools.PercentEncode (`src/NzbDrone.Common/OAuth/OAuthTools.cs:160`)
 
 ## Scenarios
 

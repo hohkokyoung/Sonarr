@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. saves DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:227`)
+- `0d3d7977` saves DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:227`)
 
 ## Scenarios
 

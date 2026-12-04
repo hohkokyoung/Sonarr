@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:106`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
-- 3. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:106`)
+- `14614429` calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:106`)
+  - `10d2a852` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
+- `82dd8d2f` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:106`)
 
 ## Scenarios
 

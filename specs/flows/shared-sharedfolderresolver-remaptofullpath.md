@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:44`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–9 in [`part-3b46633f17d3`](pieces/part-3b46633f17d3.md); each part lists their guesses and links too
+- **Shared steps:** under `0e6d7505` in [`part-3427729b`](pieces/part-3427729b.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
-- 2. calls SharedFolderResolver.GetPhysicalPath, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
-  - 3. calls FileStationProxy.GetSharedFolderMapping (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:34`)
-    - steps 4–9: the same in other flows, written once in [`part-3b46633f17d3`](pieces/part-3b46633f17d3.md), where step 1 is step 4 here
+- `28c5a869` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
+- `0ef12cb3` calls SharedFolderResolver.GetPhysicalPath, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49`)
+  - `0e6d7505` calls FileStationProxy.GetSharedFolderMapping (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:34`)
+    - the steps under `0e6d7505` are the same in other flows, written once in [`part-3427729b`](pieces/part-3427729b.md)
 
 ## Early exits
 
-- throws an exception, only if `(Exception ex)`, in step 2 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`)
+- throws an exception, only if `(Exception ex)`, in step `0ef12cb3` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`)
 
 ## Scenarios
 

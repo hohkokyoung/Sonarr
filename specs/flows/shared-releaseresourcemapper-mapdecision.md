@@ -6,24 +6,24 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Release/ReleaseResource.cs:60`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–46 in [`part-0a9d3dc51a69`](pieces/part-0a9d3dc51a69.md); each part lists their guesses and links too
+- **Shared steps:** under `f0bcaf62` in [`part-b8eb6ff7-1a300c`](pieces/part-b8eb6ff7-1a300c.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ReleaseResourceMapper.ToResource (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:62`)
-  - 2. calls ParsedEpisodeInfoResourceMapper.ToResource (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:42`)
-  - 3. calls ReleaseInfoResourceMapper.ToResource (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:43`)
-  - 4. calls CustomFormatResourceMapper.ToResource, only if `remoteEpisode.CustomFormats` is set (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:55`)
-    - steps 5–46: the same in other flows, written once in [`part-0a9d3dc51a69`](pieces/part-0a9d3dc51a69.md), where step 1 is step 5 here
-  - 47. calls AlternateTitleResourceMapper.ToResource, only if `remoteEpisode.SceneMapping` is set (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:56`)
-    - 48. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Api.V5/Series/AlternateTitleResource.cs:21`)
-    - 49. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/Sonarr.Api.V5/Series/AlternateTitleResource.cs:21`)
-- 50. calls QualityProfile.GetIndex, only if `release.ParsedInfo?.Quality == null` is false (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:72`)
-  - 51. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
+- `28d61682` calls ReleaseResourceMapper.ToResource (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:62`)
+  - `e1a249c3` calls ParsedEpisodeInfoResourceMapper.ToResource (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:42`)
+  - `5e88325d` calls ReleaseInfoResourceMapper.ToResource (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:43`)
+  - `f0bcaf62` calls CustomFormatResourceMapper.ToResource, only if `remoteEpisode.CustomFormats` is set (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:55`)
+    - the steps under `f0bcaf62` are the same in other flows, written once in [`part-b8eb6ff7-1a300c`](pieces/part-b8eb6ff7-1a300c.md)
+  - `cdafcaa7` calls AlternateTitleResourceMapper.ToResource, only if `remoteEpisode.SceneMapping` is set (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:56`)
+    - `8166c87e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Api.V5/Series/AlternateTitleResource.cs:21`)
+    - `30deb69b` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/Sonarr.Api.V5/Series/AlternateTitleResource.cs:21`)
+- `736bbe24` calls QualityProfile.GetIndex, only if `release.ParsedInfo?.Quality == null` is false (`src/Sonarr.Api.V5/Release/ReleaseResource.cs:72`)
+  - `3efe188c` calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
 
 ## Early exits
 
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 27 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

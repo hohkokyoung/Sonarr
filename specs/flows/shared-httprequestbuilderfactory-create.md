@@ -10,17 +10,17 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: HttpRequestBuilder.Clone, JsonRpcRequestBuilder.Clone, XmlRpcRequestBuilder.Clone; which one runs depends on the HttpRequestBuilder the call is made on at run time
-  - step 1: calls HttpRequestBuilder.Clone
-  - step 2: calls JsonRpcRequestBuilder.Clone
-  - step 4: calls XmlRpcRequestBuilder.Clone
+  - step `c7ea4b4f`: calls HttpRequestBuilder.Clone
+  - step `bf001bb9`: calls JsonRpcRequestBuilder.Clone
+  - step `01ab4276`: calls XmlRpcRequestBuilder.Clone
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Clone 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilderFactory.cs:28`)
-- 2. calls JsonRpcRequestBuilder.Clone 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilderFactory.cs:28`)
-  - 3. calls HttpRequestBuilder.Clone — as in step 1 (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
-- 4. calls XmlRpcRequestBuilder.Clone 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilderFactory.cs:28`)
-  - 5. calls HttpRequestBuilder.Clone — as in step 1 (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
+- `c7ea4b4f` calls HttpRequestBuilder.Clone 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilderFactory.cs:28`)
+- `bf001bb9` calls JsonRpcRequestBuilder.Clone 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilderFactory.cs:28`)
+  - `a65e46b9` calls HttpRequestBuilder.Clone — as in step `c7ea4b4f` (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
+- `01ab4276` calls XmlRpcRequestBuilder.Clone 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilderFactory.cs:28`)
+  - `22b636b2` calls HttpRequestBuilder.Clone — as in step `c7ea4b4f` (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
 
 ## Scenarios
 

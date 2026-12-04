@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "fabc21f5783e",
-      "step": 1
+      "step": "1afd42de"
     },
     {
       "ref": "7e61d91fff97",
-      "step": 2
+      "step": "85e2d9e8"
     }
   ],
   "name": "DiskProviderBase.GetFileInfos",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1afd42de",
       "ref": "341b205a8102"
     },
     {
-      "n": 2,
+      "id": "85e2d9e8",
       "ref": "89624aeff56c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

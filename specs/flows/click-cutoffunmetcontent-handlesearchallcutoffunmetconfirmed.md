@@ -7,12 +7,12 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:355)
-- **Shared steps:** 4–108 in [`part-287dda192f86`](pieces/part-287dda192f86.md); each part lists their guesses and links too
+- **Shared steps:** under `70e89fd2` in [`part-ff359cd0`](pieces/part-ff359cd0.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
-- 🟡 step 3: calls useCutoffUnmet: calls a value taken from useCutoffUnmet's result; what it runs isn't known, so useCutoffUnmet stands for it
+- 🟡 step `5d4ed7f8`: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
+- 🟡 step `70e89fd2`: calls useCutoffUnmet: calls a value taken from useCutoffUnmet's result; what it runs isn't known, so useCutoffUnmet stands for it
 
 ## Checks
 
@@ -23,16 +23,16 @@
 
 ## Steps
 
-- 1. calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:151`)
-- 2. calls toWantedSearchCommandBody (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:152`)
-- 3. calls useCutoffUnmet 🟡 (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:157`)
-  - steps 4–108: the same in other flows, written once in [`part-287dda192f86`](pieces/part-287dda192f86.md), where step 1 is step 4 here
+- `5d4ed7f8` calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:151`)
+- `0b862b89` calls toWantedSearchCommandBody (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:152`)
+- `70e89fd2` calls useCutoffUnmet 🟡 (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:157`)
+  - the steps under `70e89fd2` are the same in other flows, written once in [`part-ff359cd0`](pieces/part-ff359cd0.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 19 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

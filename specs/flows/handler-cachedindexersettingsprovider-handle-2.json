@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "dc7e3f5bc15e",
-      "step": 1
+      "step": "96e9eb7a"
     }
   ],
   "name": "CachedIndexerSettingsProvider.Handle on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "96e9eb7a",
       "ref": "35c4dc28da4a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

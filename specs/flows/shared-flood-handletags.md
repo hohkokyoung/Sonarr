@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls Quality.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:61`)
-- 2. calls Language.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:64`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:84`)
+- `d298242a` calls Quality.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:61`)
+- `b125bf0d` calls Language.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:64`)
+- `6c17dd08` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:84`)
 
 ## Early exits
 

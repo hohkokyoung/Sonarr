@@ -9,18 +9,18 @@
 
 ## Steps
 
-- 1. calls PathExtensions.ContainsInvalidPathChars (`src/NzbDrone.Common/Extensions/PathExtensions.cs:149`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
-- 3. calls PathExtensions.ContainsPathTraversal, only if `string.IsNullOrWhiteSpace(path) || path.ContainsInvalidPathChars()` is false (an earlier guard) (`src/NzbDrone.Common/Extensions/PathExtensions.cs:154`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:195`)
-- 5. calls PathExtensions.IsPathValidForNonWindows, only if `validationType == PathValidationType.AnyOs` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:182`)
-- 6. calls PathExtensions.IsPathValidForWindows, only if `validationType == PathValidationType.AnyOs` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:182`)
-- 7. calls PathExtensions.IsPathValidForNonWindows, only if `OsInfo.IsNotWindows` — as in step 5 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:187`)
-- 8. calls PathExtensions.IsPathValidForWindows, only if `OsInfo.IsNotWindows` is false (an earlier guard) — as in step 6 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:190`)
+- `3b4ffb3b` calls PathExtensions.ContainsInvalidPathChars (`src/NzbDrone.Common/Extensions/PathExtensions.cs:149`)
+  - `b66be8f6` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
+- `71e2aea0` calls PathExtensions.ContainsPathTraversal, only if `string.IsNullOrWhiteSpace(path) || path.ContainsInvalidPathChars()` is false (an earlier guard) (`src/NzbDrone.Common/Extensions/PathExtensions.cs:154`)
+  - `532e6991` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:195`)
+- `8ca253d8` calls PathExtensions.IsPathValidForNonWindows, only if `validationType == PathValidationType.AnyOs` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:182`)
+- `c02a9ba5` calls PathExtensions.IsPathValidForWindows, only if `validationType == PathValidationType.AnyOs` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:182`)
+- `0ec9bcac` calls PathExtensions.IsPathValidForNonWindows, only if `OsInfo.IsNotWindows` — as in step `8ca253d8` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:187`)
+- `d030369c` calls PathExtensions.IsPathValidForWindows, only if `OsInfo.IsNotWindows` is false (an earlier guard) — as in step `c02a9ba5` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:190`)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 1 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `3b4ffb3b` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
 
 ## Scenarios
 

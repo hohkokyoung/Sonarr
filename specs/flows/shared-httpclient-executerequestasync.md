@@ -6,68 +6,62 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/HttpClient.cs:141`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 19–23 in [`part-5e719a1d2b2a`](pieces/part-5e719a1d2b2a.md), 28–37 in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md); each part lists their guesses and links too
+- **Shared steps:** under `d011ef26` in [`part-b2d4ef90`](pieces/part-b2d4ef90.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CloudFlareHttpInterceptor.PreRequest, TorCacheHttpRequestInterceptor.PreRequest; which one runs depends on the IHttpRequestInterceptor the call is made on at run time
-  - step 1: calls CloudFlareHttpInterceptor.PreRequest
-  - step 2: calls TorCacheHttpRequestInterceptor.PreRequest
+  - step `471de3c4`: calls CloudFlareHttpInterceptor.PreRequest
+  - step `6f400d37`: calls TorCacheHttpRequestInterceptor.PreRequest
 - 🟡 2 guesses, each because: one of 2: CloudFlareHttpInterceptor.PostResponse, TorCacheHttpRequestInterceptor.PostResponse; which one runs depends on the IHttpRequestInterceptor the call is made on at run time
-  - step 48: calls CloudFlareHttpInterceptor.PostResponse
-  - step 50: calls TorCacheHttpRequestInterceptor.PostResponse
+  - step `69e5d242`: calls CloudFlareHttpInterceptor.PostResponse
+  - step `c4a27b8a`: calls TorCacheHttpRequestInterceptor.PostResponse
 
 ## Can't be followed
 
-- ❓ step 38: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
 
 ## Steps
 
-- 1. calls CloudFlareHttpInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
-- 2. calls TorCacheHttpRequestInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
-  - 3. calls HttpUri.SetQuery, only if `request.Url.Host == "torcache.net"` (`src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:13`)
-- 4. calls RateLimitService.WaitAndPulseAsync, only if `request.RateLimit != TimeSpan.Zero` (`src/NzbDrone.Common/Http/HttpClient.cs:150`)
-  - 5. calls RateLimitService.GetDelay (`src/NzbDrone.Common/TPL/RateLimitService.cs:52`)
-    - 6. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/TPL/RateLimitService.cs:65`)
-- 7. calls ManagedHttpDispatcher.GetResponseAsync (`src/NzbDrone.Common/Http/HttpClient.cs:157`)
-  - 8. calls UserAgentBuilder.GetUserAgent (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:52`)
-  - 9. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56`)
-  - 10. calls ManagedHttpDispatcher.GetCredentialCache, only if `request.Credentials is NetworkCredential nc` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:84`)
-    - 11. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
-  - 12. calls ManagedHttpDispatcher.AddRequestHeaders, only if `request.Headers != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:100`)
-    - 13. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
-    - 14. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — as in step 13 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
-    - 15. calls HttpHeader.ParseDateTime, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
-    - 16. calls HttpHeader.ParseDateTime, only if `header.Key` — as in step 15 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
-  - 17. calls ManagedHttpDispatcher.GetClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:103`)
-    - 18. calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
-      - steps 19–23: the same in other flows, written once in [`part-5e719a1d2b2a`](pieces/part-5e719a1d2b2a.md), where step 1 is step 19 here
-    - 24. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-    - 25. calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-      - 26. calls ManagedHttpDispatcher.GetCredentialCache — as in step 10 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
-      - 27. calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
-        - steps 28–37: the same in other flows, written once in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md), where step 1 is step 28 here
-  - 38. calls outside the app: outside HTTP call through HttpClient.SendAsync: method and path not followed — ends: outside-call, outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-  - 39. calls WebHeaderCollectionExtensions.ToNameValueCollection (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:127`)
-    - 40. calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
-  - 41. calls WebHeaderCollectionExtensions.ToNameValueCollection — as in step 39 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:129`)
-- 42. calls HttpClient.HandleResponseCookies (`src/NzbDrone.Common/Http/HttpClient.cs:159`)
-  - 43. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpClient.cs:230`)
-  - 44. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpClient.cs:232`)
-  - 45. calls HttpClient.AddCookiesToContainer, only if `cookieHeaders.Empty()` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:237`)
-  - 46. calls ICached.Get, only if `response.Request.StoreResponseCookie` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:243`)
-  - 47. calls HttpClient.AddCookiesToContainer, only if `response.Request.StoreResponseCookie` — as in step 45 (`src/NzbDrone.Common/Http/HttpClient.cs:245`)
-- 48. calls CloudFlareHttpInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
-  - 49. calls CloudFlareHttpInterceptor.CreateCaptchaRequest, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-- 50. calls TorCacheHttpRequestInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
+- `471de3c4` calls CloudFlareHttpInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
+- `6f400d37` calls TorCacheHttpRequestInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
+  - `c07d37c4` calls HttpUri.SetQuery, only if `request.Url.Host == "torcache.net"` (`src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:13`)
+- `00030d28` calls RateLimitService.WaitAndPulseAsync, only if `request.RateLimit != TimeSpan.Zero` (`src/NzbDrone.Common/Http/HttpClient.cs:150`)
+  - `06519d6b` calls RateLimitService.GetDelay (`src/NzbDrone.Common/TPL/RateLimitService.cs:52`)
+    - `8949734e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/TPL/RateLimitService.cs:65`)
+- `ea52d40d` calls ManagedHttpDispatcher.GetResponseAsync (`src/NzbDrone.Common/Http/HttpClient.cs:157`)
+  - `4f5f6714` calls UserAgentBuilder.GetUserAgent (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:52`)
+  - `4d117adc` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56`)
+  - `bbbfa494` calls ManagedHttpDispatcher.GetCredentialCache, only if `request.Credentials is NetworkCredential nc` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:84`)
+    - `e39cbff0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
+  - `ad58bac0` calls ManagedHttpDispatcher.AddRequestHeaders, only if `request.Headers != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:100`)
+    - `7630e452` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
+    - `3267e13f` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — as in step `7630e452` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
+    - `958aa526` calls HttpHeader.ParseDateTime, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
+    - `ac4ec43b` calls HttpHeader.ParseDateTime, only if `header.Key` — as in step `958aa526` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
+  - `d011ef26` calls ManagedHttpDispatcher.GetClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:103`)
+    - the steps under `d011ef26` are the same in other flows, written once in [`part-b2d4ef90`](pieces/part-b2d4ef90.md)
+  - `38ffe3d7` calls outside the app: outside HTTP call through HttpClient.SendAsync: method and path not followed — ends: outside-call, outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+  - `19082f4e` calls WebHeaderCollectionExtensions.ToNameValueCollection (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:127`)
+    - `faa5679b` calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
+  - `f1e8caec` calls WebHeaderCollectionExtensions.ToNameValueCollection — as in step `19082f4e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:129`)
+- `6da19535` calls HttpClient.HandleResponseCookies (`src/NzbDrone.Common/Http/HttpClient.cs:159`)
+  - `ea807deb` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpClient.cs:230`)
+  - `ebb59a29` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpClient.cs:232`)
+  - `d2130c55` calls HttpClient.AddCookiesToContainer, only if `cookieHeaders.Empty()` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:237`)
+  - `0e04651c` calls ICached.Get, only if `response.Request.StoreResponseCookie` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:243`)
+  - `2fb82578` calls HttpClient.AddCookiesToContainer, only if `response.Request.StoreResponseCookie` — as in step `d2130c55` (`src/NzbDrone.Common/Http/HttpClient.cs:245`)
+- `69e5d242` calls CloudFlareHttpInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
+  - `e69bdbd3` calls CloudFlareHttpInterceptor.CreateCaptchaRequest, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- `c4a27b8a` calls TorCacheHttpRequestInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
 
 ## Early exits
 
-- throws WebException, only if `(Exception ex)`, in step 7 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
-- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step 7 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 12 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 12 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
-- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step 48 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- throws WebException, only if `(Exception ex)`, in step `ea52d40d` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
+- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step `ea52d40d` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step `69e5d242` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
 
 ## Scenarios
 
@@ -83,7 +77,6 @@
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Common/TPL/RateLimitService.cs:65) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247) → [`shared-cached-get`](shared-cached-get.md)
-- Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145) → [`shared-cached-get`](shared-cached-get.md)
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Common/Http/HttpHeader.cs:20) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Common/Http/HttpClient.cs:232) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Common/Http/HttpClient.cs:243) → [`shared-cached-get`](shared-cached-get.md)

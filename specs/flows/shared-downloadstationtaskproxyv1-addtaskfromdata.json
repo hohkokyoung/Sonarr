@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "36024c530b04",
-      "step": 4
+      "step": "583278ab"
     }
   ],
   "guesses": [],
@@ -26,19 +26,19 @@
   "links": [
     {
       "ref": "9ee5b874b978",
-      "step": 1
+      "step": "d27e3150"
     },
     {
       "ref": "dfc17c45d2d2",
-      "step": 2
+      "step": "409b4af7"
     },
     {
       "ref": "ef762b15cac0",
-      "step": 3
+      "step": "3eb73711"
     },
     {
       "ref": "89f9a4f6ecc5",
-      "step": 5
+      "step": "f1a769f0"
     }
   ],
   "name": "DownloadStationTaskProxyV1.AddTaskFromData",
@@ -80,26 +80,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d27e3150",
       "ref": "03c51a1deff5"
     },
     {
-      "n": 2,
+      "id": "409b4af7",
       "ref": "89e96c5aa05a"
     },
     {
-      "n": 3,
+      "id": "3eb73711",
       "ref": "6113de81046e"
     },
     {
-      "n": 4,
+      "id": "583278ab",
       "ref": "62c633b84ac9"
     },
     {
-      "n": 5,
+      "id": "f1a769f0",
       "ref": "a456b653b06b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

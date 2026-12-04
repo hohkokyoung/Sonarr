@@ -13,15 +13,15 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
-- 2. calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
-  - 3. calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
-    - 4. calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
-  - 5. calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
+- `94178e6a` calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
+- `f29dacb5` calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
+  - `7569a25d` calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
+    - `f02acf7f` calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
+  - `cb616ae0` calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step `f02acf7f` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 2 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `f29dacb5` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

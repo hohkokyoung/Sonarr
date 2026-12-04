@@ -7,44 +7,44 @@
 - **Who:** system (runs when NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider> is sent, `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:39`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>; NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>; NzbDrone.Core.Datastore.Events.ModelEvent<TModel>
-- **Shared steps:** 2–4 in [`part-70b34f94c0d3`](pieces/part-70b34f94c0d3.md), 8–18 in [`part-988f00d52403`](pieces/part-988f00d52403.md), 22–29 in [`part-95bcbf266255`](pieces/part-95bcbf266255.md), 31–95 in [`part-b30982e5df41`](pieces/part-b30982e5df41.md), 108–142 in [`part-69913e5d7b66`](pieces/part-69913e5d7b66.md), 144–180 in [`part-77ce59ac6e63`](pieces/part-77ce59ac6e63.md), 212–242 in [`part-a0a07d40f66a`](pieces/part-a0a07d40f66a.md), 262–268 in [`part-3beb832269b4`](pieces/part-3beb832269b4.md), 302–343 in [`part-5181e42ac3f6`](pieces/part-5181e42ac3f6.md), 351–355 in [`part-2ff018ba21d2`](pieces/part-2ff018ba21d2.md), 360–365 in [`part-04d912e701e6`](pieces/part-04d912e701e6.md); each part lists their guesses and links too
+- **Shared steps:** under `8bca10b1` in [`part-4d9c2525`](pieces/part-4d9c2525.md), under `cceb1a41` in [`part-00e60194`](pieces/part-00e60194.md), under `9b04b2b8` in [`part-5a7f7a89`](pieces/part-5a7f7a89.md), under `e88689f5` in [`part-76833c65`](pieces/part-76833c65.md), under `6c1b0706` in [`part-71daa7b8`](pieces/part-71daa7b8.md), under `29576bc5` in [`part-76a14f76`](pieces/part-76a14f76.md), under `5c92e3f5` in [`part-aaa48efa`](pieces/part-aaa48efa.md), under `77b5ce89` in [`part-5d062a24`](pieces/part-5d062a24.md), under `e135b499` in [`part-9dc62437`](pieces/part-9dc62437.md), under `363fcea8` in [`part-a7076059`](pieces/part-a7076059.md), under `3e95994c` in [`part-b3038496`](pieces/part-b3038496.md), under `29d4ee31` in [`part-ac0dfb61`](pieces/part-ac0dfb61.md), under `e3f17442` in [`part-5eebd727`](pieces/part-5eebd727.md), under `a6932f68` in [`part-39d441cc`](pieces/part-39d441cc.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 19 guesses, each because: one of 19: Aria2.GetStatus, TorrentBlackhole.GetStatus, UsenetBlackhole.GetStatus, Deluge.GetStatus, TorrentDownloadStation.GetStatus, UsenetDownloadStation.GetStatus, Flood.GetStatus, TorrentFreeboxDownload.GetStatus, Hadouken.GetStatus, NzbVortex.GetStatus, Nzbget.GetStatus, Pneumatic.GetStatus, QBittorrent.GetStatus, RQBit.GetStatus, RTorrent.GetStatus, Sabnzbd.GetStatus, TransmissionBase.GetStatus, TriblerDownloadClient.GetStatus, UTorrent.GetStatus; which one runs depends on the IDownloadClient the call is made on at run time
-  - step 7: calls Aria2.GetStatus
-  - step 19: calls TorrentBlackhole.GetStatus
-  - step 20: calls UsenetBlackhole.GetStatus
-  - step 21: calls Deluge.GetStatus
-  - step 30: calls TorrentDownloadStation.GetStatus
-  - step 96: calls UsenetDownloadStation.GetStatus
-  - step 107: calls Flood.GetStatus
-  - step 143: calls TorrentFreeboxDownload.GetStatus
-  - step 181: calls Hadouken.GetStatus
-  - step 193: calls NzbVortex.GetStatus
-  - step 195: calls Nzbget.GetStatus
-  - step 210: calls Pneumatic.GetStatus
-  - step 211: calls QBittorrent.GetStatus
-  - step 243: calls RQBit.GetStatus
-  - step 245: calls RTorrent.GetStatus
-  - step 247: calls Sabnzbd.GetStatus
-  - step 301: calls TransmissionBase.GetStatus
-  - step 344: calls TriblerDownloadClient.GetStatus
-  - step 359: calls UTorrent.GetStatus
+  - step `cceb1a41`: calls Aria2.GetStatus
+  - step `5a002e23`: calls TorrentBlackhole.GetStatus
+  - step `cd655570`: calls UsenetBlackhole.GetStatus
+  - step `9b04b2b8`: calls Deluge.GetStatus
+  - step `e88689f5`: calls TorrentDownloadStation.GetStatus
+  - step `6c1b0706`: calls UsenetDownloadStation.GetStatus
+  - step `29576bc5`: calls Flood.GetStatus
+  - step `5c92e3f5`: calls TorrentFreeboxDownload.GetStatus
+  - step `77b5ce89`: calls Hadouken.GetStatus
+  - step `267be8ec`: calls NzbVortex.GetStatus
+  - step `e135b499`: calls Nzbget.GetStatus
+  - step `3399ccdc`: calls Pneumatic.GetStatus
+  - step `363fcea8`: calls QBittorrent.GetStatus
+  - step `73d2639e`: calls RQBit.GetStatus
+  - step `10113195`: calls RTorrent.GetStatus
+  - step `3e95994c`: calls Sabnzbd.GetStatus
+  - step `29d4ee31`: calls TransmissionBase.GetStatus
+  - step `e3f17442`: calls TriblerDownloadClient.GetStatus
+  - step `a6932f68`: calls UTorrent.GetStatus
 
 ## Can't be followed
 
-- ❓ step 15: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- ❓ step 64: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
-- ❓ step 131: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- ❓ step 160: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-- ❓ step 188: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-- ❓ step 203: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- ❓ step 265: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
-- ❓ step 316: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 327: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 334: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
-- ❓ step 354: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `d4f6b599`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -69,189 +69,102 @@
 
 ## Steps
 
-- 1. calls DownloadClientProvider.GetDownloadClients (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:42`)
-  - steps 2–4: the same in other flows, written once in [`part-70b34f94c0d3`](pieces/part-70b34f94c0d3.md), where step 1 is step 2 here
-- 5. calls RootFolderService.All (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:44`)
-  - 6. reads RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:67`)
-- 7. calls Aria2.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 8–18: the same in other flows, written once in [`part-988f00d52403`](pieces/part-988f00d52403.md), where step 1 is step 8 here
-- 19. calls TorrentBlackhole.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-- 20. calls UsenetBlackhole.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-- 21. calls Deluge.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 22–29: the same in other flows, written once in [`part-95bcbf266255`](pieces/part-95bcbf266255.md), where step 1 is step 22 here
-- 30. calls TorrentDownloadStation.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 31–95: the same in other flows, written once in [`part-b30982e5df41`](pieces/part-b30982e5df41.md), where step 1 is step 31 here
-- 96. calls UsenetDownloadStation.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 97. calls SerialNumberProvider.GetSerialNumber — as in step 31 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:144`)
-  - 98. calls UsenetDownloadStation.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:148`)
-    - 99. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:431`)
-    - 100. calls UsenetDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:436`)
-      - 101. calls DownloadStationInfoProxy.GetConfig — as in step 79 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:422`)
-    - 102. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438`)
-    - 103. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438`)
-  - 104. calls SharedFolderResolver.RemapToFullPath — as in step 84 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:150`)
-  - 105. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:154`)
-  - 106. calls IRemotePathMappingService.RemapRemoteToLocal — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:155`)
-- 107. calls Flood.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 108–142: the same in other flows, written once in [`part-69913e5d7b66`](pieces/part-69913e5d7b66.md), where step 1 is step 108 here
-- 143. calls TorrentFreeboxDownload.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 144–180: the same in other flows, written once in [`part-77ce59ac6e63`](pieces/part-77ce59ac6e63.md), where step 1 is step 144 here
-- 181. calls Hadouken.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 182. calls HadoukenProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:120`)
-    - 183. calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:47`)
-      - 184. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:72`)
-      - 185. calls HttpUri.CombinePath — as in step 112 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:73`)
-      - 186. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:80`)
-      - 187. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-      - 188. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-      - 189. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:101`)
-      - 190. calls JToken.ToString in the package Newtonsoft.Json, only if `result.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
-  - 191. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:125`)
-  - 192. calls IRemotePathMappingService.RemapRemoteToLocal, only if `!destDir.IsEmpty` — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:130`)
-- 193. calls NzbVortex.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 194. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:143`)
-- 195. calls Nzbget.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 196. calls NzbgetProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:214`)
-    - 197. calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:160`)
-      - 198. calls NzbgetProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:228`)
-        - 199. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:43`)
-        - 200. calls HttpUri.CombinePath — as in step 112 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:44`)
-      - 201. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:234`)
-      - 202. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-      - 203. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-      - 204. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:255`)
-      - 205. calls JToken.ToString in the package Newtonsoft.Json, only if `result.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
-  - 206. calls Nzbget.GetCategories (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:216`)
-    - 207. calls StringExtensions.IsNullOrWhiteSpace, only if `name == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:244`)
-  - 208. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:220`)
-  - 209. calls IRemotePathMappingService.RemapRemoteToLocal, only if `category != null` — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:225`)
-- 210. calls Pneumatic.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-- 211. calls QBittorrent.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 212–242: the same in other flows, written once in [`part-a0a07d40f66a`](pieces/part-a0a07d40f66a.md), where step 1 is step 212 here
-- 243. calls RQBit.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 244. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQBit.cs:139`)
-- 245. calls RTorrent.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 246. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:233`)
-- 247. calls Sabnzbd.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 248. calls SabnzbdProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:248`)
-    - 249. calls SabnzbdProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:99`)
-      - 250. calls SabnzbdProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:160`)
-        - 251. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40`)
-        - 252. calls HttpUri.CombinePath — as in step 112 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:41`)
-      - 253. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
-      - 254. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
-      - 255. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:168`)
-      - 256. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:170`)
-      - 257. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step 256 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:174`)
-      - 258. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step 256 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:175`)
-      - 259. calls HttpRequestBuilder.AddSuffixQueryParam — as in step 256 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:178`)
-    - 260. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101`)
-    - 261. calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101`)
-      - steps 262–268: the same in other flows, written once in [`part-3beb832269b4`](pieces/part-3beb832269b4.md), where step 1 is step 262 here
-  - 269. calls Sabnzbd.GetCategories (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:249`)
-    - 270. calls Sabnzbd.HasVersion, only if `!completeDir.IsRooted` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:222`)
-      - 271. calls SabnzbdProxy.GetVersion (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:296`)
-        - 272. calls SabnzbdProxy.BuildRequest — as in step 249 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:87`)
-        - 273. calls Json.TryDeserialize — as in step 267 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:89`)
-        - 274. calls SabnzbdProxy.ProcessRequest — as in step 261 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:89`)
-      - 275. calls Sabnzbd.ParseVersion (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:297`)
-        - 276. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:336`)
-    - 277. calls SabnzbdProxy.GetFullStatus, only if `HasVersion(2, 0)` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:224`)
-      - 278. calls SabnzbdProxy.BuildRequest — as in step 249 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:108`)
-      - 279. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:109`)
-      - 280. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111`)
-      - 281. calls SabnzbdProxy.ProcessRequest — as in step 261 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111`)
-    - 282. calls SabnzbdProxy.GetQueue, only if `HasVersion(2, 0)` is false (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:229`)
-      - 283. calls SabnzbdProxy.BuildRequest — as in step 249 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:118`)
-      - 284. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119`)
-      - 285. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120`)
-      - 286. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122`)
-      - 287. calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:124`)
-      - 288. calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:127`)
-        - 289. calls SabnzbdProxy.ExecuteRequest — as in step 262 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:195`)
-        - 290. calls SabnzbdProxy.CheckForError, only if `(JsonException)` — as in step 266 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:205`)
-  - 291. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:260`)
-  - 292. calls Sabnzbd.ContainsCategory, only if `category != null` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:265`)
-    - 293. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:525`)
-    - 294. calls StringExtensions.IsNullOrWhiteSpace, only if `categories == null || categories.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:530`)
-  - 295. calls Sabnzbd.ContainsCategory, only if `category != null` — as in step 292 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:265`)
-  - 296. calls Sabnzbd.ContainsCategory, only if `(config.Misc.enable_tv_sorting && ContainsCategory(config.Misc.tv_categories, Settings.TvCategory)) || config.Sorters.Any(s => s.is_active && ContainsCategory(s.sort_cats, Settings.TvCategory))` is false — as in step 292 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:269`)
-  - 297. calls Sabnzbd.ContainsCategory, only if `config.Misc.enable_movie_sorting && ContainsCategory(config.Misc.movie_categories, Settings.TvCategory)` is false — as in step 292 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:273`)
-  - 298. calls IRemotePathMappingService.RemapRemoteToLocal, only if `category != null` — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:278`)
-  - 299. calls Sabnzbd.RemovesCompletedDownloads (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:281`)
-    - 300. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:561`)
-- 301. calls TransmissionBase.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 302–343: the same in other flows, written once in [`part-5181e42ac3f6`](pieces/part-5181e42ac3f6.md), where step 1 is step 302 here
-- 344. calls TriblerDownloadClient.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - 345. calls TriblerDownloadClientProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:165`)
-    - 346. calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:75`)
-      - 347. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32`)
-      - 348. calls HttpUri.CombinePath — as in step 112 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:33`)
-      - 349. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:35`)
-    - 350. calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:76`)
-      - steps 351–355: the same in other flows, written once in [`part-2ff018ba21d2`](pieces/part-2ff018ba21d2.md), where step 1 is step 351 here
-  - 356. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:168`)
-  - 357. calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:175`)
-  - 358. calls IRemotePathMappingService.RemapRemoteToLocal — ends: hub, IRemotePathMappingService.RemapRemoteToLocal: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:176`)
-- 359. calls UTorrent.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
-  - steps 360–365: the same in other flows, written once in [`part-04d912e701e6`](pieces/part-04d912e701e6.md), where step 1 is step 360 here
-- 366. calls PathExtensions.IsParentPath, only if `foreach (var client in clients)` — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:51`)
-- 367. calls PathExtensions.PathEquals, only if `foreach (var client in clients)` — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:51`)
-- 368. calls ILocalizationService.GetLocalizedString, only if `foreach (var folder in folders)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:58`)
+- `8bca10b1` calls DownloadClientProvider.GetDownloadClients (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:42`)
+  - the steps under `8bca10b1` are the same in other flows, written once in [`part-4d9c2525`](pieces/part-4d9c2525.md)
+- `67b232f2` calls RootFolderService.All (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:44`)
+  - `f57715e7` reads RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:67`)
+- `cceb1a41` calls Aria2.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `cceb1a41` are the same in other flows, written once in [`part-00e60194`](pieces/part-00e60194.md)
+- `5a002e23` calls TorrentBlackhole.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+- `cd655570` calls UsenetBlackhole.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+- `9b04b2b8` calls Deluge.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `9b04b2b8` are the same in other flows, written once in [`part-5a7f7a89`](pieces/part-5a7f7a89.md)
+- `e88689f5` calls TorrentDownloadStation.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `e88689f5` are the same in other flows, written once in [`part-76833c65`](pieces/part-76833c65.md)
+- `6c1b0706` calls UsenetDownloadStation.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `6c1b0706` are the same in other flows, written once in [`part-71daa7b8`](pieces/part-71daa7b8.md)
+- `29576bc5` calls Flood.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `29576bc5` are the same in other flows, written once in [`part-76a14f76`](pieces/part-76a14f76.md)
+- `5c92e3f5` calls TorrentFreeboxDownload.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `5c92e3f5` are the same in other flows, written once in [`part-aaa48efa`](pieces/part-aaa48efa.md)
+- `77b5ce89` calls Hadouken.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `77b5ce89` are the same in other flows, written once in [`part-5d062a24`](pieces/part-5d062a24.md)
+- `267be8ec` calls NzbVortex.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - `d7e7a451` calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:143`)
+- `e135b499` calls Nzbget.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `e135b499` are the same in other flows, written once in [`part-9dc62437`](pieces/part-9dc62437.md)
+- `3399ccdc` calls Pneumatic.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+- `363fcea8` calls QBittorrent.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `363fcea8` are the same in other flows, written once in [`part-a7076059`](pieces/part-a7076059.md)
+- `73d2639e` calls RQBit.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - `7267081f` calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQBit.cs:139`)
+- `10113195` calls RTorrent.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - `65718beb` calls StringExtensions.IsLocalhostAddress — ends: hub, StringExtensions.IsLocalhostAddress: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:233`)
+- `3e95994c` calls Sabnzbd.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `3e95994c` are the same in other flows, written once in [`part-b3038496`](pieces/part-b3038496.md)
+- `29d4ee31` calls TransmissionBase.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `29d4ee31` are the same in other flows, written once in [`part-ac0dfb61`](pieces/part-ac0dfb61.md)
+- `e3f17442` calls TriblerDownloadClient.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `e3f17442` are the same in other flows, written once in [`part-5eebd727`](pieces/part-5eebd727.md)
+- `a6932f68` calls UTorrent.GetStatus 🟡, only if `foreach (var client in clients)` (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:50`)
+  - the steps under `a6932f68` are the same in other flows, written once in [`part-39d441cc`](pieces/part-39d441cc.md)
+- `c074727e` calls PathExtensions.IsParentPath, only if `foreach (var client in clients)` — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:51`)
+- `20a064f4` calls PathExtensions.PathEquals, only if `foreach (var client in clients)` — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:51`)
+- `80db62f7` calls ILocalizationService.GetLocalizedString, only if `foreach (var folder in folders)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:58`)
 
 ## Handled errors
 
-- throws DownloadClientException, in step 9 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws an exception, in step 30 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:140`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws an exception, in step 31 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws DownloadClientException, in step 36 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws ArgumentOutOfRangeException, in step 40 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws DownloadClientException, in step 61 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 61 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 61 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientAuthenticationException, in step 61 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 61 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws HttpException, in step 61 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws an exception, in step 86 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws an exception, in step 96 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:162`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws DownloadClientAuthenticationException, in step 129 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 129 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 129 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 158 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 158 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientAuthenticationException, in step 158 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws FreeboxDownloadException, in step 158 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 158 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 158 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 183 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 183 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 183 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 183 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientAuthenticationException, in step 197 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 197 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 197 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 197 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws NotSupportedException, in step 234 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:238`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws DownloadClientException, in step 262 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 262 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 262 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 262 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 266 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws an exception, in step 288 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws DownloadClientException, in step 288 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientAuthenticationException, in step 304 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws TransmissionException, in step 304 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws TransmissionException, in step 304 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 304 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 304 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 304 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 310 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 310 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientException, in step 310 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientAuthenticationException, in step 310 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws ApplicationException, in step 317 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
-- throws DownloadClientAuthenticationException, in step 352 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
-- throws DownloadClientUnavailableException, in step 352 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `9f67eae9` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws an exception, in step `e88689f5` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:140`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws an exception, in step `76833c65` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws DownloadClientException, in step `ecb0771f` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws ArgumentOutOfRangeException, in step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws DownloadClientException, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientAuthenticationException, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws HttpException, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws an exception, in step `e2013aa7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws an exception, in step `6c1b0706` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:162`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws DownloadClientAuthenticationException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientAuthenticationException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws FreeboxDownloadException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientAuthenticationException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws NotSupportedException, in step `7a5fde09` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:238`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws DownloadClientException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `3596bdd1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws an exception, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws DownloadClientException, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientAuthenticationException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws TransmissionException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws TransmissionException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientAuthenticationException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws ApplicationException, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:74`
+- throws DownloadClientAuthenticationException, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
+- throws DownloadClientUnavailableException, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:66`
 
 ## Scenarios
 
@@ -259,49 +172,9 @@
 
 ## Links
 
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:431) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:154) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 29 places; IRemotePathMappingService.RemapRemoteToLocal's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:155) → [`shared-remotepathmappingservice-remapremotetolocal`](shared-remotepathmappingservice-remapremotetolocal.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:72) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:80) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
-- Stops here: shared code used by 47 places; IHttpClient.Execute's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85) → [`shared-httpclient-execute`](shared-httpclient-execute.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:101) → [`shared-json-deserialize`](shared-json-deserialize.md)
-- Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:125) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 29 places; IRemotePathMappingService.RemapRemoteToLocal's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:130) → [`shared-remotepathmappingservice-remapremotetolocal`](shared-remotepathmappingservice-remapremotetolocal.md)
 - Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:143) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:43) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:234) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
-- Stops here: shared code used by 47 places; IHttpClient.Execute's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239) → [`shared-httpclient-execute`](shared-httpclient-execute.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:255) → [`shared-json-deserialize`](shared-json-deserialize.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:244) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:220) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 29 places; IRemotePathMappingService.RemapRemoteToLocal's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:225) → [`shared-remotepathmappingservice-remapremotetolocal`](shared-remotepathmappingservice-remapremotetolocal.md)
 - Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/RQBit/RQBit.cs:139) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
 - Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:233) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 26 places; HttpRequestBuilder.Accept's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162) → [`shared-httprequestbuilder-accept`](shared-httprequestbuilder-accept.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:168) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101) → [`shared-json-deserialize`](shared-json-deserialize.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:336) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:109) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111) → [`shared-json-deserialize`](shared-json-deserialize.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:124) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:260) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:525) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:530) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 29 places; IRemotePathMappingService.RemapRemoteToLocal's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:278) → [`shared-remotepathmappingservice-remapremotetolocal`](shared-remotepathmappingservice-remapremotetolocal.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:561) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 26 places; HttpRequestBuilder.Accept's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:35) → [`shared-httprequestbuilder-accept`](shared-httprequestbuilder-accept.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:168) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 16 places; StringExtensions.IsLocalhostAddress's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:175) → [`shared-stringextensions-islocalhostaddress`](shared-stringextensions-islocalhostaddress.md)
-- Stops here: shared code used by 29 places; IRemotePathMappingService.RemapRemoteToLocal's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:176) → [`shared-remotepathmappingservice-remapremotetolocal`](shared-remotepathmappingservice-remapremotetolocal.md)
 - Stops here: shared code used by 22 places; PathExtensions.IsParentPath's own walk continues it (src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:51) → [`shared-pathextensions-isparentpath`](shared-pathextensions-isparentpath.md)
 - Stops here: shared code used by 28 places; PathExtensions.PathEquals's own walk continues it (src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:51) → [`shared-pathextensions-pathequals`](shared-pathextensions-pathequals.md)
 - Stops here: shared code used by 98 places; ILocalizationService.GetLocalizedString's own walk continues it (src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:58) → [`shared-localizationservice-getlocalizedstring-2`](shared-localizationservice-getlocalizedstring-2.md)

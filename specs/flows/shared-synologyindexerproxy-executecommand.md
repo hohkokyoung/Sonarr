@@ -14,15 +14,15 @@
 
 ## Steps
 
-- 1. calls ProcessProvider.StartAndCapture (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:77`)
-  - 2. calls ProcessProvider.Start (`src/NzbDrone.Common/Processes/ProcessProvider.cs:223`)
-    - 3. calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
+- `a5113c31` calls ProcessProvider.StartAndCapture (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:77`)
+  - `40f7f81d` calls ProcessProvider.Start (`src/NzbDrone.Common/Processes/ProcessProvider.cs:223`)
+    - `f7c70642` calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
 
 ## Early exits
 
 - throws SynologyException, only if `output.Standard.Count != 0 && throwOnStdOut` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`)
 - throws SynologyException, only if `output.Error.Count != 0` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`)
-- throws an exception, only if `(Exception e)`, in step 2 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`)
+- throws an exception, only if `(Exception e)`, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`)
 
 ## Scenarios
 

@@ -9,38 +9,38 @@
 
 ## Steps
 
-- 1. calls QualityParser.ParseQualityModifiers (`src/NzbDrone.Core/Parser/QualityParser.cs:103`)
-- 2. calls QualityParser.ParseResolution, only if `RawHDRegex.IsMatch(normalizedName)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:116`)
-- 3. calls StringExtensions.ContainsIgnoreCase, only if `sourceMatch.Groups["pdtv"].Success ||
+- `f397262e` calls QualityParser.ParseQualityModifiers (`src/NzbDrone.Core/Parser/QualityParser.cs:103`)
+- `e8bdb6ce` calls QualityParser.ParseResolution, only if `RawHDRegex.IsMatch(normalizedName)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:116`)
+- `311c61fd` calls StringExtensions.ContainsIgnoreCase, only if `sourceMatch.Groups["pdtv"].Success ||
                     sourceMatch.Groups["sdtv"].Success ||
                     sourceMatch.Groups["dsr"].Success ||
                     sourceMatch.Groups["tvrip"].Success` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:296`)
-- 4. calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R1080p || normalizedName.ContainsIgnoreCase("1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:302`)
-- 5. calls StringExtensions.ContainsIgnoreCase, only if `AnimeBlurayRegex.Match(normalizedName).Success` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:356`)
-- 6. calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R360p || resolution == Resolution.R480p ||
+- `a51b4ef8` calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R1080p || normalizedName.ContainsIgnoreCase("1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:302`)
+- `7cd188a7` calls StringExtensions.ContainsIgnoreCase, only if `AnimeBlurayRegex.Match(normalizedName).Success` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:356`)
+- `b849e851` calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R360p || resolution == Resolution.R480p ||
                     resolution == Resolution.R540p || resolution == Resolution.R576p ||
                     normalizedName.ContainsIgnoreCase("480p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:364`)
-- 7. calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R1080p || normalizedName.ContainsIgnoreCase("1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:372`)
-- 8. calls StringExtensions.ContainsIgnoreCase, only if `AnimeWebDlRegex.Match(normalizedName).Success` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:398`)
-- 9. calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R360p || resolution == Resolution.R480p ||
+- `3e6a493d` calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R1080p || normalizedName.ContainsIgnoreCase("1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:372`)
+- `9ea1e6e8` calls StringExtensions.ContainsIgnoreCase, only if `AnimeWebDlRegex.Match(normalizedName).Success` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:398`)
+- `3e4f0732` calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R360p || resolution == Resolution.R480p ||
                     resolution == Resolution.R540p || resolution == Resolution.R576p ||
                     normalizedName.ContainsIgnoreCase("480p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:406`)
-- 10. calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R1080p || normalizedName.ContainsIgnoreCase("1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:414`)
-- 11. calls PathExtensions.GetPathExtension, only if `remuxMatch` is false (`src/NzbDrone.Core/Parser/QualityParser.cs:439`)
-- 12. calls MediaFileExtensions.GetQualityForExtension, only if `remuxMatch` is false (`src/NzbDrone.Core/Parser/QualityParser.cs:439`)
-- 13. calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false (`src/NzbDrone.Core/Parser/QualityParser.cs:459`)
-- 14. calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false — as in step 13 (`src/NzbDrone.Core/Parser/QualityParser.cs:470`)
-- 15. calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false — as in step 13 (`src/NzbDrone.Core/Parser/QualityParser.cs:481`)
-- 16. calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false — as in step 13 (`src/NzbDrone.Core/Parser/QualityParser.cs:493`)
-- 17. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.Contains("dvd")` is false — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:515`)
-- 18. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.Contains("848x480")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:528`)
-- 19. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1280x720")` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:532`)
-- 20. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1280x720")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:545`)
-- 21. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1920x1080")` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:549`)
-- 22. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1920x1080")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:562`)
-- 23. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("bluray720p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:571`)
-- 24. calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("bluray1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:580`)
-- 25. calls QualityParser.OtherSourceMatch, only if `normalizedName.ContainsIgnoreCase("bluray2160p")` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:589`)
+- `d4f4a0ef` calls StringExtensions.ContainsIgnoreCase, only if `resolution == Resolution.R1080p || normalizedName.ContainsIgnoreCase("1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:414`)
+- `7971e3f0` calls PathExtensions.GetPathExtension, only if `remuxMatch` is false (`src/NzbDrone.Core/Parser/QualityParser.cs:439`)
+- `4b334581` calls MediaFileExtensions.GetQualityForExtension, only if `remuxMatch` is false (`src/NzbDrone.Core/Parser/QualityParser.cs:439`)
+- `34856008` calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false (`src/NzbDrone.Core/Parser/QualityParser.cs:459`)
+- `b16ab672` calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false — as in step `34856008` (`src/NzbDrone.Core/Parser/QualityParser.cs:470`)
+- `ec87d596` calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false — as in step `34856008` (`src/NzbDrone.Core/Parser/QualityParser.cs:481`)
+- `371e4163` calls QualityFinder.FindBySourceAndResolution, only if `source == QualitySource.Unknown` is false — as in step `34856008` (`src/NzbDrone.Core/Parser/QualityParser.cs:493`)
+- `9e3b747a` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.Contains("dvd")` is false — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:515`)
+- `a4bbc825` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.Contains("848x480")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:528`)
+- `1ee81a0e` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1280x720")` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:532`)
+- `a32bbd3e` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1280x720")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:545`)
+- `ce6606e2` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1920x1080")` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:549`)
+- `b1a39bf4` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("1920x1080")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:562`)
+- `1861bb44` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("bluray720p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:571`)
+- `2a2d2614` calls StringExtensions.ContainsIgnoreCase, only if `normalizedName.ContainsIgnoreCase("bluray1080p")` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/QualityParser.cs:580`)
+- `a3b41c17` calls QualityParser.OtherSourceMatch, only if `normalizedName.ContainsIgnoreCase("bluray2160p")` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:589`)
 
 ## Scenarios
 

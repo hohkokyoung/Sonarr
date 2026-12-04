@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "dd8f5a3812e6",
-      "step": 2
+      "step": "ff49c3c0"
     },
     {
       "ref": "2445ba2d77cb",
-      "step": 4
+      "step": "624e3c1b"
     }
   ],
   "name": "BlocklistService.SameTorrent",
@@ -48,25 +48,25 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bd14da8c",
       "ref": "b9ab9d484043"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "bd14da8c",
+      "id": "ff49c3c0",
       "ref": "2997c20291fc"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "bd14da8c",
+      "id": "f1186fc8",
       "ref": "bec2c2023e72"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "f1186fc8",
+      "id": "624e3c1b",
       "ref": "446cffeb7a05"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

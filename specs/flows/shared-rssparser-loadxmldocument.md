@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/RssParser.cs:94`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–11 in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md); each part lists their guesses and links too
+- **Shared steps:** under `7df03943` in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/Indexers/RssParser.cs:98`)
-- 2. calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/Indexers/RssParser.cs:99`)
-- 3. calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/Indexers/RssParser.cs:111`)
-  - steps 4–11: the same in other flows, written once in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md), where step 1 is step 4 here
+- `d67ce990` calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/Indexers/RssParser.cs:98`)
+- `4337b188` calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/Indexers/RssParser.cs:99`)
+- `7df03943` calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/Indexers/RssParser.cs:111`)
+  - the steps under `7df03943` are the same in other flows, written once in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md)
 
 ## Early exits
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls SentryLoggerExtensions.CopyLogEvent (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
-- 2. calls SentryLoggerExtensions.SentryFingerprint (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
+- `fc8758de` calls SentryLoggerExtensions.CopyLogEvent (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
+- `fad92493` calls SentryLoggerExtensions.SentryFingerprint (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
 
 ## Scenarios
 

@@ -10,20 +10,20 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetPeers, TorznabRssParser.GetPeers; which one runs depends on the TorrentRssParser the call is made on at run time
-  - step 1: runs TorrentRssParser.GetPeers
-  - step 2: runs TorznabRssParser.GetPeers
+  - step `97ec7071`: runs TorrentRssParser.GetPeers
+  - step `65bce860`: runs TorznabRssParser.GetPeers
 
 ## Steps
 
-- 1. runs TorrentRssParser.GetPeers 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:149`)
-- 2. runs TorznabRssParser.GetPeers 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:215`)
-  - 3. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:217`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:219`)
-  - 5. calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:224`)
-  - 6. calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:225`)
-  - 7. calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
-  - 8. calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
-  - 9. calls TorrentRssParser.GetPeers, only if `seeders.IsNotNullOrWhiteSpace() && leechers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:232`)
+- `97ec7071` runs TorrentRssParser.GetPeers 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:149`)
+- `65bce860` runs TorznabRssParser.GetPeers 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:215`)
+  - `5cb09da8` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:217`)
+  - `0f2e40bf` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:219`)
+  - `6c3ccae4` calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `5cb09da8` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:224`)
+  - `65af65e2` calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `5cb09da8` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:225`)
+  - `ad2e7837` calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
+  - `73b618fa` calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
+  - `54232566` calls TorrentRssParser.GetPeers, only if `seeders.IsNotNullOrWhiteSpace() && leechers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:232`)
 
 ## Scenarios
 

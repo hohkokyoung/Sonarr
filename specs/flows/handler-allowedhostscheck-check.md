@@ -10,10 +10,10 @@
 
 ## Steps
 
-- 1. calls AllowedHostsParser.IsBindAddress (`src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:27`)
-- 2. calls AllowedHostsParser.Parse (`src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:27`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Configuration/AllowedHostsParser.cs:15`)
-- 4. calls ILocalizationService.GetLocalizedString, only if `_configFileProvider.AuthenticationRequired != AuthenticationRequiredType.Enabled` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:41`)
+- `5e084ebf` calls AllowedHostsParser.IsBindAddress (`src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:27`)
+- `563639ba` calls AllowedHostsParser.Parse (`src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:27`)
+  - `0a2ad8ab` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Configuration/AllowedHostsParser.cs:15`)
+- `181fe3de` calls ILocalizationService.GetLocalizedString, only if `_configFileProvider.AuthenticationRequired != AuthenticationRequiredType.Enabled` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:41`)
 
 ## Scenarios
 

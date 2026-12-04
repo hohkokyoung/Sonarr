@@ -8,12 +8,12 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Button onPress (frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:993)
 - **Inputs:** EpisodeFileResource.CustomFormatScore, EpisodeFileResource.CustomFormats, EpisodeFileResource.DateAdded, EpisodeFileResource.IndexerFlags, EpisodeFileResource.Languages, EpisodeFileResource.MediaInfo, EpisodeFileResource.Path, EpisodeFileResource.Quality, EpisodeFileResource.QualityCutoffNotMet, EpisodeFileResource.RelativePath, EpisodeFileResource.ReleaseGroup, EpisodeFileResource.ReleaseType, EpisodeFileResource.SceneName, EpisodeFileResource.SeasonNumber, EpisodeFileResource.SeriesId, EpisodeFileResource.Size
-- **Shared steps:** 14–23 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 33–117 in [`part-98f3be6602a5`](pieces/part-98f3be6602a5.md); each part lists their guesses and links too
+- **Shared steps:** under `f8255a97` in [`part-a13d6456`](pieces/part-a13d6456.md), under `3ef1b6fc` in [`part-41322642-b286f4`](pieces/part-41322642-b286f4.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 10: calls useUpdateEpisodeFiles: calls a value taken from useUpdateEpisodeFiles's result; what it runs isn't known, so useUpdateEpisodeFiles stands for it
-- 🟡 step 118: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
+- 🟡 step `284e0b4a`: calls useUpdateEpisodeFiles: calls a value taken from useUpdateEpisodeFiles's result; what it runs isn't known, so useUpdateEpisodeFiles stands for it
+- 🟡 step `e8e39e70`: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
 
 ## Checks
 
@@ -24,37 +24,37 @@
 
 ## Steps
 
-- 1. calls translate, only if `finalImportMode === 'chooseImportMode'` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:499`)
-- 2. calls translate, only if `!series` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:527`)
-- 3. calls translate, only if `isNaN(seasonNumber)` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:534`)
-- 4. calls translate, only if `!episodes || !episodes.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:541`)
-- 5. calls translate, only if `!quality` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:548`)
-- 6. calls translate, only if `!languages` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:555`)
-- 7. calls isSameEpisodeFile, only if `episodeFileId` (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:578`)
-  - 8. calls hasDifferentItems, only if `seasonNumber !== originalFile.seasonNumber` is false (an earlier guard) (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:198`)
-- 9. calls translate, only if `hasDuplicateEpisodes` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:610`)
-- 10. calls useUpdateEpisodeFiles 🟡, only if `existingFiles.length` (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:619`)
-  - 11. calls PUT {base}/api/v5/episodeFile/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/EpisodeFile/useEpisodeFiles.ts:89`)
-    - 12. runs EpisodeFileController.SetPropertiesBulk (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:147`)
-      - 13. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 14–23: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 14 here
-      - 24. calls MediaFileService.GetFiles (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:149`)
-        - 25. reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:87`)
-      - 26. calls SceneChecker.IsSceneTitle, only if `foreach (var episodeFile in episodeFiles)` (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:166`)
-        - 27. calls Parser.ParseTitle, only if `title.Contains(' ')` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/SceneChecker.cs:19`)
-      - 28. calls MediaFileService.Update (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:187`)
-        - 29. saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:57`)
-      - 30. reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:189`)
-      - 31. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:191`)
-      - 32. calls EpisodeFileResourceMapper.ToResource (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:191`)
-        - steps 33–117: the same in other flows, written once in [`part-98f3be6602a5`](pieces/part-98f3be6602a5.md), where step 1 is step 33 here
-- 118. calls useExecuteCommand 🟡, only if `files.length` — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:625`)
+- `e9ea95f6` calls translate, only if `finalImportMode === 'chooseImportMode'` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:499`)
+- `c22d6d0a` calls translate, only if `!series` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:527`)
+- `62d23bbb` calls translate, only if `isNaN(seasonNumber)` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:534`)
+- `22fc63bc` calls translate, only if `!episodes || !episodes.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:541`)
+- `36e23035` calls translate, only if `!quality` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:548`)
+- `72d7cba8` calls translate, only if `!languages` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:555`)
+- `f7af7dd8` calls isSameEpisodeFile, only if `episodeFileId` (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:578`)
+  - `55b49a00` calls hasDifferentItems, only if `seasonNumber !== originalFile.seasonNumber` is false (an earlier guard) (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:198`)
+- `9f3c3e0f` calls translate, only if `hasDuplicateEpisodes` — ends: hub, translate: shared code used by 477 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:610`)
+- `284e0b4a` calls useUpdateEpisodeFiles 🟡, only if `existingFiles.length` (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:619`)
+  - `e5b0bdbc` calls PUT {base}/api/v5/episodeFile/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/EpisodeFile/useEpisodeFiles.ts:89`)
+    - `0ea7b2c1` runs EpisodeFileController.SetPropertiesBulk (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:147`)
+      - `f8255a97` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `f8255a97` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `8cf41ed9` calls MediaFileService.GetFiles (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:149`)
+        - `cfb6e852` reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:87`)
+      - `a3c3274f` calls SceneChecker.IsSceneTitle, only if `foreach (var episodeFile in episodeFiles)` (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:166`)
+        - `7b53545f` calls Parser.ParseTitle, only if `title.Contains(' ')` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/SceneChecker.cs:19`)
+      - `f3e3d0dd` calls MediaFileService.Update (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:187`)
+        - `8887b912` saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:57`)
+      - `6c87b494` reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:189`)
+      - `cf8e7e5d` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:191`)
+      - `3ef1b6fc` calls EpisodeFileResourceMapper.ToResource (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:191`)
+        - the steps under `3ef1b6fc` are the same in other flows, written once in [`part-41322642-b286f4`](pieces/part-41322642-b286f4.md)
+- `e8e39e70` calls useExecuteCommand 🟡, only if `files.length` — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:625`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 15 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 15 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 21 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

@@ -6,21 +6,21 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Localization/LocalizationService.cs:63`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-aa8bfcece71b`](pieces/part-aa8bfcece71b.md), 7–14 in [`part-44406126d547`](pieces/part-44406126d547.md); each part lists their guesses and links too
+- **Shared steps:** under `82f33ca3` in [`part-b442cc0e`](pieces/part-b442cc0e.md), under `27abe77c` in [`part-9da89b02`](pieces/part-9da89b02.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls LocalizationService.GetLanguageFileName (`src/NzbDrone.Core/Localization/LocalizationService.cs:65`)
-  - steps 2–5: the same in other flows, written once in [`part-aa8bfcece71b`](pieces/part-aa8bfcece71b.md), where step 1 is step 2 here
-- 6. calls LocalizationService.GetLocalizationDictionary, only if `string.IsNullOrEmpty(phrase)` is false (an earlier guard) (`src/NzbDrone.Core/Localization/LocalizationService.cs:77`)
-  - steps 7–14: the same in other flows, written once in [`part-44406126d547`](pieces/part-44406126d547.md), where step 1 is step 7 here
-- 15. calls LocalizationService.ReplaceTokens, only if `dictionary.TryGetValue(phrase, out var value)` (`src/NzbDrone.Core/Localization/LocalizationService.cs:81`)
+- `82f33ca3` calls LocalizationService.GetLanguageFileName (`src/NzbDrone.Core/Localization/LocalizationService.cs:65`)
+  - the steps under `82f33ca3` are the same in other flows, written once in [`part-b442cc0e`](pieces/part-b442cc0e.md)
+- `27abe77c` calls LocalizationService.GetLocalizationDictionary, only if `string.IsNullOrEmpty(phrase)` is false (an earlier guard) (`src/NzbDrone.Core/Localization/LocalizationService.cs:77`)
+  - the steps under `27abe77c` are the same in other flows, written once in [`part-9da89b02`](pieces/part-9da89b02.md)
+- `506294d3` calls LocalizationService.ReplaceTokens, only if `dictionary.TryGetValue(phrase, out var value)` (`src/NzbDrone.Core/Localization/LocalizationService.cs:81`)
 
 ## Early exits
 
 - throws ArgumentNullException, only if `string.IsNullOrEmpty(phrase)` (`src/NzbDrone.Core/Localization/LocalizationService.cs:69`)
-- throws ArgumentNullException, only if `string.IsNullOrEmpty(language)`, in step 6 (`src/NzbDrone.Core/Localization/LocalizationService.cs:129`)
-- throws ArgumentNullException, only if `string.IsNullOrEmpty(culture)`, in step 7 (`src/NzbDrone.Core/Localization/LocalizationService.cs:149`)
+- throws ArgumentNullException, only if `string.IsNullOrEmpty(language)`, in step `27abe77c` (`src/NzbDrone.Core/Localization/LocalizationService.cs:129`)
+- throws ArgumentNullException, only if `string.IsNullOrEmpty(culture)`, in step `9da89b02` (`src/NzbDrone.Core/Localization/LocalizationService.cs:149`)
 
 ## Scenarios
 

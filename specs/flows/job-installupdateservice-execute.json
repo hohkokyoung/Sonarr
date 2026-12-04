@@ -13,11 +13,11 @@
   "guesses": [
     {
       "ref": "6a72f6207e13",
-      "step": 25
+      "step": "875ab6b3"
     },
     {
       "ref": "65d54ef7e8d5",
-      "step": 25
+      "step": "875ab6b3"
     }
   ],
   "handled": [],
@@ -28,87 +28,87 @@
   "links": [
     {
       "ref": "739663eaca5c",
-      "step": 2
+      "step": "f078158f"
     },
     {
       "ref": "77a15019ad34",
-      "step": 5
+      "step": "e0245673"
     },
     {
       "ref": "77a15019ad34",
-      "step": 6
+      "step": "fb51b096"
     },
     {
       "ref": "77a15019ad34",
-      "step": 7
+      "step": "14b2a426"
     },
     {
       "ref": "77a15019ad34",
-      "step": 8
+      "step": "f3ec9747"
     },
     {
       "ref": "77a15019ad34",
-      "step": 9
+      "step": "13ab9394"
     },
     {
       "ref": "77a15019ad34",
-      "step": 10
+      "step": "b5407bf3"
     },
     {
       "ref": "77a15019ad34",
-      "step": 11
+      "step": "99b8625e"
     },
     {
       "ref": "609e18da3020",
-      "step": 12
+      "step": "341682d3"
     },
     {
       "ref": "0324992ca633",
-      "step": 13
+      "step": "70ee8788"
     },
     {
       "ref": "8a4f463973ca",
-      "step": 14
+      "step": "d1c79091"
     },
     {
       "ref": "1a1e29f09715",
-      "step": 15
+      "step": "a8028180"
     },
     {
       "ref": "d8249beb84e7",
-      "step": 16
+      "step": "a387ec82"
     },
     {
       "ref": "7d64d885537b",
-      "step": 17
+      "step": "ca3a788b"
     },
     {
       "ref": "0ebdf18dd375",
-      "step": 19
+      "step": "d487ee29"
     },
     {
       "ref": "f01cee827d65",
-      "step": 20
+      "step": "b8b047da"
     },
     {
       "ref": "e9ffc2c33969",
-      "step": 21
+      "step": "cdc74027"
     },
     {
       "ref": "daf25a4f1cbc",
-      "step": 22
+      "step": "b2763950"
     },
     {
       "ref": "40fe309501e0",
-      "step": 23
+      "step": "6c20d455"
     },
     {
       "ref": "8ca214b5180a",
-      "step": 24
+      "step": "575f9eda"
     },
     {
       "ref": "15429b455904",
-      "step": 25
+      "step": "875ab6b3"
     }
   ],
   "name": "NzbDrone.Core.Update.Commands.ApplicationUpdateCheckCommand",
@@ -137,134 +137,134 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "089e07cc",
       "ref": "576df9f86a53"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "089e07cc",
+      "id": "f078158f",
       "ref": "01328e214a27"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "089e07cc",
+      "id": "f766eb0f",
       "ref": "8fc1676e565e"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "f766eb0f",
+      "id": "8b585af2",
       "ref": "e139851ec19c"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "8b585af2",
+      "id": "e0245673",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "8b585af2",
+      "id": "fb51b096",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "8b585af2",
+      "id": "14b2a426",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 8,
+      "from": "8b585af2",
+      "id": "f3ec9747",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 9,
+      "from": "8b585af2",
+      "id": "13ab9394",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 10,
+      "from": "8b585af2",
+      "id": "b5407bf3",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 11,
+      "from": "8b585af2",
+      "id": "99b8625e",
       "ref": "e86dabdcead6"
     },
     {
-      "from": 4,
-      "n": 12,
+      "from": "8b585af2",
+      "id": "341682d3",
       "ref": "804e9a572103"
     },
     {
-      "from": 4,
-      "n": 13,
+      "from": "8b585af2",
+      "id": "70ee8788",
       "ref": "c045e2bc490a"
     },
     {
-      "from": 4,
-      "n": 14,
+      "from": "8b585af2",
+      "id": "d1c79091",
       "ref": "f5115f614193"
     },
     {
-      "from": 4,
-      "n": 15,
+      "from": "8b585af2",
+      "id": "a8028180",
       "ref": "b652b24a5275"
     },
     {
-      "from": 4,
-      "n": 16,
+      "from": "8b585af2",
+      "id": "a387ec82",
       "ref": "56d24ffa3a0d"
     },
     {
-      "from": 4,
-      "n": 17,
+      "from": "8b585af2",
+      "id": "ca3a788b",
       "ref": "2c641b227280"
     },
     {
-      "from": 4,
-      "n": 18,
+      "from": "8b585af2",
+      "id": "4429818a",
       "ref": "17e2bcdf8c87"
     },
     {
-      "from": 1,
-      "n": 19,
+      "from": "089e07cc",
+      "id": "d487ee29",
       "ref": "8bd371a1a424"
     },
     {
-      "from": 1,
-      "n": 20,
+      "from": "089e07cc",
+      "id": "b8b047da",
       "ref": "a1f70cc82fcd"
     },
     {
-      "from": 1,
-      "n": 21,
+      "from": "089e07cc",
+      "id": "cdc74027",
       "ref": "65880e3c7db1"
     },
     {
-      "from": 1,
-      "n": 22,
+      "from": "089e07cc",
+      "id": "b2763950",
       "ref": "68631316bcdb"
     },
     {
-      "from": 1,
-      "n": 23,
+      "from": "089e07cc",
+      "id": "6c20d455",
       "ref": "4ae03a3309ac"
     },
     {
-      "from": 1,
-      "n": 24,
+      "from": "089e07cc",
+      "id": "575f9eda",
       "ref": "153b22545296"
     },
     {
-      "n": 25,
+      "id": "875ab6b3",
       "ref": "f2d2f722bf9b"
     }
   ],
   "unknowns": [
     {
       "ref": "b0f147052244",
-      "step": 18
+      "step": "4429818a"
     }
   ],
-  "version": 8
+  "version": 9
 }

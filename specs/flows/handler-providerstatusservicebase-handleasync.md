@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls ProviderStatusRepository.DeleteByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:154`)
-  - 2. calls BasicRepository.Delete — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:29`)
+- `bdc7a335` calls ProviderStatusRepository.DeleteByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:154`)
+  - `cb1fc6bc` calls BasicRepository.Delete — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:29`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
+- `c6d7a333` calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
 
 ## Early exits
 

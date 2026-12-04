@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "7822032d81a9",
-      "step": 1
+      "step": "c74596ad"
     }
   ],
   "name": "DelugeProxy.MoveTorrentToTopInQueue",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c74596ad",
       "ref": "50377ff65ae0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

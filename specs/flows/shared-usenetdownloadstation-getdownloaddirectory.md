@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:431`)
-- 2. calls UsenetDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:436`)
-  - 3. calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:422`)
-    - 4. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
-    - 5. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
-- 6. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438`)
-- 7. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438`)
+- `4afee417` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:431`)
+- `77e62830` calls UsenetDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:436`)
+  - `7549bd42` calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:422`)
+    - `b2e561ff` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
+    - `594bbaf5` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
+- `91ef0617` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438`)
+- `abc84e38` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:438`)
 
 ## Scenarios
 

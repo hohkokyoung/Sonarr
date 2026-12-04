@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "1abf1ad9b41c",
-      "step": 1
+      "step": "15df469a"
     },
     {
       "ref": "d40a4338944a",
-      "step": 2
+      "step": "96419c61"
     }
   ],
   "name": "SplitEpisodeSpecification.IsSatisfiedBy",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "15df469a",
       "ref": "fb1bf4a697a6"
     },
     {
-      "n": 2,
+      "id": "96419c61",
       "ref": "5bc876c47ffd"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

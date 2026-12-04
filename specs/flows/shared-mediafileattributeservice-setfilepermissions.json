@@ -24,37 +24,37 @@
   "guesses": [
     {
       "ref": "9b62f22edb41",
-      "step": 1
+      "step": "f20bb1ef"
     },
     {
       "ref": "9b62f22edb41",
-      "step": 2
+      "step": "a02fb61e"
     },
     {
       "ref": "41d99435c3e8",
-      "step": 6
+      "step": "5733b101"
     },
     {
       "ref": "41d99435c3e8",
-      "step": 18
+      "step": "5de24b4d"
     }
   ],
   "handled": [
     {
       "ref": "4b78a77b2fcc",
-      "step": 9
+      "step": "c45509d2"
     },
     {
       "ref": "8b57e8ea3fdb",
-      "step": 9
+      "step": "c45509d2"
     },
     {
       "ref": "5629cc6a3f2f",
-      "step": 9
+      "step": "c45509d2"
     },
     {
       "ref": "7fb95bde3bb0",
-      "step": 14
+      "step": "05ce53fe"
     }
   ],
   "home": "src/NzbDrone.Core/MediaFiles",
@@ -64,11 +64,11 @@
   "links": [
     {
       "ref": "d1fcc89a62d7",
-      "step": 3
+      "step": "0ddf00f3"
     },
     {
       "ref": "b7ea424658ba",
-      "step": 4
+      "step": "f5e00a80"
     }
   ],
   "name": "MediaFileAttributeService.SetFilePermissions",
@@ -95,93 +95,93 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f20bb1ef",
       "ref": "9f223717c00e"
     },
     {
-      "n": 2,
+      "id": "a02fb61e",
       "ref": "a9862a5e446b"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "a02fb61e",
+      "id": "0ddf00f3",
       "ref": "e1b9d85db9ac"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "a02fb61e",
+      "id": "f5e00a80",
       "ref": "1f0a7405e20d"
     },
     {
-      "n": 5,
+      "id": "c83b4c32",
       "ref": "fac2ce7a4ff3"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "c83b4c32",
+      "id": "5733b101",
       "ref": "9331dbcababf"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "5733b101",
+      "id": "c07119b2",
       "ref": "c55127b9ef24"
     },
     {
-      "from": 6,
-      "n": 8,
+      "from": "5733b101",
+      "id": "574b251d",
       "ref": "23b45b09a337"
     },
     {
-      "from": 6,
-      "n": 9,
+      "from": "5733b101",
+      "id": "c45509d2",
       "ref": "27eaa15b0851"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "c45509d2",
+      "id": "e6178704",
       "ref": "9998e7a5dda7"
     },
     {
-      "from": 9,
-      "n": 11,
+      "from": "c45509d2",
+      "id": "423e4bef",
       "ref": "b719c507df1f"
     },
     {
-      "from": 9,
-      "n": 12,
+      "from": "c45509d2",
+      "id": "ae8e2141",
       "ref": "2d9a40a7c4ba"
     },
     {
-      "from": 9,
-      "n": 13,
+      "from": "c45509d2",
+      "id": "0aad5b9a",
       "ref": "1716d22634b6"
     },
     {
-      "from": 9,
-      "n": 14,
+      "from": "c45509d2",
+      "id": "05ce53fe",
       "ref": "ac4bfb2be09e"
     },
     {
-      "from": 14,
-      "n": 15,
+      "from": "05ce53fe",
+      "id": "4604f996",
       "ref": "8c7e47d9831d"
     },
     {
-      "from": 9,
-      "n": 16,
+      "from": "c45509d2",
+      "id": "262c244c",
       "ref": "424412663df2"
     },
     {
-      "from": 9,
-      "n": 17,
+      "from": "c45509d2",
+      "id": "8542024d",
       "ref": "edd201b0a3e8"
     },
     {
-      "from": 5,
-      "n": 18,
+      "from": "c83b4c32",
+      "id": "5de24b4d",
       "ref": "195c568cb0d9"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

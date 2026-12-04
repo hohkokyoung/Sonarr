@@ -7,11 +7,11 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent is sent, `src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:264`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent
-- **Shared steps:** 3–13 in [`part-f0a163408700`](pieces/part-f0a163408700.md); each part lists their guesses and links too
+- **Shared steps:** under `6d35eb3d` in [`part-78d0b0e7`](pieces/part-78d0b0e7.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:47`)
+- ❓ step `171de48b`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:47`)
 
 ## Checks
 
@@ -20,13 +20,13 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.IsExpired (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:266`)
-- 2. calls XemService.UpdateXemSeriesIds, only if `message.ManualTrigger && _cache.IsExpired(TimeSpan.FromMinutes(1))` (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:268`)
-  - steps 3–13: the same in other flows, written once in [`part-f0a163408700`](pieces/part-f0a163408700.md), where step 1 is step 3 here
+- `00b9a65b` calls CachedDictionary.IsExpired (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:266`)
+- `6d35eb3d` calls XemService.UpdateXemSeriesIds, only if `message.ManualTrigger && _cache.IsExpired(TimeSpan.FromMinutes(1))` (`src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:268`)
+  - the steps under `6d35eb3d` are the same in other flows, written once in [`part-78d0b0e7`](pieces/part-78d0b0e7.md)
 
 ## Handled errors
 
-- throws Exception, in step 9 (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:122`), caught by `src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:228`
+- throws Exception, in step `fdda26f0` (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:122`), caught by `src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:228`
 
 ## Scenarios
 

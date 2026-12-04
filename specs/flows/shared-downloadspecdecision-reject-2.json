@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "637a52262ded",
-      "step": 1
+      "step": "8b332228"
     }
   ],
   "name": "DownloadSpecDecision.Reject",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8b332228",
       "ref": "4401efa1701e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -21,23 +21,23 @@
   "links": [
     {
       "ref": "11129a6aa0b3",
-      "step": 1
+      "step": "47e68851"
     },
     {
       "ref": "e914ac2c102b",
-      "step": 2
+      "step": "d03d3f67"
     },
     {
       "ref": "ba59bf3bce47",
-      "step": 3
+      "step": "4950c97b"
     },
     {
       "ref": "aafa74c04457",
-      "step": 4
+      "step": "4b2d2b7a"
     },
     {
       "ref": "8ecb28b44006",
-      "step": 5
+      "step": "82d3a8f0"
     }
   ],
   "name": "SlackProxy.SendPayload",
@@ -79,35 +79,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "47e68851",
       "ref": "d25ff5cf92d5"
     },
     {
-      "n": 2,
+      "id": "d03d3f67",
       "ref": "7408cbbff075"
     },
     {
-      "n": 3,
+      "id": "4950c97b",
       "ref": "c70dd8922740"
     },
     {
-      "n": 4,
+      "id": "4b2d2b7a",
       "ref": "fdb4123723d1"
     },
     {
-      "n": 5,
+      "id": "82d3a8f0",
       "ref": "2b8e5be9fece"
     },
     {
-      "n": 6,
+      "id": "449ab35c",
       "ref": "3c89f6da8fef"
     }
   ],
   "unknowns": [
     {
       "ref": "0717c58a8571",
-      "step": 6
+      "step": "449ab35c"
     }
   ],
-  "version": 8
+  "version": 9
 }

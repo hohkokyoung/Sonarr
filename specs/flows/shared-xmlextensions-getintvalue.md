@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
+- `125733b1` calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
 
 ## Scenarios
 

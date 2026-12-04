@@ -10,24 +10,24 @@
 ## Guesses
 
 - 🟡 4 guesses, each because: one of 4: AugmentLanguageFromDownloadClientItem.AugmentLanguage, AugmentLanguageFromFileName.AugmentLanguage, AugmentLanguageFromFolder.AugmentLanguage, AugmentLanguageFromMediaInfo.AugmentLanguage; which one runs depends on the IAugmentLanguage the call is made on at run time
-  - step 1: calls AugmentLanguageFromDownloadClientItem.AugmentLanguage
-  - step 3: calls AugmentLanguageFromFileName.AugmentLanguage
-  - step 5: calls AugmentLanguageFromFolder.AugmentLanguage
-  - step 7: calls AugmentLanguageFromMediaInfo.AugmentLanguage
+  - step `bac20ae6`: calls AugmentLanguageFromDownloadClientItem.AugmentLanguage
+  - step `708bb35e`: calls AugmentLanguageFromFileName.AugmentLanguage
+  - step `40527bb0`: calls AugmentLanguageFromFolder.AugmentLanguage
+  - step `a9e99d08`: calls AugmentLanguageFromMediaInfo.AugmentLanguage
 
 ## Steps
 
-- 1. calls AugmentLanguageFromDownloadClientItem.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
-  - 2. calls LanguageParser.ParseLanguages, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromDownloadClientItem.cs:24`)
-- 3. calls AugmentLanguageFromFileName.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
-  - 4. calls LanguageParser.ParseLanguages, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromFileName.cs:24`)
-- 5. calls AugmentLanguageFromFolder.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
-  - 6. calls LanguageParser.ParseLanguages, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromFolder.cs:24`)
-- 7. calls AugmentLanguageFromMediaInfo.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
-  - 8. calls StringExtensions.IsNotNullOrWhiteSpace, only if `localEpisode.MediaInfo.AudioStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromMediaInfo.cs:34`)
-  - 9. calls IsoLanguages.Find, only if `foreach (var audioLanguage in audioLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromMediaInfo.cs:50`)
-    - 10. calls IsoLanguages.Get, only if `AlternateIsoCodeMappings.TryGetValue(isoCode, out var alternateLanguage)` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Parser/IsoLanguages.cs:100`)
-  - 11. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var audioLanguage in audioLanguages)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromMediaInfo.cs:51`)
+- `bac20ae6` calls AugmentLanguageFromDownloadClientItem.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
+  - `3d445049` calls LanguageParser.ParseLanguages, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromDownloadClientItem.cs:24`)
+- `708bb35e` calls AugmentLanguageFromFileName.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
+  - `923026f6` calls LanguageParser.ParseLanguages, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromFileName.cs:24`)
+- `40527bb0` calls AugmentLanguageFromFolder.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
+  - `90cd2ff0` calls LanguageParser.ParseLanguages, only if `foreach (var episode in localEpisode.Episodes)` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromFolder.cs:24`)
+- `a9e99d08` calls AugmentLanguageFromMediaInfo.AugmentLanguage 🟡, only if `foreach (var augmentLanguage in _augmentLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:32`)
+  - `e0195064` calls StringExtensions.IsNotNullOrWhiteSpace, only if `localEpisode.MediaInfo.AudioStreams` is set — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromMediaInfo.cs:34`)
+  - `f43eb22a` calls IsoLanguages.Find, only if `foreach (var audioLanguage in audioLanguages)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromMediaInfo.cs:50`)
+    - `2b0147a1` calls IsoLanguages.Get, only if `AlternateIsoCodeMappings.TryGetValue(isoCode, out var alternateLanguage)` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Parser/IsoLanguages.cs:100`)
+  - `81f78d7e` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var audioLanguage in audioLanguages)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Language/AugmentLanguageFromMediaInfo.cs:51`)
 
 ## Scenarios
 

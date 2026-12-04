@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "6f2d792d3540",
-      "step": 1
+      "step": "18c3d386"
     }
   ],
   "name": "TraktPopularRequestGenerator.SetResource",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "18c3d386",
       "ref": "97039b7174c4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

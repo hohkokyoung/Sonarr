@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls NumberExtensions.Gigabytes (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
-- 2. calls NumberExtensions.Gigabytes — as in step 1 (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
+- `3e90e890` calls NumberExtensions.Gigabytes (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
+- `b0df9378` calls NumberExtensions.Gigabytes — as in step `3e90e890` (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls SqlBuilder.AddClause — ends: hub, SqlBuilder.AddClause: shared code used by 12 places (`src/NzbDrone.Core/Datastore/SqlBuilder.cs:47`)
+- `73aad9d7` calls SqlBuilder.AddClause — ends: hub, SqlBuilder.AddClause: shared code used by 12 places (`src/NzbDrone.Core/Datastore/SqlBuilder.cs:47`)
 
 ## Scenarios
 

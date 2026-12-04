@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls getSortClause (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:111`)
-- 2. calls getSortClause, only if `secondarySortKey &&
+- `6700d57c` calls getSortClause (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:111`)
+- `1d05487d` calls getSortClause, only if `secondarySortKey &&
     secondarySortDirection &&
-    (sortKey !== secondarySortKey || sortDirection !== secondarySortDirection)` — as in step 1 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:120`)
+    (sortKey !== secondarySortKey || sortDirection !== secondarySortDirection)` — as in step `6700d57c` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:120`)
 
 ## Scenarios
 

@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "b2987dc5167d",
-      "step": 2
+      "step": "cd72bd9c"
     },
     {
       "ref": "8fa70e37fb5b",
-      "step": 5
+      "step": "64b881e0"
     },
     {
       "ref": "8fa70e37fb5b",
-      "step": 6
+      "step": "14cef714"
     },
     {
       "ref": "b474111c377c",
-      "step": 8
+      "step": "bb8fc52f"
     }
   ],
   "name": "TorznabRssParser.GetPeers",
@@ -56,46 +56,46 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e8bffda0",
       "ref": "4c763f3debd7"
     },
     {
-      "n": 2,
+      "id": "cd72bd9c",
       "ref": "a4bace83b81b"
     },
     {
-      "n": 3,
+      "id": "681b355c",
       "ref": "54de300c1cf5",
-      "sameAs": 1
+      "sameAs": "e8bffda0"
     },
     {
-      "n": 4,
+      "id": "28c99489",
       "ref": "6daa89463b94",
-      "sameAs": 1
+      "sameAs": "e8bffda0"
     },
     {
-      "n": 5,
+      "id": "64b881e0",
       "ref": "e8575c6baec8"
     },
     {
-      "n": 6,
+      "id": "14cef714",
       "ref": "e8575c6baec8"
     },
     {
-      "n": 7,
+      "id": "6f6ae71c",
       "ref": "69309665fe83"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "6f6ae71c",
+      "id": "bb8fc52f",
       "ref": "086752bffd18"
     },
     {
-      "from": 7,
-      "n": 9,
+      "from": "6f6ae71c",
+      "id": "6d436a69",
       "ref": "99e38879d275"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

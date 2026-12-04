@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:627`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md); each part lists their guesses and links too
+- **Shared steps:** under `35f9ed72` in [`part-a4e02991`](pieces/part-a4e02991.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DelayProfileService.BestForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:629`)
-  - steps 2–6: the same in other flows, written once in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md), where step 1 is step 2 here
+- `35f9ed72` calls DelayProfileService.BestForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:629`)
+  - the steps under `35f9ed72` are the same in other flows, written once in [`part-a4e02991`](pieces/part-a4e02991.md)
 
 ## Scenarios
 

@@ -19,15 +19,15 @@
   "links": [
     {
       "ref": "fe671b21a7e2",
-      "step": 2
+      "step": "8537f5bb"
     },
     {
       "ref": "83be321baa46",
-      "step": 7
+      "step": "255abefb"
     },
     {
       "ref": "cba29f63530f",
-      "step": 8
+      "step": "dd3e650f"
     }
   ],
   "name": "MediaCoverService.HandleAsync on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
@@ -56,43 +56,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "aa5e20a3",
       "ref": "ed02168cc499"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "aa5e20a3",
+      "id": "8537f5bb",
       "ref": "45b8ce2c3c6d"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "aa5e20a3",
+      "id": "992cc511",
       "ref": "ab63509785ee"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "992cc511",
+      "id": "c6c048b5",
       "ref": "c93aea450c30"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "992cc511",
+      "id": "7c2cc617",
       "ref": "8a298bb02cbe"
     },
     {
-      "n": 6,
+      "id": "e3e40f9c",
       "ref": "2528d0eb506c",
-      "sameAs": 5
+      "sameAs": "7c2cc617"
     },
     {
-      "n": 7,
+      "id": "255abefb",
       "ref": "72c436e13403"
     },
     {
-      "n": 8,
+      "id": "dd3e650f",
       "ref": "f8c515c37f8f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

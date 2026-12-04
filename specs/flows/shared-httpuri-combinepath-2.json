@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "3c930324e2b5",
-      "step": 1
+      "step": "233d930f"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 2
+      "step": "70f66bcf"
     }
   ],
   "name": "HttpUri.CombinePath",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "233d930f",
       "ref": "4a09d615dfac"
     },
     {
-      "n": 2,
+      "id": "70f66bcf",
       "ref": "47974d1dad41"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

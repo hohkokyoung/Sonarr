@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls SentryLoggerExtensions.LogSentryMessage (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:28`)
-  - 2. calls SentryLoggerExtensions.CopyLogEvent (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
-  - 3. calls SentryLoggerExtensions.SentryFingerprint (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
+- `0aaf83a7` calls SentryLoggerExtensions.LogSentryMessage (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:28`)
+  - `1f7de6b4` calls SentryLoggerExtensions.CopyLogEvent (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
+  - `d2b4a908` calls SentryLoggerExtensions.SentryFingerprint (`src/NzbDrone.Common/Instrumentation/Extensions/SentryLoggerExtensions.cs:38`)
 
 ## Scenarios
 

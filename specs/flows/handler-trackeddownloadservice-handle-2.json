@@ -13,11 +13,11 @@
   "guesses": [
     {
       "ref": "7132bdbc73b3",
-      "step": 1
+      "step": "ce51e812"
     },
     {
       "ref": "1c78db97ea07",
-      "step": 1
+      "step": "ce51e812"
     }
   ],
   "handled": [],
@@ -28,19 +28,19 @@
   "links": [
     {
       "ref": "69a20be437ad",
-      "step": 1
+      "step": "ce51e812"
     },
     {
       "ref": "593495f7740f",
-      "step": 1
+      "step": "ce51e812"
     },
     {
       "ref": "938b7f69314b",
-      "step": 2
+      "step": "70f2a4b1"
     },
     {
       "ref": "0fd5717dc6fa",
-      "step": 3
+      "step": "a3b94d45"
     }
   ],
   "name": "TrackedDownloadService.Handle on NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent",
@@ -69,18 +69,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ce51e812",
       "ref": "1be2b63d31a5"
     },
     {
-      "n": 2,
+      "id": "70f2a4b1",
       "ref": "dc2529a425ae"
     },
     {
-      "n": 3,
+      "id": "a3b94d45",
       "ref": "6b0a56c4114d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

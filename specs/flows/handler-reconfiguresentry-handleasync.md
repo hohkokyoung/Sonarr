@@ -10,12 +10,12 @@
 
 ## Steps
 
-- 1. calls ReconfigureSentry.Reconfigure (`src/NzbDrone.Core/Instrumentation/ReconfigureSentry.cs:39`)
-  - 2. calls SentryTarget.UpdateScope, only if `sentryTarget != null` (`src/NzbDrone.Core/Instrumentation/ReconfigureSentry.cs:33`)
-    - 3. calls SentrySdk.ConfigureScope in the package Sentry — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:179`)
-    - 4. calls Scope.SetTag in the package Sentry — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:182`)
-    - 5. calls Scope.SetTag in the package Sentry, only if `databaseVersion != default(Version)` — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:186`)
-    - 6. calls Scope.SetTag in the package Sentry, only if `databaseVersion != default(Version)` — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:187`)
+- `55be8408` calls ReconfigureSentry.Reconfigure (`src/NzbDrone.Core/Instrumentation/ReconfigureSentry.cs:39`)
+  - `34c2beec` calls SentryTarget.UpdateScope, only if `sentryTarget != null` (`src/NzbDrone.Core/Instrumentation/ReconfigureSentry.cs:33`)
+    - `567624cf` calls SentrySdk.ConfigureScope in the package Sentry — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:179`)
+    - `8084b2e5` calls Scope.SetTag in the package Sentry — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:182`)
+    - `b32ea40e` calls Scope.SetTag in the package Sentry, only if `databaseVersion != default(Version)` — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:186`)
+    - `c419c0b0` calls Scope.SetTag in the package Sentry, only if `databaseVersion != default(Version)` — ends: unknown, a package's code (Sentry), not walked (`src/NzbDrone.Common/Instrumentation/Sentry/SentryTarget.cs:187`)
 
 ## Scenarios
 

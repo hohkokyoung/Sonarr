@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:52`)
+- `9e9946d9` saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:52`)
 
 ## Scenarios
 

@@ -6,44 +6,44 @@
 - **Starts:** shared code, walked for the flows that run it on ProviderControllerBase (D310), at `src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–17 in [`part-08913e926851`](pieces/part-08913e926851.md), 19–58 in [`part-24def23fc628`](pieces/part-24def23fc628.md); each part lists their guesses and links too
+- **Shared steps:** under `386c3e08` in [`part-a09ceb42`](pieces/part-a09ceb42.md), under `52452a44` in [`part-7844f5cc`](pieces/part-7844f5cc.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 6 guesses, each because: one of 6: ProviderResourceMapper.ToResource, ConnectionResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 18: calls ProviderResourceMapper.ToResource
-  - step 59: calls ConnectionResourceMapper.ToResource
-  - step 61: calls DownloadClientResourceMapper.ToResource
-  - step 63: calls ImportListResourceMapper.ToResource
-  - step 65: calls IndexerResourceMapper.ToResource
-  - step 67: calls MetadataResourceMapper.ToResource
+  - step `52452a44`: calls ProviderResourceMapper.ToResource
+  - step `77e8c9a9`: calls ConnectionResourceMapper.ToResource
+  - step `dc35ddaf`: calls DownloadClientResourceMapper.ToResource
+  - step `63f6577d`: calls ImportListResourceMapper.ToResource
+  - step `c862f235`: calls IndexerResourceMapper.ToResource
+  - step `ea3626c8`: calls MetadataResourceMapper.ToResource
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
-- 2. calls ProviderControllerBase.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
-  - 3. calls ProviderFactory.Get (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:54`)
-    - 4. calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
-  - 5. calls ProviderFactory.SetProviderCharacteristics (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:55`)
-    - steps 6–17: the same in other flows, written once in [`part-08913e926851`](pieces/part-08913e926851.md), where step 1 is step 6 here
-  - 18. calls ProviderResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
-    - steps 19–58: the same in other flows, written once in [`part-24def23fc628`](pieces/part-24def23fc628.md), where step 1 is step 19 here
-  - 59. calls ConnectionResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
-    - 60. calls ProviderResourceMapper.ToResource — as in step 18 (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
-  - 61. calls DownloadClientResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
-    - 62. calls ProviderResourceMapper.ToResource — as in step 18 (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
-  - 63. calls ImportListResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
-    - 64. calls ProviderResourceMapper.ToResource — as in step 18 (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
-  - 65. calls IndexerResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
-    - 66. calls ProviderResourceMapper.ToResource — as in step 18 (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
-  - 67. calls MetadataResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
-    - 68. calls ProviderResourceMapper.ToResource — as in step 18 (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
-- 69. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
+- `343dad69` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
+- `2ce13eb2` calls ProviderControllerBase.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
+  - `fa50ec3a` calls ProviderFactory.Get (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:54`)
+    - `c31c2e2e` calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
+  - `386c3e08` calls ProviderFactory.SetProviderCharacteristics (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:55`)
+    - the steps under `386c3e08` are the same in other flows, written once in [`part-a09ceb42`](pieces/part-a09ceb42.md)
+  - `52452a44` calls ProviderResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
+    - the steps under `52452a44` are the same in other flows, written once in [`part-7844f5cc`](pieces/part-7844f5cc.md)
+  - `77e8c9a9` calls ConnectionResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
+    - `48372211` calls ProviderResourceMapper.ToResource — as in step `52452a44` (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:43`)
+  - `dc35ddaf` calls DownloadClientResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
+    - `3e6e072d` calls ProviderResourceMapper.ToResource — as in step `52452a44` (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:20`)
+  - `63f6577d` calls ImportListResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
+    - `1bd34e65` calls ProviderResourceMapper.ToResource — as in step `52452a44` (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:29`)
+  - `c862f235` calls IndexerResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
+    - `f7b2be6f` calls ProviderResourceMapper.ToResource — as in step `52452a44` (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
+  - `ea3626c8` calls MetadataResourceMapper.ToResource 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:57`)
+    - `5806a0b4` calls ProviderResourceMapper.ToResource — as in step `52452a44` (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:15`)
+- `74c085d4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 25 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 39 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

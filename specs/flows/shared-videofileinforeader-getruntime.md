@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:183`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–26 in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md); each part lists their guesses and links too
+- **Shared steps:** under `28678343` in [`part-1bc71207`](pieces/part-1bc71207.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,12 +14,12 @@
 
 ## Steps
 
-- 1. calls VideoFileInfoReader.GetMediaInfo (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:185`)
-  - steps 2–26: the same in other flows, written once in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md), where step 1 is step 2 here
+- `28678343` calls VideoFileInfoReader.GetMediaInfo (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:185`)
+  - the steps under `28678343` are the same in other flows, written once in [`part-1bc71207`](pieces/part-1bc71207.md)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 1 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `28678343` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 

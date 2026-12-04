@@ -7,40 +7,40 @@
 - **Who:** system (runs when NzbDrone.Common.Messaging.IEvent is sent, `src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:165`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Common.Messaging.IEvent
-- **Shared steps:** 2–1119 in [`part-653333eb40df`](pieces/part-653333eb40df.md); each part lists their guesses and links too
+- **Shared steps:** under `2aba97a3` in [`part-176af6bf`](pieces/part-176af6bf.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: RemovedSeriesCheck.ShouldCheckOnEvent, RemovedSeriesCheck.ShouldCheckOnEvent; which one runs depends on the ICheckOnCondition the call is made on at run time
-  - step 1123: calls RemovedSeriesCheck.ShouldCheckOnEvent
-  - step 1124: calls RemovedSeriesCheck.ShouldCheckOnEvent
-- 🟡 step 1120: Sends HealthCheckFailedEvent, handled by NotificationService.Handle (src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:198): handlers found by the event's type
+  - step `5be767eb`: calls RemovedSeriesCheck.ShouldCheckOnEvent
+  - step `3e5813c2`: calls RemovedSeriesCheck.ShouldCheckOnEvent
+- 🟡 step `cc5adeda`: Sends HealthCheckFailedEvent, handled by NotificationService.Handle (src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:198): handlers found by the event's type
 
 ## Can't be followed
 
-- ❓ step 16: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- ❓ step 101: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- ❓ step 130: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-- ❓ step 158: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-- ❓ step 173: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- ❓ step 235: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
-- ❓ step 286: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 297: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 304: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
-- ❓ step 324: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
-- ❓ step 512: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
-- ❓ step 522: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267`)
-- ❓ step 651: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- ❓ step 663: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-- ❓ step 669: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-- ❓ step 674: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-- ❓ step 784: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:82`)
-- ❓ step 797: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
-- ❓ step 1015: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
-- ❓ step 1031: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
-- ❓ step 1071: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/SystemTimeCheck.cs:32`)
-- ❓ step 1096: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
-- ❓ step 1107: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs:45`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `feb64510`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
+- ❓ step `d966c7d9`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267`)
+- ❓ step `d8952e3d`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- ❓ step `8fd52310`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- ❓ step `c7a805cf`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+- ❓ step `7a3bdc79`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+- ❓ step `491f46fd`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:82`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `2c364a46`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43`)
+- ❓ step `bb12b93a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
+- ❓ step `91d61629`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/SystemTimeCheck.cs:32`)
+- ❓ step `4429818a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
+- ❓ step `d38891fb`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs:45`)
 
 ## Checks
 
@@ -72,80 +72,80 @@
 
 ## Steps
 
-- 1. calls HealthCheckService.ProcessHealthChecks, only if `!_hasRunHealthChecksAfterGracePeriod && !_isRunningHealthChecksAfterGracePeriod && DateTime.UtcNow > _startupGracePeriodEndTime` (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:188`)
-  - steps 2–1119: the same in other flows, written once in [`part-653333eb40df`](pieces/part-653333eb40df.md), where step 1 is step 2 here
-- 1120. sends HealthCheckFailedEvent, only if `foreach (var result in results)` — ends: message, HealthCheckFailedEvent (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:198`)
-- 1121. calls IEventAggregator.PublishEvent, only if `foreach (var result in results)` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:198`)
-- 1122. calls EventDrivenHealthCheck.ShouldExecute, only if `foreach (var eventDrivenHealthCheck in checks)` (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:217`)
-  - 1123. calls RemovedSeriesCheck.ShouldCheckOnEvent 🟡, only if `Condition == CheckOnCondition.FailedOnly && !previouslyFailed` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/EventDrivenHealthCheck.cs:37`)
-  - 1124. calls RemovedSeriesCheck.ShouldCheckOnEvent 🟡, only if `Condition == CheckOnCondition.FailedOnly && !previouslyFailed` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/EventDrivenHealthCheck.cs:37`)
-- 1125. calls Debouncer.Execute, only if `!_eventDrivenHealthChecks.TryGetValue(message.GetType(), out var checks)` is false (an earlier guard) — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:229`)
+- `2aba97a3` calls HealthCheckService.ProcessHealthChecks, only if `!_hasRunHealthChecksAfterGracePeriod && !_isRunningHealthChecksAfterGracePeriod && DateTime.UtcNow > _startupGracePeriodEndTime` (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:188`)
+  - the steps under `2aba97a3` are the same in other flows, written once in [`part-176af6bf`](pieces/part-176af6bf.md)
+- `cc5adeda` sends HealthCheckFailedEvent, only if `foreach (var result in results)` — ends: message, HealthCheckFailedEvent (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:198`)
+- `d852db42` calls IEventAggregator.PublishEvent, only if `foreach (var result in results)` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:198`)
+- `2b10a093` calls EventDrivenHealthCheck.ShouldExecute, only if `foreach (var eventDrivenHealthCheck in checks)` (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:217`)
+  - `5be767eb` calls RemovedSeriesCheck.ShouldCheckOnEvent 🟡, only if `Condition == CheckOnCondition.FailedOnly && !previouslyFailed` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/EventDrivenHealthCheck.cs:37`)
+  - `3e5813c2` calls RemovedSeriesCheck.ShouldCheckOnEvent 🟡, only if `Condition == CheckOnCondition.FailedOnly && !previouslyFailed` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/EventDrivenHealthCheck.cs:37`)
+- `2dfa3cc8` calls Debouncer.Execute, only if `!_eventDrivenHealthChecks.TryGetValue(message.GetType(), out var checks)` is false (an earlier guard) — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/NzbDrone.Core/HealthCheck/HealthCheckService.cs:229`)
 
 ## Handled errors
 
-- throws DownloadClientException, in step 10 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws an exception, in step 31 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:140`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws an exception, in step 32 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws DownloadClientException, in step 37 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws an exception, in step 56 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws an exception, in step 66 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:162`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws DownloadClientAuthenticationException, in step 99 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 99 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 99 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 128 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 128 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientAuthenticationException, in step 128 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws FreeboxDownloadException, in step 128 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 128 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 128 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 153 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 153 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 153 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 153 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientAuthenticationException, in step 167 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 167 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 167 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 167 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws NotSupportedException, in step 204 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:238`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws DownloadClientException, in step 232 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 232 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 232 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 232 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 236 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws an exception, in step 258 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws DownloadClientException, in step 258 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientAuthenticationException, in step 274 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws TransmissionException, in step 274 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws TransmissionException, in step 274 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 274 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 274 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 274 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 280 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 280 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientException, in step 280 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientAuthenticationException, in step 280 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws ApplicationException, in step 287 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
-- throws DownloadClientAuthenticationException, in step 322 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DownloadClientUnavailableException, in step 322 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
-- throws DirectoryNotFoundException, in step 452 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:75`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientAuthenticationException, in step 504 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:322`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientException, in step 517 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:368`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientException, in step 518 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:283`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientUnavailableException, in step 518 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:290`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientUnavailableException, in step 518 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:293`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DelugeException, in step 525 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:302`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientException, in step 643 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientException, in step 643 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientException, in step 643 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientUnavailableException, in step 643 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientUnavailableException, in step 643 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws NzbVortexAuthenticationException, in step 644 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws WebException, in step 767 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws TooManyRequestsException, in step 767 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws HttpException, in step 767 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws DownloadClientException, in step 792 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws ArgumentNullException, in step 847 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:184`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
-- throws ArgumentNullException, in step 847 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:189`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `9f67eae9` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws an exception, in step `38ddbca9` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:140`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws an exception, in step `76833c65` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws DownloadClientException, in step `ecb0771f` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws an exception, in step `e2013aa7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws an exception, in step `7ee65e65` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:162`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws DownloadClientAuthenticationException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientAuthenticationException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws FreeboxDownloadException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `1453423c` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientAuthenticationException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `3d03d6de` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws NotSupportedException, in step `7a5fde09` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:238`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws DownloadClientException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `3596bdd1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws an exception, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws DownloadClientException, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientAuthenticationException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws TransmissionException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws TransmissionException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientAuthenticationException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws ApplicationException, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:60`
+- throws DownloadClientAuthenticationException, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DownloadClientUnavailableException, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRemovesCompletedDownloadsCheck.cs:56`
+- throws DirectoryNotFoundException, in step `6ea980ed` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:75`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientAuthenticationException, in step `e49eb51f` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:322`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `283e18c1` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:368`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:283`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientUnavailableException, in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:290`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientUnavailableException, in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:293`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DelugeException, in step `067b05d2` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:302`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `2f17e520` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `2f17e520` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `2f17e520` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientUnavailableException, in step `2f17e520` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientUnavailableException, in step `2f17e520` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws NzbVortexAuthenticationException, in step `3ee2d8fd` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws WebException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws TooManyRequestsException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws HttpException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws DownloadClientException, in step `aefbc045` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws ArgumentNullException, in step `e25da4a3` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:184`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
+- throws ArgumentNullException, in step `e25da4a3` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:189`), caught by `src/NzbDrone.Core/HealthCheck/Checks/DownloadClientCheck.cs:46`, which returns new HealthCheck(…)
 
 ## Scenarios
 

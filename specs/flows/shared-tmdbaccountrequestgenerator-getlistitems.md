@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:9`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–7 in [`part-fd9eff2ce09d`](pieces/part-fd9eff2ce09d.md); each part lists their guesses and links too
+- **Shared steps:** under `ce10abf0` in [`part-58ac46ae`](pieces/part-58ac46ae.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
-- 2. calls TmdbAccountRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
-  - steps 3–7: the same in other flows, written once in [`part-fd9eff2ce09d`](pieces/part-fd9eff2ce09d.md), where step 1 is step 3 here
+- `1ae94ab3` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
+- `ce10abf0` calls TmdbAccountRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
+  - the steps under `ce10abf0` are the same in other flows, written once in [`part-58ac46ae`](pieces/part-58ac46ae.md)
 
 ## Scenarios
 

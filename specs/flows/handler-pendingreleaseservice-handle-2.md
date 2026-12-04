@@ -7,18 +7,18 @@
 - **Who:** system (runs when NzbDrone.Core.Download.EpisodeGrabbedEvent is sent, `src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:662`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Download.EpisodeGrabbedEvent
-- **Shared steps:** 5–11 in [`part-5e17b3bcd788`](pieces/part-5e17b3bcd788.md); each part lists their guesses and links too
+- **Shared steps:** under `9c44fdc4` in [`part-b80c910f`](pieces/part-b80c910f.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls PendingReleaseService.RemoveGrabbed (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:664`)
-  - 2. calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:560`)
-  - 3. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:568`)
-  - 4. calls QualityModelComparer.Compare, only if `foreach (var existingReport in existingReports)` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:577`)
-    - steps 5–11: the same in other flows, written once in [`part-5e17b3bcd788`](pieces/part-5e17b3bcd788.md), where step 1 is step 5 here
-  - 12. calls PendingReleaseService.Delete, only if `compare >= 0` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:585`)
-    - 13. saves PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:546`)
-- 14. reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:665`)
+- `e8df6fb1` calls PendingReleaseService.RemoveGrabbed (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:664`)
+  - `e242d0e9` calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:560`)
+  - `b60b3d34` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:568`)
+  - `9c44fdc4` calls QualityModelComparer.Compare, only if `foreach (var existingReport in existingReports)` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:577`)
+    - the steps under `9c44fdc4` are the same in other flows, written once in [`part-b80c910f`](pieces/part-b80c910f.md)
+  - `5f980381` calls PendingReleaseService.Delete, only if `compare >= 0` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:585`)
+    - `69f6f43c` saves PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:546`)
+- `5a6a00f1` reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:665`)
 
 ## Scenarios
 

@@ -19,31 +19,31 @@
   "links": [
     {
       "ref": "de261dffc2e2",
-      "step": 2
+      "step": "ad017429"
     },
     {
       "ref": "9dff42752fb7",
-      "step": 3
+      "step": "f15b79cd"
     },
     {
       "ref": "94de6dad939b",
-      "step": 6
+      "step": "607279ee"
     },
     {
       "ref": "9c198d97de54",
-      "step": 11
+      "step": "b752eae3"
     },
     {
       "ref": "8523cf486bac",
-      "step": 12
+      "step": "0bab8de3"
     },
     {
       "ref": "8381efccf465",
-      "step": 13
+      "step": "73d5132a"
     },
     {
       "ref": "96af5b50600b",
-      "step": 14
+      "step": "f364e636"
     }
   ],
   "name": "MediaFileDeletionService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent",
@@ -72,71 +72,71 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d8ff79f1",
       "ref": "4872cd01f70d"
     },
     {
-      "n": 2,
+      "id": "ad017429",
       "ref": "9808e4c05e99"
     },
     {
-      "n": 3,
+      "id": "f15b79cd",
       "ref": "6c53e6d38cac"
     },
     {
-      "n": 4,
+      "id": "e442b5d2",
       "ref": "23e7569baf7d"
     },
     {
-      "backTo": 4,
-      "from": 4,
-      "n": 5,
+      "backTo": "e442b5d2",
+      "from": "e442b5d2",
+      "id": "4e7b0a28",
       "ref": "3fe3812cfea9"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "e442b5d2",
+      "id": "607279ee",
       "ref": "05812fb1b386"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "e442b5d2",
+      "id": "5dbeeebd",
       "ref": "3f47a01121e2"
     },
     {
-      "n": 8,
+      "id": "639cd939",
       "ref": "294ca3aaafd3",
-      "sameAs": 1
+      "sameAs": "d8ff79f1"
     },
     {
-      "n": 9,
+      "id": "d528fac6",
       "ref": "778853ec4aea",
-      "sameAs": 4
+      "sameAs": "e442b5d2"
     },
     {
-      "n": 10,
+      "id": "febb2f17",
       "ref": "c1afae957b0e"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "febb2f17",
+      "id": "b752eae3",
       "ref": "c52c61e12760"
     },
     {
-      "from": 10,
-      "n": 12,
+      "from": "febb2f17",
+      "id": "0bab8de3",
       "ref": "f3690ca24de5"
     },
     {
-      "from": 10,
-      "n": 13,
+      "from": "febb2f17",
+      "id": "73d5132a",
       "ref": "3ff0bb2dea16"
     },
     {
-      "n": 14,
+      "id": "f364e636",
       "ref": "49a23898479d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

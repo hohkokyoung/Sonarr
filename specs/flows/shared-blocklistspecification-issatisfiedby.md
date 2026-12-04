@@ -6,26 +6,26 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:21`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–9 in [`part-5674240336d4`](pieces/part-5674240336d4.md); each part lists their guesses and links too
+- **Shared steps:** under `81dced4d` in [`part-ff49c3c0`](pieces/part-ff49c3c0.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls BlocklistService.Blocklisted (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:23`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `release is not TorrentInfo torrentInfo` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:47`)
-  - 3. calls BlocklistRepository.BlocklistedByTorrentInfoHash, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:49`)
-    - 4. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
-  - 5. calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:51`)
-    - 6. calls ReleaseComparer.SameTorrent (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:118`)
-      - steps 7–9: the same in other flows, written once in [`part-5674240336d4`](pieces/part-5674240336d4.md), where step 1 is step 7 here
-  - 10. calls BlocklistRepository.BlocklistedByTitle, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:54`)
-    - 11. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:26`)
-  - 12. calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:56`)
-  - 13. calls BlocklistRepository.BlocklistedByTitle, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) — as in step 10 (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:59`)
-  - 14. calls BlocklistService.SameNzb, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:61`)
-    - 15. calls ReleaseComparer.SameNzb (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:113`)
-      - 16. calls ReleaseComparer.HasSameIndexer — as in step 8 (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
-- 17. calls DownloadSpecDecision.Reject, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:26`)
-- 18. calls DownloadSpecDecision.Accept, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:29`)
+- `f1d8ebe3` calls BlocklistService.Blocklisted (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:23`)
+  - `f67f5053` calls StringExtensions.IsNotNullOrWhiteSpace, only if `release is not TorrentInfo torrentInfo` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:47`)
+  - `87bd4444` calls BlocklistRepository.BlocklistedByTorrentInfoHash, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:49`)
+    - `58924a2c` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
+  - `f21b63c3` calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:51`)
+    - `81dced4d` calls ReleaseComparer.SameTorrent (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:118`)
+      - the steps under `81dced4d` are the same in other flows, written once in [`part-ff49c3c0`](pieces/part-ff49c3c0.md)
+  - `44e28638` calls BlocklistRepository.BlocklistedByTitle, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:54`)
+    - `2657ac96` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:26`)
+  - `2d57fff7` calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `f21b63c3` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:56`)
+  - `9ee5de28` calls BlocklistRepository.BlocklistedByTitle, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) — as in step `44e28638` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:59`)
+  - `ced5d537` calls BlocklistService.SameNzb, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:61`)
+    - `62df9950` calls ReleaseComparer.SameNzb (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:113`)
+      - `bc89e6ab` calls ReleaseComparer.HasSameIndexer — as in step `f1186fc8` (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
+- `8147ae70` calls DownloadSpecDecision.Reject, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:26`)
+- `1d5655a8` calls DownloadSpecDecision.Accept, only if `_blocklistService.Blocklisted(subject.Series.Id, subject.Release)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlocklistSpecification.cs:29`)
 
 ## Scenarios
 

@@ -9,18 +9,18 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.GetAbsoluteFormat (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:542`)
-  - 2. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:999`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `_absoluteEpisodeFormatCache.Get` finds nothing stored for the key — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1002`)
-- 4. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:560`)
-  - 5. calls FileNameBuilder.ReplaceNumberToken, only if `for (var i = 0; i < episodes.Count; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:951`)
-  - 6. calls FileNameBuilder.ReplaceSeasonTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:954`)
-    - 7. calls FileNameBuilder.ReplaceNumberToken — as in step 5 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:971`)
-- 8. calls StringExtensions.IsNullOrWhiteSpace, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:564`)
-- 9. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 4 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:567`)
-- 10. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 4 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:572`)
-- 11. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 4 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:585`)
-- 12. calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step 4 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:591`)
+- `8df4d374` calls FileNameBuilder.GetAbsoluteFormat (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:542`)
+  - `91b3ccd0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:999`)
+  - `7055590f` calls StringExtensions.IsNotNullOrWhiteSpace, only if `_absoluteEpisodeFormatCache.Get` finds nothing stored for the key — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1002`)
+- `c99dbec8` calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:560`)
+  - `2c7821e3` calls FileNameBuilder.ReplaceNumberToken, only if `for (var i = 0; i < episodes.Count; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:951`)
+  - `ac5cf510` calls FileNameBuilder.ReplaceSeasonTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:954`)
+    - `9ee5d32e` calls FileNameBuilder.ReplaceNumberToken — as in step `2c7821e3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:971`)
+- `5cd1f553` calls StringExtensions.IsNullOrWhiteSpace, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:564`)
+- `855151f5` calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `c99dbec8` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:567`)
+- `dceb07c0` calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `c99dbec8` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:572`)
+- `424872c8` calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `c99dbec8` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:585`)
+- `745987d7` calls FileNameBuilder.FormatAbsoluteNumberTokens, only if `(MultiEpisodeStyle)namingConfig.MultiEpisodeStyle` — as in step `c99dbec8` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:591`)
 
 ## Scenarios
 

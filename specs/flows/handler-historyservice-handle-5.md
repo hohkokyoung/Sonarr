@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls PathExtensions.GetRelativePath — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/History/HistoryService.cs:306`)
-- 2. saves History, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:332`)
+- `cdb728ad` calls PathExtensions.GetRelativePath — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/History/HistoryService.cs:306`)
+- `e3d3ec17` saves History, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:332`)
 
 ## Scenarios
 

@@ -9,25 +9,25 @@
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45`)
+- ❓ step `918586c9`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45`)
 
 ## Steps
 
-- 1. calls NotifiarrProxy.ProcessNotification (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:28`)
-  - 2. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:35`)
-  - 3. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:35`)
-  - 4. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:35`)
-  - 5. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:43`)
-  - 6. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:43`)
-  - 7. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45`)
-  - 8. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45`)
+- `8f38bcae` calls NotifiarrProxy.ProcessNotification (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:28`)
+  - `4c0e0c0c` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:35`)
+  - `06546c78` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:35`)
+  - `dd92b5fe` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:35`)
+  - `fd71cda7` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:43`)
+  - `b3a2d2fd` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:43`)
+  - `6a399fea` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45`)
+  - `918586c9` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45`)
 
 ## Early exits
 
-- throws NotifiarrException, only if `(int)responseCode`, in step 1 (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:54`)
-- throws NotifiarrException, only if `(int)responseCode`, in step 1 (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:64`)
-- throws NotifiarrException, only if `(int)responseCode`, in step 1 (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:70`)
-- throws NotifiarrException, only if `(int)responseCode`, in step 1 (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:73`)
+- throws NotifiarrException, only if `(int)responseCode`, in step `8f38bcae` (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:54`)
+- throws NotifiarrException, only if `(int)responseCode`, in step `8f38bcae` (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:64`)
+- throws NotifiarrException, only if `(int)responseCode`, in step `8f38bcae` (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:70`)
+- throws NotifiarrException, only if `(int)responseCode`, in step `8f38bcae` (`src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:73`)
 
 ## Scenarios
 

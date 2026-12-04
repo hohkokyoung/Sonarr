@@ -10,14 +10,14 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: ProviderFactory.GetPresetDefinitions, IndexerFactory.GetPresetDefinitions; which one runs depends on the ProviderFactory the call is made on at run time
-  - step 1: runs ProviderFactory.GetPresetDefinitions
-  - step 2: runs IndexerFactory.GetPresetDefinitions
+  - step `8555b637`: runs ProviderFactory.GetPresetDefinitions
+  - step `77d11857`: runs IndexerFactory.GetPresetDefinitions
 
 ## Steps
 
-- 1. runs ProviderFactory.GetPresetDefinitions 🟡 — goes back to the start (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:67`)
-- 2. runs IndexerFactory.GetPresetDefinitions 🟡 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:50`)
-  - 3. calls ProviderFactory.GetPresetDefinitions — goes back to the start (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
+- `8555b637` runs ProviderFactory.GetPresetDefinitions 🟡 — goes back to the start (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:67`)
+- `77d11857` runs IndexerFactory.GetPresetDefinitions 🟡 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:50`)
+  - `ed52e9a1` calls ProviderFactory.GetPresetDefinitions — goes back to the start (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:52`)
 
 ## Scenarios
 

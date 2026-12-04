@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Release/ReleaseController.cs:212`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–517 in [`part-084968f53c34`](pieces/part-084968f53c34.md), 523–552 in [`part-2dddba57ae60`](pieces/part-2dddba57ae60.md); each part lists their guesses and links too
+- **Shared steps:** under `ed26c161` in [`part-7610ac64`](pieces/part-7610ac64.md), under `6a943d86` in [`part-fc8e12dc`](pieces/part-fc8e12dc.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 209: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
+- ❓ step `ffd56cca`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
 
 ## Checks
 
@@ -37,51 +37,51 @@
 
 ## Steps
 
-- 1. calls ReleaseSearchService.EpisodeSearch (`src/Sonarr.Api.V5/Release/ReleaseController.cs:216`)
-  - steps 2–517: the same in other flows, written once in [`part-084968f53c34`](pieces/part-084968f53c34.md), where step 1 is step 2 here
-- 518. calls DownloadDecisionPriorizationService.PrioritizeDecisions (`src/Sonarr.Api.V5/Release/ReleaseController.cs:217`)
-- 519. calls HistoryService.FindByEpisodeId (`src/Sonarr.Api.V5/Release/ReleaseController.cs:218`)
-  - 520. calls HistoryRepository.FindByEpisodeId (`src/NzbDrone.Core/History/HistoryService.cs:63`)
-    - 521. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
-- 522. calls ReleaseController.MapDecisions (`src/Sonarr.Api.V5/Release/ReleaseController.cs:220`)
-  - steps 523–552: the same in other flows, written once in [`part-2dddba57ae60`](pieces/part-2dddba57ae60.md), where step 1 is step 523 here
+- `ed26c161` calls ReleaseSearchService.EpisodeSearch (`src/Sonarr.Api.V5/Release/ReleaseController.cs:216`)
+  - the steps under `ed26c161` are the same in other flows, written once in [`part-7610ac64`](pieces/part-7610ac64.md)
+- `bfe67b63` calls DownloadDecisionPriorizationService.PrioritizeDecisions (`src/Sonarr.Api.V5/Release/ReleaseController.cs:217`)
+- `ef92b9f0` calls HistoryService.FindByEpisodeId (`src/Sonarr.Api.V5/Release/ReleaseController.cs:218`)
+  - `489388df` calls HistoryRepository.FindByEpisodeId (`src/NzbDrone.Core/History/HistoryService.cs:63`)
+    - `99b4ccf5` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
+- `6a943d86` calls ReleaseController.MapDecisions (`src/Sonarr.Api.V5/Release/ReleaseController.cs:220`)
+  - the steps under `6a943d86` are the same in other flows, written once in [`part-fc8e12dc`](pieces/part-fc8e12dc.md)
 
 ## Early exits
 
 - throws NzbDroneClientException, only if `(SearchFailedException ex)` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:224`)
 - throws NzbDroneClientException, only if `(Exception ex)` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:229`)
-- throws SearchFailedException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:222, only if `string.IsNullOrWhiteSpace(episode.AirDate)`, in step 4 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:68`)
+- throws SearchFailedException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:222, only if `string.IsNullOrWhiteSpace(episode.AirDate)`, in step `d6e95ac9` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:68`)
 
 ## Handled errors
 
-- throws InvalidSceneMappingException, in step 91 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:164`
-- throws UnsupportedFeedException, in step 190 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws an exception, in step 196 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws WebException, in step 200 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:224`, which returns CleanupReleases(…)
-- throws TooManyRequestsException, in step 200 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:245`, which returns CleanupReleases(…)
-- throws HttpException, in step 200 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:252`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws IndexerException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws IndexerException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws IndexerException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 210 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 215 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 215 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 225 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 225 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 225 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws an exception, in step 236 (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws IndexerException, in step 237 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 237 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 238 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 247 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 247 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 247 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws TorznabException, in step 247 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws an exception, in step 250 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws InvalidSceneMappingException, in step `5deb9490` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:164`
+- throws UnsupportedFeedException, in step `8152478c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws an exception, in step `67f4bbc4` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws WebException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:224`, which returns CleanupReleases(…)
+- throws TooManyRequestsException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:245`, which returns CleanupReleases(…)
+- throws HttpException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:252`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws an exception, in step `0d6e50f6` (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws IndexerException, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `a02c3f1b` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws TorznabException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws an exception, in step `31a6e608` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
 
 ## Scenarios
 

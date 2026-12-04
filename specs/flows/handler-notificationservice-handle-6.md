@@ -7,102 +7,102 @@
 - **Who:** system (runs when NzbDrone.Core.HealthCheck.HealthCheckRestoredEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:512`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.HealthCheck.HealthCheckRestoredEvent
-- **Shared steps:** 21–31 in [`part-980a538dbbad`](pieces/part-980a538dbbad.md); each part lists their guesses and links too
+- **Shared steps:** under `2e8e58c9` in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 23 guesses, each because: one of 23: NotificationBase.OnHealthRestored, Apprise.OnHealthRestored, CustomScript.OnHealthRestored, Discord.OnHealthRestored, Email.OnHealthRestored, MediaBrowser.OnHealthRestored, Gotify.OnHealthRestored, Join.OnHealthRestored, MailGun.OnHealthRestored, Notifiarr.OnHealthRestored, Ntfy.OnHealthRestored, Prowl.OnHealthRestored, PushBullet.OnHealthRestored, Pushcut.OnHealthRestored, Pushover.OnHealthRestored, SendGrid.OnHealthRestored, Signal.OnHealthRestored, Simplepush.OnHealthRestored, Slack.OnHealthRestored, Telegram.OnHealthRestored, Twitter.OnHealthRestored, Webhook.OnHealthRestored, Xbmc.OnHealthRestored; which one runs depends on the INotification the call is made on at run time
-  - step 6: calls NotificationBase.OnHealthRestored
-  - step 7: calls Apprise.OnHealthRestored
-  - step 9: calls CustomScript.OnHealthRestored
-  - step 13: calls Discord.OnHealthRestored
-  - step 17: calls Email.OnHealthRestored
-  - step 19: calls MediaBrowser.OnHealthRestored
-  - step 32: calls Gotify.OnHealthRestored
-  - step 34: calls Join.OnHealthRestored
-  - step 36: calls MailGun.OnHealthRestored
-  - step 38: calls Notifiarr.OnHealthRestored
-  - step 42: calls Ntfy.OnHealthRestored
-  - step 44: calls Prowl.OnHealthRestored
-  - step 46: calls PushBullet.OnHealthRestored
-  - step 48: calls Pushcut.OnHealthRestored
-  - step 50: calls Pushover.OnHealthRestored
-  - step 52: calls SendGrid.OnHealthRestored
-  - step 54: calls Signal.OnHealthRestored
-  - step 56: calls Simplepush.OnHealthRestored
-  - step 58: calls Slack.OnHealthRestored
-  - step 61: calls Telegram.OnHealthRestored
-  - step 63: calls Twitter.OnHealthRestored
-  - step 65: calls Webhook.OnHealthRestored
-  - step 68: calls Xbmc.OnHealthRestored
+  - step `5f08468d`: calls NotificationBase.OnHealthRestored
+  - step `afef09f3`: calls Apprise.OnHealthRestored
+  - step `493bc83b`: calls CustomScript.OnHealthRestored
+  - step `0a3c2f96`: calls Discord.OnHealthRestored
+  - step `bb39c65e`: calls Email.OnHealthRestored
+  - step `30f7190e`: calls MediaBrowser.OnHealthRestored
+  - step `07a9dde4`: calls Gotify.OnHealthRestored
+  - step `6cee9b66`: calls Join.OnHealthRestored
+  - step `3ed48005`: calls MailGun.OnHealthRestored
+  - step `6678ea0a`: calls Notifiarr.OnHealthRestored
+  - step `08c0435b`: calls Ntfy.OnHealthRestored
+  - step `40871f84`: calls Prowl.OnHealthRestored
+  - step `cc6ea03d`: calls PushBullet.OnHealthRestored
+  - step `47e36076`: calls Pushcut.OnHealthRestored
+  - step `6a1e1740`: calls Pushover.OnHealthRestored
+  - step `c547074b`: calls SendGrid.OnHealthRestored
+  - step `8c91f229`: calls Signal.OnHealthRestored
+  - step `376a071c`: calls Simplepush.OnHealthRestored
+  - step `489d441d`: calls Slack.OnHealthRestored
+  - step `fb9d07aa`: calls Telegram.OnHealthRestored
+  - step `c82566b8`: calls Twitter.OnHealthRestored
+  - step `c899c2a7`: calls Webhook.OnHealthRestored
+  - step `773cb892`: calls Xbmc.OnHealthRestored
 
 ## Can't be followed
 
-- ❓ step 30: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
 
 ## Steps
 
-- 1. calls NotificationFactory.OnHealthRestoredEnabled, only if `message.IsInStartupGracePeriod` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/NotificationService.cs:519`)
-  - 2. calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:149`)
-  - 3. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:149`)
-  - 4. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:152`)
-- 5. calls NotificationService.ShouldHandleHealthFailure, only if `foreach (var notification in _notificationFactory.OnHealthRestoredEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:523`)
-- 6. calls NotificationBase.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-- 7. calls Apprise.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 8. calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:60`)
-- 9. calls CustomScript.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 10. calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:284`)
-  - 11. calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:289`)
-  - 12. calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:291`)
-- 13. calls Discord.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 14. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:491`)
-  - 15. calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:500`)
-  - 16. calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:502`)
-- 17. calls Email.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 18. calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:81`)
-- 19. calls MediaBrowser.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 20. calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:107`)
-    - steps 21–31: the same in other flows, written once in [`part-980a538dbbad`](pieces/part-980a538dbbad.md), where step 1 is step 21 here
-- 32. calls Gotify.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 33. calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:69`)
-- 34. calls Join.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 35. calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:57`)
-- 36. calls MailGun.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 37. calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:68`)
-- 38. calls Notifiarr.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 39. calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:70`)
-  - 40. calls WebhookBase.BuildHealthRestoredPayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:70`)
-    - 41. calls HttpUri.ToString, only if `healthCheck.WikiUrl` is set — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:181`)
-- 42. calls Ntfy.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 43. calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:58`)
-- 44. calls Prowl.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 45. calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:56`)
-- 46. calls PushBullet.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 47. calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:59`)
-- 48. calls Pushcut.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 49. calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:69`)
-- 50. calls Pushover.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 51. calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:56`)
-- 52. calls SendGrid.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 53. calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:62`)
-- 54. calls Signal.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 55. calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:56`)
-- 56. calls Simplepush.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 57. calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:56`)
-- 58. calls Slack.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 59. calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:170`)
-  - 60. calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:172`)
-- 61. calls Telegram.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 62. calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:92`)
-- 63. calls Twitter.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 64. calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:58`)
-- 65. calls Webhook.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 66. calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:68`)
-  - 67. calls WebhookBase.BuildHealthRestoredPayload — as in step 40 (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:68`)
-- 68. calls Xbmc.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
-  - 69. calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:90`)
-- 70. calls IProviderStatusServiceBase.RecordSuccess, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:526`)
-- 71. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:531`)
+- `c365b2dc` calls NotificationFactory.OnHealthRestoredEnabled, only if `message.IsInStartupGracePeriod` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/NotificationService.cs:519`)
+  - `9cae3bc4` calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:149`)
+  - `1e3187fe` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:149`)
+  - `a48ddfb2` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:152`)
+- `c47b91af` calls NotificationService.ShouldHandleHealthFailure, only if `foreach (var notification in _notificationFactory.OnHealthRestoredEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:523`)
+- `5f08468d` calls NotificationBase.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+- `afef09f3` calls Apprise.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `acd9814a` calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:60`)
+- `493bc83b` calls CustomScript.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `bdb401bd` calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:284`)
+  - `dff8a133` calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:289`)
+  - `8e1a8a1c` calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:291`)
+- `0a3c2f96` calls Discord.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `41b16d39` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:491`)
+  - `5b3e9e17` calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:500`)
+  - `f33be6bf` calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:502`)
+- `bb39c65e` calls Email.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `ae4378a6` calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:81`)
+- `30f7190e` calls MediaBrowser.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `2e8e58c9` calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:107`)
+    - the steps under `2e8e58c9` are the same in other flows, written once in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md)
+- `07a9dde4` calls Gotify.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `5c49f5da` calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:69`)
+- `6cee9b66` calls Join.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `456eeec4` calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:57`)
+- `3ed48005` calls MailGun.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `99b5b0f3` calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:68`)
+- `6678ea0a` calls Notifiarr.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `169d58ec` calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:70`)
+  - `44aa4ceb` calls WebhookBase.BuildHealthRestoredPayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:70`)
+    - `63491e4e` calls HttpUri.ToString, only if `healthCheck.WikiUrl` is set — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:181`)
+- `08c0435b` calls Ntfy.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `65d71dc3` calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:58`)
+- `40871f84` calls Prowl.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `160c8af3` calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:56`)
+- `cc6ea03d` calls PushBullet.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `c051bf62` calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:59`)
+- `47e36076` calls Pushcut.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `f3ff343d` calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:69`)
+- `6a1e1740` calls Pushover.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `4529d577` calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:56`)
+- `c547074b` calls SendGrid.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `05150c77` calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:62`)
+- `8c91f229` calls Signal.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `5aa8629a` calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:56`)
+- `376a071c` calls Simplepush.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `2d2f736b` calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:56`)
+- `489d441d` calls Slack.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `3b282636` calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:170`)
+  - `a76d7de8` calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:172`)
+- `fb9d07aa` calls Telegram.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `a181be73` calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:92`)
+- `c82566b8` calls Twitter.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `0e7b0358` calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:58`)
+- `c899c2a7` calls Webhook.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `45cd3236` calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:68`)
+  - `2b15ba51` calls WebhookBase.BuildHealthRestoredPayload — as in step `44aa4ceb` (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:68`)
+- `773cb892` calls Xbmc.OnHealthRestored 🟡, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:525`)
+  - `87290772` calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:90`)
+- `98b1badc` calls IProviderStatusServiceBase.RecordSuccess, only if `ShouldHandleHealthFailure(message.PreviousCheck, ((NotificationDefinition)notification.Definition).IncludeHealthWarnings)` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:526`)
+- `4eec57e9` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:531`)
 
 ## Scenarios
 

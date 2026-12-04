@@ -10,9 +10,9 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: RssParser.GetPublishDate, NewznabRssParser.GetPublishDate, TorznabRssParser.GetPublishDate; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.GetPublishDate
-  - step 2: runs NewznabRssParser.GetPublishDate
-  - step 7: runs TorznabRssParser.GetPublishDate
+  - step `163e878f`: runs RssParser.GetPublishDate
+  - step `0eedaee3`: runs NewznabRssParser.GetPublishDate
+  - step `692e958a`: runs TorznabRssParser.GetPublishDate
 
 ## Checks
 
@@ -20,18 +20,18 @@
 
 ## Steps
 
-- 1. runs RssParser.GetPublishDate 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:194`)
-- 2. runs NewznabRssParser.GetPublishDate 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:152`)
-  - 3. calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:154`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:155`)
-  - 5. calls XElementExtensions.ParseDate, only if `!dateString.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:157`)
-  - 6. calls RssParser.GetPublishDate, only if `!dateString.IsNullOrWhiteSpace()` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:160`)
-- 7. runs TorznabRssParser.GetPublishDate 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:140`)
-  - 8. calls RssParser.GetPublishDate — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:142`)
+- `163e878f` runs RssParser.GetPublishDate 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:194`)
+- `0eedaee3` runs NewznabRssParser.GetPublishDate 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:152`)
+  - `14af0faa` calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:154`)
+  - `2f3e7bee` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:155`)
+  - `2b2a1f7d` calls XElementExtensions.ParseDate, only if `!dateString.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:157`)
+  - `62b7c594` calls RssParser.GetPublishDate, only if `!dateString.IsNullOrWhiteSpace()` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:160`)
+- `692e958a` runs TorznabRssParser.GetPublishDate 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:140`)
+  - `b473be8b` calls RssParser.GetPublishDate — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:142`)
 
 ## Early exits
 
-- throws an exception, only if `(FormatException e)`, in step 5 (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:53`)
+- throws an exception, only if `(FormatException e)`, in step `2b2a1f7d` (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:53`)
 
 ## Scenarios
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:235`)
-- 2. calls FFProbe.TryGetPixelFormat in the package FFMpegCore, only if `format.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:240`)
+- `30f1adea` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:235`)
+- `bbcbc877` calls FFProbe.TryGetPixelFormat in the package FFMpegCore, only if `format.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: unknown, a package's code (FFMpegCore), not walked (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:240`)
 
 ## Scenarios
 

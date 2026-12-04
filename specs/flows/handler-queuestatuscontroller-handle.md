@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls Debouncer.Execute — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/Sonarr.Api.V3/Queue/QueueStatusController.cs:84`)
+- `b09f28c4` calls Debouncer.Execute — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/Sonarr.Api.V3/Queue/QueueStatusController.cs:84`)
 
 ## Scenarios
 

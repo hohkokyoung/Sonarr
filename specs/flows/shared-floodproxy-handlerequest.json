@@ -27,15 +27,15 @@
   "links": [
     {
       "ref": "a53be8d147e9",
-      "step": 1
+      "step": "6c9ca3af"
     },
     {
       "ref": "24d8d79fac4c",
-      "step": 3
+      "step": "1cbd5f48"
     },
     {
       "ref": "e94984849c70",
-      "step": 8
+      "step": "3762cd17"
     }
   ],
   "name": "FloodProxy.HandleRequest",
@@ -117,47 +117,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6c9ca3af",
       "ref": "6d3d278059be"
     },
     {
-      "n": 2,
+      "id": "f6116970",
       "ref": "542e1010e9b6"
     },
     {
-      "n": 3,
+      "id": "1cbd5f48",
       "ref": "ee08af56c7b4"
     },
     {
-      "n": 4,
+      "id": "43bad22a",
       "ref": "bb9b3620926a"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "43bad22a",
+      "id": "99e44782",
       "ref": "8567fb0ec2ef"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "99e44782",
+      "id": "492a81a7",
       "ref": "8f177bacdad0"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "492a81a7",
+      "id": "16c8af46",
       "ref": "976271f0cbfa"
     },
     {
-      "from": 6,
-      "n": 8,
+      "from": "492a81a7",
+      "id": "3762cd17",
       "ref": "0e9025e3e143"
     }
   ],
   "unknowns": [
     {
       "ref": "b451e94bc910",
-      "step": 2
+      "step": "f6116970"
     }
   ],
-  "version": 8
+  "version": 9
 }

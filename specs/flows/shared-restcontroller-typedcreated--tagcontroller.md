@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls TagController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
-  - 2. calls TagResourceMapper.ToResource (`src/Sonarr.Api.V5/Tags/TagController.cs:38`)
-  - 3. calls TagService.GetTag (`src/Sonarr.Api.V5/Tags/TagController.cs:38`)
-    - 4. reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:68`)
-- 5. calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
-- 6. calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `8a9fd9e1` calls TagController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
+  - `05a95b13` calls TagResourceMapper.ToResource (`src/Sonarr.Api.V5/Tags/TagController.cs:38`)
+  - `a3c436aa` calls TagService.GetTag (`src/Sonarr.Api.V5/Tags/TagController.cs:38`)
+    - `6d60cd48` reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:68`)
+- `9790eb13` calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `2113e4a4` calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
 
 ## Scenarios
 

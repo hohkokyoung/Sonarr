@@ -10,14 +10,14 @@
 
 ## Steps
 
-- 1. calls RecycleBinProvider.Cleanup (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:222`)
-  - 2. calls IDiskProvider.GetFiles, only if `cleanupDays == 0` is false (an earlier guard) — ends: hub, IDiskProvider.GetFiles: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:183`)
-  - 3. calls IDiskProvider.FileGetLastWrite, only if `foreach (var file in _diskProvider.GetFiles(_configService.RecycleBin, true))` — ends: hub, IDiskProvider.FileGetLastWrite: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:185`)
-  - 4. calls IDiskProvider.DeleteFile, only if `_diskProvider.FileGetLastWrite(file).AddDays(cleanupDays) > DateTime.UtcNow` is false (an earlier guard) — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:194`)
-  - 5. calls DiskProviderBase.RemoveEmptySubfolders, only if `cleanupDays == 0` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:197`)
-    - 6. calls DiskProviderBase.RemoveEmptySubfolders, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — goes back to step 5 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:540`)
-    - 7. calls EnumerableExtensions.Empty, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:542`)
-    - 8. deletes a file through Directory.Delete, only if `Directory.EnumerateFileSystemEntries(subdir).Empty()` — ends: file, deletes a file (Directory.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:546`)
+- `8a9d320e` calls RecycleBinProvider.Cleanup (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:222`)
+  - `9351c698` calls IDiskProvider.GetFiles, only if `cleanupDays == 0` is false (an earlier guard) — ends: hub, IDiskProvider.GetFiles: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:183`)
+  - `b88a48cc` calls IDiskProvider.FileGetLastWrite, only if `foreach (var file in _diskProvider.GetFiles(_configService.RecycleBin, true))` — ends: hub, IDiskProvider.FileGetLastWrite: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:185`)
+  - `5cd0259a` calls IDiskProvider.DeleteFile, only if `_diskProvider.FileGetLastWrite(file).AddDays(cleanupDays) > DateTime.UtcNow` is false (an earlier guard) — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:194`)
+  - `a5f91645` calls DiskProviderBase.RemoveEmptySubfolders, only if `cleanupDays == 0` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:197`)
+    - `4e7b0a28` calls DiskProviderBase.RemoveEmptySubfolders, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — goes back to step `a5f91645` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:540`)
+    - `607279ee` calls EnumerableExtensions.Empty, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:542`)
+    - `5dbeeebd` deletes a file through Directory.Delete, only if `Directory.EnumerateFileSystemEntries(subdir).Empty()` — ends: file, deletes a file (Directory.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:546`)
 
 ## Scenarios
 

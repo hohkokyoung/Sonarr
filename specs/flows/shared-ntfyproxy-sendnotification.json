@@ -17,14 +17,14 @@
     },
     {
       "ref": "474054aa2536",
-      "step": 4
+      "step": "b1d77f7b"
     }
   ],
   "guesses": [],
   "handled": [
     {
       "ref": "1d85fbfa3950",
-      "step": 4
+      "step": "b1d77f7b"
     }
   ],
   "home": "src/NzbDrone.Core/Notifications/Ntfy",
@@ -34,63 +34,63 @@
   "links": [
     {
       "ref": "cf6072355ce8",
-      "step": 1
+      "step": "447a80e0"
     },
     {
       "ref": "0fffa298e82c",
-      "step": 3
+      "step": "50495d4f"
     },
     {
       "ref": "7b2717caf137",
-      "step": 5
+      "step": "413662f0"
     },
     {
       "ref": "a089a70ee8cc",
-      "step": 6
+      "step": "3ef0f2a3"
     },
     {
       "ref": "7581df660920",
-      "step": 7
+      "step": "1ea2af93"
     },
     {
       "ref": "fb5a15a0689c",
-      "step": 8
+      "step": "004b2c93"
     },
     {
       "ref": "5cb1d68ae212",
-      "step": 9
+      "step": "650bd36b"
     },
     {
       "ref": "e2159b2b54e7",
-      "step": 10
+      "step": "9685f077"
     },
     {
       "ref": "982efcba9481",
-      "step": 11
+      "step": "8dac97c7"
     },
     {
       "ref": "ad027262c79e",
-      "step": 12
+      "step": "604963db"
     },
     {
       "ref": "a01c64c8c82e",
-      "step": 13
+      "step": "ee9df7f6"
     },
     {
       "ref": "3cd7533187c6",
-      "step": 14
+      "step": "be31635b"
     },
     {
       "ref": "3cd7533187c6",
-      "step": 15
+      "step": "cf179832"
     },
     {
       "ref": "b523d0c2c25d",
-      "step": 16
+      "step": "de19ef8a"
     },
     {
       "ref": "6d5a6b944584",
-      "step": 17
+      "step": "1170c7dc"
     }
   ],
   "name": "NtfyProxy.SendNotification",
@@ -157,98 +157,98 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "447a80e0",
       "ref": "e7d837398ad1"
     },
     {
-      "n": 2,
+      "id": "4177b2ff",
       "ref": "8aa0bdaebb07"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "4177b2ff",
+      "id": "50495d4f",
       "ref": "96459a8a3e4b"
     },
     {
-      "n": 4,
+      "id": "b1d77f7b",
       "ref": "068e0d684a7c"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "b1d77f7b",
+      "id": "413662f0",
       "ref": "fa7db95f390d"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "b1d77f7b",
+      "id": "3ef0f2a3",
       "ref": "25698b98da83"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "b1d77f7b",
+      "id": "1ea2af93",
       "ref": "7c1170471837"
     },
     {
-      "from": 4,
-      "n": 8,
+      "from": "b1d77f7b",
+      "id": "004b2c93",
       "ref": "fdf5cb0479fa"
     },
     {
-      "from": 4,
-      "n": 9,
+      "from": "b1d77f7b",
+      "id": "650bd36b",
       "ref": "e67299e9c33f"
     },
     {
-      "from": 4,
-      "n": 10,
+      "from": "b1d77f7b",
+      "id": "9685f077",
       "ref": "567813dc55d4"
     },
     {
-      "from": 4,
-      "n": 11,
+      "from": "b1d77f7b",
+      "id": "8dac97c7",
       "ref": "ac3de2cc5e6b"
     },
     {
-      "from": 4,
-      "n": 12,
+      "from": "b1d77f7b",
+      "id": "604963db",
       "ref": "c2bdbb021140"
     },
     {
-      "from": 4,
-      "n": 13,
+      "from": "b1d77f7b",
+      "id": "ee9df7f6",
       "ref": "b68129f5fb3b"
     },
     {
-      "from": 4,
-      "n": 14,
+      "from": "b1d77f7b",
+      "id": "be31635b",
       "ref": "c7481bc19e90"
     },
     {
-      "from": 4,
-      "n": 15,
+      "from": "b1d77f7b",
+      "id": "cf179832",
       "ref": "c7481bc19e90"
     },
     {
-      "from": 4,
-      "n": 16,
+      "from": "b1d77f7b",
+      "id": "de19ef8a",
       "ref": "49d7ae3b8e77"
     },
     {
-      "from": 4,
-      "n": 17,
+      "from": "b1d77f7b",
+      "id": "1170c7dc",
       "ref": "dafcb1d62fbf"
     },
     {
-      "from": 4,
-      "n": 18,
+      "from": "b1d77f7b",
+      "id": "0d9562dd",
       "ref": "fa48d1091032"
     }
   ],
   "unknowns": [
     {
       "ref": "8f6080b92ad6",
-      "step": 18
+      "step": "0d9562dd"
     }
   ],
-  "version": 8
+  "version": 9
 }

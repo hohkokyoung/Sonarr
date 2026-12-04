@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls EpisodeService.GetEpisodesBySceneSeason, only if `series.UseSceneNumbering && sceneSource` (`src/NzbDrone.Core/Parser/ParsingService.cs:396`)
-  - 2. calls EpisodeRepository.GetEpisodesBySceneSeason (`src/NzbDrone.Core/Tv/EpisodeService.cs:118`)
-    - 3. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:89`)
-- 4. calls EpisodeService.GetEpisodesBySeason (`src/NzbDrone.Core/Parser/ParsingService.cs:405`)
-  - 5. calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:113`)
-    - 6. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
+- `87bc85f2` calls EpisodeService.GetEpisodesBySceneSeason, only if `series.UseSceneNumbering && sceneSource` (`src/NzbDrone.Core/Parser/ParsingService.cs:396`)
+  - `fa66bd58` calls EpisodeRepository.GetEpisodesBySceneSeason (`src/NzbDrone.Core/Tv/EpisodeService.cs:118`)
+    - `bd08f167` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:89`)
+- `4f8c71ba` calls EpisodeService.GetEpisodesBySeason (`src/NzbDrone.Core/Parser/ParsingService.cs:405`)
+  - `0e4a28f7` calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:113`)
+    - `8dd1a242` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
 
 ## Scenarios
 

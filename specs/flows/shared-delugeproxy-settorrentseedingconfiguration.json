@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "34320a1c8a85",
-      "step": 1
+      "step": "78fcee2d"
     }
   ],
   "name": "DelugeProxy.SetTorrentSeedingConfiguration",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "78fcee2d",
       "ref": "34d4d5ce8298"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

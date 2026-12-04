@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "e4a9844420d2",
-      "step": 1
+      "step": "a5697680"
     }
   ],
   "name": "Sabnzbd.ParseVersion",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a5697680",
       "ref": "d4b4e4ce2f3e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

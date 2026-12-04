@@ -7,17 +7,17 @@
 - **Who:** system (runs when NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider> is sent, `src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:22`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>; NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>; NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>; NzbDrone.Core.ThingiProvider.Events.ProviderStatusChangedEvent<TProvider>
-- **Shared steps:** 2–4 in [`part-dda44d7bec0b`](pieces/part-dda44d7bec0b.md); each part lists their guesses and links too
+- **Shared steps:** under `bb1cead0` in [`part-b1dba5fe`](pieces/part-b1dba5fe.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls IndexerFactory.RssEnabled (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:24`)
-  - steps 2–4: the same in other flows, written once in [`part-dda44d7bec0b`](pieces/part-dda44d7bec0b.md), where step 1 is step 2 here
-- 5. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:26`)
-- 6. calls ILocalizationService.GetLocalizedString, only if `enabled.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:31`)
-- 7. calls IndexerFactory.RssEnabled, only if `enabled.Empty()` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:35`)
-- 8. calls EnumerableExtensions.Empty, only if `enabled.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:37`)
-- 9. calls ILocalizationService.GetLocalizedString, only if `active.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:42`)
+- `bb1cead0` calls IndexerFactory.RssEnabled (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:24`)
+  - the steps under `bb1cead0` are the same in other flows, written once in [`part-b1dba5fe`](pieces/part-b1dba5fe.md)
+- `52a55794` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:26`)
+- `c6e6e8dc` calls ILocalizationService.GetLocalizedString, only if `enabled.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:31`)
+- `8f96e593` calls IndexerFactory.RssEnabled, only if `enabled.Empty()` is false (an earlier guard) — as in step `bb1cead0` (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:35`)
+- `da65452a` calls EnumerableExtensions.Empty, only if `enabled.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:37`)
+- `e671d414` calls ILocalizationService.GetLocalizedString, only if `active.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerRssCheck.cs:42`)
 
 ## Scenarios
 

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "ea7ab189c118",
-      "step": 2
+      "step": "328bf8ae"
     },
     {
       "ref": "3cef6bee82bf",
-      "step": 4
+      "step": "fa1f03a0"
     }
   ],
   "name": "AggregateReleaseHash.Aggregate",
@@ -48,28 +48,28 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "25afbf7a",
       "ref": "fb45dd68dc05"
     },
     {
-      "n": 2,
+      "id": "328bf8ae",
       "ref": "05d1c1bc24aa"
     },
     {
-      "n": 3,
+      "id": "b6b59877",
       "ref": "b2310687603b",
-      "sameAs": 1
+      "sameAs": "25afbf7a"
     },
     {
-      "n": 4,
+      "id": "fa1f03a0",
       "ref": "1c3c7cda9ac0"
     },
     {
-      "n": 5,
+      "id": "6109327c",
       "ref": "70e2a922bdda",
-      "sameAs": 1
+      "sameAs": "25afbf7a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

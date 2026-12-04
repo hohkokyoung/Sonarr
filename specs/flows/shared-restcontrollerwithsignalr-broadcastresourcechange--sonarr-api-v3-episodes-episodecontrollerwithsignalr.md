@@ -6,36 +6,36 @@
 - **Starts:** shared code, walked for the flows that run it on EpisodeControllerWithSignalR (D310), at `src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 11–33 in [`part-a697cbe1197f`](pieces/part-a697cbe1197f.md), 36–58 in [`part-0844e063cf38`](pieces/part-0844e063cf38.md), 60–66 in [`part-5ba7c0ce11cb`](pieces/part-5ba7c0ce11cb.md); each part lists their guesses and links too
+- **Shared steps:** under `0d31e5fb` in [`part-432018d9-dc3068`](pieces/part-432018d9-dc3068.md), under `919c390c` in [`part-bec7daf3`](pieces/part-bec7daf3.md), under `87c552e5` in [`part-fea013c2`](pieces/part-fea013c2.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
-- 2. calls EpisodeControllerWithSignalR.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
-  - 3. calls EpisodeService.GetEpisode (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:56`)
-    - 4. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:68`)
-  - 5. calls EpisodeControllerWithSignalR.MapToResource (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:57`)
-    - 6. calls EpisodeResourceMapper.ToResource (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:63`)
-    - 7. reads Series through ISeriesService.GetSeries, only if `includeSeries || includeEpisodeFile || includeImages` — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:67`)
-    - 8. calls SeriesResourceMapper.ToResource, only if `includeSeries` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:71`)
-    - 9. calls EpisodeFileResourceMapper.ToResource, only if `includeEpisodeFile && episode.EpisodeFileId != 0` (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:76`)
-      - 10. calls CustomFormatCalculationService.ParseCustomFormat, only if `formatCalculationService` is set (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:46`)
-        - steps 11–33: the same in other flows, written once in [`part-a697cbe1197f`](pieces/part-a697cbe1197f.md), where step 1 is step 11 here
-      - 34. calls QualityProfile.CalculateCustomFormatScore, only if `series?.QualityProfile?.Value` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:47`)
-      - 35. calls MediaInfoResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:63`)
-        - steps 36–58: the same in other flows, written once in [`part-0844e063cf38`](pieces/part-0844e063cf38.md), where step 1 is step 36 here
-      - 59. calls UpgradableSpecification.QualityCutoffNotMet, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:64`)
-        - steps 60–66: the same in other flows, written once in [`part-5ba7c0ce11cb`](pieces/part-5ba7c0ce11cb.md), where step 1 is step 60 here
-      - 67. calls CustomFormatResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:65`)
-        - 68. calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V3/CustomFormats/CustomFormatResource.cs:41`)
-          - 69. calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `includeDetails` (`src/Sonarr.Api.V3/CustomFormats/CustomFormatResource.cs:33`)
-            - 70. calls SchemaBuilder.ToSchema (`src/Sonarr.Api.V3/CustomFormats/CustomFormatSpecificationSchema.cs:32`)
-              - 71. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:29`)
-              - 72. calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:29`)
-              - 73. calls SchemaBuilder.GetFieldMappings (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:31`)
-                - 74. calls SchemaBuilder.GetFieldMapping, only if `!_mappings.TryGetValue(type, out var result)` — ends: depth, 8 real calls; not walked: SchemaBuilder.GetFieldMapping (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:94`)
-              - 75. calls Field.Clone, only if `foreach (var mapping in mappings)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:37`)
-- 76. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
+- `343dad69` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
+- `6cfd0427` calls EpisodeControllerWithSignalR.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
+  - `d9bb7c78` calls EpisodeService.GetEpisode (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:56`)
+    - `ba46de12` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:68`)
+  - `4c978346` calls EpisodeControllerWithSignalR.MapToResource (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:57`)
+    - `36461fc0` calls EpisodeResourceMapper.ToResource (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:63`)
+    - `d5b7cd53` reads Series through ISeriesService.GetSeries, only if `includeSeries || includeEpisodeFile || includeImages` — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:67`)
+    - `625e4c87` calls SeriesResourceMapper.ToResource, only if `includeSeries` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:71`)
+    - `485f1356` calls EpisodeFileResourceMapper.ToResource, only if `includeEpisodeFile && episode.EpisodeFileId != 0` (`src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:76`)
+      - `0d31e5fb` calls CustomFormatCalculationService.ParseCustomFormat, only if `formatCalculationService` is set (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:46`)
+        - the steps under `0d31e5fb` are the same in other flows, written once in [`part-432018d9-dc3068`](pieces/part-432018d9-dc3068.md)
+      - `1ceca22a` calls QualityProfile.CalculateCustomFormatScore, only if `series?.QualityProfile?.Value` is set — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:47`)
+      - `919c390c` calls MediaInfoResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:63`)
+        - the steps under `919c390c` are the same in other flows, written once in [`part-bec7daf3`](pieces/part-bec7daf3.md)
+      - `87c552e5` calls UpgradableSpecification.QualityCutoffNotMet, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:64`)
+        - the steps under `87c552e5` are the same in other flows, written once in [`part-fea013c2`](pieces/part-fea013c2.md)
+      - `a0323a8a` calls CustomFormatResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/EpisodeFiles/EpisodeFileResource.cs:65`)
+        - `fd95be30` calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V3/CustomFormats/CustomFormatResource.cs:41`)
+          - `75a138b7` calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `includeDetails` (`src/Sonarr.Api.V3/CustomFormats/CustomFormatResource.cs:33`)
+            - `b7532ffd` calls SchemaBuilder.ToSchema (`src/Sonarr.Api.V3/CustomFormats/CustomFormatSpecificationSchema.cs:32`)
+              - `fd0d9621` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:29`)
+              - `2639dcab` calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:29`)
+              - `1b2752e0` calls SchemaBuilder.GetFieldMappings (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:31`)
+                - `8a7a5bb8` calls SchemaBuilder.GetFieldMapping, only if `!_mappings.TryGetValue(type, out var result)` — ends: depth, 8 real calls; not walked: SchemaBuilder.GetFieldMapping (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:94`)
+              - `8c49e51d` calls Field.Clone, only if `foreach (var mapping in mappings)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:37`)
+- `74c085d4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
 
 ## Scenarios
 

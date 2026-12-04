@@ -21,23 +21,23 @@
   "links": [
     {
       "ref": "4874929bb50b",
-      "step": 1
+      "step": "dee33dc5"
     },
     {
       "ref": "bccd848b38a2",
-      "step": 2
+      "step": "f5c96908"
     },
     {
       "ref": "3a9a3ab630e7",
-      "step": 3
+      "step": "0f71792b"
     },
     {
       "ref": "fb30ea6050b3",
-      "step": 4
+      "step": "1284a1fa"
     },
     {
       "ref": "f22808ceda82",
-      "step": 5
+      "step": "407ca074"
     }
   ],
   "name": "QBittorrentProxyV1.MoveTorrentToTopInQueue",
@@ -84,26 +84,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "dee33dc5",
       "ref": "735c7d7a3206"
     },
     {
-      "n": 2,
+      "id": "f5c96908",
       "ref": "b1ff10660a7b"
     },
     {
-      "n": 3,
+      "id": "0f71792b",
       "ref": "27603bdb15f8"
     },
     {
-      "n": 4,
+      "id": "1284a1fa",
       "ref": "2b08cb8e4bdc"
     },
     {
-      "n": 5,
+      "id": "407ca074",
       "ref": "3c4ea083593c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

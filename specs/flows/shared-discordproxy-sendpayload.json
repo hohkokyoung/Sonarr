@@ -21,23 +21,23 @@
   "links": [
     {
       "ref": "620246835e10",
-      "step": 1
+      "step": "634b8085"
     },
     {
       "ref": "53f0d1e2db57",
-      "step": 2
+      "step": "50b9ab14"
     },
     {
       "ref": "73953e31da67",
-      "step": 3
+      "step": "2e27a47f"
     },
     {
       "ref": "4ad0b6be69b2",
-      "step": 4
+      "step": "0accfb07"
     },
     {
       "ref": "1e9835470279",
-      "step": 5
+      "step": "87463d8c"
     }
   ],
   "name": "DiscordProxy.SendPayload",
@@ -79,35 +79,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "634b8085",
       "ref": "d87ac962b4ee"
     },
     {
-      "n": 2,
+      "id": "50b9ab14",
       "ref": "b75e28a7f4c7"
     },
     {
-      "n": 3,
+      "id": "2e27a47f",
       "ref": "66a4e16d4b53"
     },
     {
-      "n": 4,
+      "id": "0accfb07",
       "ref": "6136082c6462"
     },
     {
-      "n": 5,
+      "id": "87463d8c",
       "ref": "0c160e1f8ecd"
     },
     {
-      "n": 6,
+      "id": "40a33cde",
       "ref": "6455d455d254"
     }
   ],
   "unknowns": [
     {
       "ref": "149fdbdca67c",
-      "step": 6
+      "step": "40a33cde"
     }
   ],
-  "version": 8
+  "version": 9
 }

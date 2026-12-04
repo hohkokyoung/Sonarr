@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 13: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205`)
+- ❓ step `fb6869e3`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205`)
 
 ## Checks
 
@@ -17,36 +17,36 @@
 
 ## Steps
 
-- 1. calls PushBulletProxy.BuildChannelRequest, only if `foreach (var channelTag in settings.ChannelTags)` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:45`)
-  - 2. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:178`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:180`)
-  - 4. calls HttpRequestBuilder.AddFormParameter, only if `channelTag.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:182`)
-- 5. calls PushBulletProxy.SendNotification, only if `foreach (var channelTag in settings.ChannelTags)` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:49`)
-  - 6. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:192`)
-  - 7. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:192`)
-  - 8. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:192`)
-  - 9. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:196`)
-  - 10. calls HttpRequestBuilder.AddFormParameter, only if `settings.SenderId.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:198`)
-  - 11. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:201`)
-  - 12. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205`)
-  - 13. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205`)
-- 14. calls PushBulletProxy.BuildDeviceRequest, only if `foreach (var deviceId in settings.DeviceIds)` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:64`)
-  - 15. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:157`)
-  - 16. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:159`)
-  - 17. calls HttpRequestBuilder.AddFormParameter, only if `long.TryParse(deviceId, out var integerId)` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:166`)
-  - 18. calls HttpRequestBuilder.AddFormParameter, only if `long.TryParse(deviceId, out var integerId)` is false — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:170`)
-- 19. calls PushBulletProxy.SendNotification, only if `foreach (var deviceId in settings.DeviceIds)` — as in step 5 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:68`)
-- 20. calls PushBulletProxy.BuildDeviceRequest, only if `settings.DeviceIds.Any()` is false — as in step 14 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:79`)
-- 21. calls PushBulletProxy.SendNotification, only if `settings.DeviceIds.Any()` is false — as in step 5 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:83`)
+- `cde8e819` calls PushBulletProxy.BuildChannelRequest, only if `foreach (var channelTag in settings.ChannelTags)` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:45`)
+  - `cf888141` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:178`)
+  - `ddc83599` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:180`)
+  - `93c82360` calls HttpRequestBuilder.AddFormParameter, only if `channelTag.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:182`)
+- `f1e06dd2` calls PushBulletProxy.SendNotification, only if `foreach (var channelTag in settings.ChannelTags)` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:49`)
+  - `fe987ccf` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:192`)
+  - `f5135f20` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:192`)
+  - `b383a62d` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:192`)
+  - `7bdaede3` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:196`)
+  - `260a3d4e` calls HttpRequestBuilder.AddFormParameter, only if `settings.SenderId.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:198`)
+  - `3d4a873f` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:201`)
+  - `08a97b2f` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205`)
+  - `fb6869e3` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205`)
+- `b66ebf96` calls PushBulletProxy.BuildDeviceRequest, only if `foreach (var deviceId in settings.DeviceIds)` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:64`)
+  - `bfcdd7c0` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:157`)
+  - `a1b300dc` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:159`)
+  - `a284b561` calls HttpRequestBuilder.AddFormParameter, only if `long.TryParse(deviceId, out var integerId)` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:166`)
+  - `951491e4` calls HttpRequestBuilder.AddFormParameter, only if `long.TryParse(deviceId, out var integerId)` is false — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:170`)
+- `2be60f48` calls PushBulletProxy.SendNotification, only if `foreach (var deviceId in settings.DeviceIds)` — as in step `f1e06dd2` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:68`)
+- `f5d2dc37` calls PushBulletProxy.BuildDeviceRequest, only if `settings.DeviceIds.Any()` is false — as in step `b66ebf96` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:79`)
+- `9d603fb3` calls PushBulletProxy.SendNotification, only if `settings.DeviceIds.Any()` is false — as in step `f1e06dd2` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:83`)
 
 ## Early exits
 
 - throws PushBulletException, only if `error` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:95`)
-- throws an exception ❓, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 5 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:212`); can't tell whether the catch at `src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:51` takes it: the error's type isn't known
+- throws an exception ❓, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `f1e06dd2` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:212`); can't tell whether the catch at `src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:51` takes it: the error's type isn't known
 
 ## Handled errors
 
-- throws PushBulletException, in step 5 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:215`), caught by `src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:51`
+- throws PushBulletException, in step `f1e06dd2` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:215`), caught by `src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:51`
 
 ## Scenarios
 

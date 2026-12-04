@@ -7,21 +7,21 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesDeletedEvent is sent, `src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:31`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesDeletedEvent; NzbDrone.Core.Tv.Events.SeriesMovedEvent; NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent; NzbDrone.Core.MediaFiles.Events.EpisodeImportFailedEvent
-- **Shared steps:** 2–4 in [`part-0f6362cf74d3`](pieces/part-0f6362cf74d3.md), 11–13 in [`part-0ac1538190a6`](pieces/part-0ac1538190a6.md); each part lists their guesses and links too
+- **Shared steps:** under `35b863fe` in [`part-dd8821f8`](pieces/part-dd8821f8.md), under `60934677` in [`part-b752eae3`](pieces/part-b752eae3.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SeriesService.GetAllSeriesPaths (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:33`)
-  - steps 2–4: the same in other flows, written once in [`part-0f6362cf74d3`](pieces/part-0f6362cf74d3.md), where step 1 is step 2 here
-- 5. calls IRootFolderService.GetBestRootFolderPath — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:34`)
-- 6. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:38`)
-- 7. calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:38`)
-- 8. calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:48`)
-- 9. calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:60`)
-- 10. calls DiskProviderBase.FolderEmpty, only if `missingRootFolders.Any()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:70`)
-  - steps 11–13: the same in other flows, written once in [`part-0ac1538190a6`](pieces/part-0ac1538190a6.md), where step 1 is step 11 here
-- 14. calls ILocalizationService.GetLocalizedString, only if `emptyRootFolders.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:80`)
-- 15. calls ILocalizationService.GetLocalizedString, only if `emptyRootFolders.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:92`)
+- `35b863fe` calls SeriesService.GetAllSeriesPaths (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:33`)
+  - the steps under `35b863fe` are the same in other flows, written once in [`part-dd8821f8`](pieces/part-dd8821f8.md)
+- `90f2dc0d` calls IRootFolderService.GetBestRootFolderPath — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:34`)
+- `9b9015de` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:38`)
+- `6a3fdb55` calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:38`)
+- `ab800c71` calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:48`)
+- `2e8dfc2d` calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:60`)
+- `60934677` calls DiskProviderBase.FolderEmpty, only if `missingRootFolders.Any()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:70`)
+  - the steps under `60934677` are the same in other flows, written once in [`part-b752eae3`](pieces/part-b752eae3.md)
+- `763f6725` calls ILocalizationService.GetLocalizedString, only if `emptyRootFolders.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:80`)
+- `f4e78900` calls ILocalizationService.GetLocalizedString, only if `emptyRootFolders.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RootFolderCheck.cs:92`)
 
 ## Scenarios
 

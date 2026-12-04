@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "8f84c18198bd",
-      "step": 2
+      "step": "24ed4ca3"
     },
     {
       "ref": "737c245f1d05",
-      "step": 3
+      "step": "59a7dd64"
     },
     {
       "ref": "c618e371a43b",
-      "step": 4
+      "step": "443f0bb2"
     },
     {
       "ref": "94be6bb502b7",
-      "step": 5
+      "step": "1e68c4d5"
     },
     {
       "ref": "b8e63ca48600",
-      "step": 6
+      "step": "3a5bd8b6"
     }
   ],
   "name": "PathExtensions.PathEquals",
@@ -60,40 +60,40 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6edd6587",
       "ref": "f4d465b03037"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "6edd6587",
+      "id": "24ed4ca3",
       "ref": "590b2003c23b"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "6edd6587",
+      "id": "59a7dd64",
       "ref": "c92bd7e18d42"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "6edd6587",
+      "id": "443f0bb2",
       "ref": "cfbea68d4f98"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "6edd6587",
+      "id": "1e68c4d5",
       "ref": "21b64ebbba48"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "6edd6587",
+      "id": "3a5bd8b6",
       "ref": "4298cae4e8e9"
     },
     {
-      "n": 7,
+      "id": "3a7eaecc",
       "ref": "f4d465b03037",
-      "sameAs": 1
+      "sameAs": "6edd6587"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

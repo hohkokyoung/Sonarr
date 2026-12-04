@@ -6,32 +6,32 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:476`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 15–44 in [`part-ae97a1b081d9`](pieces/part-ae97a1b081d9.md), 46–50 in [`part-731ca750bc79`](pieces/part-731ca750bc79.md); each part lists their guesses and links too
+- **Shared steps:** under `66fbf8c7` in [`part-3d5d7a8d-296cbc`](pieces/part-3d5d7a8d-296cbc.md), under `ca125249` in [`part-6aa49089`](pieces/part-6aa49089.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo != null && parsedEpisodeInfo.IsPossibleSceneSeasonSpecial && series.UseSceneNumbering` (`src/NzbDrone.Core/Parser/ParsingService.cs:481`)
-  - 2. calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
-    - 3. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:144`)
-- 4. calls EpisodeService.FindEpisodeByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:488`)
-  - 5. calls Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:124`)
-  - 6. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:125`)
-  - 7. calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:126`)
-    - 8. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
-  - 9. calls Parser.NormalizeEpisodeTitle — as in step 5 (`src/NzbDrone.Core/Tv/EpisodeService.cs:133`)
-  - 10. calls Parser.NormalizeEpisodeTitle — as in step 5 (`src/NzbDrone.Core/Tv/EpisodeService.cs:134`)
-  - 11. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
-  - 12. calls Parser.NormalizeEpisodeTitle — as in step 5 (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
-  - 13. calls Parser.NormalizeEpisodeTitle — as in step 5 (`src/NzbDrone.Core/Tv/EpisodeService.cs:140`)
-- 14. calls QualityParser.ParseQuality, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:504`)
-  - steps 15–44: the same in other flows, written once in [`part-ae97a1b081d9`](pieces/part-ae97a1b081d9.md), where step 1 is step 15 here
-- 45. calls ReleaseGroupParser.ParseReleaseGroup, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:505`)
-  - steps 46–50: the same in other flows, written once in [`part-731ca750bc79`](pieces/part-731ca750bc79.md), where step 1 is step 46 here
-- 51. calls LanguageParser.ParseLanguages, only if `episode != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/ParsingService.cs:506`)
+- `245dbf5c` calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo != null && parsedEpisodeInfo.IsPossibleSceneSeasonSpecial && series.UseSceneNumbering` (`src/NzbDrone.Core/Parser/ParsingService.cs:481`)
+  - `8fc4b256` calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
+    - `d3d2edc1` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:144`)
+- `ed8f015e` calls EpisodeService.FindEpisodeByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:488`)
+  - `c6f229d0` calls Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:124`)
+  - `12176196` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:125`)
+  - `846424be` calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:126`)
+    - `8dd1a242` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
+  - `49921359` calls Parser.NormalizeEpisodeTitle — as in step `c6f229d0` (`src/NzbDrone.Core/Tv/EpisodeService.cs:133`)
+  - `60728a86` calls Parser.NormalizeEpisodeTitle — as in step `c6f229d0` (`src/NzbDrone.Core/Tv/EpisodeService.cs:134`)
+  - `93fccfb2` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
+  - `54357028` calls Parser.NormalizeEpisodeTitle — as in step `c6f229d0` (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
+  - `d5c847bd` calls Parser.NormalizeEpisodeTitle — as in step `c6f229d0` (`src/NzbDrone.Core/Tv/EpisodeService.cs:140`)
+- `66fbf8c7` calls QualityParser.ParseQuality, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:504`)
+  - the steps under `66fbf8c7` are the same in other flows, written once in [`part-3d5d7a8d-296cbc`](pieces/part-3d5d7a8d-296cbc.md)
+- `ca125249` calls ReleaseGroupParser.ParseReleaseGroup, only if `episode != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:505`)
+  - the steps under `ca125249` are the same in other flows, written once in [`part-6aa49089`](pieces/part-6aa49089.md)
+- `61e015f8` calls LanguageParser.ParseLanguages, only if `episode != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/ParsingService.cs:506`)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 42 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
 
 ## Scenarios
 

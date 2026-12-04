@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls MappingExtensions.IsMappableProperty (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:195`)
-  - 2. calls ReflectionExtensions.IsReadable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
-  - 3. calls ReflectionExtensions.IsWritable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
-  - 4. calls SqlMapper.LookupDbType in the package Dapper, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:37`)
-  - 5. calls ReflectionExtensions.IsSimpleType, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:39`)
+- `7a75bd39` calls MappingExtensions.IsMappableProperty (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:195`)
+  - `8fb686c9` calls ReflectionExtensions.IsReadable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
+  - `462ec98d` calls ReflectionExtensions.IsWritable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
+  - `bf1c067c` calls SqlMapper.LookupDbType in the package Dapper, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:37`)
+  - `7a02c952` calls ReflectionExtensions.IsSimpleType, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:39`)
 
 ## Scenarios
 

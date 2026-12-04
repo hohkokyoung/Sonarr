@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:63`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–9 in [`part-c9f47bd1bee6`](pieces/part-c9f47bd1bee6.md), 11–38 in [`part-100ff2051563`](pieces/part-100ff2051563.md); each part lists their guesses and links too
+- **Shared steps:** under `29234985` in [`part-b4f9f066-f6f7d3`](pieces/part-b4f9f066-f6f7d3.md), under `64daf269` in [`part-5deb9490`](pieces/part-5deb9490.md), under `baccc59d` in [`part-8bb676a7`](pieces/part-8bb676a7.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,41 +14,38 @@
 
 ## Steps
 
-- 1. calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/ParsingService.cs:65`)
-- 2. calls ParsingService.CreateResult, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
-- 3. calls ParsingService.SelectTitleMatch, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
-  - 4. calls ParsingService.AddAmbiguousSeries, only if `titleMatches.Count == 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:725`)
-- 5. calls SeriesService.FindAllByTitle, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
-  - steps 6–9: the same in other flows, written once in [`part-c9f47bd1bee6`](pieces/part-c9f47bd1bee6.md), where step 1 is step 6 here
-- 10. calls SceneMappingService.FindTvdbId, only if `parsedEpisodeInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:72`)
-  - steps 11–38: the same in other flows, written once in [`part-100ff2051563`](pieces/part-100ff2051563.md), where step 1 is step 11 here
-- 39. calls ParsingService.CreateResult, only if `tvdbId.HasValue` — as in step 2 (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
-- 40. calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
-  - 41. calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
-    - 42. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
-- 43. calls ParsingService.SelectTitleMatch, only if `tvdbId.HasValue` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
-- 44. calls SeriesService.FindAllByTitle, only if `tvdbId.HasValue` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
-- 45. calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:83`)
-  - 46. calls ParsingService.SelectTitleMatch, only if `year > 0` — as in step 3 (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
-  - 47. calls SeriesService.FindAllByTitle, only if `year > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
-    - 48. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesService.cs:185`)
-    - 49. calls SeriesRepository.FindAllByTitle (`src/NzbDrone.Core/Tv/SeriesService.cs:185`)
-      - 50. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:53`)
-      - 51. calls SeriesRepository.PreferCleanTitleMatches — as in step 9 (`src/NzbDrone.Core/Tv/SeriesRepository.cs:55`)
-  - 52. calls ParsingService.SelectTitleMatch, only if `series == null` — as in step 3 (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
-  - 53. calls SeriesService.FindAllByTitle, only if `series == null` — as in step 5 (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
-  - 54. calls ParsingService.SelectTitleMatch, only if `year > 0` is false — as in step 3 (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
-  - 55. calls SeriesService.FindAllByTitle, only if `year > 0` is false — as in step 5 (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
-  - 56. calls SceneMappingService.FindTvdbId, only if `series == null` — as in step 10 (`src/NzbDrone.Core/Parser/ParsingService.cs:130`)
-  - 57. calls SeriesService.FindByTvdbId, only if `foundSeries == null && foundTvdbId.HasValue` — as in step 40 (`src/NzbDrone.Core/Parser/ParsingService.cs:155`)
-- 58. calls ParsingService.SelectTitleMatch, only if `series == null` — as in step 3 (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
-- 59. calls SeriesService.FindAllByTitle, only if `series == null` — as in step 47 (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
-- 60. calls ParsingService.CreateResult, only if `tvdbId.HasValue` is false (an earlier guard) — as in step 2 (`src/NzbDrone.Core/Parser/ParsingService.cs:91`)
+- `44933b13` calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/ParsingService.cs:65`)
+- `6f34dd8b` calls ParsingService.CreateResult, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
+- `de2fb5db` calls ParsingService.SelectTitleMatch, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
+  - `8d5d9f74` calls ParsingService.AddAmbiguousSeries, only if `titleMatches.Count == 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:725`)
+- `29234985` calls SeriesService.FindAllByTitle, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:69`)
+  - the steps under `29234985` are the same in other flows, written once in [`part-b4f9f066-f6f7d3`](pieces/part-b4f9f066-f6f7d3.md)
+- `64daf269` calls SceneMappingService.FindTvdbId, only if `parsedEpisodeInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:72`)
+  - the steps under `64daf269` are the same in other flows, written once in [`part-5deb9490`](pieces/part-5deb9490.md)
+- `e9156783` calls ParsingService.CreateResult, only if `tvdbId.HasValue` — as in step `6f34dd8b` (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
+- `950b354f` calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` (`src/NzbDrone.Core/Parser/ParsingService.cs:76`)
+  - `46b6544f` calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
+    - `ca7e4bec` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
+- `69d6fb76` calls ParsingService.SelectTitleMatch, only if `tvdbId.HasValue` is false (an earlier guard) — as in step `de2fb5db` (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
+- `0b653f4a` calls SeriesService.FindAllByTitle, only if `tvdbId.HasValue` is false (an earlier guard) — as in step `29234985` (`src/NzbDrone.Core/Parser/ParsingService.cs:79`)
+- `c7e73868` calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:83`)
+  - `bca9516e` calls ParsingService.SelectTitleMatch, only if `year > 0` — as in step `de2fb5db` (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
+  - `baccc59d` calls SeriesService.FindAllByTitle, only if `year > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
+    - the steps under `baccc59d` are the same in other flows, written once in [`part-8bb676a7`](pieces/part-8bb676a7.md)
+  - `1485d5b0` calls ParsingService.SelectTitleMatch, only if `series == null` — as in step `de2fb5db` (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
+  - `406fecaf` calls SeriesService.FindAllByTitle, only if `series == null` — as in step `29234985` (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
+  - `0393b2e0` calls ParsingService.SelectTitleMatch, only if `year > 0` is false — as in step `de2fb5db` (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
+  - `44085603` calls SeriesService.FindAllByTitle, only if `year > 0` is false — as in step `29234985` (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
+  - `492b40e3` calls SceneMappingService.FindTvdbId, only if `series == null` — as in step `64daf269` (`src/NzbDrone.Core/Parser/ParsingService.cs:130`)
+  - `3cb90426` calls SeriesService.FindByTvdbId, only if `foundSeries == null && foundTvdbId.HasValue` — as in step `950b354f` (`src/NzbDrone.Core/Parser/ParsingService.cs:155`)
+- `e3430206` calls ParsingService.SelectTitleMatch, only if `series == null` — as in step `de2fb5db` (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
+- `b5963a6a` calls SeriesService.FindAllByTitle, only if `series == null` — as in step `baccc59d` (`src/NzbDrone.Core/Parser/ParsingService.cs:88`)
+- `f81fc94f` calls ParsingService.CreateResult, only if `tvdbId.HasValue` is false (an earlier guard) — as in step `6f34dd8b` (`src/NzbDrone.Core/Parser/ParsingService.cs:91`)
 
 ## Early exits
 
-- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step 11 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 23 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step `5deb9490` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 
@@ -59,4 +56,3 @@
 ## Links
 
 - Stops here: shared code used by 30 places; Parser.ParseTitle's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:65) → [`shared-parser-parsetitle`](shared-parser-parsetitle.md)
-- Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Tv/SeriesService.cs:185) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)

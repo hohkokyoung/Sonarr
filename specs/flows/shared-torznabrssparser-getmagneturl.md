@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:200`)
+- `9a2b05a9` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:200`)
 
 ## Scenarios
 

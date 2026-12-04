@@ -10,26 +10,26 @@
 ## Guesses
 
 - 🟡 9 guesses, each because: handlers found by the event's type
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by ImportListStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerJackettAllCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerLongTermStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerRssCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerSearchCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
-  - step 8: Sends ProviderStatusChangedEvent<TProvider>, handled by NotificationStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by DownloadClientStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by ImportListStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerJackettAllCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerLongTermStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerRssCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerSearchCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by IndexerStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
+  - step `11575bcf`: Sends ProviderStatusChangedEvent<TProvider>, handled by NotificationStatusCheck.Check (src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81)
 
 ## Steps
 
-- 1. calls ProviderStatusServiceBase.GetProviderStatus, only if `providerId <= 0` is false (an earlier guard) (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:69`)
-  - 2. calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
-    - 3. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
-- 4. calls BasicRepository.Upsert, only if `status.EscalationLevel == 0` is false (an earlier guard) (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:79`)
-  - 5. calls BasicRepository.Insert, only if `model.Id == 0` — ends: hub, BasicRepository.Insert: shared code used by 34 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:318`)
-  - 6. calls BasicRepository.Update, only if `model.Id == 0` is false (an earlier guard) — ends: hub, BasicRepository.Update: shared code used by 19 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:322`)
-- 7. calls IEventAggregator.PublishEvent, only if `status.EscalationLevel == 0` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81`)
-- 8. sends ProviderStatusChangedEvent<TProvider>, only if `status.EscalationLevel == 0` is false (an earlier guard) — ends: message, ProviderStatusChangedEvent<TProvider> (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81`)
+- `9f1fd9a0` calls ProviderStatusServiceBase.GetProviderStatus, only if `providerId <= 0` is false (an earlier guard) (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:69`)
+  - `2f9b02ed` calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
+    - `d51dee4f` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
+- `e308a114` calls BasicRepository.Upsert, only if `status.EscalationLevel == 0` is false (an earlier guard) (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:79`)
+  - `c692ec98` calls BasicRepository.Insert, only if `model.Id == 0` — ends: hub, BasicRepository.Insert: shared code used by 34 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:318`)
+  - `d5188c38` calls BasicRepository.Update, only if `model.Id == 0` is false (an earlier guard) — ends: hub, BasicRepository.Update: shared code used by 19 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:322`)
+- `28965ea0` calls IEventAggregator.PublishEvent, only if `status.EscalationLevel == 0` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81`)
+- `11575bcf` sends ProviderStatusChangedEvent<TProvider>, only if `status.EscalationLevel == 0` is false (an earlier guard) — ends: message, ProviderStatusChangedEvent<TProvider> (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:81`)
 
 ## Scenarios
 

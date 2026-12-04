@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls HistoryRepository.DeleteForSeries (`src/NzbDrone.Core/History/HistoryService.cs:370`)
-  - 2. saves History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:118`)
+- `d7ae2f79` calls HistoryRepository.DeleteForSeries (`src/NzbDrone.Core/History/HistoryService.cs:370`)
+  - `08cc4870` saves History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:118`)
 
 ## Scenarios
 

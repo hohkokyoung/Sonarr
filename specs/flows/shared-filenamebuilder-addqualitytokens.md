@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls QualityDefinitionService.Get (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:648`)
-  - 2. calls QualityDefinitionService.GetAll (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:65`)
-    - 3. reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
-- 4. calls FileNameBuilder.GetQualityProper (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:649`)
-- 5. calls FileNameBuilder.GetQualityReal (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:650`)
+- `dd1e6863` calls QualityDefinitionService.Get (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:648`)
+  - `87df892b` calls QualityDefinitionService.GetAll (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:65`)
+    - `e296a7bf` reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
+- `5c09d5f8` calls FileNameBuilder.GetQualityProper (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:649`)
+- `943aae0e` calls FileNameBuilder.GetQualityReal (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:650`)
 
 ## Scenarios
 

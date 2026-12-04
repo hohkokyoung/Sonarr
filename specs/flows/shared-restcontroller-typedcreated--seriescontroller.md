@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked for the flows that run it on SeriesController (D310), at `src/Sonarr.Http/REST/RestController.cs:168`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–82 in [`part-e8783fa98c5c`](pieces/part-e8783fa98c5c.md); each part lists their guesses and links too
+- **Shared steps:** under `bf66afda` in [`part-1d29cfd6-fe4d8b`](pieces/part-1d29cfd6-fe4d8b.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SeriesController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
-  - steps 2–82: the same in other flows, written once in [`part-e8783fa98c5c`](pieces/part-e8783fa98c5c.md), where step 1 is step 2 here
-- 83. calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
-- 84. calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `bf66afda` calls SeriesController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
+  - the steps under `bf66afda` are the same in other flows, written once in [`part-1d29cfd6-fe4d8b`](pieces/part-1d29cfd6-fe4d8b.md)
+- `9790eb13` calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `2113e4a4` calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
 
 ## Early exits
 
-- throws BadRequestException, only if `Enum.TryParse<SeriesSubresource>(v, true, out var enumValue)`, in step 1 (`src/Sonarr.Api.V5/Series/SeriesController.cs:178`)
+- throws BadRequestException, only if `Enum.TryParse<SeriesSubresource>(v, true, out var enumValue)`, in step `bf66afda` (`src/Sonarr.Api.V5/Series/SeriesController.cs:178`)
 
 ## Scenarios
 

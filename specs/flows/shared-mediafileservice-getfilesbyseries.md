@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls MediaFileRepository.GetFilesBySeries (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:72`)
-  - 2. reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileRepository.cs:27`)
+- `bb55ae4c` calls MediaFileRepository.GetFilesBySeries (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:72`)
+  - `1e05d980` reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileRepository.cs:27`)
 
 ## Scenarios
 

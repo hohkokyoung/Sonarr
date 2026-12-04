@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:148`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–13 in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md); each part lists their guesses and links too
+- **Shared steps:** under `abb42929` in [`part-b2b01899`](pieces/part-b2b01899.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ManagedHttpDispatcher.GetCredentialCache (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
-  - 2. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
-- 3. calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
-  - steps 4–13: the same in other flows, written once in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md), where step 1 is step 4 here
+- `e2c5b948` calls ManagedHttpDispatcher.GetCredentialCache (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
+  - `e39cbff0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
+- `abb42929` calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
+  - the steps under `abb42929` are the same in other flows, written once in [`part-b2b01899`](pieces/part-b2b01899.md)
 
 ## Scenarios
 

@@ -10,10 +10,10 @@
 
 ## Steps
 
-- 1. calls CommandResourceMapper.ToResource, only if `message.Command.Body.SendUpdatesToClient` (`src/Sonarr.Api.V3/Commands/CommandController.cs:104`)
-  - 2. calls StringExtensions.SplitCamelCase, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Commands/CommandResource.cs:101`)
-  - 3. calls UserAgentParser.SimplifyUserAgent, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Commands/CommandResource.cs:114`)
-- 4. calls Debouncer.Execute, only if `message.Command.Body.SendUpdatesToClient` — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/Sonarr.Api.V3/Commands/CommandController.cs:107`)
+- `147f6ec4` calls CommandResourceMapper.ToResource, only if `message.Command.Body.SendUpdatesToClient` (`src/Sonarr.Api.V3/Commands/CommandController.cs:104`)
+  - `a8d465be` calls StringExtensions.SplitCamelCase, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Commands/CommandResource.cs:101`)
+  - `e9ecd5c4` calls UserAgentParser.SimplifyUserAgent, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Commands/CommandResource.cs:114`)
+- `6b2d2a23` calls Debouncer.Execute, only if `message.Command.Body.SendUpdatesToClient` — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/Sonarr.Api.V3/Commands/CommandController.cs:107`)
 
 ## Scenarios
 

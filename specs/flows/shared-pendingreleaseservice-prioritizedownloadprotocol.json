@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "402ab5e8f0bd",
-      "step": 2
+      "step": "a4e02991"
     },
     {
       "ref": "29fb5dd0c924",
-      "step": 3
+      "step": "ccc8444e"
     },
     {
       "ref": "40d3b5cf38bb",
-      "step": 6
+      "step": "2701bbf8"
     }
   ],
   "name": "PendingReleaseService.PrioritizeDownloadProtocol",
@@ -52,35 +52,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "35f9ed72",
       "ref": "4773297d57b2"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "35f9ed72",
+      "id": "a4e02991",
       "ref": "cecbf8c2064a"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "35f9ed72",
+      "id": "ccc8444e",
       "ref": "82c4ed590c10"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "35f9ed72",
+      "id": "bb5347f2",
       "ref": "cf6ccd0da3be"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "bb5347f2",
+      "id": "82fff1c7",
       "ref": "ce30f7080b49"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "bb5347f2",
+      "id": "2701bbf8",
       "ref": "cca7bccf89a2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

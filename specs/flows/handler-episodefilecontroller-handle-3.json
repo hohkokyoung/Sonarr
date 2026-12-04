@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "3691ab5cc726",
-      "step": 1
+      "step": "a5657fcd"
     }
   ],
   "name": "EpisodeFileController.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a5657fcd",
       "ref": "974f34a8626c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

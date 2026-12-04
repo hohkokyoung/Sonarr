@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:247`)
+- `ec9f9646` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:247`)
 
 ## Scenarios
 

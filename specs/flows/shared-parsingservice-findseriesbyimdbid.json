@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "ecb9d6ebd97a",
-      "step": 2
+      "step": "be76422e"
     },
     {
       "ref": "67e8e1db5d55",
-      "step": 3
+      "step": "5d43e915"
     }
   ],
   "name": "ParsingService.FindSeriesByImdbId",
@@ -48,39 +48,39 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2cc69476",
       "ref": "8fbd167f78a6"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "2cc69476",
+      "id": "be76422e",
       "ref": "067503d0ad83"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "2cc69476",
+      "id": "5d43e915",
       "ref": "b69a6e7f15a7"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "2cc69476",
+      "id": "546e80e0",
       "ref": "f22935c5c01d"
     },
     {
-      "n": 5,
+      "id": "7b0a3e78",
       "ref": "7569afecf135"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "7b0a3e78",
+      "id": "b7c4b2da",
       "ref": "f3bc4686eee2"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "b7c4b2da",
+      "id": "a7502e79",
       "ref": "f7fe2c5e01ad"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

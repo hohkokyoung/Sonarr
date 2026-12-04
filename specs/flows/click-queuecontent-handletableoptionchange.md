@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Table onTableOptionChange (frontend/src/Activity/Queue/Queue.tsx:379); TableOptionsModal onTableOptionChange (frontend/src/Activity/Queue/Queue.tsx:460)
-- **Shared steps:** 2–67 in [`part-a99f8e9301db`](pieces/part-a99f8e9301db.md); each part lists their guesses and links too
+- **Shared steps:** under `0fe1904e` in [`part-c8739164`](pieces/part-c8739164.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useQueue: calls a value taken from useQueue's result; what it runs isn't known, so useQueue stands for it
+- 🟡 step `0fe1904e`: calls useQueue: calls a value taken from useQueue's result; what it runs isn't known, so useQueue stands for it
 
 ## Checks
 
@@ -22,14 +22,14 @@
 
 ## Steps
 
-- 1. calls useQueue 🟡, only if `payload.pageSize` (`frontend/src/Activity/Queue/Queue.tsx:232`)
-  - steps 2–67: the same in other flows, written once in [`part-a99f8e9301db`](pieces/part-a99f8e9301db.md), where step 1 is step 2 here
+- `0fe1904e` calls useQueue 🟡, only if `payload.pageSize` (`frontend/src/Activity/Queue/Queue.tsx:232`)
+  - the steps under `0fe1904e` are the same in other flows, written once in [`part-c8739164`](pieces/part-c8739164.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 17 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

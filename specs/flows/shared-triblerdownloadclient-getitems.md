@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:47`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–13 in [`part-4a33fb0e9827`](pieces/part-4a33fb0e9827.md); each part lists their guesses and links too
+- **Shared steps:** under `9e37354d` in [`part-89ae9286`](pieces/part-89ae9286.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 12: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -18,23 +18,23 @@
 
 ## Steps
 
-- 1. calls TriblerDownloadClientProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:49`)
-  - steps 2–13: the same in other flows, written once in [`part-4a33fb0e9827`](pieces/part-4a33fb0e9827.md), where step 1 is step 2 here
-- 14. calls TriblerDownloadClientProxy.GetDownloads (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:53`)
-  - 15. calls TriblerDownloadClientProxy.GetRequestBuilder — as in step 2 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:87`)
-  - 16. calls TriblerDownloadClientProxy.ProcessRequest — as in step 8 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:88`)
-- 17. calls DownloadClientItemClientInfo.FromDownloadClient, only if `download.Size == null || download.Size == 0` is false (an earlier guard) — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:68`)
-- 18. calls TriblerDownloadClientProxy.GetDownloadFiles, only if `download.Size == null || download.Size == 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:72`)
-  - 19. calls TriblerDownloadClientProxy.GetRequestBuilder — as in step 2 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:81`)
-  - 20. calls TriblerDownloadClientProxy.ProcessRequest — as in step 8 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:82`)
-- 21. calls TriblerDownloadClient.HasReachedSeedLimit, only if `download.Size == null || download.Size == 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:150`)
+- `9e37354d` calls TriblerDownloadClientProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:49`)
+  - the steps under `9e37354d` are the same in other flows, written once in [`part-89ae9286`](pieces/part-89ae9286.md)
+- `2bb621c1` calls TriblerDownloadClientProxy.GetDownloads (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:53`)
+  - `7c99685a` calls TriblerDownloadClientProxy.GetRequestBuilder — as in step `89ae9286` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:87`)
+  - `24b6f26d` calls TriblerDownloadClientProxy.ProcessRequest — as in step `7b7a4c29` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:88`)
+- `e739cded` calls DownloadClientItemClientInfo.FromDownloadClient, only if `download.Size == null || download.Size == 0` is false (an earlier guard) — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:68`)
+- `0ec62d9e` calls TriblerDownloadClientProxy.GetDownloadFiles, only if `download.Size == null || download.Size == 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:72`)
+  - `43a1e8df` calls TriblerDownloadClientProxy.GetRequestBuilder — as in step `89ae9286` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:81`)
+  - `9c41bd0a` calls TriblerDownloadClientProxy.ProcessRequest — as in step `7b7a4c29` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:82`)
+- `7a9cfa17` calls TriblerDownloadClient.HasReachedSeedLimit, only if `download.Size == null || download.Size == 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:150`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 10 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
-- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 10 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
-- throws ArgumentNullException, only if `config == null`, in step 21 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:184`)
-- throws ArgumentNullException, only if `torrent == null`, in step 21 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:189`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
+- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
+- throws ArgumentNullException, only if `config == null`, in step `7a9cfa17` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:184`)
+- throws ArgumentNullException, only if `torrent == null`, in step `7a9cfa17` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:189`)
 
 ## Scenarios
 

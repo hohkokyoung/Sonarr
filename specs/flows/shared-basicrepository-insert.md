@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Datastore/BasicRepository.cs:161`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–15 in [`part-aba144cf258a`](pieces/part-aba144cf258a.md); each part lists their guesses and links too
+- **Shared steps:** under `eb1f9d16` in [`part-ec8f5b8f`](pieces/part-ec8f5b8f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 6 guesses, each because: handlers found by the event's type
-  - step 18: Sends ModelEvent<TModel>, handled by DownloadClientRemovesCompletedDownloadsCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
-  - step 18: Sends ModelEvent<TModel>, handled by DownloadClientRootFolderCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
-  - step 18: Sends ModelEvent<TModel>, handled by DownloadClientSortingCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
-  - step 18: Sends ModelEvent<TModel>, handled by ImportListRootFolderCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
-  - step 18: Sends ModelEvent<TModel>, handled by RemotePathMappingCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
-  - step 18: Sends ModelEvent<TModel>, handled by RestControllerWithSignalR.Handle (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
+  - step `270d03e4`: Sends ModelEvent<TModel>, handled by DownloadClientRemovesCompletedDownloadsCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
+  - step `270d03e4`: Sends ModelEvent<TModel>, handled by DownloadClientRootFolderCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
+  - step `270d03e4`: Sends ModelEvent<TModel>, handled by DownloadClientSortingCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
+  - step `270d03e4`: Sends ModelEvent<TModel>, handled by ImportListRootFolderCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
+  - step `270d03e4`: Sends ModelEvent<TModel>, handled by RemotePathMappingCheck.Check (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
+  - step `270d03e4`: Sends ModelEvent<TModel>, handled by RestControllerWithSignalR.Handle (src/NzbDrone.Core/Datastore/BasicRepository.cs:514)
 
 ## Checks
 
@@ -24,13 +24,13 @@
 
 ## Steps
 
-- 1. calls IDatabase.OpenConnection, only if `model.Id != 0` is false (an earlier guard) — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:168`)
-- 2. calls BasicRepository.Insert, only if `model.Id != 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:170`)
-  - steps 3–15: the same in other flows, written once in [`part-aba144cf258a`](pieces/part-aba144cf258a.md), where step 1 is step 3 here
-- 16. calls BasicRepository.ModelCreated, only if `model.Id != 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:173`)
-  - 17. calls BasicRepository.PublishModelEvent (`src/NzbDrone.Core/Datastore/BasicRepository.cs:497`)
-    - 18. sends ModelEvent<TModel>, only if `PublishModelEvents || forcePublish` — ends: message, ModelEvent<TModel> (`src/NzbDrone.Core/Datastore/BasicRepository.cs:514`)
-    - 19. calls IEventAggregator.PublishEvent, only if `PublishModelEvents || forcePublish` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:514`)
+- `9aa8b927` calls IDatabase.OpenConnection, only if `model.Id != 0` is false (an earlier guard) — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:168`)
+- `eb1f9d16` calls BasicRepository.Insert, only if `model.Id != 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:170`)
+  - the steps under `eb1f9d16` are the same in other flows, written once in [`part-ec8f5b8f`](pieces/part-ec8f5b8f.md)
+- `16b78a83` calls BasicRepository.ModelCreated, only if `model.Id != 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:173`)
+  - `e39fbaa1` calls BasicRepository.PublishModelEvent (`src/NzbDrone.Core/Datastore/BasicRepository.cs:497`)
+    - `270d03e4` sends ModelEvent<TModel>, only if `PublishModelEvents || forcePublish` — ends: message, ModelEvent<TModel> (`src/NzbDrone.Core/Datastore/BasicRepository.cs:514`)
+    - `72c63ce5` calls IEventAggregator.PublishEvent, only if `PublishModelEvents || forcePublish` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:514`)
 
 ## Early exits
 

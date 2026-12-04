@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls SeasonResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesResource.cs:87`)
-  - 2. calls SeasonResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeasonResource.cs:40`)
-- 3. calls SeasonTypeResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesResource.cs:88`)
-- 4. calls SeriesTranslationResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesResource.cs:89`)
+- `a2db9030` calls SeasonResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesResource.cs:87`)
+  - `f40a3fa2` calls SeasonResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeasonResource.cs:40`)
+- `ddc9b4a1` calls SeasonTypeResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesResource.cs:88`)
+- `18607b30` calls SeriesTranslationResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesResource.cs:89`)
 
 ## Scenarios
 

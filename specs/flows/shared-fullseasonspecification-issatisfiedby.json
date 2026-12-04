@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "f8f40ed28d20",
-      "step": 5
+      "step": "72db90e0"
     },
     {
       "ref": "3864f05ffdac",
-      "step": 6
+      "step": "7a48100e"
     },
     {
       "ref": "424661e9ce06",
-      "step": 8
+      "step": "6a1b4f80"
     },
     {
       "ref": "3177e09fca2a",
-      "step": 9
+      "step": "6c2a907f"
     }
   ],
   "name": "FullSeasonSpecification.IsSatisfiedBy",
@@ -56,47 +56,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "130ba9b1",
       "ref": "f256632d212d"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "130ba9b1",
+      "id": "56a34496",
       "ref": "bd5eace6a7a5"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "56a34496",
+      "id": "b69715e4",
       "ref": "f88b38d04b59"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "b69715e4",
+      "id": "e108b176",
       "ref": "baea5bdf001b"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "56a34496",
+      "id": "72db90e0",
       "ref": "25dde06f1d49"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "130ba9b1",
+      "id": "7a48100e",
       "ref": "8e3f8d5eccb3"
     },
     {
-      "n": 7,
+      "id": "1c6992e8",
       "ref": "1516430bd4b1"
     },
     {
-      "n": 8,
+      "id": "6a1b4f80",
       "ref": "04a5a77a05df"
     },
     {
-      "n": 9,
+      "id": "6c2a907f",
       "ref": "a5e152a25128"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

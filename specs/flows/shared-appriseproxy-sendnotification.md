@@ -9,26 +9,26 @@
 
 ## Can't be followed
 
-- ❓ step 16: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81`)
+- ❓ step `e8a4d59e`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:42`)
-- 2. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:42`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:46`)
-- 4. calls HttpRequestBuilder.Resource, only if `settings.ConfigurationKey.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:48`)
-- 5. calls HttpRequestBuilder.SetSegment, only if `settings.ConfigurationKey.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:48`)
-- 6. calls StringExtensions.IsNotNullOrWhiteSpace, only if `settings.ConfigurationKey.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:52`)
-- 7. calls HttpRequestBuilder.Resource, only if `settings.StatelessUrls.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:54`)
-- 8. calls StringExtensions.Join, only if `settings.Tags.Any()` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:61`)
-- 9. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:64`)
-- 10. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:69`)
-- 11. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:69`)
-- 12. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:74`)
-- 13. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:77`)
-- 14. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:77`)
-- 15. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81`)
-- 16. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81`)
+- `c7692d10` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:42`)
+- `4dc7d44e` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:42`)
+- `a041313f` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:46`)
+- `560d534a` calls HttpRequestBuilder.Resource, only if `settings.ConfigurationKey.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:48`)
+- `6a250b16` calls HttpRequestBuilder.SetSegment, only if `settings.ConfigurationKey.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:48`)
+- `6ed64a00` calls StringExtensions.IsNotNullOrWhiteSpace, only if `settings.ConfigurationKey.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:52`)
+- `c5adca7f` calls HttpRequestBuilder.Resource, only if `settings.StatelessUrls.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:54`)
+- `6a0eab32` calls StringExtensions.Join, only if `settings.Tags.Any()` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:61`)
+- `5a9fc257` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:64`)
+- `91fd9255` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:69`)
+- `57376aae` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:69`)
+- `2aaee337` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:74`)
+- `50128a20` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:77`)
+- `51b96894` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:77`)
+- `4c7388b8` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81`)
+- `e8a4d59e` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81`)
 
 ## Early exits
 

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "3b36d35d68fa",
-      "step": 2
+      "step": "b2e561ff"
     },
     {
       "ref": "5288df22bdd0",
-      "step": 3
+      "step": "594bbaf5"
     }
   ],
   "name": "TorrentDownloadStation.GetDefaultDir",
@@ -48,20 +48,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d2b6867f",
       "ref": "a1a2c218ad91"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "d2b6867f",
+      "id": "b2e561ff",
       "ref": "c2f4c9ee23a4"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "d2b6867f",
+      "id": "594bbaf5",
       "ref": "20eaf122a04f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

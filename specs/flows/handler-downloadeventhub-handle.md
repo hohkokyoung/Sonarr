@@ -7,26 +7,26 @@
 - **Who:** system (runs when NzbDrone.Core.Download.DownloadCanBeRemovedEvent is sent, `src/NzbDrone.Core/Download/DownloadEventHub.cs:72`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Download.DownloadCanBeRemovedEvent
-- **Shared steps:** 4–336 in [`part-23cade7edc7e`](pieces/part-23cade7edc7e.md); each part lists their guesses and links too
+- **Shared steps:** under `9420f575` in [`part-3df4596c`](pieces/part-3df4596c.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- ❓ step 82: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- ❓ step 107: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-- ❓ step 130: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-- ❓ step 149: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- ❓ step 161: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-- ❓ step 167: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-- ❓ step 172: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-- ❓ step 192: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- ❓ step 221: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
-- ❓ step 230: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
-- ❓ step 256: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
-- ❓ step 291: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 302: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 309: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
-- ❓ step 324: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `d8952e3d`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- ❓ step `8fd52310`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- ❓ step `c7a805cf`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+- ❓ step `7a3bdc79`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `9609355a`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -56,63 +56,63 @@
 
 ## Steps
 
-- 1. calls DownloadClientProvider.Get (`src/NzbDrone.Core/Download/DownloadEventHub.cs:75`)
-  - 2. calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:116`)
-- 3. calls DownloadEventHub.RemoveFromDownloadClient, only if `!trackedDownload.DownloadItem.CanBeRemoved ||
+- `fe00d0a6` calls DownloadClientProvider.Get (`src/NzbDrone.Core/Download/DownloadEventHub.cs:75`)
+  - `15ed8247` calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:116`)
+- `9420f575` calls DownloadEventHub.RemoveFromDownloadClient, only if `!trackedDownload.DownloadItem.CanBeRemoved ||
                 !definition.RemoveCompletedDownloads` is false (an earlier guard) (`src/NzbDrone.Core/Download/DownloadEventHub.cs:84`)
-  - steps 4–336: the same in other flows, written once in [`part-23cade7edc7e`](pieces/part-23cade7edc7e.md), where step 1 is step 4 here
+  - the steps under `9420f575` are the same in other flows, written once in [`part-3df4596c`](pieces/part-3df4596c.md)
 
 ## Handled errors
 
-- throws DownloadClientException, in step 8 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws NotSupportedException, in step 32 (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:118`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
-- throws NotSupportedException, in step 34 (`src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:88`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
-- throws DownloadClientAuthenticationException, in step 80 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 80 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 80 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 105 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 105 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 105 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws FreeboxDownloadException, in step 105 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 105 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 105 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 125 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 125 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 125 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 125 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 141 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 141 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 141 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 141 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 141 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws NzbVortexAuthenticationException, in step 142 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 186 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 186 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 186 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 186 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws NotSupportedException, in step 200 (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
-- throws DownloadClientException, in step 224 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:140`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 225 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws an exception, in step 252 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 252 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 253 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 253 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 253 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 253 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 257 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 279 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws TransmissionException, in step 279 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws TransmissionException, in step 279 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 279 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 279 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 279 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 285 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 285 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 285 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 285 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws ApplicationException, in step 292 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 322 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 322 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `ac8b3f94` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NotSupportedException, in step `d1a15088` (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:118`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
+- throws NotSupportedException, in step `db4be806` (`src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:88`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
+- throws DownloadClientAuthenticationException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws FreeboxDownloadException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NzbVortexAuthenticationException, in step `3ee2d8fd` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NotSupportedException, in step `6e53c03c` (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
+- throws DownloadClientException, in step `279fe48d` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:140`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `3019fa7e` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws an exception, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `96483744` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `e7ee887b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws TransmissionException, in step `e7ee887b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws TransmissionException, in step `e7ee887b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `e7ee887b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `e7ee887b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `e7ee887b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws ApplicationException, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `ec0a9e77` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `ec0a9e77` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
 
 ## Scenarios
 

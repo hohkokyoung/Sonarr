@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
+- `d40c5fac` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
 
 ## Scenarios
 

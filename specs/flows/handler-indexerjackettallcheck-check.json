@@ -19,15 +19,15 @@
   "links": [
     {
       "ref": "965b8b4c05f8",
-      "step": 1
+      "step": "0fe50867"
     },
     {
       "ref": "af1e0aa8ed38",
-      "step": 2
+      "step": "c455f335"
     },
     {
       "ref": "90bef18617d5",
-      "step": 3
+      "step": "8ee84b51"
     }
   ],
   "name": "IndexerJackettAllCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
@@ -59,18 +59,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0fe50867",
       "ref": "bae26530daa0"
     },
     {
-      "n": 2,
+      "id": "c455f335",
       "ref": "b52f9ccd0ae2"
     },
     {
-      "n": 3,
+      "id": "8ee84b51",
       "ref": "7fdbd0107758"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

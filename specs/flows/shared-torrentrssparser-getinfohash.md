@@ -10,14 +10,14 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetInfoHash, TorznabRssParser.GetInfoHash; which one runs depends on the TorrentRssParser the call is made on at run time
-  - step 1: runs TorrentRssParser.GetInfoHash
-  - step 2: runs TorznabRssParser.GetInfoHash
+  - step `d93f1652`: runs TorrentRssParser.GetInfoHash
+  - step `1d0f5efa`: runs TorznabRssParser.GetInfoHash
 
 ## Steps
 
-- 1. runs TorrentRssParser.GetInfoHash 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:72`)
-- 2. runs TorznabRssParser.GetInfoHash 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:193`)
-  - 3. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:195`)
+- `d93f1652` runs TorrentRssParser.GetInfoHash 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:72`)
+- `1d0f5efa` runs TorznabRssParser.GetInfoHash 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:193`)
+  - `c376ccac` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:195`)
 
 ## Scenarios
 

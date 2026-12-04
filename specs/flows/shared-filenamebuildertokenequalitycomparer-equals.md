@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls FileNameBuilderTokenEqualityComparer.SimplifyToken (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
-- 2. calls FileNameBuilderTokenEqualityComparer.SimplifyToken — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
+- `49c6cbf9` calls FileNameBuilderTokenEqualityComparer.SimplifyToken (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
+- `bbb9276e` calls FileNameBuilderTokenEqualityComparer.SimplifyToken — as in step `49c6cbf9` (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
 
 ## Scenarios
 

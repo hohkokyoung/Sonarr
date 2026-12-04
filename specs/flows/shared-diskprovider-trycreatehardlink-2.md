@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DiskProvider.CreateHardLink (`src/NzbDrone.Windows/Disk/DiskProvider.cs:191`)
+- `b5d670da` calls DiskProvider.CreateHardLink (`src/NzbDrone.Windows/Disk/DiskProvider.cs:191`)
 
 ## Scenarios
 

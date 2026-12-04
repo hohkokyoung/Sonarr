@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls HttpHeader.GetEncodingFromContentType (`src/NzbDrone.Common/Http/HttpRequest.cs:89`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpHeader.cs:161`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `contentType.IsNotNullOrWhiteSpace()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpHeader.cs:168`)
+- `7ba79942` calls HttpHeader.GetEncodingFromContentType (`src/NzbDrone.Common/Http/HttpRequest.cs:89`)
+  - `7b67c15f` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpHeader.cs:161`)
+  - `e68e7f2b` calls StringExtensions.IsNotNullOrWhiteSpace, only if `contentType.IsNotNullOrWhiteSpace()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpHeader.cs:168`)
 
 ## Scenarios
 

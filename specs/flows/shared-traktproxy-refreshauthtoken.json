@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "100d187a7073",
-      "step": 1
+      "step": "c4de6c73"
     },
     {
       "ref": "3491cddf68aa",
-      "step": 2
+      "step": "56361291"
     },
     {
       "ref": "bb0e64cfc6fd",
-      "step": 4
+      "step": "e4a1d884"
     }
   ],
   "name": "TraktProxy.RefreshAuthToken",
@@ -52,31 +52,31 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c4de6c73",
       "ref": "0bcd91d48fa8"
     },
     {
-      "n": 2,
+      "id": "56361291",
       "ref": "ba39313f5d23"
     },
     {
-      "n": 3,
+      "id": "0736fa40",
       "ref": "fc8e79d2c7f8"
     },
     {
-      "n": 4,
+      "id": "e4a1d884",
       "ref": "faa1caecf115"
     },
     {
-      "n": 5,
+      "id": "a1aa9c47",
       "ref": "0667cc614592"
     }
   ],
   "unknowns": [
     {
       "ref": "bee7778b5aca",
-      "step": 5
+      "step": "a1aa9c47"
     }
   ],
-  "version": 8
+  "version": 9
 }

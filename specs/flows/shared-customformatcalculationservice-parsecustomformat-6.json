@@ -11,43 +11,43 @@
   "guesses": [
     {
       "ref": "8aed78d125fb",
-      "step": 4
+      "step": "d88e5c91"
     },
     {
       "ref": "55f4a9be8e0a",
-      "step": 5
+      "step": "20667407"
     },
     {
       "ref": "05398e2d0a55",
-      "step": 6
+      "step": "b6f8e214"
     },
     {
       "ref": "79a996636dba",
-      "step": 7
+      "step": "4202b70b"
     },
     {
       "ref": "208d10932ca5",
-      "step": 9
+      "step": "766dd24f"
     },
     {
       "ref": "667aec6f9ae1",
-      "step": 12
+      "step": "ae8d59d1"
     },
     {
       "ref": "bc70a2260176",
-      "step": 13
+      "step": "50c23a63"
     },
     {
       "ref": "3d7a26529fbf",
-      "step": 14
+      "step": "3b46e822"
     },
     {
       "ref": "80c74775d363",
-      "step": 17
+      "step": "a929bb48"
     },
     {
       "ref": "e010ff4546cd",
-      "step": 18
+      "step": "6aed434b"
     }
   ],
   "handled": [],
@@ -58,11 +58,11 @@
   "links": [
     {
       "ref": "e5461cf2f98f",
-      "step": 1
+      "step": "95bf08ed"
     },
     {
       "ref": "3441d1ba8076",
-      "step": 21
+      "step": "29bc5dc4"
     }
   ],
   "name": "CustomFormatCalculationService.ParseCustomFormat",
@@ -89,113 +89,113 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "95bf08ed",
       "ref": "3c41684cfa53"
     },
     {
-      "n": 2,
+      "id": "7a2b1e66",
       "ref": "87b537d66d8a"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "7a2b1e66",
+      "id": "6577bda7",
       "ref": "e42773f3e40b"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "6577bda7",
+      "id": "d88e5c91",
       "ref": "d2902dc18fe3"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "d88e5c91",
+      "id": "20667407",
       "ref": "cb77c652860f"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "d88e5c91",
+      "id": "b6f8e214",
       "ref": "6e6764ee5374"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "d88e5c91",
+      "id": "4202b70b",
       "ref": "9f3061dd16d8"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "4202b70b",
+      "id": "e3c13632",
       "ref": "6fe539ac4975"
     },
     {
-      "from": 4,
-      "n": 9,
+      "from": "d88e5c91",
+      "id": "766dd24f",
       "ref": "bc3bdb880c8b"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "766dd24f",
+      "id": "a977525e",
       "ref": "efa02540db5c",
-      "sameAs": 8
+      "sameAs": "e3c13632"
     },
     {
-      "from": 9,
-      "n": 11,
+      "from": "766dd24f",
+      "id": "101ad79a",
       "ref": "efa02540db5c",
-      "sameAs": 8
+      "sameAs": "e3c13632"
     },
     {
-      "from": 4,
-      "n": 12,
+      "from": "d88e5c91",
+      "id": "ae8d59d1",
       "ref": "00d6f5edc695"
     },
     {
-      "from": 4,
-      "n": 13,
+      "from": "d88e5c91",
+      "id": "50c23a63",
       "ref": "0bf18de36f83"
     },
     {
-      "from": 4,
-      "n": 14,
+      "from": "d88e5c91",
+      "id": "3b46e822",
       "ref": "cb7fe84658ef"
     },
     {
-      "from": 14,
-      "n": 15,
+      "from": "3b46e822",
+      "id": "36647120",
       "ref": "ebf64d5f7eb1"
     },
     {
-      "from": 14,
-      "n": 16,
+      "from": "3b46e822",
+      "id": "ca23cd1b",
       "ref": "ebf64d5f7eb1",
-      "sameAs": 15
+      "sameAs": "36647120"
     },
     {
-      "from": 4,
-      "n": 17,
+      "from": "d88e5c91",
+      "id": "a929bb48",
       "ref": "951892d2b2d2"
     },
     {
-      "from": 3,
-      "n": 18,
+      "from": "6577bda7",
+      "id": "6aed434b",
       "ref": "c380557212c5"
     },
     {
-      "from": 18,
-      "n": 19,
+      "from": "6aed434b",
+      "id": "85411d84",
       "ref": "99a88d82d3dc"
     },
     {
-      "from": 18,
-      "n": 20,
+      "from": "6aed434b",
+      "id": "01887f46",
       "ref": "c191c25f2838",
-      "sameAs": 6
+      "sameAs": "b6f8e214"
     },
     {
-      "from": 2,
-      "n": 21,
+      "from": "7a2b1e66",
+      "id": "29bc5dc4",
       "ref": "d9d9c55aa202"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

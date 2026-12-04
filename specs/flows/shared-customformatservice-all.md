@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls CustomFormatService.AllDictionary (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:42`)
-  - 2. reads CustomFormats, only if `_cache.Get` finds nothing stored for the key — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:37`)
+- `613bfd99` calls CustomFormatService.AllDictionary (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:42`)
+  - `7aedbfe6` reads CustomFormats, only if `_cache.Get` finds nothing stored for the key — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:37`)
 
 ## Scenarios
 

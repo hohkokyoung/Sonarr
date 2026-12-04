@@ -14,11 +14,11 @@
   "exits": [
     {
       "ref": "4c78b96bd149",
-      "step": 13
+      "step": "a3285805"
     },
     {
       "ref": "17178dd34087",
-      "step": 13
+      "step": "a3285805"
     }
   ],
   "guesses": [],
@@ -30,51 +30,51 @@
   "links": [
     {
       "ref": "320d8b374647",
-      "step": 2
+      "step": "147d51ce"
     },
     {
       "ref": "d01f8e3e509c",
-      "step": 3
+      "step": "18c6793c"
     },
     {
       "ref": "78796304ae8d",
-      "step": 6
+      "step": "79977069"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 8
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 9
+      "step": "df5e773a"
     },
     {
       "ref": "c4281f979f1a",
-      "step": 10
+      "step": "b0065f7c"
     },
     {
       "ref": "4f7d668833ed",
-      "step": 12
+      "step": "28662a3a"
     },
     {
       "ref": "206fa006722b",
-      "step": 14
+      "step": "27998818"
     },
     {
       "ref": "0471047c8190",
-      "step": 16
+      "step": "24f5a36a"
     },
     {
       "ref": "d64e1979284d",
-      "step": 19
+      "step": "9b430073"
     },
     {
       "ref": "c6edec468601",
-      "step": 20
+      "step": "2f1360b3"
     },
     {
       "ref": "231f0749a1ae",
-      "step": 21
+      "step": "fe5c3d32"
     }
   ],
   "name": "TriblerDownloadClient.AddFromMagnetLink",
@@ -161,121 +161,121 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "69563064",
       "ref": "67bc2533a932"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "69563064",
+      "id": "147d51ce",
       "ref": "3096ab617ab2"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "69563064",
+      "id": "18c6793c",
       "ref": "689f15a7f556"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "69563064",
+      "id": "cef90cb1",
       "ref": "e69fb60b91f1"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "cef90cb1",
+      "id": "89ae9286",
       "ref": "c03f8f3bc105"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "89ae9286",
+      "id": "79977069",
       "ref": "50a6822738b9"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "89ae9286",
+      "id": "67d8eccf",
       "ref": "a8cf78f520dd"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "67d8eccf",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 7,
-      "n": 9,
+      "from": "67d8eccf",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "from": 5,
-      "n": 10,
+      "from": "89ae9286",
+      "id": "b0065f7c",
       "ref": "f43307c3377c"
     },
     {
-      "from": 4,
-      "n": 11,
+      "from": "cef90cb1",
+      "id": "7b7a4c29",
       "ref": "ac37e5faa9d9"
     },
     {
-      "from": 11,
-      "n": 12,
+      "from": "7b7a4c29",
+      "id": "28662a3a",
       "ref": "5b3c3e7ec707"
     },
     {
-      "from": 11,
-      "n": 13,
+      "from": "7b7a4c29",
+      "id": "a3285805",
       "ref": "a2c0e861ca0a"
     },
     {
-      "from": 13,
-      "n": 14,
+      "from": "a3285805",
+      "id": "27998818",
       "ref": "cb83a50d1327"
     },
     {
-      "from": 13,
-      "n": 15,
+      "from": "a3285805",
+      "id": "5f62cff6",
       "ref": "7036c769d77a"
     },
     {
-      "from": 13,
-      "n": 16,
+      "from": "a3285805",
+      "id": "24f5a36a",
       "ref": "107aee982555"
     },
     {
-      "n": 17,
+      "id": "c6a77e81",
       "ref": "78d422906e56"
     },
     {
-      "from": 17,
-      "n": 18,
+      "from": "c6a77e81",
+      "id": "af2038d7",
       "ref": "44575f2d4fd7",
-      "sameAs": 5
+      "sameAs": "89ae9286"
     },
     {
-      "from": 17,
-      "n": 19,
+      "from": "c6a77e81",
+      "id": "9b430073",
       "ref": "4e4ce75836c2"
     },
     {
-      "from": 17,
-      "n": 20,
+      "from": "c6a77e81",
+      "id": "2f1360b3",
       "ref": "e974f281de95"
     },
     {
-      "from": 17,
-      "n": 21,
+      "from": "c6a77e81",
+      "id": "fe5c3d32",
       "ref": "3cd6c361039f"
     },
     {
-      "from": 17,
-      "n": 22,
+      "from": "c6a77e81",
+      "id": "8b075ba4",
       "ref": "d4a3517624fd",
-      "sameAs": 13
+      "sameAs": "a3285805"
     }
   ],
   "unknowns": [
     {
       "ref": "31c3074f7f7b",
-      "step": 15
+      "step": "5f62cff6"
     }
   ],
-  "version": 8
+  "version": 9
 }

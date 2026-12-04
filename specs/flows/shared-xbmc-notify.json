@@ -17,11 +17,11 @@
   "exits": [
     {
       "ref": "b13e257d0550",
-      "step": 9
+      "step": "1c4bf370"
     },
     {
       "ref": "b2e6c4c8c1c4",
-      "step": 9
+      "step": "1c4bf370"
     }
   ],
   "guesses": [],
@@ -33,23 +33,23 @@
   "links": [
     {
       "ref": "3de973805c7e",
-      "step": 4
+      "step": "294a5fe4"
     },
     {
       "ref": "ac5a0f35850f",
-      "step": 5
+      "step": "2da0e945"
     },
     {
       "ref": "80936059f6bb",
-      "step": 6
+      "step": "2fe23f06"
     },
     {
       "ref": "029024cd5816",
-      "step": 7
+      "step": "073b9e17"
     },
     {
       "ref": "32987d6f7276",
-      "step": 10
+      "step": "6e7e8f06"
     }
   ],
   "name": "Xbmc.Notify",
@@ -121,60 +121,60 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "185b52e9",
       "ref": "9f32087fe348"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "185b52e9",
+      "id": "a6e88c7b",
       "ref": "cdc89086c498"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "a6e88c7b",
+      "id": "4e01a406",
       "ref": "bad734f10e8d"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "4e01a406",
+      "id": "294a5fe4",
       "ref": "afa7e85d4a10"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "4e01a406",
+      "id": "2da0e945",
       "ref": "db1ac005e03a"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "4e01a406",
+      "id": "2fe23f06",
       "ref": "c76d22f8eca0"
     },
     {
-      "from": 3,
-      "n": 7,
+      "from": "4e01a406",
+      "id": "073b9e17",
       "ref": "202c4bf687ce"
     },
     {
-      "from": 3,
-      "n": 8,
+      "from": "4e01a406",
+      "id": "8c2b8c42",
       "ref": "62664a00d21c"
     },
     {
-      "from": 3,
-      "n": 9,
+      "from": "4e01a406",
+      "id": "1c4bf370",
       "ref": "340705a00ddc"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "1c4bf370",
+      "id": "6e7e8f06",
       "ref": "6cb6b4a7e2bf"
     }
   ],
   "unknowns": [
     {
       "ref": "f7873076f913",
-      "step": 8
+      "step": "8c2b8c42"
     }
   ],
-  "version": 8
+  "version": 9
 }

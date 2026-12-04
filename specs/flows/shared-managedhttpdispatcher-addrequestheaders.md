@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
-- 2. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — as in step 1 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
-- 3. calls HttpHeader.ParseDateTime, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
-- 4. calls HttpHeader.ParseDateTime, only if `header.Key` — as in step 3 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
+- `e99db7f8` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
+- `ac18cd3d` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — as in step `e99db7f8` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
+- `748b28da` calls HttpHeader.ParseDateTime, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
+- `0adccbbf` calls HttpHeader.ParseDateTime, only if `header.Key` — as in step `748b28da` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
 
 ## Early exits
 

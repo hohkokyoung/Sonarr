@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "e793ee2e8a7e",
-      "step": 6
+      "step": "f630cce2"
     },
     {
       "ref": "1f74dfb2cfcf",
-      "step": 9
+      "step": "996af11d"
     }
   ],
   "handled": [],
@@ -26,19 +26,19 @@
   "links": [
     {
       "ref": "17b64370d482",
-      "step": 1
+      "step": "c1384d0d"
     },
     {
       "ref": "68f17af43f28",
-      "step": 4
+      "step": "5f2da38a"
     },
     {
       "ref": "68f17af43f28",
-      "step": 5
+      "step": "ffa52eb7"
     },
     {
       "ref": "ff8212073c80",
-      "step": 8
+      "step": "476b865d"
     }
   ],
   "name": "ManagedWebProxyFactory.GetWebProxy",
@@ -65,52 +65,52 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c1384d0d",
       "ref": "ba7b5897c7d6"
     },
     {
-      "n": 2,
+      "id": "96e444d3",
       "ref": "a76b34c655ca"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "96e444d3",
+      "id": "e2de0d8c",
       "ref": "87e64439ebc4"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "96e444d3",
+      "id": "5f2da38a",
       "ref": "6826d27b138e"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "96e444d3",
+      "id": "ffa52eb7",
       "ref": "6826d27b138e"
     },
     {
-      "n": 6,
+      "id": "f630cce2",
       "ref": "698380f835f4"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "f630cce2",
+      "id": "f361e3cb",
       "ref": "7b31ea0f4466"
     },
     {
-      "from": 6,
-      "n": 8,
+      "from": "f630cce2",
+      "id": "476b865d",
       "ref": "a2ccc6200fe5"
     },
     {
-      "n": 9,
+      "id": "996af11d",
       "ref": "1926f2763410"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "996af11d",
+      "id": "fe70f85f",
       "ref": "ae604bf786a0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

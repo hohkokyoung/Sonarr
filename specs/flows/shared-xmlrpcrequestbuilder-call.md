@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls XmlRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:41`)
-  - 2. calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
+- `048b7831` calls XmlRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:41`)
+  - `22b636b2` calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
 
 ## Scenarios
 

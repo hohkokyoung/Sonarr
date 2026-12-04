@@ -10,7 +10,7 @@
   "exits": [
     {
       "ref": "fc984a3fc527",
-      "step": 1
+      "step": "465af8f0"
     }
   ],
   "guesses": [],
@@ -59,10 +59,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "465af8f0",
       "ref": "dc9527f2d65a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

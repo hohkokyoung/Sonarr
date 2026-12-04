@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "ec722e74aecf",
-      "step": 1
+      "step": "46b944db"
     },
     {
       "ref": "9f422e71df2c",
-      "step": 2
+      "step": "4b0acf18"
     },
     {
       "ref": "0a8d7de20c79",
-      "step": 3
+      "step": "80ea88f1"
     }
   ],
   "name": "TmdbListRequestGenerator.CreateSeriesRequestsBuilder",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "46b944db",
       "ref": "0553e884ea88"
     },
     {
-      "n": 2,
+      "id": "4b0acf18",
       "ref": "8eb655e26a39"
     },
     {
-      "n": 3,
+      "id": "80ea88f1",
       "ref": "ab1d7033afef"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

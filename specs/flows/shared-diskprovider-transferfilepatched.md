@@ -13,20 +13,20 @@
 
 ## Steps
 
-- 1. calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:330`)
-- 2. calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:331`)
-- 3. calls Stdlib.rename in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:332`)
-- 4. calls DiskProviderBase.MoveFileInternal, only if `move` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:343`)
-  - 5. writes a file through File.Move, only if `File.Exists(destination)` is false (an earlier guard) — ends: file, writes a file (File.Move) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:298`)
-- 6. calls DiskProviderBase.CopyFileInternal, only if `move` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:347`)
-  - 7. writes a file through File.Copy — ends: file, writes a file (File.Copy) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:261`)
-- 8. deletes a file through File.Delete, only if `move` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:413`)
+- `f1a45b14` calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:330`)
+- `5ad2bece` calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:331`)
+- `165d6b6a` calls Stdlib.rename in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:332`)
+- `0c15090e` calls DiskProviderBase.MoveFileInternal, only if `move` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:343`)
+  - `c78a3f8f` writes a file through File.Move, only if `File.Exists(destination)` is false (an earlier guard) — ends: file, writes a file (File.Move) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:298`)
+- `f667f45f` calls DiskProviderBase.CopyFileInternal, only if `move` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:347`)
+  - `d02ed411` writes a file through File.Copy — ends: file, writes a file (File.Copy) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:261`)
+- `6391db9f` deletes a file through File.Delete, only if `move` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:413`)
 
 ## Early exits
 
 - throws an exception, only if `srcData[i] != dstData[i]` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
 - throws an exception, only if `exists && dstInfo.Length == srcInfo.Length` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 4 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `0c15090e` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
 
 ## Scenarios
 

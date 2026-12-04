@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "bbd1bd62a3a3",
-      "step": 2
+      "step": "cb1fc6bc"
     }
   ],
   "name": "ProviderStatusServiceBase.HandleAsync on NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
@@ -48,15 +48,15 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bdc7a335",
       "ref": "bf23baf0fedd"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "bdc7a335",
+      "id": "cb1fc6bc",
       "ref": "c74b0c93307d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

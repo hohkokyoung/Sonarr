@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:21`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–40 in [`part-23e2655a3d37`](pieces/part-23e2655a3d37.md); each part lists their guesses and links too
+- **Shared steps:** under `f5fa4082` in [`part-fd0d9621`](pieces/part-fd0d9621.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31`)
-  - steps 2–40: the same in other flows, written once in [`part-23e2655a3d37`](pieces/part-23e2655a3d37.md), where step 1 is step 2 here
+- `f5fa4082` calls SchemaBuilder.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:31`)
+  - the steps under `f5fa4082` are the same in other flows, written once in [`part-fd0d9621`](pieces/part-fd0d9621.md)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 7 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 21 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

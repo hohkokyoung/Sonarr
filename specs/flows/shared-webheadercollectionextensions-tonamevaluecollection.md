@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
+- `08d63d16` calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
 
 ## Scenarios
 

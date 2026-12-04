@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 15: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108`)
+- ❓ step `29956a12`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108`)
 
 ## Checks
 
@@ -19,31 +19,31 @@
 
 ## Steps
 
-- 1. calls JoinProxy.SendNotification (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:40`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:85`)
-  - 3. calls HttpRequestBuilder.AddQueryParam, only if `settings.DeviceNames.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:87`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace, only if `settings.DeviceNames.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:89`)
-  - 5. calls HttpRequestBuilder.AddQueryParam, only if `settings.DeviceIds.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:91`)
-  - 6. calls HttpRequestBuilder.AddQueryParam, only if `settings.DeviceIds.IsNotNullOrWhiteSpace()` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:95`)
-  - 7. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 8. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 9. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 10. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 11. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 12. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 13. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
-  - 14. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108`)
-  - 15. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108`)
-  - 16. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:109`)
+- `36af3fc5` calls JoinProxy.SendNotification (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:40`)
+  - `27543313` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:85`)
+  - `63a165e7` calls HttpRequestBuilder.AddQueryParam, only if `settings.DeviceNames.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:87`)
+  - `bb597095` calls StringExtensions.IsNotNullOrWhiteSpace, only if `settings.DeviceNames.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:89`)
+  - `88776410` calls HttpRequestBuilder.AddQueryParam, only if `settings.DeviceIds.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:91`)
+  - `aaeccf7d` calls HttpRequestBuilder.AddQueryParam, only if `settings.DeviceIds.IsNotNullOrWhiteSpace()` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:95`)
+  - `918316a6` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `63b91220` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `7f305e67` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `a911a911` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `60647b5f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `054aaa64` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `a3e694c1` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:98`)
+  - `ac5df5e3` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108`)
+  - `29956a12` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108`)
+  - `8ac54a57` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:109`)
 
 ## Early exits
 
 - throws an exception, only if `(JoinException ex)` (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:45`)
-- throws JoinAuthException, only if `res.userAuthError`, in step 1 (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:118`)
-- throws JoinInvalidDeviceException, only if `res.errorMessage.Equals("No devices to send to")`, in step 1 (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:127`)
-- throws JoinAuthException, only if `res.errorMessage.Equals("No device to send message to")`, in step 1 (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:136`)
-- throws JoinException, only if `res.errorMessage.Equals("No device to send message to")`, in step 1 (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:139`)
-- throws JoinException, only if `res.errorMessage != null`, in step 1 (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:142`)
+- throws JoinAuthException, only if `res.userAuthError`, in step `36af3fc5` (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:118`)
+- throws JoinInvalidDeviceException, only if `res.errorMessage.Equals("No devices to send to")`, in step `36af3fc5` (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:127`)
+- throws JoinAuthException, only if `res.errorMessage.Equals("No device to send message to")`, in step `36af3fc5` (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:136`)
+- throws JoinException, only if `res.errorMessage.Equals("No device to send message to")`, in step `36af3fc5` (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:139`)
+- throws JoinException, only if `res.errorMessage != null`, in step `36af3fc5` (`src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:142`)
 
 ## Scenarios
 

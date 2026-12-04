@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls BasicRepository.DeleteMany (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:95`)
-  - 2. calls BasicRepository.Delete, only if `ids.Any()` — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:305`)
+- `346ad965` calls BasicRepository.DeleteMany (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:95`)
+  - `cfa524f0` calls BasicRepository.Delete, only if `ids.Any()` — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:305`)
 
 ## Scenarios
 

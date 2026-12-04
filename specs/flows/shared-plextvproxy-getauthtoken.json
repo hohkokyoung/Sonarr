@@ -10,11 +10,11 @@
   "exits": [
     {
       "ref": "513af0551d3c",
-      "step": 11
+      "step": "82e00c19"
     },
     {
       "ref": "a15fadce3914",
-      "step": 11
+      "step": "82e00c19"
     }
   ],
   "guesses": [],
@@ -26,43 +26,43 @@
   "links": [
     {
       "ref": "59e714444a91",
-      "step": 2
+      "step": "0885d046"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 3
+      "step": "14cc3b42"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 4
+      "step": "f0f07651"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 5
+      "step": "61152572"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 6
+      "step": "dff6a376"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 7
+      "step": "7c50a0c5"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 8
+      "step": "754041ea"
     },
     {
       "ref": "f0d707e63e0f",
-      "step": 10
+      "step": "86f2f42e"
     },
     {
       "ref": "a0f5d6983582",
-      "step": 12
+      "step": "d91e96f4"
     },
     {
       "ref": "5e37f6770607",
-      "step": 13
+      "step": "a22b937d"
     }
   ],
   "name": "PlexTvProxy.GetAuthToken",
@@ -119,78 +119,78 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6de876ba",
       "ref": "a1be87498df4"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "6de876ba",
+      "id": "0885d046",
       "ref": "cada3841f5bd"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "6de876ba",
+      "id": "14cc3b42",
       "ref": "bbeafe92bc75"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "6de876ba",
+      "id": "f0f07651",
       "ref": "bbeafe92bc75"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "6de876ba",
+      "id": "61152572",
       "ref": "bbeafe92bc75"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "6de876ba",
+      "id": "dff6a376",
       "ref": "bbeafe92bc75"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "6de876ba",
+      "id": "7c50a0c5",
       "ref": "bbeafe92bc75"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "6de876ba",
+      "id": "754041ea",
       "ref": "bbeafe92bc75"
     },
     {
-      "n": 9,
+      "id": "88a95116",
       "ref": "e33624505ff0"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "88a95116",
+      "id": "86f2f42e",
       "ref": "5d3120b96a1c"
     },
     {
-      "n": 11,
+      "id": "82e00c19",
       "ref": "403765371c44"
     },
     {
-      "from": 11,
-      "n": 12,
+      "from": "82e00c19",
+      "id": "d91e96f4",
       "ref": "de453e792137"
     },
     {
-      "from": 11,
-      "n": 13,
+      "from": "82e00c19",
+      "id": "a22b937d",
       "ref": "3f981192363c"
     },
     {
-      "from": 11,
-      "n": 14,
+      "from": "82e00c19",
+      "id": "4382a16b",
       "ref": "e99450168832"
     }
   ],
   "unknowns": [
     {
       "ref": "daa284fed463",
-      "step": 14
+      "step": "4382a16b"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls ReleaseComparer.SameNzb (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:113`)
-  - 2. calls ReleaseComparer.HasSameIndexer (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
-    - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:31`)
+- `422e0b93` calls ReleaseComparer.SameNzb (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:113`)
+  - `bc89e6ab` calls ReleaseComparer.HasSameIndexer (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
+    - `624e3c1b` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:31`)
 
 ## Scenarios
 

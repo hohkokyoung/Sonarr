@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:310`)
+- `59c1a69d` calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:310`)
 
 ## Scenarios
 

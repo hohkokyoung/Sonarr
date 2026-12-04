@@ -6,58 +6,41 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:128`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–13 in [`part-38ff4f2ffb89`](pieces/part-38ff4f2ffb89.md), 15–37 in [`part-4a58e84a9649`](pieces/part-4a58e84a9649.md); each part lists their guesses and links too
+- **Shared steps:** under `a2a9228b` in [`part-63efda28-4ea68d`](pieces/part-63efda28-4ea68d.md), under `4fec4208` in [`part-1fd1195a`](pieces/part-1fd1195a.md), under `b1b9b1a5` in [`part-07fd4f45-815623`](pieces/part-07fd4f45-815623.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls UpgradableSpecification.CutoffNotMet, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:138`)
-  - steps 2–13: the same in other flows, written once in [`part-38ff4f2ffb89`](pieces/part-38ff4f2ffb89.md), where step 1 is step 2 here
-- 14. calls CustomFormatCalculationService.ParseCustomFormat, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:140`)
-  - steps 15–37: the same in other flows, written once in [`part-4a58e84a9649`](pieces/part-4a58e84a9649.md), where step 1 is step 15 here
-- 38. calls QualityProfile.FirststAllowedQuality, only if `qualityProfile.UpgradeAllowed` is false — as in step 3 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:144`)
-- 39. calls QualityProfile.GetIndex, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+- `a2a9228b` calls UpgradableSpecification.CutoffNotMet, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:138`)
+  - the steps under `a2a9228b` are the same in other flows, written once in [`part-63efda28-4ea68d`](pieces/part-63efda28-4ea68d.md)
+- `4fec4208` calls CustomFormatCalculationService.ParseCustomFormat, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:140`)
+  - the steps under `4fec4208` are the same in other flows, written once in [`part-1fd1195a`](pieces/part-1fd1195a.md)
+- `06e93857` calls QualityProfile.FirststAllowedQuality, only if `qualityProfile.UpgradeAllowed` is false — as in step `fea013c2` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:144`)
+- `5976aede` calls QualityProfile.GetIndex, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     file.Quality,
                     _formatService.ParseCustomFormat(file),
-                    subject.ParsedEpisodeInfo.Quality)` — as in step 5 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:145`)
-- 40. calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                    subject.ParsedEpisodeInfo.Quality)` — as in step `7754c4d9` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:145`)
+- `641464ab` calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     file.Quality,
                     _formatService.ParseCustomFormat(file),
                     subject.ParsedEpisodeInfo.Quality)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:146`)
-- 41. calls CustomFormatCalculationService.ParseCustomFormat, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+- `4f285c74` calls CustomFormatCalculationService.ParseCustomFormat, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     file.Quality,
                     _formatService.ParseCustomFormat(file),
-                    subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) — as in step 14 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:149`)
-- 42. calls UpgradableSpecification.IsUpgradable, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
+                    subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) — as in step `4fec4208` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:149`)
+- `b1b9b1a5` calls UpgradableSpecification.IsUpgradable, only if `!_upgradableSpecification.CutoffNotMet(qualityProfile,
                     file.Quality,
                     _formatService.ParseCustomFormat(file),
                     subject.ParsedEpisodeInfo.Quality)` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:150`)
-  - 43. calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:34`)
-    - 44. calls QualityModelComparer.Compare (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:29`)
-      - 45. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:34`)
-        - 46. calls QualityProfile.GetIndex — as in step 5 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
-      - 47. calls QualityProfile.GetIndex — as in step 45 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:35`)
-      - 48. calls QualityIndex.CompareTo — as in step 7 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:37`)
-  - 49. calls UpgradableSpecification.QualityCutoffNotMet — as in step 2 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:37`)
-  - 50. calls Revision.CompareTo, only if `newQuality` is set — as in step 9 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:49`)
-  - 51. calls QualityProfile.GetIndex, only if `qualityCompare > 0` — as in step 5 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:79`)
-  - 52. calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare > 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:83`)
-  - 53. calls QualityProfile.CalculateCustomFormatScore, only if `qualityCompare > 0` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:84`)
-  - 54. calls EnumerableExtensions.ConcatToString, only if `newFormatScore <= currentFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:89`)
-  - 55. calls EnumerableExtensions.ConcatToString, only if `newFormatScore <= currentFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:91`)
-  - 56. calls EnumerableExtensions.ConcatToString, only if `currentFormatScore >= qualityProfile.CutoffFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:99`)
-  - 57. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:108`)
-  - 58. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:111`)
-  - 59. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:117`)
-  - 60. calls EnumerableExtensions.ConcatToString, only if `newFormatScore < currentFormatScore + qualityProfile.MinUpgradeFormatScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:119`)
-- 61. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:162`)
-- 62. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:165`)
-- 63. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:168`)
-- 64. calls QualityProfile.GetIndex, only if `upgradeableRejectReason` — as in step 5 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:168`)
-- 65. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:171`)
-- 66. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:174`)
-- 67. calls QualityProfile.CalculateCustomFormatScore, only if `upgradeableRejectReason` — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:174`)
-- 68. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:177`)
-- 69. calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:180`)
+  - the steps under `b1b9b1a5` are the same in other flows, written once in [`part-07fd4f45-815623`](pieces/part-07fd4f45-815623.md)
+- `579d7c9e` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:162`)
+- `1eac27c4` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:165`)
+- `454afab3` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:168`)
+- `ca44fc0c` calls QualityProfile.GetIndex, only if `upgradeableRejectReason` — as in step `7754c4d9` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:168`)
+- `18c1eecf` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:171`)
+- `348d20c5` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:174`)
+- `0df8eae5` calls QualityProfile.CalculateCustomFormatScore, only if `upgradeableRejectReason` — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:174`)
+- `e42f0a43` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:177`)
+- `5f76b7c1` calls DownloadSpecDecision.Reject, only if `upgradeableRejectReason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:180`)
 
 ## Scenarios
 
@@ -66,15 +49,6 @@
 ## Links
 
 - Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:146) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)
-- Stops here: shared code used by 21 places; QualityProfile.CalculateCustomFormatScore's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:83) → [`shared-qualityprofile-calculatecustomformatscore`](shared-qualityprofile-calculatecustomformatscore.md)
-- Stops here: shared code used by 21 places; QualityProfile.CalculateCustomFormatScore's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:84) → [`shared-qualityprofile-calculatecustomformatscore`](shared-qualityprofile-calculatecustomformatscore.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:89) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:91) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:99) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:108) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:111) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:117) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:119) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
 - Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:162) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)
 - Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:165) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)
 - Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeDiskSpecification.cs:168) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)

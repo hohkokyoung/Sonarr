@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "8dc2eb360e29",
-      "step": 4
+      "step": "dcfe9d8b"
     }
   ],
   "name": "RssParser.GetEnclosure",
@@ -44,29 +44,29 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "92a8182c",
       "ref": "aedee88b6b2b"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "92a8182c",
+      "id": "d5974983",
       "ref": "f7a27e8d270a"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "92a8182c",
+      "id": "52e6a882",
       "ref": "9c47e0cdc1b1"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "52e6a882",
+      "id": "dcfe9d8b",
       "ref": "00ce5517b251"
     },
     {
-      "n": 5,
+      "id": "813aab78",
       "ref": "90345bde113e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

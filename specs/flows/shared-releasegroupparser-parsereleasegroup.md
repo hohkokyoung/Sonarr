@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls FileExtensions.RemoveFileExtension — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:31`)
-- 2. calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:34`)
-- 3. calls RegexReplace.Replace (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:40`)
-- 4. calls RegexReplace.Replace — as in step 3 (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:41`)
-- 5. calls RegexReplace.Replace, only if `animeMatch.Success` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:50`)
+- `9cad3ddf` calls FileExtensions.RemoveFileExtension — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:31`)
+- `0ee20272` calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:34`)
+- `4f7f390c` calls RegexReplace.Replace (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:40`)
+- `82df6ea6` calls RegexReplace.Replace — as in step `4f7f390c` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:41`)
+- `923754ec` calls RegexReplace.Replace, only if `animeMatch.Success` is false (an earlier guard) — as in step `4f7f390c` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:50`)
 
 ## Scenarios
 

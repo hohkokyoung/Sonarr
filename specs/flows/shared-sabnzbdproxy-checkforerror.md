@@ -13,8 +13,8 @@
 
 ## Steps
 
-- 1. calls Json.TryDeserialize (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:252`)
-  - 2. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
+- `fb392b57` calls Json.TryDeserialize (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:252`)
+  - `86f2f42e` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
 
 ## Early exits
 

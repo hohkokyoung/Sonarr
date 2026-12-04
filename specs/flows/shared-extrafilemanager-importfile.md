@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:57`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–131 in [`part-469fad588cea`](pieces/part-469fad588cea.md); each part lists their guesses and links too
+- **Shared steps:** under `a37d11e0` in [`part-eee0ff41`](pieces/part-eee0ff41.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -19,28 +19,28 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:62`)
-- 2. calls DiskTransferService.TransferFile (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:77`)
-  - steps 3–131: the same in other flows, written once in [`part-469fad588cea`](pieces/part-469fad588cea.md), where step 1 is step 3 here
-- 132. calls PathExtensions.GetRelativePath — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:84`)
+- `364f0671` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:62`)
+- `a37d11e0` calls DiskTransferService.TransferFile (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:77`)
+  - the steps under `a37d11e0` are the same in other flows, written once in [`part-eee0ff41`](pieces/part-eee0ff41.md)
+- `54a78ffa` calls PathExtensions.GetRelativePath — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:84`)
 
 ## Early exits
 
-- throws IOException, only if `sourcePath == targetPath`, in step 2 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
-- throws IOException, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step 2 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
-- throws an exception, only if ``, in step 2 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`)
-- throws IOException, only if `sourcePath.IsParentPath(targetPath)`, in step 2 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
-- throws IOException, only if `mode.HasFlag(TransferMode.Copy)`, in step 2 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
-- throws IOException, only if `source.PathEquals(destination)`, in step 19 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 28 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception, only if ``, in step 30 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
-- throws an exception, only if `srcData[i] != dstData[i]`, in step 40 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
-- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step 40 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
-- throws DestinationAlreadyExistsException, only if `overwrite`, in step 48 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
-- throws an exception, only if `(Exception ex)`, in step 57 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`)
-- throws IOException, only if `targetSize == originalSize`, in step 59 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
-- throws an exception, only if ``, in step 103 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`)
-- throws IOException, only if `source.PathEquals(destination)`, in step 104 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
+- throws IOException, only if `sourcePath == targetPath`, in step `a37d11e0` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
+- throws IOException, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step `a37d11e0` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
+- throws an exception, only if ``, in step `a37d11e0` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`)
+- throws IOException, only if `sourcePath.IsParentPath(targetPath)`, in step `a37d11e0` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
+- throws IOException, only if `mode.HasFlag(TransferMode.Copy)`, in step `a37d11e0` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
+- throws IOException, only if `source.PathEquals(destination)`, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
+- throws an exception, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
+- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
+- throws DestinationAlreadyExistsException, only if `overwrite`, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
+- throws an exception, only if `(Exception ex)`, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`)
+- throws IOException, only if `targetSize == originalSize`, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
+- throws an exception, only if ``, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`)
+- throws IOException, only if `source.PathEquals(destination)`, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
 
 ## Scenarios
 

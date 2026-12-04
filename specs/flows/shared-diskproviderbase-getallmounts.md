@@ -10,17 +10,17 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.GetAllMounts, DiskProvider.GetAllMounts; which one runs depends on the DiskProviderBase the call is made on at run time
-  - step 1: runs DiskProviderBase.GetAllMounts
-  - step 2: runs DiskProvider.GetAllMounts
+  - step `2c3679fc`: runs DiskProviderBase.GetAllMounts
+  - step `7eaf9375`: runs DiskProvider.GetAllMounts
 
 ## Steps
 
-- 1. runs DiskProviderBase.GetAllMounts 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:480`)
-- 2. runs DiskProvider.GetAllMounts 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:173`)
-  - 3. calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
-  - 4. calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
-  - 5. calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
-    - 6. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
+- `2c3679fc` runs DiskProviderBase.GetAllMounts 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:480`)
+- `7eaf9375` runs DiskProvider.GetAllMounts 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:173`)
+  - `afe2675a` calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
+  - `4471e9ad` calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
+  - `d8887931` calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
+    - `6c532e9e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
 
 ## Scenarios
 

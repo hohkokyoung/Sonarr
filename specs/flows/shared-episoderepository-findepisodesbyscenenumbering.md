@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:149`)
+- `6b45f81d` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:149`)
 
 ## Scenarios
 

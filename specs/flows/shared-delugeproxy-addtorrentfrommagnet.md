@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:107`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:112`)
-- 3. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:118`)
+- `5d89e1e8` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:107`)
+- `b0baea4d` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:112`)
+- `df0c7e32` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:118`)
 
 ## Scenarios
 

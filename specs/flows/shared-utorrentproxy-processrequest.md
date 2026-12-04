@@ -9,9 +9,9 @@
 
 ## Can't be followed
 
-- ❓ step 10: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262`)
-- ❓ step 19: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213`)
-- ❓ step 23: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225`)
+- ❓ step `197117af`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262`)
+- ❓ step `9477bcc7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213`)
+- ❓ step `ee106d46`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225`)
 
 ## Checks
 
@@ -19,39 +19,39 @@
 
 ## Steps
 
-- 1. calls UTorrentProxy.AuthenticateClient (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:206`)
-  - 2. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:249`)
-  - 3. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:250`)
-  - 4. calls ICached.Remove, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:254`)
-  - 5. calls ICached.Remove, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:255`)
-  - 6. calls HttpRequestBuilder.Build, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:257`)
-  - 7. calls HttpRequestBuilder.Resource, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:257`)
-  - 8. calls UTorrentProxy.BuildRequest, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:257`)
-  - 9. calls IHttpClient.Execute, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262`)
-  - 10. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `cookies == null || authToken == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262`)
-  - 11. calls HttpResponse.GetCookies, only if `cookies == null || authToken == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:285`)
-    - 12. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
-  - 13. calls ICached.Set, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:287`)
-  - 14. calls ICached.Set, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:288`)
-  - 15. calls HttpRequestBuilder.SetCookies (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:291`)
-  - 16. calls HttpRequestBuilder.AddPrefixQueryParam (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:292`)
-- 17. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:208`)
-- 18. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213`)
-- 19. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213`)
-- 20. calls UTorrentProxy.AuthenticateClient, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — as in step 1 (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:221`)
-- 21. calls HttpRequestBuilder.Build, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:223`)
-- 22. calls IHttpClient.Execute, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225`)
-- 23. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225`)
-- 24. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:242`)
+- `49df9f18` calls UTorrentProxy.AuthenticateClient (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:206`)
+  - `256bee82` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:249`)
+  - `1375ff4f` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:250`)
+  - `d3e27a1f` calls ICached.Remove, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:254`)
+  - `bce041ad` calls ICached.Remove, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:255`)
+  - `35da84ba` calls HttpRequestBuilder.Build, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:257`)
+  - `9b7053bb` calls HttpRequestBuilder.Resource, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:257`)
+  - `4457fb4b` calls UTorrentProxy.BuildRequest, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:257`)
+  - `d2b10df0` calls IHttpClient.Execute, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262`)
+  - `197117af` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `cookies == null || authToken == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262`)
+  - `b49493ef` calls HttpResponse.GetCookies, only if `cookies == null || authToken == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:285`)
+    - `1f955d0e` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
+  - `6880c7c1` calls ICached.Set, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:287`)
+  - `59c0dbc2` calls ICached.Set, only if `cookies == null || authToken == null || reauthenticate` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:288`)
+  - `c89bfa81` calls HttpRequestBuilder.SetCookies (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:291`)
+  - `37970a90` calls HttpRequestBuilder.AddPrefixQueryParam (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:292`)
+- `e46373ad` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:208`)
+- `9868bcaa` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213`)
+- `9477bcc7` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213`)
+- `cd786458` calls UTorrentProxy.AuthenticateClient, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — as in step `49df9f18` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:221`)
+- `376400fb` calls HttpRequestBuilder.Build, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:223`)
+- `2afe1756` calls IHttpClient.Execute, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225`)
+- `ee106d46` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225`)
+- `a90a99f0` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:242`)
 
 ## Early exits
 
 - throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:229`)
 - throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:236`)
 - throws DownloadClientException, only if `ex.Status == WebExceptionStatus.TrustFailure` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:239`)
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 1 (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:275`)
-- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 1 (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:278`)
-- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:282`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `49df9f18` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:275`)
+- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `49df9f18` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:278`)
+- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step `49df9f18` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:282`)
 
 ## Scenarios
 

@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "80dfe5dc29fa",
-      "step": 1
+      "step": "9b796ce7"
     },
     {
       "ref": "40bac9214f17",
-      "step": 2
+      "step": "2b7841ed"
     },
     {
       "ref": "b0f929b2422a",
-      "step": 3
+      "step": "2dcc168e"
     },
     {
       "ref": "d4184d28036c",
-      "step": 4
+      "step": "d3d05c62"
     },
     {
       "ref": "7ee7a71167af",
-      "step": 5
+      "step": "09a79c08"
     }
   ],
   "name": "MonitoredEpisodeSpecification.IsSatisfiedBy",
@@ -60,26 +60,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "9b796ce7",
       "ref": "8ebc7f27fd36"
     },
     {
-      "n": 2,
+      "id": "2b7841ed",
       "ref": "04cdb934d44b"
     },
     {
-      "n": 3,
+      "id": "2dcc168e",
       "ref": "c91518f023b9"
     },
     {
-      "n": 4,
+      "id": "d3d05c62",
       "ref": "d9bdcbcc8c92"
     },
     {
-      "n": 5,
+      "id": "09a79c08",
       "ref": "418adc6f658f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

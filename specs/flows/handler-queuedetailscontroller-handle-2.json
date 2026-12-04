@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "7dadf0980429",
-      "step": 1
+      "step": "7054f367"
     }
   ],
   "name": "QueueDetailsController.Handle on NzbDrone.Core.Queue.ObsoleteQueueUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7054f367",
       "ref": "5f35116f38c4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

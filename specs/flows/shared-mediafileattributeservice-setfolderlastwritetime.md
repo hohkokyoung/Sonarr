@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls DiskProviderBase.FolderSetLastWriteTime, only if `OsInfo.IsWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:74`)
-  - 2. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:361`)
-  - 3. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:361`)
+- `b049c2c1` calls DiskProviderBase.FolderSetLastWriteTime, only if `OsInfo.IsWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:74`)
+  - `a7e403d0` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:361`)
+  - `7dabf2b0` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:361`)
 
 ## Scenarios
 

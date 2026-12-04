@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "7624679c4e9e",
-      "step": 2
+      "step": "3f798ea1"
     },
     {
       "ref": "1fd00e04bf5a",
-      "step": 3
+      "step": "18ff02a9"
     }
   ],
   "name": "XbmcMetadata.GetExistingWatchedStatus",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "39938f85",
       "ref": "7853a6a213d0"
     },
     {
-      "n": 2,
+      "id": "3f798ea1",
       "ref": "92f21599d3da"
     },
     {
-      "n": 3,
+      "id": "18ff02a9",
       "ref": "84ebc4ba26a7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

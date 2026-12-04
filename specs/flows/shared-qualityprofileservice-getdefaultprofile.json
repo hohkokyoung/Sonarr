@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "8b0c8c735965",
-      "step": 1
+      "step": "00982102"
     }
   ],
   "name": "QualityProfileService.GetDefaultProfile",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "00982102",
       "ref": "45c985b5b56f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

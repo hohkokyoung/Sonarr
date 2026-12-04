@@ -39,15 +39,15 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "50f36407",
       "ref": "91070afbfb84"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "50f36407",
+      "id": "58924a2c",
       "ref": "41da26503231"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

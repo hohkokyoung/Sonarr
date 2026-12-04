@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "6ac8dae4dd0d",
-      "step": 4
+      "step": "cb295f44"
     }
   ],
   "name": "TaskManager.Handle on NzbDrone.Core.Messaging.Events.CommandExecutedEvent",
@@ -48,23 +48,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "414ee3ec",
       "ref": "d388298d3c12"
     },
     {
-      "n": 2,
+      "id": "b5f2a35a",
       "ref": "2973674757f0"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "b5f2a35a",
+      "id": "13e94d13",
       "ref": "414f0509b7e0"
     },
     {
-      "n": 4,
+      "id": "cb295f44",
       "ref": "e88c68a35439"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

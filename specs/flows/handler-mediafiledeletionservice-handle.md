@@ -7,22 +7,22 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent is sent, `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:216`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent
-- **Shared steps:** 11–13 in [`part-0ac1538190a6`](pieces/part-0ac1538190a6.md); each part lists their guesses and links too
+- **Shared steps:** under `febb2f17` in [`part-b752eae3`](pieces/part-b752eae3.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls PathExtensions.GetParentPath, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:225`)
-- 2. calls PathExtensions.IsParentPath, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:227`)
-- 3. calls IDiskProvider.FolderExists, only if `while (seriesPath.IsParentPath(folder))` — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:229`)
-- 4. calls DiskProviderBase.RemoveEmptySubfolders, only if `_diskProvider.FolderExists(folder)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:231`)
-  - 5. calls DiskProviderBase.RemoveEmptySubfolders, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — goes back to step 4 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:540`)
-  - 6. calls EnumerableExtensions.Empty, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:542`)
-  - 7. deletes a file through Directory.Delete, only if `Directory.EnumerateFileSystemEntries(subdir).Empty()` — ends: file, deletes a file (Directory.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:546`)
-- 8. calls PathExtensions.GetParentPath, only if `while (seriesPath.IsParentPath(folder))` — as in step 1 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:234`)
-- 9. calls DiskProviderBase.RemoveEmptySubfolders, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:237`)
-- 10. calls DiskProviderBase.FolderEmpty, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:239`)
-  - steps 11–13: the same in other flows, written once in [`part-0ac1538190a6`](pieces/part-0ac1538190a6.md), where step 1 is step 11 here
-- 14. calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderEmpty(seriesPath)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:241`)
+- `d8ff79f1` calls PathExtensions.GetParentPath, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:225`)
+- `ad017429` calls PathExtensions.IsParentPath, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:227`)
+- `f15b79cd` calls IDiskProvider.FolderExists, only if `while (seriesPath.IsParentPath(folder))` — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:229`)
+- `e442b5d2` calls DiskProviderBase.RemoveEmptySubfolders, only if `_diskProvider.FolderExists(folder)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:231`)
+  - `4e7b0a28` calls DiskProviderBase.RemoveEmptySubfolders, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — goes back to step `e442b5d2` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:540`)
+  - `607279ee` calls EnumerableExtensions.Empty, only if `foreach (var subdir in Directory.EnumerateDirectories(path))` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:542`)
+  - `5dbeeebd` deletes a file through Directory.Delete, only if `Directory.EnumerateFileSystemEntries(subdir).Empty()` — ends: file, deletes a file (Directory.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:546`)
+- `639cd939` calls PathExtensions.GetParentPath, only if `while (seriesPath.IsParentPath(folder))` — as in step `d8ff79f1` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:234`)
+- `d528fac6` calls DiskProviderBase.RemoveEmptySubfolders, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) — as in step `e442b5d2` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:237`)
+- `febb2f17` calls DiskProviderBase.FolderEmpty, only if `!_configService.DeleteEmptyFolders || message.Reason == DeleteMediaFileReason.MissingFromDisk` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:239`)
+  - the steps under `febb2f17` are the same in other flows, written once in [`part-b752eae3`](pieces/part-b752eae3.md)
+- `f364e636` calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderEmpty(seriesPath)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:241`)
 
 ## Scenarios
 

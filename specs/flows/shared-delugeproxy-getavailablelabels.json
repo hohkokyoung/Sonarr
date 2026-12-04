@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "60eff9083b65",
-      "step": 1
+      "step": "cc280c9e"
     }
   ],
   "name": "DelugeProxy.GetAvailableLabels",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cc280c9e",
       "ref": "51d28387cb12"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

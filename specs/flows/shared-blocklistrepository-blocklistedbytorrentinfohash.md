@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
+- `4cd74f7c` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
 
 ## Scenarios
 

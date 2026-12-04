@@ -10,7 +10,7 @@
   "exits": [
     {
       "ref": "6843bd9f2ab9",
-      "step": 2
+      "step": "0ef12cb3"
     }
   ],
   "guesses": [],
@@ -22,27 +22,27 @@
   "links": [
     {
       "ref": "1fc41d17cbbc",
-      "step": 1
+      "step": "28c5a869"
     },
     {
       "ref": "cf965cde5b03",
-      "step": 5
+      "step": "b193a896"
     },
     {
       "ref": "aaabff6d63cc",
-      "step": 6
+      "step": "a2ae759b"
     },
     {
       "ref": "dc594cc31166",
-      "step": 7
+      "step": "5e4207e8"
     },
     {
       "ref": "4f4f8ec761a8",
-      "step": 8
+      "step": "a0ead453"
     },
     {
       "ref": "379d2a85a835",
-      "step": 9
+      "step": "36807e21"
     }
   ],
   "name": "SharedFolderResolver.RemapToFullPath",
@@ -89,49 +89,49 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "28c5a869",
       "ref": "fabd4503cedd"
     },
     {
-      "n": 2,
+      "id": "0ef12cb3",
       "ref": "f739313d08df"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "0ef12cb3",
+      "id": "0e6d7505",
       "ref": "5ded66d6413e"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "0e6d7505",
+      "id": "3427729b",
       "ref": "cf1e2cfb772a"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "3427729b",
+      "id": "b193a896",
       "ref": "5f7781b1a7cb"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "3427729b",
+      "id": "a2ae759b",
       "ref": "c5069f83c36b"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "3427729b",
+      "id": "5e4207e8",
       "ref": "1ba2deba4705"
     },
     {
-      "from": 4,
-      "n": 8,
+      "from": "3427729b",
+      "id": "a0ead453",
       "ref": "92d70c88d124"
     },
     {
-      "from": 4,
-      "n": 9,
+      "from": "3427729b",
+      "id": "36807e21",
       "ref": "9daf442fc510"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Updated` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V3/Series/SeriesController.cs:383`)
+- `2fb5fa49` calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Updated` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V3/Series/SeriesController.cs:383`)
 
 ## Scenarios
 

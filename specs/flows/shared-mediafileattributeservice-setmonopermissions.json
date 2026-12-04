@@ -24,29 +24,29 @@
   "guesses": [
     {
       "ref": "41d99435c3e8",
-      "step": 1
+      "step": "5a9f869e"
     },
     {
       "ref": "41d99435c3e8",
-      "step": 13
+      "step": "aa2c10c6"
     }
   ],
   "handled": [
     {
       "ref": "4b78a77b2fcc",
-      "step": 4
+      "step": "c45509d2"
     },
     {
       "ref": "8b57e8ea3fdb",
-      "step": 4
+      "step": "c45509d2"
     },
     {
       "ref": "5629cc6a3f2f",
-      "step": 4
+      "step": "c45509d2"
     },
     {
       "ref": "7fb95bde3bb0",
-      "step": 9
+      "step": "05ce53fe"
     }
   ],
   "home": "src/NzbDrone.Core/MediaFiles",
@@ -78,69 +78,69 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5a9f869e",
       "ref": "9331dbcababf"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "5a9f869e",
+      "id": "c07119b2",
       "ref": "c55127b9ef24"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "5a9f869e",
+      "id": "574b251d",
       "ref": "23b45b09a337"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "5a9f869e",
+      "id": "c45509d2",
       "ref": "27eaa15b0851"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "c45509d2",
+      "id": "e6178704",
       "ref": "9998e7a5dda7"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "c45509d2",
+      "id": "423e4bef",
       "ref": "b719c507df1f"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "c45509d2",
+      "id": "ae8e2141",
       "ref": "2d9a40a7c4ba"
     },
     {
-      "from": 4,
-      "n": 8,
+      "from": "c45509d2",
+      "id": "0aad5b9a",
       "ref": "1716d22634b6"
     },
     {
-      "from": 4,
-      "n": 9,
+      "from": "c45509d2",
+      "id": "05ce53fe",
       "ref": "ac4bfb2be09e"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "05ce53fe",
+      "id": "4604f996",
       "ref": "8c7e47d9831d"
     },
     {
-      "from": 4,
-      "n": 11,
+      "from": "c45509d2",
+      "id": "262c244c",
       "ref": "424412663df2"
     },
     {
-      "from": 4,
-      "n": 12,
+      "from": "c45509d2",
+      "id": "8542024d",
       "ref": "edd201b0a3e8"
     },
     {
-      "n": 13,
+      "id": "aa2c10c6",
       "ref": "195c568cb0d9"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

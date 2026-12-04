@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls QualityProfile.FirststAllowedQuality, only if `profile.UpgradeAllowed` is false (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:126`)
-- 2. calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:127`)
-  - 3. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:21`)
-  - 4. calls QualityProfile.GetIndex — as in step 3 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:22`)
-  - 5. calls QualityIndex.CompareTo (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:24`)
-- 6. calls UpgradableSpecification.IsRevisionUpgrade, only if `cutoffCompare < 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:134`)
-  - 7. calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `d5cb2824` calls QualityProfile.FirststAllowedQuality, only if `profile.UpgradeAllowed` is false (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:126`)
+- `071e8cd8` calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:127`)
+  - `7754c4d9` calls QualityProfile.GetIndex (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:21`)
+  - `c2453e4f` calls QualityProfile.GetIndex — as in step `7754c4d9` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:22`)
+  - `3e664969` calls QualityIndex.CompareTo (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:24`)
+- `77b0e495` calls UpgradableSpecification.IsRevisionUpgrade, only if `cutoffCompare < 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:134`)
+  - `bcaf5103` calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
 
 ## Scenarios
 

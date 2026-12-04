@@ -6,36 +6,36 @@
 - **Starts:** shared code, walked once for the flows that continue into it; entered where no mutation is started, so the requests its mutation hooks declare aren't followed (D316), at `frontend/src/Settings/useProviderSettings.ts:186`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 22–30 in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md); each part lists their guesses and links too
+- **Shared steps:** under `f5a867b0` in [`part-035d6989`](pieces/part-035d6989.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls useProviderWithDefault (`frontend/src/Settings/useProviderSettings.ts:191`)
-  - 2. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/useProviderSettings.ts:58`)
-- 3. calls usePendingChangesStore (`frontend/src/Settings/useProviderSettings.ts:195`)
-  - 4. calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
-- 5. calls usePendingFieldsStore (`frontend/src/Settings/useProviderSettings.ts:198`)
-- 6. calls useSaveProviderSettings (`frontend/src/Settings/useProviderSettings.ts:207`)
-  - 7. leaves fetchJson to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:111`)
-  - 8. declares GET (URL built at runtime), sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by a mutation hook, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:111`)
-  - 9. leaves getQueryPath to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:113`)
-  - 10. leaves getQueryString to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:114`)
-  - 11. leaves addOrUpdateQueryClientItem to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:125`)
-- 12. calls useTestProvider (`frontend/src/Settings/useProviderSettings.ts:210`)
-  - 13. declares POST {base}/api/v5/connection/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
-  - 14. declares POST {base}/api/v5/downloadclient/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
-  - 15. declares POST {base}/api/v5/importlist/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
-  - 16. declares POST {base}/api/v5/indexer/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
-  - 17. declares POST {base}/api/v5/metadata/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
-  - 18. leaves getQueryPath to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:160`)
-  - 19. leaves getQueryString to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:160`)
-- 20. calls isProviderWithFields (`frontend/src/Settings/useProviderSettings.ts:230`)
-- 21. calls selectSettings (`frontend/src/Settings/useProviderSettings.ts:255`)
-  - steps 22–30: the same in other flows, written once in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md), where step 1 is step 22 here
+- `2ac7fde1` calls useProviderWithDefault (`frontend/src/Settings/useProviderSettings.ts:191`)
+  - `185056c3` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/useProviderSettings.ts:58`)
+- `65f82359` calls usePendingChangesStore (`frontend/src/Settings/useProviderSettings.ts:195`)
+  - `ef4676f3` calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
+- `94d1f7ff` calls usePendingFieldsStore (`frontend/src/Settings/useProviderSettings.ts:198`)
+- `e5fc886b` calls useSaveProviderSettings (`frontend/src/Settings/useProviderSettings.ts:207`)
+  - `b592baa8` leaves fetchJson to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:111`)
+  - `a73ccd0b` declares GET (URL built at runtime), sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by a mutation hook, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:111`)
+  - `b1a3b131` leaves getQueryPath to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:113`)
+  - `decd26ea` leaves getQueryString to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:114`)
+  - `2da922eb` leaves addOrUpdateQueryClientItem to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:125`)
+- `f30aaa75` calls useTestProvider (`frontend/src/Settings/useProviderSettings.ts:210`)
+  - `6426d7a4` declares POST {base}/api/v5/connection/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
+  - `f79c78e8` declares POST {base}/api/v5/downloadclient/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
+  - `63a784d5` declares POST {base}/api/v5/importlist/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
+  - `4c4b0f75` declares POST {base}/api/v5/indexer/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
+  - `2d350828` declares POST {base}/api/v5/metadata/test, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:159`)
+  - `dfc2fcae` leaves getQueryPath to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:160`)
+  - `1573ad5f` leaves getQueryString to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:160`)
+- `34c2e448` calls isProviderWithFields (`frontend/src/Settings/useProviderSettings.ts:230`)
+- `f5a867b0` calls selectSettings (`frontend/src/Settings/useProviderSettings.ts:255`)
+  - the steps under `f5a867b0` are the same in other flows, written once in [`part-035d6989`](pieces/part-035d6989.md)
 
 ## Early exits
 
-- throws Error, only if `!provider`, in step 1 (`frontend/src/Settings/useProviderSettings.ts:68`)
+- throws Error, only if `!provider`, in step `2ac7fde1` (`frontend/src/Settings/useProviderSettings.ts:68`)
 
 ## Scenarios
 

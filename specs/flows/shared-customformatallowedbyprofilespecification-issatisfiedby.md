@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.ConcatToString, only if `score < minScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:26`)
-- 2. calls DownloadSpecDecision.Reject, only if `score < minScore` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:26`)
-- 3. calls EnumerableExtensions.ConcatToString, only if `score < minScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:29`)
-- 4. calls DownloadSpecDecision.Accept, only if `score < minScore` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:31`)
+- `e0b6206a` calls EnumerableExtensions.ConcatToString, only if `score < minScore` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:26`)
+- `e7cd2648` calls DownloadSpecDecision.Reject, only if `score < minScore` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:26`)
+- `44aa2798` calls EnumerableExtensions.ConcatToString, only if `score < minScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:29`)
+- `0ab887be` calls DownloadSpecDecision.Accept, only if `score < minScore` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/CustomFormatAllowedByProfileSpecification.cs:31`)
 
 ## Scenarios
 

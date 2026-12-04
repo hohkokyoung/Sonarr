@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:147`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–11 in [`part-5063fbca76a2`](pieces/part-5063fbca76a2.md); each part lists their guesses and links too
+- **Shared steps:** under `036b51da` in [`part-207cc6c3-cabe1c`](pieces/part-207cc6c3-cabe1c.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
 
 ## Checks
 
@@ -19,16 +19,16 @@
 
 ## Steps
 
-- 1. calls HadoukenProxy.AddTorrentUri (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:149`)
-  - 2. calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:57`)
-    - steps 3–11: the same in other flows, written once in [`part-5063fbca76a2`](pieces/part-5063fbca76a2.md), where step 1 is step 3 here
+- `6030f61e` calls HadoukenProxy.AddTorrentUri (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:149`)
+  - `036b51da` calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:57`)
+    - the steps under `036b51da` are the same in other flows, written once in [`part-207cc6c3-cabe1c`](pieces/part-207cc6c3-cabe1c.md)
 
 ## Early exits
 
-- throws DownloadClientException, only if `(HttpException ex)`, in step 2 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 2 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 2 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`)
-- throws DownloadClientException, only if `result.Error != null`, in step 2 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `036b51da` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `036b51da` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `036b51da` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`)
+- throws DownloadClientException, only if `result.Error != null`, in step `036b51da` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:57`)
+- `10daa5af` calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:57`)
 
 ## Scenarios
 

@@ -11,17 +11,17 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: handlers found by the event's type
-  - step 4: Sends TrackedDownloadRefreshedEvent, handled by ObsoleteQueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342)
-  - step 4: Sends TrackedDownloadRefreshedEvent, handled by QueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342)
+  - step `4e74193e`: Sends TrackedDownloadRefreshedEvent, handled by ObsoleteQueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342)
+  - step `4e74193e`: Sends TrackedDownloadRefreshedEvent, handled by QueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342)
 
 ## Steps
 
-- 1. calls TrackedDownloadService.SharesTitle (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:335`)
-  - 2. calls Parser.CleanSeriesTitle, only if `remoteEpisode.ParsedEpisodeInfo?.SeriesTitle` is set — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:401`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:403`)
-- 4. sends TrackedDownloadRefreshedEvent, only if `cachedItems.Any()` — ends: message, TrackedDownloadRefreshedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342`)
-- 5. calls TrackedDownloadService.GetTrackedDownloads, only if `cachedItems.Any()` — ends: hub, TrackedDownloadService.GetTrackedDownloads: shared code used by 11 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342`)
-- 6. calls IEventAggregator.PublishEvent, only if `cachedItems.Any()` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342`)
+- `a4d057aa` calls TrackedDownloadService.SharesTitle (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:335`)
+  - `3eaeae40` calls Parser.CleanSeriesTitle, only if `remoteEpisode.ParsedEpisodeInfo?.SeriesTitle` is set — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:401`)
+  - `622b6d30` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:403`)
+- `4e74193e` sends TrackedDownloadRefreshedEvent, only if `cachedItems.Any()` — ends: message, TrackedDownloadRefreshedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342`)
+- `efc5c71a` calls TrackedDownloadService.GetTrackedDownloads, only if `cachedItems.Any()` — ends: hub, TrackedDownloadService.GetTrackedDownloads: shared code used by 11 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342`)
+- `131c472c` calls IEventAggregator.PublishEvent, only if `cachedItems.Any()` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:342`)
 
 ## Scenarios
 

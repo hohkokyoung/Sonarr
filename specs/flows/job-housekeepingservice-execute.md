@@ -7,52 +7,52 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:9`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:9)
-- **Shared steps:** 14–17 in [`part-22d6a21b5445`](pieces/part-22d6a21b5445.md), 124–126 in [`part-0f6362cf74d3`](pieces/part-0f6362cf74d3.md); each part lists their guesses and links too
+- **Shared steps:** under `9321b8c7` in [`part-93263f11`](pieces/part-93263f11.md), under `cc0b776e` in [`part-dd8821f8`](pieces/part-dd8821f8.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 28 guesses, each because: one of 28: CleanupAbsolutePathMetadataFiles.Clean, CleanupAdditionalNamingSpecs.Clean, CleanupAdditionalUsers.Clean, CleanupCommandQueue.Clean, CleanupDownloadClientUnavailablePendingReleases.Clean, CleanupDuplicateMetadataFiles.Clean, CleanupExtraFilesInExcludedFolders.Clean, CleanupOldOidcLogouts.Clean, CleanupOrphanedBlocklist.Clean, CleanupOrphanedDownloadClientStatus.Clean, CleanupOrphanedEpisodeFiles.Clean, CleanupOrphanedEpisodes.Clean, CleanupOrphanedExtraFiles.Clean, CleanupOrphanedHistoryItems.Clean, CleanupOrphanedImportListStatus.Clean, CleanupOrphanedIndexerStatus.Clean, CleanupOrphanedMetadataFiles.Clean, CleanupOrphanedNotificationStatus.Clean, CleanupOrphanedPendingReleases.Clean, CleanupOrphanedSubtitleFiles.Clean, CleanupQualityProfileFormatItems.Clean, CleanupTemporaryUpdateFiles.Clean, CleanupUnusedTags.Clean, DeleteBadMediaCovers.Clean, FixFutureProviderStatusTimes.Clean, FixFutureRunScheduledTasks.Clean, TrimLogDatabase.Clean, UpdateCleanTitleForSeries.Clean; which one runs depends on the IHousekeepingTask the call is made on at run time
-  - step 2: calls CleanupAbsolutePathMetadataFiles.Clean
-  - step 6: calls CleanupAdditionalNamingSpecs.Clean
-  - step 9: calls CleanupAdditionalUsers.Clean
-  - step 12: calls CleanupCommandQueue.Clean
-  - step 18: calls CleanupDownloadClientUnavailablePendingReleases.Clean
-  - step 22: calls CleanupDuplicateMetadataFiles.Clean
-  - step 32: calls CleanupExtraFilesInExcludedFolders.Clean
-  - step 40: calls CleanupOldOidcLogouts.Clean
-  - step 43: calls CleanupOrphanedBlocklist.Clean
-  - step 46: calls CleanupOrphanedDownloadClientStatus.Clean
-  - step 49: calls CleanupOrphanedEpisodeFiles.Clean
-  - step 52: calls CleanupOrphanedEpisodes.Clean
-  - step 55: calls CleanupOrphanedExtraFiles.Clean
-  - step 65: calls CleanupOrphanedHistoryItems.Clean
-  - step 72: calls CleanupOrphanedImportListStatus.Clean
-  - step 75: calls CleanupOrphanedIndexerStatus.Clean
-  - step 78: calls CleanupOrphanedMetadataFiles.Clean
-  - step 88: calls CleanupOrphanedNotificationStatus.Clean
-  - step 91: calls CleanupOrphanedPendingReleases.Clean
-  - step 94: calls CleanupOrphanedSubtitleFiles.Clean
-  - step 104: calls CleanupQualityProfileFormatItems.Clean
-  - step 110: calls CleanupTemporaryUpdateFiles.Clean
-  - step 114: calls CleanupUnusedTags.Clean
-  - step 122: calls DeleteBadMediaCovers.Clean
-  - step 135: calls FixFutureProviderStatusTimes.Clean
-  - step 138: calls FixFutureRunScheduledTasks.Clean
-  - step 141: calls TrimLogDatabase.Clean
-  - step 155: calls UpdateCleanTitleForSeries.Clean
+  - step `3358442d`: calls CleanupAbsolutePathMetadataFiles.Clean
+  - step `b57f0c8b`: calls CleanupAdditionalNamingSpecs.Clean
+  - step `c2b76a88`: calls CleanupAdditionalUsers.Clean
+  - step `462dd07e`: calls CleanupCommandQueue.Clean
+  - step `807132e3`: calls CleanupDownloadClientUnavailablePendingReleases.Clean
+  - step `008e43b2`: calls CleanupDuplicateMetadataFiles.Clean
+  - step `2f25178e`: calls CleanupExtraFilesInExcludedFolders.Clean
+  - step `d6557d4b`: calls CleanupOldOidcLogouts.Clean
+  - step `56ccf45e`: calls CleanupOrphanedBlocklist.Clean
+  - step `4aae3ae0`: calls CleanupOrphanedDownloadClientStatus.Clean
+  - step `c9b43ebd`: calls CleanupOrphanedEpisodeFiles.Clean
+  - step `1cbbacfe`: calls CleanupOrphanedEpisodes.Clean
+  - step `ca76e7dd`: calls CleanupOrphanedExtraFiles.Clean
+  - step `9c71a31d`: calls CleanupOrphanedHistoryItems.Clean
+  - step `79068f7f`: calls CleanupOrphanedImportListStatus.Clean
+  - step `83f70109`: calls CleanupOrphanedIndexerStatus.Clean
+  - step `851c3aa5`: calls CleanupOrphanedMetadataFiles.Clean
+  - step `8d5564ba`: calls CleanupOrphanedNotificationStatus.Clean
+  - step `d2836f0f`: calls CleanupOrphanedPendingReleases.Clean
+  - step `413fd555`: calls CleanupOrphanedSubtitleFiles.Clean
+  - step `2c3a9e5d`: calls CleanupQualityProfileFormatItems.Clean
+  - step `b58309af`: calls CleanupTemporaryUpdateFiles.Clean
+  - step `0ecc79a4`: calls CleanupUnusedTags.Clean
+  - step `6df4f1db`: calls DeleteBadMediaCovers.Clean
+  - step `105ddeec`: calls FixFutureProviderStatusTimes.Clean
+  - step `0400d392`: calls FixFutureRunScheduledTasks.Clean
+  - step `e86fbd7d`: calls TrimLogDatabase.Clean
+  - step `c172d4ce`: calls UpdateCleanTitleForSeries.Clean
 - 🟡 12 guesses, each because: one of 3: Database.Vacuum, LogDatabase.Vacuum, MainDatabase.Vacuum; which one runs depends on the IDatabase the call is made on at run time
-  - step 145: calls Database.Vacuum
-  - step 147: calls LogDatabase.Vacuum
-  - step 148: calls Database.Vacuum
-  - step 149: calls LogDatabase.Vacuum
-  - step 150: calls MainDatabase.Vacuum
-  - step 151: calls Database.Vacuum
-  - step 152: calls LogDatabase.Vacuum
-  - step 153: calls MainDatabase.Vacuum
-  - step 154: calls MainDatabase.Vacuum
-  - step 159: calls Database.Vacuum
-  - step 160: calls LogDatabase.Vacuum
-  - step 161: calls MainDatabase.Vacuum
+  - step `00565818`: calls Database.Vacuum
+  - step `efa9720b`: calls LogDatabase.Vacuum
+  - step `78600731`: calls Database.Vacuum
+  - step `541dd525`: calls LogDatabase.Vacuum
+  - step `571686a0`: calls MainDatabase.Vacuum
+  - step `9698fc32`: calls Database.Vacuum
+  - step `9b15f93d`: calls LogDatabase.Vacuum
+  - step `ff296617`: calls MainDatabase.Vacuum
+  - step `8136837a`: calls MainDatabase.Vacuum
+  - step `5a71dc85`: calls Database.Vacuum
+  - step `bbd6bcd7`: calls LogDatabase.Vacuum
+  - step `07f83b81`: calls MainDatabase.Vacuum
 
 ## Checks
 
@@ -60,166 +60,166 @@
 
 ## Steps
 
-- 1. calls HousekeepingService.Clean (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:47`)
-  - 2. calls CleanupAbsolutePathMetadataFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 3. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAbsolutePathMetadataFiles.cs:17`)
-    - 4. calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAbsolutePathMetadataFiles.cs:20`)
-    - 5. calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` is false — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAbsolutePathMetadataFiles.cs:33`)
-  - 6. calls CleanupAdditionalNamingSpecs.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 7. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalNamingSpecs.cs:17`)
-    - 8. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalNamingSpecs.cs:18`)
-  - 9. calls CleanupAdditionalUsers.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 10. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalUsers.cs:17`)
-    - 11. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalUsers.cs:18`)
-  - 12. calls CleanupCommandQueue.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 13. calls CommandQueueManager.CleanCommands (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupCommandQueue.cs:16`)
-      - steps 14–17: the same in other flows, written once in [`part-22d6a21b5445`](pieces/part-22d6a21b5445.md), where step 1 is step 14 here
-  - 18. calls CleanupDownloadClientUnavailablePendingReleases.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 19. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDownloadClientUnavailablePendingReleases.cs:19`)
-    - 20. calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDownloadClientUnavailablePendingReleases.cs:23`)
-    - 21. calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` is false — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDownloadClientUnavailablePendingReleases.cs:34`)
-  - 22. calls CleanupDuplicateMetadataFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 23. calls CleanupDuplicateMetadataFiles.DeleteDuplicateSeriesMetadata (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:17`)
-      - 24. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:24`)
-      - 25. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:25`)
-    - 26. calls CleanupDuplicateMetadataFiles.DeleteDuplicateEpisodeMetadata (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:18`)
-      - 27. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:36`)
-      - 28. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:37`)
-    - 29. calls CleanupDuplicateMetadataFiles.DeleteDuplicateEpisodeImages (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:19`)
-      - 30. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:48`)
-      - 31. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:49`)
-  - 32. calls CleanupExtraFilesInExcludedFolders.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 33. calls SeriesService.GetAllSeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:25`)
-      - 34. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
-    - 35. reads ExtraFiles, only if `foreach (var series in allSeries)` — ends: database, ExtraFiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:29`)
-    - 36. calls DiskScanService.FilterPaths, only if `foreach (var series in allSeries)` (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:30`)
-      - 37. calls PathExtensions.GetRelativePath — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/DiskScanService.cs:234`)
-      - 38. calls PathExtensions.GetRelativePath, only if `filterExtras` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/DiskScanService.cs:240`)
-    - 39. saves ExtraFiles, only if `excludedExtraFiles.Any()` — ends: database, ExtraFiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:41`)
-  - 40. calls CleanupOldOidcLogouts.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 41. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOldOidcLogouts.cs:20`)
-    - 42. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOldOidcLogouts.cs:21`)
-  - 43. calls CleanupOrphanedBlocklist.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 44. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedBlocklist.cs:17`)
-    - 45. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedBlocklist.cs:18`)
-  - 46. calls CleanupOrphanedDownloadClientStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 47. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedDownloadClientStatus.cs:17`)
-    - 48. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedDownloadClientStatus.cs:19`)
-  - 49. calls CleanupOrphanedEpisodeFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 50. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodeFiles.cs:17`)
-    - 51. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodeFiles.cs:18`)
-  - 52. calls CleanupOrphanedEpisodes.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 53. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodes.cs:17`)
-    - 54. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodes.cs:18`)
-  - 55. calls CleanupOrphanedExtraFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 56. calls CleanupOrphanedExtraFiles.DeleteOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:17`)
-      - 57. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:24`)
-      - 58. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:25`)
-    - 59. calls CleanupOrphanedExtraFiles.DeleteOrphanedByEpisodeFile (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:18`)
-      - 60. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:35`)
-      - 61. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:36`)
-    - 62. calls CleanupOrphanedExtraFiles.DeleteWhereEpisodeFileIsZero (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:19`)
-      - 63. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:47`)
-      - 64. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:48`)
-  - 65. calls CleanupOrphanedHistoryItems.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 66. calls CleanupOrphanedHistoryItems.CleanupOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:17`)
-      - 67. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:23`)
-      - 68. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:24`)
-    - 69. calls CleanupOrphanedHistoryItems.CleanupOrphanedByEpisode (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:18`)
-      - 70. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:34`)
-      - 71. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:35`)
-  - 72. calls CleanupOrphanedImportListStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 73. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedImportListStatus.cs:17`)
-    - 74. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedImportListStatus.cs:18`)
-  - 75. calls CleanupOrphanedIndexerStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 76. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedIndexerStatus.cs:17`)
-    - 77. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedIndexerStatus.cs:18`)
-  - 78. calls CleanupOrphanedMetadataFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 79. calls CleanupOrphanedMetadataFiles.DeleteOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:17`)
-      - 80. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:24`)
-      - 81. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:25`)
-    - 82. calls CleanupOrphanedMetadataFiles.DeleteOrphanedByEpisodeFile (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:18`)
-      - 83. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:35`)
-      - 84. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:36`)
-    - 85. calls CleanupOrphanedMetadataFiles.DeleteWhereEpisodeFileIsZero (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:19`)
-      - 86. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:47`)
-      - 87. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:48`)
-  - 88. calls CleanupOrphanedNotificationStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 89. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedNotificationStatus.cs:17`)
-    - 90. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedNotificationStatus.cs:19`)
-  - 91. calls CleanupOrphanedPendingReleases.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 92. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedPendingReleases.cs:17`)
-    - 93. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedPendingReleases.cs:18`)
-  - 94. calls CleanupOrphanedSubtitleFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 95. calls CleanupOrphanedSubtitleFiles.DeleteOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:17`)
-      - 96. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:24`)
-      - 97. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:25`)
-    - 98. calls CleanupOrphanedSubtitleFiles.DeleteOrphanedByEpisodeFile (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:18`)
-      - 99. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:35`)
-      - 100. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:36`)
-    - 101. calls CleanupOrphanedSubtitleFiles.DeleteWhereEpisodeFileIsZero (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:19`)
-      - 102. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:47`)
-      - 103. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:48`)
-  - 104. calls CleanupQualityProfileFormatItems.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 105. reads CustomFormats — ends: database, CustomFormats (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:26`)
-    - 106. reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:27`)
-    - 107. calls EnumerableExtensions.None, only if `foreach (var customFormat in customFormats)` — ends: hub, EnumerableExtensions.None: shared code used by 10 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:46`)
-    - 108. calls EnumerableExtensions.Empty, only if `ids.Except(previousIds).Any() || previousIds.Except(ids).Any()` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:64`)
-    - 109. saves QualityProfiles, only if `updatedProfiles.Any()` — ends: database, QualityProfiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:77`)
-  - 110. calls CleanupTemporaryUpdateFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 111. calls PathExtensions.GetUpdateSandboxFolder (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupTemporaryUpdateFiles.cs:20`)
-    - 112. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupTemporaryUpdateFiles.cs:22`)
-    - 113. calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(updateSandboxFolder)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupTemporaryUpdateFiles.cs:24`)
-  - 114. calls CleanupUnusedTags.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 115. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:24`)
-    - 116. calls CleanupUnusedTags.GetUsedTags (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:30`)
-      - 117. calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:49`)
-    - 118. calls CleanupUnusedTags.GetAutoTaggingTagSpecificationTags (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:31`)
-      - 119. reads AutoTagging — ends: database, AutoTagging (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:60`)
-    - 120. calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:39`)
-    - 121. calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` is false — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:43`)
-  - 122. calls DeleteBadMediaCovers.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 123. calls SeriesService.GetAllSeriesPaths, only if `!_configService.CleanupMetadataImages` is false (an earlier guard) (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:40`)
-      - steps 124–126: the same in other flows, written once in [`part-0f6362cf74d3`](pieces/part-0f6362cf74d3.md), where step 1 is step 124 here
-    - 127. calls IExtraFileService.GetFilesBySeries, only if `foreach (var show in series)` — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:44`)
-    - 128. calls DeleteBadMediaCovers.IsValid, only if `foreach (var image in images)` (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:52`)
-      - 129. calls DiskProviderBase.OpenReadStream (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:78`)
-        - 130. calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:462`)
-    - 131. calls DeleteBadMediaCovers.DeleteMetadata, only if `!IsValid(path)` (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:55`)
-      - 132. calls ExtraFileService.Delete (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:70`)
-        - 133. calls IBasicRepository.Delete — ends: hub, IBasicRepository.Delete: shared code used by 16 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:90`)
-      - 134. calls IDiskProvider.DeleteFile — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:71`)
-  - 135. calls FixFutureProviderStatusTimes.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 136. calls IBasicRepository.All — ends: hub, IBasicRepository.All: shared code used by 38 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureProviderStatusTimes.cs:21`)
-    - 137. calls IBasicRepository.UpdateMany — ends: hub, IBasicRepository.UpdateMany: shared code used by 19 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureProviderStatusTimes.cs:54`)
-  - 138. calls FixFutureRunScheduledTasks.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 139. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureRunScheduledTasks.cs:27`)
-    - 140. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureRunScheduledTasks.cs:28`)
-  - 141. calls TrimLogDatabase.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 142. calls LogRepository.Trim, only if `!_configFileProvider.LogDbEnabled` is false (an earlier guard) (`src/NzbDrone.Core/Housekeeping/Housekeepers/TrimLogDatabase.cs:24`)
-      - 143. saves Logs — ends: database, Logs (`src/NzbDrone.Core/Instrumentation/LogRepository.cs:22`)
-      - 144. calls BasicRepository.Vacuum (`src/NzbDrone.Core/Instrumentation/LogRepository.cs:23`)
-        - 145. calls Database.Vacuum 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:341`)
-          - 146. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Database.cs:76`)
-        - 147. calls LogDatabase.Vacuum 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:341`)
-          - 148. calls Database.Vacuum 🟡 — as in step 145 (`src/NzbDrone.Core/Datastore/LogDatabase.cs:34`)
-          - 149. calls LogDatabase.Vacuum 🟡 — goes back to step 147 (`src/NzbDrone.Core/Datastore/LogDatabase.cs:34`)
-          - 150. calls MainDatabase.Vacuum 🟡 (`src/NzbDrone.Core/Datastore/LogDatabase.cs:34`)
-            - 151. calls Database.Vacuum 🟡 — as in step 145 (`src/NzbDrone.Core/Datastore/MainDatabase.cs:43`)
-            - 152. calls LogDatabase.Vacuum 🟡 — goes back to step 147 (`src/NzbDrone.Core/Datastore/MainDatabase.cs:43`)
-            - 153. calls MainDatabase.Vacuum 🟡 — goes back to step 150 (`src/NzbDrone.Core/Datastore/MainDatabase.cs:43`)
-        - 154. calls MainDatabase.Vacuum 🟡 — as in step 150 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:341`)
-  - 155. calls UpdateCleanTitleForSeries.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
-    - 156. reads Series — ends: database, Series (`src/NzbDrone.Core/Housekeeping/Housekeepers/UpdateCleanTitleForSeries.cs:18`)
-    - 157. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/UpdateCleanTitleForSeries.cs:22`)
-    - 158. saves Series, only if `s.CleanTitle != cleanTitle` — ends: database, Series (`src/NzbDrone.Core/Housekeeping/Housekeepers/UpdateCleanTitleForSeries.cs:26`)
-  - 159. calls Database.Vacuum 🟡 — as in step 145 (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:42`)
-  - 160. calls LogDatabase.Vacuum 🟡 — as in step 147 (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:42`)
-  - 161. calls MainDatabase.Vacuum 🟡 — as in step 150 (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:42`)
+- `0f3e18b0` calls HousekeepingService.Clean (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:47`)
+  - `3358442d` calls CleanupAbsolutePathMetadataFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `92356101` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAbsolutePathMetadataFiles.cs:17`)
+    - `67432048` calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAbsolutePathMetadataFiles.cs:20`)
+    - `f2a21213` calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` is false — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAbsolutePathMetadataFiles.cs:33`)
+  - `b57f0c8b` calls CleanupAdditionalNamingSpecs.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `79d7ff80` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalNamingSpecs.cs:17`)
+    - `695c92a2` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalNamingSpecs.cs:18`)
+  - `c2b76a88` calls CleanupAdditionalUsers.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `75084ad4` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalUsers.cs:17`)
+    - `7358f3be` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupAdditionalUsers.cs:18`)
+  - `462dd07e` calls CleanupCommandQueue.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `9321b8c7` calls CommandQueueManager.CleanCommands (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupCommandQueue.cs:16`)
+      - the steps under `9321b8c7` are the same in other flows, written once in [`part-93263f11`](pieces/part-93263f11.md)
+  - `807132e3` calls CleanupDownloadClientUnavailablePendingReleases.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `6abed685` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDownloadClientUnavailablePendingReleases.cs:19`)
+    - `8e45e1e5` calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDownloadClientUnavailablePendingReleases.cs:23`)
+    - `39be3b60` calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` is false — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDownloadClientUnavailablePendingReleases.cs:34`)
+  - `008e43b2` calls CleanupDuplicateMetadataFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `c96e7912` calls CleanupDuplicateMetadataFiles.DeleteDuplicateSeriesMetadata (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:17`)
+      - `d0d3e17c` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:24`)
+      - `068a26ab` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:25`)
+    - `5d62165c` calls CleanupDuplicateMetadataFiles.DeleteDuplicateEpisodeMetadata (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:18`)
+      - `ed081334` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:36`)
+      - `4b0b0cbe` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:37`)
+    - `3306ad8c` calls CleanupDuplicateMetadataFiles.DeleteDuplicateEpisodeImages (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:19`)
+      - `2718324f` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:48`)
+      - `f1b1e3e9` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupDuplicateMetadataFiles.cs:49`)
+  - `2f25178e` calls CleanupExtraFilesInExcludedFolders.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `2a92f59d` calls SeriesService.GetAllSeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:25`)
+      - `32d52e7f` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
+    - `8afea973` reads ExtraFiles, only if `foreach (var series in allSeries)` — ends: database, ExtraFiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:29`)
+    - `a6cc8048` calls DiskScanService.FilterPaths, only if `foreach (var series in allSeries)` (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:30`)
+      - `7b5bae87` calls PathExtensions.GetRelativePath — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/DiskScanService.cs:234`)
+      - `84a0e62a` calls PathExtensions.GetRelativePath, only if `filterExtras` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/DiskScanService.cs:240`)
+    - `9cc7ed76` saves ExtraFiles, only if `excludedExtraFiles.Any()` — ends: database, ExtraFiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupExtraFilesInExcludedFolders.cs:41`)
+  - `d6557d4b` calls CleanupOldOidcLogouts.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `d66a8143` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOldOidcLogouts.cs:20`)
+    - `4776db2e` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOldOidcLogouts.cs:21`)
+  - `56ccf45e` calls CleanupOrphanedBlocklist.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `386ec82b` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedBlocklist.cs:17`)
+    - `3eb1e020` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedBlocklist.cs:18`)
+  - `4aae3ae0` calls CleanupOrphanedDownloadClientStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `c3dba3ba` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedDownloadClientStatus.cs:17`)
+    - `b1ea1948` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedDownloadClientStatus.cs:19`)
+  - `c9b43ebd` calls CleanupOrphanedEpisodeFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `baea6d32` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodeFiles.cs:17`)
+    - `b838091a` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodeFiles.cs:18`)
+  - `1cbbacfe` calls CleanupOrphanedEpisodes.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `4adde082` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodes.cs:17`)
+    - `248dece3` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedEpisodes.cs:18`)
+  - `ca76e7dd` calls CleanupOrphanedExtraFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `d2f72a6f` calls CleanupOrphanedExtraFiles.DeleteOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:17`)
+      - `9106640e` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:24`)
+      - `d41bfa05` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:25`)
+    - `f5134073` calls CleanupOrphanedExtraFiles.DeleteOrphanedByEpisodeFile (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:18`)
+      - `920455d4` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:35`)
+      - `f2fe402f` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:36`)
+    - `faf9c03a` calls CleanupOrphanedExtraFiles.DeleteWhereEpisodeFileIsZero (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:19`)
+      - `30565cf2` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:47`)
+      - `dbfee5d6` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedExtraFiles.cs:48`)
+  - `9c71a31d` calls CleanupOrphanedHistoryItems.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `a75ae1f7` calls CleanupOrphanedHistoryItems.CleanupOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:17`)
+      - `ea8d6bd3` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:23`)
+      - `756054a6` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:24`)
+    - `5cfffa45` calls CleanupOrphanedHistoryItems.CleanupOrphanedByEpisode (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:18`)
+      - `1c2b71f9` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:34`)
+      - `9cab2a51` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedHistoryItems.cs:35`)
+  - `79068f7f` calls CleanupOrphanedImportListStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `b2edd5ae` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedImportListStatus.cs:17`)
+    - `b05dddf9` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedImportListStatus.cs:18`)
+  - `83f70109` calls CleanupOrphanedIndexerStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `44c67c58` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedIndexerStatus.cs:17`)
+    - `402f2a00` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedIndexerStatus.cs:18`)
+  - `851c3aa5` calls CleanupOrphanedMetadataFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `bc4a78c9` calls CleanupOrphanedMetadataFiles.DeleteOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:17`)
+      - `83bf5fe9` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:24`)
+      - `abdb8ff6` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:25`)
+    - `3d7d6720` calls CleanupOrphanedMetadataFiles.DeleteOrphanedByEpisodeFile (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:18`)
+      - `b8c9585e` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:35`)
+      - `dff94b1d` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:36`)
+    - `82011f51` calls CleanupOrphanedMetadataFiles.DeleteWhereEpisodeFileIsZero (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:19`)
+      - `81b4e812` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:47`)
+      - `442e5080` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedMetadataFiles.cs:48`)
+  - `8d5564ba` calls CleanupOrphanedNotificationStatus.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `6c3ac76b` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedNotificationStatus.cs:17`)
+    - `ccfaf4a3` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedNotificationStatus.cs:19`)
+  - `d2836f0f` calls CleanupOrphanedPendingReleases.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `ef2a4786` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedPendingReleases.cs:17`)
+    - `14a09ba8` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedPendingReleases.cs:18`)
+  - `413fd555` calls CleanupOrphanedSubtitleFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `e5cafbff` calls CleanupOrphanedSubtitleFiles.DeleteOrphanedBySeries (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:17`)
+      - `1ec55393` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:24`)
+      - `9c771b75` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:25`)
+    - `3c132ac9` calls CleanupOrphanedSubtitleFiles.DeleteOrphanedByEpisodeFile (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:18`)
+      - `ead5f312` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:35`)
+      - `a5c3456e` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:36`)
+    - `c387f660` calls CleanupOrphanedSubtitleFiles.DeleteWhereEpisodeFileIsZero (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:19`)
+      - `fd270a12` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:47`)
+      - `76274854` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupOrphanedSubtitleFiles.cs:48`)
+  - `2c3a9e5d` calls CleanupQualityProfileFormatItems.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `03bfe93e` reads CustomFormats — ends: database, CustomFormats (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:26`)
+    - `6ec1e814` reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:27`)
+    - `b49d3d65` calls EnumerableExtensions.None, only if `foreach (var customFormat in customFormats)` — ends: hub, EnumerableExtensions.None: shared code used by 10 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:46`)
+    - `1e317b0f` calls EnumerableExtensions.Empty, only if `ids.Except(previousIds).Any() || previousIds.Except(ids).Any()` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:64`)
+    - `e1eede89` saves QualityProfiles, only if `updatedProfiles.Any()` — ends: database, QualityProfiles (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupQualityProfileFormatItems.cs:77`)
+  - `b58309af` calls CleanupTemporaryUpdateFiles.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `fe79b725` calls PathExtensions.GetUpdateSandboxFolder (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupTemporaryUpdateFiles.cs:20`)
+    - `827388ef` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupTemporaryUpdateFiles.cs:22`)
+    - `132a200f` calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(updateSandboxFolder)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupTemporaryUpdateFiles.cs:24`)
+  - `0ecc79a4` calls CleanupUnusedTags.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `c1731ec0` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:24`)
+    - `3b97bd09` calls CleanupUnusedTags.GetUsedTags (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:30`)
+      - `5fef876e` calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:49`)
+    - `79462627` calls CleanupUnusedTags.GetAutoTaggingTagSpecificationTags (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:31`)
+      - `67765571` reads AutoTagging — ends: database, AutoTagging (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:60`)
+    - `7e793e50` calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:39`)
+    - `2f6cc612` calls SqlMapper.Execute in the package Dapper, only if `_database.DatabaseType == DatabaseType.PostgreSQL` is false — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/CleanupUnusedTags.cs:43`)
+  - `6df4f1db` calls DeleteBadMediaCovers.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `cc0b776e` calls SeriesService.GetAllSeriesPaths, only if `!_configService.CleanupMetadataImages` is false (an earlier guard) (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:40`)
+      - the steps under `cc0b776e` are the same in other flows, written once in [`part-dd8821f8`](pieces/part-dd8821f8.md)
+    - `339ceb29` calls IExtraFileService.GetFilesBySeries, only if `foreach (var show in series)` — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:44`)
+    - `79955294` calls DeleteBadMediaCovers.IsValid, only if `foreach (var image in images)` (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:52`)
+      - `80f91b0b` calls DiskProviderBase.OpenReadStream (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:78`)
+        - `e5db97e8` calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:462`)
+    - `2a3b1735` calls DeleteBadMediaCovers.DeleteMetadata, only if `!IsValid(path)` (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:55`)
+      - `8c2b1cee` calls ExtraFileService.Delete (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:70`)
+        - `1c3c60f8` calls IBasicRepository.Delete — ends: hub, IBasicRepository.Delete: shared code used by 16 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:90`)
+      - `046839b6` calls IDiskProvider.DeleteFile — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:71`)
+  - `105ddeec` calls FixFutureProviderStatusTimes.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `a2d0b487` calls IBasicRepository.All — ends: hub, IBasicRepository.All: shared code used by 38 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureProviderStatusTimes.cs:21`)
+    - `457f9222` calls IBasicRepository.UpdateMany — ends: hub, IBasicRepository.UpdateMany: shared code used by 19 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureProviderStatusTimes.cs:54`)
+  - `0400d392` calls FixFutureRunScheduledTasks.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `69ac2ea7` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureRunScheduledTasks.cs:27`)
+    - `7c1bbb21` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Housekeeping/Housekeepers/FixFutureRunScheduledTasks.cs:28`)
+  - `e86fbd7d` calls TrimLogDatabase.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `a97ae55d` calls LogRepository.Trim, only if `!_configFileProvider.LogDbEnabled` is false (an earlier guard) (`src/NzbDrone.Core/Housekeeping/Housekeepers/TrimLogDatabase.cs:24`)
+      - `4ee077ff` saves Logs — ends: database, Logs (`src/NzbDrone.Core/Instrumentation/LogRepository.cs:22`)
+      - `511b06fc` calls BasicRepository.Vacuum (`src/NzbDrone.Core/Instrumentation/LogRepository.cs:23`)
+        - `00565818` calls Database.Vacuum 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:341`)
+          - `1485b019` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Database.cs:76`)
+        - `efa9720b` calls LogDatabase.Vacuum 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:341`)
+          - `78600731` calls Database.Vacuum 🟡 — as in step `00565818` (`src/NzbDrone.Core/Datastore/LogDatabase.cs:34`)
+          - `541dd525` calls LogDatabase.Vacuum 🟡 — goes back to step `efa9720b` (`src/NzbDrone.Core/Datastore/LogDatabase.cs:34`)
+          - `571686a0` calls MainDatabase.Vacuum 🟡 (`src/NzbDrone.Core/Datastore/LogDatabase.cs:34`)
+            - `9698fc32` calls Database.Vacuum 🟡 — as in step `00565818` (`src/NzbDrone.Core/Datastore/MainDatabase.cs:43`)
+            - `9b15f93d` calls LogDatabase.Vacuum 🟡 — goes back to step `efa9720b` (`src/NzbDrone.Core/Datastore/MainDatabase.cs:43`)
+            - `ff296617` calls MainDatabase.Vacuum 🟡 — goes back to step `571686a0` (`src/NzbDrone.Core/Datastore/MainDatabase.cs:43`)
+        - `8136837a` calls MainDatabase.Vacuum 🟡 — as in step `571686a0` (`src/NzbDrone.Core/Datastore/BasicRepository.cs:341`)
+  - `c172d4ce` calls UpdateCleanTitleForSeries.Clean 🟡, only if `foreach (var housekeeper in _housekeepers)` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:31`)
+    - `b3f8021a` reads Series — ends: database, Series (`src/NzbDrone.Core/Housekeeping/Housekeepers/UpdateCleanTitleForSeries.cs:18`)
+    - `fe87317c` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Housekeeping/Housekeepers/UpdateCleanTitleForSeries.cs:22`)
+    - `88f573cf` saves Series, only if `s.CleanTitle != cleanTitle` — ends: database, Series (`src/NzbDrone.Core/Housekeeping/Housekeepers/UpdateCleanTitleForSeries.cs:26`)
+  - `5a71dc85` calls Database.Vacuum 🟡 — as in step `00565818` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:42`)
+  - `bbd6bcd7` calls LogDatabase.Vacuum 🟡 — as in step `efa9720b` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:42`)
+  - `07f83b81` calls MainDatabase.Vacuum 🟡 — as in step `571686a0` (`src/NzbDrone.Core/Housekeeping/HousekeepingService.cs:42`)
 
 ## Handled errors
 
-- throws FileNotFoundException, in step 129 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`), caught by `src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:58`
+- throws FileNotFoundException, in step `80f91b0b` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`), caught by `src/NzbDrone.Core/Housekeeping/Housekeepers/DeleteBadMediaCovers.cs:58`
 
 ## Scenarios
 

@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "7f25d6809314",
-      "step": 1
+      "step": "615fd5d9"
     }
   ],
   "name": "DownloadMonitoringService.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "615fd5d9",
       "ref": "e516dcaad825"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

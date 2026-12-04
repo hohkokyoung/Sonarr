@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/DiskProviderBase.cs:308`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–10 in [`part-371b18b5fa9d`](pieces/part-371b18b5fa9d.md); each part lists their guesses and links too
+- **Shared steps:** under `84f0f4e9` in [`part-6aa5de30`](pieces/part-6aa5de30.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:310`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:310`)
-- 3. calls DiskProviderBase.GetFiles — ends: hub, DiskProviderBase.GetFiles: shared code used by 26 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:312`)
-- 4. calls DiskProviderBase.EmptyFolder, only if `while (attempts < 3 && files.Any())` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:320`)
-  - steps 5–10: the same in other flows, written once in [`part-371b18b5fa9d`](pieces/part-371b18b5fa9d.md), where step 1 is step 5 here
-- 11. calls DiskProviderBase.GetFiles, only if `while (attempts < 3 && files.Any())` — ends: hub, DiskProviderBase.GetFiles: shared code used by 26 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:322`)
-- 12. calls DiskProviderBase.GetFiles, only if `while (attempts < 3 && files.Any())` — ends: hub, DiskProviderBase.GetFiles: shared code used by 26 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:330`)
-- 13. deletes a file through Directory.Delete — ends: file, deletes a file (Directory.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:333`)
+- `33c90425` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:310`)
+- `0f55e79e` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:310`)
+- `1caa0047` calls DiskProviderBase.GetFiles — ends: hub, DiskProviderBase.GetFiles: shared code used by 26 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:312`)
+- `84f0f4e9` calls DiskProviderBase.EmptyFolder, only if `while (attempts < 3 && files.Any())` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:320`)
+  - the steps under `84f0f4e9` are the same in other flows, written once in [`part-6aa5de30`](pieces/part-6aa5de30.md)
+- `982515a8` calls DiskProviderBase.GetFiles, only if `while (attempts < 3 && files.Any())` — ends: hub, DiskProviderBase.GetFiles: shared code used by 26 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:322`)
+- `60361133` calls DiskProviderBase.GetFiles, only if `while (attempts < 3 && files.Any())` — ends: hub, DiskProviderBase.GetFiles: shared code used by 26 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:330`)
+- `7f7f6993` deletes a file through Directory.Delete — ends: file, deletes a file (Directory.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:333`)
 
 ## Scenarios
 

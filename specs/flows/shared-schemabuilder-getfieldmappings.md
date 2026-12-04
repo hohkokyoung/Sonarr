@@ -6,52 +6,52 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:88`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 27–33 in [`part-6c541a674bb0`](pieces/part-6c541a674bb0.md); each part lists their guesses and links too
+- **Shared steps:** under `0c2e14d6` in [`part-1a9e32c5`](pieces/part-1a9e32c5.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 21: makes an instance of a type it is given, as ISelectOptionsConverter: one of 3: LanguageFieldConverter, OriginalLanguageFieldConverter, RealLanguageFieldConverter; which one runs depends on the type it is given at run time
+- 🟡 step `311b40c7`: makes an instance of a type it is given, as ISelectOptionsConverter: one of 3: LanguageFieldConverter, OriginalLanguageFieldConverter, RealLanguageFieldConverter; which one runs depends on the type it is given at run time
 - 🟡 3 guesses, each because: one of 3: LanguageFieldConverter.GetSelectOptions, OriginalLanguageFieldConverter.GetSelectOptions, RealLanguageFieldConverter.GetSelectOptions; which one runs depends on the ISelectOptionsConverter the call is made on at run time
-  - step 22: calls LanguageFieldConverter.GetSelectOptions
-  - step 23: calls OriginalLanguageFieldConverter.GetSelectOptions
-  - step 24: calls RealLanguageFieldConverter.GetSelectOptions
+  - step `31372a6e`: calls LanguageFieldConverter.GetSelectOptions
+  - step `4c99ecaf`: calls OriginalLanguageFieldConverter.GetSelectOptions
+  - step `68200576`: calls RealLanguageFieldConverter.GetSelectOptions
 
 ## Steps
 
-- 1. calls SchemaBuilder.GetFieldMapping, only if `!_mappings.TryGetValue(type, out var result)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:94`)
-  - 2. calls SchemaBuilder.GetProperties (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:112`)
-    - 3. calls ReflectionExtensions.GetAttribute (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:192`)
-  - 4. calls ReflectionExtensions.IsSimpleType, only if `foreach (var property in GetProperties(type))` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:115`)
-  - 5. calls StringExtensions.IsNotNullOrWhiteSpace, only if `propertyInfo.PropertyType.IsSimpleType()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:119`)
-  - 6. calls ILocalizationService.GetLocalizedString, only if `fieldAttribute.Label.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:120`)
-  - 7. calls SchemaBuilder.GetTokens, only if `fieldAttribute.Label.IsNotNullOrWhiteSpace()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:121`)
-  - 8. calls StringExtensions.IsNotNullOrWhiteSpace, only if `propertyInfo.PropertyType.IsSimpleType()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:123`)
-  - 9. calls ILocalizationService.GetLocalizedString, only if `fieldAttribute.HelpText.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:124`)
-  - 10. calls SchemaBuilder.GetTokens, only if `fieldAttribute.HelpText.IsNotNullOrWhiteSpace()` — as in step 7 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:125`)
-  - 11. calls StringExtensions.IsNotNullOrWhiteSpace, only if `propertyInfo.PropertyType.IsSimpleType()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:127`)
-  - 12. calls ILocalizationService.GetLocalizedString, only if `fieldAttribute.HelpTextWarning.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:128`)
-  - 13. calls SchemaBuilder.GetTokens, only if `fieldAttribute.HelpTextWarning.IsNotNullOrWhiteSpace()` — as in step 7 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:129`)
-  - 14. calls SchemaBuilder.GetCamelCaseName, only if `propertyInfo.PropertyType.IsSimpleType()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:134`)
-  - 15. calls StringExtensions.FirstCharToLower, only if `propertyInfo.PropertyType.IsSimpleType()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:142`)
-  - 16. calls StringExtensions.IsNotNullOrWhiteSpace, only if `fieldAttribute.Type is FieldType.Select or FieldType.TagSelect` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:150`)
-  - 17. calls SchemaBuilder.GetSelectOptions, only if `fieldAttribute.SelectOptionsProviderAction.IsNotNullOrWhiteSpace()` is false (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:156`)
-    - 18. calls StringExtensions.IsNotNullOrWhiteSpace, only if `attrib != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:231`)
-    - 19. calls ILocalizationService.GetLocalizedString, only if `attrib.Label.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:232`)
-    - 20. calls SchemaBuilder.GetTokens, only if `attrib.Label.IsNotNullOrWhiteSpace()` — as in step 7 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:233`)
-    - 21. makes an instance of a type it is given, as ISelectOptionsConverter 🟡 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:258`)
-    - 22. calls LanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
-    - 23. calls OriginalLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
-    - 24. calls RealLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
-  - 25. calls StringExtensions.FirstCharToLower, only if `fieldAttribute.Hidden != HiddenType.Visible` — as in step 15 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:162`)
-  - 26. calls SchemaBuilder.GetValueConverter, only if `propertyInfo.PropertyType.IsSimpleType()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:170`)
-    - steps 27–33: the same in other flows, written once in [`part-6c541a674bb0`](pieces/part-6c541a674bb0.md), where step 1 is step 27 here
-  - 34. calls SchemaBuilder.GetCamelCaseName, only if `propertyInfo.PropertyType.IsSimpleType()` is false — as in step 14 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:182`)
-  - 35. calls SchemaBuilder.GetFieldMapping, only if `propertyInfo.PropertyType.IsSimpleType()` is false — goes back to step 1 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:182`)
+- `5d232981` calls SchemaBuilder.GetFieldMapping, only if `!_mappings.TryGetValue(type, out var result)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:94`)
+  - `8512a3b9` calls SchemaBuilder.GetProperties (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:112`)
+    - `a9423c96` calls ReflectionExtensions.GetAttribute (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:192`)
+  - `569e060a` calls ReflectionExtensions.IsSimpleType, only if `foreach (var property in GetProperties(type))` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:115`)
+  - `83bca80e` calls StringExtensions.IsNotNullOrWhiteSpace, only if `propertyInfo.PropertyType.IsSimpleType()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:119`)
+  - `ae23a1d4` calls ILocalizationService.GetLocalizedString, only if `fieldAttribute.Label.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:120`)
+  - `7780159e` calls SchemaBuilder.GetTokens, only if `fieldAttribute.Label.IsNotNullOrWhiteSpace()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:121`)
+  - `b106822c` calls StringExtensions.IsNotNullOrWhiteSpace, only if `propertyInfo.PropertyType.IsSimpleType()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:123`)
+  - `38a9a7f4` calls ILocalizationService.GetLocalizedString, only if `fieldAttribute.HelpText.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:124`)
+  - `258fa7b7` calls SchemaBuilder.GetTokens, only if `fieldAttribute.HelpText.IsNotNullOrWhiteSpace()` — as in step `7780159e` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:125`)
+  - `04e94ebf` calls StringExtensions.IsNotNullOrWhiteSpace, only if `propertyInfo.PropertyType.IsSimpleType()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:127`)
+  - `1cdafcb2` calls ILocalizationService.GetLocalizedString, only if `fieldAttribute.HelpTextWarning.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:128`)
+  - `730b4baf` calls SchemaBuilder.GetTokens, only if `fieldAttribute.HelpTextWarning.IsNotNullOrWhiteSpace()` — as in step `7780159e` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:129`)
+  - `faf35876` calls SchemaBuilder.GetCamelCaseName, only if `propertyInfo.PropertyType.IsSimpleType()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:134`)
+  - `d30b73b2` calls StringExtensions.FirstCharToLower, only if `propertyInfo.PropertyType.IsSimpleType()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:142`)
+  - `460f019a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `fieldAttribute.Type is FieldType.Select or FieldType.TagSelect` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:150`)
+  - `82f431fc` calls SchemaBuilder.GetSelectOptions, only if `fieldAttribute.SelectOptionsProviderAction.IsNotNullOrWhiteSpace()` is false (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:156`)
+    - `3bb8c89a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `attrib != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:231`)
+    - `2e1076be` calls ILocalizationService.GetLocalizedString, only if `attrib.Label.IsNotNullOrWhiteSpace()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:232`)
+    - `a12a2b49` calls SchemaBuilder.GetTokens, only if `attrib.Label.IsNotNullOrWhiteSpace()` — as in step `7780159e` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:233`)
+    - `311b40c7` makes an instance of a type it is given, as ISelectOptionsConverter 🟡 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:258`)
+    - `31372a6e` calls LanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
+    - `4c99ecaf` calls OriginalLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
+    - `68200576` calls RealLanguageFieldConverter.GetSelectOptions 🟡, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:259`)
+  - `58066044` calls StringExtensions.FirstCharToLower, only if `fieldAttribute.Hidden != HiddenType.Visible` — as in step `d30b73b2` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:162`)
+  - `0c2e14d6` calls SchemaBuilder.GetValueConverter, only if `propertyInfo.PropertyType.IsSimpleType()` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:170`)
+    - the steps under `0c2e14d6` are the same in other flows, written once in [`part-1a9e32c5`](pieces/part-1a9e32c5.md)
+  - `8c7a8990` calls SchemaBuilder.GetCamelCaseName, only if `propertyInfo.PropertyType.IsSimpleType()` is false — as in step `faf35876` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:182`)
+  - `4c259d28` calls SchemaBuilder.GetFieldMapping, only if `propertyInfo.PropertyType.IsSimpleType()` is false — goes back to step `5d232981` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:182`)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 3 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 17 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

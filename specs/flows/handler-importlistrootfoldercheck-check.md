@@ -10,17 +10,17 @@
 
 ## Steps
 
-- 1. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:38`)
-- 2. calls RootFolderService.All (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:39`)
-  - 3. reads RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:67`)
-- 4. calls StringExtensions.IsNullOrWhiteSpace, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:54`)
-- 5. calls PathExtensions.IsPathValid, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:55`)
-- 6. calls PathExtensions.PathEquals, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:56`)
-- 7. calls IDiskProvider.FolderExists, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:57`)
-- 8. calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:72`)
-- 9. calls ImportListRootFolderCheck.FormatRootFolder, only if `missingRootFolders.Count == 1` (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:74`)
-- 10. calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:82`)
-- 11. calls ImportListRootFolderCheck.FormatRootFolder, only if `missingRootFolders.Count == 1` is false (an earlier guard) — as in step 9 (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:84`)
+- `857fed98` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:38`)
+- `04f5bae6` calls RootFolderService.All (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:39`)
+  - `f57715e7` reads RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:67`)
+- `5ec6ccdd` calls StringExtensions.IsNullOrWhiteSpace, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:54`)
+- `eee0f97d` calls PathExtensions.IsPathValid, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:55`)
+- `6f90a098` calls PathExtensions.PathEquals, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:56`)
+- `53117c8c` calls IDiskProvider.FolderExists, only if `missingRootFolders.ContainsKey(rootFolderPath)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:57`)
+- `f700266d` calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:72`)
+- `819fc1b7` calls ImportListRootFolderCheck.FormatRootFolder, only if `missingRootFolders.Count == 1` (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:74`)
+- `0007c307` calls ILocalizationService.GetLocalizedString, only if `missingRootFolders.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:82`)
+- `64dc76f7` calls ImportListRootFolderCheck.FormatRootFolder, only if `missingRootFolders.Count == 1` is false (an earlier guard) — as in step `819fc1b7` (`src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:84`)
 
 ## Scenarios
 

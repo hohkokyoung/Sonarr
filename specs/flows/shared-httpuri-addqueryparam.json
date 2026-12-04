@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "59752158b727",
-      "step": 1
+      "step": "cc5a58aa"
     }
   ],
   "name": "HttpUri.AddQueryParam",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cc5a58aa",
       "ref": "3e0b7083e948"
     },
     {
-      "n": 2,
+      "id": "5b6fc850",
       "ref": "123e6975fb3b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

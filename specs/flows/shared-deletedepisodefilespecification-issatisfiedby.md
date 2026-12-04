@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `!_configService.AutoUnmonitorPreviouslyDownloadedEpisodes` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:32`)
-- 2. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:38`)
-- 3. calls DeletedEpisodeFileSpecification.IsEpisodeFileMissing, only if `information.SearchCriteria != null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:45`)
-  - 4. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:66`)
-- 5. calls DownloadSpecDecision.Reject, only if `missingEpisodeFiles.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:56`)
-- 6. calls DownloadSpecDecision.Accept, only if `missingEpisodeFiles.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:59`)
+- `bfc58cc2` calls DownloadSpecDecision.Accept, only if `!_configService.AutoUnmonitorPreviouslyDownloadedEpisodes` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:32`)
+- `5255e55c` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:38`)
+- `8798bb22` calls DeletedEpisodeFileSpecification.IsEpisodeFileMissing, only if `information.SearchCriteria != null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:45`)
+  - `25dfd7b1` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:66`)
+- `2e0025b2` calls DownloadSpecDecision.Reject, only if `missingEpisodeFiles.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:56`)
+- `1e4c66da` calls DownloadSpecDecision.Accept, only if `missingEpisodeFiles.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DeletedEpisodeFileSpecification.cs:59`)
 
 ## Scenarios
 

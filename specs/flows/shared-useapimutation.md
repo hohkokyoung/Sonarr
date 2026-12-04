@@ -6,25 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `frontend/src/Helpers/Hooks/useApiMutation.ts:33`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–6 in [`part-abf7684d9906`](pieces/part-abf7684d9906.md); each part lists their guesses and links too
+- **Shared steps:** under `c3b25b51` in [`part-50764729`](pieces/part-50764729.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 3: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
-- ❓ step 7: HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
+- ❓ step `50764729`: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
+- ❓ step `8aa4fd22`: HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
 
 ## Steps
 
-- 1. calls getQueryPath (`frontend/src/Helpers/Hooks/useApiMutation.ts:42`)
-- 2. calls fetchJson, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
-  - steps 3–6: the same in other flows, written once in [`part-abf7684d9906`](pieces/part-abf7684d9906.md), where step 1 is step 3 here
-- 7. can't be followed: HTTP GET to a URL built at runtime — ends: unknown, HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
-- 8. calls getQueryString, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Helpers/Hooks/useApiMutation.ts:61`)
+- `cce488c8` calls getQueryPath (`frontend/src/Helpers/Hooks/useApiMutation.ts:42`)
+- `c3b25b51` calls fetchJson, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
+  - the steps under `c3b25b51` are the same in other flows, written once in [`part-50764729`](pieces/part-50764729.md)
+- `8aa4fd22` can't be followed: HTTP GET to a URL built at runtime — ends: unknown, HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
+- `c7bfa5c8` calls getQueryString, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Helpers/Hooks/useApiMutation.ts:61`)
 
 ## Early exits
 
-- throws ApiError, only if ``, in step 2 (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
-- throws ApiError, only if `!response.ok`, in step 2 (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
+- throws ApiError, only if ``, in step `c3b25b51` (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
+- throws ApiError, only if `!response.ok`, in step `c3b25b51` (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
 
 ## Scenarios
 

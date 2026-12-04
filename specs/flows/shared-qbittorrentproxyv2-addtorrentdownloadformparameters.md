@@ -6,20 +6,20 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:261`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–6 in [`part-3e90385c4479`](pieces/part-3e90385c4479.md); each part lists their guesses and links too
+- **Shared steps:** under `4da952fc` in [`part-579b31c8`](pieces/part-579b31c8.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:263`)
-- 2. calls HttpRequestBuilder.AddFormParameter, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:265`)
-- 3. calls QBittorrentProxyV2.GetApiVersion, only if `(QBittorrentState)settings.InitialState is QBittorrentState.Start or QBittorrentState.Stop` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:271`)
-  - steps 4–6: the same in other flows, written once in [`part-3e90385c4479`](pieces/part-3e90385c4479.md), where step 1 is step 4 here
-- 7. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Start` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:276`)
-- 8. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Stop` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:280`)
-- 9. calls HttpRequestBuilder.AddFormParameter, only if `settings.SequentialOrder` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:286`)
-- 10. calls HttpRequestBuilder.AddFormParameter, only if `settings.FirstAndLast` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:291`)
-- 11. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentContentLayout)settings.ContentLayout == QBittorrentContentLayout.Original` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:296`)
-- 12. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentContentLayout)settings.ContentLayout == QBittorrentContentLayout.Subfolder` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:300`)
+- `7c8c57a5` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:263`)
+- `e0b72eb8` calls HttpRequestBuilder.AddFormParameter, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:265`)
+- `4da952fc` calls QBittorrentProxyV2.GetApiVersion, only if `(QBittorrentState)settings.InitialState is QBittorrentState.Start or QBittorrentState.Stop` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:271`)
+  - the steps under `4da952fc` are the same in other flows, written once in [`part-579b31c8`](pieces/part-579b31c8.md)
+- `b8186b7b` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Start` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:276`)
+- `49737d60` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Stop` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:280`)
+- `84399e5c` calls HttpRequestBuilder.AddFormParameter, only if `settings.SequentialOrder` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:286`)
+- `d8abd725` calls HttpRequestBuilder.AddFormParameter, only if `settings.FirstAndLast` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:291`)
+- `069c2e08` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentContentLayout)settings.ContentLayout == QBittorrentContentLayout.Original` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:296`)
+- `a59aa2cf` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentContentLayout)settings.ContentLayout == QBittorrentContentLayout.Subfolder` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:300`)
 
 ## Scenarios
 

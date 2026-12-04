@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "0d55b38eb3de",
-      "step": 2
+      "step": "959fa876"
     },
     {
       "ref": "cad019820f66",
-      "step": 3
+      "step": "4b55dab8"
     }
   ],
   "name": "FileSystemLookupService.GetDirectories",
@@ -48,49 +48,49 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "10d9e8c4",
       "ref": "2875c45ec353"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "10d9e8c4",
+      "id": "959fa876",
       "ref": "d61ff35cbf5c"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "10d9e8c4",
+      "id": "4b55dab8",
       "ref": "747a47d92c5d"
     },
     {
-      "n": 4,
+      "id": "b9eeaa53",
       "ref": "cea7c2bccad0"
     },
     {
-      "n": 5,
+      "id": "1a294433",
       "ref": "b165dcefd86e"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "1a294433",
+      "id": "03dc137c",
       "ref": "0c2e95d5c7dc"
     },
     {
-      "backTo": 6,
-      "from": 6,
-      "n": 7,
+      "backTo": "03dc137c",
+      "from": "03dc137c",
+      "id": "15ef47f9",
       "ref": "2c9b599aa03f"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "1a294433",
+      "id": "199c36db",
       "ref": "21327768b399",
-      "sameAs": 6
+      "sameAs": "03dc137c"
     },
     {
-      "n": 9,
+      "id": "455a6442",
       "ref": "64a4174e1b39"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

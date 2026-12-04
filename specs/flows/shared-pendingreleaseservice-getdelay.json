@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "c578b837ada9",
-      "step": 2
+      "step": "dd03bc91"
     }
   ],
   "name": "PendingReleaseService.GetDelay",
@@ -44,29 +44,29 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "deb0cc63",
       "ref": "10dcaea9c508"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "deb0cc63",
+      "id": "dd03bc91",
       "ref": "4b5a4c379b83"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "deb0cc63",
+      "id": "e7b7c97d",
       "ref": "29f334efbe7f"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "e7b7c97d",
+      "id": "eda7b41d",
       "ref": "d605dcf5b777"
     },
     {
-      "n": 5,
+      "id": "257e0ea0",
       "ref": "b5026e3c2c61"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

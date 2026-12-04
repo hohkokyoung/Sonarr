@@ -7,18 +7,18 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** LogFiles onDeleteFilesPress (frontend/src/System/Logs/App/AppLogFiles.tsx:37)
-- **Shared steps:** 3–16 in [`part-32444b5fb24f`](pieces/part-32444b5fb24f.md); each part lists their guesses and links too
+- **Shared steps:** under `39bbb329` in [`part-ae9b1fb7`](pieces/part-ae9b1fb7.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
-- 🟡 step 2: calls useLogFiles: calls a value taken from useLogFiles's result; what it runs isn't known, so useLogFiles stands for it
+- 🟡 step `306eb9bf`: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
+- 🟡 step `39bbb329`: calls useLogFiles: calls a value taken from useLogFiles's result; what it runs isn't known, so useLogFiles stands for it
 
 ## Steps
 
-- 1. calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/System/Logs/App/AppLogFiles.tsx:20`)
-- 2. calls useLogFiles 🟡 (`frontend/src/System/Logs/App/AppLogFiles.tsx:25`)
-  - steps 3–16: the same in other flows, written once in [`part-32444b5fb24f`](pieces/part-32444b5fb24f.md), where step 1 is step 3 here
+- `306eb9bf` calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/System/Logs/App/AppLogFiles.tsx:20`)
+- `39bbb329` calls useLogFiles 🟡 (`frontend/src/System/Logs/App/AppLogFiles.tsx:25`)
+  - the steps under `39bbb329` are the same in other flows, written once in [`part-ae9b1fb7`](pieces/part-ae9b1fb7.md)
 
 ## Scenarios
 

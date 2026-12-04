@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls SeriesTranslationRepository.DeleteTranslations (`src/NzbDrone.Core/Tv/SeriesTranslationService.cs:71`)
-  - 2. saves SeriesTranslations — ends: database, SeriesTranslations (`src/NzbDrone.Core/Tv/SeriesTranslationRepository.cs:27`)
+- `f63f22db` calls SeriesTranslationRepository.DeleteTranslations (`src/NzbDrone.Core/Tv/SeriesTranslationService.cs:71`)
+  - `e6adf82e` saves SeriesTranslations — ends: database, SeriesTranslations (`src/NzbDrone.Core/Tv/SeriesTranslationRepository.cs:27`)
 
 ## Scenarios
 

@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:44`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-7162b7197195`](pieces/part-7162b7197195.md); each part lists their guesses and links too
+- **Shared steps:** under `a995b2b4` in [`part-492a81a7`](pieces/part-492a81a7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FloodProxy.BuildUrl (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:46`)
-  - steps 2–4: the same in other flows, written once in [`part-7162b7197195`](pieces/part-7162b7197195.md), where step 1 is step 2 here
+- `a995b2b4` calls FloodProxy.BuildUrl (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:46`)
+  - the steps under `a995b2b4` are the same in other flows, written once in [`part-492a81a7`](pieces/part-492a81a7.md)
 
 ## Scenarios
 

@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–5 in [`part-a5923801db96`](pieces/part-a5923801db96.md); each part lists their guesses and links too
+- **Shared steps:** under `84097593` in [`part-c92444b5`](pieces/part-c92444b5.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `audioStream?.Format == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43`)
-- 2. calls SentryLoggerExtensions.WriteSentryWarn, only if `audioFormat == "wmav1" ||
+- `6350cf82` calls StringExtensions.IsNullOrWhiteSpace, only if `audioStream?.Format == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43`)
+- `84097593` calls SentryLoggerExtensions.WriteSentryWarn, only if `audioFormat == "wmav1" ||
                 audioFormat == "wmav2" ||
                 audioFormat == "wmapro"` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:148`)
-  - steps 3–5: the same in other flows, written once in [`part-a5923801db96`](pieces/part-a5923801db96.md), where step 1 is step 3 here
+  - the steps under `84097593` are the same in other flows, written once in [`part-c92444b5`](pieces/part-c92444b5.md)
 
 ## Scenarios
 

@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "6a938c4100e5",
-      "step": 1
+      "step": "5c2117ec"
     },
     {
       "ref": "4b7073d1b04f",
-      "step": 2
+      "step": "3e5d7a96"
     },
     {
       "ref": "4b7073d1b04f",
-      "step": 3
+      "step": "5b91bcfc"
     }
   ],
   "name": "TraktListRequestGenerator.SetResource",
@@ -52,32 +52,32 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5c2117ec",
       "ref": "b228ae5b923c"
     },
     {
-      "n": 2,
+      "id": "3e5d7a96",
       "ref": "891b1d650d40"
     },
     {
-      "n": 3,
+      "id": "5b91bcfc",
       "ref": "891b1d650d40"
     },
     {
-      "n": 4,
+      "id": "051dcb54",
       "ref": "94b8b362c04d"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "051dcb54",
+      "id": "756a4f0e",
       "ref": "838e0408370c"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "756a4f0e",
+      "id": "a7dcd766",
       "ref": "31c48d68ff1b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

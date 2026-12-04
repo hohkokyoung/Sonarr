@@ -15,15 +15,15 @@
 
 ## Steps
 
-- 1. calls AniListParser.PreProcess (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:28`)
-- 2. calls STJson.Deserialize, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:34`)
-- 3. calls AniListParser.ValidateMediaStatus, only if `jsonResponse?.Data?.Page?.MediaList == null` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:44`)
+- `893d5568` calls AniListParser.PreProcess (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:28`)
+- `13d97abe` calls STJson.Deserialize, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:34`)
+- `987844ce` calls AniListParser.ValidateMediaStatus, only if `jsonResponse?.Data?.Page?.MediaList == null` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:44`)
 
 ## Early exits
 
-- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 1 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`)
+- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `893d5568` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`)
 - throws ImportListException, only if `netImportResponse.HttpResponse.Headers.ContentType != null && !netImportResponse.HttpResponse.Headers.ContentType.Contains("text/json") &&
-                netImportResponse.HttpRequest.Headers.Accept != null && netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step 1 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`)
+                netImportResponse.HttpRequest.Headers.Accept != null && netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step `893d5568` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`)
 
 ## Scenarios
 

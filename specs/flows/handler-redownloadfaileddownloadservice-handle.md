@@ -11,22 +11,22 @@
 ## Guesses
 
 - 🟡 6 guesses, each because: a queued command matched to its job by type
-  - step 1: queues EpisodeSearchCommand, which runs later, in the background
-  - step 6: queues SeasonSearchCommand, which runs later, in the background
-  - step 7: queues EpisodeSearchCommand, which runs later, in the background
-  - step 1: Queues the job EpisodeSearchCommand, which runs later, in the background (src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:57)
-  - step 6: Queues the job SeasonSearchCommand, which runs later, in the background (src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:72)
-  - step 7: Queues the job EpisodeSearchCommand, which runs later, in the background (src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:88)
+  - step `a3928dd9`: queues EpisodeSearchCommand, which runs later, in the background
+  - step `45081297`: queues SeasonSearchCommand, which runs later, in the background
+  - step `ce938322`: queues EpisodeSearchCommand, which runs later, in the background
+  - step `a3928dd9`: Queues the job EpisodeSearchCommand, which runs later, in the background (src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:57)
+  - step `45081297`: Queues the job SeasonSearchCommand, which runs later, in the background (src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:72)
+  - step `ce938322`: Queues the job EpisodeSearchCommand, which runs later, in the background (src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:88)
 
 ## Steps
 
-- 1. queues EpisodeSearchCommand, which runs later, in the background 🟡, only if `message.EpisodeIds.Count == 1` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:57`)
-- 2. reads Episodes through IEpisodeService.GetEpisodes, only if `message.EpisodeIds.Count == 1` is false (an earlier guard) — ends: database, Episodes (IEpisodeService.GetEpisodes, shared code used by 11 places) (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:64`)
-- 3. calls EpisodeService.GetEpisodesBySeason, only if `foreach (var season in _episodeService.GetEpisodes(message.EpisodeIds).GroupBy(e => e.SeasonNumber))` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:66`)
-  - 4. calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:113`)
-    - 5. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
-- 6. queues SeasonSearchCommand, which runs later, in the background 🟡, only if `season.Count() == episodesInSeason.Count` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:72`)
-- 7. queues EpisodeSearchCommand, which runs later, in the background 🟡, only if `remainingEpisodeIds.Any()` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:88`)
+- `a3928dd9` queues EpisodeSearchCommand, which runs later, in the background 🟡, only if `message.EpisodeIds.Count == 1` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:57`)
+- `204da312` reads Episodes through IEpisodeService.GetEpisodes, only if `message.EpisodeIds.Count == 1` is false (an earlier guard) — ends: database, Episodes (IEpisodeService.GetEpisodes, shared code used by 11 places) (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:64`)
+- `78528190` calls EpisodeService.GetEpisodesBySeason, only if `foreach (var season in _episodeService.GetEpisodes(message.EpisodeIds).GroupBy(e => e.SeasonNumber))` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:66`)
+  - `0e4a28f7` calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:113`)
+    - `8dd1a242` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
+- `45081297` queues SeasonSearchCommand, which runs later, in the background 🟡, only if `season.Count() == episodesInSeason.Count` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:72`)
+- `ce938322` queues EpisodeSearchCommand, which runs later, in the background 🟡, only if `remainingEpisodeIds.Any()` (`src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:88`)
 
 ## Scenarios
 

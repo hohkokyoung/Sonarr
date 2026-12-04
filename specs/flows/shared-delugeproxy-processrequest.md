@@ -6,11 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:229`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
+- **Shared steps:** under `283e18c1` in [`part-063f0bd3`](pieces/part-063f0bd3.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 12: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
-- ❓ step 23: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267`)
+- ❓ step `feb64510`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
+- ❓ step `d966c7d9`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267`)
 
 ## Checks
 
@@ -19,54 +20,42 @@
 
 ## Steps
 
-- 1. calls DelugeProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:231`)
-  - 2. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:216`)
-  - 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:221`)
-  - 4. calls DelugeProxy.AuthenticateClient (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:224`)
-    - 5. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:310`)
-    - 6. calls ICached.Remove, only if `cookies == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:314`)
-    - 7. calls HttpRequestBuilder.Build, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:316`)
-    - 8. calls JsonRpcRequestBuilder.Call, only if `cookies == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:316`)
-      - 9. calls JsonRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:42`)
-        - 10. calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
-    - 11. calls IHttpClient.Execute, only if `cookies == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
-    - 12. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `cookies == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
-    - 13. calls Json.Deserialize, only if `cookies == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:318`)
-    - 14. calls HttpResponse.GetCookies, only if `!result.Result` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:327`)
-      - 15. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
-    - 16. calls ICached.Set, only if `!result.Result` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:329`)
-    - 17. calls HttpRequestBuilder.SetCookies, only if `!result.Result` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:331`)
-    - 18. calls DelugeProxy.ConnectDaemon, only if `!result.Result` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:333`)
-      - 19. calls DelugeProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:343`)
-        - 20. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:262`)
-        - 21. calls JsonRpcRequestBuilder.Call — as in step 8 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:262`)
-        - 22. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267`)
-        - 23. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267`)
-        - 24. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:269`)
-        - 25. calls JToken.Parse in the package Newtonsoft.Json, only if `ex.Response.StatusCode == HttpStatusCode.RequestTimeout` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:278`)
-      - 26. calls DelugeProxy.VerifyResponse (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:344`)
-        - 27. calls JToken.ToObject in the package Newtonsoft.Json, only if `response.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:301`)
-      - 28. calls DelugeProxy.ExecuteRequest, only if `resultConnected.Result` is false (an earlier guard) — as in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:351`)
-      - 29. calls DelugeProxy.VerifyResponse, only if `resultConnected.Result` is false (an earlier guard) — as in step 26 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:352`)
-      - 30. calls DelugeProxy.ExecuteRequest, only if `connection != null` — as in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:361`)
-      - 31. calls DelugeProxy.VerifyResponse, only if `connection != null` — as in step 26 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:362`)
-    - 32. calls HttpRequestBuilder.SetCookies, only if `cookies == null || reauthenticate` is false — as in step 17 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:337`)
-- 33. calls DelugeProxy.ExecuteRequest — as in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:233`)
-- 34. calls JToken.ToObject in the package Newtonsoft.Json, only if `response.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:237`)
-- 35. calls DelugeProxy.AuthenticateClient, only if `error.Code == 1 || error.Code == 2` — as in step 4 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:240`)
-- 36. calls DelugeProxy.ExecuteRequest, only if `error.Code == 1 || error.Code == 2` — as in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:242`)
-- 37. calls JToken.ToObject in the package Newtonsoft.Json, only if `response.Error == null` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:249`)
+- `f3f30402` calls DelugeProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:231`)
+  - `de3a55a3` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:216`)
+  - `2f329023` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:221`)
+  - `e49eb51f` calls DelugeProxy.AuthenticateClient (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:224`)
+    - `1029d604` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:310`)
+    - `124535a0` calls ICached.Remove, only if `cookies == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:314`)
+    - `02204be3` calls HttpRequestBuilder.Build, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:316`)
+    - `5b2ba0ca` calls JsonRpcRequestBuilder.Call, only if `cookies == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:316`)
+      - `249fdc12` calls JsonRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:42`)
+        - `a65e46b9` calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
+    - `17c240a7` calls IHttpClient.Execute, only if `cookies == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
+    - `feb64510` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `cookies == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317`)
+    - `a1cf5e2d` calls Json.Deserialize, only if `cookies == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:318`)
+    - `6e0e8122` calls HttpResponse.GetCookies, only if `!result.Result` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:327`)
+      - `1f955d0e` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
+    - `5bd41ce4` calls ICached.Set, only if `!result.Result` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:329`)
+    - `73df09b2` calls HttpRequestBuilder.SetCookies, only if `!result.Result` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:331`)
+    - `283e18c1` calls DelugeProxy.ConnectDaemon, only if `!result.Result` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:333`)
+      - the steps under `283e18c1` are the same in other flows, written once in [`part-063f0bd3`](pieces/part-063f0bd3.md)
+    - `87da659e` calls HttpRequestBuilder.SetCookies, only if `cookies == null || reauthenticate` is false — as in step `73df09b2` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:337`)
+- `5f767402` calls DelugeProxy.ExecuteRequest — as in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:233`)
+- `cce7c7e4` calls JToken.ToObject in the package Newtonsoft.Json, only if `response.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:237`)
+- `5862b7f3` calls DelugeProxy.AuthenticateClient, only if `error.Code == 1 || error.Code == 2` — as in step `e49eb51f` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:240`)
+- `e73c3985` calls DelugeProxy.ExecuteRequest, only if `error.Code == 1 || error.Code == 2` — as in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:242`)
+- `d96de19a` calls JToken.ToObject in the package Newtonsoft.Json, only if `response.Error == null` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:249`)
 
 ## Early exits
 
 - throws DownloadClientAuthenticationException, only if `response.Error == null` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:251`)
 - throws DelugeException, only if `error.Code == 1 || error.Code == 2` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:254`)
-- throws DownloadClientAuthenticationException, only if `!result.Result`, in step 4 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:322`)
-- throws DownloadClientException, only if `resultConnected.Result`, in step 18 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:368`)
-- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.RequestTimeout`, in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:283`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:290`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 19 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:293`)
-- throws DelugeException, only if `response.Error != null`, in step 26 (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:302`)
+- throws DownloadClientAuthenticationException, only if `!result.Result`, in step `e49eb51f` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:322`)
+- throws DownloadClientException, only if `resultConnected.Result`, in step `283e18c1` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:368`)
+- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.RequestTimeout`, in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:283`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:290`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `063f0bd3` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:293`)
+- throws DelugeException, only if `response.Error != null`, in step `067b05d2` (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:302`)
 
 ## Scenarios
 
@@ -90,6 +79,3 @@
 - Stops here: shared code used by 47 places; IHttpClient.Execute's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317) → [`shared-httpclient-execute`](shared-httpclient-execute.md)
 - Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:318) → [`shared-json-deserialize`](shared-json-deserialize.md)
 - Stops here: shared code used by 26 places; ICached.Set's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:329) → [`shared-cached-set`](shared-cached-set.md)
-- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:262) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
-- Stops here: shared code used by 47 places; IHttpClient.Execute's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267) → [`shared-httpclient-execute`](shared-httpclient-execute.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:269) → [`shared-json-deserialize`](shared-json-deserialize.md)

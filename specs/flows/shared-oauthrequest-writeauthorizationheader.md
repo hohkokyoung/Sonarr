@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:101`)
-- 2. calls OAuthTools.UrlEncodeRelaxed, only if `!IsNullOrBlank(Realm)` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:103`)
-  - 3. calls OAuthTools.PercentEncode (`src/NzbDrone.Common/OAuth/OAuthTools.cs:120`)
-  - 4. calls OAuthTools.PercentEncode — as in step 3 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:121`)
-- 5. calls WebParameterCollection.Sort (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:106`)
-- 6. calls OAuthRequest.IsNullOrBlank — as in step 1 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:109`)
-- 7. calls OAuthRequest.IsNullOrBlank — as in step 1 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:110`)
+- `b7790749` calls OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:101`)
+- `a2514aef` calls OAuthTools.UrlEncodeRelaxed, only if `!IsNullOrBlank(Realm)` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:103`)
+  - `6f6d4e82` calls OAuthTools.PercentEncode (`src/NzbDrone.Common/OAuth/OAuthTools.cs:120`)
+  - `c3126bcf` calls OAuthTools.PercentEncode — as in step `6f6d4e82` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:121`)
+- `1078e3a3` calls WebParameterCollection.Sort (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:106`)
+- `9fb26fad` calls OAuthRequest.IsNullOrBlank — as in step `b7790749` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:109`)
+- `a5f5df65` calls OAuthRequest.IsNullOrBlank — as in step `b7790749` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:110`)
 
 ## Scenarios
 

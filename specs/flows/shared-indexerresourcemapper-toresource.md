@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Indexers/IndexerResource.cs:21`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–41 in [`part-24def23fc628`](pieces/part-24def23fc628.md); each part lists their guesses and links too
+- **Shared steps:** under `2db8b7d9` in [`part-7844f5cc`](pieces/part-7844f5cc.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
-  - steps 2–41: the same in other flows, written once in [`part-24def23fc628`](pieces/part-24def23fc628.md), where step 1 is step 2 here
+- `2db8b7d9` calls ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:23`)
+  - the steps under `2db8b7d9` are the same in other flows, written once in [`part-7844f5cc`](pieces/part-7844f5cc.md)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 8 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 22 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls RemotePathMappingService.All, only if `remotePath.IsEmpty` is false (an earlier guard) (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:135`)
-  - 2. reads RemotePathMappings, only if `_cache.Get` finds nothing stored for the key — ends: database, RemotePathMappings (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:48`)
-- 3. calls EnumerableExtensions.Empty, only if `remotePath.IsEmpty` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:137`)
-- 4. calls OsPath.Contains, only if `foreach (var mapping in mappings)` (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:147`)
-  - 5. calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) (`src/NzbDrone.Common/Disk/OsPath.cs:351`)
-  - 6. calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Common/Disk/OsPath.cs:352`)
+- `78bec7b6` calls RemotePathMappingService.All, only if `remotePath.IsEmpty` is false (an earlier guard) (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:135`)
+  - `b40b064a` reads RemotePathMappings, only if `_cache.Get` finds nothing stored for the key — ends: database, RemotePathMappings (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:48`)
+- `52c60735` calls EnumerableExtensions.Empty, only if `remotePath.IsEmpty` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:137`)
+- `4a0602d8` calls OsPath.Contains, only if `foreach (var mapping in mappings)` (`src/NzbDrone.Core/RemotePathMappings/RemotePathMappingService.cs:147`)
+  - `52357f41` calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) (`src/NzbDrone.Common/Disk/OsPath.cs:351`)
+  - `c150e8d1` calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) — as in step `52357f41` (`src/NzbDrone.Common/Disk/OsPath.cs:352`)
 
 ## Scenarios
 

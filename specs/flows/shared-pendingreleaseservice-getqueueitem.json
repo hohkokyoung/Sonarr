@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "c578b837ada9",
-      "step": 3
+      "step": "dd03bc91"
     },
     {
       "ref": "9b39a67df8d4",
-      "step": 7
+      "step": "36359976"
     },
     {
       "ref": "a9a4f0b1f9db",
-      "step": 8
+      "step": "2dc0c4d1"
     }
   ],
   "name": "PendingReleaseService.GetQueueItem",
@@ -52,57 +52,57 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f38390a0",
       "ref": "a3366761b64d"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "f38390a0",
+      "id": "9ca43019",
       "ref": "10dcaea9c508"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "9ca43019",
+      "id": "dd03bc91",
       "ref": "4b5a4c379b83"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "9ca43019",
+      "id": "e7b7c97d",
       "ref": "29f334efbe7f"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "e7b7c97d",
+      "id": "eda7b41d",
       "ref": "d605dcf5b777"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "f38390a0",
+      "id": "3b4c9728",
       "ref": "b5026e3c2c61"
     },
     {
-      "n": 7,
+      "id": "36359976",
       "ref": "2afc1f55c4bf"
     },
     {
-      "n": 8,
+      "id": "2dc0c4d1",
       "ref": "a219d093bce9"
     },
     {
-      "n": 9,
+      "id": "d2c46920",
       "ref": "f13f1a4c3727"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "d2c46920",
+      "id": "3a946484",
       "ref": "04511e858ebc"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "3a946484",
+      "id": "fc55c591",
       "ref": "3502b81d78c1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

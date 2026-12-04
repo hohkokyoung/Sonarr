@@ -7,7 +7,7 @@
 - **Who:** unknown 🟡 (the flow calls no endpoint and its screen has no guard)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerErrorButton onPress (frontend/src/Settings/Indexers/Indexers/EditIndexerModalContent.tsx:313)
-- **Shared steps:** 2–14 in [`part-6ea51317ade2`](pieces/part-6ea51317ade2.md); each part lists their guesses and links too
+- **Shared steps:** under `4967cdef` in [`part-eb252717`](pieces/part-eb252717.md); each part lists their guesses and links too
 
 ## Guesses
 
@@ -15,18 +15,18 @@
 
 ## Can't be followed
 
-- ❓ step 7: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
-- ❓ step 11: HTTP GET to a URL built at runtime (`frontend/src/Settings/useProviderSettings.ts:111`)
+- ❓ step `50764729`: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
+- ❓ step `0e55122e`: HTTP GET to a URL built at runtime (`frontend/src/Settings/useProviderSettings.ts:111`)
 
 ## Steps
 
-- 1. calls useManageProviderSettings.saveProvider (`frontend/src/Settings/Indexers/Indexers/EditIndexerModalContent.tsx:94`)
-  - steps 2–14: the same in other flows, written once in [`part-6ea51317ade2`](pieces/part-6ea51317ade2.md), where step 1 is step 2 here
+- `4967cdef` calls useManageProviderSettings.saveProvider (`frontend/src/Settings/Indexers/Indexers/EditIndexerModalContent.tsx:94`)
+  - the steps under `4967cdef` are the same in other flows, written once in [`part-eb252717`](pieces/part-eb252717.md)
 
 ## Early exits
 
-- throws ApiError, only if ``, in step 6 (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
-- throws ApiError, only if `!response.ok`, in step 6 (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
+- throws ApiError, only if ``, in step `baf3302b` (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
+- throws ApiError, only if `!response.ok`, in step `baf3302b` (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
 
 ## Scenarios
 

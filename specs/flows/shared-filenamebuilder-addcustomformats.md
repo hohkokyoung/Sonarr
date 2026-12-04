@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:710`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–24 in [`part-d59c8bba6836`](pieces/part-d59c8bba6836.md); each part lists their guesses and links too
+- **Shared steps:** under `6061a4e5` in [`part-432018d9-6eaf84`](pieces/part-432018d9-6eaf84.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls CustomFormatCalculationService.ParseCustomFormat, only if `customFormats == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:715`)
-  - steps 2–24: the same in other flows, written once in [`part-d59c8bba6836`](pieces/part-d59c8bba6836.md), where step 1 is step 2 here
-- 25. calls FileNameBuilder.GetCustomFormatsToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:718`)
-  - 26. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:744`)
-- 27. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:721`)
-- 28. calls CustomFormat.ToString, only if `customFormats.FirstOrDefault(x => x.IncludeCustomFormatWhenRenaming && x.Name == m.CustomFormat)` is set (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:726`)
+- `6061a4e5` calls CustomFormatCalculationService.ParseCustomFormat, only if `customFormats == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:715`)
+  - the steps under `6061a4e5` are the same in other flows, written once in [`part-432018d9-6eaf84`](pieces/part-432018d9-6eaf84.md)
+- `9c314d3b` calls FileNameBuilder.GetCustomFormatsToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:718`)
+  - `53574c7e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:744`)
+- `bbe23b5e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:721`)
+- `d9bd0b8d` calls CustomFormat.ToString, only if `customFormats.FirstOrDefault(x => x.IncludeCustomFormatWhenRenaming && x.Name == m.CustomFormat)` is set (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:726`)
 
 ## Scenarios
 

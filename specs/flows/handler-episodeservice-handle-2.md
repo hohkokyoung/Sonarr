@@ -7,18 +7,18 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent is sent, `src/NzbDrone.Core/Tv/EpisodeService.cs:277`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent
-- **Shared steps:** 8–10 in [`part-91a79b8b80be`](pieces/part-91a79b8b80be.md); each part lists their guesses and links too
+- **Shared steps:** under `94ae6b2c` in [`part-a891bfe1`](pieces/part-a891bfe1.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls EpisodeService.GetEpisodesByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:279`)
-  - 2. calls EpisodeRepository.GetEpisodeByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:171`)
-    - 3. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:94`)
-- 4. calls ICached.Get, only if `message.Reason == DeleteMediaFileReason.MissingFromDisk && unmonitorEpisodes` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:294`)
-- 5. calls EpisodeRepository.ClearFileId, only if `foreach (var episode in GetEpisodesByFileId(message.EpisodeFile.Id))` (`src/NzbDrone.Core/Tv/EpisodeService.cs:300`)
-  - 6. saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:285`)
-  - 7. calls BasicRepository.ModelUpdated (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:287`)
-    - steps 8–10: the same in other flows, written once in [`part-91a79b8b80be`](pieces/part-91a79b8b80be.md), where step 1 is step 8 here
+- `430340e7` calls EpisodeService.GetEpisodesByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:279`)
+  - `77f1e957` calls EpisodeRepository.GetEpisodeByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:171`)
+    - `e97a2d63` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:94`)
+- `165ede1e` calls ICached.Get, only if `message.Reason == DeleteMediaFileReason.MissingFromDisk && unmonitorEpisodes` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:294`)
+- `9a38fa47` calls EpisodeRepository.ClearFileId, only if `foreach (var episode in GetEpisodesByFileId(message.EpisodeFile.Id))` (`src/NzbDrone.Core/Tv/EpisodeService.cs:300`)
+  - `13c95f5b` saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:285`)
+  - `94ae6b2c` calls BasicRepository.ModelUpdated (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:287`)
+    - the steps under `94ae6b2c` are the same in other flows, written once in [`part-a891bfe1`](pieces/part-a891bfe1.md)
 
 ## Scenarios
 

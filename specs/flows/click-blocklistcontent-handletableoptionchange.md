@@ -7,16 +7,16 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Table onTableOptionChange (frontend/src/Activity/Blocklist/Blocklist.tsx:251); TableOptionsModal onTableOptionChange (frontend/src/Activity/Blocklist/Blocklist.tsx:298)
-- **Shared steps:** 2–65 in [`part-e2aa4efa6fbc`](pieces/part-e2aa4efa6fbc.md); each part lists their guesses and links too
+- **Shared steps:** under `87ce7e38` in [`part-df9883fa`](pieces/part-df9883fa.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useBlocklist: calls a value taken from useBlocklist's result; what it runs isn't known, so useBlocklist stands for it
+- 🟡 step `87ce7e38`: calls useBlocklist: calls a value taken from useBlocklist's result; what it runs isn't known, so useBlocklist stands for it
 
 ## Steps
 
-- 1. calls useBlocklist 🟡, only if `payload.pageSize` (`frontend/src/Activity/Blocklist/Blocklist.tsx:145`)
-  - steps 2–65: the same in other flows, written once in [`part-e2aa4efa6fbc`](pieces/part-e2aa4efa6fbc.md), where step 1 is step 2 here
+- `87ce7e38` calls useBlocklist 🟡, only if `payload.pageSize` (`frontend/src/Activity/Blocklist/Blocklist.tsx:145`)
+  - the steps under `87ce7e38` are the same in other flows, written once in [`part-df9883fa`](pieces/part-df9883fa.md)
 
 ## Scenarios
 

@@ -10,7 +10,7 @@
   "exits": [
     {
       "ref": "ca22e9012907",
-      "step": 1
+      "step": "3b4ffb3b"
     }
   ],
   "guesses": [],
@@ -22,11 +22,11 @@
   "links": [
     {
       "ref": "dc7db3cd47c5",
-      "step": 2
+      "step": "b66be8f6"
     },
     {
       "ref": "35aa6ccce5f6",
-      "step": 4
+      "step": "532e6991"
     }
   ],
   "name": "PathExtensions.IsPathValid",
@@ -68,42 +68,42 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3b4ffb3b",
       "ref": "ad6e6bbab581"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "3b4ffb3b",
+      "id": "b66be8f6",
       "ref": "36a094507785"
     },
     {
-      "n": 3,
+      "id": "71e2aea0",
       "ref": "0d0a1192043a"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "71e2aea0",
+      "id": "532e6991",
       "ref": "8aa22ce15fab"
     },
     {
-      "n": 5,
+      "id": "8ca253d8",
       "ref": "e68705f2fd70"
     },
     {
-      "n": 6,
+      "id": "c02a9ba5",
       "ref": "c58462abd102"
     },
     {
-      "n": 7,
+      "id": "0ec9bcac",
       "ref": "9eb3f3971e1b",
-      "sameAs": 5
+      "sameAs": "8ca253d8"
     },
     {
-      "n": 8,
+      "id": "d030369c",
       "ref": "62fa927ea501",
-      "sameAs": 6
+      "sameAs": "c02a9ba5"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

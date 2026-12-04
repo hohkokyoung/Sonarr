@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls IDiskProvider.GetFileSize — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:26`)
-- 2. calls NumberExtensions.Megabytes (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:26`)
-- 3. calls IDiskProvider.ReadAllText, only if `_diskProvider.GetFileSize(path) > 10.Megabytes()` is false (an earlier guard) — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:32`)
+- `f50b6958` calls IDiskProvider.GetFileSize — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:26`)
+- `e16b7fc7` calls NumberExtensions.Megabytes (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:26`)
+- `552acfd9` calls IDiskProvider.ReadAllText, only if `_diskProvider.GetFileSize(path) > 10.Megabytes()` is false (an earlier guard) — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:32`)
 
 ## Scenarios
 

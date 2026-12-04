@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls SignalRMessageBroadcaster.BroadcastMessage, only if `ns.Contains("V3") || ns.Contains("V5")` (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:89`)
-  - 2. pushes receiveMessage to the browser — ends: push, receiveMessage (`src/NzbDrone.SignalR/MessageHub.cs:20`)
-  - 3. calls ClientProxyExtensions.SendAsync in the package Microsoft.AspNetCore.SignalR.Core — ends: unknown, a package's code (Microsoft.AspNetCore.SignalR.Core), not walked (`src/NzbDrone.SignalR/MessageHub.cs:20`)
+- `8dc23b57` calls SignalRMessageBroadcaster.BroadcastMessage, only if `ns.Contains("V3") || ns.Contains("V5")` (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:89`)
+  - `50f10624` pushes receiveMessage to the browser — ends: push, receiveMessage (`src/NzbDrone.SignalR/MessageHub.cs:20`)
+  - `b5360d3d` calls ClientProxyExtensions.SendAsync in the package Microsoft.AspNetCore.SignalR.Core — ends: unknown, a package's code (Microsoft.AspNetCore.SignalR.Core), not walked (`src/NzbDrone.SignalR/MessageHub.cs:20`)
 
 ## Scenarios
 

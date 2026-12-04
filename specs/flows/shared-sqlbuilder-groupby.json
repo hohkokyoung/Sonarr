@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "feb2fd042775",
-      "step": 1
+      "step": "7b5fd364"
     }
   ],
   "name": "SqlBuilder.GroupBy",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7b5fd364",
       "ref": "38f3f1b01f98"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

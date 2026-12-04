@@ -19,19 +19,19 @@
   "links": [
     {
       "ref": "f5ceda66265d",
-      "step": 4
+      "step": "fde37e01"
     },
     {
       "ref": "edba14c75eaf",
-      "step": 5
+      "step": "ae2db7a7"
     },
     {
       "ref": "fe346d9cdb79",
-      "step": 6
+      "step": "aad283ed"
     },
     {
       "ref": "5f610ac6e68b",
-      "step": 7
+      "step": "37cb4b42"
     }
   ],
   "name": "RemovedSeriesCheck.Check on NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
@@ -62,36 +62,36 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "150cdce0",
       "ref": "e0769b8edf37"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "150cdce0",
+      "id": "5dfd6f20",
       "ref": "1e8caa65e556"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "5dfd6f20",
+      "id": "43464bc7",
       "ref": "353954bc36db"
     },
     {
-      "n": 4,
+      "id": "fde37e01",
       "ref": "e1662de04a30"
     },
     {
-      "n": 5,
+      "id": "ae2db7a7",
       "ref": "c835c856042b"
     },
     {
-      "n": 6,
+      "id": "aad283ed",
       "ref": "79598d5d8f1f"
     },
     {
-      "n": 7,
+      "id": "37cb4b42",
       "ref": "ef65c7c16f40"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

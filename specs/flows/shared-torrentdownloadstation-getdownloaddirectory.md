@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:451`)
-- 2. calls TorrentDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:456`)
-  - 3. calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:442`)
-    - 4. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
-    - 5. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
-- 6. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
-- 7. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
+- `0b1626b5` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:451`)
+- `fba29c96` calls TorrentDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:456`)
+  - `71775c90` calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:442`)
+    - `b2e561ff` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
+    - `594bbaf5` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
+- `88f0df61` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
+- `ac87c988` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
 
 ## Scenarios
 

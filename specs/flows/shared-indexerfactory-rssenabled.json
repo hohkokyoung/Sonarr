@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "6e3c2936d5ef",
-      "step": 1
+      "step": "d3f67df9"
     },
     {
       "ref": "8c7c3d84e98a",
-      "step": 3
+      "step": "1eda9493"
     }
   ],
   "name": "IndexerFactory.RssEnabled",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d3f67df9",
       "ref": "37fe28aa2707"
     },
     {
-      "n": 2,
+      "id": "bfb5788a",
       "ref": "df1f1f9a3cbd"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "bfb5788a",
+      "id": "1eda9493",
       "ref": "dc5ec7be0be7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

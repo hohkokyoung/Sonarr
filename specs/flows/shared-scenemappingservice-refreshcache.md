@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. reads SceneMappings — ends: database, SceneMappings (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:288`)
-- 2. calls CachedDictionary.Update (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:290`)
-  - 3. calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
-- 4. calls CachedDictionary.Update — as in step 2 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:291`)
+- `70e52ac2` reads SceneMappings — ends: database, SceneMappings (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:288`)
+- `9f648355` calls CachedDictionary.Update (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:290`)
+  - `f02acf7f` calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
+- `464df0aa` calls CachedDictionary.Update — as in step `9f648355` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:291`)
 
 ## Scenarios
 

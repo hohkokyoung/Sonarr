@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `searchCriteria == null || searchCriteria.Episodes.Count == 1` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:28`)
-- 2. calls DateTimeExtensions.Before, only if `subject.Series.SeriesType == SeriesTypes.Standard && !subject.ParsedEpisodeInfo.FullSeason && subject.Episodes.Count >= 1` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:38`)
-- 3. calls DownloadSpecDecision.Reject, only if `subset.Count > 0 && subset.Max(e => e.AirDateUtc).Value.Before(DateTime.UtcNow - TimeSpan.FromDays(subject.Release.SeasonSearchMaximumSingleEpisodeAge))` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:41`)
-- 4. calls DownloadSpecDecision.Accept, only if `searchCriteria == null || searchCriteria.Episodes.Count == 1` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:46`)
+- `32135aa8` calls DownloadSpecDecision.Accept, only if `searchCriteria == null || searchCriteria.Episodes.Count == 1` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:28`)
+- `2ff93f74` calls DateTimeExtensions.Before, only if `subject.Series.SeriesType == SeriesTypes.Standard && !subject.ParsedEpisodeInfo.FullSeason && subject.Episodes.Count >= 1` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:38`)
+- `c67edfd8` calls DownloadSpecDecision.Reject, only if `subset.Count > 0 && subset.Max(e => e.AirDateUtc).Value.Before(DateTime.UtcNow - TimeSpan.FromDays(subject.Release.SeasonSearchMaximumSingleEpisodeAge))` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:41`)
+- `c43b8ba6` calls DownloadSpecDecision.Accept, only if `searchCriteria == null || searchCriteria.Episodes.Count == 1` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SeasonPackOnlySpecification.cs:46`)
 
 ## Scenarios
 

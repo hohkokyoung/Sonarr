@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
-- 2. calls HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
+- `cc5a58aa` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
+- `5b6fc850` calls HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
 
 ## Scenarios
 

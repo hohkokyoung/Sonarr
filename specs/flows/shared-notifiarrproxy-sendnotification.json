@@ -10,19 +10,19 @@
   "exits": [
     {
       "ref": "1f4542696d1b",
-      "step": 1
+      "step": "8f38bcae"
     },
     {
       "ref": "74d5b56f9aa4",
-      "step": 1
+      "step": "8f38bcae"
     },
     {
       "ref": "afaa7d9fe8c1",
-      "step": 1
+      "step": "8f38bcae"
     },
     {
       "ref": "3b346d3a1964",
-      "step": 1
+      "step": "8f38bcae"
     }
   ],
   "guesses": [],
@@ -34,27 +34,27 @@
   "links": [
     {
       "ref": "f7be478aadf4",
-      "step": 2
+      "step": "4c0e0c0c"
     },
     {
       "ref": "1d17c7699336",
-      "step": 3
+      "step": "06546c78"
     },
     {
       "ref": "c340cfeac29a",
-      "step": 4
+      "step": "dd92b5fe"
     },
     {
       "ref": "e506fd12b9f3",
-      "step": 5
+      "step": "fd71cda7"
     },
     {
       "ref": "1d5d876dd0db",
-      "step": 6
+      "step": "b3a2d2fd"
     },
     {
       "ref": "cbea52c1cb98",
-      "step": 7
+      "step": "6a399fea"
     }
   ],
   "name": "NotifiarrProxy.SendNotification",
@@ -165,50 +165,50 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8f38bcae",
       "ref": "0df555c7db57"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8f38bcae",
+      "id": "4c0e0c0c",
       "ref": "defef56225ff"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8f38bcae",
+      "id": "06546c78",
       "ref": "f738d85ddbff"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "8f38bcae",
+      "id": "dd92b5fe",
       "ref": "7dbf1849a81b"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "8f38bcae",
+      "id": "fd71cda7",
       "ref": "e3f036452ff2"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "8f38bcae",
+      "id": "b3a2d2fd",
       "ref": "1e938b26a1ab"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "8f38bcae",
+      "id": "6a399fea",
       "ref": "4e5a44226f80"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "8f38bcae",
+      "id": "918586c9",
       "ref": "9baf4daf7ba7"
     }
   ],
   "unknowns": [
     {
       "ref": "12bee1afd775",
-      "step": 8
+      "step": "918586c9"
     }
   ],
-  "version": 8
+  "version": 9
 }

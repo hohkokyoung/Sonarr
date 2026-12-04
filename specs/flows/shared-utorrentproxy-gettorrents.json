@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "e8f01fbb1a83",
-      "step": 1
+      "step": "047d4a49"
     },
     {
       "ref": "02583622ae9d",
-      "step": 2
+      "step": "400b0c24"
     },
     {
       "ref": "781f59a87263",
-      "step": 3
+      "step": "441f0523"
     },
     {
       "ref": "c90631b0cb59",
-      "step": 4
+      "step": "c5187745"
     },
     {
       "ref": "cab01067531f",
-      "step": 5
+      "step": "ecd571a9"
     }
   ],
   "name": "UTorrentProxy.GetTorrents",
@@ -60,26 +60,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "047d4a49",
       "ref": "93879910794c"
     },
     {
-      "n": 2,
+      "id": "400b0c24",
       "ref": "cacebdc5e85a"
     },
     {
-      "n": 3,
+      "id": "441f0523",
       "ref": "e1a3fdef6918"
     },
     {
-      "n": 4,
+      "id": "c5187745",
       "ref": "3963592ae8df"
     },
     {
-      "n": 5,
+      "id": "ecd571a9",
       "ref": "c81ddcee499f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

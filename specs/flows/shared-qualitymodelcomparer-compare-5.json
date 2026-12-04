@@ -39,19 +39,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1568b7ac",
       "ref": "831b918a3a21"
     },
     {
-      "n": 2,
+      "id": "2eb95824",
       "ref": "9fdb0d7ccaf0",
-      "sameAs": 1
+      "sameAs": "1568b7ac"
     },
     {
-      "n": 3,
+      "id": "b62951aa",
       "ref": "2693f21aa059"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

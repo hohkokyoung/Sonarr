@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "dd03be155c98",
-      "step": 5
+      "step": "7a07dbc9"
     }
   ],
   "name": "TaskManager.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -48,30 +48,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d12c372c",
       "ref": "4a0e642d9432"
     },
     {
-      "n": 2,
+      "id": "e0d77f5d",
       "ref": "e0e852cfbc9d"
     },
     {
-      "n": 3,
+      "id": "b448e52d",
       "ref": "a650d67e0847"
     },
     {
-      "n": 4,
+      "id": "ef0a01fe",
       "ref": "b6970d637189"
     },
     {
-      "n": 5,
+      "id": "7a07dbc9",
       "ref": "eb9daaff9547"
     },
     {
-      "n": 6,
+      "id": "0c9c7303",
       "ref": "829dd3f658b1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

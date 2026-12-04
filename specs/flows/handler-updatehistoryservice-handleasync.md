@@ -10,12 +10,12 @@
 
 ## Guesses
 
-- 🟡 step 2: Sends UpdateInstalledEvent, handled by NotificationService.Handle (src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:99): handlers found by the event's type
+- 🟡 step `e19e27f0`: Sends UpdateInstalledEvent, handled by NotificationService.Handle (src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:99): handlers found by the event's type
 
 ## Steps
 
-- 1. calls IEventAggregator.PublishEvent, only if `_prevVersion != null` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:99`)
-- 2. sends UpdateInstalledEvent, only if `_prevVersion != null` — ends: message, UpdateInstalledEvent (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:99`)
+- `a5c40fc9` calls IEventAggregator.PublishEvent, only if `_prevVersion != null` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:99`)
+- `e19e27f0` sends UpdateInstalledEvent, only if `_prevVersion != null` — ends: message, UpdateInstalledEvent (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:99`)
 
 ## Scenarios
 

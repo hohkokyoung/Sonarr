@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "f9a05eafc0aa",
-      "step": 2
+      "step": "0d551cdc"
     }
   ],
   "name": "NewznabRssParser.GetImdbId",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "dca873f2",
       "ref": "626c0ee4e193"
     },
     {
-      "n": 2,
+      "id": "0d551cdc",
       "ref": "827edfd7d632"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

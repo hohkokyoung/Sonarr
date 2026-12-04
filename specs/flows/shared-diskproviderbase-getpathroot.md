@@ -10,17 +10,17 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.GetPathRoot, DiskProvider.GetPathRoot; which one runs depends on the DiskProviderBase the call is made on at run time
-  - step 1: runs DiskProviderBase.GetPathRoot
-  - step 2: runs DiskProvider.GetPathRoot
+  - step `e4434303`: runs DiskProviderBase.GetPathRoot
+  - step `9ab7fe7c`: runs DiskProvider.GetPathRoot
 
 ## Steps
 
-- 1. runs DiskProviderBase.GetPathRoot 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:388`)
-- 2. runs DiskProvider.GetPathRoot 🟡 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:37`)
-  - 3. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
-  - 4. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
-  - 5. calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:41`)
-  - 6. calls DiskProviderBase.GetPathRoot — goes back to the start (`src/NzbDrone.Windows/Disk/DiskProvider.cs:43`)
+- `e4434303` runs DiskProviderBase.GetPathRoot 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:388`)
+- `9ab7fe7c` runs DiskProvider.GetPathRoot 🟡 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:37`)
+  - `7b265ac4` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
+  - `2553af51` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
+  - `b0fe65c6` calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:41`)
+  - `9fe975b7` calls DiskProviderBase.GetPathRoot — goes back to the start (`src/NzbDrone.Windows/Disk/DiskProvider.cs:43`)
 
 ## Scenarios
 

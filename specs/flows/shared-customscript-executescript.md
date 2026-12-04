@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls ProcessProvider.StartAndCapture (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:364`)
-  - 2. calls ProcessProvider.Start (`src/NzbDrone.Common/Processes/ProcessProvider.cs:223`)
-    - 3. calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
+- `7edd040c` calls ProcessProvider.StartAndCapture (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:364`)
+  - `40f7f81d` calls ProcessProvider.Start (`src/NzbDrone.Common/Processes/ProcessProvider.cs:223`)
+    - `f7c70642` calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
 
 ## Early exits
 
-- throws an exception, only if `(Exception e)`, in step 2 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`)
+- throws an exception, only if `(Exception e)`, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`)
 
 ## Scenarios
 

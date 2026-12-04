@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
-  - 2. calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
+- `24a5e227` calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
+  - `ebe5f493` calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
 
 ## Scenarios
 

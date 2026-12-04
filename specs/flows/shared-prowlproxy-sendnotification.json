@@ -27,35 +27,35 @@
   "links": [
     {
       "ref": "eb034460f1f1",
-      "step": 1
+      "step": "9986abc5"
     },
     {
       "ref": "eb034460f1f1",
-      "step": 2
+      "step": "a0007392"
     },
     {
       "ref": "eb034460f1f1",
-      "step": 3
+      "step": "e52b6860"
     },
     {
       "ref": "eb034460f1f1",
-      "step": 4
+      "step": "fc186236"
     },
     {
       "ref": "eb034460f1f1",
-      "step": 5
+      "step": "53d7d183"
     },
     {
       "ref": "38928c43be8b",
-      "step": 6
+      "step": "8cf7649a"
     },
     {
       "ref": "23d195af3eae",
-      "step": 7
+      "step": "2c51a9ff"
     },
     {
       "ref": "2c971c5fda2b",
-      "step": 8
+      "step": "bd9b2ce2"
     }
   ],
   "name": "ProwlProxy.SendNotification",
@@ -137,47 +137,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "9986abc5",
       "ref": "7440d018ee67"
     },
     {
-      "n": 2,
+      "id": "a0007392",
       "ref": "7440d018ee67"
     },
     {
-      "n": 3,
+      "id": "e52b6860",
       "ref": "7440d018ee67"
     },
     {
-      "n": 4,
+      "id": "fc186236",
       "ref": "7440d018ee67"
     },
     {
-      "n": 5,
+      "id": "53d7d183",
       "ref": "7440d018ee67"
     },
     {
-      "n": 6,
+      "id": "8cf7649a",
       "ref": "4775f42be54c"
     },
     {
-      "n": 7,
+      "id": "2c51a9ff",
       "ref": "64d74daa8acd"
     },
     {
-      "n": 8,
+      "id": "bd9b2ce2",
       "ref": "3348fbebcfdc"
     },
     {
-      "n": 9,
+      "id": "fe5450a0",
       "ref": "ad6c5bb8d95c"
     }
   ],
   "unknowns": [
     {
       "ref": "384938776cf7",
-      "step": 9
+      "step": "fe5450a0"
     }
   ],
-  "version": 8
+  "version": 9
 }

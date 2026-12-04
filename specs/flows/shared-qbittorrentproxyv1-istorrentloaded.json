@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "a83f9883272b",
-      "step": 1
+      "step": "422f26b3"
     },
     {
       "ref": "50cdb6177485",
-      "step": 2
+      "step": "7281555a"
     },
     {
       "ref": "7e7ca81b4faf",
-      "step": 3
+      "step": "badec895"
     }
   ],
   "name": "QBittorrentProxyV1.IsTorrentLoaded",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "422f26b3",
       "ref": "6402dd25f91e"
     },
     {
-      "n": 2,
+      "id": "7281555a",
       "ref": "af4075a82535"
     },
     {
-      "n": 3,
+      "id": "badec895",
       "ref": "89e8a306a7b2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

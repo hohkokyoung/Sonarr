@@ -16,22 +16,22 @@
 
 ## Steps
 
-- 1. calls RouteValueDictionary.TryGetValue in the package Microsoft.AspNetCore.Http.Abstractions, only if `foreach (var resource in resourceArgs)` — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:100`)
-- 2. calls RestController.ValidateResource, only if `foreach (var resource in resourceArgs)` (`src/Sonarr.Http/REST/RestController.cs:105`)
-  - 3. calls AbstractValidator.Validate in the package FluentValidation, only if `!skipSharedValidate` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:138`)
-  - 4. calls PathString.ToString in the package Microsoft.AspNetCore.Http.Abstractions, only if `resource == null` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:141`)
-  - 5. calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("POST", StringComparison.InvariantCultureIgnoreCase) && !skipValidate && !Request.Path.ToString().EndsWith("/test", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:143`)
-  - 6. calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("PUT", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:147`)
-  - 7. calls AbstractValidator.Validate in the package FluentValidation, only if `validateId` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:151`)
-- 8. calls RestController.ValidateId, only if `context.ActionArguments.TryGetValue("id", out var idObj)` (`src/Sonarr.Http/REST/RestController.cs:113`)
-- 9. calls StringValues.ToString in the package Microsoft.Extensions.Primitives, only if `controllerAttributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE) || attributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE)` — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Http/REST/RestController.cs:120`)
-- 10. calls Controller.OnActionExecuting in the package Microsoft.AspNetCore.Mvc.ViewFeatures — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.ViewFeatures), not walked (`src/Sonarr.Http/REST/RestController.cs:124`)
+- `fa948402` calls RouteValueDictionary.TryGetValue in the package Microsoft.AspNetCore.Http.Abstractions, only if `foreach (var resource in resourceArgs)` — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:100`)
+- `447007ec` calls RestController.ValidateResource, only if `foreach (var resource in resourceArgs)` (`src/Sonarr.Http/REST/RestController.cs:105`)
+  - `2b71d48f` calls AbstractValidator.Validate in the package FluentValidation, only if `!skipSharedValidate` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:138`)
+  - `794f6d09` calls PathString.ToString in the package Microsoft.AspNetCore.Http.Abstractions, only if `resource == null` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:141`)
+  - `502301a8` calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("POST", StringComparison.InvariantCultureIgnoreCase) && !skipValidate && !Request.Path.ToString().EndsWith("/test", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:143`)
+  - `d9098385` calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("PUT", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:147`)
+  - `3d0382b8` calls AbstractValidator.Validate in the package FluentValidation, only if `validateId` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:151`)
+- `8083ed0f` calls RestController.ValidateId, only if `context.ActionArguments.TryGetValue("id", out var idObj)` (`src/Sonarr.Http/REST/RestController.cs:113`)
+- `a901fb91` calls StringValues.ToString in the package Microsoft.Extensions.Primitives, only if `controllerAttributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE) || attributes.Any(x => x.AttributeType == DEPRECATED_ATTRIBUTE)` — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Http/REST/RestController.cs:120`)
+- `fab295cd` calls Controller.OnActionExecuting in the package Microsoft.AspNetCore.Mvc.ViewFeatures — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.ViewFeatures), not walked (`src/Sonarr.Http/REST/RestController.cs:124`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 2 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 2 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 8 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `447007ec` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `447007ec` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `8083ed0f` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

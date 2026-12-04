@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls MediaFileService.GetFilesBySeries — ends: hub, MediaFileService.GetFilesBySeries: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:97`)
-- 2. calls MediaFileService.FilterExistingFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:99`)
+- `e5fb05d7` calls MediaFileService.GetFilesBySeries — ends: hub, MediaFileService.GetFilesBySeries: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:97`)
+- `fe1eda0c` calls MediaFileService.FilterExistingFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:99`)
 
 ## Scenarios
 

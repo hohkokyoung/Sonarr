@@ -7,16 +7,16 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Table onTableOptionChange (frontend/src/System/Events/LogsTable.tsx:164); TableOptionsModal onTableOptionChange (frontend/src/System/Events/LogsTable.tsx:192)
-- **Shared steps:** 2–11 in [`part-ecbb403e7d5b`](pieces/part-ecbb403e7d5b.md); each part lists their guesses and links too
+- **Shared steps:** under `eba35e26` in [`part-033b11fa`](pieces/part-033b11fa.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useEvents: calls a value taken from useEvents's result; what it runs isn't known, so useEvents stands for it
+- 🟡 step `eba35e26`: calls useEvents: calls a value taken from useEvents's result; what it runs isn't known, so useEvents stands for it
 
 ## Steps
 
-- 1. calls useEvents 🟡, only if `payload.pageSize` (`frontend/src/System/Events/LogsTable.tsx:74`)
-  - steps 2–11: the same in other flows, written once in [`part-ecbb403e7d5b`](pieces/part-ecbb403e7d5b.md), where step 1 is step 2 here
+- `eba35e26` calls useEvents 🟡, only if `payload.pageSize` (`frontend/src/System/Events/LogsTable.tsx:74`)
+  - the steps under `eba35e26` are the same in other flows, written once in [`part-033b11fa`](pieces/part-033b11fa.md)
 
 ## Scenarios
 

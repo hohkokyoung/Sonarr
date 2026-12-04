@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
-- 2. calls NewznabRssParser.TryGetNewznabAttribute — as in step 1 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
-- 3. calls NewznabRssParser.TryGetNewznabAttribute — as in step 1 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:208`)
-- 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
-- 5. calls NewznabRssParser.TryGetNewznabAttribute — as in step 1 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
+- `8f741e56` calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
+- `1dc9c4f3` calls NewznabRssParser.TryGetNewznabAttribute — as in step `8f741e56` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
+- `20eee968` calls NewznabRssParser.TryGetNewznabAttribute — as in step `8f741e56` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:208`)
+- `6ef6a368` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
+- `a5ca0eb4` calls NewznabRssParser.TryGetNewznabAttribute — as in step `8f741e56` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
 
 ## Scenarios
 

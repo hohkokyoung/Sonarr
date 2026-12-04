@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls SeriesController.LinkSeriesStatistics, only if `seriesStatistics.TryGetValue(series.Id, out var stats)` (`src/Sonarr.Api.V5/Series/SeriesController.cs:288`)
-  - 2. calls SeriesStatisticsResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesController.cs:300`)
-  - 3. calls SeasonStatisticsResourceMapper.ToResource, only if `seriesStatistics.SeasonStatistics?.SingleOrDefault(s => s.SeasonNumber == season.SeasonNumber)` is set (`src/Sonarr.Api.V5/Series/SeriesController.cs:306`)
+- `abcc1e14` calls SeriesController.LinkSeriesStatistics, only if `seriesStatistics.TryGetValue(series.Id, out var stats)` (`src/Sonarr.Api.V5/Series/SeriesController.cs:288`)
+  - `deb4a4f2` calls SeriesStatisticsResourceMapper.ToResource (`src/Sonarr.Api.V5/Series/SeriesController.cs:300`)
+  - `a35e77c2` calls SeasonStatisticsResourceMapper.ToResource, only if `seriesStatistics.SeasonStatistics?.SingleOrDefault(s => s.SeasonNumber == season.SeasonNumber)` is set (`src/Sonarr.Api.V5/Series/SeriesController.cs:306`)
 
 ## Scenarios
 

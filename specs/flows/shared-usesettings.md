@@ -9,12 +9,12 @@
 
 ## Can't be followed
 
-- ❓ step 2: HTTP GET to a URL built at runtime (`frontend/src/Settings/useSettings.ts:12`)
+- ❓ step `d9cfa864`: HTTP GET to a URL built at runtime (`frontend/src/Settings/useSettings.ts:12`)
 
 ## Steps
 
-- 1. calls useApiQuery — ends: hub, useApiQuery: shared code used by 41 places (`frontend/src/Settings/useSettings.ts:12`)
-- 2. can't be followed: HTTP GET to a URL built at runtime — ends: unknown, HTTP GET to a URL built at runtime (`frontend/src/Settings/useSettings.ts:12`)
+- `23aa9cc1` calls useApiQuery — ends: hub, useApiQuery: shared code used by 41 places (`frontend/src/Settings/useSettings.ts:12`)
+- `d9cfa864` can't be followed: HTTP GET to a URL built at runtime — ends: unknown, HTTP GET to a URL built at runtime (`frontend/src/Settings/useSettings.ts:12`)
 
 ## Scenarios
 

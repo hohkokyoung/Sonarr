@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "a0c458aaf4d5",
-      "step": 3
+      "step": "10d2a852"
     },
     {
       "ref": "cab809115ef8",
-      "step": 4
+      "step": "e4d174dd"
     }
   ],
   "name": "NewznabRssParser.GetInfoUrl",
@@ -48,23 +48,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "76c03f1b",
       "ref": "2942a0e1c7a0"
     },
     {
-      "n": 2,
+      "id": "182daf22",
       "ref": "3b5dfbb13167"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "182daf22",
+      "id": "10d2a852",
       "ref": "5e2f990cb7bf"
     },
     {
-      "n": 4,
+      "id": "e4d174dd",
       "ref": "37db7b06ebd3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

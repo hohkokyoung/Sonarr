@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "1f5aa4f7b37b",
-      "step": 1
+      "step": "451ef40b"
     }
   ],
   "name": "ImportSpecDecision.Reject",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "451ef40b",
       "ref": "f1bdc17678e6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

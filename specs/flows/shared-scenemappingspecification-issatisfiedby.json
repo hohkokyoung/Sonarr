@@ -17,35 +17,35 @@
   "links": [
     {
       "ref": "4fe84a182c10",
-      "step": 1
+      "step": "5f4b5400"
     },
     {
       "ref": "cb4e49deee3e",
-      "step": 2
+      "step": "c30e3005"
     },
     {
       "ref": "e148f50d7776",
-      "step": 3
+      "step": "00d1d265"
     },
     {
       "ref": "04ae508db36d",
-      "step": 4
+      "step": "94ee1327"
     },
     {
       "ref": "dc9a2fbf48c1",
-      "step": 5
+      "step": "7fb254dc"
     },
     {
       "ref": "81c629ed95f0",
-      "step": 6
+      "step": "67b2c8c1"
     },
     {
       "ref": "94565f93a780",
-      "step": 7
+      "step": "598c9ffd"
     },
     {
       "ref": "10a0c1475f30",
-      "step": 8
+      "step": "d7d00389"
     }
   ],
   "name": "SceneMappingSpecification.IsSatisfiedBy",
@@ -72,38 +72,38 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5f4b5400",
       "ref": "5a4bff0ba705"
     },
     {
-      "n": 2,
+      "id": "c30e3005",
       "ref": "45dca371b30a"
     },
     {
-      "n": 3,
+      "id": "00d1d265",
       "ref": "06b6affa5555"
     },
     {
-      "n": 4,
+      "id": "94ee1327",
       "ref": "8358568ced09"
     },
     {
-      "n": 5,
+      "id": "7fb254dc",
       "ref": "3cd5aacff359"
     },
     {
-      "n": 6,
+      "id": "67b2c8c1",
       "ref": "6b5cfc00a1c3"
     },
     {
-      "n": 7,
+      "id": "598c9ffd",
       "ref": "17d480de88bf"
     },
     {
-      "n": 8,
+      "id": "d7d00389",
       "ref": "24773d82592c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

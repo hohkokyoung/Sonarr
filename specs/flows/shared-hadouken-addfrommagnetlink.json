@@ -17,19 +17,19 @@
   "exits": [
     {
       "ref": "952079bf70f0",
-      "step": 2
+      "step": "036b51da"
     },
     {
       "ref": "73812c66ac19",
-      "step": 2
+      "step": "036b51da"
     },
     {
       "ref": "2d074fa895ce",
-      "step": 2
+      "step": "036b51da"
     },
     {
       "ref": "db11e3be4d94",
-      "step": 2
+      "step": "036b51da"
     }
   ],
   "guesses": [],
@@ -41,27 +41,27 @@
   "links": [
     {
       "ref": "e3f540dddda0",
-      "step": 3
+      "step": "207cc6c3"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 5
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 6
+      "step": "df5e773a"
     },
     {
       "ref": "bf624e8d53e6",
-      "step": 7
+      "step": "8ec2ee93"
     },
     {
       "ref": "a519eb2b7d89",
-      "step": 8
+      "step": "f22d8083"
     },
     {
       "ref": "b45c2bbad0f9",
-      "step": 10
+      "step": "a34e2e84"
     }
   ],
   "name": "Hadouken.AddFromMagnetLink",
@@ -158,65 +158,65 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6030f61e",
       "ref": "c507c8861603"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "6030f61e",
+      "id": "036b51da",
       "ref": "f1c63897ec72"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "036b51da",
+      "id": "207cc6c3",
       "ref": "4f49ba3c56da"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "036b51da",
+      "id": "c1bb8381",
       "ref": "dd73c90f525b"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "c1bb8381",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "c1bb8381",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "from": 2,
-      "n": 7,
+      "from": "036b51da",
+      "id": "8ec2ee93",
       "ref": "2a361bcb5493"
     },
     {
-      "from": 2,
-      "n": 8,
+      "from": "036b51da",
+      "id": "f22d8083",
       "ref": "740213f84192"
     },
     {
-      "from": 2,
-      "n": 9,
+      "from": "036b51da",
+      "id": "ff15a4be",
       "ref": "bfae65ba120d"
     },
     {
-      "from": 2,
-      "n": 10,
+      "from": "036b51da",
+      "id": "a34e2e84",
       "ref": "7d98f0d85c0c"
     },
     {
-      "from": 2,
-      "n": 11,
+      "from": "036b51da",
+      "id": "ad699cf1",
       "ref": "208a2786a9aa"
     }
   ],
   "unknowns": [
     {
       "ref": "ac198205d147",
-      "step": 9
+      "step": "ff15a4be"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "6caff7821ffe",
-      "step": 1
+      "step": "15cbb922"
     }
   ],
   "name": "HealthController.Handle on NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "15cbb922",
       "ref": "e220085dfe7d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

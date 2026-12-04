@@ -28,27 +28,27 @@
   "links": [
     {
       "ref": "3f286760f58b",
-      "step": 2
+      "step": "ca131a88"
     },
     {
       "ref": "4c69a516eb3e",
-      "step": 3
+      "step": "ef89402e"
     },
     {
       "ref": "3840ac1b521a",
-      "step": 4
+      "step": "c9a2c9fc"
     },
     {
       "ref": "f2af77fc903f",
-      "step": 5
+      "step": "840874c1"
     },
     {
       "ref": "fb5ada0626ae",
-      "step": 6
+      "step": "d8241b1f"
     },
     {
       "ref": "f7aedfb2f4ed",
-      "step": 7
+      "step": "4fc5e4de"
     }
   ],
   "name": "SendGridProxy.SendNotification",
@@ -115,46 +115,46 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8e1c7afe",
       "ref": "9f2f26087776"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8e1c7afe",
+      "id": "ca131a88",
       "ref": "0a15580fedcd"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8e1c7afe",
+      "id": "ef89402e",
       "ref": "fc54f1b83183"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "8e1c7afe",
+      "id": "c9a2c9fc",
       "ref": "6b05edcdc520"
     },
     {
-      "n": 5,
+      "id": "840874c1",
       "ref": "0debb64ef2d7"
     },
     {
-      "n": 6,
+      "id": "d8241b1f",
       "ref": "aedc52cc840a"
     },
     {
-      "n": 7,
+      "id": "4fc5e4de",
       "ref": "d2c53b50060b"
     },
     {
-      "n": 8,
+      "id": "6a984ec8",
       "ref": "2744aa3a9597"
     }
   ],
   "unknowns": [
     {
       "ref": "8611b62d1b43",
-      "step": 8
+      "step": "6a984ec8"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -10,14 +10,14 @@
 
 ## Steps
 
-- 1. calls MediaCoverService.RemoveCoverExistsCache, only if `foreach (var series in message.Series)` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:274`)
-  - 2. calls ICached.Remove, only if `foreach (var cover in series.Images)` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:129`)
-  - 3. calls MediaCoverService.GetCoverPath, only if `foreach (var cover in series.Images)` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:129`)
-    - 4. calls MediaCoverService.GetExtension (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
-    - 5. calls MediaCoverService.GetSeriesCoverPath (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
-- 6. calls MediaCoverService.GetSeriesCoverPath, only if `foreach (var series in message.Series)` — as in step 5 (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:276`)
-- 7. calls IDiskProvider.FolderExists, only if `foreach (var series in message.Series)` — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:277`)
-- 8. calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(path)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:279`)
+- `aa5e20a3` calls MediaCoverService.RemoveCoverExistsCache, only if `foreach (var series in message.Series)` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:274`)
+  - `8537f5bb` calls ICached.Remove, only if `foreach (var cover in series.Images)` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:129`)
+  - `992cc511` calls MediaCoverService.GetCoverPath, only if `foreach (var cover in series.Images)` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:129`)
+    - `c6c048b5` calls MediaCoverService.GetExtension (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
+    - `7c2cc617` calls MediaCoverService.GetSeriesCoverPath (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
+- `e3e40f9c` calls MediaCoverService.GetSeriesCoverPath, only if `foreach (var series in message.Series)` — as in step `7c2cc617` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:276`)
+- `255abefb` calls IDiskProvider.FolderExists, only if `foreach (var series in message.Series)` — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:277`)
+- `dd3e650f` calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(path)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:279`)
 
 ## Scenarios
 

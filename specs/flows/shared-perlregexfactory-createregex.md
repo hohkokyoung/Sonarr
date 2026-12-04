@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
+- `12e96525` calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 1 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `12e96525` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

@@ -6,32 +6,27 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:186`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-785471d795a7`](pieces/part-785471d795a7.md), 7–10 in [`part-9d5622b7e982`](pieces/part-9d5622b7e982.md), 15–19 in [`part-e2b1f1c23e87`](pieces/part-e2b1f1c23e87.md), 26–33 in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md), 39–45 in [`part-4a476b862d98`](pieces/part-4a476b862d98.md), 58–62 in [`part-337a225c3212`](pieces/part-337a225c3212.md); each part lists their guesses and links too
+- **Shared steps:** under `ba08c863` in [`part-210fe175`](pieces/part-210fe175.md), under `34296104` in [`part-28bfc6c3`](pieces/part-28bfc6c3.md), under `3dc3e1f7` in [`part-1b306523`](pieces/part-1b306523.md), under `945141a5` in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md), under `cde19439` in [`part-e621c549`](pieces/part-e621c549.md), under `30c3c56f` in [`part-56575fef`](pieces/part-56575fef.md), under `d6fa43c7` in [`part-b361ff16`](pieces/part-b361ff16.md), under `05a498d5` in [`part-a3076c76`](pieces/part-a3076c76.md), under `37069c84` in [`part-ea4460b7`](pieces/part-ea4460b7.md), under `5effe941` in [`part-1d047752`](pieces/part-1d047752.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 9 guesses, each because: one of 9: AniListParser.ParseResponse, MyAnimeListParser.ParseResponse, PlexParser.ParseResponse, RssImportBaseParser.ParseResponse, SimklParser.ParseResponse, TmdbParserBase.ParseResponse, TraktParser.ParseResponse, TraktPopularParser.ParseResponse, TraktUserParser.ParseResponse; which one runs depends on the IParseImportListResponse the call is made on at run time
-  - step 6: calls AniListParser.ParseResponse
-  - step 11: calls MyAnimeListParser.ParseResponse
-  - step 14: calls PlexParser.ParseResponse
-  - step 20: calls RssImportBaseParser.ParseResponse
-  - step 57: calls SimklParser.ParseResponse
-  - step 63: calls TmdbParserBase.ParseResponse
-  - step 70: calls TraktParser.ParseResponse
-  - step 74: calls TraktPopularParser.ParseResponse
-  - step 80: calls TraktUserParser.ParseResponse
+  - step `34296104`: calls AniListParser.ParseResponse
+  - step `ff11f50b`: calls MyAnimeListParser.ParseResponse
+  - step `3dc3e1f7`: calls PlexParser.ParseResponse
+  - step `b0625d7f`: calls RssImportBaseParser.ParseResponse
+  - step `30c3c56f`: calls SimklParser.ParseResponse
+  - step `d6fa43c7`: calls TmdbParserBase.ParseResponse
+  - step `05a498d5`: calls TraktParser.ParseResponse
+  - step `37069c84`: calls TraktPopularParser.ParseResponse
+  - step `5effe941`: calls TraktUserParser.ParseResponse
 - 🟡 2 guesses, each because: one of 2: RssImportBaseParser.ProcessItem, PlexRssImportParser.ProcessItem; which one runs depends on the RssImportBaseParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 35: calls RssImportBaseParser.ProcessItem
-  - step 38: calls PlexRssImportParser.ProcessItem
-- 🟡 4 guesses, each because: one of 4: TmdbAccountParser.ParseResponse, TmdbDiscoverParser.ParseResponse, TmdbListParser.ParseResponse, TmdbPersonParser.ParseResponse; which one runs depends on the TmdbParserBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 66: calls TmdbAccountParser.ParseResponse
-  - step 67: calls TmdbDiscoverParser.ParseResponse
-  - step 68: calls TmdbListParser.ParseResponse
-  - step 69: calls TmdbPersonParser.ParseResponse
+  - step `f5623e8c`: calls RssImportBaseParser.ProcessItem
+  - step `cde19439`: calls PlexRssImportParser.ProcessItem
 
 ## Can't be followed
 
-- ❓ step 5: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- ❓ step `b8c3e6fa`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
 
 ## Checks
 
@@ -57,91 +52,73 @@
 
 ## Steps
 
-- 1. calls HttpImportListBase.FetchImportListResponse (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:188`)
-  - steps 2–5: the same in other flows, written once in [`part-785471d795a7`](pieces/part-785471d795a7.md), where step 1 is step 2 here
-- 6. calls AniListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - steps 7–10: the same in other flows, written once in [`part-9d5622b7e982`](pieces/part-9d5622b7e982.md), where step 1 is step 7 here
-- 11. calls MyAnimeListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - 12. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:17`)
-  - 13. calls EnumerableExtensions.AddIfNotNull, only if `show.ListStatus.Score < _settings.MinimumScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:28`)
-- 14. calls PlexParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - steps 15–19: the same in other flows, written once in [`part-e2b1f1c23e87`](pieces/part-e2b1f1c23e87.md), where step 1 is step 15 here
-- 20. calls RssImportBaseParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - 21. calls RssImportBaseParser.PreProcess (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:30`)
-  - 22. calls RssImportBaseParser.LoadXmlDocument, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:35`)
-    - 23. calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:83`)
-    - 24. calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:84`)
-    - 25. calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:95`)
-      - steps 26–33: the same in other flows, written once in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md), where step 1 is step 26 here
-  - 34. calls RssImportBaseParser.GetItems, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:36`)
-  - 35. calls RssImportBaseParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
-    - 36. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:124`)
-    - 37. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:127`)
-  - 38. calls PlexRssImportParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
-    - steps 39–45: the same in other flows, written once in [`part-4a476b862d98`](pieces/part-4a476b862d98.md), where step 1 is step 39 here
-  - 46. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:44`)
-  - 47. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:48`)
-    - 48. calls ExceptionExtensions.AddData — as in step 26 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
-    - 49. calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
-  - 50. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
-    - 51. calls ExceptionExtensions.AddData — as in step 26 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
-  - 52. calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
-    - 53. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
-  - 54. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 47 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:54`)
-  - 55. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 50 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
-  - 56. calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step 52 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
-- 57. calls SimklParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - steps 58–62: the same in other flows, written once in [`part-337a225c3212`](pieces/part-337a225c3212.md), where step 1 is step 58 here
-- 63. calls TmdbParserBase.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - 64. calls TmdbParserBase.PreProcess (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:20`)
-  - 65. calls STJson.Deserialize, only if `!PreProcess(importListResponse)` is false (an earlier guard) — as in step 9 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:25`)
-  - 66. calls TmdbAccountParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-  - 67. calls TmdbDiscoverParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-  - 68. calls TmdbListParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-  - 69. calls TmdbPersonParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-- 70. calls TraktParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - 71. calls TraktParser.PreProcess (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:20`)
-  - 72. calls STJson.Deserialize, only if `!PreProcess(_importResponse)` is false (an earlier guard) — as in step 9 (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:25`)
-  - 73. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var traktResponse in traktResponses)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:35`)
-- 74. calls TraktPopularParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - 75. calls TraktParser.PreProcess — as in step 71 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:21`)
-  - 76. calls STJson.Deserialize, only if `_settings.TraktListType` — as in step 9 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:28`)
-  - 77. calls EnumerableExtensions.SelectList, only if `_settings.TraktListType` (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:29`)
-  - 78. calls STJson.Deserialize, only if `_settings.TraktListType` — as in step 9 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:29`)
-  - 79. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var series in traktSeries)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:40`)
-- 80. calls TraktUserParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-  - 81. calls TraktParser.PreProcess — as in step 71 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:25`)
-  - 82. calls STJson.Deserialize, only if `_settings.TraktListType == (int)TraktUserListType.UserWatchedList` — as in step 9 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:34`)
-  - 83. calls EnumerableExtensions.SelectList, only if `_settings.TraktWatchedListType` — as in step 77 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:39`)
-  - 84. calls EnumerableExtensions.SelectList, only if `_settings.TraktWatchedListType` — as in step 77 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:42`)
-  - 85. calls EnumerableExtensions.SelectList, only if `_settings.TraktWatchedListType` — as in step 77 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:45`)
-  - 86. calls EnumerableExtensions.SelectList, only if `_settings.TraktListType == (int)TraktUserListType.UserWatchedList` is false — as in step 77 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:51`)
-  - 87. calls STJson.Deserialize, only if `_settings.TraktListType == (int)TraktUserListType.UserWatchedList` is false — as in step 9 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:51`)
-  - 88. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var series in traktSeries)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:62`)
+- `ba08c863` calls HttpImportListBase.FetchImportListResponse (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:188`)
+  - the steps under `ba08c863` are the same in other flows, written once in [`part-210fe175`](pieces/part-210fe175.md)
+- `34296104` calls AniListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `34296104` are the same in other flows, written once in [`part-28bfc6c3`](pieces/part-28bfc6c3.md)
+- `ff11f50b` calls MyAnimeListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - `fc1dadfa` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:17`)
+  - `b332e82b` calls EnumerableExtensions.AddIfNotNull, only if `show.ListStatus.Score < _settings.MinimumScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:28`)
+- `3dc3e1f7` calls PlexParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `3dc3e1f7` are the same in other flows, written once in [`part-1b306523`](pieces/part-1b306523.md)
+- `b0625d7f` calls RssImportBaseParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - `a3002e2f` calls RssImportBaseParser.PreProcess (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:30`)
+  - `e0fc71f1` calls RssImportBaseParser.LoadXmlDocument, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:35`)
+    - `c2be960a` calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:83`)
+    - `82048976` calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:84`)
+    - `945141a5` calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:95`)
+      - the steps under `945141a5` are the same in other flows, written once in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md)
+  - `28065243` calls RssImportBaseParser.GetItems, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:36`)
+  - `f5623e8c` calls RssImportBaseParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
+    - `563ff5d6` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:124`)
+    - `0d5aea39` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:127`)
+  - `cde19439` calls PlexRssImportParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
+    - the steps under `cde19439` are the same in other flows, written once in [`part-e621c549`](pieces/part-e621c549.md)
+  - `4efae619` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:44`)
+  - `ba344f92` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:48`)
+    - `e7aacc23` calls ExceptionExtensions.AddData — as in step `d3e55339` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
+    - `36011b87` calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
+  - `a43b1877` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
+    - `5d626fa8` calls ExceptionExtensions.AddData — as in step `d3e55339` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
+  - `f9a96aef` calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
+    - `dcfe9d8b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+  - `7dbb5852` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `ba344f92` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:54`)
+  - `e7d92ede` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `a43b1877` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
+  - `f3391860` calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step `f9a96aef` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
+- `30c3c56f` calls SimklParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `30c3c56f` are the same in other flows, written once in [`part-56575fef`](pieces/part-56575fef.md)
+- `d6fa43c7` calls TmdbParserBase.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `d6fa43c7` are the same in other flows, written once in [`part-b361ff16`](pieces/part-b361ff16.md)
+- `05a498d5` calls TraktParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `05a498d5` are the same in other flows, written once in [`part-a3076c76`](pieces/part-a3076c76.md)
+- `37069c84` calls TraktPopularParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `37069c84` are the same in other flows, written once in [`part-ea4460b7`](pieces/part-ea4460b7.md)
+- `5effe941` calls TraktUserParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+  - the steps under `5effe941` are the same in other flows, written once in [`part-1d047752`](pieces/part-1d047752.md)
 
 ## Early exits
 
-- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 8 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`)
+- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `6594ee23` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`)
 - throws ImportListException, only if `netImportResponse.HttpResponse.Headers.ContentType != null && !netImportResponse.HttpResponse.Headers.ContentType.Contains("text/json") &&
-                netImportResponse.HttpRequest.Headers.Accept != null && netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step 8 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`)
-- throws ImportListException, only if `importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 15 (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:59`)
+                netImportResponse.HttpRequest.Headers.Accept != null && netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step `6594ee23` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`)
+- throws ImportListException, only if `importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `1b306523` (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:59`)
 - throws ImportListException, only if `importListResponse.HttpResponse.Headers.ContentType != null && importListResponse.HttpResponse.Headers.ContentType.Contains("text/json") &&
-                importListResponse.HttpRequest.Headers.Accept != null && !importListResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step 15 (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:65`)
-- throws an exception, only if `(UnsupportedFeedException itemEx)`, in step 20 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:50`)
-- throws ImportListException, only if `importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 21 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:67`)
+                importListResponse.HttpRequest.Headers.Accept != null && !importListResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step `1b306523` (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:65`)
+- throws an exception, only if `(UnsupportedFeedException itemEx)`, in step `b0625d7f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:50`)
+- throws ImportListException, only if `importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `a3002e2f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:67`)
 - throws ImportListException, only if `importListResponse.HttpResponse.Headers.ContentType != null && importListResponse.HttpResponse.Headers.ContentType.Contains("text/xml") &&
-                importListResponse.HttpRequest.Headers.Accept != null && !importListResponse.HttpRequest.Headers.Accept.Contains("text/xml")`, in step 21 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:73`)
-- throws an exception, only if `(XmlException ex)`, in step 22 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:97`)
-- throws UnsupportedFeedException, only if `info.TvdbId == 0`, in step 35 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:136`)
-- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 58 (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:87`)
+                importListResponse.HttpRequest.Headers.Accept != null && !importListResponse.HttpRequest.Headers.Accept.Contains("text/xml")`, in step `a3002e2f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:73`)
+- throws an exception, only if `(XmlException ex)`, in step `e0fc71f1` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:97`)
+- throws UnsupportedFeedException, only if `info.TvdbId == 0`, in step `f5623e8c` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:136`)
+- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `56575fef` (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:87`)
 - throws ImportListException, only if `netImportResponse.HttpResponse.Headers.ContentType != null && netImportResponse.HttpResponse.Headers.ContentType.Contains("text/json") &&
-                netImportResponse.HttpRequest.Headers.Accept != null && !netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step 58 (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:93`)
-- throws ImportListException, only if `importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 64 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:54`)
+                netImportResponse.HttpRequest.Headers.Accept != null && !netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step `56575fef` (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:93`)
+- throws ImportListException, only if `importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `b361ff16` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:54`)
 - throws ImportListException, only if `importListResponse.HttpResponse.Headers.ContentType != null && !importListResponse.HttpResponse.Headers.ContentType.Contains("application/json", StringComparison.OrdinalIgnoreCase) &&
-            importListResponse.HttpRequest.Headers.Accept != null && importListResponse.HttpRequest.Headers.Accept.Contains("application/json", StringComparison.OrdinalIgnoreCase)`, in step 64 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:61`)
-- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 71 (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:50`)
+            importListResponse.HttpRequest.Headers.Accept != null && importListResponse.HttpRequest.Headers.Accept.Contains("application/json", StringComparison.OrdinalIgnoreCase)`, in step `b361ff16` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:61`)
+- throws ImportListException, only if `netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `a3076c76` (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:50`)
 - throws ImportListException, only if `netImportResponse.HttpResponse.Headers.ContentType != null && netImportResponse.HttpResponse.Headers.ContentType.Contains("text/json") &&
-                netImportResponse.HttpRequest.Headers.Accept != null && !netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step 71 (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:56`)
+                netImportResponse.HttpRequest.Headers.Accept != null && !netImportResponse.HttpRequest.Headers.Accept.Contains("text/json")`, in step `a3076c76` (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:56`)
 
 ## Scenarios
 
@@ -177,6 +154,3 @@
 - Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:44) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
 - Stops here: shared code used by 17 places; HttpUri.ToString's own walk continues it (src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26) → [`shared-httpuri-tostring`](shared-httpuri-tostring.md)
 - Stops here: shared code used by 14 places; XElementExtensions.TryGetValue's own walk continues it (src/NzbDrone.Core/Indexers/XElementExtensions.cs:21) → [`shared-xelementextensions-trygetvalue`](shared-xelementextensions-trygetvalue.md)
-- Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:35) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
-- Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:40) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
-- Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:62) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)

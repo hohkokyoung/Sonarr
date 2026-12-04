@@ -7,17 +7,17 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesAddedEvent is sent, `src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:349`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesAddedEvent
-- **Shared steps:** 2–32 in [`part-ffca3bd9678b`](pieces/part-ffca3bd9678b.md); each part lists their guesses and links too
+- **Shared steps:** under `96b715b5` in [`part-c752557f`](pieces/part-c752557f.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingProxy.cs:29`)
-- ❓ step 16: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:81`)
+- ❓ step `e8092c1f`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingProxy.cs:29`)
+- ❓ step `62ad91e3`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:81`)
 
 ## Steps
 
-- 1. calls SceneMappingService.UpdateMappings, only if `!_updatedAfterStartup` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:353`)
-  - steps 2–32: the same in other flows, written once in [`part-ffca3bd9678b`](pieces/part-ffca3bd9678b.md), where step 1 is step 2 here
+- `96b715b5` calls SceneMappingService.UpdateMappings, only if `!_updatedAfterStartup` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:353`)
+  - the steps under `96b715b5` are the same in other flows, written once in [`part-c752557f`](pieces/part-c752557f.md)
 
 ## Scenarios
 

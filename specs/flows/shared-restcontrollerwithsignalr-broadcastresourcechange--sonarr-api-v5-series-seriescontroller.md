@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked for the flows that run it on SeriesController (D310), at `src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–83 in [`part-e8783fa98c5c`](pieces/part-e8783fa98c5c.md); each part lists their guesses and links too
+- **Shared steps:** under `c86b6bd8` in [`part-1d29cfd6-fe4d8b`](pieces/part-1d29cfd6-fe4d8b.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
-- 2. calls SeriesController.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
-  - steps 3–83: the same in other flows, written once in [`part-e8783fa98c5c`](pieces/part-e8783fa98c5c.md), where step 1 is step 3 here
-- 84. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
+- `343dad69` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
+- `c86b6bd8` calls SeriesController.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
+  - the steps under `c86b6bd8` are the same in other flows, written once in [`part-1d29cfd6-fe4d8b`](pieces/part-1d29cfd6-fe4d8b.md)
+- `74c085d4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
 
 ## Early exits
 
-- throws BadRequestException, only if `Enum.TryParse<SeriesSubresource>(v, true, out var enumValue)`, in step 2 (`src/Sonarr.Api.V5/Series/SeriesController.cs:178`)
+- throws BadRequestException, only if `Enum.TryParse<SeriesSubresource>(v, true, out var enumValue)`, in step `c86b6bd8` (`src/Sonarr.Api.V5/Series/SeriesController.cs:178`)
 
 ## Scenarios
 

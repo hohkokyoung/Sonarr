@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DateTimeExtensions.WithoutTicks (`src/NzbDrone.Common/Extensions/DateTimeExtensions.cs:51`)
+- `61677424` calls DateTimeExtensions.WithoutTicks (`src/NzbDrone.Common/Extensions/DateTimeExtensions.cs:51`)
 
 ## Scenarios
 

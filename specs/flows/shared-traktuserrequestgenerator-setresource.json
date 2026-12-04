@@ -17,35 +17,35 @@
   "links": [
     {
       "ref": "03af32f8f908",
-      "step": 1
+      "step": "ef6d8beb"
     },
     {
       "ref": "14a9a7d1d1a3",
-      "step": 2
+      "step": "5ec2bbc0"
     },
     {
       "ref": "ccb2dd7b51e6",
-      "step": 3
+      "step": "ab9e4673"
     },
     {
       "ref": "ccb2dd7b51e6",
-      "step": 4
+      "step": "1cdde4b1"
     },
     {
       "ref": "91bfb6f6e990",
-      "step": 5
+      "step": "b2cd637f"
     },
     {
       "ref": "b1ded5f044a2",
-      "step": 6
+      "step": "cadf1ba0"
     },
     {
       "ref": "0f6fd807ed45",
-      "step": 7
+      "step": "0c802092"
     },
     {
       "ref": "cb57f4a60c11",
-      "step": 8
+      "step": "14c3a49a"
     }
   ],
   "name": "TraktUserRequestGenerator.SetResource",
@@ -72,38 +72,38 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ef6d8beb",
       "ref": "33b03af18242"
     },
     {
-      "n": 2,
+      "id": "5ec2bbc0",
       "ref": "3eb96caf6cb8"
     },
     {
-      "n": 3,
+      "id": "ab9e4673",
       "ref": "766ac93f36ce"
     },
     {
-      "n": 4,
+      "id": "1cdde4b1",
       "ref": "766ac93f36ce"
     },
     {
-      "n": 5,
+      "id": "b2cd637f",
       "ref": "29bfda1d69b8"
     },
     {
-      "n": 6,
+      "id": "cadf1ba0",
       "ref": "6c1d10042a1c"
     },
     {
-      "n": 7,
+      "id": "0c802092",
       "ref": "da3d4324fafe"
     },
     {
-      "n": 8,
+      "id": "14c3a49a",
       "ref": "0754fa2d5063"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

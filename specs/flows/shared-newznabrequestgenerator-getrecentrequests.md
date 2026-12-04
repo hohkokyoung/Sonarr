@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls INewznabCapabilitiesProvider.GetCapabilities — ends: hub, INewznabCapabilitiesProvider.GetCapabilities: shared code used by 20 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:200`)
-- 2. calls IndexerPageableRequestChain.Add, only if `capabilities.SupportedTvSearchParameters != null` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:204`)
-- 3. calls NewznabRequestGenerator.GetPagedRequests, only if `capabilities.SupportedTvSearchParameters != null` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:204`)
-  - 4. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:620`)
-  - 5. calls StringExtensions.IsNotNullOrWhiteSpace, only if `categories.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:630`)
-- 6. calls IndexerPageableRequestChain.Add, only if `capabilities.SupportedSearchParameters != null` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:208`)
-- 7. calls NewznabRequestGenerator.GetPagedRequests, only if `capabilities.SupportedSearchParameters != null` — as in step 3 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:208`)
+- `776e5e55` calls INewznabCapabilitiesProvider.GetCapabilities — ends: hub, INewznabCapabilitiesProvider.GetCapabilities: shared code used by 20 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:200`)
+- `d19baf24` calls IndexerPageableRequestChain.Add, only if `capabilities.SupportedTvSearchParameters != null` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:204`)
+- `fb4b891e` calls NewznabRequestGenerator.GetPagedRequests, only if `capabilities.SupportedTvSearchParameters != null` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:204`)
+  - `04c23759` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:620`)
+  - `c8dc6ed6` calls StringExtensions.IsNotNullOrWhiteSpace, only if `categories.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:630`)
+- `6cd08c84` calls IndexerPageableRequestChain.Add, only if `capabilities.SupportedSearchParameters != null` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:208`)
+- `38df6805` calls NewznabRequestGenerator.GetPagedRequests, only if `capabilities.SupportedSearchParameters != null` — as in step `fb4b891e` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:208`)
 
 ## Scenarios
 

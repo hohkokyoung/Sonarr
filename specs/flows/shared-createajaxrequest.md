@@ -7,139 +7,139 @@
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Inputs:** DownloadClientResource.Enable, DownloadClientResource.Priority, DownloadClientResource.Protocol, DownloadClientResource.RemoveCompletedDownloads, DownloadClientResource.RemoveFailedDownloads, ImportListResource.EnableAutomaticAdd, ImportListResource.Language, ImportListResource.ListOrder, ImportListResource.ListType, ImportListResource.MinRefreshInterval, ImportListResource.MonitorNewItems, ImportListResource.QualityProfileId, ImportListResource.RootFolderPath, ImportListResource.SearchForMissingEpisodes, ImportListResource.SeasonFolder, ImportListResource.SeriesType, ImportListResource.ShouldMonitor, ImportListResource.TagExisting, IndexerResource.DownloadClientId, IndexerResource.EnableAutomaticSearch, IndexerResource.EnableInteractiveSearch, IndexerResource.EnableRss, IndexerResource.Priority, IndexerResource.Protocol, IndexerResource.SeasonSearchMaximumSingleEpisodeAge, IndexerResource.SupportsRss, IndexerResource.SupportsSearch, MetadataResource.Enable, NotificationResource.IncludeHealthWarnings, NotificationResource.Link, NotificationResource.OnApplicationUpdate, NotificationResource.OnDownload, NotificationResource.OnEpisodeFileDelete, NotificationResource.OnEpisodeFileDeleteForUpgrade, NotificationResource.OnGrab, NotificationResource.OnHealthIssue, NotificationResource.OnHealthRestored, NotificationResource.OnImportComplete, NotificationResource.OnManualInteractionRequired, NotificationResource.OnRename, NotificationResource.OnSeriesAdd, NotificationResource.OnSeriesDelete, NotificationResource.OnUpgrade, NotificationResource.SupportsOnApplicationUpdate, NotificationResource.SupportsOnDownload, NotificationResource.SupportsOnEpisodeFileDelete, NotificationResource.SupportsOnEpisodeFileDeleteForUpgrade, NotificationResource.SupportsOnGrab, NotificationResource.SupportsOnHealthIssue, NotificationResource.SupportsOnHealthRestored, NotificationResource.SupportsOnImportComplete, NotificationResource.SupportsOnManualInteractionRequired, NotificationResource.SupportsOnRename, NotificationResource.SupportsOnSeriesAdd, NotificationResource.SupportsOnSeriesDelete, NotificationResource.SupportsOnUpgrade, NotificationResource.TestCommand, ConnectionResource.IncludeHealthWarnings, ConnectionResource.Link, ConnectionResource.OnApplicationUpdate, ConnectionResource.OnDownload, ConnectionResource.OnEpisodeFileDelete, ConnectionResource.OnEpisodeFileDeleteForUpgrade, ConnectionResource.OnGrab, ConnectionResource.OnHealthIssue, ConnectionResource.OnHealthRestored, ConnectionResource.OnImportComplete, ConnectionResource.OnManualInteractionRequired, ConnectionResource.OnRename, ConnectionResource.OnSeriesAdd, ConnectionResource.OnSeriesDelete, ConnectionResource.OnUpgrade, ConnectionResource.SupportsOnApplicationUpdate, ConnectionResource.SupportsOnDownload, ConnectionResource.SupportsOnEpisodeFileDelete, ConnectionResource.SupportsOnEpisodeFileDeleteForUpgrade, ConnectionResource.SupportsOnGrab, ConnectionResource.SupportsOnHealthIssue, ConnectionResource.SupportsOnHealthRestored, ConnectionResource.SupportsOnImportComplete, ConnectionResource.SupportsOnManualInteractionRequired, ConnectionResource.SupportsOnRename, ConnectionResource.SupportsOnSeriesAdd, ConnectionResource.SupportsOnSeriesDelete, ConnectionResource.SupportsOnUpgrade, ConnectionResource.TestCommand
-- **Shared steps:** 8–17 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 20–221 in [`part-3d0486c1b0b4`](pieces/part-3d0486c1b0b4.md), 228–233 in [`part-e97ae73b2894`](pieces/part-e97ae73b2894.md), 236–245 in [`part-2dd57f5c44c2`](pieces/part-2dd57f5c44c2.md), 251–260 in [`part-abd57f780dba`](pieces/part-abd57f780dba.md), 268–276 in [`part-b516e14f1491`](pieces/part-b516e14f1491.md), 282–296 in [`part-0596dc5a531f`](pieces/part-0596dc5a531f.md), 304–314 in [`part-dcca0ba9aa85`](pieces/part-dcca0ba9aa85.md), 331–347 in [`part-17c8986edb52`](pieces/part-17c8986edb52.md), 357–383 in [`part-507ecbd3d8db`](pieces/part-507ecbd3d8db.md), 394–397 in [`part-785471d795a7`](pieces/part-785471d795a7.md), 401–411 in [`part-7c3fd63435cb`](pieces/part-7c3fd63435cb.md), 471–474 in [`part-9ea9ff4f8e7e`](pieces/part-9ea9ff4f8e7e.md), 477–490 in [`part-7a0afe2317c6`](pieces/part-7a0afe2317c6.md), 550–560 in [`part-cd9cc015d2b9`](pieces/part-cd9cc015d2b9.md); each part lists their guesses and links too
+- **Shared steps:** under `88daca17` in [`part-a13d6456`](pieces/part-a13d6456.md), under `8f5beb89` in [`part-908278c8`](pieces/part-908278c8.md), under `e37c6150` in [`part-faf27765`](pieces/part-faf27765.md), under `4b78029a` in [`part-29f57596`](pieces/part-29f57596.md), under `0f3d18ae` in [`part-019e3fbf`](pieces/part-019e3fbf.md), under `8d05384b` in [`part-08effa9b`](pieces/part-08effa9b.md), under `6bd8348b` in [`part-07f6fa17-739f42`](pieces/part-07f6fa17-739f42.md), under `c9a92179` in [`part-1b01a86d`](pieces/part-1b01a86d.md), under `f54205e0` in [`part-03560301`](pieces/part-03560301.md), under `7618b534` in [`part-9ab2042d`](pieces/part-9ab2042d.md), under `8d72bc04` in [`part-be803825`](pieces/part-be803825.md), under `4dfd24e2` in [`part-c3d278cf`](pieces/part-c3d278cf.md), under `6774c4f5` in [`part-cfa4875a`](pieces/part-cfa4875a.md), under `b28ccaf3` in [`part-3e6a20ae`](pieces/part-3e6a20ae.md), under `129da49f` in [`part-3c9479d4`](pieces/part-3c9479d4.md), under `06362afd` in [`part-bd7d92a2`](pieces/part-bd7d92a2.md), under `953fdf54` in [`part-394af418`](pieces/part-394af418.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 10 guesses, each because: the URL is a parameter: one of 1 values its callers pass, this one given in requestAction; 10 endpoints fit (POST /api/v3/DownloadClient/action/{name} and POST /api/v3/ImportList/action/{name} and POST /api/v3/Indexer/action/{name} …)
-  - step 5: calls POST {base}/{*}/action/{*}
-  - step 563: calls POST {base}/{*}/action/{*}
-  - step 565: calls POST {base}/{*}/action/{*}
-  - step 567: calls POST {base}/{*}/action/{*}
-  - step 569: calls POST {base}/{*}/action/{*}
-  - step 571: calls POST {base}/{*}/action/{*}
-  - step 669: calls POST {base}/{*}/action/{*}
-  - step 671: calls POST {base}/{*}/action/{*}
-  - step 673: calls POST {base}/{*}/action/{*}
-  - step 675: calls POST {base}/{*}/action/{*}
+  - step `ea4a2318`: calls POST {base}/{*}/action/{*}
+  - step `dc08052c`: calls POST {base}/{*}/action/{*}
+  - step `c78c2262`: calls POST {base}/{*}/action/{*}
+  - step `73d212a5`: calls POST {base}/{*}/action/{*}
+  - step `9d438046`: calls POST {base}/{*}/action/{*}
+  - step `270f97cc`: calls POST {base}/{*}/action/{*}
+  - step `6903b4c3`: calls POST {base}/{*}/action/{*}
+  - step `d74c812a`: calls POST {base}/{*}/action/{*}
+  - step `1afa21c1`: calls POST {base}/{*}/action/{*}
+  - step `3ed7fe24`: calls POST {base}/{*}/action/{*}
 - 🟡 20 guesses, each because: one of 20: DownloadClientBase.RequestAction, MetadataBase.RequestAction, ImportListBase.RequestAction, AniListImportBase.RequestAction, CustomImport.RequestAction, MyAnimeListImport.RequestAction, PlexImport.RequestAction, SimklImportBase.RequestAction, SonarrImport.RequestAction, TmdbImportBase.RequestAction, TmdbListImport.RequestAction, TraktImportBase.RequestAction, IndexerBase.RequestAction, Newznab.RequestAction, Torznab.RequestAction, NotificationBase.RequestAction, PlexServer.RequestAction, PushBullet.RequestAction, Trakt.RequestAction, Twitter.RequestAction; which one runs depends on the IProvider the call is made on at run time
-  - step 224: calls DownloadClientBase.RequestAction
-  - step 225: calls MetadataBase.RequestAction
-  - step 226: calls ImportListBase.RequestAction
-  - step 227: calls AniListImportBase.RequestAction
-  - step 234: calls CustomImport.RequestAction
-  - step 235: calls MyAnimeListImport.RequestAction
-  - step 246: calls PlexImport.RequestAction
-  - step 303: calls SimklImportBase.RequestAction
-  - step 315: calls SonarrImport.RequestAction
-  - step 356: calls TmdbImportBase.RequestAction
-  - step 384: calls TmdbListImport.RequestAction
-  - step 400: calls TraktImportBase.RequestAction
-  - step 412: calls IndexerBase.RequestAction
-  - step 413: calls Newznab.RequestAction
-  - step 419: calls Torznab.RequestAction
-  - step 423: calls NotificationBase.RequestAction
-  - step 424: calls PlexServer.RequestAction
-  - step 465: calls PushBullet.RequestAction
-  - step 476: calls Trakt.RequestAction
-  - step 491: calls Twitter.RequestAction
+  - step `5e5cf2e3`: calls DownloadClientBase.RequestAction
+  - step `8a9f7c04`: calls MetadataBase.RequestAction
+  - step `31e0154f`: calls ImportListBase.RequestAction
+  - step `e37c6150`: calls AniListImportBase.RequestAction
+  - step `ccaedf82`: calls CustomImport.RequestAction
+  - step `4b78029a`: calls MyAnimeListImport.RequestAction
+  - step `0f3d18ae`: calls PlexImport.RequestAction
+  - step `8d05384b`: calls SimklImportBase.RequestAction
+  - step `f129b468`: calls SonarrImport.RequestAction
+  - step `c9a92179`: calls TmdbImportBase.RequestAction
+  - step `f54205e0`: calls TmdbListImport.RequestAction
+  - step `7618b534`: calls TraktImportBase.RequestAction
+  - step `fb702aac`: calls IndexerBase.RequestAction
+  - step `8d72bc04`: calls Newznab.RequestAction
+  - step `4dfd24e2`: calls Torznab.RequestAction
+  - step `33487e02`: calls NotificationBase.RequestAction
+  - step `6774c4f5`: calls PlexServer.RequestAction
+  - step `b28ccaf3`: calls PushBullet.RequestAction
+  - step `129da49f`: calls Trakt.RequestAction
+  - step `caec1372`: calls Twitter.RequestAction
 - 🟡 6 guesses, each because: one of 6: ProviderResourceMapper.ToModel, ConnectionResourceMapper.ToModel, DownloadClientResourceMapper.ToModel, ImportListResourceMapper.ToModel, IndexerResourceMapper.ToModel, MetadataResourceMapper.ToModel; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 576: calls ProviderResourceMapper.ToModel
-  - step 579: calls ConnectionResourceMapper.ToModel
-  - step 581: calls DownloadClientResourceMapper.ToModel
-  - step 583: calls ImportListResourceMapper.ToModel
-  - step 585: calls IndexerResourceMapper.ToModel
-  - step 587: calls MetadataResourceMapper.ToModel
+  - step `0fadebb5`: calls ProviderResourceMapper.ToModel
+  - step `8e5bf382`: calls ConnectionResourceMapper.ToModel
+  - step `9b616de6`: calls DownloadClientResourceMapper.ToModel
+  - step `b8c92b2a`: calls ImportListResourceMapper.ToModel
+  - step `471ee2e0`: calls IndexerResourceMapper.ToModel
+  - step `25c372a0`: calls MetadataResourceMapper.ToModel
 - 🟡 74 guesses, each because: one of 74: Aria2Settings.Validate, TorrentBlackholeSettings.Validate, UsenetBlackholeSettings.Validate, DelugeSettings.Validate, DownloadStationSettings.Validate, FloodSettings.Validate, FreeboxDownloadSettings.Validate, HadoukenSettings.Validate, NzbVortexSettings.Validate, NzbgetSettings.Validate, PneumaticSettings.Validate, QBittorrentSettings.Validate, RQbitSettings.Validate, RTorrentSettings.Validate, SabnzbdSettings.Validate, TransmissionSettings.Validate, UTorrentSettings.Validate, TriblerDownloadSettings.Validate, PlexMetadataSettings.Validate, RoksboxMetadataSettings.Validate, WdtvMetadataSettings.Validate, XbmcMetadataSettings.Validate, AniListSettingsBase.Validate, AniListSettings.Validate, CustomSettings.Validate, MyAnimeListSettings.Validate, PlexListSettings.Validate, RssImportBaseSettings.Validate, PlexRssImportSettings.Validate, SimklSettingsBase.Validate, SimklUserSettings.Validate, SonarrSettings.Validate, TmdbSettingsBase.Validate, TraktSettingsBase.Validate, TraktListSettings.Validate, TraktPopularSettings.Validate, TraktSmartListSettings.Validate, TraktUserSettings.Validate, BroadcastheNetSettings.Validate, FanzubSettings.Validate, FileListSettings.Validate, HDBitsSettings.Validate, IPTorrentsSettings.Validate, NewznabSettings.Validate, TorznabSettings.Validate, NyaaSettings.Validate, TorrentRssIndexerSettings.Validate, TorrentleechSettings.Validate, AppriseSettings.Validate, CustomScriptSettings.Validate, DiscordSettings.Validate, EmailSettings.Validate, MediaBrowserSettings.Validate, GotifySettings.Validate, JoinSettings.Validate, MailgunSettings.Validate, NotifiarrSettings.Validate, NtfySettings.Validate, PlexServerSettings.Validate, ProwlSettings.Validate, PushBulletSettings.Validate, PushcutSettings.Validate, PushoverSettings.Validate, SendGridSettings.Validate, SignalSettings.Validate, SimplepushSettings.Validate, SlackSettings.Validate, SynologyIndexerSettings.Validate, TelegramSettings.Validate, TraktSettings.Validate, TwitterSettings.Validate, WebhookSettings.Validate, XbmcSettings.Validate, NullConfig.Validate; which one runs depends on the IProviderConfig the call is made on at run time
-  - step 590: calls Aria2Settings.Validate
-  - step 591: calls TorrentBlackholeSettings.Validate
-  - step 592: calls UsenetBlackholeSettings.Validate
-  - step 593: calls DelugeSettings.Validate
-  - step 594: calls DownloadStationSettings.Validate
-  - step 595: calls FloodSettings.Validate
-  - step 596: calls FreeboxDownloadSettings.Validate
-  - step 597: calls HadoukenSettings.Validate
-  - step 598: calls NzbVortexSettings.Validate
-  - step 599: calls NzbgetSettings.Validate
-  - step 600: calls PneumaticSettings.Validate
-  - step 601: calls QBittorrentSettings.Validate
-  - step 602: calls RQbitSettings.Validate
-  - step 603: calls RTorrentSettings.Validate
-  - step 604: calls SabnzbdSettings.Validate
-  - step 605: calls TransmissionSettings.Validate
-  - step 606: calls UTorrentSettings.Validate
-  - step 607: calls TriblerDownloadSettings.Validate
-  - step 608: calls PlexMetadataSettings.Validate
-  - step 609: calls RoksboxMetadataSettings.Validate
-  - step 610: calls WdtvMetadataSettings.Validate
-  - step 611: calls XbmcMetadataSettings.Validate
-  - step 612: calls AniListSettingsBase.Validate
-  - step 613: calls AniListSettings.Validate
-  - step 614: calls CustomSettings.Validate
-  - step 615: calls MyAnimeListSettings.Validate
-  - step 616: calls PlexListSettings.Validate
-  - step 617: calls RssImportBaseSettings.Validate
-  - step 618: calls PlexRssImportSettings.Validate
-  - step 619: calls SimklSettingsBase.Validate
-  - step 620: calls SimklUserSettings.Validate
-  - step 621: calls SonarrSettings.Validate
-  - step 622: calls TmdbSettingsBase.Validate
-  - step 623: calls TraktSettingsBase.Validate
-  - step 624: calls TraktListSettings.Validate
-  - step 625: calls TraktPopularSettings.Validate
-  - step 626: calls TraktSmartListSettings.Validate
-  - step 627: calls TraktUserSettings.Validate
-  - step 628: calls BroadcastheNetSettings.Validate
-  - step 629: calls FanzubSettings.Validate
-  - step 630: calls FileListSettings.Validate
-  - step 631: calls HDBitsSettings.Validate
-  - step 632: calls IPTorrentsSettings.Validate
-  - step 633: calls NewznabSettings.Validate
-  - step 634: calls TorznabSettings.Validate
-  - step 635: calls NyaaSettings.Validate
-  - step 636: calls TorrentRssIndexerSettings.Validate
-  - step 637: calls TorrentleechSettings.Validate
-  - step 638: calls AppriseSettings.Validate
-  - step 639: calls CustomScriptSettings.Validate
-  - step 640: calls DiscordSettings.Validate
-  - step 641: calls EmailSettings.Validate
-  - step 642: calls MediaBrowserSettings.Validate
-  - step 643: calls GotifySettings.Validate
-  - step 644: calls JoinSettings.Validate
-  - step 645: calls MailgunSettings.Validate
-  - step 646: calls NotifiarrSettings.Validate
-  - step 647: calls NtfySettings.Validate
-  - step 648: calls PlexServerSettings.Validate
-  - step 649: calls ProwlSettings.Validate
-  - step 650: calls PushBulletSettings.Validate
-  - step 651: calls PushcutSettings.Validate
-  - step 652: calls PushoverSettings.Validate
-  - step 653: calls SendGridSettings.Validate
-  - step 654: calls SignalSettings.Validate
-  - step 655: calls SimplepushSettings.Validate
-  - step 656: calls SlackSettings.Validate
-  - step 657: calls SynologyIndexerSettings.Validate
-  - step 658: calls TelegramSettings.Validate
-  - step 659: calls TraktSettings.Validate
-  - step 660: calls TwitterSettings.Validate
-  - step 661: calls WebhookSettings.Validate
-  - step 662: calls XbmcSettings.Validate
-  - step 663: calls NullConfig.Validate
+  - step `69f621be`: calls Aria2Settings.Validate
+  - step `9d452b07`: calls TorrentBlackholeSettings.Validate
+  - step `a5ae8b16`: calls UsenetBlackholeSettings.Validate
+  - step `481a4ea8`: calls DelugeSettings.Validate
+  - step `a4372698`: calls DownloadStationSettings.Validate
+  - step `d616d4c1`: calls FloodSettings.Validate
+  - step `709ca60c`: calls FreeboxDownloadSettings.Validate
+  - step `02180666`: calls HadoukenSettings.Validate
+  - step `65db79a3`: calls NzbVortexSettings.Validate
+  - step `9e366067`: calls NzbgetSettings.Validate
+  - step `21619c61`: calls PneumaticSettings.Validate
+  - step `ec1191b6`: calls QBittorrentSettings.Validate
+  - step `0983996c`: calls RQbitSettings.Validate
+  - step `50735fa0`: calls RTorrentSettings.Validate
+  - step `69cbcda6`: calls SabnzbdSettings.Validate
+  - step `cadb4eb0`: calls TransmissionSettings.Validate
+  - step `1d03dfc3`: calls UTorrentSettings.Validate
+  - step `b829d0f0`: calls TriblerDownloadSettings.Validate
+  - step `27162da4`: calls PlexMetadataSettings.Validate
+  - step `796b0239`: calls RoksboxMetadataSettings.Validate
+  - step `58fb2e98`: calls WdtvMetadataSettings.Validate
+  - step `26493ba8`: calls XbmcMetadataSettings.Validate
+  - step `31aeeecb`: calls AniListSettingsBase.Validate
+  - step `6ec7f00f`: calls AniListSettings.Validate
+  - step `db4da2de`: calls CustomSettings.Validate
+  - step `f4e946c4`: calls MyAnimeListSettings.Validate
+  - step `27df35b9`: calls PlexListSettings.Validate
+  - step `ae1c1537`: calls RssImportBaseSettings.Validate
+  - step `7cf270d3`: calls PlexRssImportSettings.Validate
+  - step `9a7f2076`: calls SimklSettingsBase.Validate
+  - step `d9d3aee4`: calls SimklUserSettings.Validate
+  - step `e5ab211e`: calls SonarrSettings.Validate
+  - step `8f6e70af`: calls TmdbSettingsBase.Validate
+  - step `e9600f7a`: calls TraktSettingsBase.Validate
+  - step `5c23107b`: calls TraktListSettings.Validate
+  - step `86e0b606`: calls TraktPopularSettings.Validate
+  - step `259df3ff`: calls TraktSmartListSettings.Validate
+  - step `c3951bc5`: calls TraktUserSettings.Validate
+  - step `e3eb2b98`: calls BroadcastheNetSettings.Validate
+  - step `6c10ea93`: calls FanzubSettings.Validate
+  - step `00a2983a`: calls FileListSettings.Validate
+  - step `0a03465a`: calls HDBitsSettings.Validate
+  - step `971c3dfd`: calls IPTorrentsSettings.Validate
+  - step `cdd2cc90`: calls NewznabSettings.Validate
+  - step `f490a4d5`: calls TorznabSettings.Validate
+  - step `3dff84b1`: calls NyaaSettings.Validate
+  - step `2601d53f`: calls TorrentRssIndexerSettings.Validate
+  - step `a53333e7`: calls TorrentleechSettings.Validate
+  - step `e2e4368a`: calls AppriseSettings.Validate
+  - step `8b722845`: calls CustomScriptSettings.Validate
+  - step `0e3c92f3`: calls DiscordSettings.Validate
+  - step `0581e9c4`: calls EmailSettings.Validate
+  - step `fbd7da7b`: calls MediaBrowserSettings.Validate
+  - step `00048aee`: calls GotifySettings.Validate
+  - step `b387625c`: calls JoinSettings.Validate
+  - step `605782fb`: calls MailgunSettings.Validate
+  - step `e6fab464`: calls NotifiarrSettings.Validate
+  - step `a8d1650a`: calls NtfySettings.Validate
+  - step `d9a06fba`: calls PlexServerSettings.Validate
+  - step `4d2fbdd0`: calls ProwlSettings.Validate
+  - step `f20442f6`: calls PushBulletSettings.Validate
+  - step `67a79b95`: calls PushcutSettings.Validate
+  - step `cab2d8cf`: calls PushoverSettings.Validate
+  - step `e5c40848`: calls SendGridSettings.Validate
+  - step `8875099d`: calls SignalSettings.Validate
+  - step `bdf1085a`: calls SimplepushSettings.Validate
+  - step `9805a6da`: calls SlackSettings.Validate
+  - step `6b755b83`: calls SynologyIndexerSettings.Validate
+  - step `615d62c6`: calls TelegramSettings.Validate
+  - step `3747cc6f`: calls TraktSettings.Validate
+  - step `7057a07d`: calls TwitterSettings.Validate
+  - step `c756bdce`: calls WebhookSettings.Validate
+  - step `2f5c5aa2`: calls XbmcSettings.Validate
+  - step `86533eba`: calls NullConfig.Validate
 
 ## Can't be followed
 
-- ❓ step 22: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
-- ❓ step 62: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
-- ❓ step 296: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
-- ❓ step 314: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:147`)
-- ❓ step 348: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-- ❓ step 367: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:77`)
-- ❓ step 382: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:105`)
-- ❓ step 397: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
-- ❓ step 411: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:113`)
-- ❓ step 473: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:110`)
-- ❓ step 490: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
-- ❓ step 502: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
+- ❓ step `b185a448`: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
+- ❓ step `a4f108dd`: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `662bf69b`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:147`)
+- ❓ step `bef3ff31`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+- ❓ step `2122decd`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:77`)
+- ❓ step `7fb301a6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:105`)
+- ❓ step `b8c3e6fa`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- ❓ step `915b6c17`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:113`)
+- ❓ step `3c51fa6e`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:110`)
+- ❓ step `497609ba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
+- ❓ step `dfdefb8c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
 
 ## Checks
 
@@ -529,390 +529,300 @@
 
 ## Steps
 
-- 1. calls isRelative (`frontend/src/Utilities/createAjaxRequest.js:42`)
-- 2. calls addRootUrl, only if `isRelative(ajaxOptions)` (`frontend/src/Utilities/createAjaxRequest.js:43`)
-- 3. calls addApiKey, only if `isRelative(ajaxOptions)` (`frontend/src/Utilities/createAjaxRequest.js:44`)
-- 4. calls addContentType, only if `isRelative(ajaxOptions)` (`frontend/src/Utilities/createAjaxRequest.js:45`)
-- 5. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 6. runs ProviderControllerBase.RequestAction (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
-    - 7. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-      - steps 8–17: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 8 here
-    - 18. calls IProviderFactory.Find, only if `providerResource.Id > 0` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/Sonarr.Api.V3/ProviderControllerBase.cs:265`)
-    - 19. calls ProviderControllerBase.GetDefinition (`src/Sonarr.Api.V3/ProviderControllerBase.cs:266`)
-      - steps 20–221: the same in other flows, written once in [`part-3d0486c1b0b4`](pieces/part-3d0486c1b0b4.md), where step 1 is step 20 here
-    - 222. calls StringValues.ToString in the package Microsoft.Extensions.Primitives — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Api.V3/ProviderControllerBase.cs:268`)
-    - 223. calls ProviderFactory.RequestAction (`src/Sonarr.Api.V3/ProviderControllerBase.cs:270`)
-      - 224. calls DownloadClientBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-      - 225. calls MetadataBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-      - 226. calls ImportListBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-      - 227. calls AniListImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 228–233: the same in other flows, written once in [`part-e97ae73b2894`](pieces/part-e97ae73b2894.md), where step 1 is step 228 here
-      - 234. calls CustomImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-      - 235. calls MyAnimeListImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 236–245: the same in other flows, written once in [`part-2dd57f5c44c2`](pieces/part-2dd57f5c44c2.md), where step 1 is step 236 here
-      - 246. calls PlexImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 247. calls PlexListSettings.Validate, only if `action == "startOAuth"` — as in step 126 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:59`)
-        - 248. calls NzbDroneValidationExtensions.Filter, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:59`)
-        - 249. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:59`)
-        - 250. calls PlexTvService.GetPinUrl, only if `action == "startOAuth"` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:61`)
-          - steps 251–260: the same in other flows, written once in [`part-abd57f780dba`](pieces/part-abd57f780dba.md), where step 1 is step 251 here
-        - 261. calls PlexListSettings.Validate, only if `action == "continueOAuth"` — as in step 126 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:65`)
-        - 262. calls NzbDroneValidationExtensions.Filter, only if `action == "continueOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:65`)
-        - 263. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "continueOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:65`)
-        - 264. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "continueOAuth"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:67`)
-        - 265. calls StringExtensions.IsNullOrWhiteSpace, only if `query["callbackUrl"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:72`)
-        - 266. calls StringExtensions.IsNullOrWhiteSpace, only if `query["id"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:77`)
-        - 267. calls PlexTvService.GetSignInUrl, only if `query["code"].IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:82`)
-          - steps 268–276: the same in other flows, written once in [`part-b516e14f1491`](pieces/part-b516e14f1491.md), where step 1 is step 268 here
-        - 277. calls PlexListSettings.Validate, only if `action == "pollOAuth"` — as in step 126 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:86`)
-        - 278. calls NzbDroneValidationExtensions.Filter, only if `action == "pollOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:86`)
-        - 279. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "pollOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:86`)
-        - 280. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "pollOAuth"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:88`)
-        - 281. calls PlexTvService.GetAuthToken, only if `query["pinId"].IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:93`)
-          - steps 282–296: the same in other flows, written once in [`part-0596dc5a531f`](pieces/part-0596dc5a531f.md), where step 1 is step 282 here
-        - 297. calls StringExtensions.IsNotNullOrWhiteSpace, only if `query["pinId"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:97`)
-        - 298. calls PlexListSettings.Validate, only if `action == "getOAuthToken"` — as in step 126 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:102`)
-        - 299. calls NzbDroneValidationExtensions.Filter, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:102`)
-        - 300. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:102`)
-        - 301. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "getOAuthToken"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:104`)
-        - 302. calls PlexTvService.GetAuthToken, only if `query["pinId"].IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 281 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:109`)
-      - 303. calls SimklImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 304–314: the same in other flows, written once in [`part-dcca0ba9aa85`](pieces/part-dcca0ba9aa85.md), where step 1 is step 304 here
-      - 315. calls SonarrImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 316. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:99`)
-        - 317. calls SonarrSettings.Validate, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 136 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107`)
-        - 318. calls NzbDroneValidationExtensions.Filter, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107`)
-        - 319. calls NzbDroneValidationExtensions.ThrowOnError, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107`)
-        - 320. calls SonarrV3Proxy.GetQualityProfiles, only if `action == "getProfiles"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:111`)
-          - 321. calls SonarrV3Proxy.Execute (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:43`)
-            - 322. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
-            - 323. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
-            - 324. calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-            - 325. calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-            - 326. calls HttpRequestBuilder.Resource, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-            - 327. calls HttpRequestBuilder.SetHeader, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-            - 328. calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-              - 329. calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:327`)
-                - 330. calls HttpClient.ExecuteAsync (`src/NzbDrone.Common/Http/HttpClient.cs:322`)
-                  - steps 331–347: the same in other flows, written once in [`part-17c8986edb52`](pieces/part-17c8986edb52.md), where step 1 is step 331 here
-            - 348. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-            - 349. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `(int)response.StatusCode >= 300` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:114`)
-        - 350. calls SonarrV3Proxy.GetLanguageProfiles, only if `action == "getLanguageProfiles"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:126`)
-          - 351. calls SonarrV3Proxy.Execute — as in step 321 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:48`)
-        - 352. calls SonarrV3Proxy.GetTags, only if `action == "getTags"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:141`)
-          - 353. calls SonarrV3Proxy.Execute — as in step 321 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:58`)
-        - 354. calls SonarrV3Proxy.GetRootFolders, only if `action == "getRootFolders"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:156`)
-          - 355. calls SonarrV3Proxy.Execute — as in step 321 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:53`)
-      - 356. calls TmdbImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 357–383: the same in other flows, written once in [`part-507ecbd3d8db`](pieces/part-507ecbd3d8db.md), where step 1 is step 357 here
-      - 384. calls TmdbListImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 385. calls TmdbListImport.GetAccountListOptions, only if `action == "getAccountLists"` (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:32`)
-          - 386. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:56`)
-          - 387. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:56`)
-          - 388. calls HttpRequestBuilder.Accept, only if `Settings.AuthToken.IsNullOrWhiteSpace() || Settings.AccountId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:61`)
-          - 389. calls HttpRequestBuilder.Resource, only if `Settings.AuthToken.IsNullOrWhiteSpace() || Settings.AccountId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:61`)
-          - 390. calls HttpRequestBuilder.SetHeader, only if `Settings.AuthToken.IsNullOrWhiteSpace() || Settings.AccountId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:61`)
-          - 391. calls HttpRequestBuilder.AddQueryParam, only if `for (var i = 1; i <= maxPages; i++)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:70`)
-          - 392. calls HttpRequestBuilder.Build, only if `for (var i = 1; i <= maxPages; i++)` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:71`)
-          - 393. calls HttpImportListBase.FetchImportListResponse, only if `for (var i = 1; i <= maxPages; i++)` (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:73`)
-            - steps 394–397: the same in other flows, written once in [`part-785471d795a7`](pieces/part-785471d795a7.md), where step 1 is step 394 here
-          - 398. calls STJson.Deserialize, only if `for (var i = 1; i <= maxPages; i++)` — as in step 368 (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:74`)
-        - 399. calls TmdbImportBase.RequestAction, only if `action == "getAccountLists"` is false (an earlier guard) — as in step 356 (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:35`)
-      - 400. calls TraktImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 401–411: the same in other flows, written once in [`part-7c3fd63435cb`](pieces/part-7c3fd63435cb.md), where step 1 is step 401 here
-      - 412. calls IndexerBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-      - 413. calls Newznab.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 414. calls StringExtensions.IsNotNullOrWhiteSpace, only if `action == "newznabCategories"` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:149`)
-        - 415. calls StringExtensions.IsNotNullOrWhiteSpace, only if `action == "newznabCategories"` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:149`)
-        - 416. calls INewznabCapabilitiesProvider.GetCapabilities, only if `Settings.BaseUrl.IsNotNullOrWhiteSpace() && Settings.ApiPath.IsNotNullOrWhiteSpace()` — ends: hub, INewznabCapabilitiesProvider.GetCapabilities: shared code used by 20 places (`src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:151`)
-        - 417. calls NewznabCategoryFieldOptionsConverter.GetFieldSelectOptions, only if `action == "newznabCategories"` (`src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:161`)
-        - 418. calls IndexerBase.RequestAction, only if `action == "newznabCategories"` is false (an earlier guard) — as in step 412 (`src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:165`)
-      - 419. calls Torznab.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 420. calls INewznabCapabilitiesProvider.GetCapabilities, only if `action == "newznabCategories"` — ends: hub, INewznabCapabilitiesProvider.GetCapabilities: shared code used by 20 places (`src/NzbDrone.Core/Indexers/Torznab/Torznab.cs:151`)
-        - 421. calls NewznabCategoryFieldOptionsConverter.GetFieldSelectOptions, only if `action == "newznabCategories"` — as in step 417 (`src/NzbDrone.Core/Indexers/Torznab/Torznab.cs:160`)
-        - 422. calls IndexerBase.RequestAction, only if `action == "newznabCategories"` is false (an earlier guard) — as in step 412 (`src/NzbDrone.Core/Indexers/Torznab/Torznab.cs:164`)
-      - 423. calls NotificationBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-      - 424. calls PlexServer.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 425. calls PlexServerSettings.Validate, only if `action == "startOAuth"` — as in step 190 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:106`)
-        - 426. calls NzbDroneValidationExtensions.Filter, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:106`)
-        - 427. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:106`)
-        - 428. calls PlexTvService.GetPinUrl, only if `action == "startOAuth"` — as in step 250 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:108`)
-        - 429. calls PlexServerSettings.Validate, only if `action == "continueOAuth"` — as in step 190 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:112`)
-        - 430. calls NzbDroneValidationExtensions.Filter, only if `action == "continueOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:112`)
-        - 431. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "continueOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:112`)
-        - 432. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "continueOAuth"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:114`)
-        - 433. calls StringExtensions.IsNullOrWhiteSpace, only if `query["callbackUrl"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:119`)
-        - 434. calls StringExtensions.IsNullOrWhiteSpace, only if `query["id"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:124`)
-        - 435. calls PlexTvService.GetSignInUrl, only if `query["code"].IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 267 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:129`)
-        - 436. calls PlexServerSettings.Validate, only if `action == "pollOAuth"` — as in step 190 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:133`)
-        - 437. calls NzbDroneValidationExtensions.Filter, only if `action == "pollOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:133`)
-        - 438. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "pollOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:133`)
-        - 439. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "pollOAuth"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:135`)
-        - 440. calls PlexTvService.GetAuthToken, only if `query["pinId"].IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 281 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:140`)
-        - 441. calls StringExtensions.IsNotNullOrWhiteSpace, only if `query["pinId"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:144`)
-        - 442. calls PlexServerSettings.Validate, only if `action == "getOAuthToken"` — as in step 190 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:149`)
-        - 443. calls NzbDroneValidationExtensions.Filter, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:149`)
-        - 444. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:149`)
-        - 445. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "getOAuthToken"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:151`)
-        - 446. calls PlexTvService.GetAuthToken, only if `query["pinId"].IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 281 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:156`)
-        - 447. calls PlexServerSettings.Validate, only if `action == "servers"` — as in step 190 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:166`)
-        - 448. calls NzbDroneValidationExtensions.Filter, only if `action == "servers"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:166`)
-        - 449. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "servers"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:166`)
-        - 450. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "servers"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:168`)
-        - 451. calls PlexTvService.GetServers, only if `Settings.AuthToken.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:173`)
-          - 452. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:101`)
-            - 453. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
-            - 454. calls PlexTvProxy.Ping, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
-              - 455. calls PlexTvProxy.BuildRequest — as in step 283 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:49`)
-              - 456. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:52`)
-              - 457. calls PlexTvProxy.ProcessRequest — as in step 293 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:54`)
-          - 458. calls PlexTvProxy.GetResources (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:104`)
-            - 459. calls PlexTvProxy.BuildRequest — as in step 283 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:73`)
-            - 460. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:76`)
-            - 461. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:77`)
-            - 462. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:78`)
-            - 463. calls Json.TryDeserialize — as in step 291 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:80`)
-            - 464. calls PlexTvProxy.ProcessRequest — as in step 293 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:80`)
-      - 465. calls PushBullet.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 466. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "getDevices"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:86`)
-        - 467. calls PushBulletSettings.Validate, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 194 (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:94`)
-        - 468. calls NzbDroneValidationExtensions.Filter, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:94`)
-        - 469. calls NzbDroneValidationExtensions.ThrowOnError, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:94`)
-        - 470. calls PushBulletProxy.GetDevices, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:95`)
-          - steps 471–474: the same in other flows, written once in [`part-9ea9ff4f8e7e`](pieces/part-9ea9ff4f8e7e.md), where step 1 is step 471 here
-        - 475. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:99`)
-      - 476. calls Trakt.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 477–490: the same in other flows, written once in [`part-7a0afe2317c6`](pieces/part-7a0afe2317c6.md), where step 1 is step 477 here
-      - 491. calls Twitter.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - 492. calls TwitterSettings.Validate, only if `action == "startOAuth"` — as in step 214 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75`)
-        - 493. calls NzbDroneValidationExtensions.Filter, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75`)
-        - 494. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75`)
-        - 495. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "startOAuth"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:77`)
-        - 496. calls TwitterService.GetOAuthRedirect, only if `query["callbackUrl"].IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:82`)
-          - 497. calls TwitterProxy.GetOAuthRedirect (`src/NzbDrone.Core/Notifications/Twitter/TwitterService.cs:46`)
-            - 498. calls OAuthRequest.ForRequestToken (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:33`)
-              - 499. calls OAuthRequest.ForRequestToken (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:252`)
-            - 500. calls TwitterProxy.ExecuteRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
-              - 501. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
-              - 502. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
-            - 503. calls TwitterProxy.GetRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
-              - 504. calls OAuthRequest.GetAuthorizationHeader (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:95`)
-                - 505. calls OAuthRequest.GetAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:48`)
-                  - 506. calls OAuthRequest.ValidateRequestState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:63`)
-                    - 507. calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:330`)
-                    - 508. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:335`)
-                    - 509. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:340`)
-                    - 510. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:345`)
-                  - 511. calls OAuthRequest.GetSignatureAuthorizationHeader, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:64`)
-                    - 512. calls OAuthRequest.GetNewSignature — ends: depth, 8 real calls; not walked: OAuthRequest.GetNewSignature (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:81`)
-                    - 513. calls WebParameterCollection.Add — ends: depth, 8 real calls; not walked: WebParameterCollection.Add (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:83`)
-                    - 514. calls OAuthRequest.WriteAuthorizationHeader — ends: depth, 8 real calls; not walked: OAuthRequest.WriteAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:85`)
-                  - 515. calls OAuthRequest.ValidateAccessRequestState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:66`)
-                    - 516. calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:353`)
-                    - 517. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:358`)
-                    - 518. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:363`)
-                    - 519. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:368`)
-                    - 520. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:373`)
-                  - 521. calls OAuthRequest.GetSignatureAuthorizationHeader, only if `Type` — as in step 511 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:67`)
-                  - 522. calls OAuthRequest.ValidateProtectedResourceState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:69`)
-                    - 523. calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:409`)
-                    - 524. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:414`)
-                    - 525. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:419`)
-                  - 526. calls OAuthRequest.GetSignatureAuthorizationHeader, only if `Type` — as in step 511 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:70`)
-                  - 527. calls OAuthRequest.ValidateClientAuthAccessRequestState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:72`)
-                    - 528. calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:381`)
-                    - 529. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:386`)
-                    - 530. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:391`)
-                    - 531. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:396`)
-                    - 532. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:401`)
-                    - 533. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:401`)
-                  - 534. calls OAuthRequest.GetClientSignatureAuthorizationHeader, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:73`)
-                    - 535. calls OAuthRequest.GetNewSignatureXAuth — ends: depth, 8 real calls; not walked: OAuthRequest.GetNewSignatureXAuth (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:90`)
-                    - 536. calls WebParameterCollection.Add — ends: depth, 8 real calls; not walked: WebParameterCollection.Add (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:92`)
-                    - 537. calls OAuthRequest.WriteAuthorizationHeader — ends: depth, 8 real calls; not walked: OAuthRequest.WriteAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:94`)
-        - 538. calls TwitterSettings.Validate, only if `action == "getOAuthToken"` — as in step 214 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:90`)
-        - 539. calls NzbDroneValidationExtensions.Filter, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:90`)
-        - 540. calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:90`)
-        - 541. calls StringExtensions.IsNullOrWhiteSpace, only if `action == "getOAuthToken"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:92`)
-        - 542. calls StringExtensions.IsNullOrWhiteSpace, only if `query["oauth_token"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:97`)
-        - 543. calls TwitterService.GetOAuthToken, only if `query["oauth_verifier"].IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:102`)
-          - 544. calls TwitterProxy.GetOAuthToken (`src/NzbDrone.Core/Notifications/Twitter/TwitterService.cs:35`)
-            - 545. calls OAuthRequest.ForAccessToken (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:43`)
-              - 546. calls OAuthRequest.ForAccessToken (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:275`)
-            - 547. calls TwitterProxy.ExecuteRequest — as in step 500 (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:46`)
-            - 548. calls TwitterProxy.GetRequest — as in step 503 (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:46`)
-      - 549. calls ProviderFactory.GetInstance (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
-        - steps 550–560: the same in other flows, written once in [`part-cd9cc015d2b9`](pieces/part-cd9cc015d2b9.md), where step 1 is step 550 here
-    - 561. calls ControllerBase.Content in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Api.V3/ProviderControllerBase.cs:272`)
-    - 562. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/Sonarr.Api.V3/ProviderControllerBase.cs:272`)
-- 563. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 564. runs ProviderControllerBase.RequestAction — as in step 6 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
-- 565. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 566. runs ProviderControllerBase.RequestAction — as in step 6 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
-- 567. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 568. runs ProviderControllerBase.RequestAction — as in step 6 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
-- 569. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 570. runs ProviderControllerBase.RequestAction — as in step 6 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
-- 571. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 572. runs ProviderControllerBase.RequestAction (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
-    - 573. runs first: RestController.OnActionExecuting — as in step 7 (`src/Sonarr.Http/REST/RestController.cs:74`)
-    - 574. calls IProviderFactory.Find, only if `providerResource.Id > 0` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:264`)
-    - 575. calls ProviderControllerBase.GetDefinition (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:265`)
-      - 576. calls ProviderResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
-        - 577. calls ReflectionExtensions.FindTypeByName — as in step 21 (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:56`)
-        - 578. calls SchemaBuilder.ReadFromSchema — as in step 23 (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:57`)
-      - 579. calls ConnectionResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
-        - 580. calls ProviderResourceMapper.ToModel — as in step 576 (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:78`)
-      - 581. calls DownloadClientResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
-        - 582. calls ProviderResourceMapper.ToModel — as in step 576 (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:33`)
-      - 583. calls ImportListResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
-        - 584. calls ProviderResourceMapper.ToModel — as in step 576 (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:50`)
-      - 585. calls IndexerResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
-        - 586. calls ProviderResourceMapper.ToModel — as in step 576 (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:40`)
-      - 587. calls MetadataResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
-        - 588. calls ProviderResourceMapper.ToModel — as in step 576 (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:24`)
-      - 589. calls ProviderControllerBase.Validate, only if `skipValidation != SkipValidation.All && (definition.Enable || forceValidate)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:173`)
-        - 590. calls Aria2Settings.Validate 🟡 — as in step 74 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 591. calls TorrentBlackholeSettings.Validate 🟡 — as in step 76 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 592. calls UsenetBlackholeSettings.Validate 🟡 — as in step 78 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 593. calls DelugeSettings.Validate 🟡 — as in step 80 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 594. calls DownloadStationSettings.Validate 🟡 — as in step 82 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 595. calls FloodSettings.Validate 🟡 — as in step 84 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 596. calls FreeboxDownloadSettings.Validate 🟡 — as in step 86 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 597. calls HadoukenSettings.Validate 🟡 — as in step 88 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 598. calls NzbVortexSettings.Validate 🟡 — as in step 90 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 599. calls NzbgetSettings.Validate 🟡 — as in step 92 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 600. calls PneumaticSettings.Validate 🟡 — as in step 94 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 601. calls QBittorrentSettings.Validate 🟡 — as in step 96 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 602. calls RQbitSettings.Validate 🟡 — as in step 98 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 603. calls RTorrentSettings.Validate 🟡 — as in step 100 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 604. calls SabnzbdSettings.Validate 🟡 — as in step 102 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 605. calls TransmissionSettings.Validate 🟡 — as in step 104 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 606. calls UTorrentSettings.Validate 🟡 — as in step 106 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 607. calls TriblerDownloadSettings.Validate 🟡 — as in step 108 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 608. calls PlexMetadataSettings.Validate 🟡 — as in step 110 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 609. calls RoksboxMetadataSettings.Validate 🟡 — as in step 112 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 610. calls WdtvMetadataSettings.Validate 🟡 — as in step 114 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 611. calls XbmcMetadataSettings.Validate 🟡 — as in step 116 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 612. calls AniListSettingsBase.Validate 🟡 — as in step 118 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 613. calls AniListSettings.Validate 🟡 — as in step 120 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 614. calls CustomSettings.Validate 🟡 — as in step 122 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 615. calls MyAnimeListSettings.Validate 🟡 — as in step 124 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 616. calls PlexListSettings.Validate 🟡 — as in step 126 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 617. calls RssImportBaseSettings.Validate 🟡 — as in step 128 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 618. calls PlexRssImportSettings.Validate 🟡 — as in step 130 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 619. calls SimklSettingsBase.Validate 🟡 — as in step 132 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 620. calls SimklUserSettings.Validate 🟡 — as in step 134 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 621. calls SonarrSettings.Validate 🟡 — as in step 136 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 622. calls TmdbSettingsBase.Validate 🟡 — as in step 138 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 623. calls TraktSettingsBase.Validate 🟡 — as in step 140 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 624. calls TraktListSettings.Validate 🟡 — as in step 142 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 625. calls TraktPopularSettings.Validate 🟡 — as in step 144 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 626. calls TraktSmartListSettings.Validate 🟡 — as in step 146 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 627. calls TraktUserSettings.Validate 🟡 — as in step 148 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 628. calls BroadcastheNetSettings.Validate 🟡 — as in step 150 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 629. calls FanzubSettings.Validate 🟡 — as in step 152 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 630. calls FileListSettings.Validate 🟡 — as in step 154 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 631. calls HDBitsSettings.Validate 🟡 — as in step 156 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 632. calls IPTorrentsSettings.Validate 🟡 — as in step 158 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 633. calls NewznabSettings.Validate 🟡 — as in step 160 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 634. calls TorznabSettings.Validate 🟡 — as in step 162 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 635. calls NyaaSettings.Validate 🟡 — as in step 164 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 636. calls TorrentRssIndexerSettings.Validate 🟡 — as in step 166 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 637. calls TorrentleechSettings.Validate 🟡 — as in step 168 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 638. calls AppriseSettings.Validate 🟡 — as in step 170 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 639. calls CustomScriptSettings.Validate 🟡 — as in step 172 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 640. calls DiscordSettings.Validate 🟡 — as in step 174 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 641. calls EmailSettings.Validate 🟡 — as in step 176 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 642. calls MediaBrowserSettings.Validate 🟡 — as in step 178 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 643. calls GotifySettings.Validate 🟡 — as in step 180 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 644. calls JoinSettings.Validate 🟡 — as in step 182 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 645. calls MailgunSettings.Validate 🟡 — as in step 184 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 646. calls NotifiarrSettings.Validate 🟡 — as in step 186 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 647. calls NtfySettings.Validate 🟡 — as in step 188 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 648. calls PlexServerSettings.Validate 🟡 — as in step 190 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 649. calls ProwlSettings.Validate 🟡 — as in step 192 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 650. calls PushBulletSettings.Validate 🟡 — as in step 194 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 651. calls PushcutSettings.Validate 🟡 — as in step 196 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 652. calls PushoverSettings.Validate 🟡 — as in step 198 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 653. calls SendGridSettings.Validate 🟡 — as in step 200 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 654. calls SignalSettings.Validate 🟡 — as in step 202 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 655. calls SimplepushSettings.Validate 🟡 — as in step 204 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 656. calls SlackSettings.Validate 🟡 — as in step 206 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 657. calls SynologyIndexerSettings.Validate 🟡 — as in step 208 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 658. calls TelegramSettings.Validate 🟡 — as in step 210 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 659. calls TraktSettings.Validate 🟡 — as in step 212 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 660. calls TwitterSettings.Validate 🟡 — as in step 214 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 661. calls WebhookSettings.Validate 🟡 — as in step 216 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 662. calls XbmcSettings.Validate 🟡 — as in step 218 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 663. calls NullConfig.Validate 🟡 — as in step 220 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
-        - 664. calls ProviderControllerBase.VerifyValidationResult (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:296`)
-    - 665. calls StringValues.ToString in the package Microsoft.Extensions.Primitives — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:267`)
-    - 666. calls ProviderFactory.RequestAction — as in step 223 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:269`)
-    - 667. calls TypedResults.Content in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:271`)
-    - 668. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:271`)
-- 669. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 670. runs ProviderControllerBase.RequestAction — as in step 572 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
-- 671. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 672. runs ProviderControllerBase.RequestAction — as in step 572 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
-- 673. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 674. runs ProviderControllerBase.RequestAction — as in step 572 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
-- 675. calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
-  - 676. runs ProviderControllerBase.RequestAction — as in step 572 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
+- `0fd6b2a1` calls isRelative (`frontend/src/Utilities/createAjaxRequest.js:42`)
+- `ea4a3275` calls addRootUrl, only if `isRelative(ajaxOptions)` (`frontend/src/Utilities/createAjaxRequest.js:43`)
+- `2ba803ed` calls addApiKey, only if `isRelative(ajaxOptions)` (`frontend/src/Utilities/createAjaxRequest.js:44`)
+- `5d0998d5` calls addContentType, only if `isRelative(ajaxOptions)` (`frontend/src/Utilities/createAjaxRequest.js:45`)
+- `ea4a2318` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `90a5a865` runs ProviderControllerBase.RequestAction (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
+    - `88daca17` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+      - the steps under `88daca17` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+    - `f4e94edc` calls IProviderFactory.Find, only if `providerResource.Id > 0` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/Sonarr.Api.V3/ProviderControllerBase.cs:265`)
+    - `8f5beb89` calls ProviderControllerBase.GetDefinition (`src/Sonarr.Api.V3/ProviderControllerBase.cs:266`)
+      - the steps under `8f5beb89` are the same in other flows, written once in [`part-908278c8`](pieces/part-908278c8.md)
+    - `13f56bd4` calls StringValues.ToString in the package Microsoft.Extensions.Primitives — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Api.V3/ProviderControllerBase.cs:268`)
+    - `88f9720a` calls ProviderFactory.RequestAction (`src/Sonarr.Api.V3/ProviderControllerBase.cs:270`)
+      - `5e5cf2e3` calls DownloadClientBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+      - `8a9f7c04` calls MetadataBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+      - `31e0154f` calls ImportListBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+      - `e37c6150` calls AniListImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `e37c6150` are the same in other flows, written once in [`part-faf27765`](pieces/part-faf27765.md)
+      - `ccaedf82` calls CustomImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+      - `4b78029a` calls MyAnimeListImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `4b78029a` are the same in other flows, written once in [`part-29f57596`](pieces/part-29f57596.md)
+      - `0f3d18ae` calls PlexImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `0f3d18ae` are the same in other flows, written once in [`part-019e3fbf`](pieces/part-019e3fbf.md)
+      - `8d05384b` calls SimklImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `8d05384b` are the same in other flows, written once in [`part-08effa9b`](pieces/part-08effa9b.md)
+      - `f129b468` calls SonarrImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - `b981f013` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:99`)
+        - `b2745fcf` calls SonarrSettings.Validate, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `8f912fab` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107`)
+        - `94737116` calls NzbDroneValidationExtensions.Filter, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107`)
+        - `35cb4ecf` calls NzbDroneValidationExtensions.ThrowOnError, only if `Settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107`)
+        - `146009d6` calls SonarrV3Proxy.GetQualityProfiles, only if `action == "getProfiles"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:111`)
+          - `60f052c5` calls SonarrV3Proxy.Execute (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:43`)
+            - `365a340f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
+            - `d6616eeb` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
+            - `42c75820` calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+            - `be06b05a` calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+            - `1354f217` calls HttpRequestBuilder.Resource, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+            - `be8e143c` calls HttpRequestBuilder.SetHeader, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+            - `0df90ed0` calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+              - `08dfdad6` calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:327`)
+                - `6bd8348b` calls HttpClient.ExecuteAsync (`src/NzbDrone.Common/Http/HttpClient.cs:322`)
+                  - the steps under `6bd8348b` are the same in other flows, written once in [`part-07f6fa17-739f42`](pieces/part-07f6fa17-739f42.md)
+            - `bef3ff31` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+            - `95dbf645` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `(int)response.StatusCode >= 300` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:114`)
+        - `60dd2de5` calls SonarrV3Proxy.GetLanguageProfiles, only if `action == "getLanguageProfiles"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:126`)
+          - `3250a130` calls SonarrV3Proxy.Execute — as in step `60f052c5` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:48`)
+        - `238d3972` calls SonarrV3Proxy.GetTags, only if `action == "getTags"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:141`)
+          - `66d884b5` calls SonarrV3Proxy.Execute — as in step `60f052c5` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:58`)
+        - `f61e6827` calls SonarrV3Proxy.GetRootFolders, only if `action == "getRootFolders"` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:156`)
+          - `b9300bfc` calls SonarrV3Proxy.Execute — as in step `60f052c5` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:53`)
+      - `c9a92179` calls TmdbImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `c9a92179` are the same in other flows, written once in [`part-1b01a86d`](pieces/part-1b01a86d.md)
+      - `f54205e0` calls TmdbListImport.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `f54205e0` are the same in other flows, written once in [`part-03560301`](pieces/part-03560301.md)
+      - `7618b534` calls TraktImportBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `7618b534` are the same in other flows, written once in [`part-9ab2042d`](pieces/part-9ab2042d.md)
+      - `fb702aac` calls IndexerBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+      - `8d72bc04` calls Newznab.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `8d72bc04` are the same in other flows, written once in [`part-be803825`](pieces/part-be803825.md)
+      - `4dfd24e2` calls Torznab.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `4dfd24e2` are the same in other flows, written once in [`part-c3d278cf`](pieces/part-c3d278cf.md)
+      - `33487e02` calls NotificationBase.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+      - `6774c4f5` calls PlexServer.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `6774c4f5` are the same in other flows, written once in [`part-cfa4875a`](pieces/part-cfa4875a.md)
+      - `b28ccaf3` calls PushBullet.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `b28ccaf3` are the same in other flows, written once in [`part-3e6a20ae`](pieces/part-3e6a20ae.md)
+      - `129da49f` calls Trakt.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `129da49f` are the same in other flows, written once in [`part-3c9479d4`](pieces/part-3c9479d4.md)
+      - `caec1372` calls Twitter.RequestAction 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - `71a524d3` calls TwitterSettings.Validate, only if `action == "startOAuth"` — as in step `76b1bbff` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75`)
+        - `ab7b663c` calls NzbDroneValidationExtensions.Filter, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75`)
+        - `60e42ba8` calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "startOAuth"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75`)
+        - `c630ad21` calls StringExtensions.IsNullOrWhiteSpace, only if `action == "startOAuth"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:77`)
+        - `97bfffa1` calls TwitterService.GetOAuthRedirect, only if `query["callbackUrl"].IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:82`)
+          - `b1144448` calls TwitterProxy.GetOAuthRedirect (`src/NzbDrone.Core/Notifications/Twitter/TwitterService.cs:46`)
+            - `6aac8344` calls OAuthRequest.ForRequestToken (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:33`)
+              - `7bb4cd1e` calls OAuthRequest.ForRequestToken (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:252`)
+            - `31740dd4` calls TwitterProxy.ExecuteRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
+              - `28a34f55` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
+              - `dfdefb8c` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
+            - `f62e5245` calls TwitterProxy.GetRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
+              - `954138e8` calls OAuthRequest.GetAuthorizationHeader (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:95`)
+                - `d23571c1` calls OAuthRequest.GetAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:48`)
+                  - `ce589bfb` calls OAuthRequest.ValidateRequestState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:63`)
+                    - `953ef569` calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:330`)
+                    - `48abfe01` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:335`)
+                    - `fa2115eb` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:340`)
+                    - `77b8ed82` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:345`)
+                  - `d81b39e0` calls OAuthRequest.GetSignatureAuthorizationHeader, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:64`)
+                    - `561742af` calls OAuthRequest.GetNewSignature — ends: depth, 8 real calls; not walked: OAuthRequest.GetNewSignature (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:81`)
+                    - `81520195` calls WebParameterCollection.Add — ends: depth, 8 real calls; not walked: WebParameterCollection.Add (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:83`)
+                    - `dc4802d0` calls OAuthRequest.WriteAuthorizationHeader — ends: depth, 8 real calls; not walked: OAuthRequest.WriteAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:85`)
+                  - `ee1c15a4` calls OAuthRequest.ValidateAccessRequestState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:66`)
+                    - `6e186732` calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:353`)
+                    - `316ccb09` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:358`)
+                    - `5d898f8e` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:363`)
+                    - `0c7a18e1` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:368`)
+                    - `21a627ab` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:373`)
+                  - `1b63ead4` calls OAuthRequest.GetSignatureAuthorizationHeader, only if `Type` — as in step `d81b39e0` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:67`)
+                  - `8ec6dc1a` calls OAuthRequest.ValidateProtectedResourceState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:69`)
+                    - `c7924275` calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:409`)
+                    - `d7c2d4a9` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:414`)
+                    - `e4f20c35` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:419`)
+                  - `c707b922` calls OAuthRequest.GetSignatureAuthorizationHeader, only if `Type` — as in step `d81b39e0` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:70`)
+                  - `2f32ab09` calls OAuthRequest.ValidateClientAuthAccessRequestState, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:72`)
+                    - `2f4cea40` calls OAuthRequest.IsNullOrBlank — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:381`)
+                    - `20a3e6ba` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:386`)
+                    - `9d1d2fcd` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:391`)
+                    - `30a173c8` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:396`)
+                    - `13e612ec` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:401`)
+                    - `6fe5190d` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — ends: depth, 8 real calls; not walked: OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:401`)
+                  - `19b8a0e7` calls OAuthRequest.GetClientSignatureAuthorizationHeader, only if `Type` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:73`)
+                    - `5aeb65a4` calls OAuthRequest.GetNewSignatureXAuth — ends: depth, 8 real calls; not walked: OAuthRequest.GetNewSignatureXAuth (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:90`)
+                    - `182ea1bd` calls WebParameterCollection.Add — ends: depth, 8 real calls; not walked: WebParameterCollection.Add (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:92`)
+                    - `2ab3ae5e` calls OAuthRequest.WriteAuthorizationHeader — ends: depth, 8 real calls; not walked: OAuthRequest.WriteAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:94`)
+        - `f6d2737a` calls TwitterSettings.Validate, only if `action == "getOAuthToken"` — as in step `76b1bbff` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:90`)
+        - `4f2909ce` calls NzbDroneValidationExtensions.Filter, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:90`)
+        - `71b1648a` calls NzbDroneValidationExtensions.ThrowOnError, only if `action == "getOAuthToken"` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:90`)
+        - `9465b998` calls StringExtensions.IsNullOrWhiteSpace, only if `action == "getOAuthToken"` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:92`)
+        - `c8b75d84` calls StringExtensions.IsNullOrWhiteSpace, only if `query["oauth_token"].IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:97`)
+        - `06362afd` calls TwitterService.GetOAuthToken, only if `query["oauth_verifier"].IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:102`)
+          - the steps under `06362afd` are the same in other flows, written once in [`part-bd7d92a2`](pieces/part-bd7d92a2.md)
+      - `953fdf54` calls ProviderFactory.GetInstance (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:86`)
+        - the steps under `953fdf54` are the same in other flows, written once in [`part-394af418`](pieces/part-394af418.md)
+    - `65d458a4` calls ControllerBase.Content in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Api.V3/ProviderControllerBase.cs:272`)
+    - `700efb9e` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/Sonarr.Api.V3/ProviderControllerBase.cs:272`)
+- `dc08052c` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `84d36865` runs ProviderControllerBase.RequestAction — as in step `90a5a865` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
+- `c78c2262` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `9d715919` runs ProviderControllerBase.RequestAction — as in step `90a5a865` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
+- `73d212a5` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `45c2aaae` runs ProviderControllerBase.RequestAction — as in step `90a5a865` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
+- `9d438046` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `9813109a` runs ProviderControllerBase.RequestAction — as in step `90a5a865` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:263`)
+- `270f97cc` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `688fc572` runs ProviderControllerBase.RequestAction (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
+    - `146800f6` runs first: RestController.OnActionExecuting — as in step `88daca17` (`src/Sonarr.Http/REST/RestController.cs:74`)
+    - `8a996574` calls IProviderFactory.Find, only if `providerResource.Id > 0` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:264`)
+    - `e3875d3a` calls ProviderControllerBase.GetDefinition (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:265`)
+      - `0fadebb5` calls ProviderResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
+        - `73b4f023` calls ReflectionExtensions.FindTypeByName — as in step `75d50cb8` (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:56`)
+        - `68de8f1a` calls SchemaBuilder.ReadFromSchema — as in step `41178f06` (`src/Sonarr.Api.V5/Provider/ProviderResource.cs:57`)
+      - `8e5bf382` calls ConnectionResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
+        - `992eaf0f` calls ProviderResourceMapper.ToModel — as in step `0fadebb5` (`src/Sonarr.Api.V5/Connections/ConnectionResource.cs:78`)
+      - `9b616de6` calls DownloadClientResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
+        - `353b5484` calls ProviderResourceMapper.ToModel — as in step `0fadebb5` (`src/Sonarr.Api.V5/DownloadClient/DownloadClientResource.cs:33`)
+      - `b8c92b2a` calls ImportListResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
+        - `71c81e19` calls ProviderResourceMapper.ToModel — as in step `0fadebb5` (`src/Sonarr.Api.V5/ImportLists/ImportListResource.cs:50`)
+      - `471ee2e0` calls IndexerResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
+        - `ea2c961b` calls ProviderResourceMapper.ToModel — as in step `0fadebb5` (`src/Sonarr.Api.V5/Indexers/IndexerResource.cs:40`)
+      - `25c372a0` calls MetadataResourceMapper.ToModel 🟡 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:169`)
+        - `72f073ec` calls ProviderResourceMapper.ToModel — as in step `0fadebb5` (`src/Sonarr.Api.V5/Metadata/MetadataResource.cs:24`)
+      - `2825fe37` calls ProviderControllerBase.Validate, only if `skipValidation != SkipValidation.All && (definition.Enable || forceValidate)` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:173`)
+        - `69f621be` calls Aria2Settings.Validate 🟡 — as in step `6cb75973` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `9d452b07` calls TorrentBlackholeSettings.Validate 🟡 — as in step `0f445b21` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `a5ae8b16` calls UsenetBlackholeSettings.Validate 🟡 — as in step `230068c7` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `481a4ea8` calls DelugeSettings.Validate 🟡 — as in step `3f6ffb86` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `a4372698` calls DownloadStationSettings.Validate 🟡 — as in step `dbb6479d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `d616d4c1` calls FloodSettings.Validate 🟡 — as in step `8f9702c0` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `709ca60c` calls FreeboxDownloadSettings.Validate 🟡 — as in step `1c33e5e7` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `02180666` calls HadoukenSettings.Validate 🟡 — as in step `ec84057c` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `65db79a3` calls NzbVortexSettings.Validate 🟡 — as in step `ea3214e2` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `9e366067` calls NzbgetSettings.Validate 🟡 — as in step `f9f150fe` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `21619c61` calls PneumaticSettings.Validate 🟡 — as in step `3d4f810d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `ec1191b6` calls QBittorrentSettings.Validate 🟡 — as in step `6c3f3f75` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `0983996c` calls RQbitSettings.Validate 🟡 — as in step `efc6335a` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `50735fa0` calls RTorrentSettings.Validate 🟡 — as in step `01681c15` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `69cbcda6` calls SabnzbdSettings.Validate 🟡 — as in step `748feec7` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `cadb4eb0` calls TransmissionSettings.Validate 🟡 — as in step `b986e5ca` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `1d03dfc3` calls UTorrentSettings.Validate 🟡 — as in step `1eaa7474` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `b829d0f0` calls TriblerDownloadSettings.Validate 🟡 — as in step `701e0463` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `27162da4` calls PlexMetadataSettings.Validate 🟡 — as in step `b975b94c` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `796b0239` calls RoksboxMetadataSettings.Validate 🟡 — as in step `ac17adb9` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `58fb2e98` calls WdtvMetadataSettings.Validate 🟡 — as in step `471e6d92` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `26493ba8` calls XbmcMetadataSettings.Validate 🟡 — as in step `8b98d6b8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `31aeeecb` calls AniListSettingsBase.Validate 🟡 — as in step `74ec6d9e` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `6ec7f00f` calls AniListSettings.Validate 🟡 — as in step `23e12a17` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `db4da2de` calls CustomSettings.Validate 🟡 — as in step `c0ea434d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `f4e946c4` calls MyAnimeListSettings.Validate 🟡 — as in step `3799c855` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `27df35b9` calls PlexListSettings.Validate 🟡 — as in step `b7f9473a` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `ae1c1537` calls RssImportBaseSettings.Validate 🟡 — as in step `fcfd0983` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `7cf270d3` calls PlexRssImportSettings.Validate 🟡 — as in step `e5ff1ebd` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `9a7f2076` calls SimklSettingsBase.Validate 🟡 — as in step `1b70a454` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `d9d3aee4` calls SimklUserSettings.Validate 🟡 — as in step `a47f4307` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `e5ab211e` calls SonarrSettings.Validate 🟡 — as in step `8f912fab` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `8f6e70af` calls TmdbSettingsBase.Validate 🟡 — as in step `a25e8f81` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `e9600f7a` calls TraktSettingsBase.Validate 🟡 — as in step `c5482d3f` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `5c23107b` calls TraktListSettings.Validate 🟡 — as in step `336d2ac0` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `86e0b606` calls TraktPopularSettings.Validate 🟡 — as in step `6c74f2d4` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `259df3ff` calls TraktSmartListSettings.Validate 🟡 — as in step `d3177af5` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `c3951bc5` calls TraktUserSettings.Validate 🟡 — as in step `42ecbbf8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `e3eb2b98` calls BroadcastheNetSettings.Validate 🟡 — as in step `8c021e86` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `6c10ea93` calls FanzubSettings.Validate 🟡 — as in step `435d6360` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `00a2983a` calls FileListSettings.Validate 🟡 — as in step `13f449af` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `0a03465a` calls HDBitsSettings.Validate 🟡 — as in step `ea4b65f8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `971c3dfd` calls IPTorrentsSettings.Validate 🟡 — as in step `ab4a821c` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `cdd2cc90` calls NewznabSettings.Validate 🟡 — as in step `ab6123d6` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `f490a4d5` calls TorznabSettings.Validate 🟡 — as in step `e8c872e6` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `3dff84b1` calls NyaaSettings.Validate 🟡 — as in step `84b87af5` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `2601d53f` calls TorrentRssIndexerSettings.Validate 🟡 — as in step `9c81c895` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `a53333e7` calls TorrentleechSettings.Validate 🟡 — as in step `af226c47` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `e2e4368a` calls AppriseSettings.Validate 🟡 — as in step `2be5051d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `8b722845` calls CustomScriptSettings.Validate 🟡 — as in step `cbcf5f6c` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `0e3c92f3` calls DiscordSettings.Validate 🟡 — as in step `4e654409` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `0581e9c4` calls EmailSettings.Validate 🟡 — as in step `634ce195` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `fbd7da7b` calls MediaBrowserSettings.Validate 🟡 — as in step `919058ba` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `00048aee` calls GotifySettings.Validate 🟡 — as in step `e670ea93` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `b387625c` calls JoinSettings.Validate 🟡 — as in step `df0163ba` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `605782fb` calls MailgunSettings.Validate 🟡 — as in step `29a21bd5` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `e6fab464` calls NotifiarrSettings.Validate 🟡 — as in step `9e6ca762` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `a8d1650a` calls NtfySettings.Validate 🟡 — as in step `a1fd729e` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `d9a06fba` calls PlexServerSettings.Validate 🟡 — as in step `d3c8c516` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `4d2fbdd0` calls ProwlSettings.Validate 🟡 — as in step `b48964e6` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `f20442f6` calls PushBulletSettings.Validate 🟡 — as in step `2c77b3af` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `67a79b95` calls PushcutSettings.Validate 🟡 — as in step `fc00a817` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `cab2d8cf` calls PushoverSettings.Validate 🟡 — as in step `d9e2da8b` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `e5c40848` calls SendGridSettings.Validate 🟡 — as in step `7615fff9` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `8875099d` calls SignalSettings.Validate 🟡 — as in step `5635fc44` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `bdf1085a` calls SimplepushSettings.Validate 🟡 — as in step `38ecf2d1` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `9805a6da` calls SlackSettings.Validate 🟡 — as in step `2ac0152d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `6b755b83` calls SynologyIndexerSettings.Validate 🟡 — as in step `3e153977` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `615d62c6` calls TelegramSettings.Validate 🟡 — as in step `a4b34016` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `3747cc6f` calls TraktSettings.Validate 🟡 — as in step `ea644082` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `7057a07d` calls TwitterSettings.Validate 🟡 — as in step `76b1bbff` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `c756bdce` calls WebhookSettings.Validate 🟡 — as in step `85f9a2fd` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `2f5c5aa2` calls XbmcSettings.Validate 🟡 — as in step `32375403` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `86533eba` calls NullConfig.Validate 🟡 — as in step `3a4e3361` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:294`)
+        - `a88ff82d` calls ProviderControllerBase.VerifyValidationResult (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:296`)
+    - `5ee68672` calls StringValues.ToString in the package Microsoft.Extensions.Primitives — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:267`)
+    - `c7a44e90` calls ProviderFactory.RequestAction — as in step `88f9720a` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:269`)
+    - `27a9c890` calls TypedResults.Content in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:271`)
+    - `7922f756` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:271`)
+- `6903b4c3` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `1b6eea21` runs ProviderControllerBase.RequestAction — as in step `688fc572` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
+- `d74c812a` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `534859ce` runs ProviderControllerBase.RequestAction — as in step `688fc572` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
+- `1afa21c1` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `adfe9857` runs ProviderControllerBase.RequestAction — as in step `688fc572` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
+- `3ed7fe24` calls POST {base}/{*}/action/{*} 🟡 (`frontend/src/Utilities/createAjaxRequest.js:48`)
+  - `f0b66124` runs ProviderControllerBase.RequestAction — as in step `688fc572` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:262`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 9 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 9 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 15 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 29 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 43 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
-- throws ValidationException, only if `includeWarnings && (!result.IsValid || result.HasWarnings)`, in step 221 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:313`)
-- throws ValidationException, only if `!result.IsValid`, in step 221 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:318`)
-- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step 246 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:69`)
-- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step 246 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:74`)
-- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step 246 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:79`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 246 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:90`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 246 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:106`)
-- throws NzbDroneClientException, only if `(HttpException ex)`, in step 293 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`)
-- throws NzbDroneClientException, only if `(WebException)`, in step 293 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`)
-- throws HttpException, only if `(int)response.StatusCode >= 300`, in step 321 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`)
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 330 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 330 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 330 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws ApplicationException, only if `values.Length > 1`, in step 342 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-- throws NzbDroneClientException, only if `!resource.IsSuccess || resource.RequestToken.IsNullOrWhiteSpace()`, in step 357 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:82`)
-- throws NzbDroneClientException, only if `!query.TryGetValue(key, out var value) || value.IsNullOrWhiteSpace()`, in step 364 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:62`)
-- throws NzbDroneClientException, only if `!resource.IsSuccess`, in step 373 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:110`)
-- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step 424 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:116`)
-- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step 424 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:121`)
-- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step 424 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:126`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 424 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:137`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 424 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:153`)
-- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 470 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:119`)
-- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step 491 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:79`)
-- throws BadRequestException, only if `query["oauth_token"].IsNullOrWhiteSpace()`, in step 491 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:94`)
-- throws BadRequestException, only if `query["oauth_verifier"].IsNullOrWhiteSpace()`, in step 491 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:99`)
-- throws ArgumentOutOfRangeException, only if `Type`, in step 505 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:75`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 506 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:332`)
-- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step 506 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:337`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 506 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:342`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 506 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:347`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 515 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:355`)
-- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step 515 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:360`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 515 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:365`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 515 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:370`)
-- throws ArgumentException, only if `IsNullOrBlank(Token)`, in step 515 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:375`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 522 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:411`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 522 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:416`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 522 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:421`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 527 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:383`)
-- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step 527 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:388`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 527 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:393`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 527 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:398`)
-- throws ArgumentException, only if `IsNullOrBlank(ClientUsername) || IsNullOrBlank(ClientPassword)`, in step 527 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:403`)
-- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step 664 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
-- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step 664 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ValidationException, only if `includeWarnings && (!result.IsValid || result.HasWarnings)`, in step `51d1f5e8` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:313`)
+- throws ValidationException, only if `!result.IsValid`, in step `51d1f5e8` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:318`)
+- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:69`)
+- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:74`)
+- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:79`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:90`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:106`)
+- throws NzbDroneClientException, only if `(HttpException ex)`, in step `84f11ce1` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`)
+- throws NzbDroneClientException, only if `(WebException)`, in step `84f11ce1` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`)
+- throws HttpException, only if `(int)response.StatusCode >= 300`, in step `60f052c5` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws NzbDroneClientException, only if `!resource.IsSuccess || resource.RequestToken.IsNullOrWhiteSpace()`, in step `1b01a86d` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:82`)
+- throws NzbDroneClientException, only if `!query.TryGetValue(key, out var value) || value.IsNullOrWhiteSpace()`, in step `ea6d19bd` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:62`)
+- throws NzbDroneClientException, only if `!resource.IsSuccess`, in step `6431f6fc` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:110`)
+- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:116`)
+- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:121`)
+- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:126`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:137`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:153`)
+- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `441b4bc3` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:119`)
+- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step `caec1372` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:79`)
+- throws BadRequestException, only if `query["oauth_token"].IsNullOrWhiteSpace()`, in step `caec1372` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:94`)
+- throws BadRequestException, only if `query["oauth_verifier"].IsNullOrWhiteSpace()`, in step `caec1372` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:99`)
+- throws ArgumentOutOfRangeException, only if `Type`, in step `d23571c1` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:75`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:332`)
+- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:337`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:342`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:347`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:355`)
+- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:360`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:365`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:370`)
+- throws ArgumentException, only if `IsNullOrBlank(Token)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:375`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `8ec6dc1a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:411`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `8ec6dc1a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:416`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `8ec6dc1a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:421`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:383`)
+- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:388`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:393`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:398`)
+- throws ArgumentException, only if `IsNullOrBlank(ClientUsername) || IsNullOrBlank(ClientPassword)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:403`)
+- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
+- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
 
 ## Scenarios
 
@@ -972,20 +882,6 @@
 ## Links
 
 - Stops here: shared code used by 11 places; IProviderFactory.Find's own walk continues it (src/Sonarr.Api.V3/ProviderControllerBase.cs:265) → [`shared-providerfactory-find`](shared-providerfactory-find.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:59) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:59) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:65) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:65) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:67) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:72) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:77) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:86) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:86) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:88) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:97) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:102) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:102) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:104) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:99) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
 - Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:107) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
@@ -995,43 +891,6 @@
 - Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
 - Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
 - Stops here: shared code used by 15 places; HttpRequestBuilder.SetHeader's own walk continues it (src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102) → [`shared-httprequestbuilder-setheader`](shared-httprequestbuilder-setheader.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:56) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:56) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 26 places; HttpRequestBuilder.Accept's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:61) → [`shared-httprequestbuilder-accept`](shared-httprequestbuilder-accept.md)
-- Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:61) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
-- Stops here: shared code used by 15 places; HttpRequestBuilder.SetHeader's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:61) → [`shared-httprequestbuilder-setheader`](shared-httprequestbuilder-setheader.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:70) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListImport.cs:71) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:149) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:149) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 20 places; INewznabCapabilitiesProvider.GetCapabilities's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/Newznab.cs:151) → [`shared-newznabcapabilitiesprovider-getcapabilities`](shared-newznabcapabilitiesprovider-getcapabilities.md)
-- Stops here: shared code used by 20 places; INewznabCapabilitiesProvider.GetCapabilities's own walk continues it (src/NzbDrone.Core/Indexers/Torznab/Torznab.cs:151) → [`shared-newznabcapabilitiesprovider-getcapabilities`](shared-newznabcapabilitiesprovider-getcapabilities.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:106) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:106) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:112) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:112) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:114) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:119) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:124) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:133) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:133) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:135) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:144) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:149) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:149) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:151) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:166) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:166) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:168) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96) → [`shared-cached-get`](shared-cached-get.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:52) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:76) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:77) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:78) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:86) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:94) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
-- Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:94) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:99) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 13 places; NzbDroneValidationExtensions.Filter's own walk continues it (src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75) → [`shared-nzbdronevalidationextensions-filter`](shared-nzbdronevalidationextensions-filter.md)
 - Stops here: shared code used by 13 places; NzbDroneValidationExtensions.ThrowOnError's own walk continues it (src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:75) → [`shared-nzbdronevalidationextensions-throwonerror`](shared-nzbdronevalidationextensions-throwonerror.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:77) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)

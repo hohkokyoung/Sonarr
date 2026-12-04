@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "85bd4786192e",
-      "step": 1
+      "step": "e8920ce7"
     }
   ],
   "name": "DelugeProxy.AddLabel",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e8920ce7",
       "ref": "c1b145906677"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

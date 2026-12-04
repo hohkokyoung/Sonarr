@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ExtraFileRepository.GetFilesBySeries (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:54`)
-  - 2. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:45`)
+- `b5c5bda6` calls ExtraFileRepository.GetFilesBySeries (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:54`)
+  - `f809e2bd` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:45`)
 
 ## Scenarios
 

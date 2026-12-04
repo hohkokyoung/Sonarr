@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:407`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md); each part lists their guesses and links too
+- **Shared steps:** under `50600ef1` in [`part-89bec8f4`](pieces/part-89bec8f4.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls NamingConfigService.GetConfig (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:409`)
-  - steps 2–5: the same in other flows, written once in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), where step 1 is step 2 here
-- 6. calls ICached.Get, only if `!namingConfig.RenameEpisodes` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:427`)
-- 7. calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:435`)
-  - 8. calls FileNameBuilderTokenEqualityComparer.SimplifyToken (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
-  - 9. calls FileNameBuilderTokenEqualityComparer.SimplifyToken — as in step 8 (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
-- 10. calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` — as in step 7 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:436`)
+- `50600ef1` calls NamingConfigService.GetConfig (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:409`)
+  - the steps under `50600ef1` are the same in other flows, written once in [`part-89bec8f4`](pieces/part-89bec8f4.md)
+- `aa48e31c` calls ICached.Get, only if `!namingConfig.RenameEpisodes` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:427`)
+- `6f264787` calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:435`)
+  - `6b3f08d0` calls FileNameBuilderTokenEqualityComparer.SimplifyToken (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
+  - `0eb3854a` calls FileNameBuilderTokenEqualityComparer.SimplifyToken — as in step `6b3f08d0` (`src/NzbDrone.Core/Organizer/FileNameBuilderTokenEqualityComparer.cs:18`)
+- `e8511665` calls FileNameBuilderTokenEqualityComparer.Equals, only if `foreach (Match match in matches)` — as in step `6f264787` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:436`)
 
 ## Scenarios
 

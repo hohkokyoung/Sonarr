@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "d4fc69fe33a8",
-      "step": 1
+      "step": "159cb49d"
     }
   ],
   "name": "DelugeProxy.SetTorrentLabel",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "159cb49d",
       "ref": "8269ddbd9cd6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

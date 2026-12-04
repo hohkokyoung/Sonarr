@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls IsoLanguages.Find, only if `languageMatch.Success` (`src/NzbDrone.Core/Parser/LanguageParser.cs:241`)
-  - 2. calls IsoLanguages.Get, only if `AlternateIsoCodeMappings.TryGetValue(isoCode, out var alternateLanguage)` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Parser/IsoLanguages.cs:100`)
-- 3. calls Language.ToString, only if `foreach (var language in Language.All)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:248`)
+- `8b9e8f3a` calls IsoLanguages.Find, only if `languageMatch.Success` (`src/NzbDrone.Core/Parser/LanguageParser.cs:241`)
+  - `2b0147a1` calls IsoLanguages.Get, only if `AlternateIsoCodeMappings.TryGetValue(isoCode, out var alternateLanguage)` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Parser/IsoLanguages.cs:100`)
+- `0f6f64f2` calls Language.ToString, only if `foreach (var language in Language.All)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:248`)
 
 ## Scenarios
 

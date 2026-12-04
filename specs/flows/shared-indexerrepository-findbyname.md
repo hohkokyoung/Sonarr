@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Indexers — ends: database, Indexers (`src/NzbDrone.Core/Indexers/IndexerRepository.cs:22`)
+- `f97a241a` reads Indexers — ends: database, Indexers (`src/NzbDrone.Core/Indexers/IndexerRepository.cs:22`)
 
 ## Scenarios
 

@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/History/HistoryService.cs:86`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–7 in [`part-8bb5cf32e3f3`](pieces/part-8bb5cf32e3f3.md); each part lists their guesses and links too
+- **Shared steps:** under `7d30dbdd` in [`part-29590125`](pieces/part-29590125.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls HistoryRepository.GetByEpisode (`src/NzbDrone.Core/History/HistoryService.cs:88`)
-  - steps 2–7: the same in other flows, written once in [`part-8bb5cf32e3f3`](pieces/part-8bb5cf32e3f3.md), where step 1 is step 2 here
+- `7d30dbdd` calls HistoryRepository.GetByEpisode (`src/NzbDrone.Core/History/HistoryService.cs:88`)
+  - the steps under `7d30dbdd` are the same in other flows, written once in [`part-29590125`](pieces/part-29590125.md)
 
 ## Scenarios
 

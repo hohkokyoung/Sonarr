@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "11fafbabdf79",
-      "step": 1
+      "step": "303ded58"
     },
     {
       "ref": "df67b3f32be2",
-      "step": 2
+      "step": "2994a3f7"
     }
   ],
   "name": "QBittorrentProxyV2.ProcessRequest",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "303ded58",
       "ref": "790674a44448"
     },
     {
-      "n": 2,
+      "id": "2994a3f7",
       "ref": "067540d87d8e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

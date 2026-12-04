@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:59`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–52 in [`part-6883d7ca9bc1`](pieces/part-6883d7ca9bc1.md); each part lists their guesses and links too
+- **Shared steps:** under `87ab0f89` in [`part-286af153-c6f721`](pieces/part-286af153-c6f721.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ParsingService.ParseSpecialEpisodeTitle (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:62`)
-  - steps 2–52: the same in other flows, written once in [`part-6883d7ca9bc1`](pieces/part-6883d7ca9bc1.md), where step 1 is step 2 here
+- `87ab0f89` calls ParsingService.ParseSpecialEpisodeTitle (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:62`)
+  - the steps under `87ab0f89` are the same in other flows, written once in [`part-286af153-c6f721`](pieces/part-286af153-c6f721.md)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 43 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
 
 ## Scenarios
 

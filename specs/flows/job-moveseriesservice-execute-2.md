@@ -7,7 +7,7 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Tv/MoveSeriesService.cs:15`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Tv/MoveSeriesService.cs:15)
-- **Shared steps:** 3–230 in [`part-9bbf3e928098`](pieces/part-9bbf3e928098.md); each part lists their guesses and links too
+- **Shared steps:** under `0304fb5d` in [`part-da13dd9a`](pieces/part-da13dd9a.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -22,33 +22,33 @@
 
 ## Steps
 
-- 1. reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/NzbDrone.Core/Tv/MoveSeriesService.cs:117`)
-- 2. calls MoveSeriesService.MoveSingleSeries (`src/NzbDrone.Core/Tv/MoveSeriesService.cs:118`)
-  - steps 3–230: the same in other flows, written once in [`part-9bbf3e928098`](pieces/part-9bbf3e928098.md), where step 1 is step 3 here
+- `b015b4bc` reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/NzbDrone.Core/Tv/MoveSeriesService.cs:117`)
+- `0304fb5d` calls MoveSeriesService.MoveSingleSeries (`src/NzbDrone.Core/Tv/MoveSeriesService.cs:118`)
+  - the steps under `0304fb5d` are the same in other flows, written once in [`part-da13dd9a`](pieces/part-da13dd9a.md)
 
 ## Early exits
 
-- throws an exception, only if `(Exception)`, in step 2 (`src/NzbDrone.Core/Tv/MoveSeriesService.cs:102`)
-- throws an exception ❓, only if ``, in step 124 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 142 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception ❓, only if ``, in step 144 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
-- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step 154 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
-- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step 154 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
-- throws an exception ❓, only if `(Exception ex)`, in step 171 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
-- throws an exception ❓, only if ``, in step 194 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
+- throws an exception, only if `(Exception)`, in step `0304fb5d` (`src/NzbDrone.Core/Tv/MoveSeriesService.cs:102`)
+- throws an exception ❓, only if ``, in step `c41300d8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception ❓, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
+- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
+- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
+- throws an exception ❓, only if `(Exception ex)`, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
+- throws an exception ❓, only if ``, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93` takes it: the error's type isn't known
 
 ## Handled errors
 
-- throws IOException, in step 51 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:56`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 51 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:130`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 124 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 124 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 124 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 124 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 133 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws DestinationAlreadyExistsException, in step 162 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 173 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
-- throws IOException, in step 195 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `aa88c499` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:56`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `aa88c499` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:130`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `c41300d8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `c41300d8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `c41300d8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `c41300d8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws DestinationAlreadyExistsException, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
+- throws IOException, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/Tv/MoveSeriesService.cs:93`
 
 ## Scenarios
 

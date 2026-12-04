@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
-  - 2. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
+- `ca1399d5` calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
+  - `d51dee4f` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
 
 ## Scenarios
 

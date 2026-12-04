@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.IntersectBy (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:56`)
-- 2. calls EnumerableExtensions.ExceptBy (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:59`)
-- 3. calls ExtraFileService.DeleteMany (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:62`)
-  - 4. calls BasicRepository.DeleteMany (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:95`)
-    - 5. calls BasicRepository.Delete, only if `ids.Any()` — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:305`)
-- 6. calls ExtraFileService.DeleteMany — as in step 3 (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:63`)
+- `11a060f2` calls EnumerableExtensions.IntersectBy (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:56`)
+- `80854d79` calls EnumerableExtensions.ExceptBy (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:59`)
+- `daf682da` calls ExtraFileService.DeleteMany (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:62`)
+  - `01e260c3` calls BasicRepository.DeleteMany (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:95`)
+    - `cfa524f0` calls BasicRepository.Delete, only if `ids.Any()` — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:305`)
+- `173154d1` calls ExtraFileService.DeleteMany — as in step `daf682da` (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:63`)
 
 ## Scenarios
 

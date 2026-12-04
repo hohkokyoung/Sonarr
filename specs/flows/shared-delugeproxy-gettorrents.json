@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "814ecb90738e",
-      "step": 1
+      "step": "ed362da8"
     }
   ],
   "name": "DelugeProxy.GetTorrents",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ed362da8",
       "ref": "feb4e52120b9"
     },
     {
-      "n": 2,
+      "id": "1aef9a2b",
       "ref": "44746152cc1f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

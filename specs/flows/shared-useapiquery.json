@@ -10,11 +10,11 @@
   "exits": [
     {
       "ref": "e9fc460f545d",
-      "step": 3
+      "step": "45a0245d"
     },
     {
       "ref": "0c2476f1040b",
-      "step": 3
+      "step": "45a0245d"
     }
   ],
   "guesses": [],
@@ -83,52 +83,52 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "11b81f0f",
       "ref": "491efc78e68b"
     },
     {
-      "n": 2,
+      "id": "efcab17b",
       "ref": "a65bc3b56850"
     },
     {
-      "n": 3,
+      "id": "45a0245d",
       "ref": "efa00ea9423a"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "45a0245d",
+      "id": "50764729",
       "ref": "6b61934b691b"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "45a0245d",
+      "id": "860e786f",
       "ref": "fa365d38ab61"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "45a0245d",
+      "id": "eb93459c",
       "ref": "c11fe1d42f58"
     },
     {
-      "from": 3,
-      "n": 7,
+      "from": "45a0245d",
+      "id": "f6dba8fd",
       "ref": "807dd3495b34",
-      "sameAs": 6
+      "sameAs": "eb93459c"
     },
     {
-      "n": 8,
+      "id": "47e8ae9d",
       "ref": "c2b98ada5992"
     }
   ],
   "unknowns": [
     {
       "ref": "3f950db276ac",
-      "step": 4
+      "step": "50764729"
     },
     {
       "ref": "e9ed46f2cbb2",
-      "step": 8
+      "step": "47e8ae9d"
     }
   ],
-  "version": 8
+  "version": 9
 }

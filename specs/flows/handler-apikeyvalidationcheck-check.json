@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "9a9e8260b3f3",
-      "step": 1
+      "step": "81420b96"
     }
   ],
   "name": "ApiKeyValidationCheck.Check on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -49,10 +49,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "81420b96",
       "ref": "b4b813e9de9c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

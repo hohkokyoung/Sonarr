@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:30`)
-- 2. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:38`)
-- 3. calls UpgradableSpecification.IsRevisionUpgrade, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:43`)
-  - 4. calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
-- 5. calls DownloadSpecDecision.Reject, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:48`)
-- 6. calls DownloadSpecDecision.Reject, only if `file.DateAdded < DateTime.Today.AddDays(-7)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:54`)
-- 7. calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:59`)
+- `af3badd5` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria != null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:30`)
+- `37c5800e` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:38`)
+- `a1d43245` calls UpgradableSpecification.IsRevisionUpgrade, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:43`)
+  - `bcaf5103` calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `ac34b33a` calls DownloadSpecDecision.Reject, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotUpgrade` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:48`)
+- `af062b0b` calls DownloadSpecDecision.Reject, only if `file.DateAdded < DateTime.Today.AddDays(-7)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:54`)
+- `68ca7145` calls DownloadSpecDecision.Accept, only if `downloadPropersAndRepacks == ProperDownloadTypes.DoNotPrefer` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:59`)
 
 ## Scenarios
 

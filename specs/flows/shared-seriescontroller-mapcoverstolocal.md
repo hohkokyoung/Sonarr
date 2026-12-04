@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Series/SeriesController.cs:269`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–21 in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md); each part lists their guesses and links too
+- **Shared steps:** under `219fbca8` in [`part-a07103e2`](pieces/part-a07103e2.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls MediaCoverService.ConvertToLocalUrls, only if `foreach (var seriesResource in series)` (`src/Sonarr.Api.V5/Series/SeriesController.cs:273`)
-  - steps 2–21: the same in other flows, written once in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), where step 1 is step 2 here
+- `219fbca8` calls MediaCoverService.ConvertToLocalUrls, only if `foreach (var seriesResource in series)` (`src/Sonarr.Api.V5/Series/SeriesController.cs:273`)
+  - the steps under `219fbca8` are the same in other flows, written once in [`part-a07103e2`](pieces/part-a07103e2.md)
 
 ## Scenarios
 

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "2445ba2d77cb",
-      "step": 3
+      "step": "624e3c1b"
     }
   ],
   "name": "BlocklistService.SameNzb",
@@ -44,20 +44,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "422e0b93",
       "ref": "0f6a5d174267"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "422e0b93",
+      "id": "bc89e6ab",
       "ref": "9d87617ce429"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "bc89e6ab",
+      "id": "624e3c1b",
       "ref": "446cffeb7a05"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

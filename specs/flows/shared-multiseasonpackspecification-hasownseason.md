@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls MultiSeasonPackSpecification.IsAbsoluteOnly, only if `fileEpisodeInfo.IsDaily` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:72`)
+- `7230ecfb` calls MultiSeasonPackSpecification.IsAbsoluteOnly, only if `fileEpisodeInfo.IsDaily` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:72`)
 
 ## Scenarios
 

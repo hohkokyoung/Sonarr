@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:517`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 8–10 in [`part-a5923801db96`](pieces/part-a5923801db96.md), 17–20 in [`part-c9f47bd1bee6`](pieces/part-c9f47bd1bee6.md), 33–60 in [`part-100ff2051563`](pieces/part-100ff2051563.md); each part lists their guesses and links too
+- **Shared steps:** under `a68c7e92` in [`part-c92444b5`](pieces/part-c92444b5.md), under `0872c980` in [`part-b4f9f066-f6f7d3`](pieces/part-b4f9f066-f6f7d3.md), under `baccc59d` in [`part-8bb676a7`](pieces/part-8bb676a7.md), under `492b40e3` in [`part-5deb9490`](pieces/part-5deb9490.md), under `4bb79332` in [`part-2a89c92f-f68346`](pieces/part-2a89c92f-f68346.md), under `b13d846f` in [`part-8b07a6f8-e41c2b`](pieces/part-8b07a6f8-e41c2b.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,64 +14,52 @@
 
 ## Steps
 
-- 1. calls SeriesService.FindByTvdbId, only if `searchCriteria != null && searchCriteria.Series.TvdbId == sceneMapping.TvdbId` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:528`)
-  - 2. calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
-    - 3. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
-- 4. calls StringExtensions.IsNotNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:541`)
-- 5. calls Parser.CleanSeriesTitle, only if `searchCriteria != null` — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:542`)
-- 6. calls Parser.CleanSeriesTitle, only if `searchCriteria.Series.CleanOriginalTitle.IsNotNullOrWhiteSpace() &&
+- `bea48dba` calls SeriesService.FindByTvdbId, only if `searchCriteria != null && searchCriteria.Series.TvdbId == sceneMapping.TvdbId` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:528`)
+  - `46b6544f` calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
+    - `ca7e4bec` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
+- `43658b5a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:541`)
+- `f75a3934` calls Parser.CleanSeriesTitle, only if `searchCriteria != null` — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:542`)
+- `7db10b70` calls Parser.CleanSeriesTitle, only if `searchCriteria.Series.CleanOriginalTitle.IsNotNullOrWhiteSpace() &&
                     searchCriteria.Series.CleanOriginalTitle == parsedEpisodeInfo.SeriesTitle.CleanSeriesTitle()` is false (an earlier guard) — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:547`)
-- 7. calls SentryLoggerExtensions.WriteSentryWarn, only if `tvdbId > 0 && tvdbId == searchCriteria.Series.TvdbId` (`src/NzbDrone.Core/Parser/ParsingService.cs:554`)
-  - steps 8–10: the same in other flows, written once in [`part-a5923801db96`](pieces/part-a5923801db96.md), where step 1 is step 8 here
-- 11. calls SentryLoggerExtensions.WriteSentryWarn, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` — as in step 7 (`src/NzbDrone.Core/Parser/ParsingService.cs:566`)
-- 12. calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:576`)
-- 13. calls SentryLoggerExtensions.WriteSentryWarn, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal) && tvdbId <= 0` — as in step 7 (`src/NzbDrone.Core/Parser/ParsingService.cs:578`)
-- 14. calls ParsingService.SelectTitleMatch, only if `sceneMapping != null` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
-  - 15. calls ParsingService.AddAmbiguousSeries, only if `titleMatches.Count == 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:725`)
-- 16. calls SeriesService.FindAllByTitle, only if `sceneMapping != null` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
-  - steps 17–20: the same in other flows, written once in [`part-c9f47bd1bee6`](pieces/part-c9f47bd1bee6.md), where step 1 is step 17 here
-- 21. calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:600`)
-  - 22. calls ParsingService.SelectTitleMatch, only if `year > 0` — as in step 14 (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
-  - 23. calls SeriesService.FindAllByTitle, only if `year > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
-    - 24. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesService.cs:185`)
-    - 25. calls SeriesRepository.FindAllByTitle (`src/NzbDrone.Core/Tv/SeriesService.cs:185`)
-      - 26. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:53`)
-      - 27. calls SeriesRepository.PreferCleanTitleMatches — as in step 20 (`src/NzbDrone.Core/Tv/SeriesRepository.cs:55`)
-  - 28. calls ParsingService.SelectTitleMatch, only if `series == null` — as in step 14 (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
-  - 29. calls SeriesService.FindAllByTitle, only if `series == null` — as in step 16 (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
-  - 30. calls ParsingService.SelectTitleMatch, only if `year > 0` is false — as in step 14 (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
-  - 31. calls SeriesService.FindAllByTitle, only if `year > 0` is false — as in step 16 (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
-  - 32. calls SceneMappingService.FindTvdbId, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:130`)
-    - steps 33–60: the same in other flows, written once in [`part-100ff2051563`](pieces/part-100ff2051563.md), where step 1 is step 33 here
-  - 61. calls SeriesService.FindByTvdbId, only if `foundSeries == null && foundTvdbId.HasValue` — as in step 1 (`src/NzbDrone.Core/Parser/ParsingService.cs:155`)
-- 62. calls ParsingService.SelectTitleMatch, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — as in step 14 (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
-- 63. calls SeriesService.FindAllByTitle, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — as in step 23 (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
-- 64. calls ParsingService.GetSeriesAliasTitleAndYear, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:611`)
-  - 65. calls SceneMappingService.FindTvdbId — as in step 32 (`src/NzbDrone.Core/Parser/ParsingService.cs:165`)
-  - 66. calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` — as in step 1 (`src/NzbDrone.Core/Parser/ParsingService.cs:169`)
-- 67. calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — as in step 1 (`src/NzbDrone.Core/Parser/ParsingService.cs:618`)
-- 68. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — as in step 7 (`src/NzbDrone.Core/Parser/ParsingService.cs:622`)
-- 69. calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0 && tvdbId <= 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:635`)
-  - 70. calls ParsingService.SelectSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:684`)
-    - 71. calls Parser.CleanSeriesTitle, only if `seriesTitle` is set — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:699`)
-    - 72. calls StringExtensions.IsNotNullOrWhiteSpace, only if `matches.Count <= 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:701`)
-    - 73. calls ParsingService.AddAmbiguousSeries, only if `matches.Count <= 1` is false (an earlier guard) — as in step 15 (`src/NzbDrone.Core/Parser/ParsingService.cs:713`)
-  - 74. calls SeriesService.FindByTvRageId (`src/NzbDrone.Core/Parser/ParsingService.cs:684`)
-    - 75. calls SeriesRepository.FindByTvRageId (`src/NzbDrone.Core/Tv/SeriesService.cs:113`)
-      - 76. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:77`)
-- 77. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — as in step 7 (`src/NzbDrone.Core/Parser/ParsingService.cs:639`)
-- 78. calls StringExtensions.IsNotNullOrWhiteSpace, only if `sceneMapping != null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:650`)
-- 79. calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace() && tvdbId <= 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:652`)
-  - 80. calls ParsingService.SelectSeries — as in step 70 (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
-  - 81. calls SeriesService.FindByImdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
-    - 82. calls SeriesRepository.FindByImdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:118`)
-      - 83. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:82`)
-- 84. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — as in step 7 (`src/NzbDrone.Core/Parser/ParsingService.cs:656`)
+- `a68c7e92` calls SentryLoggerExtensions.WriteSentryWarn, only if `tvdbId > 0 && tvdbId == searchCriteria.Series.TvdbId` (`src/NzbDrone.Core/Parser/ParsingService.cs:554`)
+  - the steps under `a68c7e92` are the same in other flows, written once in [`part-c92444b5`](pieces/part-c92444b5.md)
+- `071776fa` calls SentryLoggerExtensions.WriteSentryWarn, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` — as in step `a68c7e92` (`src/NzbDrone.Core/Parser/ParsingService.cs:566`)
+- `30ea752e` calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:576`)
+- `4eb767a9` calls SentryLoggerExtensions.WriteSentryWarn, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal) && tvdbId <= 0` — as in step `a68c7e92` (`src/NzbDrone.Core/Parser/ParsingService.cs:578`)
+- `26dd5d61` calls ParsingService.SelectTitleMatch, only if `sceneMapping != null` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
+  - `8d5d9f74` calls ParsingService.AddAmbiguousSeries, only if `titleMatches.Count == 1` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:725`)
+- `0872c980` calls SeriesService.FindAllByTitle, only if `sceneMapping != null` is false (an earlier guard) (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
+  - the steps under `0872c980` are the same in other flows, written once in [`part-b4f9f066-f6f7d3`](pieces/part-b4f9f066-f6f7d3.md)
+- `e1abb1cd` calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:600`)
+  - `bca9516e` calls ParsingService.SelectTitleMatch, only if `year > 0` — as in step `26dd5d61` (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
+  - `baccc59d` calls SeriesService.FindAllByTitle, only if `year > 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:112`)
+    - the steps under `baccc59d` are the same in other flows, written once in [`part-8bb676a7`](pieces/part-8bb676a7.md)
+  - `1485d5b0` calls ParsingService.SelectTitleMatch, only if `series == null` — as in step `26dd5d61` (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
+  - `406fecaf` calls SeriesService.FindAllByTitle, only if `series == null` — as in step `0872c980` (`src/NzbDrone.Core/Parser/ParsingService.cs:118`)
+  - `0393b2e0` calls ParsingService.SelectTitleMatch, only if `year > 0` is false — as in step `26dd5d61` (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
+  - `44085603` calls SeriesService.FindAllByTitle, only if `year > 0` is false — as in step `0872c980` (`src/NzbDrone.Core/Parser/ParsingService.cs:123`)
+  - `492b40e3` calls SceneMappingService.FindTvdbId, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:130`)
+    - the steps under `492b40e3` are the same in other flows, written once in [`part-5deb9490`](pieces/part-5deb9490.md)
+  - `3cb90426` calls SeriesService.FindByTvdbId, only if `foundSeries == null && foundTvdbId.HasValue` — as in step `bea48dba` (`src/NzbDrone.Core/Parser/ParsingService.cs:155`)
+- `f00a892d` calls ParsingService.SelectTitleMatch, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — as in step `26dd5d61` (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
+- `db0ea050` calls SeriesService.FindAllByTitle, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — as in step `baccc59d` (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
+- `c37d3466` calls ParsingService.GetSeriesAliasTitleAndYear, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:611`)
+  - `d6900002` calls SceneMappingService.FindTvdbId — as in step `492b40e3` (`src/NzbDrone.Core/Parser/ParsingService.cs:165`)
+  - `8dec6674` calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` — as in step `bea48dba` (`src/NzbDrone.Core/Parser/ParsingService.cs:169`)
+- `98134c02` calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — as in step `bea48dba` (`src/NzbDrone.Core/Parser/ParsingService.cs:618`)
+- `ec06fdb1` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — as in step `a68c7e92` (`src/NzbDrone.Core/Parser/ParsingService.cs:622`)
+- `4bb79332` calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0 && tvdbId <= 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:635`)
+  - the steps under `4bb79332` are the same in other flows, written once in [`part-2a89c92f-f68346`](pieces/part-2a89c92f-f68346.md)
+- `4dfb1eb1` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — as in step `a68c7e92` (`src/NzbDrone.Core/Parser/ParsingService.cs:639`)
+- `830df0d4` calls StringExtensions.IsNotNullOrWhiteSpace, only if `sceneMapping != null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:650`)
+- `b13d846f` calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace() && tvdbId <= 0` (`src/NzbDrone.Core/Parser/ParsingService.cs:652`)
+  - the steps under `b13d846f` are the same in other flows, written once in [`part-8b07a6f8-e41c2b`](pieces/part-8b07a6f8-e41c2b.md)
+- `706ba362` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — as in step `a68c7e92` (`src/NzbDrone.Core/Parser/ParsingService.cs:656`)
 
 ## Early exits
 
-- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step 33 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 45 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step `5deb9490` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 
@@ -85,7 +73,4 @@
 - Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:542) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
 - Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:547) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:576) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Tv/SeriesService.cs:185) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
-- Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:699) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:701) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:650) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)

@@ -9,13 +9,13 @@
 
 ## Guesses
 
-- 🟡 step 2: runs usePendingChangesStore's own work, through a library callback: usePendingChangesStore.setPendingChange reaches no server work itself; what usePendingChangesStore hands a library (a mutation's function) may run when it's called
+- 🟡 step `116436f9`: runs usePendingChangesStore's own work, through a library callback: usePendingChangesStore.setPendingChange reaches no server work itself; what usePendingChangesStore hands a library (a mutation's function) may run when it's called
 
 ## Steps
 
-- 1. calls usePendingChangesStore.setPendingChange (`frontend/src/Settings/useProviderSettings.ts:360`)
-  - 2. runs usePendingChangesStore's own work, through a library callback 🟡 (`frontend/src/Settings/useProviderSettings.ts:360`)
-    - 3. calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
+- `767be656` calls usePendingChangesStore.setPendingChange (`frontend/src/Settings/useProviderSettings.ts:360`)
+  - `116436f9` runs usePendingChangesStore's own work, through a library callback 🟡 (`frontend/src/Settings/useProviderSettings.ts:360`)
+    - `ef4676f3` calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
 
 ## Scenarios
 

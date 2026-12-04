@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:113`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 8–12 in [`part-dc413985b623`](pieces/part-dc413985b623.md), 19–21 in [`part-db83292fd034`](pieces/part-db83292fd034.md), 34–58 in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md); each part lists their guesses and links too
+- **Shared steps:** under `a1e53778` in [`part-313b9097`](pieces/part-313b9097.md), under `cdd800d8` in [`part-0b8ede34`](pieces/part-0b8ede34.md), under `669985ec` in [`part-1bc71207`](pieces/part-1bc71207.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -18,51 +18,38 @@
 
 ## Steps
 
-- 1. calls IsoLanguages.Get, only if `!_configService.UseScriptImport` is false (an earlier guard) — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:143`)
-- 2. calls TagRepository.GetTags, only if `!_configService.UseScriptImport` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:145`)
-  - 3. reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:42`)
-- 4. calls MediaInfoFormatter.FormatAudioChannels, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:171`)
-  - 5. calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
-    - 6. calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
-- 7. calls MediaInfoFormatter.FormatAudioCodec, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:173`)
-  - steps 8–12: the same in other flows, written once in [`part-dc413985b623`](pieces/part-dc413985b623.md), where step 1 is step 8 here
-- 13. calls EnumerableExtensions.ConcatToString, only if `localEpisode.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:175`)
-- 14. calls EnumerableExtensions.ConcatToString, only if `localEpisode.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:177`)
-- 15. calls EnumerableExtensions.ConcatToString, only if `localEpisode.MediaInfo.SubtitleStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:182`)
-- 16. calls MediaInfoFormatter.FormatVideoCodec, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:184`)
-  - 17. calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
-  - 18. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
-    - steps 19–21: the same in other flows, written once in [`part-db83292fd034`](pieces/part-db83292fd034.md), where step 1 is step 19 here
-  - 22. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step 18 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
-  - 23. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step 18 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
-  - 24. calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
-                videoFormat == "rpza" ||
-                videoFormat == "rv10" ||
-                videoFormat == "rv20" ||
-                videoFormat == "rv30" ||
-                videoFormat == "rv40" ||
-                videoFormat == "cinepak" ||
-                videoFormat == "rawvideo" ||
-                videoFormat == "msvideo1"` is false (an earlier guard) — as in step 9 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:271`)
-- 25. calls MediaInfoFormatter.FormatVideoDynamicRangeType, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:186`)
-- 26. calls ProcessProvider.StartAndCapture, only if `!_configService.UseScriptImport` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:202`)
-  - 27. calls ProcessProvider.Start (`src/NzbDrone.Common/Processes/ProcessProvider.cs:223`)
-    - 28. calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
-- 29. calls ImportScriptService.ProcessOutput, only if `processOutput.ExitCode != 0` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:211`)
-  - 30. calls IDiskProvider.FileExists, only if `!MediaFileExtensions.Extensions.Contains(Path.GetExtension(mediaFile))` is false — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:76`)
-  - 31. calls IDiskProvider.FileExists, only if `match.Groups["extraFile"].Success` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:85`)
-- 32. calls PathExtensions.GetRelativePath, only if `processOutput.ExitCode != 0` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:216`)
-- 33. calls VideoFileInfoReader.GetMediaInfo, only if `scriptImportInfo.Decision == ScriptImportDecision.RenameRequested` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:230`)
-  - steps 34–58: the same in other flows, written once in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md), where step 1 is step 34 here
+- `ba853459` calls IsoLanguages.Get, only if `!_configService.UseScriptImport` is false (an earlier guard) — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:143`)
+- `a485d3eb` calls TagRepository.GetTags, only if `!_configService.UseScriptImport` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:145`)
+  - `b73a9885` reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:42`)
+- `39fbaaae` calls MediaInfoFormatter.FormatAudioChannels, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:171`)
+  - `6a896fbc` calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
+    - `5f746132` calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
+- `a1e53778` calls MediaInfoFormatter.FormatAudioCodec, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:173`)
+  - the steps under `a1e53778` are the same in other flows, written once in [`part-313b9097`](pieces/part-313b9097.md)
+- `9416cb54` calls EnumerableExtensions.ConcatToString, only if `localEpisode.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:175`)
+- `85c96b8a` calls EnumerableExtensions.ConcatToString, only if `localEpisode.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:177`)
+- `fa9c2fba` calls EnumerableExtensions.ConcatToString, only if `localEpisode.MediaInfo.SubtitleStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:182`)
+- `cdd800d8` calls MediaInfoFormatter.FormatVideoCodec, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:184`)
+  - the steps under `cdd800d8` are the same in other flows, written once in [`part-0b8ede34`](pieces/part-0b8ede34.md)
+- `4d94726e` calls MediaInfoFormatter.FormatVideoDynamicRangeType, only if `localEpisode.MediaInfo == null` is false (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:186`)
+- `30067922` calls ProcessProvider.StartAndCapture, only if `!_configService.UseScriptImport` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:202`)
+  - `40f7f81d` calls ProcessProvider.Start (`src/NzbDrone.Common/Processes/ProcessProvider.cs:223`)
+    - `f7c70642` calls ProcessProvider.GetPathAndArgs (`src/NzbDrone.Common/Processes/ProcessProvider.cs:111`)
+- `82cb5833` calls ImportScriptService.ProcessOutput, only if `processOutput.ExitCode != 0` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:211`)
+  - `20a46c7e` calls IDiskProvider.FileExists, only if `!MediaFileExtensions.Extensions.Contains(Path.GetExtension(mediaFile))` is false — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:76`)
+  - `2dc7106b` calls IDiskProvider.FileExists, only if `match.Groups["extraFile"].Success` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:85`)
+- `41231ecb` calls PathExtensions.GetRelativePath, only if `processOutput.ExitCode != 0` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:216`)
+- `669985ec` calls VideoFileInfoReader.GetMediaInfo, only if `scriptImportInfo.Decision == ScriptImportDecision.RenameRequested` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:230`)
+  - the steps under `669985ec` are the same in other flows, written once in [`part-1bc71207`](pieces/part-1bc71207.md)
 
 ## Early exits
 
 - throws ScriptImportException, only if `processOutput.ExitCode != 0` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:208`)
-- throws an exception, only if `(Exception e)`, in step 27 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`)
-- throws ScriptImportException, only if `mediaFile is not null`, in step 29 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:67`)
-- throws ScriptImportException, only if `!MediaFileExtensions.Extensions.Contains(Path.GetExtension(mediaFile))`, in step 29 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:74`)
-- throws ScriptImportException, only if `!_diskProvider.FileExists(mediaFile)`, in step 29 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:78`)
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 33 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws an exception, only if `(Exception e)`, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`)
+- throws ScriptImportException, only if `mediaFile is not null`, in step `82cb5833` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:67`)
+- throws ScriptImportException, only if `!MediaFileExtensions.Extensions.Contains(Path.GetExtension(mediaFile))`, in step `82cb5833` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:74`)
+- throws ScriptImportException, only if `!_diskProvider.FileExists(mediaFile)`, in step `82cb5833` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:78`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `669985ec` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 
@@ -80,7 +67,6 @@
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:175) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:177) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:182) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:76) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
 - Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:85) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
 - Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:216) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)

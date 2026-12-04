@@ -6,21 +6,21 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/History/HistoryResource.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–22 in [`part-3bd67633b8fa`](pieces/part-3bd67633b8fa.md), 26–66 in [`part-9a236f797396`](pieces/part-9a236f797396.md); each part lists their guesses and links too
+- **Shared steps:** under `856729b8` in [`part-305bbc0a`](pieces/part-305bbc0a.md), under `b8eb6ff7` in [`part-7fcfc9fe`](pieces/part-7fcfc9fe.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls CustomFormatCalculationService.ParseCustomFormat (`src/Sonarr.Api.V5/History/HistoryResource.cs:34`)
-  - steps 2–22: the same in other flows, written once in [`part-3bd67633b8fa`](pieces/part-3bd67633b8fa.md), where step 1 is step 2 here
-- 23. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V5/History/HistoryResource.cs:35`)
-- 24. calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V5/History/HistoryResource.cs:45`)
-  - 25. calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V5/CustomFormats/CustomFormatResource.cs:38`)
-    - steps 26–66: the same in other flows, written once in [`part-9a236f797396`](pieces/part-9a236f797396.md), where step 1 is step 26 here
+- `856729b8` calls CustomFormatCalculationService.ParseCustomFormat (`src/Sonarr.Api.V5/History/HistoryResource.cs:34`)
+  - the steps under `856729b8` are the same in other flows, written once in [`part-305bbc0a`](pieces/part-305bbc0a.md)
+- `0db53989` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V5/History/HistoryResource.cs:35`)
+- `029a1cac` calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V5/History/HistoryResource.cs:45`)
+  - `b8eb6ff7` calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V5/CustomFormats/CustomFormatResource.cs:38`)
+    - the steps under `b8eb6ff7` are the same in other flows, written once in [`part-7fcfc9fe`](pieces/part-7fcfc9fe.md)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 33 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 47 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

@@ -25,15 +25,15 @@
   "links": [
     {
       "ref": "2055f6be0f8f",
-      "step": 1
+      "step": "83bb99fd"
     },
     {
       "ref": "b888e23fe537",
-      "step": 2
+      "step": "ed1d478a"
     },
     {
       "ref": "25bb312a63f3",
-      "step": 6
+      "step": "228c463f"
     }
   ],
   "name": "RTorrentProxy.ExecuteRequest",
@@ -75,41 +75,41 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "83bb99fd",
       "ref": "d71432baf60c"
     },
     {
-      "n": 2,
+      "id": "ed1d478a",
       "ref": "cc6b7eb3d5e9"
     },
     {
-      "n": 3,
+      "id": "2b25052f",
       "ref": "1115b09a2ea2"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "2b25052f",
+      "id": "133cbf56",
       "ref": "5c56abbd63db"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "133cbf56",
+      "id": "22b636b2",
       "ref": "3618c2a8e629"
     },
     {
-      "n": 6,
+      "id": "228c463f",
       "ref": "4bfcf1e96ee9"
     },
     {
-      "n": 7,
+      "id": "3145af7b",
       "ref": "9d4ab4e5e733"
     }
   ],
   "unknowns": [
     {
       "ref": "1fd525a745fe",
-      "step": 7
+      "step": "3145af7b"
     }
   ],
-  "version": 8
+  "version": 9
 }

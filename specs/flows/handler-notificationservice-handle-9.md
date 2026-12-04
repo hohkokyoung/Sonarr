@@ -7,25 +7,25 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:302`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent
-- **Shared steps:** 11–15 in [`part-8533df24ba75`](pieces/part-8533df24ba75.md), 29–48 in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), 55–69 in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), 76–80 in [`part-19acda055128`](pieces/part-19acda055128.md); each part lists their guesses and links too
+- **Shared steps:** under `f6439db1` in [`part-f4bccbcf`](pieces/part-f4bccbcf.md), under `4ab6c8ff` in [`part-80df6d1b`](pieces/part-80df6d1b.md), under `968870b8` in [`part-f4d25e17`](pieces/part-f4d25e17.md), under `ce1f5dc9` in [`part-2f64360c`](pieces/part-2f64360c.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 10 guesses, each because: one of 10: NotificationBase.OnRename, CustomScript.OnRename, Discord.OnRename, MediaBrowser.OnRename, Notifiarr.OnRename, PlexServer.OnRename, Slack.OnRename, SynologyIndexer.OnRename, Webhook.OnRename, Xbmc.OnRename; which one runs depends on the INotification the call is made on at run time
-  - step 7: calls NotificationBase.OnRename
-  - step 8: calls CustomScript.OnRename
-  - step 17: calls Discord.OnRename
-  - step 20: calls MediaBrowser.OnRename
-  - step 24: calls Notifiarr.OnRename
-  - step 52: calls PlexServer.OnRename
-  - step 71: calls Slack.OnRename
-  - step 74: calls SynologyIndexer.OnRename
-  - step 81: calls Webhook.OnRename
-  - step 84: calls Xbmc.OnRename
+  - step `0c2497b3`: calls NotificationBase.OnRename
+  - step `1bafbda4`: calls CustomScript.OnRename
+  - step `cbcdd4ca`: calls Discord.OnRename
+  - step `66f6484d`: calls MediaBrowser.OnRename
+  - step `55953d66`: calls Notifiarr.OnRename
+  - step `9d559611`: calls PlexServer.OnRename
+  - step `b852f1a6`: calls Slack.OnRename
+  - step `a5e7452a`: calls SynologyIndexer.OnRename
+  - step `81fef659`: calls Webhook.OnRename
+  - step `99de0d22`: calls Xbmc.OnRename
 
 ## Can't be followed
 
-- ❓ step 69: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
 
 ## Checks
 
@@ -34,61 +34,55 @@
 
 ## Steps
 
-- 1. calls NotificationFactory.OnRenameEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:304`)
-  - 2. calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:89`)
-  - 3. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:89`)
-  - 4. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:92`)
-- 5. calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnRenameEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:308`)
-  - 6. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
-- 7. calls NotificationBase.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-- 8. calls CustomScript.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 9. calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:203`)
-  - 10. calls CustomScript.AddSeriesVariables (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:204`)
-    - steps 11–15: the same in other flows, written once in [`part-8533df24ba75`](pieces/part-8533df24ba75.md), where step 1 is step 11 here
-  - 16. calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:212`)
-- 17. calls Discord.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 18. calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:352`)
-  - 19. calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:354`)
-- 20. calls MediaBrowser.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 21. calls MediaBrowser.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:62`)
-    - 22. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:143`)
-      - 23. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28`)
-- 24. calls Notifiarr.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 25. calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:45`)
-  - 26. calls WebhookBase.BuildOnRenamePayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:45`)
-    - 27. calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:154`)
-      - 28. calls MediaCoverService.ConvertToLocalUrls, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:255`)
-        - steps 29–48: the same in other flows, written once in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), where step 1 is step 29 here
-      - 49. calls WebhookBase.GetTagLabels, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:257`)
-        - 50. calls TagRepository.GetTags, only if `series == null` is false (an earlier guard) — as in step 13 (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:267`)
-        - 51. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269`)
-- 52. calls PlexServer.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 53. calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:47`)
-    - 54. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:70`)
-      - steps 55–69: the same in other flows, written once in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), where step 1 is step 55 here
-    - 70. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` — as in step 22 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:75`)
-- 71. calls Slack.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 72. calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:90`)
-  - 73. calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:92`)
-- 74. calls SynologyIndexer.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 75. calls SynologyIndexerProxy.UpdateFolder, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:57`)
-    - steps 76–80: the same in other flows, written once in [`part-19acda055128`](pieces/part-19acda055128.md), where step 1 is step 76 here
-- 81. calls Webhook.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 82. calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:43`)
-  - 83. calls WebhookBase.BuildOnRenamePayload — as in step 26 (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:43`)
-- 84. calls Xbmc.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
-  - 85. calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:53`)
-    - 86. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step 22 (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
-- 87. calls IProviderStatusServiceBase.RecordSuccess, only if `ShouldHandleSeries(notification.Definition, message.Series)` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:311`)
-- 88. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:316`)
+- `4c6e1c47` calls NotificationFactory.OnRenameEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:304`)
+  - `a44f1637` calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:89`)
+  - `a505c706` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:89`)
+  - `c306db14` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:92`)
+- `9580d678` calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnRenameEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:308`)
+  - `c8a560c6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
+- `0c2497b3` calls NotificationBase.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+- `1bafbda4` calls CustomScript.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `92e26679` calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:203`)
+  - `f6439db1` calls CustomScript.AddSeriesVariables (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:204`)
+    - the steps under `f6439db1` are the same in other flows, written once in [`part-f4bccbcf`](pieces/part-f4bccbcf.md)
+  - `0af8f157` calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:212`)
+- `cbcdd4ca` calls Discord.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `196408e2` calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:352`)
+  - `5945319f` calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:354`)
+- `66f6484d` calls MediaBrowser.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `fe318359` calls MediaBrowser.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:62`)
+    - `2a77c923` calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:143`)
+      - `e34bd7d8` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28`)
+- `55953d66` calls Notifiarr.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `5ca12e7e` calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:45`)
+  - `c2ce4d27` calls WebhookBase.BuildOnRenamePayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:45`)
+    - `4ab6c8ff` calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:154`)
+      - the steps under `4ab6c8ff` are the same in other flows, written once in [`part-80df6d1b`](pieces/part-80df6d1b.md)
+- `9d559611` calls PlexServer.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `968870b8` calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:47`)
+    - the steps under `968870b8` are the same in other flows, written once in [`part-f4d25e17`](pieces/part-f4d25e17.md)
+- `b852f1a6` calls Slack.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `4eccab95` calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:90`)
+  - `bf24be1a` calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:92`)
+- `a5e7452a` calls SynologyIndexer.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `ce1f5dc9` calls SynologyIndexerProxy.UpdateFolder, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:57`)
+    - the steps under `ce1f5dc9` are the same in other flows, written once in [`part-2f64360c`](pieces/part-2f64360c.md)
+- `81fef659` calls Webhook.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `934b6222` calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:43`)
+  - `656d6f90` calls WebhookBase.BuildOnRenamePayload — as in step `c2ce4d27` (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:43`)
+- `99de0d22` calls Xbmc.OnRename 🟡, only if `ShouldHandleSeries(notification.Definition, message.Series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:310`)
+  - `12d0f0e4` calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:53`)
+    - `f9fbcb9b` calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step `2a77c923` (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
+- `2707a080` calls IProviderStatusServiceBase.RecordSuccess, only if `ShouldHandleSeries(notification.Definition, message.Series)` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:311`)
+- `fcf3d5d8` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:316`)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 66 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 66 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws SynologyException, in step 77 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:314`
-- throws SynologyException, in step 77 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:314`
-- throws an exception, in step 79 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:314`
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws SynologyException, in step `7acdf4c4` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:314`
+- throws SynologyException, in step `7acdf4c4` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:314`
+- throws an exception, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:314`
 
 ## Scenarios
 
@@ -106,7 +100,6 @@
 - Stops here: shared code used by 12 places; IDiscordProxy.SendPayload's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:354) → [`shared-discordproxy-sendpayload`](shared-discordproxy-sendpayload.md)
 - Stops here: shared code used by 44 places; ICached.Get's own walk continues it (src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28) → [`shared-cached-get`](shared-cached-get.md)
 - Stops here: shared code used by 12 places; INotifiarrProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:45) → [`shared-notifiarrproxy-sendnotification`](shared-notifiarrproxy-sendnotification.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 12 places; Slack.CreatePayload's own walk continues it (src/NzbDrone.Core/Notifications/Slack/Slack.cs:90) → [`shared-slack-createpayload`](shared-slack-createpayload.md)
 - Stops here: shared code used by 12 places; ISlackProxy.SendPayload's own walk continues it (src/NzbDrone.Core/Notifications/Slack/Slack.cs:92) → [`shared-slackproxy-sendpayload`](shared-slackproxy-sendpayload.md)
 - Stops here: shared code used by 12 places; IWebhookProxy.SendWebhook's own walk continues it (src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:43) → [`shared-webhookproxy-sendwebhook`](shared-webhookproxy-sendwebhook.md)

@@ -10,15 +10,15 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CustomFormatSpecificationBase.IsSatisfiedBy, LanguageSpecification.IsSatisfiedBy; which one runs depends on the CustomFormatSpecificationBase the call is made on at run time
-  - step 1: runs CustomFormatSpecificationBase.IsSatisfiedBy
-  - step 2: runs LanguageSpecification.IsSatisfiedBy
+  - step `bc65ad1c`: runs CustomFormatSpecificationBase.IsSatisfiedBy
+  - step `cff398ab`: runs LanguageSpecification.IsSatisfiedBy
 
 ## Steps
 
-- 1. runs CustomFormatSpecificationBase.IsSatisfiedBy 🟡 — goes back to the start (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:23`)
-- 2. runs LanguageSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:36`)
-  - 3. calls LanguageSpecification.IsSatisfiedByWithNegate, only if `Negate` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:40`)
-  - 4. calls LanguageSpecification.IsSatisfiedByWithoutNegate, only if `Negate` is false (an earlier guard) (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:43`)
+- `bc65ad1c` runs CustomFormatSpecificationBase.IsSatisfiedBy 🟡 — goes back to the start (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:23`)
+- `cff398ab` runs LanguageSpecification.IsSatisfiedBy 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:36`)
+  - `85411d84` calls LanguageSpecification.IsSatisfiedByWithNegate, only if `Negate` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:40`)
+  - `01887f46` calls LanguageSpecification.IsSatisfiedByWithoutNegate, only if `Negate` is false (an earlier guard) (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:43`)
 
 ## Scenarios
 

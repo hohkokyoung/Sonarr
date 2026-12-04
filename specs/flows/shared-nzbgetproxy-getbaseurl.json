@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "8d0674257542",
-      "step": 1
+      "step": "bcf1b4e3"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 3
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 4
+      "step": "df5e773a"
     }
   ],
   "name": "NzbgetProxy.GetBaseUrl",
@@ -52,24 +52,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bcf1b4e3",
       "ref": "831a61a2e3ce"
     },
     {
-      "n": 2,
+      "id": "ead0b3cc",
       "ref": "d3d1380c312a"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "ead0b3cc",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "ead0b3cc",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

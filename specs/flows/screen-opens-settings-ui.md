@@ -7,7 +7,7 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /settings/ui
-- **Shared steps:** 3–17 in [`part-12646ee42c4b`](pieces/part-12646ee42c4b.md), 20–33 in [`part-98504d05e213`](pieces/part-98504d05e213.md); each part lists their guesses and links too
+- **Shared steps:** under `8c85e371` in [`part-e60e7b93`](pieces/part-e60e7b93.md), under `1d285d79` in [`part-62b9df21`](pieces/part-62b9df21.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -18,52 +18,52 @@
 
 ## Steps
 
-- 1. runs on open: useFilteredLanguages (first render, then every render) (`frontend/src/Settings/UI/UISettings.tsx:94`)
-  - 2. calls useLanguages (`frontend/src/Language/useLanguages.ts:28`)
-    - steps 3–17: the same in other flows, written once in [`part-12646ee42c4b`](pieces/part-12646ee42c4b.md), where step 1 is step 3 here
-- 18. runs on open: useManageUiSettings (first render, then every render) (`frontend/src/Settings/UI/UISettings.tsx:112`)
-  - 19. calls useManageSettings (`frontend/src/Settings/UI/useUiSettings.ts:36`)
-    - steps 20–33: the same in other flows, written once in [`part-98504d05e213`](pieces/part-98504d05e213.md), where step 1 is step 20 here
-- 34. calls titleCase — ends: hub, titleCase: shared code used by 12 places (`frontend/src/Settings/UI/UISettings.tsx:130`)
-- 35. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:147`)
-- 36. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:154`)
-- 37. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:154`)
-- 38. calls translate, only if `!isFetching && error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:160`)
-- 39. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:171`)
-- 40. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:172`)
-- 41. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:175`)
-- 42. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:187`)
-- 43. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:189`)
-- 44. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:202`)
-- 45. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:203`)
-- 46. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:206`)
-- 47. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:218`)
-- 48. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:230`)
-- 49. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:242`)
-- 50. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:254`)
-- 51. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:256`)
-- 52. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:268`)
-- 53. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:269`)
-- 54. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:272`)
-- 55. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:273`)
-- 56. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:284`)
-- 57. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:285`)
-- 58. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:296`)
-- 59. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:298`)
-- 60. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:310`)
-- 61. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:311`)
-- 62. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:314`)
-- 63. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:315`)
-- 64. calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:317`)
-- 65. calls translate, only if `languages.some(
+- `77e3e42b` runs on open: useFilteredLanguages (first render, then every render) (`frontend/src/Settings/UI/UISettings.tsx:94`)
+  - `8c85e371` calls useLanguages (`frontend/src/Language/useLanguages.ts:28`)
+    - the steps under `8c85e371` are the same in other flows, written once in [`part-e60e7b93`](pieces/part-e60e7b93.md)
+- `96e5d07a` runs on open: useManageUiSettings (first render, then every render) (`frontend/src/Settings/UI/UISettings.tsx:112`)
+  - `1d285d79` calls useManageSettings (`frontend/src/Settings/UI/useUiSettings.ts:36`)
+    - the steps under `1d285d79` are the same in other flows, written once in [`part-62b9df21`](pieces/part-62b9df21.md)
+- `4eb2b0ce` calls titleCase — ends: hub, titleCase: shared code used by 12 places (`frontend/src/Settings/UI/UISettings.tsx:130`)
+- `f19740ca` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:147`)
+- `bced189a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:154`)
+- `433c46c8` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:154`)
+- `adb67b44` calls translate, only if `!isFetching && error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:160`)
+- `a65b7e7f` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:171`)
+- `c658796e` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:172`)
+- `c1096cbf` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:175`)
+- `06ae121f` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:187`)
+- `6edc97be` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:189`)
+- `47790baa` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:202`)
+- `cbbf9530` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:203`)
+- `10292aae` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:206`)
+- `b74ecf71` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:218`)
+- `613cbba4` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:230`)
+- `cc2edb47` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:242`)
+- `5b86d4a0` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:254`)
+- `f563d28b` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:256`)
+- `e8712ca0` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:268`)
+- `271b7116` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:269`)
+- `a9e98535` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:272`)
+- `80629688` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:273`)
+- `e882bfad` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:284`)
+- `ca0020fa` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:285`)
+- `7eb727fa` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:296`)
+- `1de560e1` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:298`)
+- `15e5e551` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:310`)
+- `cbfeb160` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:311`)
+- `cbced98f` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:314`)
+- `e9f73f46` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:315`)
+- `700a9eb4` calls translate, only if `hasSettings && isPopulated && !error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:317`)
+- `8be1dfce` calls translate, only if `languages.some(
                         (language) => language.key === settings.uiLanguage.value
                       )` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/UI/UISettings.tsx:334`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

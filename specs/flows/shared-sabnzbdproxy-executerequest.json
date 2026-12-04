@@ -34,11 +34,11 @@
   "links": [
     {
       "ref": "7b63454fc016",
-      "step": 1
+      "step": "0ef567f2"
     },
     {
       "ref": "0fbb48af88a8",
-      "step": 2
+      "step": "d23f974d"
     }
   ],
   "name": "SabnzbdProxy.ExecuteRequest",
@@ -135,23 +135,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0ef567f2",
       "ref": "875a32048a0f"
     },
     {
-      "n": 2,
+      "id": "d23f974d",
       "ref": "f9e6822766ca"
     },
     {
-      "n": 3,
+      "id": "30fd1cc4",
       "ref": "51e77025701e"
     }
   ],
   "unknowns": [
     {
       "ref": "dce6c94f668e",
-      "step": 3
+      "step": "30fd1cc4"
     }
   ],
-  "version": 8
+  "version": 9
 }

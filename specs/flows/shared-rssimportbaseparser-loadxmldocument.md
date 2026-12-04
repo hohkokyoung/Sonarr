@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:79`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–11 in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md); each part lists their guesses and links too
+- **Shared steps:** under `ee6e1d95` in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:83`)
-- 2. calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:84`)
-- 3. calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:95`)
-  - steps 4–11: the same in other flows, written once in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md), where step 1 is step 4 here
+- `bcfbfe3a` calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:83`)
+- `a295f0d4` calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:84`)
+- `ee6e1d95` calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:95`)
+  - the steps under `ee6e1d95` are the same in other flows, written once in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md)
 
 ## Early exits
 

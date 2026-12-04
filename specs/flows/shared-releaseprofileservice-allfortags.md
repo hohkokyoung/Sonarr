@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:48`)
+- `4d3fe4a5` reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:48`)
 
 ## Scenarios
 

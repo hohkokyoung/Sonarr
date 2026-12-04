@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "0f2460094316",
-      "step": 1
+      "step": "38b1a7bf"
     }
   ],
   "name": "QueueController.Handle on NzbDrone.Core.Download.Pending.PendingReleasesUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "38b1a7bf",
       "ref": "f211fea431fb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

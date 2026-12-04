@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IPTorrentsRequestGenerator.GetRssRequests (`src/NzbDrone.Core/Indexers/IPTorrents/IPTorrentsRequestGenerator.cs:15`)
-- 2. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/IPTorrents/IPTorrentsRequestGenerator.cs:15`)
+- `4925032d` calls IPTorrentsRequestGenerator.GetRssRequests (`src/NzbDrone.Core/Indexers/IPTorrents/IPTorrentsRequestGenerator.cs:15`)
+- `78121d70` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/IPTorrents/IPTorrentsRequestGenerator.cs:15`)
 
 ## Scenarios
 

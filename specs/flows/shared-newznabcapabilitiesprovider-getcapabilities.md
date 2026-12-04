@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–54 in [`part-ebfaafdb5d9c`](pieces/part-ebfaafdb5d9c.md), 58–65 in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md); each part lists their guesses and links too
+- **Shared steps:** under `918f1e19` in [`part-08dfdad6-8173e4`](pieces/part-08dfdad6-8173e4.md), under `b5737922` in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 35: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-- ❓ step 55: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `72af0123`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58`)
 
 ## Checks
 
@@ -24,45 +24,45 @@
 
 ## Steps
 
-- 1. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:34`)
-- 2. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35`)
-- 3. calls NewznabCapabilitiesProvider.FetchCapabilities, only if `_capabilitiesCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:46`)
-  - 5. calls HttpClient.Get (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58`)
-    - steps 6–54: the same in other flows, written once in [`part-ebfaafdb5d9c`](pieces/part-ebfaafdb5d9c.md), where step 1 is step 6 here
-  - 55. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58`)
-  - 56. calls NewznabCapabilitiesProvider.ParseCapabilities (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:68`)
-    - 57. calls ExceptionExtensions.WithData, only if `xDoc == null` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:102`)
-      - steps 58–65: the same in other flows, written once in [`part-189e9ffe8104`](pieces/part-189e9ffe8104.md), where step 1 is step 58 here
-    - 66. calls NewznabRssParser.CheckError, only if `xDoc == null` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:105`)
-    - 67. calls ExceptionExtensions.WithData, only if `xmlRoot == null` — as in step 57 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:111`)
-  - 68. calls ExceptionExtensions.WithData, only if `(XmlException ex)` — as in step 57 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:72`)
-  - 69. calls ExceptionExtensions.WithData, only if `(ApiKeyException ex)` — as in step 57 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:79`)
-  - 70. calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step 57 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:86`)
+- `32d54587` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:34`)
+- `6b2ee573` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35`)
+- `83d702b8` calls NewznabCapabilitiesProvider.FetchCapabilities, only if `_capabilitiesCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35`)
+  - `496e4c96` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:46`)
+  - `918f1e19` calls HttpClient.Get (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58`)
+    - the steps under `918f1e19` are the same in other flows, written once in [`part-08dfdad6-8173e4`](pieces/part-08dfdad6-8173e4.md)
+  - `72af0123` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58`)
+  - `1c4e7f08` calls NewznabCapabilitiesProvider.ParseCapabilities (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:68`)
+    - `b5737922` calls ExceptionExtensions.WithData, only if `xDoc == null` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:102`)
+      - the steps under `b5737922` are the same in other flows, written once in [`part-d3e55339-39e673`](pieces/part-d3e55339-39e673.md)
+    - `392def55` calls NewznabRssParser.CheckError, only if `xDoc == null` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:105`)
+    - `93c04d85` calls ExceptionExtensions.WithData, only if `xmlRoot == null` — as in step `b5737922` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:111`)
+  - `876f1a37` calls ExceptionExtensions.WithData, only if `(XmlException ex)` — as in step `b5737922` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:72`)
+  - `17761bc7` calls ExceptionExtensions.WithData, only if `(ApiKeyException ex)` — as in step `b5737922` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:79`)
+  - `3f79eb08` calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step `b5737922` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:86`)
 
 ## Early exits
 
-- throws an exception, only if `(Exception ex)`, in step 3 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:63`)
-- throws an exception, only if `(XmlException ex)`, in step 3 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:75`)
-- throws an exception, only if `(ApiKeyException ex)`, in step 3 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:82`)
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 7 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 7 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 7 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws WebException, only if `(Exception ex)`, in step 17 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
-- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step 17 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 22 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 22 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
-- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step 45 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-- throws ApplicationException, only if `values.Length > 1`, in step 49 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-- throws XmlException, only if `xDoc == null`, in step 56 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:102`)
-- throws XmlException, only if `xmlRoot == null`, in step 56 (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:111`)
-- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step 66 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`)
-- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && (errorMessage == "Missing parameter" || errorMessage.Contains("apikey"))`, in step 66 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`)
+- throws an exception, only if `(Exception ex)`, in step `83d702b8` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:63`)
+- throws an exception, only if `(XmlException ex)`, in step `83d702b8` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:75`)
+- throws an exception, only if `(ApiKeyException ex)`, in step `83d702b8` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:82`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws WebException, only if `(Exception ex)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
+- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws XmlException, only if `xDoc == null`, in step `1c4e7f08` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:102`)
+- throws XmlException, only if `xmlRoot == null`, in step `1c4e7f08` (`src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:111`)
+- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step `392def55` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`)
+- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && (errorMessage == "Missing parameter" || errorMessage.Contains("apikey"))`, in step `392def55` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`)
 
 ## Handled errors
 
-- throws RequestLimitReachedException, in step 66 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`), caught by `src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:84`, which returns capabilities
-- throws NewznabException, in step 66 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:84`, which returns capabilities
+- throws RequestLimitReachedException, in step `392def55` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`), caught by `src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:84`, which returns capabilities
+- throws NewznabException, in step `392def55` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:84`, which returns capabilities
 
 ## Scenarios
 

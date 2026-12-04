@@ -17,19 +17,19 @@
   "exits": [
     {
       "ref": "fa519bba0457",
-      "step": 8
+      "step": "c8dbec1e"
     },
     {
       "ref": "f3c233a430d8",
-      "step": 8
+      "step": "c8dbec1e"
     },
     {
       "ref": "656d734e5e1d",
-      "step": 8
+      "step": "c8dbec1e"
     },
     {
       "ref": "289c02aeeae1",
-      "step": 8
+      "step": "c8dbec1e"
     }
   ],
   "guesses": [],
@@ -41,35 +41,35 @@
   "links": [
     {
       "ref": "2863246f75d5",
-      "step": 1
+      "step": "e46decf9"
     },
     {
       "ref": "8d0674257542",
-      "step": 3
+      "step": "45d2bd21"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 5
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 6
+      "step": "df5e773a"
     },
     {
       "ref": "f05b98dfbc75",
-      "step": 10
+      "step": "a8e4b7c9"
     },
     {
       "ref": "126887e2db3f",
-      "step": 11
+      "step": "92139d96"
     },
     {
       "ref": "204a48d1a307",
-      "step": 13
+      "step": "7682c31a"
     },
     {
       "ref": "abafbb96d299",
-      "step": 15
+      "step": "48a9909b"
     }
   ],
   "name": "NzbgetProxy.HasVersion",
@@ -166,90 +166,90 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e46decf9",
       "ref": "fa19c86711ca"
     },
     {
-      "n": 2,
+      "id": "4cc0b58f",
       "ref": "5f41f48f0f27"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "4cc0b58f",
+      "id": "45d2bd21",
       "ref": "831a61a2e3ce"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "4cc0b58f",
+      "id": "ed01304e",
       "ref": "d3d1380c312a"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "ed01304e",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "ed01304e",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "n": 7,
+      "id": "d3547d47",
       "ref": "bfd865b546bf"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "d3547d47",
+      "id": "c8dbec1e",
       "ref": "91bd4d21b33d"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "c8dbec1e",
+      "id": "eabe4762",
       "ref": "25415bc070d4",
-      "sameAs": 2
+      "sameAs": "4cc0b58f"
     },
     {
-      "from": 8,
-      "n": 10,
+      "from": "c8dbec1e",
+      "id": "a8e4b7c9",
       "ref": "63afef74f207"
     },
     {
-      "from": 8,
-      "n": 11,
+      "from": "c8dbec1e",
+      "id": "92139d96",
       "ref": "e04f9588280d"
     },
     {
-      "from": 8,
-      "n": 12,
+      "from": "c8dbec1e",
+      "id": "83b498f4",
       "ref": "8a02c8450715"
     },
     {
-      "from": 8,
-      "n": 13,
+      "from": "c8dbec1e",
+      "id": "7682c31a",
       "ref": "e8863654f655"
     },
     {
-      "from": 8,
-      "n": 14,
+      "from": "c8dbec1e",
+      "id": "8802451b",
       "ref": "829983ab5c2d"
     },
     {
-      "from": 7,
-      "n": 15,
+      "from": "d3547d47",
+      "id": "48a9909b",
       "ref": "88a32d3578ca"
     },
     {
-      "from": 7,
-      "n": 16,
+      "from": "d3547d47",
+      "id": "ef26b6db",
       "ref": "a87674935bc8",
-      "sameAs": 2
+      "sameAs": "4cc0b58f"
     }
   ],
   "unknowns": [
     {
       "ref": "f50750a0b9f0",
-      "step": 12
+      "step": "83b498f4"
     }
   ],
-  "version": 8
+  "version": 9
 }

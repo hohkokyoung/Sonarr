@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. saves DownloadHistory, only if `message.TrackedDownload == null` is false (an earlier guard) — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:208`)
+- `6be0f021` saves DownloadHistory, only if `message.TrackedDownload == null` is false (an earlier guard) — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:208`)
 
 ## Scenarios
 

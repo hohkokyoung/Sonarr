@@ -19,23 +19,23 @@
   "links": [
     {
       "ref": "c25acf948f7a",
-      "step": 1
+      "step": "98321e56"
     },
     {
       "ref": "d147e47d5c7a",
-      "step": 2
+      "step": "2fb784e5"
     },
     {
       "ref": "6ea9647c40a7",
-      "step": 4
+      "step": "8c6a9c6e"
     },
     {
       "ref": "1bc0415aa189",
-      "step": 5
+      "step": "cfdde34a"
     },
     {
       "ref": "62a23f2a9d88",
-      "step": 6
+      "step": "b872a219"
     }
   ],
   "name": "IndexerStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -66,30 +66,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "98321e56",
       "ref": "6dcdf7c1ed84"
     },
     {
-      "n": 2,
+      "id": "2fb784e5",
       "ref": "65c9c2f808c9"
     },
     {
-      "n": 3,
+      "id": "ecb95a1f",
       "ref": "b9f85438bc98"
     },
     {
-      "n": 4,
+      "id": "8c6a9c6e",
       "ref": "78f656486274"
     },
     {
-      "n": 5,
+      "id": "cfdde34a",
       "ref": "fe6c636d6381"
     },
     {
-      "n": 6,
+      "id": "b872a219",
       "ref": "5139384438cf"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

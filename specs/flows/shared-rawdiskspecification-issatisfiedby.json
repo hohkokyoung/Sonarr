@@ -17,31 +17,31 @@
   "links": [
     {
       "ref": "c631ea2e5e12",
-      "step": 1
+      "step": "eadae61e"
     },
     {
       "ref": "b89c8a80d123",
-      "step": 2
+      "step": "6ba867a6"
     },
     {
       "ref": "c507267616e3",
-      "step": 3
+      "step": "805aa2cb"
     },
     {
       "ref": "959ad432aec6",
-      "step": 4
+      "step": "7b95ff90"
     },
     {
       "ref": "15411f13a9cb",
-      "step": 5
+      "step": "d61b1632"
     },
     {
       "ref": "7f9a20274278",
-      "step": 6
+      "step": "e9ea760c"
     },
     {
       "ref": "f0af535d1b6f",
-      "step": 7
+      "step": "08a0201b"
     }
   ],
   "name": "RawDiskSpecification.IsSatisfiedBy",
@@ -68,34 +68,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "eadae61e",
       "ref": "40aeef24d542"
     },
     {
-      "n": 2,
+      "id": "6ba867a6",
       "ref": "aa6e01401290"
     },
     {
-      "n": 3,
+      "id": "805aa2cb",
       "ref": "9a62229b1c93"
     },
     {
-      "n": 4,
+      "id": "7b95ff90",
       "ref": "43c020235358"
     },
     {
-      "n": 5,
+      "id": "d61b1632",
       "ref": "a4d6933b0961"
     },
     {
-      "n": 6,
+      "id": "e9ea760c",
       "ref": "6d9bfd0c8312"
     },
     {
-      "n": 7,
+      "id": "08a0201b",
       "ref": "978575dc602f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

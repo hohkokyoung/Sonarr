@@ -7,15 +7,15 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:14`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:14)
-- **Shared steps:** 4–9 in [`part-371b18b5fa9d`](pieces/part-371b18b5fa9d.md); each part lists their guesses and links too
+- **Shared steps:** under `a76526d0` in [`part-6aa5de30`](pieces/part-6aa5de30.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls PathExtensions.GetUpdateLogFolder (`src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:35`)
-  - 2. calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:371`)
-- 3. calls DiskProviderBase.EmptyFolder (`src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:36`)
-  - steps 4–9: the same in other flows, written once in [`part-371b18b5fa9d`](pieces/part-371b18b5fa9d.md), where step 1 is step 4 here
-- 10. calls PathExtensions.GetUpdateLogFolder — as in step 1 (`src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:36`)
+- `47f6f1d1` calls PathExtensions.GetUpdateLogFolder (`src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:35`)
+  - `8203296a` calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:371`)
+- `a76526d0` calls DiskProviderBase.EmptyFolder (`src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:36`)
+  - the steps under `a76526d0` are the same in other flows, written once in [`part-6aa5de30`](pieces/part-6aa5de30.md)
+- `5b4460bd` calls PathExtensions.GetUpdateLogFolder — as in step `47f6f1d1` (`src/NzbDrone.Core/Instrumentation/DeleteLogFilesService.cs:36`)
 
 ## Scenarios
 

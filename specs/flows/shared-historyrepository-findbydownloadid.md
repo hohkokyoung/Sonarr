@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:52`)
+- `0ec156f9` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:52`)
 
 ## Scenarios
 

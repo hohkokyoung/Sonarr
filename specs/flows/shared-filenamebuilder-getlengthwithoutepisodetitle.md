@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1155`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-5f190e7967a4`](pieces/part-5f190e7967a4.md); each part lists their guesses and links too
+- **Shared steps:** under `e5d8b096` in [`part-65ed2a38-f398d7`](pieces/part-65ed2a38-f398d7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FileNameBuilder.ReplaceTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1162`)
-  - steps 2–6: the same in other flows, written once in [`part-5f190e7967a4`](pieces/part-5f190e7967a4.md), where step 1 is step 2 here
-- 7. calls Fluent.GetByteCount (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1164`)
+- `e5d8b096` calls FileNameBuilder.ReplaceTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1162`)
+  - the steps under `e5d8b096` are the same in other flows, written once in [`part-65ed2a38-f398d7`](pieces/part-65ed2a38-f398d7.md)
+- `5a8baf61` calls Fluent.GetByteCount (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1164`)
 
 ## Scenarios
 

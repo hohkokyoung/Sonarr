@@ -7,7 +7,7 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:82`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:82)
-- **Shared steps:** 3–13 in [`part-b82df6a4778c`](pieces/part-b82df6a4778c.md); each part lists their guesses and links too
+- **Shared steps:** under `72e0b2c4` in [`part-c624c578`](pieces/part-c624c578.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -17,16 +17,16 @@
 
 ## Steps
 
-- 1. calls ConfigFileProvider.GenerateApiKey (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:532`)
-- 2. calls ConfigFileProvider.SetValue (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:532`)
-  - steps 3–13: the same in other flows, written once in [`part-b82df6a4778c`](pieces/part-b82df6a4778c.md), where step 1 is step 3 here
+- `f528a3a7` calls ConfigFileProvider.GenerateApiKey (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:532`)
+- `72e0b2c4` calls ConfigFileProvider.SetValue (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:532`)
+  - the steps under `72e0b2c4` are the same in other flows, written once in [`part-c624c578`](pieces/part-c624c578.md)
 
 ## Early exits
 
-- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step 3 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
-- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step 3 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
-- throws InvalidConfigFileException, only if `config.Count != 1`, in step 3 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
-- throws InvalidConfigFileException, only if `(XmlException ex)`, in step 3 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
+- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
+- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
+- throws InvalidConfigFileException, only if `config.Count != 1`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
+- throws InvalidConfigFileException, only if `(XmlException ex)`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
 
 ## Scenarios
 

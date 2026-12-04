@@ -6,25 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:59`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–10 in [`part-610fc5678f18`](pieces/part-610fc5678f18.md), 12–16 in [`part-2e0d01dd44d8`](pieces/part-2e0d01dd44d8.md), 18–20 in [`part-4559c7521b3b`](pieces/part-4559c7521b3b.md), 22–24 in [`part-3e90385c4479`](pieces/part-3e90385c4479.md); each part lists their guesses and links too
+- **Shared steps:** under `879ab318` in [`part-27298896`](pieces/part-27298896.md), under `096d75a2` in [`part-6654b46c`](pieces/part-6654b46c.md), under `7588480c` in [`part-d2ed4ba2`](pieces/part-d2ed4ba2.md), under `b4b2b7ee` in [`part-579b31c8`](pieces/part-579b31c8.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 4 guesses, each because: one of 2: QBittorrentProxyV1.IsApiSupported, QBittorrentProxyV2.IsApiSupported; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 5: calls QBittorrentProxyV1.IsApiSupported
-  - step 11: calls QBittorrentProxyV2.IsApiSupported
-  - step 25: calls QBittorrentProxyV1.IsApiSupported
-  - step 26: calls QBittorrentProxyV2.IsApiSupported
+  - step `879ab318`: calls QBittorrentProxyV1.IsApiSupported
+  - step `096d75a2`: calls QBittorrentProxyV2.IsApiSupported
+  - step `ae93a3c8`: calls QBittorrentProxyV1.IsApiSupported
+  - step `724e1be6`: calls QBittorrentProxyV2.IsApiSupported
 - 🟡 4 guesses, each because: one of 2: QBittorrentProxyV1.GetApiVersion, QBittorrentProxyV2.GetApiVersion; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 17: calls QBittorrentProxyV1.GetApiVersion
-  - step 21: calls QBittorrentProxyV2.GetApiVersion
-  - step 27: calls QBittorrentProxyV1.GetApiVersion
-  - step 28: calls QBittorrentProxyV2.GetApiVersion
+  - step `7588480c`: calls QBittorrentProxyV1.GetApiVersion
+  - step `b4b2b7ee`: calls QBittorrentProxyV2.GetApiVersion
+  - step `86e5c380`: calls QBittorrentProxyV1.GetApiVersion
+  - step `ee2ffca8`: calls QBittorrentProxyV2.GetApiVersion
 
 ## Can't be followed
 
-- ❓ step 10: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:35`)
-- ❓ step 16: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:36`)
+- ❓ step `ed0db585`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:35`)
+- ❓ step `cab285f8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:36`)
 
 ## Checks
 
@@ -35,32 +35,32 @@
 
 ## Steps
 
-- 1. calls QBittorrentProxySelector.GetProxyCache (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:61`)
-  - 2. calls ICached.Remove, only if `force` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:75`)
-  - 3. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:78`)
-  - 4. calls QBittorrentProxySelector.FetchProxy, only if `_proxyCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:78`)
-    - 5. calls QBittorrentProxyV1.IsApiSupported 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:83`)
-      - steps 6–10: the same in other flows, written once in [`part-610fc5678f18`](pieces/part-610fc5678f18.md), where step 1 is step 6 here
-    - 11. calls QBittorrentProxyV2.IsApiSupported 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:83`)
-      - steps 12–16: the same in other flows, written once in [`part-2e0d01dd44d8`](pieces/part-2e0d01dd44d8.md), where step 1 is step 12 here
-    - 17. calls QBittorrentProxyV1.GetApiVersion 🟡, only if `_proxyV2.IsApiSupported(settings)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:86`)
-      - steps 18–20: the same in other flows, written once in [`part-4559c7521b3b`](pieces/part-4559c7521b3b.md), where step 1 is step 18 here
-    - 21. calls QBittorrentProxyV2.GetApiVersion 🟡, only if `_proxyV2.IsApiSupported(settings)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:86`)
-      - steps 22–24: the same in other flows, written once in [`part-3e90385c4479`](pieces/part-3e90385c4479.md), where step 1 is step 22 here
-    - 25. calls QBittorrentProxyV1.IsApiSupported 🟡, only if `_proxyV2.IsApiSupported(settings)` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:89`)
-    - 26. calls QBittorrentProxyV2.IsApiSupported 🟡, only if `_proxyV2.IsApiSupported(settings)` is false (an earlier guard) — as in step 11 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:89`)
-    - 27. calls QBittorrentProxyV1.GetApiVersion 🟡, only if `_proxyV1.IsApiSupported(settings)` — as in step 17 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:92`)
-    - 28. calls QBittorrentProxyV2.GetApiVersion 🟡, only if `_proxyV1.IsApiSupported(settings)` — as in step 21 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:92`)
+- `40b2f4a1` calls QBittorrentProxySelector.GetProxyCache (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:61`)
+  - `7d96c07a` calls ICached.Remove, only if `force` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:75`)
+  - `313d7cd8` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:78`)
+  - `077ad0fe` calls QBittorrentProxySelector.FetchProxy, only if `_proxyCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:78`)
+    - `879ab318` calls QBittorrentProxyV1.IsApiSupported 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:83`)
+      - the steps under `879ab318` are the same in other flows, written once in [`part-27298896`](pieces/part-27298896.md)
+    - `096d75a2` calls QBittorrentProxyV2.IsApiSupported 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:83`)
+      - the steps under `096d75a2` are the same in other flows, written once in [`part-6654b46c`](pieces/part-6654b46c.md)
+    - `7588480c` calls QBittorrentProxyV1.GetApiVersion 🟡, only if `_proxyV2.IsApiSupported(settings)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:86`)
+      - the steps under `7588480c` are the same in other flows, written once in [`part-d2ed4ba2`](pieces/part-d2ed4ba2.md)
+    - `b4b2b7ee` calls QBittorrentProxyV2.GetApiVersion 🟡, only if `_proxyV2.IsApiSupported(settings)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:86`)
+      - the steps under `b4b2b7ee` are the same in other flows, written once in [`part-579b31c8`](pieces/part-579b31c8.md)
+    - `ae93a3c8` calls QBittorrentProxyV1.IsApiSupported 🟡, only if `_proxyV2.IsApiSupported(settings)` is false (an earlier guard) — as in step `879ab318` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:89`)
+    - `724e1be6` calls QBittorrentProxyV2.IsApiSupported 🟡, only if `_proxyV2.IsApiSupported(settings)` is false (an earlier guard) — as in step `096d75a2` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:89`)
+    - `86e5c380` calls QBittorrentProxyV1.GetApiVersion 🟡, only if `_proxyV1.IsApiSupported(settings)` — as in step `7588480c` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:92`)
+    - `ee2ffca8` calls QBittorrentProxyV2.GetApiVersion 🟡, only if `_proxyV1.IsApiSupported(settings)` — as in step `b4b2b7ee` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:92`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `_proxyV1.IsApiSupported(settings)`, in step 4 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:95`)
-- throws DownloadClientException, only if `response.HasHttpError`, in step 5 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:50`)
-- throws DownloadClientException, only if `(WebException ex)`, in step 5 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:57`)
-- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step 11 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:51`)
-- throws DownloadClientException, only if `response.HasHttpError`, in step 11 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:56`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 11 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:65`)
-- throws DownloadClientException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 11 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:68`)
+- throws DownloadClientException, only if `_proxyV1.IsApiSupported(settings)`, in step `077ad0fe` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxySelector.cs:95`)
+- throws DownloadClientException, only if `response.HasHttpError`, in step `879ab318` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:50`)
+- throws DownloadClientException, only if `(WebException ex)`, in step `879ab318` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:57`)
+- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step `096d75a2` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:51`)
+- throws DownloadClientException, only if `response.HasHttpError`, in step `096d75a2` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:56`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `096d75a2` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:65`)
+- throws DownloadClientException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `096d75a2` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:68`)
 
 ## Scenarios
 

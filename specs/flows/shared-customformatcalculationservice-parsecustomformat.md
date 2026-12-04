@@ -10,37 +10,37 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CustomFormatSpecificationBase.IsSatisfiedBy, LanguageSpecification.IsSatisfiedBy; which one runs depends on the ICustomFormatSpecification the call is made on at run time
-  - step 1: calls CustomFormatSpecificationBase.IsSatisfiedBy
-  - step 15: calls LanguageSpecification.IsSatisfiedBy
+  - step `7c99c19f`: calls CustomFormatSpecificationBase.IsSatisfiedBy
+  - step `8d0432e3`: calls LanguageSpecification.IsSatisfiedBy
 - 🟡 8 guesses, each because: one of 8: IndexerFlagSpecification.IsSatisfiedByWithoutNegate, LanguageSpecification.IsSatisfiedByWithoutNegate, ReleaseGroupSpecification.IsSatisfiedByWithoutNegate, ReleaseTitleSpecification.IsSatisfiedByWithoutNegate, ReleaseTypeSpecification.IsSatisfiedByWithoutNegate, ResolutionSpecification.IsSatisfiedByWithoutNegate, SizeSpecification.IsSatisfiedByWithoutNegate, SourceSpecification.IsSatisfiedByWithoutNegate; which one runs depends on the CustomFormatSpecificationBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 2: calls IndexerFlagSpecification.IsSatisfiedByWithoutNegate
-  - step 3: calls LanguageSpecification.IsSatisfiedByWithoutNegate
-  - step 4: calls ReleaseGroupSpecification.IsSatisfiedByWithoutNegate
-  - step 6: calls ReleaseTitleSpecification.IsSatisfiedByWithoutNegate
-  - step 9: calls ReleaseTypeSpecification.IsSatisfiedByWithoutNegate
-  - step 10: calls ResolutionSpecification.IsSatisfiedByWithoutNegate
-  - step 11: calls SizeSpecification.IsSatisfiedByWithoutNegate
-  - step 14: calls SourceSpecification.IsSatisfiedByWithoutNegate
+  - step `20667407`: calls IndexerFlagSpecification.IsSatisfiedByWithoutNegate
+  - step `b6f8e214`: calls LanguageSpecification.IsSatisfiedByWithoutNegate
+  - step `4202b70b`: calls ReleaseGroupSpecification.IsSatisfiedByWithoutNegate
+  - step `766dd24f`: calls ReleaseTitleSpecification.IsSatisfiedByWithoutNegate
+  - step `ae8d59d1`: calls ReleaseTypeSpecification.IsSatisfiedByWithoutNegate
+  - step `50c23a63`: calls ResolutionSpecification.IsSatisfiedByWithoutNegate
+  - step `3b46e822`: calls SizeSpecification.IsSatisfiedByWithoutNegate
+  - step `a929bb48`: calls SourceSpecification.IsSatisfiedByWithoutNegate
 
 ## Steps
 
-- 1. calls CustomFormatSpecificationBase.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
-  - 2. calls IndexerFlagSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-  - 3. calls LanguageSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-  - 4. calls ReleaseGroupSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-    - 5. calls RegexSpecificationBase.MatchString (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseGroupSpecification.cs:11`)
-  - 6. calls ReleaseTitleSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-    - 7. calls RegexSpecificationBase.MatchString — as in step 5 (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
-    - 8. calls RegexSpecificationBase.MatchString — as in step 5 (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
-  - 9. calls ReleaseTypeSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-  - 10. calls ResolutionSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-  - 11. calls SizeSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-    - 12. calls NumberExtensions.Gigabytes (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
-    - 13. calls NumberExtensions.Gigabytes — as in step 12 (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
-  - 14. calls SourceSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
-- 15. calls LanguageSpecification.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
-  - 16. calls LanguageSpecification.IsSatisfiedByWithNegate, only if `Negate` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:40`)
-  - 17. calls LanguageSpecification.IsSatisfiedByWithoutNegate, only if `Negate` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:43`)
+- `7c99c19f` calls CustomFormatSpecificationBase.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
+  - `20667407` calls IndexerFlagSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+  - `b6f8e214` calls LanguageSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+  - `4202b70b` calls ReleaseGroupSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+    - `e3c13632` calls RegexSpecificationBase.MatchString (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseGroupSpecification.cs:11`)
+  - `766dd24f` calls ReleaseTitleSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+    - `a977525e` calls RegexSpecificationBase.MatchString — as in step `e3c13632` (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
+    - `101ad79a` calls RegexSpecificationBase.MatchString — as in step `e3c13632` (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
+  - `ae8d59d1` calls ReleaseTypeSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+  - `50c23a63` calls ResolutionSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+  - `3b46e822` calls SizeSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+    - `36647120` calls NumberExtensions.Gigabytes (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
+    - `ca23cd1b` calls NumberExtensions.Gigabytes — as in step `36647120` (`src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:35`)
+  - `a929bb48` calls SourceSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/CustomFormats/Specifications/CustomFormatSpecificationBase.cs:25`)
+- `8d0432e3` calls LanguageSpecification.IsSatisfiedBy 🟡, only if `foreach (var customFormat in allCustomFormats)` (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:157`)
+  - `85411d84` calls LanguageSpecification.IsSatisfiedByWithNegate, only if `Negate` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:40`)
+  - `01887f46` calls LanguageSpecification.IsSatisfiedByWithoutNegate, only if `Negate` is false (an earlier guard) — as in step `b6f8e214` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:43`)
 
 ## Scenarios
 

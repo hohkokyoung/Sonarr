@@ -10,10 +10,10 @@
 
 ## Steps
 
-- 1. calls CommandResourceMapper.ToResource, only if `message.Command.Body.SendUpdatesToClient` (`src/Sonarr.Api.V5/Commands/CommandController.cs:104`)
-  - 2. calls StringExtensions.SplitCamelCase (`src/Sonarr.Api.V5/Commands/CommandResource.cs:93`)
-  - 3. calls UserAgentParser.SimplifyUserAgent (`src/Sonarr.Api.V5/Commands/CommandResource.cs:106`)
-- 4. calls Debouncer.Execute, only if `message.Command.Body.SendUpdatesToClient` — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/Sonarr.Api.V5/Commands/CommandController.cs:107`)
+- `7d6ac491` calls CommandResourceMapper.ToResource, only if `message.Command.Body.SendUpdatesToClient` (`src/Sonarr.Api.V5/Commands/CommandController.cs:104`)
+  - `044549b4` calls StringExtensions.SplitCamelCase (`src/Sonarr.Api.V5/Commands/CommandResource.cs:93`)
+  - `34ec77a2` calls UserAgentParser.SimplifyUserAgent (`src/Sonarr.Api.V5/Commands/CommandResource.cs:106`)
+- `e64dae38` calls Debouncer.Execute, only if `message.Command.Body.SendUpdatesToClient` — ends: hub, Debouncer.Execute: shared code used by 12 places (`src/Sonarr.Api.V5/Commands/CommandController.cs:107`)
 
 ## Scenarios
 

@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.GetEpisodeTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:634`)
-  - 2. calls FileNameBuilder.GetMaxLengthFromFormatter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1057`)
-  - 3. calls Fluent.GetByteCount (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1068`)
-  - 4. calls Fluent.GetByteCount, only if `joined.GetByteCount() <= maxLength` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1074`)
-  - 5. calls Fluent.GetByteCount, only if `titles.Count >= 2` — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1079`)
-  - 6. calls Fluent.Truncate, only if `titles.Count == 1 && firstTitleLength <= maxLength` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1096`)
-- 7. calls FileNameBuilder.GetEpisodeTitles (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:634`)
-  - 8. calls StringExtensions.IsNullOrWhiteSpace, only if `episodes.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1045`)
-- 9. calls FileNameBuilder.GetEpisodeTitle — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:635`)
-- 10. calls FileNameBuilder.GetEpisodeTitles — as in step 7 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:635`)
+- `80df3c51` calls FileNameBuilder.GetEpisodeTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:634`)
+  - `7e86b9d6` calls FileNameBuilder.GetMaxLengthFromFormatter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1057`)
+  - `7c5352fb` calls Fluent.GetByteCount (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1068`)
+  - `86e5d2a2` calls Fluent.GetByteCount, only if `joined.GetByteCount() <= maxLength` is false (an earlier guard) — as in step `7c5352fb` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1074`)
+  - `c8d0411b` calls Fluent.GetByteCount, only if `titles.Count >= 2` — as in step `7c5352fb` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1079`)
+  - `0f148765` calls Fluent.Truncate, only if `titles.Count == 1 && firstTitleLength <= maxLength` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1096`)
+- `4eb3fe58` calls FileNameBuilder.GetEpisodeTitles (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:634`)
+  - `b08ecb63` calls StringExtensions.IsNullOrWhiteSpace, only if `episodes.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1045`)
+- `970f4522` calls FileNameBuilder.GetEpisodeTitle — as in step `80df3c51` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:635`)
+- `670aa156` calls FileNameBuilder.GetEpisodeTitles — as in step `4eb3fe58` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:635`)
 
 ## Scenarios
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
-  - 2. calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
+- `b3a90ba5` calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
+  - `5f746132` calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
 
 ## Scenarios
 

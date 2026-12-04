@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Mono/Disk/DiskProvider.cs:30`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–11 in [`part-d876c24c5693`](pieces/part-d876c24c5693.md), 13–21 in [`part-f300c1830e99`](pieces/part-f300c1830e99.md); each part lists their guesses and links too
+- **Shared steps:** under `7a8e4b69` in [`part-995d936d`](pieces/part-995d936d.md), under `4b579131` in [`part-a2e7292c-1c79f7`](pieces/part-a2e7292c-1c79f7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
-  - steps 2–11: the same in other flows, written once in [`part-d876c24c5693`](pieces/part-d876c24c5693.md), where step 1 is step 2 here
-- 12. calls DiskProviderBase.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
-  - steps 13–21: the same in other flows, written once in [`part-f300c1830e99`](pieces/part-f300c1830e99.md), where step 1 is step 13 here
+- `7a8e4b69` calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
+  - the steps under `7a8e4b69` are the same in other flows, written once in [`part-995d936d`](pieces/part-995d936d.md)
+- `4b579131` calls DiskProviderBase.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
+  - the steps under `4b579131` are the same in other flows, written once in [`part-a2e7292c-1c79f7`](pieces/part-a2e7292c-1c79f7.md)
 
 ## Scenarios
 

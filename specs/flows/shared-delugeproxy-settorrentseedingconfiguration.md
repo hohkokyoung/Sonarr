@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DelugeProxy.ProcessRequest, only if `seedConfiguration == null` is false (an earlier guard) — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:195`)
+- `78fcee2d` calls DelugeProxy.ProcessRequest, only if `seedConfiguration == null` is false (an earlier guard) — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:195`)
 
 ## Scenarios
 

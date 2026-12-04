@@ -11,19 +11,19 @@
   "guesses": [
     {
       "ref": "dd65c91cec0d",
-      "step": 1
+      "step": "bac20ae6"
     },
     {
       "ref": "f225e2c45d8f",
-      "step": 3
+      "step": "708bb35e"
     },
     {
       "ref": "db2983cbdf2e",
-      "step": 5
+      "step": "40527bb0"
     },
     {
       "ref": "8d02e3b25245",
-      "step": 7
+      "step": "a9e99d08"
     }
   ],
   "handled": [],
@@ -34,27 +34,27 @@
   "links": [
     {
       "ref": "67b1a8132aeb",
-      "step": 2
+      "step": "3d445049"
     },
     {
       "ref": "2695e1382a08",
-      "step": 4
+      "step": "923026f6"
     },
     {
       "ref": "0fab1aacfb52",
-      "step": 6
+      "step": "90cd2ff0"
     },
     {
       "ref": "2d489656e04d",
-      "step": 8
+      "step": "e0195064"
     },
     {
       "ref": "7dbb01324d23",
-      "step": 10
+      "step": "2b0147a1"
     },
     {
       "ref": "bd503528ad01",
-      "step": 11
+      "step": "81f78d7e"
     }
   ],
   "name": "AggregateLanguage.Aggregate",
@@ -81,57 +81,57 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bac20ae6",
       "ref": "0a9f8a32887f"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "bac20ae6",
+      "id": "3d445049",
       "ref": "9174aa060732"
     },
     {
-      "n": 3,
+      "id": "708bb35e",
       "ref": "cf9bdcee7a2b"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "708bb35e",
+      "id": "923026f6",
       "ref": "b2748413058b"
     },
     {
-      "n": 5,
+      "id": "40527bb0",
       "ref": "543dd95e0d86"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "40527bb0",
+      "id": "90cd2ff0",
       "ref": "8ef9814adb38"
     },
     {
-      "n": 7,
+      "id": "a9e99d08",
       "ref": "3379ae714b20"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "a9e99d08",
+      "id": "e0195064",
       "ref": "78a845c600b9"
     },
     {
-      "from": 7,
-      "n": 9,
+      "from": "a9e99d08",
+      "id": "f43eb22a",
       "ref": "512c5d9463e2"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "f43eb22a",
+      "id": "2b0147a1",
       "ref": "eaa4a0a5b370"
     },
     {
-      "from": 7,
-      "n": 11,
+      "from": "a9e99d08",
+      "id": "81f78d7e",
       "ref": "63bb082714ef"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:263`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–8 in [`part-65b50d0081f4`](pieces/part-65b50d0081f4.md); each part lists their guesses and links too
+- **Shared steps:** under `a509c0c2` in [`part-73783bc2`](pieces/part-73783bc2.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 10: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `87065d29`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
 
 ## Checks
 
@@ -19,18 +19,18 @@
 
 ## Steps
 
-- 1. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:267`)
-- 2. calls ICached.Remove, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:271`)
-- 3. calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:273`)
-- 4. calls TransmissionProxy.BuildRequest, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:273`)
-  - steps 5–8: the same in other flows, written once in [`part-65b50d0081f4`](pieces/part-65b50d0081f4.md), where step 1 is step 5 here
-- 9. calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- 10. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- 11. calls HttpHeader.GetSingleValue, only if `response.StatusCode` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:281`)
-  - 12. calls StringExtensions.Join, only if `values.Length > 1` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-- 13. calls HttpHeader.GetSingleValue, only if `response.StatusCode` — as in step 11 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:287`)
-- 14. calls ICached.Set, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:301`)
-- 15. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:304`)
+- `3cdeafa9` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:267`)
+- `940732a8` calls ICached.Remove, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:271`)
+- `22901605` calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:273`)
+- `a509c0c2` calls TransmissionProxy.BuildRequest, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:273`)
+  - the steps under `a509c0c2` are the same in other flows, written once in [`part-73783bc2`](pieces/part-73783bc2.md)
+- `a0fcd02c` calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- `87065d29` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- `a971f4e9` calls HttpHeader.GetSingleValue, only if `response.StatusCode` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:281`)
+  - `fb2d3276` calls StringExtensions.Join, only if `values.Length > 1` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- `52d6fb07` calls HttpHeader.GetSingleValue, only if `response.StatusCode` — as in step `a971f4e9` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:287`)
+- `f5a25914` calls ICached.Set, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:301`)
+- `c0a737ee` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:304`)
 
 ## Early exits
 
@@ -38,7 +38,7 @@
 - throws DownloadClientException, only if `response.StatusCode` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
 - throws DownloadClientException, only if `sessionId == null` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
 - throws DownloadClientAuthenticationException, only if `response.StatusCode` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
-- throws ApplicationException, only if `values.Length > 1`, in step 11 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws ApplicationException, only if `values.Length > 1`, in step `a971f4e9` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Scenarios
 

@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls DownloadHistoryRepository.DeleteBySeriesIds (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:232`)
-  - 2. saves DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:28`)
+- `884177f6` calls DownloadHistoryRepository.DeleteBySeriesIds (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:232`)
+  - `29bc817f` saves DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:28`)
 
 ## Scenarios
 

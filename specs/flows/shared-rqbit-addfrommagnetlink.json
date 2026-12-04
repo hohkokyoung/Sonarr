@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "b09b227f2e28",
-      "step": 2
+      "step": "60f12cc9"
     },
     {
       "ref": "c8e825e50935",
-      "step": 3
+      "step": "c4ee0571"
     },
     {
       "ref": "0e12a6f795d7",
-      "step": 4
+      "step": "0f728630"
     },
     {
       "ref": "67d359cbd382",
-      "step": 6
+      "step": "413b73e2"
     },
     {
       "ref": "275b4ca649bc",
-      "step": 7
+      "step": "5f183903"
     }
   ],
   "name": "RQBit.AddFromMagnetLink",
@@ -60,55 +60,55 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4d1a7c8b",
       "ref": "0a9b720fabfb"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "4d1a7c8b",
+      "id": "60f12cc9",
       "ref": "e4808a50a123"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "4d1a7c8b",
+      "id": "c4ee0571",
       "ref": "3440ea6f8b0e"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "4d1a7c8b",
+      "id": "0f728630",
       "ref": "126f26086e5f"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "4d1a7c8b",
+      "id": "38095663",
       "ref": "8b1824fb5ebd"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "4d1a7c8b",
+      "id": "413b73e2",
       "ref": "8e5738a55f0f"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "4d1a7c8b",
+      "id": "5f183903",
       "ref": "d37f6f86f992"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "4d1a7c8b",
+      "id": "d7a8b0ba",
       "ref": "ea28c8ea9404"
     },
     {
-      "from": 1,
-      "n": 9,
+      "from": "4d1a7c8b",
+      "id": "23a316d7",
       "ref": "5b4518f5a49b"
     }
   ],
   "unknowns": [
     {
       "ref": "6f73c0b78226",
-      "step": 8
+      "step": "d7a8b0ba"
     }
   ],
-  "version": 8
+  "version": 9
 }

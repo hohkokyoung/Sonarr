@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
+- `b362dd77` calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
 
 ## Scenarios
 

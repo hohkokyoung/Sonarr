@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "9011cfd0f7b0",
-      "step": 4
+      "step": "6b2d2a23"
     }
   ],
   "name": "CommandController.Handle on NzbDrone.Core.ProgressMessaging.CommandUpdatedEvent",
@@ -48,24 +48,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "147f6ec4",
       "ref": "03c6f99a8357"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "147f6ec4",
+      "id": "a8d465be",
       "ref": "f63b9acf3d39"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "147f6ec4",
+      "id": "e9ecd5c4",
       "ref": "937cdcfdd9ee"
     },
     {
-      "n": 4,
+      "id": "6b2d2a23",
       "ref": "374758a04dec"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

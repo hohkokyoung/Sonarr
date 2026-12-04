@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Datastore/BasicRepository.cs:244`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–13 in [`part-f519ab8ac811`](pieces/part-f519ab8ac811.md), 17–19 in [`part-91a79b8b80be`](pieces/part-91a79b8b80be.md); each part lists their guesses and links too
+- **Shared steps:** under `1cb62399` in [`part-e43aca6a`](pieces/part-e43aca6a.md), under `58e0f5e4` in [`part-a891bfe1`](pieces/part-a891bfe1.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,15 +14,15 @@
 
 ## Steps
 
-- 1. calls IDatabase.OpenConnection, only if `model.Id == 0` is false (an earlier guard) — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:251`)
-- 2. calls BasicRepository.UpdateFields, only if `model.Id == 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:253`)
-  - 3. calls BasicRepository.GetUpdateSql, only if `propertiesToUpdate == _properties` is false (`src/NzbDrone.Core/Datastore/BasicRepository.cs:410`)
-  - 4. calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/Datastore/BasicRepository.cs:412`)
-    - steps 5–13: the same in other flows, written once in [`part-f519ab8ac811`](pieces/part-f519ab8ac811.md), where step 1 is step 5 here
-  - 14. calls ResiliencePipeline.Execute in the package Polly.Core — ends: unknown, a package's code (Polly.Core), not walked (`src/NzbDrone.Core/Datastore/BasicRepository.cs:414`)
-  - 15. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/BasicRepository.cs:414`)
-- 16. calls BasicRepository.ModelUpdated, only if `model.Id == 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:256`)
-  - steps 17–19: the same in other flows, written once in [`part-91a79b8b80be`](pieces/part-91a79b8b80be.md), where step 1 is step 17 here
+- `ff0a458c` calls IDatabase.OpenConnection, only if `model.Id == 0` is false (an earlier guard) — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:251`)
+- `a96f32bc` calls BasicRepository.UpdateFields, only if `model.Id == 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:253`)
+  - `faaca249` calls BasicRepository.GetUpdateSql, only if `propertiesToUpdate == _properties` is false (`src/NzbDrone.Core/Datastore/BasicRepository.cs:410`)
+  - `1cb62399` calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/Datastore/BasicRepository.cs:412`)
+    - the steps under `1cb62399` are the same in other flows, written once in [`part-e43aca6a`](pieces/part-e43aca6a.md)
+  - `33ef3957` calls ResiliencePipeline.Execute in the package Polly.Core — ends: unknown, a package's code (Polly.Core), not walked (`src/NzbDrone.Core/Datastore/BasicRepository.cs:414`)
+  - `dd01db8a` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/BasicRepository.cs:414`)
+- `58e0f5e4` calls BasicRepository.ModelUpdated, only if `model.Id == 0` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/BasicRepository.cs:256`)
+  - the steps under `58e0f5e4` are the same in other flows, written once in [`part-a891bfe1`](pieces/part-a891bfe1.md)
 
 ## Early exits
 

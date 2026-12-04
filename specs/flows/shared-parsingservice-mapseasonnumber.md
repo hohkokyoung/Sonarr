@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls NullableExtensions.NonNegative, only if `isSeasonTitle` (`src/NzbDrone.Core/Parser/ParsingService.cs:455`)
-- 2. calls NullableExtensions.NonNegative, only if `isSeasonTitle` — as in step 1 (`src/NzbDrone.Core/Parser/ParsingService.cs:455`)
-- 3. calls NullableExtensions.NonNegative — as in step 1 (`src/NzbDrone.Core/Parser/ParsingService.cs:466`)
+- `63a54147` calls NullableExtensions.NonNegative, only if `isSeasonTitle` (`src/NzbDrone.Core/Parser/ParsingService.cs:455`)
+- `c3330191` calls NullableExtensions.NonNegative, only if `isSeasonTitle` — as in step `63a54147` (`src/NzbDrone.Core/Parser/ParsingService.cs:455`)
+- `7fb8df7d` calls NullableExtensions.NonNegative — as in step `63a54147` (`src/NzbDrone.Core/Parser/ParsingService.cs:466`)
 
 ## Scenarios
 

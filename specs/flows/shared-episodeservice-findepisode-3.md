@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls EpisodeService.FindOneByAirDate (`src/NzbDrone.Core/Tv/EpisodeService.cs:98`)
-  - 2. calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:244`)
-    - 3. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:69`)
+- `932b045f` calls EpisodeService.FindOneByAirDate (`src/NzbDrone.Core/Tv/EpisodeService.cs:98`)
+  - `05e6da90` calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:244`)
+    - `4b767e66` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:69`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `part.HasValue && part.Value <= regularEpisodes.Count`, in step 1 (`src/NzbDrone.Core/Tv/EpisodeService.cs:274`)
+- throws InvalidOperationException, only if `part.HasValue && part.Value <= regularEpisodes.Count`, in step `932b045f` (`src/NzbDrone.Core/Tv/EpisodeService.cs:274`)
 
 ## Scenarios
 

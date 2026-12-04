@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:23`)
-  - 2. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
-- 3. calls DownloadSpecDecision.Reject, only if `!qualityOrGroup.Allowed` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:29`)
-- 4. calls DownloadSpecDecision.Accept, only if `!qualityOrGroup.Allowed` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:32`)
+- `45dfeb74` calls QualityProfile.GetIndex (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:23`)
+  - `3efe188c` calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
+- `d1226c42` calls DownloadSpecDecision.Reject, only if `!qualityOrGroup.Allowed` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:29`)
+- `457c7fd6` calls DownloadSpecDecision.Accept, only if `!qualityOrGroup.Allowed` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/QualityAllowedByProfileSpecification.cs:32`)
 
 ## Scenarios
 

@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.ToUrlHost (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:41`)
-  - 2. calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+- `1e300b23` calls StringExtensions.ToUrlHost (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:41`)
+  - `16c8af46` calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+  - `3762cd17` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
 
 ## Scenarios
 

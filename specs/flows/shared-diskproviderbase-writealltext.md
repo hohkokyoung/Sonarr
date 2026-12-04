@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-- 3. calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
+- `94572d0a` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
+- `7bc4d2f5` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
+- `a4005a49` calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
 
 ## Scenarios
 

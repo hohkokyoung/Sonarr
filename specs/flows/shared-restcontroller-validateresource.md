@@ -15,11 +15,11 @@
 
 ## Steps
 
-- 1. calls AbstractValidator.Validate in the package FluentValidation, only if `!skipSharedValidate` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:138`)
-- 2. calls PathString.ToString in the package Microsoft.AspNetCore.Http.Abstractions, only if `resource == null` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:141`)
-- 3. calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("POST", StringComparison.InvariantCultureIgnoreCase) && !skipValidate && !Request.Path.ToString().EndsWith("/test", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:143`)
-- 4. calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("PUT", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:147`)
-- 5. calls AbstractValidator.Validate in the package FluentValidation, only if `validateId` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:151`)
+- `12b15765` calls AbstractValidator.Validate in the package FluentValidation, only if `!skipSharedValidate` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:138`)
+- `6c3f702e` calls PathString.ToString in the package Microsoft.AspNetCore.Http.Abstractions, only if `resource == null` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Abstractions), not walked (`src/Sonarr.Http/REST/RestController.cs:141`)
+- `2cd01a8c` calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("POST", StringComparison.InvariantCultureIgnoreCase) && !skipValidate && !Request.Path.ToString().EndsWith("/test", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:143`)
+- `4333563f` calls AbstractValidator.Validate in the package FluentValidation, only if `Request.Method.Equals("PUT", StringComparison.InvariantCultureIgnoreCase)` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:147`)
+- `b7ce71a9` calls AbstractValidator.Validate in the package FluentValidation, only if `validateId` — ends: unknown, a package's code (FluentValidation), not walked (`src/Sonarr.Http/REST/RestController.cs:151`)
 
 ## Early exits
 

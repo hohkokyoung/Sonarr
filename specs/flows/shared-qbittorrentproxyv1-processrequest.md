@@ -9,9 +9,9 @@
 
 ## Can't be followed
 
-- ❓ step 13: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359`)
-- ❓ step 20: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310`)
-- ❓ step 24: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320`)
+- ❓ step `bbb977be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359`)
+- ❓ step `1807281b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310`)
+- ❓ step `659c8bc7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320`)
 
 ## Checks
 
@@ -19,39 +19,39 @@
 
 ## Steps
 
-- 1. calls QBittorrentProxyV1.AuthenticateClient (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:301`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337`)
-  - 4. calls ICached.Find, only if `settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:344`)
-  - 5. calls ICached.Remove, only if `cookies == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:348`)
-  - 6. calls HttpRequestBuilder.AddFormParameter, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
-  - 7. calls HttpRequestBuilder.AddFormParameter, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
-  - 8. calls HttpRequestBuilder.Build, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
-  - 9. calls HttpRequestBuilder.Post, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
-  - 10. calls HttpRequestBuilder.Resource, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
-  - 11. calls QBittorrentProxyV1.BuildRequest, only if `cookies == null || reauthenticate` — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
-  - 12. calls IHttpClient.Execute, only if `cookies == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359`)
-  - 13. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `cookies == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359`)
-  - 14. calls HttpResponse.GetCookies, only if `response.Content != "Ok."` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:385`)
-    - 15. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
-  - 16. calls ICached.Set, only if `response.Content != "Ok."` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:387`)
-  - 17. calls HttpRequestBuilder.SetCookies, only if `settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:390`)
-- 18. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:303`)
-- 19. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310`)
-- 20. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310`)
-- 21. calls QBittorrentProxyV1.AuthenticateClient, only if `response.StatusCode == HttpStatusCode.Forbidden` — as in step 1 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:316`)
-- 22. calls HttpRequestBuilder.Build, only if `response.StatusCode == HttpStatusCode.Forbidden` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:318`)
-- 23. calls IHttpClient.Execute, only if `response.StatusCode == HttpStatusCode.Forbidden` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320`)
-- 24. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `response.StatusCode == HttpStatusCode.Forbidden` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320`)
+- `77421ed5` calls QBittorrentProxyV1.AuthenticateClient (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:301`)
+  - `65d2beea` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337`)
+  - `52b9ee6e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337`)
+  - `c7e7f75b` calls ICached.Find, only if `settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:344`)
+  - `769e84fe` calls ICached.Remove, only if `cookies == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:348`)
+  - `86aa82fb` calls HttpRequestBuilder.AddFormParameter, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
+  - `e3771c28` calls HttpRequestBuilder.AddFormParameter, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
+  - `63b01059` calls HttpRequestBuilder.Build, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
+  - `7b1f7e58` calls HttpRequestBuilder.Post, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
+  - `6b275e3e` calls HttpRequestBuilder.Resource, only if `cookies == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
+  - `00fcfeb0` calls QBittorrentProxyV1.BuildRequest, only if `cookies == null || reauthenticate` — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:350`)
+  - `251e2e01` calls IHttpClient.Execute, only if `cookies == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359`)
+  - `bbb977be` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `cookies == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359`)
+  - `75551fb3` calls HttpResponse.GetCookies, only if `response.Content != "Ok."` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:385`)
+    - `1f955d0e` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
+  - `cc94b4f3` calls ICached.Set, only if `response.Content != "Ok."` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:387`)
+  - `160fca60` calls HttpRequestBuilder.SetCookies, only if `settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:390`)
+- `f40a9655` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:303`)
+- `028e4e13` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310`)
+- `1807281b` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310`)
+- `1416712e` calls QBittorrentProxyV1.AuthenticateClient, only if `response.StatusCode == HttpStatusCode.Forbidden` — as in step `77421ed5` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:316`)
+- `b962a352` calls HttpRequestBuilder.Build, only if `response.StatusCode == HttpStatusCode.Forbidden` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:318`)
+- `5df9c894` calls IHttpClient.Execute, only if `response.StatusCode == HttpStatusCode.Forbidden` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320`)
+- `659c8bc7` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `response.StatusCode == HttpStatusCode.Forbidden` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320`)
 
 ## Early exits
 
 - throws DownloadClientException, only if `(HttpException ex)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:325`)
 - throws DownloadClientException, only if `(WebException ex)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:329`)
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden`, in step 1 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:366`)
-- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden`, in step 1 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:369`)
-- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:373`)
-- throws DownloadClientAuthenticationException, only if `response.Content != "Ok."`, in step 1 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:380`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden`, in step `77421ed5` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:366`)
+- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden`, in step `77421ed5` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:369`)
+- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step `77421ed5` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:373`)
+- throws DownloadClientAuthenticationException, only if `response.Content != "Ok."`, in step `77421ed5` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:380`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:61`)
+- `b28072d6` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:61`)
 
 ## Scenarios
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls Quality.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
-- 2. calls Revision.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
+- `ace0b350` calls Quality.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
+- `a068ac1c` calls Revision.Equals, only if `ReferenceEquals(this, other)` is false (an earlier guard) (`src/NzbDrone.Core/Qualities/QualityModel.cs:101`)
 
 ## Scenarios
 

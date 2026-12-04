@@ -10,17 +10,17 @@
 
 ## Guesses
 
-- 🟡 step 1: calls useRemoveBlocklistItem: calls a value taken from useRemoveBlocklistItem's result; what it runs isn't known, so useRemoveBlocklistItem stands for it
-- 🟡 step 2: calls DELETE {base}/api/v5/blocklist/{*}: 2 endpoints fit (DELETE /api/v5/Blocklist/bulk and DELETE /api/v5/Blocklist/{id:int})
+- 🟡 step `15af645f`: calls useRemoveBlocklistItem: calls a value taken from useRemoveBlocklistItem's result; what it runs isn't known, so useRemoveBlocklistItem stands for it
+- 🟡 step `56b9e69b`: calls DELETE {base}/api/v5/blocklist/{*}: 2 endpoints fit (DELETE /api/v5/Blocklist/bulk and DELETE /api/v5/Blocklist/{id:int})
 
 ## Steps
 
-- 1. calls useRemoveBlocklistItem 🟡 (`frontend/src/Activity/Blocklist/BlocklistRow.tsx:62`)
-  - 2. calls DELETE {base}/api/v5/blocklist/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Activity/Blocklist/useBlocklist.ts:80`)
-    - 3. runs BlocklistController.DeleteBlocklist (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:58`)
-      - 4. calls BlocklistService.Delete (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:60`)
-        - 5. saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:103`)
-      - 6. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:62`)
+- `15af645f` calls useRemoveBlocklistItem 🟡 (`frontend/src/Activity/Blocklist/BlocklistRow.tsx:62`)
+  - `56b9e69b` calls DELETE {base}/api/v5/blocklist/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Activity/Blocklist/useBlocklist.ts:80`)
+    - `cf5a9719` runs BlocklistController.DeleteBlocklist (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:58`)
+      - `9958e337` calls BlocklistService.Delete (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:60`)
+        - `1be65cfd` saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:103`)
+      - `f8671a09` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:62`)
 
 ## Scenarios
 

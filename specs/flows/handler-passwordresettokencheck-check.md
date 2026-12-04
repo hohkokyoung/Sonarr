@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/HealthCheck/Checks/PasswordResetTokenCheck.cs:25`)
-- 2. calls ILocalizationService.GetLocalizedString, only if `_authOptions.ResetToken.Length < MinimumLength` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/PasswordResetTokenCheck.cs:35`)
-- 3. calls ILocalizationService.GetLocalizedString, only if `_authOptions.ResetToken.Length < MinimumLength` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/PasswordResetTokenCheck.cs:43`)
+- `cd619355` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/HealthCheck/Checks/PasswordResetTokenCheck.cs:25`)
+- `1ff746d6` calls ILocalizationService.GetLocalizedString, only if `_authOptions.ResetToken.Length < MinimumLength` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/PasswordResetTokenCheck.cs:35`)
+- `98d5dc36` calls ILocalizationService.GetLocalizedString, only if `_authOptions.ResetToken.Length < MinimumLength` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/PasswordResetTokenCheck.cs:43`)
 
 ## Scenarios
 

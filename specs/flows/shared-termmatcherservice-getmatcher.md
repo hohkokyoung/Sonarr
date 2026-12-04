@@ -9,15 +9,15 @@
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
-- 2. calls TermMatcherService.CreateMatcherInternal, only if `_matcherCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
-  - 3. calls PerlRegexFactory.TryCreateRegex (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:39`)
-    - 4. calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
-      - 5. calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
+- `1bf6945d` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
+- `a9c44562` calls TermMatcherService.CreateMatcherInternal, only if `_matcherCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
+  - `289b690e` calls PerlRegexFactory.TryCreateRegex (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:39`)
+    - `7533e86e` calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
+      - `1d7f6872` calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 5 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `1d7f6872` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

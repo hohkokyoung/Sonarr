@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var episode in message.Episode.Episodes)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/History/HistoryService.cs:182`)
-- 2. saves History, only if `foreach (var episode in message.Episode.Episodes)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:192`)
+- `d6121739` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var episode in message.Episode.Episodes)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/History/HistoryService.cs:182`)
+- `875ccd95` saves History, only if `foreach (var episode in message.Episode.Episodes)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:192`)
 
 ## Scenarios
 

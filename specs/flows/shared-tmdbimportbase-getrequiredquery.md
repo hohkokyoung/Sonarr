@@ -13,7 +13,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:60`)
+- `695ece14` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:60`)
 
 ## Early exits
 

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "da432fc9fc5f",
-      "step": 1
+      "step": "94ed9c36"
     }
   ],
   "name": "LocalizationService.GetLocalizedString",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "94ed9c36",
       "ref": "fd1ffc10a177"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

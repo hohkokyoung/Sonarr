@@ -21,7 +21,7 @@
   "links": [
     {
       "ref": "dc7db3cd47c5",
-      "step": 1
+      "step": "bec02fbb"
     }
   ],
   "name": "PathExtensions.ContainsInvalidPathChars",
@@ -63,10 +63,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bec02fbb",
       "ref": "36a094507785"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

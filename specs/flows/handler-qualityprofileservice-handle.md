@@ -7,14 +7,14 @@
 - **Who:** system (runs when NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent is sent, `src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:170`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent
-- **Shared steps:** 4–13 in [`part-fa878ecb7fa7`](pieces/part-fa878ecb7fa7.md); each part lists their guesses and links too
+- **Shared steps:** under `eb48fa11` in [`part-7795de89`](pieces/part-7795de89.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls QualityProfileService.All (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:172`)
-  - 2. reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
-- 3. calls QualityProfileService.Update, only if `foreach (var profile in all)` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:182`)
-  - steps 4–13: the same in other flows, written once in [`part-fa878ecb7fa7`](pieces/part-fa878ecb7fa7.md), where step 1 is step 4 here
+- `8e5e4873` calls QualityProfileService.All (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:172`)
+  - `bdc5abe4` reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
+- `eb48fa11` calls QualityProfileService.Update, only if `foreach (var profile in all)` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:182`)
+  - the steps under `eb48fa11` are the same in other flows, written once in [`part-7795de89`](pieces/part-7795de89.md)
 
 ## Scenarios
 

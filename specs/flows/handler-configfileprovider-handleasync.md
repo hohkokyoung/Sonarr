@@ -7,16 +7,16 @@
 - **Who:** system (runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent, `src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:523`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Lifecycle.ApplicationStartedEvent
-- **Shared steps:** 6–16 in [`part-b82df6a4778c`](pieces/part-b82df6a4778c.md); each part lists their guesses and links too
+- **Shared steps:** under `77595574` in [`part-c624c578`](pieces/part-c624c578.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 5 guesses, each because: handlers found by the event's type
-  - step 26: Sends ConfigFileSavedEvent, handled by AllowedHostsCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 26: Sends ConfigFileSavedEvent, handled by OidcConfigurationCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 26: Sends ConfigFileSavedEvent, handled by UpdateCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 26: Sends ConfigFileSavedEvent, handled by ReconfigureLogging.HandleAsync (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
-  - step 26: Sends ConfigFileSavedEvent, handled by OidcOptionsChangeTokenSource.Handle (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by AllowedHostsCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by OidcConfigurationCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by UpdateCheck.Check (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by ReconfigureLogging.HandleAsync (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
+  - step `31be21fb`: Sends ConfigFileSavedEvent, handled by OidcOptionsChangeTokenSource.Handle (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172)
 
 ## Checks
 
@@ -26,33 +26,33 @@
 
 ## Steps
 
-- 1. calls ConfigFileProvider.MigrateConfigFile (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:525`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `!File.Exists(_configFile)` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace, only if `!File.Exists(_configFile)` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434`)
-  - 4. calls ConfigFileProvider.GetValue, only if `!File.Exists(_configFile)` is false (an earlier guard) — ends: hub, ConfigFileProvider.GetValue: shared code used by 33 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434`)
-  - 5. calls ConfigFileProvider.SetValue, only if `EnableSsl && (GetValue("SslCertHash", string.Empty, false).IsNotNullOrWhiteSpace() || SslCertPath.IsNullOrWhiteSpace())` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:436`)
-    - steps 6–16: the same in other flows, written once in [`part-b82df6a4778c`](pieces/part-b82df6a4778c.md), where step 1 is step 6 here
-  - 17. calls ConfigFileProvider.SetValue, only if `AuthenticationMethod == AuthenticationType.Basic` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:442`)
-    - 18. calls ConfigFileProvider.SetValue — as in step 5 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:415`)
-- 19. calls ConfigFileProvider.EnsureDefaultConfigFile (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:526`)
-  - 20. calls ConfigFileProvider.GetConfigDictionary, only if `!File.Exists(_configFile)` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:422`)
-  - 21. calls ConfigFileProvider.SaveConfigDictionary, only if `!File.Exists(_configFile)` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:422`)
-    - 22. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:143`)
-    - 23. calls ConfigFileProvider.GetConfigDictionary — as in step 20 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:145`)
-    - 24. calls StringExtensions.FirstCharToUpper, only if `!equal` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
-    - 25. calls ConfigFileProvider.SetValue, only if `!equal` — as in step 5 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
-    - 26. sends ConfigFileSavedEvent, only if `hasUpdated` — ends: message, ConfigFileSavedEvent (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
-    - 27. calls IEventAggregator.PublishEvent, only if `hasUpdated` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
-- 28. calls ConfigFileProvider.DeleteOldValues (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:527`)
-  - 29. calls ConfigFileProvider.LoadConfigFile — as in step 6 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:448`)
-  - 30. calls ConfigFileProvider.SaveConfigFile — as in step 12 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:464`)
+- `b55ff40c` calls ConfigFileProvider.MigrateConfigFile (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:525`)
+  - `4ae56c93` calls StringExtensions.IsNotNullOrWhiteSpace, only if `!File.Exists(_configFile)` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434`)
+  - `0f529ba3` calls StringExtensions.IsNullOrWhiteSpace, only if `!File.Exists(_configFile)` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434`)
+  - `16663df5` calls ConfigFileProvider.GetValue, only if `!File.Exists(_configFile)` is false (an earlier guard) — ends: hub, ConfigFileProvider.GetValue: shared code used by 33 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434`)
+  - `77595574` calls ConfigFileProvider.SetValue, only if `EnableSsl && (GetValue("SslCertHash", string.Empty, false).IsNotNullOrWhiteSpace() || SslCertPath.IsNullOrWhiteSpace())` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:436`)
+    - the steps under `77595574` are the same in other flows, written once in [`part-c624c578`](pieces/part-c624c578.md)
+  - `5e7593fc` calls ConfigFileProvider.SetValue, only if `AuthenticationMethod == AuthenticationType.Basic` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:442`)
+    - `69bce88d` calls ConfigFileProvider.SetValue — as in step `77595574` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:415`)
+- `60d1418c` calls ConfigFileProvider.EnsureDefaultConfigFile (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:526`)
+  - `1fd3ff25` calls ConfigFileProvider.GetConfigDictionary, only if `!File.Exists(_configFile)` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:422`)
+  - `056fd67b` calls ConfigFileProvider.SaveConfigDictionary, only if `!File.Exists(_configFile)` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:422`)
+    - `6670a74c` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:143`)
+    - `ae067bc6` calls ConfigFileProvider.GetConfigDictionary — as in step `1fd3ff25` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:145`)
+    - `a07adb43` calls StringExtensions.FirstCharToUpper, only if `!equal` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
+    - `21069842` calls ConfigFileProvider.SetValue, only if `!equal` — as in step `77595574` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:166`)
+    - `31be21fb` sends ConfigFileSavedEvent, only if `hasUpdated` — ends: message, ConfigFileSavedEvent (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
+    - `e1a46dae` calls IEventAggregator.PublishEvent, only if `hasUpdated` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:172`)
+- `9467f6fd` calls ConfigFileProvider.DeleteOldValues (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:527`)
+  - `19720fd4` calls ConfigFileProvider.LoadConfigFile — as in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:448`)
+  - `15d34d02` calls ConfigFileProvider.SaveConfigFile — as in step `9639fa95` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:464`)
 
 ## Early exits
 
-- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step 6 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
-- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step 6 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
-- throws InvalidConfigFileException, only if `config.Count != 1`, in step 6 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
-- throws InvalidConfigFileException, only if `(XmlException ex)`, in step 6 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
+- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
+- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
+- throws InvalidConfigFileException, only if `config.Count != 1`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
+- throws InvalidConfigFileException, only if `(XmlException ex)`, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
 
 ## Scenarios
 

@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Cache/Cached.cs:85`)
-- 2. calls EnsureStringExtensions.IsNotNullOrWhiteSpace — ends: hub, EnsureStringExtensions.IsNotNullOrWhiteSpace: shared code used by 10 places (`src/NzbDrone.Common/Cache/Cached.cs:85`)
-- 3. calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:89`)
+- `50135458` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Cache/Cached.cs:85`)
+- `5af48db6` calls EnsureStringExtensions.IsNotNullOrWhiteSpace — ends: hub, EnsureStringExtensions.IsNotNullOrWhiteSpace: shared code used by 10 places (`src/NzbDrone.Common/Cache/Cached.cs:85`)
+- `43601aef` calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:89`)
 
 ## Scenarios
 

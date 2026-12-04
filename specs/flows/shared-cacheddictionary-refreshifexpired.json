@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "42288273fbec",
-      "step": 3
+      "step": "c9320846"
     }
   ],
   "guesses": [],
@@ -73,36 +73,36 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d17a08e8",
       "ref": "bea49a7cce29"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "d17a08e8",
+      "id": "ed2f639b",
       "ref": "6bd719a80242"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "d17a08e8",
+      "id": "c9320846",
       "ref": "8c28e99286cf"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "c9320846",
+      "id": "7569a25d",
       "ref": "ac929751dcb2"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "7569a25d",
+      "id": "f02acf7f",
       "ref": "a62b863a3dbc"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "c9320846",
+      "id": "cb616ae0",
       "ref": "17cd12937c4a",
-      "sameAs": 5
+      "sameAs": "f02acf7f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

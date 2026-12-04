@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/RssParser.cs:122`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–15 in [`part-297e3698bd79`](pieces/part-297e3698bd79.md); each part lists their guesses and links too
+- **Shared steps:** under `e564c317` in [`part-731c8092`](pieces/part-731c8092.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 4 guesses, each because: one of 4: RssParser.PreProcess, EzrssTorrentRssParser.PreProcess, NewznabRssParser.PreProcess, TorznabRssParser.PreProcess; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.PreProcess
-  - step 2: runs EzrssTorrentRssParser.PreProcess
-  - step 19: runs NewznabRssParser.PreProcess
-  - step 23: runs TorznabRssParser.PreProcess
+  - step `3ffe5c2f`: runs RssParser.PreProcess
+  - step `d13498f0`: runs EzrssTorrentRssParser.PreProcess
+  - step `02b02922`: runs NewznabRssParser.PreProcess
+  - step `5dc1a3a4`: runs TorznabRssParser.PreProcess
 
 ## Checks
 
@@ -31,36 +31,36 @@
 
 ## Steps
 
-- 1. runs RssParser.PreProcess 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:122`)
-- 2. runs EzrssTorrentRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:19`)
-  - 3. calls RssParser.PreProcess — goes back to the start (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
-  - 4. calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
-    - steps 5–15: the same in other flows, written once in [`part-297e3698bd79`](pieces/part-297e3698bd79.md), where step 1 is step 5 here
-  - 16. calls RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
-  - 17. calls RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
-    - 18. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
-- 19. runs NewznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:53`)
-  - 20. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+- `3ffe5c2f` runs RssParser.PreProcess 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:122`)
+- `d13498f0` runs EzrssTorrentRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:19`)
+  - `fa4865ad` calls RssParser.PreProcess — goes back to the start (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
+  - `e564c317` calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
+    - the steps under `e564c317` are the same in other flows, written once in [`part-731c8092`](pieces/part-731c8092.md)
+  - `66d5d683` calls RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
+  - `c93dc366` calls RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
+    - `bd99cb0c` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/RssParser.cs:189`)
+- `02b02922` runs NewznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:53`)
+  - `9591a078` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
                 (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — goes back to the start (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:58`)
-  - 21. calls RssParser.LoadXmlDocument — as in step 4 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
-  - 22. calls NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
-- 23. runs TorznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:22`)
-  - 24. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+  - `f6b4b8cd` calls RssParser.LoadXmlDocument — as in step `e564c317` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
+  - `1204033b` calls NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
+- `5dc1a3a4` runs TorznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:22`)
+  - `2feb2992` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
                 (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:27`)
-  - 25. calls RssParser.LoadXmlDocument — as in step 4 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
+  - `abfb0275` calls RssParser.LoadXmlDocument — as in step `e564c317` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
 
 ## Early exits
 
-- throws IndexerException, only if `items.Count == 1 && GetTitle(items.First()).Equals("No items exist - Try again later")`, in step 2 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`)
-- throws an exception, only if `(XmlException ex)`, in step 4 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
-- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step 22 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`)
-- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && (errorMessage == "Missing parameter" || errorMessage.Contains("apikey"))`, in step 22 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`)
-- throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"`, in step 22 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`)
-- throws NewznabException, only if `errorMessage == "Request limit reached"`, in step 22 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`)
-- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step 23 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`)
-- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && errorMessage == "Missing parameter"`, in step 23 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`)
-- throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"`, in step 23 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`)
-- throws TorznabException, only if `errorMessage == "Request limit reached"`, in step 23 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`)
+- throws IndexerException, only if `items.Count == 1 && GetTitle(items.First()).Equals("No items exist - Try again later")`, in step `d13498f0` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`)
+- throws an exception, only if `(XmlException ex)`, in step `e564c317` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
+- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`)
+- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && (errorMessage == "Missing parameter" || errorMessage.Contains("apikey"))`, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`)
+- throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"`, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`)
+- throws NewznabException, only if `errorMessage == "Request limit reached"`, in step `1204033b` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`)
+- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step `5dc1a3a4` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`)
+- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && errorMessage == "Missing parameter"`, in step `5dc1a3a4` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`)
+- throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"`, in step `5dc1a3a4` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`)
+- throws TorznabException, only if `errorMessage == "Request limit reached"`, in step `5dc1a3a4` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`)
 
 ## Scenarios
 

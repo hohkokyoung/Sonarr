@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[0])` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:382`)
-  - 2. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
-- 3. calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[1])` — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:388`)
+- `8e8efcf0` calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[0])` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:382`)
+  - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+- `a7f99229` calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[1])` — as in step `8e8efcf0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:388`)
 
 ## Scenarios
 

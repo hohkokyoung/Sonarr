@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls DetectSample.IsSample (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:49`)
-- 2. calls DetectSample.IsSample, only if `localEpisode.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:75`)
-  - 3. calls DetectSample.GetMinimumAllowedRuntime (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:105`)
+- `8491dc28` calls DetectSample.IsSample (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:49`)
+- `d5f72563` calls DetectSample.IsSample, only if `localEpisode.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:75`)
+  - `ee0bde79` calls DetectSample.GetMinimumAllowedRuntime (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:105`)
 
 ## Scenarios
 

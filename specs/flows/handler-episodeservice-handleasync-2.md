@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls EpisodeRepository.GetEpisodesBySeriesIds (`src/NzbDrone.Core/Tv/EpisodeService.cs:326`)
-  - 2. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:84`)
-- 3. saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:327`)
+- `e5a9ba7f` calls EpisodeRepository.GetEpisodesBySeriesIds (`src/NzbDrone.Core/Tv/EpisodeService.cs:326`)
+  - `bd2ee39e` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:84`)
+- `2a39ce49` saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:327`)
 
 ## Scenarios
 

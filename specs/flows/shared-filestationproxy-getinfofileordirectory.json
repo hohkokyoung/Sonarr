@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "cf965cde5b03",
-      "step": 1
+      "step": "c7084a1f"
     },
     {
       "ref": "aaabff6d63cc",
-      "step": 2
+      "step": "97e7c621"
     },
     {
       "ref": "dc594cc31166",
-      "step": 3
+      "step": "5b2938eb"
     },
     {
       "ref": "4f4f8ec761a8",
-      "step": 4
+      "step": "35371b13"
     },
     {
       "ref": "379d2a85a835",
-      "step": 5
+      "step": "547c4479"
     }
   ],
   "name": "FileStationProxy.GetInfoFileOrDirectory",
@@ -60,26 +60,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c7084a1f",
       "ref": "5f7781b1a7cb"
     },
     {
-      "n": 2,
+      "id": "97e7c621",
       "ref": "c5069f83c36b"
     },
     {
-      "n": 3,
+      "id": "5b2938eb",
       "ref": "1ba2deba4705"
     },
     {
-      "n": 4,
+      "id": "35371b13",
       "ref": "92d70c88d124"
     },
     {
-      "n": 5,
+      "id": "547c4479",
       "ref": "9daf442fc510"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

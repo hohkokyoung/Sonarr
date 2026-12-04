@@ -13,11 +13,11 @@
   "guesses": [
     {
       "ref": "e793ee2e8a7e",
-      "step": 2
+      "step": "a30a0af9"
     },
     {
       "ref": "1f74dfb2cfcf",
-      "step": 5
+      "step": "73d4b210"
     }
   ],
   "handled": [],
@@ -28,7 +28,7 @@
   "links": [
     {
       "ref": "ff8212073c80",
-      "step": 4
+      "step": "476b865d"
     }
   ],
   "name": "NzbDrone.Core.Caching.ClearExpiredCacheCommand",
@@ -57,35 +57,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "eecd49d0",
       "ref": "607eb6066cc6"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "eecd49d0",
+      "id": "a30a0af9",
       "ref": "b7ca2cf06761"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "a30a0af9",
+      "id": "f361e3cb",
       "ref": "7b31ea0f4466"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "a30a0af9",
+      "id": "476b865d",
       "ref": "a2ccc6200fe5"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "eecd49d0",
+      "id": "73d4b210",
       "ref": "612151c4a8b9"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "73d4b210",
+      "id": "fe70f85f",
       "ref": "ae604bf786a0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

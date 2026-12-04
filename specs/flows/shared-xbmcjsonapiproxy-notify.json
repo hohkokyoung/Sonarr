@@ -17,11 +17,11 @@
   "exits": [
     {
       "ref": "b13e257d0550",
-      "step": 7
+      "step": "1c4bf370"
     },
     {
       "ref": "b2e6c4c8c1c4",
-      "step": 7
+      "step": "1c4bf370"
     }
   ],
   "guesses": [],
@@ -33,23 +33,23 @@
   "links": [
     {
       "ref": "3de973805c7e",
-      "step": 2
+      "step": "294a5fe4"
     },
     {
       "ref": "ac5a0f35850f",
-      "step": 3
+      "step": "2da0e945"
     },
     {
       "ref": "80936059f6bb",
-      "step": 4
+      "step": "2fe23f06"
     },
     {
       "ref": "029024cd5816",
-      "step": 5
+      "step": "073b9e17"
     },
     {
       "ref": "32987d6f7276",
-      "step": 8
+      "step": "6e7e8f06"
     }
   ],
   "name": "XbmcJsonApiProxy.Notify",
@@ -111,50 +111,50 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a2fec10f",
       "ref": "bad734f10e8d"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "a2fec10f",
+      "id": "294a5fe4",
       "ref": "afa7e85d4a10"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "a2fec10f",
+      "id": "2da0e945",
       "ref": "db1ac005e03a"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "a2fec10f",
+      "id": "2fe23f06",
       "ref": "c76d22f8eca0"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "a2fec10f",
+      "id": "073b9e17",
       "ref": "202c4bf687ce"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "a2fec10f",
+      "id": "8c2b8c42",
       "ref": "62664a00d21c"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "a2fec10f",
+      "id": "1c4bf370",
       "ref": "340705a00ddc"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "1c4bf370",
+      "id": "6e7e8f06",
       "ref": "6cb6b4a7e2bf"
     }
   ],
   "unknowns": [
     {
       "ref": "f7873076f913",
-      "step": 6
+      "step": "8c2b8c42"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "f5b6033425ff",
-      "step": 1
+      "step": "c7e45133"
     },
     {
       "ref": "5363b2f33e8d",
-      "step": 3
+      "step": "d3c22dca"
     },
     {
       "ref": "206f502aacab",
-      "step": 4
+      "step": "61c5988e"
     },
     {
       "ref": "d54c19ae1113",
-      "step": 5
+      "step": "830d6d59"
     }
   ],
   "name": "MediaInfoFormatter.FormatVideoCodec",
@@ -56,58 +56,58 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c7e45133",
       "ref": "9a781c6e0859"
     },
     {
-      "n": 2,
+      "id": "2ea6f31f",
       "ref": "9932b15adc92"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "2ea6f31f",
+      "id": "d3c22dca",
       "ref": "d09f5c212a37"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "2ea6f31f",
+      "id": "61c5988e",
       "ref": "0d7442785b5a"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "2ea6f31f",
+      "id": "830d6d59",
       "ref": "f70deeee1d78"
     },
     {
-      "n": 6,
+      "id": "ffc706e2",
       "ref": "761cc53ed477",
-      "sameAs": 2
+      "sameAs": "2ea6f31f"
     },
     {
-      "n": 7,
+      "id": "5f57c3b7",
       "ref": "dddf09107aff",
-      "sameAs": 2
+      "sameAs": "2ea6f31f"
     },
     {
-      "n": 8,
+      "id": "2a848955",
       "ref": "0ec8ca173862"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "2a848955",
+      "id": "c92444b5",
       "ref": "dc493798e455"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "c92444b5",
+      "id": "1f7de6b4",
       "ref": "fa345aaa6d3f"
     },
     {
-      "from": 9,
-      "n": 11,
+      "from": "c92444b5",
+      "id": "d2b4a908",
       "ref": "f8391d1ed467"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

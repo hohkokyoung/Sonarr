@@ -10,8 +10,8 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.MoveFileInternal, DiskProvider.MoveFileInternal; which one runs depends on the DiskProviderBase the call is made on at run time
-  - step 1: runs DiskProviderBase.MoveFileInternal
-  - step 2: runs DiskProvider.MoveFileInternal
+  - step `8043452c`: runs DiskProviderBase.MoveFileInternal
+  - step `57ade337`: runs DiskProvider.MoveFileInternal
 
 ## Checks
 
@@ -19,31 +19,31 @@
 
 ## Steps
 
-- 1. runs DiskProviderBase.MoveFileInternal 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:291`)
-- 2. runs DiskProvider.MoveFileInternal 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:279`)
-  - 3. calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:281`)
-  - 4. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
-  - 5. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
-  - 6. calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:294`)
-  - 7. calls UnixPath.Combine in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
-  - 8. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
-  - 9. calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:299`)
-  - 10. calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:305`)
-  - 11. calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:310`)
-  - 12. calls DiskProvider.TransferFilePatched, only if `sourceInfo.IsSymbolicLink` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:316`)
-    - 13. calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:330`)
-    - 14. calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:331`)
-    - 15. calls Stdlib.rename in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:332`)
-    - 16. calls DiskProviderBase.MoveFileInternal, only if `move` — goes back to the start (`src/NzbDrone.Mono/Disk/DiskProvider.cs:343`)
-    - 17. calls DiskProviderBase.CopyFileInternal, only if `move` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:347`)
-      - 18. writes a file through File.Copy — ends: file, writes a file (File.Copy) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:261`)
-    - 19. deletes a file through File.Delete, only if `move` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:413`)
+- `8043452c` runs DiskProviderBase.MoveFileInternal 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:291`)
+- `57ade337` runs DiskProvider.MoveFileInternal 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:279`)
+  - `323ffc7a` calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:281`)
+  - `62f642aa` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
+  - `f5c54155` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
+  - `c8d6054c` calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:294`)
+  - `396c900e` calls UnixPath.Combine in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
+  - `9c7ef03d` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
+  - `9302555e` calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:299`)
+  - `5543edc7` calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:305`)
+  - `d6c57869` calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:310`)
+  - `3143a6bf` calls DiskProvider.TransferFilePatched, only if `sourceInfo.IsSymbolicLink` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:316`)
+    - `87b0600f` calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:330`)
+    - `37f32fd4` calls Syscall.lstat in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:331`)
+    - `e5b136ea` calls Stdlib.rename in the package Openur.Mono.Unix, only if `move` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:332`)
+    - `3174e6a8` calls DiskProviderBase.MoveFileInternal, only if `move` — goes back to the start (`src/NzbDrone.Mono/Disk/DiskProvider.cs:343`)
+    - `d0f5051b` calls DiskProviderBase.CopyFileInternal, only if `move` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:347`)
+      - `d02ed411` writes a file through File.Copy — ends: file, writes a file (File.Copy) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:261`)
+    - `56a1e80a` deletes a file through File.Delete, only if `move` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:413`)
 
 ## Early exits
 
-- throws an exception, only if ``, in step 2 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
-- throws an exception, only if `srcData[i] != dstData[i]`, in step 12 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
-- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step 12 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
+- throws an exception, only if ``, in step `57ade337` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
+- throws an exception, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
+- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
 
 ## Scenarios
 

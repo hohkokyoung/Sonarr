@@ -7,11 +7,11 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:25`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:25)
-- **Shared steps:** 6–453 in [`part-dcecdbad11a9`](pieces/part-dcecdbad11a9.md); each part lists their guesses and links too
+- **Shared steps:** under `bebb155e` in [`part-29a46830`](pieces/part-29a46830.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 455: Sends RenameCompletedEvent, handled by NotificationService.HandleAsync (src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:206): handlers found by the event's type
+- 🟡 step `4b70d808`: Sends RenameCompletedEvent, handled by NotificationService.HandleAsync (src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:206): handlers found by the event's type
 
 ## Checks
 
@@ -36,46 +36,46 @@
 
 ## Steps
 
-- 1. calls SeriesService.GetSeries (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:196`)
-  - 2. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:82`)
-- 3. calls IMediaFileService.GetFilesBySeries, only if `foreach (var series in seriesToRename)` — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:200`)
-- 4. calls LoggerExtensions.ProgressInfo, only if `foreach (var series in seriesToRename)` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:201`)
-- 5. calls RenameEpisodeFileService.RenameFiles, only if `foreach (var series in seriesToRename)` (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:202`)
-  - steps 6–453: the same in other flows, written once in [`part-dcecdbad11a9`](pieces/part-dcecdbad11a9.md), where step 1 is step 6 here
-- 454. calls LoggerExtensions.ProgressInfo, only if `foreach (var series in seriesToRename)` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:203`)
-- 455. sends RenameCompletedEvent — ends: message, RenameCompletedEvent (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:206`)
-- 456. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:206`)
+- `3c96c93b` calls SeriesService.GetSeries (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:196`)
+  - `c024bdfd` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:82`)
+- `1ffa0fbd` calls IMediaFileService.GetFilesBySeries, only if `foreach (var series in seriesToRename)` — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:200`)
+- `a4700287` calls LoggerExtensions.ProgressInfo, only if `foreach (var series in seriesToRename)` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:201`)
+- `bebb155e` calls RenameEpisodeFileService.RenameFiles, only if `foreach (var series in seriesToRename)` (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:202`)
+  - the steps under `bebb155e` are the same in other flows, written once in [`part-29a46830`](pieces/part-29a46830.md)
+- `21113b6f` calls LoggerExtensions.ProgressInfo, only if `foreach (var series in seriesToRename)` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:203`)
+- `4b70d808` sends RenameCompletedEvent — ends: message, RenameCompletedEvent (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:206`)
+- `b4240b4f` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:206`)
 
 ## Handled errors
 
-- throws NamingFormatException, in step 86 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:151`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws NamingFormatException, in step 86 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:156`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws NamingFormatException, in step 86 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:161`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws RootFolderNotFoundException, in step 215 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:191`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws RootFolderNotFoundException, in step 215 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:196`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws FileNotFoundException, in step 243 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:120`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws SameFilenameException, in step 243 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:161`
-- throws ScriptImportException, in step 252 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:208`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws an exception, in step 264 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws ScriptImportException, in step 266 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:67`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws ScriptImportException, in step 266 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:74`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws ScriptImportException, in step 266 (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:78`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws FileNotFoundException, in step 270 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 297 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 297 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws an exception, in step 297 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 297 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 297 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 314 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws FileAlreadyExistsException, in step 323 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:157`
-- throws an exception, in step 325 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws an exception, in step 335 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws an exception, in step 335 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws DestinationAlreadyExistsException, in step 342 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws an exception, in step 351 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 353 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws an exception, in step 391 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
-- throws IOException, in step 392 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws NamingFormatException, in step `896bb6e2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:151`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws NamingFormatException, in step `896bb6e2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:156`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws NamingFormatException, in step `896bb6e2` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:161`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws RootFolderNotFoundException, in step `16514adc` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:191`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws RootFolderNotFoundException, in step `16514adc` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:196`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws FileNotFoundException, in step `8e9ac36e` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:120`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws SameFilenameException, in step `8e9ac36e` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:161`
+- throws ScriptImportException, in step `cb9b679c` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:208`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws an exception, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws ScriptImportException, in step `ed2d2aa5` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:67`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws ScriptImportException, in step `ed2d2aa5` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:74`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws ScriptImportException, in step `ed2d2aa5` (`src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:78`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws FileNotFoundException, in step `e5c4242a` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `06aa6e64` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `06aa6e64` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws an exception, in step `06aa6e64` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `06aa6e64` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `06aa6e64` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws FileAlreadyExistsException, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:157`
+- throws an exception, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws DestinationAlreadyExistsException, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws an exception, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws an exception, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
+- throws IOException, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/MediaFiles/RenameEpisodeFileService.cs:165`
 
 ## Scenarios
 

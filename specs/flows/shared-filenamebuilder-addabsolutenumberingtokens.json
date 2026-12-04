@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "5e4e4d86598d",
-      "step": 2
+      "step": "91b3ccd0"
     },
     {
       "ref": "bb957ad924d1",
-      "step": 3
+      "step": "7055590f"
     },
     {
       "ref": "1863a440a528",
-      "step": 8
+      "step": "5cd1f553"
     }
   ],
   "name": "FileNameBuilder.AddAbsoluteNumberingTokens",
@@ -52,64 +52,64 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8df4d374",
       "ref": "5d452116269b"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8df4d374",
+      "id": "91b3ccd0",
       "ref": "a698fb30054d"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8df4d374",
+      "id": "7055590f",
       "ref": "3ab929237dc5"
     },
     {
-      "n": 4,
+      "id": "c99dbec8",
       "ref": "c557ed3b7588"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "c99dbec8",
+      "id": "2c7821e3",
       "ref": "73de62028a86"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "c99dbec8",
+      "id": "ac5cf510",
       "ref": "e8e4fc48e830"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "ac5cf510",
+      "id": "9ee5d32e",
       "ref": "252aa38972f0",
-      "sameAs": 5
+      "sameAs": "2c7821e3"
     },
     {
-      "n": 8,
+      "id": "5cd1f553",
       "ref": "aba117b3a833"
     },
     {
-      "n": 9,
+      "id": "855151f5",
       "ref": "5e966b2f82ef",
-      "sameAs": 4
+      "sameAs": "c99dbec8"
     },
     {
-      "n": 10,
+      "id": "dceb07c0",
       "ref": "ce5f8b5e84b5",
-      "sameAs": 4
+      "sameAs": "c99dbec8"
     },
     {
-      "n": 11,
+      "id": "424872c8",
       "ref": "8384d462683f",
-      "sameAs": 4
+      "sameAs": "c99dbec8"
     },
     {
-      "n": 12,
+      "id": "745987d7",
       "ref": "d24b941f85fe",
-      "sameAs": 4
+      "sameAs": "c99dbec8"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

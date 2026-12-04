@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "e5a4eb37355c",
-      "step": 2
+      "step": "a8fd7562"
     },
     {
       "ref": "6052ae1824a7",
-      "step": 3
+      "step": "e0fbfba3"
     },
     {
       "ref": "5519e26ab4c0",
-      "step": 4
+      "step": "cbf8a3c7"
     },
     {
       "ref": "e1e92e07aed9",
-      "step": 5
+      "step": "837a5e01"
     },
     {
       "ref": "997ce2793327",
-      "step": 6
+      "step": "599caacb"
     }
   ],
   "name": "TraktPopularRequestGenerator.GetFilterParameters",
@@ -60,35 +60,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e20828aa",
       "ref": "a7852807431f"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "e20828aa",
+      "id": "a8fd7562",
       "ref": "d59415e49968"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "e20828aa",
+      "id": "e0fbfba3",
       "ref": "fa78233efad5"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "e20828aa",
+      "id": "cbf8a3c7",
       "ref": "1c42add646ae"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "e20828aa",
+      "id": "837a5e01",
       "ref": "86f6fcb1320c"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "e20828aa",
+      "id": "599caacb",
       "ref": "2663a563ae65"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

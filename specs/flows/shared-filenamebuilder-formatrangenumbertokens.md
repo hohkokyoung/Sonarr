@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:957`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-92a8dd40a913`](pieces/part-92a8dd40a913.md); each part lists their guesses and links too
+- **Shared steps:** under `d3ae056c` in [`part-e2786bd7`](pieces/part-e2786bd7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FileNameBuilder.FormatNumberTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:966`)
-  - steps 2–4: the same in other flows, written once in [`part-92a8dd40a913`](pieces/part-92a8dd40a913.md), where step 1 is step 2 here
+- `d3ae056c` calls FileNameBuilder.FormatNumberTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:966`)
+  - the steps under `d3ae056c` are the same in other flows, written once in [`part-e2786bd7`](pieces/part-e2786bd7.md)
 
 ## Scenarios
 

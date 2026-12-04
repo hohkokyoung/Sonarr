@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "1c3ce8dd2ba6",
-      "step": 3
+      "step": "0b6e3a38"
     }
   ],
   "name": "NzbDrone.Core.Qualities.Commands.ResetQualityDefinitionsCommand",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3ed2c135",
       "ref": "7bf4532aa1b2"
     },
     {
-      "n": 2,
+      "id": "cdb7b3bb",
       "ref": "44a6cb3f858b"
     },
     {
-      "n": 3,
+      "id": "0b6e3a38",
       "ref": "7f57df3e551b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

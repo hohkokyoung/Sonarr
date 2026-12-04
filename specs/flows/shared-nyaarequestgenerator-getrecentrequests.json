@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "d1251dd59cbf",
-      "step": 1
+      "step": "a1daa496"
     }
   ],
   "name": "NyaaRequestGenerator.GetRecentRequests",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a1daa496",
       "ref": "ad4222990fe5"
     },
     {
-      "n": 2,
+      "id": "553fcd4f",
       "ref": "fc355cbd63ce"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

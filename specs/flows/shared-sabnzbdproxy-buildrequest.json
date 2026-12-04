@@ -17,27 +17,27 @@
   "links": [
     {
       "ref": "e67c407ae0ab",
-      "step": 2
+      "step": "6085d93a"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 4
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 5
+      "step": "df5e773a"
     },
     {
       "ref": "c85a6e2fba82",
-      "step": 6
+      "step": "d684cee2"
     },
     {
       "ref": "ded4abb3b52f",
-      "step": 7
+      "step": "4e8deecf"
     },
     {
       "ref": "bfbc8ed9ec2d",
-      "step": 8
+      "step": "a7a7d196"
     }
   ],
   "name": "SabnzbdProxy.BuildRequest",
@@ -64,61 +64,61 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "03d15f99",
       "ref": "9ccb952f716b"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "03d15f99",
+      "id": "6085d93a",
       "ref": "aef93bc15de0"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "03d15f99",
+      "id": "aac6c53e",
       "ref": "1c5e5f420bd8"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "aac6c53e",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "aac6c53e",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "n": 6,
+      "id": "d684cee2",
       "ref": "3ec30341feb9"
     },
     {
-      "n": 7,
+      "id": "4e8deecf",
       "ref": "289b2de62c67"
     },
     {
-      "n": 8,
+      "id": "a7a7d196",
       "ref": "85f1fc757779"
     },
     {
-      "n": 9,
+      "id": "371195e2",
       "ref": "5edeb9c494f2"
     },
     {
-      "n": 10,
+      "id": "5ce974d6",
       "ref": "79c6ee16999d",
-      "sameAs": 9
+      "sameAs": "371195e2"
     },
     {
-      "n": 11,
+      "id": "ed86bda6",
       "ref": "7acc77516457",
-      "sameAs": 9
+      "sameAs": "371195e2"
     },
     {
-      "n": 12,
+      "id": "ff216ec4",
       "ref": "ad0e2808c23d",
-      "sameAs": 9
+      "sameAs": "371195e2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

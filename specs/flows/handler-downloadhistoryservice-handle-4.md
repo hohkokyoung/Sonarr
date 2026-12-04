@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:98`)
-- 2. saves DownloadHistory, only if `message.DownloadId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:121`)
+- `42aad52f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:98`)
+- `a236cbad` saves DownloadHistory, only if `message.DownloadId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:121`)
 
 ## Scenarios
 

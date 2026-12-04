@@ -6,20 +6,20 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/QualityParser.cs:68`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–27 in [`part-251da4d69692`](pieces/part-251da4d69692.md); each part lists their guesses and links too
+- **Shared steps:** under `35819d28` in [`part-7a338745`](pieces/part-7a338745.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/QualityParser.cs:72`)
-- 2. calls QualityParser.ParseQualityName, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:79`)
-  - steps 3–27: the same in other flows, written once in [`part-251da4d69692`](pieces/part-251da4d69692.md), where step 1 is step 3 here
-- 28. calls PathExtensions.ContainsInvalidPathChars, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:82`)
-  - 29. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
-- 30. calls MediaFileExtensions.GetQualityForExtension, only if `result.Quality == Quality.Unknown && !name.ContainsInvalidPathChars()` — as in step 14 (`src/NzbDrone.Core/Parser/QualityParser.cs:86`)
+- `5e271a09` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/QualityParser.cs:72`)
+- `35819d28` calls QualityParser.ParseQualityName, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:79`)
+  - the steps under `35819d28` are the same in other flows, written once in [`part-7a338745`](pieces/part-7a338745.md)
+- `a9c90e43` calls PathExtensions.ContainsInvalidPathChars, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:82`)
+  - `b66be8f6` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
+- `d84c0301` calls MediaFileExtensions.GetQualityForExtension, only if `result.Quality == Quality.Unknown && !name.ContainsInvalidPathChars()` — as in step `8f5c5179` (`src/NzbDrone.Core/Parser/QualityParser.cs:86`)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 28 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `a9c90e43` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
 
 ## Scenarios
 

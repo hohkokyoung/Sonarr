@@ -17,11 +17,11 @@
   "exits": [
     {
       "ref": "2b318fa38bc2",
-      "step": 1
+      "step": "893d5568"
     },
     {
       "ref": "10db8ac32bba",
-      "step": 1
+      "step": "893d5568"
     }
   ],
   "guesses": [],
@@ -90,18 +90,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "893d5568",
       "ref": "bdd22463dce5"
     },
     {
-      "n": 2,
+      "id": "13d97abe",
       "ref": "0808c99eb958"
     },
     {
-      "n": 3,
+      "id": "987844ce",
       "ref": "3d61efaa1a33"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

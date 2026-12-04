@@ -7,15 +7,15 @@
 - **Who:** system (runs when NzbDrone.Core.CustomFormats.Events.CustomFormatDeletedEvent is sent, `src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:186`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.CustomFormats.Events.CustomFormatDeletedEvent
-- **Shared steps:** 5–14 in [`part-fa878ecb7fa7`](pieces/part-fa878ecb7fa7.md); each part lists their guesses and links too
+- **Shared steps:** under `ebda4b23` in [`part-7795de89`](pieces/part-7795de89.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls QualityProfileService.All (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:188`)
-  - 2. reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
-- 3. calls EnumerableExtensions.Empty, only if `foreach (var profile in all)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:193`)
-- 4. calls QualityProfileService.Update, only if `foreach (var profile in all)` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:200`)
-  - steps 5–14: the same in other flows, written once in [`part-fa878ecb7fa7`](pieces/part-fa878ecb7fa7.md), where step 1 is step 5 here
+- `c48dfd00` calls QualityProfileService.All (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:188`)
+  - `bdc5abe4` reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
+- `0a1f6893` calls EnumerableExtensions.Empty, only if `foreach (var profile in all)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:193`)
+- `ebda4b23` calls QualityProfileService.Update, only if `foreach (var profile in all)` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:200`)
+  - the steps under `ebda4b23` are the same in other flows, written once in [`part-7795de89`](pieces/part-7795de89.md)
 
 ## Scenarios
 

@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "8cd75501be1f",
-      "step": 1
+      "step": "dbdfb544"
     },
     {
       "ref": "bc30b04aaf58",
-      "step": 5
+      "step": "00f02538"
     }
   ],
   "handled": [],
@@ -26,35 +26,35 @@
   "links": [
     {
       "ref": "70659440bcc4",
-      "step": 2
+      "step": "474c3a87"
     },
     {
       "ref": "d1ea01acaa23",
-      "step": 3
+      "step": "bc6fcbef"
     },
     {
       "ref": "b81412dba993",
-      "step": 4
+      "step": "2b743295"
     },
     {
       "ref": "5af9baff13d1",
-      "step": 6
+      "step": "564f2b2f"
     },
     {
       "ref": "b8531c4bb380",
-      "step": 7
+      "step": "37eda47a"
     },
     {
       "ref": "712f48621b8f",
-      "step": 8
+      "step": "8427111c"
     },
     {
       "ref": "ae1c945673fe",
-      "step": 9
+      "step": "0e2b0f6c"
     },
     {
       "ref": "390b52dc6bad",
-      "step": 10
+      "step": "7ec7ffef"
     }
   ],
   "name": "TorrentDownloadStation.GetTasks",
@@ -81,54 +81,54 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "dbdfb544",
       "ref": "6228a65c04ff"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "dbdfb544",
+      "id": "474c3a87",
       "ref": "b808abaf4104"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "dbdfb544",
+      "id": "bc6fcbef",
       "ref": "123c0b562c0b"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "dbdfb544",
+      "id": "2b743295",
       "ref": "5f609b5947e7"
     },
     {
-      "n": 5,
+      "id": "00f02538",
       "ref": "4b9536da1ea5"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "00f02538",
+      "id": "564f2b2f",
       "ref": "01c0604e63d0"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "00f02538",
+      "id": "37eda47a",
       "ref": "fee7fa207ee7"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "00f02538",
+      "id": "8427111c",
       "ref": "7242ec3d0e50"
     },
     {
-      "from": 5,
-      "n": 9,
+      "from": "00f02538",
+      "id": "0e2b0f6c",
       "ref": "7d5802e1d4a1"
     },
     {
-      "from": 5,
-      "n": 10,
+      "from": "00f02538",
+      "id": "7ec7ffef",
       "ref": "5fbab0a3c0b2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

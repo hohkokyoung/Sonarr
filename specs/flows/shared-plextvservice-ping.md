@@ -6,26 +6,26 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:93`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–10 in [`part-d2b481e329c3`](pieces/part-d2b481e329c3.md), 13–15 in [`part-e6f7c598fb5e`](pieces/part-e6f7c598fb5e.md); each part lists their guesses and links too
+- **Shared steps:** under `6cdc0c71` in [`part-0885d046`](pieces/part-0885d046.md), under `99ebed5e` in [`part-d91e96f4`](pieces/part-d91e96f4.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 15: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
-- 2. calls PlexTvProxy.Ping, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
-  - 3. calls PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:49`)
-    - steps 4–10: the same in other flows, written once in [`part-d2b481e329c3`](pieces/part-d2b481e329c3.md), where step 1 is step 4 here
-  - 11. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:52`)
-  - 12. calls PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:54`)
-    - steps 13–15: the same in other flows, written once in [`part-e6f7c598fb5e`](pieces/part-e6f7c598fb5e.md), where step 1 is step 13 here
+- `263ca7d8` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
+- `3c5c0907` calls PlexTvProxy.Ping, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
+  - `6cdc0c71` calls PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:49`)
+    - the steps under `6cdc0c71` are the same in other flows, written once in [`part-0885d046`](pieces/part-0885d046.md)
+  - `0bee0b2c` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:52`)
+  - `99ebed5e` calls PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:54`)
+    - the steps under `99ebed5e` are the same in other flows, written once in [`part-d91e96f4`](pieces/part-d91e96f4.md)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 12 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 12 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
 
 ## Scenarios
 

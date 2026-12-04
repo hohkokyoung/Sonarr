@@ -6,39 +6,39 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:21`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–19 in [`part-70649ffa676a`](pieces/part-70649ffa676a.md); each part lists their guesses and links too
+- **Shared steps:** under `1efaa44a` in [`part-fb990c1d`](pieces/part-fb990c1d.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 19: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
-- 2. calls PlexListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
-  - 3. calls PlexTvService.GetWatchlist, only if `for (var page = 0; page < MaxPages; page++)` (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:34`)
-    - 4. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:111`)
-      - steps 5–19: the same in other flows, written once in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), where step 1 is step 5 here
-    - 20. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 21. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 22. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 23. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 24. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 25. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 26. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 27. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 28. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 29. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 30. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 31. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 32. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-    - 33. calls HttpRequestBuilder.AddQueryParam, only if `!string.IsNullOrWhiteSpace(authToken)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:132`)
-    - 34. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:135`)
+- `6e80e687` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
+- `0f306204` calls PlexListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
+  - `4ca70a21` calls PlexTvService.GetWatchlist, only if `for (var page = 0; page < MaxPages; page++)` (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:34`)
+    - `1efaa44a` calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:111`)
+      - the steps under `1efaa44a` are the same in other flows, written once in [`part-fb990c1d`](pieces/part-fb990c1d.md)
+    - `7ced0f48` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `5102ed3f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `563d141e` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `1ae979ff` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `c00c9545` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `1a7e7497` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `e75c2c17` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `7a372130` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `2a644585` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `b7ba1c6c` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `1a1867f4` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `cdcb0d1e` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `0fff3a1d` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+    - `a45d2cc7` calls HttpRequestBuilder.AddQueryParam, only if `!string.IsNullOrWhiteSpace(authToken)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:132`)
+    - `fa37e946` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:135`)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 16 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 16 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
 
 ## Scenarios
 

@@ -10,18 +10,18 @@
 ## Guesses
 
 - 🟡 6 guesses, each because: handlers found by the event's type
-  - step 2: Sends PendingReleasesUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
-  - step 2: Sends PendingReleasesUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
-  - step 2: Sends PendingReleasesUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
-  - step 2: Sends PendingReleasesUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
-  - step 2: Sends PendingReleasesUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
-  - step 2: Sends PendingReleasesUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
+  - step `46443292`: Sends PendingReleasesUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
+  - step `46443292`: Sends PendingReleasesUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
+  - step `46443292`: Sends PendingReleasesUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
+  - step `46443292`: Sends PendingReleasesUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
+  - step `46443292`: Sends PendingReleasesUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
+  - step `46443292`: Sends PendingReleasesUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643)
 
 ## Steps
 
-- 1. reads PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:641`)
-- 2. sends PendingReleasesUpdatedEvent — ends: message, PendingReleasesUpdatedEvent (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643`)
-- 3. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643`)
+- `dd593fbf` reads PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:641`)
+- `46443292` sends PendingReleasesUpdatedEvent — ends: message, PendingReleasesUpdatedEvent (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643`)
+- `dce861be` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:643`)
 
 ## Scenarios
 

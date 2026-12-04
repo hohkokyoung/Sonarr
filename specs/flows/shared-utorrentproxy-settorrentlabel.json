@@ -17,27 +17,27 @@
   "links": [
     {
       "ref": "3172916ad21d",
-      "step": 1
+      "step": "3928b39f"
     },
     {
       "ref": "3172916ad21d",
-      "step": 2
+      "step": "f6c0494a"
     },
     {
       "ref": "9c26c50b7a18",
-      "step": 3
+      "step": "d38c0b73"
     },
     {
       "ref": "d35cdbb991a4",
-      "step": 4
+      "step": "2d367b25"
     },
     {
       "ref": "d35cdbb991a4",
-      "step": 5
+      "step": "bc659d40"
     },
     {
       "ref": "34f06572ba19",
-      "step": 6
+      "step": "badb9d6a"
     }
   ],
   "name": "UTorrentProxy.SetTorrentLabel",
@@ -64,30 +64,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3928b39f",
       "ref": "7cbb3faa149e"
     },
     {
-      "n": 2,
+      "id": "f6c0494a",
       "ref": "7cbb3faa149e"
     },
     {
-      "n": 3,
+      "id": "d38c0b73",
       "ref": "310b219a4745"
     },
     {
-      "n": 4,
+      "id": "2d367b25",
       "ref": "e54a0e9d7d95"
     },
     {
-      "n": 5,
+      "id": "bc659d40",
       "ref": "e54a0e9d7d95"
     },
     {
-      "n": 6,
+      "id": "badb9d6a",
       "ref": "8ae92f7039ee"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

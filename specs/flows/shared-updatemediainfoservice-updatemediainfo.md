@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:70`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–28 in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md); each part lists their guesses and links too
+- **Shared steps:** under `ce963f0d` in [`part-1bc71207`](pieces/part-1bc71207.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,16 +14,16 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:72`)
-- 2. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:74`)
-- 3. calls VideoFileInfoReader.GetMediaInfo, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:80`)
-  - steps 4–28: the same in other flows, written once in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md), where step 1 is step 4 here
-- 29. calls MediaFileService.Update, only if `episodeFile.Id != 0` (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:91`)
-  - 30. saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:52`)
+- `90bcad2c` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:72`)
+- `a4a8f764` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:74`)
+- `ce963f0d` calls VideoFileInfoReader.GetMediaInfo, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:80`)
+  - the steps under `ce963f0d` are the same in other flows, written once in [`part-1bc71207`](pieces/part-1bc71207.md)
+- `214ab897` calls MediaFileService.Update, only if `episodeFile.Id != 0` (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:91`)
+  - `dcf0c587` saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:52`)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 3 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `ce963f0d` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 

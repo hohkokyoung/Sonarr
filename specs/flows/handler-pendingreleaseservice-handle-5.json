@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "870ee558f32d",
-      "step": 1
+      "step": "cb8340c8"
     }
   ],
   "name": "PendingReleaseService.Handle on NzbDrone.Core.Profiles.Qualities.QualityProfileUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cb8340c8",
       "ref": "00e0a806013a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

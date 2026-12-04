@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "fbcd842bec57",
-      "step": 1
+      "step": "b482f155"
     }
   ],
   "name": "DownloadMonitoringService.Handle on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b482f155",
       "ref": "bfde4da69374"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "36024c530b04",
-      "step": 1
+      "step": "1d4bf936"
     }
   ],
   "guesses": [],
@@ -26,23 +26,23 @@
   "links": [
     {
       "ref": "055f8f90efac",
-      "step": 2
+      "step": "52a3d29c"
     },
     {
       "ref": "055f8f90efac",
-      "step": 3
+      "step": "f0e44f3c"
     },
     {
       "ref": "a3f83907d5e1",
-      "step": 4
+      "step": "58c9acf4"
     },
     {
       "ref": "818322b3856a",
-      "step": 5
+      "step": "6047d7b0"
     },
     {
       "ref": "c6c7645b185f",
-      "step": 6
+      "step": "6829cfc1"
     }
   ],
   "name": "UTorrentProxy.AddTorrentFromFile",
@@ -84,30 +84,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1d4bf936",
       "ref": "bbaeb09f152e"
     },
     {
-      "n": 2,
+      "id": "52a3d29c",
       "ref": "3b490f581503"
     },
     {
-      "n": 3,
+      "id": "f0e44f3c",
       "ref": "3b490f581503"
     },
     {
-      "n": 4,
+      "id": "58c9acf4",
       "ref": "3ce635fed166"
     },
     {
-      "n": 5,
+      "id": "6047d7b0",
       "ref": "c2bfbe4866fa"
     },
     {
-      "n": 6,
+      "id": "6829cfc1",
       "ref": "6c23da4e5893"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

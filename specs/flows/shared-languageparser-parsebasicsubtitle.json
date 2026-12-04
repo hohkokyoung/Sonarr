@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "3fdf6e0e7d96",
-      "step": 2
+      "step": "e2ef81fd"
     },
     {
       "ref": "7dbb01324d23",
-      "step": 5
+      "step": "2b0147a1"
     }
   ],
   "name": "LanguageParser.ParseBasicSubtitle",
@@ -48,34 +48,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "163cef35",
       "ref": "ca03a8088c7b"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "163cef35",
+      "id": "e2ef81fd",
       "ref": "6bfc175c94d4"
     },
     {
-      "n": 3,
+      "id": "08d335b2",
       "ref": "ea7ecddd4c2c"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "08d335b2",
+      "id": "0acb72bd",
       "ref": "03e998d4b549"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "0acb72bd",
+      "id": "2b0147a1",
       "ref": "eaa4a0a5b370"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "08d335b2",
+      "id": "a909d7a1",
       "ref": "cce2e5855b38"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

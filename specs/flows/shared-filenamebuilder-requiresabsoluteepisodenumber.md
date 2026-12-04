@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:446`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md); each part lists their guesses and links too
+- **Shared steps:** under `69ed8807` in [`part-89bec8f4`](pieces/part-89bec8f4.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls NamingConfigService.GetConfig (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:448`)
-  - steps 2–5: the same in other flows, written once in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), where step 1 is step 2 here
-- 6. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:451`)
+- `69ed8807` calls NamingConfigService.GetConfig (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:448`)
+  - the steps under `69ed8807` are the same in other flows, written once in [`part-89bec8f4`](pieces/part-89bec8f4.md)
+- `f3c64220` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:451`)
 
 ## Scenarios
 

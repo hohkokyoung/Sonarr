@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:17`)
-- 2. calls NyaaRequestGenerator.GetPagedRequests (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:17`)
+- `a1daa496` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:17`)
+- `553fcd4f` calls NyaaRequestGenerator.GetPagedRequests (`src/NzbDrone.Core/Indexers/Nyaa/NyaaRequestGenerator.cs:17`)
 
 ## Scenarios
 

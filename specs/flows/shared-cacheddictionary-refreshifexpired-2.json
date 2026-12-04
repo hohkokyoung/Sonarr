@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "42288273fbec",
-      "step": 2
+      "step": "f29dacb5"
     }
   ],
   "guesses": [],
@@ -68,30 +68,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "94178e6a",
       "ref": "6bd719a80242"
     },
     {
-      "n": 2,
+      "id": "f29dacb5",
       "ref": "8c28e99286cf"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "f29dacb5",
+      "id": "7569a25d",
       "ref": "ac929751dcb2"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "7569a25d",
+      "id": "f02acf7f",
       "ref": "a62b863a3dbc"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "f29dacb5",
+      "id": "cb616ae0",
       "ref": "17cd12937c4a",
-      "sameAs": 4
+      "sameAs": "f02acf7f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:70`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–11 in [`part-31ff001e7581`](pieces/part-31ff001e7581.md); each part lists their guesses and links too
+- **Shared steps:** under `b0ce25b9` in [`part-8ac72684`](pieces/part-8ac72684.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 11: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
 
 ## Checks
 
@@ -19,20 +19,20 @@
 
 ## Steps
 
-- 1. calls RTorrentProxy.GetCommands (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:73`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:170`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:180`)
-- 4. calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:79`)
-  - steps 5–11: the same in other flows, written once in [`part-31ff001e7581`](pieces/part-31ff001e7581.md), where step 1 is step 5 here
-- 12. calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` is false — as in step 4 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:83`)
-- 13. calls XmlExtensions.GetIntResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:86`)
-  - 14. calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
-    - 15. calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
+- `76ada34c` calls RTorrentProxy.GetCommands (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:73`)
+  - `95a51571` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:170`)
+  - `83b19ca0` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:180`)
+- `b0ce25b9` calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:79`)
+  - the steps under `b0ce25b9` are the same in other flows, written once in [`part-8ac72684`](pieces/part-8ac72684.md)
+- `561ca5f0` calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` is false — as in step `b0ce25b9` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:83`)
+- `11aa1571` calls XmlExtensions.GetIntResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:86`)
+  - `e0937782` calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
+    - `ebe5f493` calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
 
 ## Early exits
 
 - throws DownloadClientException, only if `response.GetIntResponse() != 0` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:88`)
-- throws DownloadClientException, only if `faultElement != null`, in step 4 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`)
+- throws DownloadClientException, only if `faultElement != null`, in step `b0ce25b9` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`)
 
 ## Scenarios
 

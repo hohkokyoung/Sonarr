@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "ad8f0ca41c3b",
-      "step": 1
+      "step": "f01dfb35"
     },
     {
       "ref": "2a390ac88d7d",
-      "step": 2
+      "step": "d78588a5"
     },
     {
       "ref": "2a390ac88d7d",
-      "step": 3
+      "step": "b6b60f36"
     }
   ],
   "name": "QBittorrentProxyV2.BuildRequest",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f01dfb35",
       "ref": "a25cec2740b7"
     },
     {
-      "n": 2,
+      "id": "d78588a5",
       "ref": "26e2abfa797b"
     },
     {
-      "n": 3,
+      "id": "b6b60f36",
       "ref": "26e2abfa797b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

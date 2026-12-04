@@ -6,20 +6,20 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Datastore/BasicRepository.cs:276`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–14 in [`part-391703b772e9`](pieces/part-391703b772e9.md); each part lists their guesses and links too
+- **Shared steps:** under `c5ef1c6d` in [`part-898aa208`](pieces/part-898aa208.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:278`)
-- 2. calls BasicRepository.Delete (`src/NzbDrone.Core/Datastore/BasicRepository.cs:278`)
-  - 3. calls SqlBuilderExtensions.AddDeleteTemplate (`src/NzbDrone.Core/Datastore/BasicRepository.cs:283`)
-    - 4. calls SqlBuilder.AddTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:107`)
-    - 5. calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:107`)
-      - steps 6–14: the same in other flows, written once in [`part-391703b772e9`](pieces/part-391703b772e9.md), where step 1 is step 6 here
-    - 15. calls TableMapper.DeleteTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:107`)
-  - 16. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:285`)
-  - 17. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/BasicRepository.cs:287`)
-- 18. calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:278`)
+- `c2f0f598` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:278`)
+- `cb6dd1a1` calls BasicRepository.Delete (`src/NzbDrone.Core/Datastore/BasicRepository.cs:278`)
+  - `e6bed633` calls SqlBuilderExtensions.AddDeleteTemplate (`src/NzbDrone.Core/Datastore/BasicRepository.cs:283`)
+    - `306cc9a9` calls SqlBuilder.AddTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:107`)
+    - `c5ef1c6d` calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:107`)
+      - the steps under `c5ef1c6d` are the same in other flows, written once in [`part-898aa208`](pieces/part-898aa208.md)
+    - `d2671ebb` calls TableMapper.DeleteTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:107`)
+  - `12be1f01` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:285`)
+  - `0092e874` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/BasicRepository.cs:287`)
+- `b22e922b` calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:278`)
 
 ## Scenarios
 

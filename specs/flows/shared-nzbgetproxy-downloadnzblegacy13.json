@@ -17,19 +17,19 @@
   "exits": [
     {
       "ref": "fa519bba0457",
-      "step": 1
+      "step": "6d06f01e"
     },
     {
       "ref": "f3c233a430d8",
-      "step": 1
+      "step": "6d06f01e"
     },
     {
       "ref": "656d734e5e1d",
-      "step": 1
+      "step": "6d06f01e"
     },
     {
       "ref": "289c02aeeae1",
-      "step": 1
+      "step": "6d06f01e"
     }
   ],
   "guesses": [],
@@ -41,27 +41,27 @@
   "links": [
     {
       "ref": "8d0674257542",
-      "step": 3
+      "step": "45d2bd21"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 5
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 6
+      "step": "df5e773a"
     },
     {
       "ref": "f05b98dfbc75",
-      "step": 7
+      "step": "a8e4b7c9"
     },
     {
       "ref": "126887e2db3f",
-      "step": 8
+      "step": "92139d96"
     },
     {
       "ref": "204a48d1a307",
-      "step": 10
+      "step": "7682c31a"
     }
   ],
   "name": "NzbgetProxy.DownloadNzbLegacy13",
@@ -158,85 +158,85 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6d06f01e",
       "ref": "0c2fe191cf7f"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "6d06f01e",
+      "id": "eabe4762",
       "ref": "25415bc070d4"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "eabe4762",
+      "id": "45d2bd21",
       "ref": "831a61a2e3ce"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "eabe4762",
+      "id": "ed01304e",
       "ref": "d3d1380c312a"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "ed01304e",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "ed01304e",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "6d06f01e",
+      "id": "a8e4b7c9",
       "ref": "63afef74f207"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "6d06f01e",
+      "id": "92139d96",
       "ref": "e04f9588280d"
     },
     {
-      "from": 1,
-      "n": 9,
+      "from": "6d06f01e",
+      "id": "83b498f4",
       "ref": "8a02c8450715"
     },
     {
-      "from": 1,
-      "n": 10,
+      "from": "6d06f01e",
+      "id": "7682c31a",
       "ref": "e8863654f655"
     },
     {
-      "from": 1,
-      "n": 11,
+      "from": "6d06f01e",
+      "id": "8802451b",
       "ref": "829983ab5c2d"
     },
     {
-      "n": 12,
+      "id": "0337c668",
       "ref": "395c0f2de464"
     },
     {
-      "from": 12,
-      "n": 13,
+      "from": "0337c668",
+      "id": "d2723876",
       "ref": "3f558993af53",
-      "sameAs": 1
+      "sameAs": "6d06f01e"
     },
     {
-      "n": 14,
+      "id": "33e50bac",
       "ref": "1f13787bbb12"
     },
     {
-      "from": 14,
-      "n": 15,
+      "from": "33e50bac",
+      "id": "36788677",
       "ref": "c32199b5b414",
-      "sameAs": 1
+      "sameAs": "6d06f01e"
     }
   ],
   "unknowns": [
     {
       "ref": "f50750a0b9f0",
-      "step": 9
+      "step": "83b498f4"
     }
   ],
-  "version": 8
+  "version": 9
 }

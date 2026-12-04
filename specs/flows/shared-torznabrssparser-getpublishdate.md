@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:140`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-40370e351eb4`](pieces/part-40370e351eb4.md); each part lists their guesses and links too
+- **Shared steps:** under `1848d492` in [`part-eeebc027`](pieces/part-eeebc027.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,13 +14,13 @@
 
 ## Steps
 
-- 1. calls RssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:142`)
-  - steps 2–4: the same in other flows, written once in [`part-40370e351eb4`](pieces/part-40370e351eb4.md), where step 1 is step 2 here
+- `1848d492` calls RssParser.GetPublishDate (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:142`)
+  - the steps under `1848d492` are the same in other flows, written once in [`part-eeebc027`](pieces/part-eeebc027.md)
 
 ## Early exits
 
-- throws UnsupportedFeedException, only if `dateString.IsNullOrWhiteSpace()`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:200`)
-- throws an exception, only if `(FormatException e)`, in step 4 (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:53`)
+- throws UnsupportedFeedException, only if `dateString.IsNullOrWhiteSpace()`, in step `1848d492` (`src/NzbDrone.Core/Indexers/RssParser.cs:200`)
+- throws an exception, only if `(FormatException e)`, in step `34d9e2c0` (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:53`)
 
 ## Scenarios
 

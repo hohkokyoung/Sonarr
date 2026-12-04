@@ -10,13 +10,13 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CachedDictionary.Clear, Cached.Clear; which one runs depends on the ICached the call is made on at run time
-  - step 1: runs CachedDictionary.Clear
-  - step 2: runs Cached.Clear
+  - step `328d07d0`: runs CachedDictionary.Clear
+  - step `98905055`: runs Cached.Clear
 
 ## Steps
 
-- 1. runs CachedDictionary.Clear 🟡 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:106`)
-- 2. runs Cached.Clear 🟡 (`src/NzbDrone.Common/Cache/Cached.cs:112`)
+- `328d07d0` runs CachedDictionary.Clear 🟡 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:106`)
+- `98905055` runs Cached.Clear 🟡 (`src/NzbDrone.Common/Cache/Cached.cs:112`)
 
 ## Scenarios
 

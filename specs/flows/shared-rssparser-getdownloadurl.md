@@ -10,16 +10,16 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: RssParser.GetDownloadUrl, TorznabRssParser.GetDownloadUrl; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.GetDownloadUrl
-  - step 2: runs TorznabRssParser.GetDownloadUrl
+  - step `9068682d`: runs RssParser.GetDownloadUrl
+  - step `98538a75`: runs TorznabRssParser.GetDownloadUrl
 
 ## Steps
 
-- 1. runs RssParser.GetDownloadUrl 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:206`)
-- 2. runs TorznabRssParser.GetDownloadUrl 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:145`)
-  - 3. calls RssParser.GetDownloadUrl — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:147`)
-  - 4. calls RssParser.ParseUrl, only if `!Uri.IsWellFormedUriString(url, UriKind.Absolute)` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:151`)
-    - 5. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
+- `9068682d` runs RssParser.GetDownloadUrl 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:206`)
+- `98538a75` runs TorznabRssParser.GetDownloadUrl 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:145`)
+  - `9a5a7d9e` calls RssParser.GetDownloadUrl — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:147`)
+  - `10ef18fc` calls RssParser.ParseUrl, only if `!Uri.IsWellFormedUriString(url, UriKind.Absolute)` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:151`)
+    - `10d2a852` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
 
 ## Scenarios
 

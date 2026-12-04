@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:549`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-839e56f134d9`](pieces/part-839e56f134d9.md); each part lists their guesses and links too
+- **Shared steps:** under `deb0cc63` in [`part-dd03bc91`](pieces/part-dd03bc91.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DelayProfileService.AllForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:551`)
-  - steps 2–4: the same in other flows, written once in [`part-839e56f134d9`](pieces/part-839e56f134d9.md), where step 1 is step 2 here
-- 5. calls DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:552`)
+- `deb0cc63` calls DelayProfileService.AllForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:551`)
+  - the steps under `deb0cc63` are the same in other flows, written once in [`part-dd03bc91`](pieces/part-dd03bc91.md)
+- `257e0ea0` calls DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:552`)
 
 ## Scenarios
 

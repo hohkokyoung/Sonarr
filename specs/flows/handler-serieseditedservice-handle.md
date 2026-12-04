@@ -11,12 +11,12 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: a queued command matched to its job by type
-  - step 1: queues RefreshSeriesCommand, which runs later, in the background
-  - step 1: Queues the job RefreshSeriesCommand, which runs later, in the background (src/NzbDrone.Core/Tv/SeriesEditedService.cs:23)
+  - step `a66142da`: queues RefreshSeriesCommand, which runs later, in the background
+  - step `a66142da`: Queues the job RefreshSeriesCommand, which runs later, in the background (src/NzbDrone.Core/Tv/SeriesEditedService.cs:23)
 
 ## Steps
 
-- 1. queues RefreshSeriesCommand, which runs later, in the background 🟡, only if `message.Series.SeriesType != message.OldSeries.SeriesType ||
+- `a66142da` queues RefreshSeriesCommand, which runs later, in the background 🟡, only if `message.Series.SeriesType != message.OldSeries.SeriesType ||
                 message.Series.Language != message.OldSeries.Language ||
                 message.Series.SeasonType != message.OldSeries.SeasonType` (`src/NzbDrone.Core/Tv/SeriesEditedService.cs:23`)
 

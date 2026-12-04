@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ReleaseComparer.HasSameIndexer (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:31`)
+- `f9a64cc3` calls ReleaseComparer.HasSameIndexer (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
+  - `624e3c1b` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:31`)
 
 ## Scenarios
 

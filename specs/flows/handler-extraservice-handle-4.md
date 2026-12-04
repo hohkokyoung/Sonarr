@@ -7,19 +7,19 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent is sent, `src/NzbDrone.Core/Extras/ExtraService.cs:162`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent
-- **Shared steps:** 21–48 in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md); each part lists their guesses and links too
+- **Shared steps:** under `94390975` in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: MetadataService.MoveFilesAfterRename, OtherExtraService.MoveFilesAfterRename, SubtitleService.MoveFilesAfterRename; which one runs depends on the IManageExtraFiles the call is made on at run time
-  - step 4: calls MetadataService.MoveFilesAfterRename
-  - step 51: calls OtherExtraService.MoveFilesAfterRename
-  - step 60: calls SubtitleService.MoveFilesAfterRename
+  - step `29ac3518`: calls MetadataService.MoveFilesAfterRename
+  - step `7581b6fc`: calls OtherExtraService.MoveFilesAfterRename
+  - step `0a7dc4da`: calls SubtitleService.MoveFilesAfterRename
 - 🟡 4 guesses, each because: one of 4: MetadataBase.GetFilenameAfterMove, RoksboxMetadata.GetFilenameAfterMove, WdtvMetadata.GetFilenameAfterMove, XbmcMetadata.GetFilenameAfterMove; which one runs depends on the IMetadata the call is made on at run time
-  - step 8: calls MetadataBase.GetFilenameAfterMove
-  - step 9: calls RoksboxMetadata.GetFilenameAfterMove
-  - step 12: calls WdtvMetadata.GetFilenameAfterMove
-  - step 15: calls XbmcMetadata.GetFilenameAfterMove
+  - step `be601452`: calls MetadataBase.GetFilenameAfterMove
+  - step `53345038`: calls RoksboxMetadata.GetFilenameAfterMove
+  - step `13e97f9c`: calls WdtvMetadata.GetFilenameAfterMove
+  - step `43d2f110`: calls XbmcMetadata.GetFilenameAfterMove
 
 ## Checks
 
@@ -28,53 +28,53 @@
 
 ## Steps
 
-- 1. calls ExtraService.GetEpisodeFiles (`src/NzbDrone.Core/Extras/ExtraService.cs:165`)
-  - 2. calls IMediaFileService.GetFilesBySeries — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/Extras/ExtraService.cs:195`)
-  - 3. calls IEpisodeService.GetEpisodeBySeries — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Extras/ExtraService.cs:196`)
-- 4. calls MetadataService.MoveFilesAfterRename 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:169`)
-  - 5. calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:192`)
-  - 6. calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:198`)
-  - 7. calls MetadataService.GetMetadataFilesForConsumer, only if `foreach (var episodeFile in episodeFiles)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:202`)
-  - 8. calls MetadataBase.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
-  - 9. calls RoksboxMetadata.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
-    - 10. calls RoksboxMetadata.GetEpisodeImageFilename, only if `metadataFile.Type == MetadataType.EpisodeImage` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:45`)
-    - 11. calls RoksboxMetadata.GetEpisodeMetadataFilename, only if `metadataFile.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:50`)
-  - 12. calls WdtvMetadata.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
-    - 13. calls WdtvMetadata.GetEpisodeImageFilename, only if `metadataFile.Type == MetadataType.EpisodeImage` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:44`)
-    - 14. calls WdtvMetadata.GetEpisodeMetadataFilename, only if `metadataFile.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:49`)
-  - 15. calls XbmcMetadata.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
-    - 16. calls XbmcMetadata.GetEpisodeImageFilename, only if `metadataFile.Type == MetadataType.EpisodeImage` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:57`)
-    - 17. calls XbmcMetadata.GetEpisodeMetadataFilename, only if `metadataFile.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:62`)
-  - 18. calls PathExtensions.PathNotEquals, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:209`)
-    - 19. calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:52`)
-  - 20. calls DiskProviderBase.MoveFile, only if `newFileName.PathNotEquals(existingFileName)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:213`)
-    - steps 21–48: the same in other flows, written once in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md), where step 1 is step 21 here
-  - 49. calls PathExtensions.GetRelativePath, only if `newFileName.PathNotEquals(existingFileName)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:214`)
-  - 50. calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:226`)
-- 51. calls OtherExtraService.MoveFilesAfterRename 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:169`)
-  - 52. calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:67`)
-  - 53. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var extraFile in extraFilesForEpisodeFile)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:76`)
-  - 54. calls ExtraFileManager.MoveFile, only if `foreach (var extraFile in extraFilesForEpisodeFile)` (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:76`)
-    - 55. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:96`)
-    - 56. calls PathExtensions.PathNotEquals — as in step 18 (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:106`)
-    - 57. calls DiskProviderBase.MoveFile, only if `newFileName.PathNotEquals(existingFileName)` — as in step 20 (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:112`)
-    - 58. calls PathExtensions.GetRelativePath, only if `newFileName.PathNotEquals(existingFileName)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:113`)
-  - 59. calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:80`)
-- 60. calls SubtitleService.MoveFilesAfterRename 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:169`)
-  - 61. calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:73`)
-  - 62. calls SubtitleService.GetSuffix, only if `foreach (var subtitleFile in orderedGroup)` (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:95`)
-    - 63. calls IsoLanguages.Get, only if `language != Language.Unknown` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:265`)
-  - 64. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var subtitleFile in orderedGroup)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:97`)
-  - 65. calls ExtraFileManager.MoveFile, only if `foreach (var subtitleFile in orderedGroup)` — as in step 54 (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:97`)
-  - 66. calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:102`)
+- `b8ab835c` calls ExtraService.GetEpisodeFiles (`src/NzbDrone.Core/Extras/ExtraService.cs:165`)
+  - `edffe971` calls IMediaFileService.GetFilesBySeries — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/Extras/ExtraService.cs:195`)
+  - `e340e283` calls IEpisodeService.GetEpisodeBySeries — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Extras/ExtraService.cs:196`)
+- `29ac3518` calls MetadataService.MoveFilesAfterRename 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:169`)
+  - `d0d81ed7` calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:192`)
+  - `154923bb` calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:198`)
+  - `ffdea5f1` calls MetadataService.GetMetadataFilesForConsumer, only if `foreach (var episodeFile in episodeFiles)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:202`)
+  - `be601452` calls MetadataBase.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
+  - `53345038` calls RoksboxMetadata.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
+    - `3ee1d65d` calls RoksboxMetadata.GetEpisodeImageFilename, only if `metadataFile.Type == MetadataType.EpisodeImage` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:45`)
+    - `2576b12d` calls RoksboxMetadata.GetEpisodeMetadataFilename, only if `metadataFile.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:50`)
+  - `13e97f9c` calls WdtvMetadata.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
+    - `cf427831` calls WdtvMetadata.GetEpisodeImageFilename, only if `metadataFile.Type == MetadataType.EpisodeImage` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:44`)
+    - `75666b3b` calls WdtvMetadata.GetEpisodeMetadataFilename, only if `metadataFile.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:49`)
+  - `43d2f110` calls XbmcMetadata.GetFilenameAfterMove 🟡, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:206`)
+    - `e4b593ab` calls XbmcMetadata.GetEpisodeImageFilename, only if `metadataFile.Type == MetadataType.EpisodeImage` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:57`)
+    - `979e4d1e` calls XbmcMetadata.GetEpisodeMetadataFilename, only if `metadataFile.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:62`)
+  - `f6639a96` calls PathExtensions.PathNotEquals, only if `foreach (var metadataFile in metadataFilesForConsumer)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:209`)
+    - `c97e3743` calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:52`)
+  - `94390975` calls DiskProviderBase.MoveFile, only if `newFileName.PathNotEquals(existingFileName)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:213`)
+    - the steps under `94390975` are the same in other flows, written once in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md)
+  - `a9cb62c2` calls PathExtensions.GetRelativePath, only if `newFileName.PathNotEquals(existingFileName)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:214`)
+  - `079c64a3` calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:226`)
+- `7581b6fc` calls OtherExtraService.MoveFilesAfterRename 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:169`)
+  - `69b0041f` calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:67`)
+  - `69ff5a44` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var extraFile in extraFilesForEpisodeFile)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:76`)
+  - `0401f9a9` calls ExtraFileManager.MoveFile, only if `foreach (var extraFile in extraFilesForEpisodeFile)` (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:76`)
+    - `b26a28a4` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:96`)
+    - `eaa19005` calls PathExtensions.PathNotEquals — as in step `f6639a96` (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:106`)
+    - `95676853` calls DiskProviderBase.MoveFile, only if `newFileName.PathNotEquals(existingFileName)` — as in step `94390975` (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:112`)
+    - `b926a300` calls PathExtensions.GetRelativePath, only if `newFileName.PathNotEquals(existingFileName)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:113`)
+  - `b4661072` calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Others/OtherExtraService.cs:80`)
+- `0a7dc4da` calls SubtitleService.MoveFilesAfterRename 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:169`)
+  - `6e9c399f` calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:73`)
+  - `a977a44b` calls SubtitleService.GetSuffix, only if `foreach (var subtitleFile in orderedGroup)` (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:95`)
+    - `143f51b1` calls IsoLanguages.Get, only if `language != Language.Unknown` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:265`)
+  - `7f56d7b6` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var subtitleFile in orderedGroup)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:97`)
+  - `fe60b6e2` calls ExtraFileManager.MoveFile, only if `foreach (var subtitleFile in orderedGroup)` — as in step `0401f9a9` (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:97`)
+  - `d60c9049` calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Subtitles/SubtitleService.cs:102`)
 
 ## Handled errors
 
-- throws IOException, in step 20 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
-- throws FileAlreadyExistsException, in step 29 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
-- throws an exception, in step 31 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
-- throws an exception, in step 41 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
-- throws an exception, in step 41 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
+- throws IOException, in step `94390975` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
+- throws FileAlreadyExistsException, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
+- throws an exception, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:217`
 
 ## Scenarios
 

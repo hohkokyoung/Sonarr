@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "22896cb4635b",
-      "step": 1
+      "step": "08d63d16"
     }
   ],
   "name": "WebHeaderCollectionExtensions.ToNameValueCollection",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "08d63d16",
       "ref": "22635e0f35e4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

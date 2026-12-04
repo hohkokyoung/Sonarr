@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:10`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–7 in [`part-bec466c0d3e6`](pieces/part-bec466c0d3e6.md); each part lists their guesses and links too
+- **Shared steps:** under `28cd9d75` in [`part-24ed4ca3`](pieces/part-24ed4ca3.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FileExtensions.RemoveFileExtension, only if `!otherVideoFiles && downloadClientInfo != null && !downloadClientInfo.FullSeason` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:17`)
-- 2. calls PathExtensions.CleanFilePath, only if `!otherVideoFiles && downloadClientInfo != null && !downloadClientInfo.FullSeason` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:20`)
-  - steps 3–7: the same in other flows, written once in [`part-bec466c0d3e6`](pieces/part-bec466c0d3e6.md), where step 1 is step 3 here
-- 8. calls SceneChecker.IsSceneTitle, only if `!otherVideoFiles && downloadClientInfo != null && !downloadClientInfo.FullSeason` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:22`)
-  - 9. calls Parser.ParseTitle, only if `title.Contains(' ')` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/SceneChecker.cs:19`)
-- 10. calls StringExtensions.IsNotNullOrWhiteSpace, only if `SceneChecker.IsSceneTitle(fileName)` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:31`)
-- 11. calls SceneChecker.IsSceneTitle, only if `SceneChecker.IsSceneTitle(fileName)` is false (an earlier guard) — as in step 8 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:32`)
+- `6e4cc030` calls FileExtensions.RemoveFileExtension, only if `!otherVideoFiles && downloadClientInfo != null && !downloadClientInfo.FullSeason` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:17`)
+- `28cd9d75` calls PathExtensions.CleanFilePath, only if `!otherVideoFiles && downloadClientInfo != null && !downloadClientInfo.FullSeason` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:20`)
+  - the steps under `28cd9d75` are the same in other flows, written once in [`part-24ed4ca3`](pieces/part-24ed4ca3.md)
+- `765e3480` calls SceneChecker.IsSceneTitle, only if `!otherVideoFiles && downloadClientInfo != null && !downloadClientInfo.FullSeason` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:22`)
+  - `7b53545f` calls Parser.ParseTitle, only if `title.Contains(' ')` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/SceneChecker.cs:19`)
+- `3f029f8f` calls StringExtensions.IsNotNullOrWhiteSpace, only if `SceneChecker.IsSceneTitle(fileName)` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:31`)
+- `579b5efc` calls SceneChecker.IsSceneTitle, only if `SceneChecker.IsSceneTitle(fileName)` is false (an earlier guard) — as in step `765e3480` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:32`)
 
 ## Scenarios
 

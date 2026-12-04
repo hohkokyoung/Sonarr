@@ -13,14 +13,14 @@
 
 ## Steps
 
-- 1. calls DiskProviderBase.CheckFileExists (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:64`)
-  - 2. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:81`)
-  - 3. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:81`)
-  - 4. calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:83`)
+- `8779a92e` calls DiskProviderBase.CheckFileExists (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:64`)
+  - `2cece013` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:81`)
+  - `8a204d12` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:81`)
+  - `8848a351` calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:83`)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!FileExists(path)`, in step 1 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:85`)
+- throws FileNotFoundException, only if `!FileExists(path)`, in step `8779a92e` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:85`)
 
 ## Scenarios
 

@@ -9,15 +9,15 @@
 
 ## Steps
 
-- 1. calls Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:124`)
-- 2. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:125`)
-- 3. calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:126`)
-  - 4. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
-- 5. calls Parser.NormalizeEpisodeTitle — as in step 1 (`src/NzbDrone.Core/Tv/EpisodeService.cs:133`)
-- 6. calls Parser.NormalizeEpisodeTitle — as in step 1 (`src/NzbDrone.Core/Tv/EpisodeService.cs:134`)
-- 7. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
-- 8. calls Parser.NormalizeEpisodeTitle — as in step 1 (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
-- 9. calls Parser.NormalizeEpisodeTitle — as in step 1 (`src/NzbDrone.Core/Tv/EpisodeService.cs:140`)
+- `4e70d704` calls Parser.NormalizeEpisodeTitle (`src/NzbDrone.Core/Tv/EpisodeService.cs:124`)
+- `138c8d1d` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:125`)
+- `3f2d78cb` calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:126`)
+  - `8dd1a242` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:79`)
+- `98eebc38` calls Parser.NormalizeEpisodeTitle — as in step `4e70d704` (`src/NzbDrone.Core/Tv/EpisodeService.cs:133`)
+- `e0bf0be5` calls Parser.NormalizeEpisodeTitle — as in step `4e70d704` (`src/NzbDrone.Core/Tv/EpisodeService.cs:134`)
+- `2cdae76d` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
+- `e780cb64` calls Parser.NormalizeEpisodeTitle — as in step `4e70d704` (`src/NzbDrone.Core/Tv/EpisodeService.cs:139`)
+- `d9e4777a` calls Parser.NormalizeEpisodeTitle — as in step `4e70d704` (`src/NzbDrone.Core/Tv/EpisodeService.cs:140`)
 
 ## Scenarios
 

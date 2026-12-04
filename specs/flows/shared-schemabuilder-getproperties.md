@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls ReflectionExtensions.GetAttribute (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:192`)
+- `465af8f0` calls ReflectionExtensions.GetAttribute (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:192`)
 
 ## Early exits
 
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 1 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `465af8f0` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
 
 ## Scenarios
 

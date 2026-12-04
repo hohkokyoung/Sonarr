@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:999`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `_absoluteEpisodeFormatCache.Get` finds nothing stored for the key — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1002`)
+- `4d3a2b7b` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:999`)
+- `cbe1c353` calls StringExtensions.IsNotNullOrWhiteSpace, only if `_absoluteEpisodeFormatCache.Get` finds nothing stored for the key — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1002`)
 
 ## Scenarios
 

@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:139`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-5e719a1d2b2a`](pieces/part-5e719a1d2b2a.md), 12–21 in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md); each part lists their guesses and links too
+- **Shared steps:** under `176ef7d3` in [`part-2a7f11ec`](pieces/part-2a7f11ec.md), under `1a84516d` in [`part-b2b01899`](pieces/part-b2b01899.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
-  - steps 2–6: the same in other flows, written once in [`part-5e719a1d2b2a`](pieces/part-5e719a1d2b2a.md), where step 1 is step 2 here
-- 7. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-- 8. calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-  - 9. calls ManagedHttpDispatcher.GetCredentialCache (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
-    - 10. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
-  - 11. calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
-    - steps 12–21: the same in other flows, written once in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md), where step 1 is step 12 here
+- `176ef7d3` calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
+  - the steps under `176ef7d3` are the same in other flows, written once in [`part-2a7f11ec`](pieces/part-2a7f11ec.md)
+- `d926db81` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
+- `6e5cb0aa` calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
+  - `6d2a96d8` calls ManagedHttpDispatcher.GetCredentialCache (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
+    - `e39cbff0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
+  - `1a84516d` calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
+    - the steps under `1a84516d` are the same in other flows, written once in [`part-b2b01899`](pieces/part-b2b01899.md)
 
 ## Scenarios
 

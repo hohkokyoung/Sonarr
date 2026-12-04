@@ -8,7 +8,7 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerErrorButton onPress (frontend/src/Series/Edit/EditSeriesModalContent.tsx:357); MoveSeriesModal onSavePress (frontend/src/Series/Edit/EditSeriesModalContent.tsx:377)
 - **Inputs:** SeriesResource.AddOptions, SeriesResource.Added, SeriesResource.AirTime, SeriesResource.AlternateTitles, SeriesResource.AniListIds, SeriesResource.Certification, SeriesResource.CleanOriginalTitle, SeriesResource.CleanTitle, SeriesResource.Ended, SeriesResource.EpisodesChanged, SeriesResource.FirstAired, SeriesResource.Folder, SeriesResource.Folders, SeriesResource.Genres, SeriesResource.Images, SeriesResource.ImdbId, SeriesResource.IsExcluded, SeriesResource.Language, SeriesResource.LastAired, SeriesResource.MalIds, SeriesResource.MonitorNewItems, SeriesResource.Monitored, SeriesResource.Network, SeriesResource.NextAiring, SeriesResource.OriginalCountry, SeriesResource.OriginalLanguage, SeriesResource.OriginalTitle, SeriesResource.Overview, SeriesResource.Path, SeriesResource.PendingPath, SeriesResource.PreviousAiring, SeriesResource.ProfileName, SeriesResource.QualityProfileId, SeriesResource.Ratings, SeriesResource.RemotePoster, SeriesResource.RootFolderPath, SeriesResource.Runtime, SeriesResource.SeasonFolder, SeriesResource.SeasonType, SeriesResource.SeasonTypes, SeriesResource.Seasons, SeriesResource.SeriesType, SeriesResource.SortTitle, SeriesResource.Statistics, SeriesResource.Status, SeriesResource.Tags, SeriesResource.Title, SeriesResource.TitleSlug, SeriesResource.TmdbId, SeriesResource.Translations, SeriesResource.TvMazeId, SeriesResource.TvRageId, SeriesResource.TvdbId, SeriesResource.UseSceneNumbering, SeriesResource.Year
-- **Shared steps:** 2–58 in [`part-83efcf170228`](pieces/part-83efcf170228.md); each part lists their guesses and links too
+- **Shared steps:** under `1e251f40` in [`part-ae8c1fe3`](pieces/part-ae8c1fe3.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -42,14 +42,14 @@
 
 ## Steps
 
-- 1. calls useSaveSeries.saveSeries, only if `isPathChanging && !isConfirmMoveModalOpen` is false (`frontend/src/Series/Edit/EditSeriesModalContent.tsx:159`)
-  - steps 2–58: the same in other flows, written once in [`part-83efcf170228`](pieces/part-83efcf170228.md), where step 1 is step 2 here
+- `1e251f40` calls useSaveSeries.saveSeries, only if `isPathChanging && !isConfirmMoveModalOpen` is false (`frontend/src/Series/Edit/EditSeriesModalContent.tsx:159`)
+  - the steps under `1e251f40` are the same in other flows, written once in [`part-ae8c1fe3`](pieces/part-ae8c1fe3.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `frontend/src/System/Status/useSystemStatus.ts:20`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-253b8753f3e3`](pieces/part-253b8753f3e3.md); each part lists their guesses and links too
+- **Shared steps:** under `192dac89` in [`part-4db05959`](pieces/part-4db05959.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls useSystemStatus (`frontend/src/System/Status/useSystemStatus.ts:21`)
-  - steps 2–5: the same in other flows, written once in [`part-253b8753f3e3`](pieces/part-253b8753f3e3.md), where step 1 is step 2 here
+- `192dac89` calls useSystemStatus (`frontend/src/System/Status/useSystemStatus.ts:21`)
+  - the steps under `192dac89` are the same in other flows, written once in [`part-4db05959`](pieces/part-4db05959.md)
 
 ## Scenarios
 

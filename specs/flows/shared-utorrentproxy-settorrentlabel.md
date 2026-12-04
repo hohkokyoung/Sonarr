@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
-- 2. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
-- 3. calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
-- 4. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
-- 5. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
-- 6. calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:155`)
+- `3928b39f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
+- `f6c0494a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
+- `d38c0b73` calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
+- `2d367b25` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
+- `bc659d40` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
+- `badb9d6a` calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:155`)
 
 ## Scenarios
 

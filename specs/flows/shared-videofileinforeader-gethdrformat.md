@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls VideoFileInfoReader.TryGetSideData, only if `bitDepth < 10` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:250`)
-- 2. calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.DoviConfigurationRecordSideData, out var dovi)` — as in step 1 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:252`)
-- 3. calls VideoFileInfoReader.TryGetSideData, only if `PqTransferFunctions.Contains(transferFunction)` — as in step 1 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:278`)
-- 4. calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:283`)
-- 5. calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:284`)
+- `e95c376d` calls VideoFileInfoReader.TryGetSideData, only if `bitDepth < 10` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:250`)
+- `7af87f66` calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.DoviConfigurationRecordSideData, out var dovi)` — as in step `e95c376d` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:252`)
+- `e6ecac04` calls VideoFileInfoReader.TryGetSideData, only if `PqTransferFunctions.Contains(transferFunction)` — as in step `e95c376d` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:278`)
+- `cac5082e` calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step `e95c376d` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:283`)
+- `6b90694e` calls VideoFileInfoReader.TryGetSideData, only if `TryGetSideData(sideData, FFMpegCoreSideDataTypes.HdrDynamicMetadataSpmte2094, out _)` is false (an earlier guard) — as in step `e95c376d` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:284`)
 
 ## Scenarios
 

@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
-- 2. calls TmdbPersonRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
-  - 3. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
-  - 4. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
-  - 5. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
-  - 6. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:22`)
+- `92aeb1d2` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
+- `b55aa588` calls TmdbPersonRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
+  - `020ebe2d` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
+  - `ebeca883` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
+  - `d4462fd5` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
+  - `ef753632` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:22`)
 
 ## Scenarios
 

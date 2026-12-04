@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:197`)
-- 2. calls RootFolderService.GetBestRootFolderPathInternal, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:197`)
-  - 3. calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:217`)
-  - 4. calls RootFolderService.All (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:217`)
-    - 5. reads RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:67`)
-  - 6. calls OsPath.ToString, only if `possibleRootFolder == null` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:223`)
-  - 7. calls PathExtensions.GetCleanPath, only if `possibleRootFolder == null` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:223`)
-  - 8. calls PathExtensions.GetCleanPath, only if `possibleRootFolder == null` is false (an earlier guard) — as in step 7 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:226`)
+- `50af43d0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:197`)
+- `32253127` calls RootFolderService.GetBestRootFolderPathInternal, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:197`)
+  - `925e56ac` calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:217`)
+  - `13814322` calls RootFolderService.All (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:217`)
+    - `f57715e7` reads RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:67`)
+  - `a27aed5b` calls OsPath.ToString, only if `possibleRootFolder == null` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:223`)
+  - `c43f8e0d` calls PathExtensions.GetCleanPath, only if `possibleRootFolder == null` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:223`)
+  - `1fe43cce` calls PathExtensions.GetCleanPath, only if `possibleRootFolder == null` is false (an earlier guard) — as in step `c43f8e0d` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:226`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls useSettings — ends: hub, useSettings: shared code used by 15 places (`frontend/src/Settings/UI/useUiSettings.ts:26`)
+- `76abe1df` calls useSettings — ends: hub, useSettings: shared code used by 15 places (`frontend/src/Settings/UI/useUiSettings.ts:26`)
 
 ## Scenarios
 

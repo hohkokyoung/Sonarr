@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls LocalizationService.GetLocalizedString — ends: hub, LocalizationService.GetLocalizedString: shared code used by 99 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:60`)
+- `94ed9c36` calls LocalizationService.GetLocalizedString — ends: hub, LocalizationService.GetLocalizedString: shared code used by 99 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:60`)
 
 ## Scenarios
 

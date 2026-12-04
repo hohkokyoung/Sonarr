@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Extensions/PathExtensions.cs:55`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-bec466c0d3e6`](pieces/part-bec466c0d3e6.md); each part lists their guesses and links too
+- **Shared steps:** under `6edd6587` in [`part-24ed4ca3`](pieces/part-24ed4ca3.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls PathExtensions.CleanFilePath, only if `firstPath.Equals(secondPath, comparison.Value)` is false (an earlier guard) (`src/NzbDrone.Common/Extensions/PathExtensions.cs:71`)
-  - steps 2–6: the same in other flows, written once in [`part-bec466c0d3e6`](pieces/part-bec466c0d3e6.md), where step 1 is step 2 here
-- 7. calls PathExtensions.CleanFilePath, only if `firstPath.Equals(secondPath, comparison.Value)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:71`)
+- `6edd6587` calls PathExtensions.CleanFilePath, only if `firstPath.Equals(secondPath, comparison.Value)` is false (an earlier guard) (`src/NzbDrone.Common/Extensions/PathExtensions.cs:71`)
+  - the steps under `6edd6587` are the same in other flows, written once in [`part-24ed4ca3`](pieces/part-24ed4ca3.md)
+- `3a7eaecc` calls PathExtensions.CleanFilePath, only if `firstPath.Equals(secondPath, comparison.Value)` is false (an earlier guard) — as in step `6edd6587` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:71`)
 
 ## Scenarios
 

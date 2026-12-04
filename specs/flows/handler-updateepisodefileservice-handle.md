@@ -7,25 +7,25 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent, `src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:103`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent
-- **Shared steps:** 7–28 in [`part-51cdd8ecb765`](pieces/part-51cdd8ecb765.md), 30–39 in [`part-d4ce37a9dd41`](pieces/part-d4ce37a9dd41.md); each part lists their guesses and links too
+- **Shared steps:** under `165e62df` in [`part-75e38678`](pieces/part-75e38678.md), under `d6978bc1` in [`part-cdc9074b`](pieces/part-cdc9074b.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls EpisodeService.EpisodesWithFiles, only if `_configService.FileDate == FileDateType.None` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:110`)
-  - 2. calls EpisodeRepository.EpisodesWithFiles (`src/NzbDrone.Core/Tv/EpisodeService.cs:161`)
-    - 3. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:99`)
-    - 4. calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:99`)
-    - 5. calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:99`)
-    - 6. calls SqlMapperExtensions.QueryJoined (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:103`)
-      - steps 7–28: the same in other flows, written once in [`part-51cdd8ecb765`](pieces/part-51cdd8ecb765.md), where step 1 is step 7 here
-- 29. calls UpdateEpisodeFileService.ChangeFileDate, only if `foreach (var group in episodes.GroupBy(e => e.EpisodeFileId))` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:122`)
-  - steps 30–39: the same in other flows, written once in [`part-d4ce37a9dd41`](pieces/part-d4ce37a9dd41.md), where step 1 is step 30 here
-- 40. calls LoggerExtensions.ProgressDebug, only if `updated.Any()` — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:130`)
-- 41. calls LoggerExtensions.ProgressDebug, only if `updated.Any()` is false — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:134`)
+- `76b3fc6c` calls EpisodeService.EpisodesWithFiles, only if `_configService.FileDate == FileDateType.None` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:110`)
+  - `a57ee74c` calls EpisodeRepository.EpisodesWithFiles (`src/NzbDrone.Core/Tv/EpisodeService.cs:161`)
+    - `2d591d56` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:99`)
+    - `cef1f3e6` calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:99`)
+    - `52faf0e7` calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:99`)
+    - `165e62df` calls SqlMapperExtensions.QueryJoined (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:103`)
+      - the steps under `165e62df` are the same in other flows, written once in [`part-75e38678`](pieces/part-75e38678.md)
+- `d6978bc1` calls UpdateEpisodeFileService.ChangeFileDate, only if `foreach (var group in episodes.GroupBy(e => e.EpisodeFileId))` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:122`)
+  - the steps under `d6978bc1` are the same in other flows, written once in [`part-cdc9074b`](pieces/part-cdc9074b.md)
+- `57d05848` calls LoggerExtensions.ProgressDebug, only if `updated.Any()` — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:130`)
+- `25281195` calls LoggerExtensions.ProgressDebug, only if `updated.Any()` is false — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:134`)
 
 ## Early exits
 
-- throws an exception, only if `(Exception e)`, in step 20 (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:55`)
+- throws an exception, only if `(Exception e)`, in step `6cb97d47` (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:55`)
 
 ## Scenarios
 

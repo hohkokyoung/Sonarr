@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:30`)
-- 2. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:31`)
-- 3. calls ILocalizationService.GetLocalizedString, only if `invalidIndexers.Any()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:40`)
+- `eb1c96ac` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:30`)
+- `8a26e01f` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:31`)
+- `890800e9` calls ILocalizationService.GetLocalizedString, only if `invalidIndexers.Any()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:40`)
 
 ## Scenarios
 

@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:687`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-66b417b2aeb1`](pieces/part-66b417b2aeb1.md); each part lists their guesses and links too
+- **Shared steps:** under `2cc69476` in [`part-be76422e`](pieces/part-be76422e.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ParsingService.SelectSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
-  - steps 2–4: the same in other flows, written once in [`part-66b417b2aeb1`](pieces/part-66b417b2aeb1.md), where step 1 is step 2 here
-- 5. calls SeriesService.FindByImdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
-  - 6. calls SeriesRepository.FindByImdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:118`)
-    - 7. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:82`)
+- `2cc69476` calls ParsingService.SelectSeries (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
+  - the steps under `2cc69476` are the same in other flows, written once in [`part-be76422e`](pieces/part-be76422e.md)
+- `7b0a3e78` calls SeriesService.FindByImdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:689`)
+  - `b7c4b2da` calls SeriesRepository.FindByImdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:118`)
+    - `a7502e79` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:82`)
 
 ## Scenarios
 

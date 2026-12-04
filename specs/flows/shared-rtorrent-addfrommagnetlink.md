@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:82`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–13 in [`part-31ff001e7581`](pieces/part-31ff001e7581.md); each part lists their guesses and links too
+- **Shared steps:** under `b7f662d3` in [`part-8ac72684`](pieces/part-8ac72684.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 13: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
 
 ## Checks
 
@@ -19,29 +19,29 @@
 
 ## Steps
 
-- 1. calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:84`)
-- 2. calls RTorrentProxy.AddTorrentFromUrl (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:86`)
-  - 3. calls RTorrentProxy.GetCommands (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:73`)
-    - 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:170`)
-    - 5. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:180`)
-  - 6. calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:79`)
-    - steps 7–13: the same in other flows, written once in [`part-31ff001e7581`](pieces/part-31ff001e7581.md), where step 1 is step 7 here
-  - 14. calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` is false — as in step 6 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:83`)
-  - 15. calls XmlExtensions.GetIntResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:86`)
-    - 16. calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
-      - 17. calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
-- 18. calls RTorrent.WaitForTorrent (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:92`)
-  - 19. calls RTorrentProxy.HasHashTorrent, only if `for (var i = 0; i < tries; i++)` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:311`)
-    - 20. calls RTorrentProxy.ExecuteRequest — as in step 6 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:148`)
-    - 21. calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:149`)
-      - 22. calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
-        - 23. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
-    - 24. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:151`)
+- `7bb6433c` calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:84`)
+- `3974ff18` calls RTorrentProxy.AddTorrentFromUrl (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:86`)
+  - `8db7219f` calls RTorrentProxy.GetCommands (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:73`)
+    - `95a51571` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:170`)
+    - `83b19ca0` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:180`)
+  - `b7f662d3` calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:79`)
+    - the steps under `b7f662d3` are the same in other flows, written once in [`part-8ac72684`](pieces/part-8ac72684.md)
+  - `07206798` calls RTorrentProxy.ExecuteRequest, only if `settings.AddStopped` is false — as in step `b7f662d3` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:83`)
+  - `60624eb5` calls XmlExtensions.GetIntResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:86`)
+    - `e0937782` calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
+      - `ebe5f493` calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
+- `89a58ed8` calls RTorrent.WaitForTorrent (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:92`)
+  - `512e5c9f` calls RTorrentProxy.HasHashTorrent, only if `for (var i = 0; i < tries; i++)` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:311`)
+    - `69aea1a9` calls RTorrentProxy.ExecuteRequest — as in step `b7f662d3` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:148`)
+    - `3cf69104` calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:149`)
+      - `16683e41` calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
+        - `be965642` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+    - `94089baa` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:151`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `response.GetIntResponse() != 0`, in step 2 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:88`)
-- throws DownloadClientException, only if `faultElement != null`, in step 6 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`)
+- throws DownloadClientException, only if `response.GetIntResponse() != 0`, in step `3974ff18` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:88`)
+- throws DownloadClientException, only if `faultElement != null`, in step `b7f662d3` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`)
 
 ## Scenarios
 

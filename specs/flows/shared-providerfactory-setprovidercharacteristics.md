@@ -10,23 +10,23 @@
 ## Guesses
 
 - 🟡 5 guesses, each because: one of 5: ProviderFactory.SetProviderCharacteristics, DownloadClientFactory.SetProviderCharacteristics, ImportListFactory.SetProviderCharacteristics, IndexerFactory.SetProviderCharacteristics, NotificationFactory.SetProviderCharacteristics; which one runs depends on the ProviderFactory the call is made on at run time
-  - step 1: runs ProviderFactory.SetProviderCharacteristics
-  - step 2: runs DownloadClientFactory.SetProviderCharacteristics
-  - step 4: runs ImportListFactory.SetProviderCharacteristics
-  - step 6: runs IndexerFactory.SetProviderCharacteristics
-  - step 8: runs NotificationFactory.SetProviderCharacteristics
+  - step `881bab4e`: runs ProviderFactory.SetProviderCharacteristics
+  - step `c0bf123d`: runs DownloadClientFactory.SetProviderCharacteristics
+  - step `bbe9deae`: runs ImportListFactory.SetProviderCharacteristics
+  - step `37c76d41`: runs IndexerFactory.SetProviderCharacteristics
+  - step `0ce8c5aa`: runs NotificationFactory.SetProviderCharacteristics
 
 ## Steps
 
-- 1. runs ProviderFactory.SetProviderCharacteristics 🟡 — goes back to the start (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:193`)
-- 2. runs DownloadClientFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:40`)
-  - 3. calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:42`)
-- 4. runs ImportListFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:38`)
-  - 5. calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:40`)
-- 6. runs IndexerFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:55`)
-  - 7. calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:57`)
-- 8. runs NotificationFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:191`)
-  - 9. calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:193`)
+- `881bab4e` runs ProviderFactory.SetProviderCharacteristics 🟡 — goes back to the start (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:193`)
+- `c0bf123d` runs DownloadClientFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:40`)
+  - `2ee0cd9e` calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:42`)
+- `bbe9deae` runs ImportListFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:38`)
+  - `dcf21015` calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:40`)
+- `37c76d41` runs IndexerFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:55`)
+  - `3abf810a` calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:57`)
+- `0ce8c5aa` runs NotificationFactory.SetProviderCharacteristics 🟡 (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:191`)
+  - `342540f3` calls ProviderFactory.SetProviderCharacteristics — goes back to the start (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:193`)
 
 ## Scenarios
 

@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:297`)
-- 2. calls ICached.Find, only if `message.DownloadId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:302`)
-- 3. calls ICached.Remove, only if `trackedDownload is { State: TrackedDownloadState.Imported or
+- `3e2951e6` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:297`)
+- `491131bd` calls ICached.Find, only if `message.DownloadId.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:302`)
+- `75a2926a` calls ICached.Remove, only if `trackedDownload is { State: TrackedDownloadState.Imported or
                                             TrackedDownloadState.Failed or
                                             TrackedDownloadState.Ignored }` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:308`)
 

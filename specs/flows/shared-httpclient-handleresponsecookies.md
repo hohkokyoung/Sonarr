@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpClient.cs:230`)
-- 2. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpClient.cs:232`)
-- 3. calls HttpClient.AddCookiesToContainer, only if `cookieHeaders.Empty()` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:237`)
-- 4. calls ICached.Get, only if `response.Request.StoreResponseCookie` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:243`)
-- 5. calls HttpClient.AddCookiesToContainer, only if `response.Request.StoreResponseCookie` — as in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:245`)
+- `24c11612` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpClient.cs:230`)
+- `d06a7863` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpClient.cs:232`)
+- `3e195ef2` calls HttpClient.AddCookiesToContainer, only if `cookieHeaders.Empty()` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:237`)
+- `cc6a056a` calls ICached.Get, only if `response.Request.StoreResponseCookie` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:243`)
+- `e2c74fa0` calls HttpClient.AddCookiesToContainer, only if `response.Request.StoreResponseCookie` — as in step `3e195ef2` (`src/NzbDrone.Common/Http/HttpClient.cs:245`)
 
 ## Scenarios
 

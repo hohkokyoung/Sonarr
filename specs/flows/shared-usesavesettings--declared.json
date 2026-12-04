@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "26cc44ab06ec",
-      "step": 1
+      "step": "f27c93af"
     }
   ],
   "name": "useSaveSettings, where no mutation is started",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f27c93af",
       "ref": "c469b193c4a4"
     },
     {
-      "n": 2,
+      "id": "337bc79c",
       "ref": "15179ea000d1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

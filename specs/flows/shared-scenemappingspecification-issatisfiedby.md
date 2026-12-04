@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `remoteEpisode.SceneMapping == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:24`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace, only if `remoteEpisode.SceneMapping == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:27`)
-- 3. calls DownloadSpecDecision.Accept, only if `remoteEpisode.SceneMapping.SceneOrigin.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:30`)
-- 4. calls StringExtensions.IsNotNullOrWhiteSpace, only if `remoteEpisode.SceneMapping.SceneOrigin.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:37`)
-- 5. calls StringExtensions.IsNotNullOrWhiteSpace, only if `split[0] == "mixed"` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:50`)
-- 6. calls DownloadSpecDecision.Reject, only if `remoteEpisode.SceneMapping.Comment.IsNotNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:52`)
-- 7. calls DownloadSpecDecision.Reject, only if `remoteEpisode.SceneMapping.Comment.IsNotNullOrWhiteSpace()` is false — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:56`)
-- 8. calls DownloadSpecDecision.Accept, only if `remoteEpisode.SceneMapping.SceneOrigin.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:67`)
+- `5f4b5400` calls DownloadSpecDecision.Accept, only if `remoteEpisode.SceneMapping == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:24`)
+- `c30e3005` calls StringExtensions.IsNullOrWhiteSpace, only if `remoteEpisode.SceneMapping == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:27`)
+- `00d1d265` calls DownloadSpecDecision.Accept, only if `remoteEpisode.SceneMapping.SceneOrigin.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:30`)
+- `94ee1327` calls StringExtensions.IsNotNullOrWhiteSpace, only if `remoteEpisode.SceneMapping.SceneOrigin.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:37`)
+- `7fb254dc` calls StringExtensions.IsNotNullOrWhiteSpace, only if `split[0] == "mixed"` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:50`)
+- `67b2c8c1` calls DownloadSpecDecision.Reject, only if `remoteEpisode.SceneMapping.Comment.IsNotNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:52`)
+- `598c9ffd` calls DownloadSpecDecision.Reject, only if `remoteEpisode.SceneMapping.Comment.IsNotNullOrWhiteSpace()` is false — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:56`)
+- `d7d00389` calls DownloadSpecDecision.Accept, only if `remoteEpisode.SceneMapping.SceneOrigin.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:67`)
 
 ## Scenarios
 

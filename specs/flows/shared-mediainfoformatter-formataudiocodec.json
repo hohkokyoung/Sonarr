@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "c762ec92dc6b",
-      "step": 1
+      "step": "6350cf82"
     }
   ],
   "name": "MediaInfoFormatter.FormatAudioCodec",
@@ -44,29 +44,29 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6350cf82",
       "ref": "f6385ddf124e"
     },
     {
-      "n": 2,
+      "id": "84097593",
       "ref": "0c03606759e2"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "84097593",
+      "id": "c92444b5",
       "ref": "dc493798e455"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "c92444b5",
+      "id": "1f7de6b4",
       "ref": "fa345aaa6d3f"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "c92444b5",
+      "id": "d2b4a908",
       "ref": "f8391d1ed467"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

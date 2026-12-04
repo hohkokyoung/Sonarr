@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "389a4034c5bc",
-      "step": 1
+      "step": "bcbb2f2f"
     },
     {
       "ref": "9b1801e4f3f8",
-      "step": 2
+      "step": "4fe937a9"
     },
     {
       "ref": "6e82b9235283",
-      "step": 3
+      "step": "76e37007"
     },
     {
       "ref": "277ad8f58973",
-      "step": 4
+      "step": "c7bb1952"
     },
     {
       "ref": "fd605ba48216",
-      "step": 5
+      "step": "a3553141"
     }
   ],
   "name": "DownloadStationTaskProxyV1.AddTaskFromUrl",
@@ -60,26 +60,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bcbb2f2f",
       "ref": "e7a07ccf6627"
     },
     {
-      "n": 2,
+      "id": "4fe937a9",
       "ref": "7f2193a096c1"
     },
     {
-      "n": 3,
+      "id": "76e37007",
       "ref": "f71e6591e898"
     },
     {
-      "n": 4,
+      "id": "c7bb1952",
       "ref": "77c6f70a2c63"
     },
     {
-      "n": 5,
+      "id": "a3553141",
       "ref": "124a1f9f3a2d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

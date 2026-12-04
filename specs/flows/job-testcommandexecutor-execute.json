@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "0512faf018d7",
-      "step": 1
+      "step": "041ae1c2"
     },
     {
       "ref": "a9f8b5cc3dc5",
-      "step": 2
+      "step": "9cc1dba1"
     }
   ],
   "name": "NzbDrone.Core.Messaging.Commands.TestCommand",
@@ -52,14 +52,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "041ae1c2",
       "ref": "1d1968105531"
     },
     {
-      "n": 2,
+      "id": "9cc1dba1",
       "ref": "c3b6455181d3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

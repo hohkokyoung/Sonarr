@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls FanzubRequestGenerator.GetPagedRequests (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:27`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:99`)
-- 3. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:27`)
+- `d1f9c805` calls FanzubRequestGenerator.GetPagedRequests (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:27`)
+  - `8a9837b9` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:99`)
+- `f0eb8d6d` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:27`)
 
 ## Scenarios
 

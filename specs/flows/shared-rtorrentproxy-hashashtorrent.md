@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:144`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–8 in [`part-31ff001e7581`](pieces/part-31ff001e7581.md); each part lists their guesses and links too
+- **Shared steps:** under `a0e0e7fe` in [`part-8ac72684`](pieces/part-8ac72684.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
 
 ## Checks
 
@@ -18,16 +18,16 @@
 
 ## Steps
 
-- 1. calls RTorrentProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:148`)
-  - steps 2–8: the same in other flows, written once in [`part-31ff001e7581`](pieces/part-31ff001e7581.md), where step 1 is step 2 here
-- 9. calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:149`)
-  - 10. calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
-    - 11. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
-- 12. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:151`)
+- `a0e0e7fe` calls RTorrentProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:148`)
+  - the steps under `a0e0e7fe` are the same in other flows, written once in [`part-8ac72684`](pieces/part-8ac72684.md)
+- `dac1ebbd` calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:149`)
+  - `16683e41` calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
+    - `be965642` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+- `8ba79c15` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:151`)
 
 ## Handled errors
 
-- throws DownloadClientException, in step 1 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:160`, which returns false
+- throws DownloadClientException, in step `a0e0e7fe` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:160`, which returns false
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:42`)
+- `70695bb5` reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:42`)
 
 ## Scenarios
 

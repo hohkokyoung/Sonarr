@@ -9,27 +9,27 @@
 
 ## Guesses
 
-- 🟡 step 2: makes an instance of a type it is given, as IProviderConfig: one of 84: Aria2Settings, TorrentBlackholeSettings, UsenetBlackholeSettings, DelugeSettings, DownloadClientSettingsBase<TSettings>, DownloadStationSettings, FloodSettings, FreeboxDownloadSettings, HadoukenSettings, NzbVortexSettings, NzbgetSettings, PneumaticSettings, QBittorrentSettings, RQbitSettings, RTorrentSettings, SabnzbdSettings, TransmissionSettings, TriblerDownloadSettings, UTorrentSettings, PlexMetadataSettings, RoksboxMetadataSettings, WdtvMetadataSettings, XbmcMetadataSettings, AniListSettingsBase<TSettings>, AniListSettings, CustomSettings, IImportListSettings, ImportListSettingsBase<TSettings>, MyAnimeListSettings, PlexListSettings, PlexRssImportSettings, RssImportBaseSettings<TSettings>, SimklSettingsBase<TSettings>, SimklUserSettings, SonarrSettings, TmdbAccountSettings, TmdbDiscoverSettings, TmdbListSettings, TmdbPersonSettings, TmdbSettingsBase<TSettings>, TraktListSettings, TraktPopularSettings, TraktSmartListSettings, TraktSettingsBase<TSettings>, TraktUserSettings, BroadcastheNetSettings, FanzubSettings, FileListSettings, HDBitsSettings, IIndexerSettings, IPTorrentsSettings, ITorrentIndexerSettings, NewznabSettings, NyaaSettings, TorrentRssIndexerSettings, TorrentleechSettings, TorznabSettings, AppriseSettings, CustomScriptSettings, DiscordSettings, EmailSettings, MediaBrowserSettings, GotifySettings, JoinSettings, MailgunSettings, NotifiarrSettings, NotificationSettingsBase<TSettings>, NtfySettings, PlexServerSettings, ProwlSettings, PushBulletSettings, PushcutSettings, PushoverSettings, SendGridSettings, SignalSettings, SimplepushSettings, SlackSettings, SynologyIndexerSettings, TelegramSettings, TraktSettings, TwitterSettings, WebhookSettings, XbmcSettings, NullConfig; which one runs depends on the type it is given at run time
+- 🟡 step `1999171f`: makes an instance of a type it is given, as IProviderConfig: one of 84: Aria2Settings, TorrentBlackholeSettings, UsenetBlackholeSettings, DelugeSettings, DownloadClientSettingsBase<TSettings>, DownloadStationSettings, FloodSettings, FreeboxDownloadSettings, HadoukenSettings, NzbVortexSettings, NzbgetSettings, PneumaticSettings, QBittorrentSettings, RQbitSettings, RTorrentSettings, SabnzbdSettings, TransmissionSettings, TriblerDownloadSettings, UTorrentSettings, PlexMetadataSettings, RoksboxMetadataSettings, WdtvMetadataSettings, XbmcMetadataSettings, AniListSettingsBase<TSettings>, AniListSettings, CustomSettings, IImportListSettings, ImportListSettingsBase<TSettings>, MyAnimeListSettings, PlexListSettings, PlexRssImportSettings, RssImportBaseSettings<TSettings>, SimklSettingsBase<TSettings>, SimklUserSettings, SonarrSettings, TmdbAccountSettings, TmdbDiscoverSettings, TmdbListSettings, TmdbPersonSettings, TmdbSettingsBase<TSettings>, TraktListSettings, TraktPopularSettings, TraktSmartListSettings, TraktSettingsBase<TSettings>, TraktUserSettings, BroadcastheNetSettings, FanzubSettings, FileListSettings, HDBitsSettings, IIndexerSettings, IPTorrentsSettings, ITorrentIndexerSettings, NewznabSettings, NyaaSettings, TorrentRssIndexerSettings, TorrentleechSettings, TorznabSettings, AppriseSettings, CustomScriptSettings, DiscordSettings, EmailSettings, MediaBrowserSettings, GotifySettings, JoinSettings, MailgunSettings, NotifiarrSettings, NotificationSettingsBase<TSettings>, NtfySettings, PlexServerSettings, ProwlSettings, PushBulletSettings, PushcutSettings, PushoverSettings, SendGridSettings, SignalSettings, SimplepushSettings, SlackSettings, SynologyIndexerSettings, TelegramSettings, TraktSettings, TwitterSettings, WebhookSettings, XbmcSettings, NullConfig; which one runs depends on the type it is given at run time
 - 🟡 5 guesses, each because: one of 5: ProviderFactory.SetProviderCharacteristics, DownloadClientFactory.SetProviderCharacteristics, ImportListFactory.SetProviderCharacteristics, IndexerFactory.SetProviderCharacteristics, NotificationFactory.SetProviderCharacteristics; which one runs depends on the ProviderFactory the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 3: calls ProviderFactory.SetProviderCharacteristics
-  - step 4: calls DownloadClientFactory.SetProviderCharacteristics
-  - step 6: calls ImportListFactory.SetProviderCharacteristics
-  - step 8: calls IndexerFactory.SetProviderCharacteristics
-  - step 10: calls NotificationFactory.SetProviderCharacteristics
+  - step `8822299c`: calls ProviderFactory.SetProviderCharacteristics
+  - step `dda29e8e`: calls DownloadClientFactory.SetProviderCharacteristics
+  - step `273500f0`: calls ImportListFactory.SetProviderCharacteristics
+  - step `930fcf69`: calls IndexerFactory.SetProviderCharacteristics
+  - step `8964a8b5`: calls NotificationFactory.SetProviderCharacteristics
 
 ## Steps
 
-- 1. calls ProviderFactory.GetDefaultDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
-  - 2. makes an instance of a type it is given, as IProviderConfig 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:57`)
-  - 3. calls ProviderFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
-  - 4. calls DownloadClientFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
-    - 5. calls ProviderFactory.SetProviderCharacteristics — as in step 3 (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:42`)
-  - 6. calls ImportListFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
-    - 7. calls ProviderFactory.SetProviderCharacteristics — as in step 3 (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:40`)
-  - 8. calls IndexerFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
-    - 9. calls ProviderFactory.SetProviderCharacteristics — as in step 3 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:57`)
-  - 10. calls NotificationFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
-    - 11. calls ProviderFactory.SetProviderCharacteristics — as in step 3 (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:193`)
+- `38356c74` calls ProviderFactory.GetDefaultDefinitions (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
+  - `1999171f` makes an instance of a type it is given, as IProviderConfig 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:57`)
+  - `8822299c` calls ProviderFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+  - `dda29e8e` calls DownloadClientFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+    - `2ee0cd9e` calls ProviderFactory.SetProviderCharacteristics — as in step `8822299c` (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:42`)
+  - `273500f0` calls ImportListFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+    - `dcf21015` calls ProviderFactory.SetProviderCharacteristics — as in step `8822299c` (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:40`)
+  - `930fcf69` calls IndexerFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+    - `3abf810a` calls ProviderFactory.SetProviderCharacteristics — as in step `8822299c` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:57`)
+  - `8964a8b5` calls NotificationFactory.SetProviderCharacteristics 🟡, only if `foreach (var provider in _providers)` (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:61`)
+    - `342540f3` calls ProviderFactory.SetProviderCharacteristics — as in step `8822299c` (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:193`)
 
 ## Scenarios
 

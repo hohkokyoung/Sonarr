@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:221`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–16 in [`part-4a33fb0e9827`](pieces/part-4a33fb0e9827.md); each part lists their guesses and links too
+- **Shared steps:** under `cef90cb1` in [`part-89ae9286`](pieces/part-89ae9286.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 15: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -18,22 +18,22 @@
 
 ## Steps
 
-- 1. calls TriblerDownloadClient.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:225`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:252`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:257`)
-  - 4. calls TriblerDownloadClientProxy.GetConfig, only if `!Settings.TvCategory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:262`)
-    - steps 5–16: the same in other flows, written once in [`part-4a33fb0e9827`](pieces/part-4a33fb0e9827.md), where step 1 is step 5 here
-- 17. calls TriblerDownloadClientProxy.AddFromMagnetLink (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:231`)
-  - 18. calls TriblerDownloadClientProxy.GetRequestBuilder — as in step 5 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:110`)
-  - 19. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:113`)
-  - 20. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
-  - 21. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
-  - 22. calls TriblerDownloadClientProxy.ProcessRequest — as in step 13 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:116`)
+- `69563064` calls TriblerDownloadClient.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:225`)
+  - `147d51ce` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:252`)
+  - `18c6793c` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:257`)
+  - `cef90cb1` calls TriblerDownloadClientProxy.GetConfig, only if `!Settings.TvCategory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:262`)
+    - the steps under `cef90cb1` are the same in other flows, written once in [`part-89ae9286`](pieces/part-89ae9286.md)
+- `c6a77e81` calls TriblerDownloadClientProxy.AddFromMagnetLink (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:231`)
+  - `af2038d7` calls TriblerDownloadClientProxy.GetRequestBuilder — as in step `89ae9286` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:110`)
+  - `9b430073` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:113`)
+  - `2f1360b3` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
+  - `fe5c3d32` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
+  - `8b075ba4` calls TriblerDownloadClientProxy.ProcessRequest — as in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:116`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 13 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
-- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 13 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
+- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
 
 ## Scenarios
 

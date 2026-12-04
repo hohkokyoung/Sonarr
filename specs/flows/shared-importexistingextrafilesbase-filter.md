@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.IntersectBy (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:44`)
+- `90cc21e9` calls EnumerableExtensions.IntersectBy (`src/NzbDrone.Core/Extras/ImportExistingExtraFilesBase.cs:44`)
 
 ## Scenarios
 

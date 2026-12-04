@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "3338abdc5582",
-      "step": 1
+      "step": "930f42e6"
     }
   ],
   "name": "HttpRequestBuilder.Resource",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "930f42e6",
       "ref": "167b5189c6c8"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

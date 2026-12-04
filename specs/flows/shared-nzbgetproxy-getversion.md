@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:149`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–11 in [`part-8f347f917d66`](pieces/part-8f347f917d66.md); each part lists their guesses and links too
+- **Shared steps:** under `490fa36b` in [`part-eabe4762-d75645`](pieces/part-eabe4762-d75645.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
 
 ## Checks
 
@@ -19,17 +19,17 @@
 
 ## Steps
 
-- 1. calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:151`)
-  - steps 2–11: the same in other flows, written once in [`part-8f347f917d66`](pieces/part-8f347f917d66.md), where step 1 is step 2 here
-- 12. calls ICached.Set — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:153`)
-- 13. calls NzbgetProxy.GetBaseUrl — as in step 2 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:153`)
+- `490fa36b` calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:151`)
+  - the steps under `490fa36b` are the same in other flows, written once in [`part-eabe4762-d75645`](pieces/part-eabe4762-d75645.md)
+- `a1e573cd` calls ICached.Set — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:153`)
+- `750b11c8` calls NzbgetProxy.GetBaseUrl — as in step `eabe4762` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:153`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`)
-- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`)
-- throws DownloadClientException, only if `result.Error != null`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `490fa36b` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`)
+- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `490fa36b` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `490fa36b` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`)
+- throws DownloadClientException, only if `result.Error != null`, in step `490fa36b` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
 
 ## Scenarios
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:43`)
-- 2. calls SeriesRepository.PreferCleanTitleMatches (`src/NzbDrone.Core/Tv/SeriesRepository.cs:46`)
+- `731b93d8` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:43`)
+- `56a703e2` calls SeriesRepository.PreferCleanTitleMatches (`src/NzbDrone.Core/Tv/SeriesRepository.cs:46`)
 
 ## Scenarios
 

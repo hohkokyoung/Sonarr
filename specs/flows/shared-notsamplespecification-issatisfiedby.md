@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:21`)
-- 2. calls DownloadSpecDecision.Reject, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:24`)
-- 3. calls DownloadSpecDecision.Accept, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:27`)
+- `407b66ac` calls NumberExtensions.Megabytes (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:21`)
+- `ba212303` calls DownloadSpecDecision.Reject, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:24`)
+- `343e5832` calls DownloadSpecDecision.Accept, only if `subject.Release.Title.ToLower().Contains("sample") && subject.Release.Size < 70.Megabytes()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/NotSampleSpecification.cs:27`)
 
 ## Scenarios
 

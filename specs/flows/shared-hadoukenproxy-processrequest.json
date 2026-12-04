@@ -37,27 +37,27 @@
   "links": [
     {
       "ref": "e3f540dddda0",
-      "step": 1
+      "step": "da32b8f0"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 3
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 4
+      "step": "df5e773a"
     },
     {
       "ref": "bf624e8d53e6",
-      "step": 5
+      "step": "2fa548be"
     },
     {
       "ref": "a519eb2b7d89",
-      "step": 6
+      "step": "0277948d"
     },
     {
       "ref": "b45c2bbad0f9",
-      "step": 8
+      "step": "b6dae43c"
     }
   ],
   "name": "HadoukenProxy.ProcessRequest",
@@ -154,49 +154,49 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "da32b8f0",
       "ref": "4f49ba3c56da"
     },
     {
-      "n": 2,
+      "id": "7e7f1ce6",
       "ref": "dd73c90f525b"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "7e7f1ce6",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "7e7f1ce6",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "n": 5,
+      "id": "2fa548be",
       "ref": "2a361bcb5493"
     },
     {
-      "n": 6,
+      "id": "0277948d",
       "ref": "740213f84192"
     },
     {
-      "n": 7,
+      "id": "4c137a94",
       "ref": "bfae65ba120d"
     },
     {
-      "n": 8,
+      "id": "b6dae43c",
       "ref": "7d98f0d85c0c"
     },
     {
-      "n": 9,
+      "id": "7e9a45f4",
       "ref": "208a2786a9aa"
     }
   ],
   "unknowns": [
     {
       "ref": "ac198205d147",
-      "step": 7
+      "step": "4c137a94"
     }
   ],
-  "version": 8
+  "version": 9
 }

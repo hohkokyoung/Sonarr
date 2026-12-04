@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls FileExtensions.ParseUserRejectedExtensions, only if `failDownloads.Contains(FailDownloads.UserDefinedExtensions)` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:294`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:67`)
-  - 3. calls FileExtensions.ParseExtensions, only if `input.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:69`)
-    - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:55`)
-- 5. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var fileName in fileNames)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TorrentClientBase.cs:305`)
-- 6. calls BlocklistService.Block, only if `rejections.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/TorrentClientBase.cs:351`)
-  - 7. saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:98`)
+- `4edadd90` calls FileExtensions.ParseUserRejectedExtensions, only if `failDownloads.Contains(FailDownloads.UserDefinedExtensions)` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:294`)
+  - `43a25fc2` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:67`)
+  - `b0933204` calls FileExtensions.ParseExtensions, only if `input.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:69`)
+    - `3aa3db9e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:55`)
+- `6b10dd67` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var fileName in fileNames)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TorrentClientBase.cs:305`)
+- `c80c29bc` calls BlocklistService.Block, only if `rejections.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/TorrentClientBase.cs:351`)
+  - `4d6f4ae9` saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:98`)
 
 ## Early exits
 

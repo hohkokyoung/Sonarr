@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "df63f84a9088",
-      "step": 1
+      "step": "2e4c0d1f"
     }
   ],
   "name": "LocalizationService.HandleAsync on NzbDrone.Core.Configuration.Events.ConfigSavedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2e4c0d1f",
       "ref": "922576283be2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

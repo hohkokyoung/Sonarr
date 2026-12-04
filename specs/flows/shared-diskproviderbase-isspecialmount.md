@@ -10,13 +10,13 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.IsSpecialMount, DiskProvider.IsSpecialMount; which one runs depends on the DiskProviderBase the call is made on at run time
-  - step 1: runs DiskProviderBase.IsSpecialMount
-  - step 2: runs DiskProvider.IsSpecialMount
+  - step `a1f90b7d`: runs DiskProviderBase.IsSpecialMount
+  - step `35184f6b`: runs DiskProvider.IsSpecialMount
 
 ## Steps
 
-- 1. runs DiskProviderBase.IsSpecialMount 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:488`)
-- 2. runs DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:213`)
+- `a1f90b7d` runs DiskProviderBase.IsSpecialMount 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:488`)
+- `35184f6b` runs DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:213`)
 
 ## Scenarios
 

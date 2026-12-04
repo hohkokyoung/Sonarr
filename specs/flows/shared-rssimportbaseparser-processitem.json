@@ -15,11 +15,11 @@
   "guesses": [
     {
       "ref": "d5bebbcee12b",
-      "step": 1
+      "step": "6f90e379"
     },
     {
       "ref": "5cc70beca480",
-      "step": 2
+      "step": "124b77c4"
     }
   ],
   "handled": [],
@@ -30,27 +30,27 @@
   "links": [
     {
       "ref": "8c0a1f7cea7c",
-      "step": 3
+      "step": "e621c549"
     },
     {
       "ref": "88954d76452a",
-      "step": 4
+      "step": "d2cd3208"
     },
     {
       "ref": "cebd9bd9c6c9",
-      "step": 5
+      "step": "119a1b6e"
     },
     {
       "ref": "b7859660baaf",
-      "step": 6
+      "step": "d2148870"
     },
     {
       "ref": "28b711fa9dde",
-      "step": 8
+      "step": "aeae9b5c"
     },
     {
       "ref": "480130cf5e53",
-      "step": 9
+      "step": "6c575278"
     }
   ],
   "name": "RssImportBaseParser.ProcessItem",
@@ -77,50 +77,50 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "6f90e379",
       "ref": "fd57da3c8e67"
     },
     {
-      "n": 2,
+      "id": "124b77c4",
       "ref": "3fc6ab890374"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "124b77c4",
+      "id": "e621c549",
       "ref": "c173bd9a72ed"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "124b77c4",
+      "id": "d2cd3208",
       "ref": "d11e1c733af2"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "124b77c4",
+      "id": "119a1b6e",
       "ref": "d5028a4949c0"
     },
     {
-      "from": 2,
-      "n": 6,
+      "from": "124b77c4",
+      "id": "d2148870",
       "ref": "f468cb58967a"
     },
     {
-      "from": 2,
-      "n": 7,
+      "from": "124b77c4",
+      "id": "feb32cc9",
       "ref": "c106a50f1240"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "feb32cc9",
+      "id": "aeae9b5c",
       "ref": "f47e80ab05d4"
     },
     {
-      "from": 2,
-      "n": 9,
+      "from": "124b77c4",
+      "id": "6c575278",
       "ref": "dca0ed467f02"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -25,7 +25,7 @@
   "links": [
     {
       "ref": "c538a179a1c5",
-      "step": 1
+      "step": "529defbb"
     }
   ],
   "name": "TorrentBlackhole.AddFromMagnetLink",
@@ -67,14 +67,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "529defbb",
       "ref": "6b16cb2dba02"
     },
     {
-      "n": 2,
+      "id": "7b77725f",
       "ref": "d24207430fd9"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

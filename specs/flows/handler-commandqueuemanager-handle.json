@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "6bc7cd341b6d",
-      "step": 2
+      "step": "f0db45c1"
     }
   ],
   "name": "CommandQueueManager.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -48,39 +48,39 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f70a40cd",
       "ref": "3a07b7da2627"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "f70a40cd",
+      "id": "f0db45c1",
       "ref": "a85beaa0b0cc"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "f70a40cd",
+      "id": "fe2fe466",
       "ref": "3ada7c04bb17"
     },
     {
-      "n": 4,
+      "id": "821b275b",
       "ref": "25bca80b51f1"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "821b275b",
+      "id": "2f84916d",
       "ref": "b2fdd35f42c2"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "2f84916d",
+      "id": "66eb2b94",
       "ref": "31c3e350a34c"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "821b275b",
+      "id": "afd95c59",
       "ref": "02de038a24d1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

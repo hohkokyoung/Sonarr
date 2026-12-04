@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "1981d29e320c",
-      "step": 1
+      "step": "94572d0a"
     },
     {
       "ref": "9bd9de2860b4",
-      "step": 2
+      "step": "7bc4d2f5"
     }
   ],
   "name": "DiskProviderBase.WriteAllText",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "94572d0a",
       "ref": "12a351a6a1bf"
     },
     {
-      "n": 2,
+      "id": "7bc4d2f5",
       "ref": "d82b706e83ae"
     },
     {
-      "n": 3,
+      "id": "a4005a49",
       "ref": "68dfa04fb9fc"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

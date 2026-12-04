@@ -8,12 +8,12 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:299)
 - **Inputs:** DownloadClientBulkResource.Enable, DownloadClientBulkResource.Priority, DownloadClientBulkResource.RemoveCompletedDownloads, DownloadClientBulkResource.RemoveFailedDownloads, ImportListBulkResource.EnableAutomaticAdd, ImportListBulkResource.Language, ImportListBulkResource.QualityProfileId, ImportListBulkResource.RootFolderPath, ImportListBulkResource.TagExisting, IndexerBulkResource.EnableAutomaticSearch, IndexerBulkResource.EnableInteractiveSearch, IndexerBulkResource.EnableRss, IndexerBulkResource.Priority, IndexerBulkResource.SeasonSearchMaximumSingleEpisodeAge
-- **Shared steps:** 4–21 in [`part-e1452325b5eb`](pieces/part-e1452325b5eb.md); each part lists their guesses and links too
+- **Shared steps:** under `e22981ee` in [`part-5d8f3724`](pieces/part-5d8f3724.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
-- 🟡 step 2: calls useBulkDeleteIndexers: calls a value taken from useBulkDeleteIndexers's result; what it runs isn't known, so useBulkDeleteIndexers stands for it
+- 🟡 step `8f2d0ec5`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `af04a977`: calls useBulkDeleteIndexers: calls a value taken from useBulkDeleteIndexers's result; what it runs isn't known, so useBulkDeleteIndexers stands for it
 
 ## Checks
 
@@ -29,16 +29,17 @@
 
 ## Steps
 
-- 1. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:153`)
-- 2. calls useBulkDeleteIndexers 🟡 (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:153`)
-  - 3. calls DELETE {base}/api/v5/indexer/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/Indexers/useIndexers.ts:276`)
-    - steps 4–21: the same in other flows, written once in [`part-e1452325b5eb`](pieces/part-e1452325b5eb.md), where step 1 is step 4 here
+- `8f2d0ec5` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:153`)
+- `af04a977` calls useBulkDeleteIndexers 🟡 (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:153`)
+  - `b73c799c` calls DELETE {base}/api/v5/indexer/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/Indexers/useIndexers.ts:276`)
+    - `e22981ee` runs ProviderControllerBase.DeleteProviders (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:189`)
+      - the steps under `e22981ee` are the same in other flows, written once in [`part-5d8f3724`](pieces/part-5d8f3724.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

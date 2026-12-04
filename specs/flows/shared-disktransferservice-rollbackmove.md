@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/DiskTransferService.cs:410`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–30 in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md); each part lists their guesses and links too
+- **Shared steps:** under `72a23d1d` in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -15,17 +15,17 @@
 
 ## Steps
 
-- 1. calls DiskTransferService.WaitForIO (`src/NzbDrone.Common/Disk/DiskTransferService.cs:416`)
-- 2. calls DiskProviderBase.MoveFile (`src/NzbDrone.Common/Disk/DiskTransferService.cs:418`)
-  - steps 3–30: the same in other flows, written once in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md), where step 1 is step 3 here
+- `41553616` calls DiskTransferService.WaitForIO (`src/NzbDrone.Common/Disk/DiskTransferService.cs:416`)
+- `72a23d1d` calls DiskProviderBase.MoveFile (`src/NzbDrone.Common/Disk/DiskTransferService.cs:418`)
+  - the steps under `72a23d1d` are the same in other flows, written once in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md)
 
 ## Handled errors
 
-- throws IOException, in step 2 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
-- throws FileAlreadyExistsException, in step 11 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
-- throws an exception, in step 13 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
-- throws an exception, in step 23 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
-- throws an exception, in step 23 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
+- throws IOException, in step `72a23d1d` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
+- throws FileAlreadyExistsException, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
+- throws an exception, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Common/Disk/DiskTransferService.cs:420`
 
 ## Scenarios
 

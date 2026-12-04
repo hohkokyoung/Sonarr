@@ -6,25 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:26`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–24 in [`part-d59c8bba6836`](pieces/part-d59c8bba6836.md), 27–33 in [`part-5e17b3bcd788`](pieces/part-5e17b3bcd788.md); each part lists their guesses and links too
+- **Shared steps:** under `44f6adab` in [`part-432018d9-6eaf84`](pieces/part-432018d9-6eaf84.md), under `c3f8c83d` in [`part-b80c910f`](pieces/part-b80c910f.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls CustomFormatCalculationService.ParseCustomFormat, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:38`)
-  - steps 2–24: the same in other flows, written once in [`part-d59c8bba6836`](pieces/part-d59c8bba6836.md), where step 1 is step 2 here
-- 25. calls UpgradableSpecification.IsUpgradeAllowed, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:42`)
-  - 26. calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:186`)
-    - steps 27–33: the same in other flows, written once in [`part-5e17b3bcd788`](pieces/part-5e17b3bcd788.md), where step 1 is step 27 here
-  - 34. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
-  - 35. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
-  - 36. calls UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:189`)
-    - 37. calls Revision.CompareTo — as in step 33 (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
-- 38. calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.IsUpgradeAllowed(qualityProfile,
+- `44f6adab` calls CustomFormatCalculationService.ParseCustomFormat, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:38`)
+  - the steps under `44f6adab` are the same in other flows, written once in [`part-432018d9-6eaf84`](pieces/part-432018d9-6eaf84.md)
+- `1e9c3f0c` calls UpgradableSpecification.IsUpgradeAllowed, only if `file == null` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:42`)
+  - `c3f8c83d` calls QualityModelComparer.Compare (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:186`)
+    - the steps under `c3f8c83d` are the same in other flows, written once in [`part-b80c910f`](pieces/part-b80c910f.md)
+  - `e594cf3d` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
+  - `0fcfa389` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:187`)
+  - `d58537ef` calls UpgradableSpecification.IsRevisionUpgrade (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:189`)
+    - `bcaf5103` calls Revision.CompareTo — as in step `6cbb8c5f` (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `cf4c4b82` calls DownloadSpecDecision.Reject, only if `!_upgradableSpecification.IsUpgradeAllowed(qualityProfile,
                                                                file.Quality,
                                                                fileCustomFormats,
                                                                subject.ParsedEpisodeInfo.Quality,
                                                                subject.CustomFormats)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:50`)
-- 39. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:54`)
+- `edc58817` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradeAllowedSpecification.cs:54`)
 
 ## Scenarios
 

@@ -25,39 +25,39 @@
   "links": [
     {
       "ref": "963625e1c5ab",
-      "step": 2
+      "step": "1b0a270f"
     },
     {
       "ref": "275834634bb9",
-      "step": 3
+      "step": "97a1d3b1"
     },
     {
       "ref": "3b3e74a461d6",
-      "step": 4
+      "step": "e31984bf"
     },
     {
       "ref": "cefdc2b5477c",
-      "step": 5
+      "step": "b543f1de"
     },
     {
       "ref": "34320a1c8a85",
-      "step": 7
+      "step": "7d4c45b3"
     },
     {
       "ref": "811b4852796c",
-      "step": 8
+      "step": "302b7d1b"
     },
     {
       "ref": "d4fc69fe33a8",
-      "step": 10
+      "step": "4c9f5bd4"
     },
     {
       "ref": "61f70f1b0c15",
-      "step": 11
+      "step": "8116a232"
     },
     {
       "ref": "7822032d81a9",
-      "step": 13
+      "step": "ac828b68"
     }
   ],
   "name": "Deluge.AddFromMagnetLink",
@@ -99,64 +99,64 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5a39330d",
       "ref": "7cac496df273"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "5a39330d",
+      "id": "1b0a270f",
       "ref": "d587dc4c2322"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "5a39330d",
+      "id": "97a1d3b1",
       "ref": "1e53b84cfb4a"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "5a39330d",
+      "id": "e31984bf",
       "ref": "c9dea12f5c94"
     },
     {
-      "n": 5,
+      "id": "b543f1de",
       "ref": "3f4fc5df1e7d"
     },
     {
-      "n": 6,
+      "id": "728c3530",
       "ref": "a53a4d3293b2"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "728c3530",
+      "id": "7d4c45b3",
       "ref": "34d4d5ce8298"
     },
     {
-      "n": 8,
+      "id": "302b7d1b",
       "ref": "7d55aa30260d"
     },
     {
-      "n": 9,
+      "id": "79be5a64",
       "ref": "3b55065bbd50"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "79be5a64",
+      "id": "4c9f5bd4",
       "ref": "8269ddbd9cd6"
     },
     {
-      "n": 11,
+      "id": "8116a232",
       "ref": "84b118f6141f"
     },
     {
-      "n": 12,
+      "id": "528d2b40",
       "ref": "d7538e55f1b2"
     },
     {
-      "from": 12,
-      "n": 13,
+      "from": "528d2b40",
+      "id": "ac828b68",
       "ref": "50377ff65ae0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

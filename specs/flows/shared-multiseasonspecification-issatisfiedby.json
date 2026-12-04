@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "71bae52f45b8",
-      "step": 1
+      "step": "fa6696bb"
     },
     {
       "ref": "c05fc659defd",
-      "step": 2
+      "step": "ae9e2eec"
     }
   ],
   "name": "MultiSeasonSpecification.IsSatisfiedBy",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "fa6696bb",
       "ref": "d7d1a57f853f"
     },
     {
-      "n": 2,
+      "id": "ae9e2eec",
       "ref": "c02fd83363ab"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

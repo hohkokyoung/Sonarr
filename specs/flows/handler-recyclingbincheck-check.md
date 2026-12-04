@@ -7,14 +7,14 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent is sent, `src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:24`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent; NzbDrone.Core.MediaFiles.Events.EpisodeImportFailedEvent
-- **Shared steps:** 3–9 in [`part-797d991e2df3`](pieces/part-797d991e2df3.md); each part lists their guesses and links too
+- **Shared steps:** under `29335637` in [`part-c1bdc841`](pieces/part-c1bdc841.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:28`)
-- 2. calls DiskProviderBase.FolderWritable, only if `recycleBin.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:33`)
-  - steps 3–9: the same in other flows, written once in [`part-797d991e2df3`](pieces/part-797d991e2df3.md), where step 1 is step 3 here
-- 10. calls ILocalizationService.GetLocalizedString, only if `!_diskProvider.FolderWritable(recycleBin)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:38`)
+- `5917d8bf` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:28`)
+- `29335637` calls DiskProviderBase.FolderWritable, only if `recycleBin.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:33`)
+  - the steps under `29335637` are the same in other flows, written once in [`part-c1bdc841`](pieces/part-c1bdc841.md)
+- `451cfedc` calls ILocalizationService.GetLocalizedString, only if `!_diskProvider.FolderWritable(recycleBin)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:38`)
 
 ## Scenarios
 

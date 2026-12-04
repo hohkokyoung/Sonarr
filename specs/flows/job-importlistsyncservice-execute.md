@@ -7,205 +7,200 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:19`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:19)
-- **Shared steps:** 5–15 in [`part-cd9cc015d2b9`](pieces/part-cd9cc015d2b9.md), 25–34 in [`part-a19f77d478af`](pieces/part-a19f77d478af.md), 72–75 in [`part-785471d795a7`](pieces/part-785471d795a7.md), 77–80 in [`part-9d5622b7e982`](pieces/part-9d5622b7e982.md), 85–89 in [`part-e2b1f1c23e87`](pieces/part-e2b1f1c23e87.md), 96–102 in [`part-23278a7f787f`](pieces/part-23278a7f787f.md), 108–114 in [`part-4a476b862d98`](pieces/part-4a476b862d98.md), 117–119 in [`part-7061cf2627c4`](pieces/part-7061cf2627c4.md), 128–132 in [`part-337a225c3212`](pieces/part-337a225c3212.md), 163–172 in [`part-badde61a4831`](pieces/part-badde61a4831.md), 190–194 in [`part-537e1e9ae1d9`](pieces/part-537e1e9ae1d9.md), 260–264 in [`part-fd9eff2ce09d`](pieces/part-fd9eff2ce09d.md), 268–287 in [`part-28e49b614fbb`](pieces/part-28e49b614fbb.md), 291–296 in [`part-45ce3a621123`](pieces/part-45ce3a621123.md), 307–349 in [`part-54fe3944ba1c`](pieces/part-54fe3944ba1c.md), 530–532 in [`part-6f35498e3972`](pieces/part-6f35498e3972.md), 545–577 in [`part-b71d612acaf1`](pieces/part-b71d612acaf1.md), 605–608 in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), 658–662 in [`part-bf9cbb753c3a`](pieces/part-bf9cbb753c3a.md), 669–671 in [`part-690139785d40`](pieces/part-690139785d40.md), 696–698 in [`part-1d2aed3c083a`](pieces/part-1d2aed3c083a.md), 714–717 in [`part-f2136fb47135`](pieces/part-f2136fb47135.md); each part lists their guesses and links too
+- **Shared steps:** under `afbd2ab4` in [`part-394af418`](pieces/part-394af418.md), under `bee845c3` in [`part-08dfdad6-43de65`](pieces/part-08dfdad6-43de65.md), under `3411c957` in [`part-210fe175`](pieces/part-210fe175.md), under `869d6734` in [`part-28bfc6c3`](pieces/part-28bfc6c3.md), under `2e088e90` in [`part-1b306523`](pieces/part-1b306523.md), under `945141a5` in [`part-d3e55339-506eca`](pieces/part-d3e55339-506eca.md), under `cde19439` in [`part-e621c549`](pieces/part-e621c549.md), under `ba344f92` in [`part-e7aacc23`](pieces/part-e7aacc23.md), under `6acc03c2` in [`part-56575fef`](pieces/part-56575fef.md), under `a88df372` in [`part-b361ff16`](pieces/part-b361ff16.md), under `c35218f6` in [`part-a3076c76`](pieces/part-a3076c76.md), under `b909b552` in [`part-ea4460b7`](pieces/part-ea4460b7.md), under `a16cb9d4` in [`part-1d047752`](pieces/part-1d047752.md), under `e160f9f9` in [`part-c914417c`](pieces/part-c914417c.md), under `8729d0f4` in [`part-cbeaf703`](pieces/part-cbeaf703.md), under `add32349` in [`part-58ac46ae`](pieces/part-58ac46ae.md), under `c5cd616e` in [`part-06244e74`](pieces/part-06244e74.md), under `aeaea4a9` in [`part-fa69f5c2`](pieces/part-fa69f5c2.md), under `0d9de052` in [`part-4f365c77`](pieces/part-4f365c77.md), under `0e0c506f` in [`part-00218b91`](pieces/part-00218b91.md), under `f9ff9809` in [`part-de163257`](pieces/part-de163257.md), under `a856a516` in [`part-89bec8f4`](pieces/part-89bec8f4.md), under `704336c1` in [`part-65ed2a38-a5c553`](pieces/part-65ed2a38-a5c553.md), under `9b23f944` in [`part-5a0e867c`](pieces/part-5a0e867c.md), under `0b879ad2` in [`part-1eca224a`](pieces/part-1eca224a.md), under `64b14288` in [`part-11b890cf`](pieces/part-11b890cf.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 18 guesses, each because: one of 9: CustomImport.Fetch, HttpImportListBase.Fetch, AniListImportBase.Fetch, MyAnimeListImport.Fetch, PlexImport.Fetch, RssImportBase.Fetch, SimklImportBase.Fetch, TraktImportBase.Fetch, SonarrImport.Fetch; which one runs depends on the IImportList the call is made on at run time
-  - step 17: calls CustomImport.Fetch
-  - step 41: calls HttpImportListBase.Fetch
-  - step 350: calls AniListImportBase.Fetch
-  - step 369: calls MyAnimeListImport.Fetch
-  - step 393: calls PlexImport.Fetch
-  - step 409: calls RssImportBase.Fetch
-  - step 421: calls SimklImportBase.Fetch
-  - step 456: calls TraktImportBase.Fetch
-  - step 493: calls SonarrImport.Fetch
-  - step 759: calls CustomImport.Fetch
-  - step 760: calls HttpImportListBase.Fetch
-  - step 761: calls AniListImportBase.Fetch
-  - step 762: calls MyAnimeListImport.Fetch
-  - step 763: calls PlexImport.Fetch
-  - step 764: calls RssImportBase.Fetch
-  - step 765: calls SimklImportBase.Fetch
-  - step 766: calls TraktImportBase.Fetch
-  - step 767: calls SonarrImport.Fetch
+  - step `b78158a3`: calls CustomImport.Fetch
+  - step `953d9fc1`: calls HttpImportListBase.Fetch
+  - step `ddd75b9f`: calls AniListImportBase.Fetch
+  - step `57dda6b4`: calls MyAnimeListImport.Fetch
+  - step `0047a3ec`: calls PlexImport.Fetch
+  - step `1231ca17`: calls RssImportBase.Fetch
+  - step `64fd8195`: calls SimklImportBase.Fetch
+  - step `144261d9`: calls TraktImportBase.Fetch
+  - step `1eef7db4`: calls SonarrImport.Fetch
+  - step `c904940f`: calls CustomImport.Fetch
+  - step `8dcf71e8`: calls HttpImportListBase.Fetch
+  - step `cb3e29cc`: calls AniListImportBase.Fetch
+  - step `77a0b3e4`: calls MyAnimeListImport.Fetch
+  - step `a85e7665`: calls PlexImport.Fetch
+  - step `af71e242`: calls RssImportBase.Fetch
+  - step `eda28db4`: calls SimklImportBase.Fetch
+  - step `b3bac0d2`: calls TraktImportBase.Fetch
+  - step `05e004f2`: calls SonarrImport.Fetch
 - 🟡 2 guesses, each because: one of 2: HttpImportListBase.FetchItems, AniListImport.FetchItems; which one runs depends on the HttpImportListBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 42: calls HttpImportListBase.FetchItems
-  - step 186: calls AniListImport.FetchItems
+  - step `316d36b9`: calls HttpImportListBase.FetchItems
+  - step `9c815898`: calls AniListImport.FetchItems
 - 🟡 13 guesses, each because: one of 13: AniListImport.GetRequestGenerator, MyAnimeListImport.GetRequestGenerator, PlexImport.GetRequestGenerator, RssImportBase.GetRequestGenerator, SimklUserImport.GetRequestGenerator, TmdbAccountImport.GetRequestGenerator, TmdbDiscoverImport.GetRequestGenerator, TmdbListImport.GetRequestGenerator, TmdbPersonImport.GetRequestGenerator, TraktListImport.GetRequestGenerator, TraktPopularImport.GetRequestGenerator, TraktSmartListImport.GetRequestGenerator, TraktUserImport.GetRequestGenerator; which one runs depends on the HttpImportListBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 43: calls AniListImport.GetRequestGenerator
-  - step 44: calls MyAnimeListImport.GetRequestGenerator
-  - step 45: calls PlexImport.GetRequestGenerator
-  - step 46: calls RssImportBase.GetRequestGenerator
-  - step 47: calls SimklUserImport.GetRequestGenerator
-  - step 48: calls TmdbAccountImport.GetRequestGenerator
-  - step 49: calls TmdbDiscoverImport.GetRequestGenerator
-  - step 50: calls TmdbListImport.GetRequestGenerator
-  - step 51: calls TmdbPersonImport.GetRequestGenerator
-  - step 52: calls TraktListImport.GetRequestGenerator
-  - step 53: calls TraktPopularImport.GetRequestGenerator
-  - step 54: calls TraktSmartListImport.GetRequestGenerator
-  - step 55: calls TraktUserImport.GetRequestGenerator
+  - step `ed992336`: calls AniListImport.GetRequestGenerator
+  - step `0ad808ff`: calls MyAnimeListImport.GetRequestGenerator
+  - step `114aabf7`: calls PlexImport.GetRequestGenerator
+  - step `80b1de76`: calls RssImportBase.GetRequestGenerator
+  - step `535d8304`: calls SimklUserImport.GetRequestGenerator
+  - step `a62de394`: calls TmdbAccountImport.GetRequestGenerator
+  - step `e28039e3`: calls TmdbDiscoverImport.GetRequestGenerator
+  - step `65beb906`: calls TmdbListImport.GetRequestGenerator
+  - step `b7f4247b`: calls TmdbPersonImport.GetRequestGenerator
+  - step `ec1deb3e`: calls TraktListImport.GetRequestGenerator
+  - step `6f2965bc`: calls TraktPopularImport.GetRequestGenerator
+  - step `137b41de`: calls TraktSmartListImport.GetRequestGenerator
+  - step `3dacf776`: calls TraktUserImport.GetRequestGenerator
 - 🟡 13 guesses, each because: one of 13: AniListImport.GetParser, MyAnimeListImport.GetParser, PlexImport.GetParser, RssImportBase.GetParser, PlexRssImport.GetParser, SimklImportBase.GetParser, TmdbAccountImport.GetParser, TmdbDiscoverImport.GetParser, TmdbListImport.GetParser, TmdbPersonImport.GetParser, TraktImportBase.GetParser, TraktPopularImport.GetParser, TraktUserImport.GetParser; which one runs depends on the HttpImportListBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 56: calls AniListImport.GetParser
-  - step 57: calls MyAnimeListImport.GetParser
-  - step 58: calls PlexImport.GetParser
-  - step 59: calls RssImportBase.GetParser
-  - step 60: calls PlexRssImport.GetParser
-  - step 61: calls SimklImportBase.GetParser
-  - step 62: calls TmdbAccountImport.GetParser
-  - step 63: calls TmdbDiscoverImport.GetParser
-  - step 64: calls TmdbListImport.GetParser
-  - step 65: calls TmdbPersonImport.GetParser
-  - step 66: calls TraktImportBase.GetParser
-  - step 67: calls TraktPopularImport.GetParser
-  - step 68: calls TraktUserImport.GetParser
+  - step `9e6877f3`: calls AniListImport.GetParser
+  - step `36785a40`: calls MyAnimeListImport.GetParser
+  - step `e8629490`: calls PlexImport.GetParser
+  - step `99a5a99e`: calls RssImportBase.GetParser
+  - step `ce94df24`: calls PlexRssImport.GetParser
+  - step `413a96d0`: calls SimklImportBase.GetParser
+  - step `75eed32a`: calls TmdbAccountImport.GetParser
+  - step `511ff4a5`: calls TmdbDiscoverImport.GetParser
+  - step `7d837461`: calls TmdbListImport.GetParser
+  - step `351eddb8`: calls TmdbPersonImport.GetParser
+  - step `708b737e`: calls TraktImportBase.GetParser
+  - step `67dc0bf4`: calls TraktPopularImport.GetParser
+  - step `83fc9939`: calls TraktUserImport.GetParser
 - 🟡 9 guesses, each because: one of 9: AniListParser.ParseResponse, MyAnimeListParser.ParseResponse, PlexParser.ParseResponse, RssImportBaseParser.ParseResponse, SimklParser.ParseResponse, TmdbParserBase.ParseResponse, TraktParser.ParseResponse, TraktPopularParser.ParseResponse, TraktUserParser.ParseResponse; which one runs depends on the IParseImportListResponse the call is made on at run time
-  - step 76: calls AniListParser.ParseResponse
-  - step 81: calls MyAnimeListParser.ParseResponse
-  - step 84: calls PlexParser.ParseResponse
-  - step 90: calls RssImportBaseParser.ParseResponse
-  - step 127: calls SimklParser.ParseResponse
-  - step 133: calls TmdbParserBase.ParseResponse
-  - step 140: calls TraktParser.ParseResponse
-  - step 144: calls TraktPopularParser.ParseResponse
-  - step 150: calls TraktUserParser.ParseResponse
+  - step `869d6734`: calls AniListParser.ParseResponse
+  - step `0173dcf3`: calls MyAnimeListParser.ParseResponse
+  - step `2e088e90`: calls PlexParser.ParseResponse
+  - step `b9107383`: calls RssImportBaseParser.ParseResponse
+  - step `6acc03c2`: calls SimklParser.ParseResponse
+  - step `a88df372`: calls TmdbParserBase.ParseResponse
+  - step `c35218f6`: calls TraktParser.ParseResponse
+  - step `b909b552`: calls TraktPopularParser.ParseResponse
+  - step `a16cb9d4`: calls TraktUserParser.ParseResponse
 - 🟡 2 guesses, each because: one of 2: RssImportBaseParser.ProcessItem, PlexRssImportParser.ProcessItem; which one runs depends on the RssImportBaseParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 104: calls RssImportBaseParser.ProcessItem
-  - step 107: calls PlexRssImportParser.ProcessItem
-- 🟡 4 guesses, each because: one of 4: TmdbAccountParser.ParseResponse, TmdbDiscoverParser.ParseResponse, TmdbListParser.ParseResponse, TmdbPersonParser.ParseResponse; which one runs depends on the TmdbParserBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 136: calls TmdbAccountParser.ParseResponse
-  - step 137: calls TmdbDiscoverParser.ParseResponse
-  - step 138: calls TmdbListParser.ParseResponse
-  - step 139: calls TmdbPersonParser.ParseResponse
+  - step `f5623e8c`: calls RssImportBaseParser.ProcessItem
+  - step `cde19439`: calls PlexRssImportParser.ProcessItem
 - 🟡 4 guesses, each because: one of 2: ImportListBase.CleanupListItems, TraktImportBase.CleanupListItems; which one runs depends on the ImportListBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 183: calls ImportListBase.CleanupListItems
-  - step 184: calls TraktImportBase.CleanupListItems
-  - step 209: calls ImportListBase.CleanupListItems
-  - step 210: calls TraktImportBase.CleanupListItems
+  - step `8ec21e81`: calls ImportListBase.CleanupListItems
+  - step `4f2ebe8c`: calls TraktImportBase.CleanupListItems
+  - step `9964e8da`: calls ImportListBase.CleanupListItems
+  - step `1e76cdfb`: calls TraktImportBase.CleanupListItems
 - 🟡 60 guesses, each because: one of 10: AniListRequestGenerator.GetListItems, MyAnimeListRequestGenerator.GetListItems, PlexListRequestGenerator.GetListItems, RssImportRequestGenerator.GetListItems, SimklUserRequestGenerator.GetListItems, TmdbAccountRequestGenerator.GetListItems, TmdbDiscoverRequestGenerator.GetListItems, TmdbListRequestGenerator.GetListItems, TmdbPersonRequestGenerator.GetListItems, TraktRequestGeneratorBase.GetListItems; which one runs depends on the IImportListRequestGenerator the call is made on at run time
-  - step 211: calls AniListRequestGenerator.GetListItems
-  - step 216: calls MyAnimeListRequestGenerator.GetListItems
-  - step 225: calls PlexListRequestGenerator.GetListItems
-  - step 250: calls RssImportRequestGenerator.GetListItems
-  - step 253: calls SimklUserRequestGenerator.GetListItems
-  - step 257: calls TmdbAccountRequestGenerator.GetListItems
-  - step 265: calls TmdbDiscoverRequestGenerator.GetListItems
-  - step 288: calls TmdbListRequestGenerator.GetListItems
-  - step 297: calls TmdbPersonRequestGenerator.GetListItems
-  - step 304: calls TraktRequestGeneratorBase.GetListItems
-  - step 383: calls AniListRequestGenerator.GetListItems
-  - step 384: calls MyAnimeListRequestGenerator.GetListItems
-  - step 385: calls PlexListRequestGenerator.GetListItems
-  - step 386: calls RssImportRequestGenerator.GetListItems
-  - step 387: calls SimklUserRequestGenerator.GetListItems
-  - step 388: calls TmdbAccountRequestGenerator.GetListItems
-  - step 389: calls TmdbDiscoverRequestGenerator.GetListItems
-  - step 390: calls TmdbListRequestGenerator.GetListItems
-  - step 391: calls TmdbPersonRequestGenerator.GetListItems
-  - step 392: calls TraktRequestGeneratorBase.GetListItems
-  - step 399: calls AniListRequestGenerator.GetListItems
-  - step 400: calls MyAnimeListRequestGenerator.GetListItems
-  - step 401: calls PlexListRequestGenerator.GetListItems
-  - step 402: calls RssImportRequestGenerator.GetListItems
-  - step 403: calls SimklUserRequestGenerator.GetListItems
-  - step 404: calls TmdbAccountRequestGenerator.GetListItems
-  - step 405: calls TmdbDiscoverRequestGenerator.GetListItems
-  - step 406: calls TmdbListRequestGenerator.GetListItems
-  - step 407: calls TmdbPersonRequestGenerator.GetListItems
-  - step 408: calls TraktRequestGeneratorBase.GetListItems
-  - step 411: calls AniListRequestGenerator.GetListItems
-  - step 412: calls MyAnimeListRequestGenerator.GetListItems
-  - step 413: calls PlexListRequestGenerator.GetListItems
-  - step 414: calls RssImportRequestGenerator.GetListItems
-  - step 415: calls SimklUserRequestGenerator.GetListItems
-  - step 416: calls TmdbAccountRequestGenerator.GetListItems
-  - step 417: calls TmdbDiscoverRequestGenerator.GetListItems
-  - step 418: calls TmdbListRequestGenerator.GetListItems
-  - step 419: calls TmdbPersonRequestGenerator.GetListItems
-  - step 420: calls TraktRequestGeneratorBase.GetListItems
-  - step 446: calls AniListRequestGenerator.GetListItems
-  - step 447: calls MyAnimeListRequestGenerator.GetListItems
-  - step 448: calls PlexListRequestGenerator.GetListItems
-  - step 449: calls RssImportRequestGenerator.GetListItems
-  - step 450: calls SimklUserRequestGenerator.GetListItems
-  - step 451: calls TmdbAccountRequestGenerator.GetListItems
-  - step 452: calls TmdbDiscoverRequestGenerator.GetListItems
-  - step 453: calls TmdbListRequestGenerator.GetListItems
-  - step 454: calls TmdbPersonRequestGenerator.GetListItems
-  - step 455: calls TraktRequestGeneratorBase.GetListItems
-  - step 483: calls AniListRequestGenerator.GetListItems
-  - step 484: calls MyAnimeListRequestGenerator.GetListItems
-  - step 485: calls PlexListRequestGenerator.GetListItems
-  - step 486: calls RssImportRequestGenerator.GetListItems
-  - step 487: calls SimklUserRequestGenerator.GetListItems
-  - step 488: calls TmdbAccountRequestGenerator.GetListItems
-  - step 489: calls TmdbDiscoverRequestGenerator.GetListItems
-  - step 490: calls TmdbListRequestGenerator.GetListItems
-  - step 491: calls TmdbPersonRequestGenerator.GetListItems
-  - step 492: calls TraktRequestGeneratorBase.GetListItems
+  - step `616c7b22`: calls AniListRequestGenerator.GetListItems
+  - step `9fcfc013`: calls MyAnimeListRequestGenerator.GetListItems
+  - step `60b34eb1`: calls PlexListRequestGenerator.GetListItems
+  - step `32240e5f`: calls RssImportRequestGenerator.GetListItems
+  - step `e0147bf2`: calls SimklUserRequestGenerator.GetListItems
+  - step `0f437575`: calls TmdbAccountRequestGenerator.GetListItems
+  - step `b00cf90f`: calls TmdbDiscoverRequestGenerator.GetListItems
+  - step `499959ee`: calls TmdbListRequestGenerator.GetListItems
+  - step `6177c9c8`: calls TmdbPersonRequestGenerator.GetListItems
+  - step `d28d2488`: calls TraktRequestGeneratorBase.GetListItems
+  - step `23521529`: calls AniListRequestGenerator.GetListItems
+  - step `1f36131c`: calls MyAnimeListRequestGenerator.GetListItems
+  - step `d3a40883`: calls PlexListRequestGenerator.GetListItems
+  - step `12ad11ec`: calls RssImportRequestGenerator.GetListItems
+  - step `601a6746`: calls SimklUserRequestGenerator.GetListItems
+  - step `ec539e17`: calls TmdbAccountRequestGenerator.GetListItems
+  - step `f5aa4737`: calls TmdbDiscoverRequestGenerator.GetListItems
+  - step `f2f5cdfe`: calls TmdbListRequestGenerator.GetListItems
+  - step `27100a5b`: calls TmdbPersonRequestGenerator.GetListItems
+  - step `9a506d30`: calls TraktRequestGeneratorBase.GetListItems
+  - step `6f31a420`: calls AniListRequestGenerator.GetListItems
+  - step `2b444c65`: calls MyAnimeListRequestGenerator.GetListItems
+  - step `ef86cbdb`: calls PlexListRequestGenerator.GetListItems
+  - step `950d72d3`: calls RssImportRequestGenerator.GetListItems
+  - step `a0ede4de`: calls SimklUserRequestGenerator.GetListItems
+  - step `fd5cca0d`: calls TmdbAccountRequestGenerator.GetListItems
+  - step `53180fdb`: calls TmdbDiscoverRequestGenerator.GetListItems
+  - step `b0f7a826`: calls TmdbListRequestGenerator.GetListItems
+  - step `dcdc16e2`: calls TmdbPersonRequestGenerator.GetListItems
+  - step `7e0935c4`: calls TraktRequestGeneratorBase.GetListItems
+  - step `2a467d51`: calls AniListRequestGenerator.GetListItems
+  - step `a9aac354`: calls MyAnimeListRequestGenerator.GetListItems
+  - step `d8291b17`: calls PlexListRequestGenerator.GetListItems
+  - step `e565c686`: calls RssImportRequestGenerator.GetListItems
+  - step `e29742d1`: calls SimklUserRequestGenerator.GetListItems
+  - step `5a46f2c5`: calls TmdbAccountRequestGenerator.GetListItems
+  - step `cbe86746`: calls TmdbDiscoverRequestGenerator.GetListItems
+  - step `86a6b1cb`: calls TmdbListRequestGenerator.GetListItems
+  - step `b6c01dd1`: calls TmdbPersonRequestGenerator.GetListItems
+  - step `6f67ff28`: calls TraktRequestGeneratorBase.GetListItems
+  - step `ee63922d`: calls AniListRequestGenerator.GetListItems
+  - step `0709100f`: calls MyAnimeListRequestGenerator.GetListItems
+  - step `a48d524e`: calls PlexListRequestGenerator.GetListItems
+  - step `d234695d`: calls RssImportRequestGenerator.GetListItems
+  - step `d77fc6e6`: calls SimklUserRequestGenerator.GetListItems
+  - step `91af7237`: calls TmdbAccountRequestGenerator.GetListItems
+  - step `70cd5597`: calls TmdbDiscoverRequestGenerator.GetListItems
+  - step `d68872a9`: calls TmdbListRequestGenerator.GetListItems
+  - step `56c9bc5e`: calls TmdbPersonRequestGenerator.GetListItems
+  - step `29e32483`: calls TraktRequestGeneratorBase.GetListItems
+  - step `ef0bae60`: calls AniListRequestGenerator.GetListItems
+  - step `ad38bd45`: calls MyAnimeListRequestGenerator.GetListItems
+  - step `d5247974`: calls PlexListRequestGenerator.GetListItems
+  - step `596b0d21`: calls RssImportRequestGenerator.GetListItems
+  - step `31716d61`: calls SimklUserRequestGenerator.GetListItems
+  - step `fdc39ef9`: calls TmdbAccountRequestGenerator.GetListItems
+  - step `a7eeaaf6`: calls TmdbDiscoverRequestGenerator.GetListItems
+  - step `72844c71`: calls TmdbListRequestGenerator.GetListItems
+  - step `30b9268f`: calls TmdbPersonRequestGenerator.GetListItems
+  - step `189d21b0`: calls TraktRequestGeneratorBase.GetListItems
 - 🟡 4 guesses, each because: one of 2: AniListSettingsBase.Validate, AniListSettings.Validate; which one runs depends on the AniListSettingsBase the call is made on at run time
-  - step 352: calls AniListSettingsBase.Validate
-  - step 354: calls AniListSettings.Validate
-  - step 358: calls AniListSettingsBase.Validate
-  - step 359: calls AniListSettings.Validate
+  - step `535722bb`: calls AniListSettingsBase.Validate
+  - step `7df17b14`: calls AniListSettings.Validate
+  - step `8e33c5e7`: calls AniListSettingsBase.Validate
+  - step `c5b81155`: calls AniListSettings.Validate
 - 🟡 4 guesses, each because: one of 2: SimklSettingsBase.Validate, SimklUserSettings.Validate; which one runs depends on the SimklSettingsBase the call is made on at run time
-  - step 422: calls SimklSettingsBase.Validate
-  - step 424: calls SimklUserSettings.Validate
-  - step 430: calls SimklSettingsBase.Validate
-  - step 431: calls SimklUserSettings.Validate
+  - step `5ca6670d`: calls SimklSettingsBase.Validate
+  - step `76c21d57`: calls SimklUserSettings.Validate
+  - step `1711c24f`: calls SimklSettingsBase.Validate
+  - step `2775afb3`: calls SimklUserSettings.Validate
 - 🟡 10 guesses, each because: one of 5: TraktSettingsBase.Validate, TraktListSettings.Validate, TraktPopularSettings.Validate, TraktSmartListSettings.Validate, TraktUserSettings.Validate; which one runs depends on the TraktSettingsBase the call is made on at run time
-  - step 457: calls TraktSettingsBase.Validate
-  - step 459: calls TraktListSettings.Validate
-  - step 461: calls TraktPopularSettings.Validate
-  - step 463: calls TraktSmartListSettings.Validate
-  - step 465: calls TraktUserSettings.Validate
-  - step 470: calls TraktSettingsBase.Validate
-  - step 471: calls TraktListSettings.Validate
-  - step 472: calls TraktPopularSettings.Validate
-  - step 473: calls TraktSmartListSettings.Validate
-  - step 474: calls TraktUserSettings.Validate
+  - step `c3755a5d`: calls TraktSettingsBase.Validate
+  - step `bca1a917`: calls TraktListSettings.Validate
+  - step `911b2366`: calls TraktPopularSettings.Validate
+  - step `b4aa6845`: calls TraktSmartListSettings.Validate
+  - step `055a45cb`: calls TraktUserSettings.Validate
+  - step `ab821f99`: calls TraktSettingsBase.Validate
+  - step `1d455a56`: calls TraktListSettings.Validate
+  - step `d47f6ddc`: calls TraktPopularSettings.Validate
+  - step `0f6b52c3`: calls TraktSmartListSettings.Validate
+  - step `9350273a`: calls TraktUserSettings.Validate
 - 🟡 2 guesses, each because: a navigation collection's Add or Remove read as a save
-  - step 509: saves ImportListItems
-  - step 768: saves ImportListItems
-- 🟡 step 517: saves ImportListItems: a repository method read as a save or read by its name
+  - step `e5ea0cd1`: saves ImportListItems
+  - step `fb83863a`: saves ImportListItems
+- 🟡 step `4754c41f`: saves ImportListItems: a repository method read as a save or read by its name
 - 🟡 11 guesses, each because: one of 11: GenreSpecification.IsSatisfiedByWithoutNegate, MonitoredSpecification.IsSatisfiedByWithoutNegate, NetworkSpecification.IsSatisfiedByWithoutNegate, OriginalCountrySpecification.IsSatisfiedByWithoutNegate, OriginalLanguageSpecification.IsSatisfiedByWithoutNegate, QualityProfileSpecification.IsSatisfiedByWithoutNegate, RootFolderSpecification.IsSatisfiedByWithoutNegate, SeriesTypeSpecification.IsSatisfiedByWithoutNegate, StatusSpecification.IsSatisfiedByWithoutNegate, TagSpecification.IsSatisfiedByWithoutNegate, YearSpecification.IsSatisfiedByWithoutNegate; which one runs depends on the AutoTaggingSpecificationBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 727: calls GenreSpecification.IsSatisfiedByWithoutNegate
-  - step 729: calls MonitoredSpecification.IsSatisfiedByWithoutNegate
-  - step 730: calls NetworkSpecification.IsSatisfiedByWithoutNegate
-  - step 732: calls OriginalCountrySpecification.IsSatisfiedByWithoutNegate
-  - step 734: calls OriginalLanguageSpecification.IsSatisfiedByWithoutNegate
-  - step 735: calls QualityProfileSpecification.IsSatisfiedByWithoutNegate
-  - step 736: calls RootFolderSpecification.IsSatisfiedByWithoutNegate
-  - step 738: calls SeriesTypeSpecification.IsSatisfiedByWithoutNegate
-  - step 739: calls StatusSpecification.IsSatisfiedByWithoutNegate
-  - step 740: calls TagSpecification.IsSatisfiedByWithoutNegate
-  - step 741: calls YearSpecification.IsSatisfiedByWithoutNegate
+  - step `6cfff532`: calls GenreSpecification.IsSatisfiedByWithoutNegate
+  - step `25bb17fb`: calls MonitoredSpecification.IsSatisfiedByWithoutNegate
+  - step `4d794059`: calls NetworkSpecification.IsSatisfiedByWithoutNegate
+  - step `eac2e156`: calls OriginalCountrySpecification.IsSatisfiedByWithoutNegate
+  - step `07340601`: calls OriginalLanguageSpecification.IsSatisfiedByWithoutNegate
+  - step `3e30eeba`: calls QualityProfileSpecification.IsSatisfiedByWithoutNegate
+  - step `9fa5e6b5`: calls RootFolderSpecification.IsSatisfiedByWithoutNegate
+  - step `62dcb2d9`: calls SeriesTypeSpecification.IsSatisfiedByWithoutNegate
+  - step `b800e4c1`: calls StatusSpecification.IsSatisfiedByWithoutNegate
+  - step `c609bb01`: calls TagSpecification.IsSatisfiedByWithoutNegate
+  - step `f36cf46a`: calls YearSpecification.IsSatisfiedByWithoutNegate
 - 🟡 2 guesses, each because: a queued command matched to its job by type
-  - step 745: queues BulkMoveSeriesCommand, which runs later, in the background
-  - step 745: Queues the job BulkMoveSeriesCommand, which runs later, in the background (src/NzbDrone.Core/Tv/SeriesService.cs:319)
+  - step `6dd6a576`: queues BulkMoveSeriesCommand, which runs later, in the background
+  - step `6dd6a576`: Queues the job BulkMoveSeriesCommand, which runs later, in the background (src/NzbDrone.Core/Tv/SeriesService.cs:319)
 - 🟡 6 guesses, each because: handlers found by the event's type
-  - step 678: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:488)
-  - step 678: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:488)
-  - step 678: Sends SeriesBulkEditedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:488)
-  - step 744: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:315)
-  - step 744: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:315)
-  - step 744: Sends SeriesBulkEditedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:315)
+  - step `9a73a251`: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:488)
+  - step `9a73a251`: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:488)
+  - step `9a73a251`: Sends SeriesBulkEditedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:488)
+  - step `dad43946`: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:315)
+  - step `dad43946`: Sends SeriesBulkEditedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:315)
+  - step `dad43946`: Sends SeriesBulkEditedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:315)
 
 ## Can't be followed
 
-- ❓ step 35: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
-- ❓ step 75: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
-- ❓ step 365: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90`)
-- ❓ step 380: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100`)
-- ❓ step 437: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174`)
-- ❓ step 444: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108`)
-- ❓ step 480: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138`)
-- ❓ step 503: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-- ❓ step 552: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:54`)
-- ❓ step 573: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/DailySeries/DailySeriesDataProxy.cs:36`)
-- ❓ step 586: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153`)
+- ❓ step `98c958cc`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
+- ❓ step `b8c3e6fa`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- ❓ step `6a902167`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90`)
+- ❓ step `4d1c12d3`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100`)
+- ❓ step `6fff3f91`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174`)
+- ❓ step `92fbaa9d`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108`)
+- ❓ step `be654be1`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138`)
+- ❓ step `bef3ff31`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+- ❓ step `3f4eabcd`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:54`)
+- ❓ step `9f327931`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/DailySeries/DailySeriesDataProxy.cs:36`)
+- ❓ step `49191808`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153`)
 
 ## Checks
 
@@ -284,641 +279,623 @@
 
 ## Steps
 
-- 1. calls ImportListSyncService.SyncList, only if `message.DefinitionId.HasValue` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:439`)
-  - 2. calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:109`)
-  - 3. calls FetchAndParseImportListService.FetchSingleList (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:111`)
-    - 4. calls ProviderFactory.GetInstance (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:109`)
-      - steps 5–15: the same in other flows, written once in [`part-cd9cc015d2b9`](pieces/part-cd9cc015d2b9.md), where step 1 is step 5 here
-    - 16. calls TaskExtensions.LogExceptions, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:122`)
-    - 17. calls CustomImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 18. calls CustomImportProxy.GetSeries (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:40`)
-        - 19. calls CustomImportProxy.Execute (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:38`)
-          - 20. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:69`)
-          - 21. calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:75`)
-          - 22. calls HttpRequestBuilder.AllowRedirect, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:75`)
-          - 23. calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:75`)
-          - 24. calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
-            - steps 25–34: the same in other flows, written once in [`part-a19f77d478af`](pieces/part-a19f77d478af.md), where step 1 is step 25 here
-          - 35. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
-          - 36. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:77`)
-      - 37. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var item in remoteSeries)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:46`)
-      - 38. calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:53`)
-      - 39. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:60`)
-      - 40. calls ImportListBase.CleanupListItems (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:63`)
-    - 41. calls HttpImportListBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 42. calls HttpImportListBase.FetchItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 43. calls AniListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 44. calls MyAnimeListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 45. calls PlexImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 46. calls RssImportBase.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 47. calls SimklUserImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 48. calls TmdbAccountImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 49. calls TmdbDiscoverImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 50. calls TmdbListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 51. calls TmdbPersonImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 52. calls TraktListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 53. calls TraktPopularImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 54. calls TraktSmartListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 55. calls TraktUserImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
-        - 56. calls AniListImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 57. calls MyAnimeListImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 58. calls PlexImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 59. calls RssImportBase.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 60. calls PlexRssImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 61. calls SimklImportBase.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 62. calls TmdbAccountImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 63. calls TmdbDiscoverImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 64. calls TmdbListImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 65. calls TmdbPersonImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 66. calls TraktImportBase.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 67. calls TraktPopularImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 68. calls TraktUserImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
-        - 69. calls ImportListPageableRequestChain.GetTier, only if `for (var i = 0; i < pageableRequestChain.Tiers; i++)` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:61`)
-        - 70. calls HttpImportListBase.FetchPage, only if `foreach (var request in pageableRequest)` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:71`)
-          - 71. calls HttpImportListBase.FetchImportListResponse (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:188`)
-            - steps 72–75: the same in other flows, written once in [`part-785471d795a7`](pieces/part-785471d795a7.md), where step 1 is step 72 here
-          - 76. calls AniListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - steps 77–80: the same in other flows, written once in [`part-9d5622b7e982`](pieces/part-9d5622b7e982.md), where step 1 is step 77 here
-          - 81. calls MyAnimeListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - 82. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:17`)
-            - 83. calls EnumerableExtensions.AddIfNotNull, only if `show.ListStatus.Score < _settings.MinimumScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:28`)
-          - 84. calls PlexParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - steps 85–89: the same in other flows, written once in [`part-e2b1f1c23e87`](pieces/part-e2b1f1c23e87.md), where step 1 is step 85 here
-          - 90. calls RssImportBaseParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - 91. calls RssImportBaseParser.PreProcess (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:30`)
-            - 92. calls RssImportBaseParser.LoadXmlDocument, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:35`)
-              - 93. calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:83`)
-              - 94. calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:84`)
-              - 95. calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:95`)
-                - steps 96–102: the same in other flows, written once in [`part-23278a7f787f`](pieces/part-23278a7f787f.md), where step 1 is step 96 here
-            - 103. calls RssImportBaseParser.GetItems, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:36`)
-            - 104. calls RssImportBaseParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
-              - 105. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:124`)
-              - 106. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:127`)
-            - 107. calls PlexRssImportParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
-              - steps 108–114: the same in other flows, written once in [`part-4a476b862d98`](pieces/part-4a476b862d98.md), where step 1 is step 108 here
-            - 115. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:44`)
-            - 116. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:48`)
-              - steps 117–119: the same in other flows, written once in [`part-7061cf2627c4`](pieces/part-7061cf2627c4.md), where step 1 is step 117 here
-            - 120. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
-              - 121. calls ExceptionExtensions.AddData — as in step 117 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
-            - 122. calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
-              - 123. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
-            - 124. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 116 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:54`)
-            - 125. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 120 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
-            - 126. calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step 122 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
-          - 127. calls SimklParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - steps 128–132: the same in other flows, written once in [`part-337a225c3212`](pieces/part-337a225c3212.md), where step 1 is step 128 here
-          - 133. calls TmdbParserBase.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - 134. calls TmdbParserBase.PreProcess (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:20`)
-            - 135. calls STJson.Deserialize, only if `!PreProcess(importListResponse)` is false (an earlier guard) — as in step 79 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:25`)
-            - 136. calls TmdbAccountParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-            - 137. calls TmdbDiscoverParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-            - 138. calls TmdbListParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-            - 139. calls TmdbPersonParser.ParseResponse 🟡, only if `!PreProcess(importListResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:26`)
-          - 140. calls TraktParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - 141. calls TraktParser.PreProcess (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:20`)
-            - 142. calls STJson.Deserialize, only if `!PreProcess(_importResponse)` is false (an earlier guard) — as in step 79 (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:25`)
-            - 143. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var traktResponse in traktResponses)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:35`)
-          - 144. calls TraktPopularParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - 145. calls TraktParser.PreProcess — as in step 141 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:21`)
-            - 146. calls STJson.Deserialize, only if `_settings.TraktListType` — as in step 79 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:28`)
-            - 147. calls EnumerableExtensions.SelectList, only if `_settings.TraktListType` (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:29`)
-            - 148. calls STJson.Deserialize, only if `_settings.TraktListType` — as in step 79 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:29`)
-            - 149. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var series in traktSeries)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:40`)
-          - 150. calls TraktUserParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
-            - 151. calls TraktParser.PreProcess — as in step 141 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:25`)
-            - 152. calls STJson.Deserialize, only if `_settings.TraktListType == (int)TraktUserListType.UserWatchedList` — as in step 79 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:34`)
-            - 153. calls EnumerableExtensions.SelectList, only if `_settings.TraktWatchedListType` — as in step 147 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:39`)
-            - 154. calls EnumerableExtensions.SelectList, only if `_settings.TraktWatchedListType` — as in step 147 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:42`)
-            - 155. calls EnumerableExtensions.SelectList, only if `_settings.TraktWatchedListType` — as in step 147 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:45`)
-            - 156. calls EnumerableExtensions.SelectList, only if `_settings.TraktListType == (int)TraktUserListType.UserWatchedList` is false — as in step 147 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:51`)
-            - 157. calls STJson.Deserialize, only if `_settings.TraktListType == (int)TraktUserListType.UserWatchedList` is false — as in step 79 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:51`)
-            - 158. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var series in traktSeries)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:62`)
-        - 159. calls HttpImportListBase.IsFullPage, only if `pagedReleases.Count >= MaxNumResultsPerQuery` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:80`)
-        - 160. calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:95`)
-        - 161. calls ProviderStatusServiceBase.RecordConnectionFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
+- `edfca95c` calls ImportListSyncService.SyncList, only if `message.DefinitionId.HasValue` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:439`)
+  - `e7ab9cd7` calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:109`)
+  - `9950b8f0` calls FetchAndParseImportListService.FetchSingleList (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:111`)
+    - `afbd2ab4` calls ProviderFactory.GetInstance (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:109`)
+      - the steps under `afbd2ab4` are the same in other flows, written once in [`part-394af418`](pieces/part-394af418.md)
+    - `261193ed` calls TaskExtensions.LogExceptions, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:122`)
+    - `b78158a3` calls CustomImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `82585314` calls CustomImportProxy.GetSeries (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:40`)
+        - `498e6b84` calls CustomImportProxy.Execute (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:38`)
+          - `1f77c23f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:69`)
+          - `4a9a45d1` calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:75`)
+          - `0efda703` calls HttpRequestBuilder.AllowRedirect, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:75`)
+          - `3c42b78c` calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:75`)
+          - `bee845c3` calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
+            - the steps under `bee845c3` are the same in other flows, written once in [`part-08dfdad6-43de65`](pieces/part-08dfdad6-43de65.md)
+          - `98c958cc` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
+          - `c490914d` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `settings.BaseUrl.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:77`)
+      - `6a5137fb` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var item in remoteSeries)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:46`)
+      - `00d48e76` calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:53`)
+      - `6a9bd471` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:60`)
+      - `b9d5117b` calls ImportListBase.CleanupListItems (`src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:63`)
+    - `953d9fc1` calls HttpImportListBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `316d36b9` calls HttpImportListBase.FetchItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `ed992336` calls AniListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `0ad808ff` calls MyAnimeListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `114aabf7` calls PlexImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `80b1de76` calls RssImportBase.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `535d8304` calls SimklUserImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `a62de394` calls TmdbAccountImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `e28039e3` calls TmdbDiscoverImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `65beb906` calls TmdbListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `b7f4247b` calls TmdbPersonImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `ec1deb3e` calls TraktListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `6f2965bc` calls TraktPopularImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `137b41de` calls TraktSmartListImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `3dacf776` calls TraktUserImport.GetRequestGenerator 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:54`)
+        - `9e6877f3` calls AniListImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `36785a40` calls MyAnimeListImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `e8629490` calls PlexImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `99a5a99e` calls RssImportBase.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `ce94df24` calls PlexRssImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `413a96d0` calls SimklImportBase.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `75eed32a` calls TmdbAccountImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `511ff4a5` calls TmdbDiscoverImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `7d837461` calls TmdbListImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `351eddb8` calls TmdbPersonImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `708b737e` calls TraktImportBase.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `67dc0bf4` calls TraktPopularImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `83fc9939` calls TraktUserImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:55`)
+        - `70b8d1f4` calls ImportListPageableRequestChain.GetTier, only if `for (var i = 0; i < pageableRequestChain.Tiers; i++)` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:61`)
+        - `fa27bcec` calls HttpImportListBase.FetchPage, only if `foreach (var request in pageableRequest)` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:71`)
+          - `3411c957` calls HttpImportListBase.FetchImportListResponse (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:188`)
+            - the steps under `3411c957` are the same in other flows, written once in [`part-210fe175`](pieces/part-210fe175.md)
+          - `869d6734` calls AniListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `869d6734` are the same in other flows, written once in [`part-28bfc6c3`](pieces/part-28bfc6c3.md)
+          - `0173dcf3` calls MyAnimeListParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - `fc1dadfa` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:17`)
+            - `b332e82b` calls EnumerableExtensions.AddIfNotNull, only if `show.ListStatus.Score < _settings.MinimumScore` is false (an earlier guard) — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListParser.cs:28`)
+          - `2e088e90` calls PlexParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `2e088e90` are the same in other flows, written once in [`part-1b306523`](pieces/part-1b306523.md)
+          - `b9107383` calls RssImportBaseParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - `a3002e2f` calls RssImportBaseParser.PreProcess (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:30`)
+            - `e0fc71f1` calls RssImportBaseParser.LoadXmlDocument, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:35`)
+              - `c2be960a` calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:83`)
+              - `82048976` calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:84`)
+              - `945141a5` calls ExceptionExtensions.WithData, only if `(XmlException ex)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:95`)
+                - the steps under `945141a5` are the same in other flows, written once in [`part-d3e55339-506eca`](pieces/part-d3e55339-506eca.md)
+            - `28065243` calls RssImportBaseParser.GetItems, only if `!PreProcess(importResponse)` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:36`)
+            - `f5623e8c` calls RssImportBaseParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
+              - `563ff5d6` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:124`)
+              - `0d5aea39` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:127`)
+            - `cde19439` calls PlexRssImportParser.ProcessItem 🟡, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:42`)
+              - the steps under `cde19439` are the same in other flows, written once in [`part-e621c549`](pieces/part-e621c549.md)
+            - `4efae619` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:44`)
+            - `ba344f92` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:48`)
+              - the steps under `ba344f92` are the same in other flows, written once in [`part-e7aacc23`](pieces/part-e7aacc23.md)
+            - `a43b1877` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
+              - `5d626fa8` calls ExceptionExtensions.AddData — as in step `e7aacc23` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
+            - `f9a96aef` calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:49`)
+              - `dcfe9d8b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+            - `7dbb5852` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `ba344f92` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:54`)
+            - `e7d92ede` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `a43b1877` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
+            - `f3391860` calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step `f9a96aef` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:55`)
+          - `6acc03c2` calls SimklParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `6acc03c2` are the same in other flows, written once in [`part-56575fef`](pieces/part-56575fef.md)
+          - `a88df372` calls TmdbParserBase.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `a88df372` are the same in other flows, written once in [`part-b361ff16`](pieces/part-b361ff16.md)
+          - `c35218f6` calls TraktParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `c35218f6` are the same in other flows, written once in [`part-a3076c76`](pieces/part-a3076c76.md)
+          - `b909b552` calls TraktPopularParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `b909b552` are the same in other flows, written once in [`part-ea4460b7`](pieces/part-ea4460b7.md)
+          - `a16cb9d4` calls TraktUserParser.ParseResponse 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:190`)
+            - the steps under `a16cb9d4` are the same in other flows, written once in [`part-1d047752`](pieces/part-1d047752.md)
+        - `1becc5c2` calls HttpImportListBase.IsFullPage, only if `pagedReleases.Count >= MaxNumResultsPerQuery` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:80`)
+        - `ce6dbdba` calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:95`)
+        - `de3e767a` calls ProviderStatusServiceBase.RecordConnectionFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
                     webException.Status == WebExceptionStatus.ConnectFailure` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:103`)
-          - 162. calls ProviderStatusServiceBase.RecordFailure (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:149`)
-            - steps 163–172: the same in other flows, written once in [`part-badde61a4831`](pieces/part-badde61a4831.md), where step 1 is step 163 here
-        - 173. calls IProviderStatusServiceBase.RecordFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
+          - `e160f9f9` calls ProviderStatusServiceBase.RecordFailure (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:149`)
+            - the steps under `e160f9f9` are the same in other flows, written once in [`part-c914417c`](pieces/part-c914417c.md)
+        - `fc8c6378` calls IProviderStatusServiceBase.RecordFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
                     webException.Status == WebExceptionStatus.ConnectFailure` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:107`)
-        - 174. calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:124`)
-        - 175. calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:128`)
-        - 176. calls IProviderStatusServiceBase.RecordFailure, only if `(HttpException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:135`)
-        - 177. calls IProviderStatusServiceBase.RecordFailure, only if `(RequestLimitReachedException)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:140`)
-        - 178. calls IProviderStatusServiceBase.RecordFailure, only if `(CloudFlareCaptchaException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:145`)
-        - 179. calls ExceptionExtensions.WithData, only if `(CloudFlareCaptchaException ex)` — as in step 120 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:146`)
-        - 180. calls IProviderStatusServiceBase.RecordFailure, only if `(ImportListException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:158`)
-        - 181. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:163`)
-        - 182. calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step 120 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:164`)
-        - 183. calls ImportListBase.CleanupListItems 🟡 — as in step 40 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:168`)
-        - 184. calls TraktImportBase.CleanupListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:168`)
-          - 185. calls ImportListBase.CleanupListItems — as in step 40 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:63`)
-      - 186. calls AniListImport.FetchItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 187. calls AniListImport.GetRequestGenerator — as in step 43 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:57`)
-        - 188. calls AniListImport.GetParser — as in step 56 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:58`)
-        - 189. calls AniListRequestGenerator.GetRequest, only if `do … while (hasNextPage)` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:68`)
-          - steps 190–194: the same in other flows, written once in [`part-537e1e9ae1d9`](pieces/part-537e1e9ae1d9.md), where step 1 is step 190 here
-        - 195. calls HttpImportListBase.FetchImportListResponse, only if `do … while (hasNextPage)` — as in step 71 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:72`)
-        - 196. calls AniListParser.ParseResponse, only if `do … while (hasNextPage)` — as in step 77 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:73`)
-        - 197. calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:82`)
-        - 198. calls ProviderStatusServiceBase.RecordConnectionFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
-                    webException.Status == WebExceptionStatus.ConnectFailure` — as in step 161 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:90`)
-        - 199. calls IProviderStatusServiceBase.RecordFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
+        - `d4483703` calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:124`)
+        - `d2c36828` calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:128`)
+        - `aadf5292` calls IProviderStatusServiceBase.RecordFailure, only if `(HttpException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:135`)
+        - `12b3e34c` calls IProviderStatusServiceBase.RecordFailure, only if `(RequestLimitReachedException)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:140`)
+        - `f92425bf` calls IProviderStatusServiceBase.RecordFailure, only if `(CloudFlareCaptchaException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:145`)
+        - `74d5b7a3` calls ExceptionExtensions.WithData, only if `(CloudFlareCaptchaException ex)` — as in step `a43b1877` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:146`)
+        - `99af6326` calls IProviderStatusServiceBase.RecordFailure, only if `(ImportListException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:158`)
+        - `cd3d77a3` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:163`)
+        - `c11aa850` calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step `a43b1877` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:164`)
+        - `8ec21e81` calls ImportListBase.CleanupListItems 🟡 — as in step `b9d5117b` (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:168`)
+        - `4f2ebe8c` calls TraktImportBase.CleanupListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:168`)
+          - `bf9f338a` calls ImportListBase.CleanupListItems — as in step `b9d5117b` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:63`)
+      - `9c815898` calls AniListImport.FetchItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `b423bf1c` calls AniListImport.GetRequestGenerator — as in step `ed992336` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:57`)
+        - `87cd8d17` calls AniListImport.GetParser — as in step `9e6877f3` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:58`)
+        - `8729d0f4` calls AniListRequestGenerator.GetRequest, only if `do … while (hasNextPage)` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:68`)
+          - the steps under `8729d0f4` are the same in other flows, written once in [`part-cbeaf703`](pieces/part-cbeaf703.md)
+        - `b3f1370c` calls HttpImportListBase.FetchImportListResponse, only if `do … while (hasNextPage)` — as in step `3411c957` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:72`)
+        - `dcc0c20c` calls AniListParser.ParseResponse, only if `do … while (hasNextPage)` — as in step `28bfc6c3` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:73`)
+        - `8f65fb73` calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:82`)
+        - `fb7428a1` calls ProviderStatusServiceBase.RecordConnectionFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
+                    webException.Status == WebExceptionStatus.ConnectFailure` — as in step `de3e767a` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:90`)
+        - `30908c3b` calls IProviderStatusServiceBase.RecordFailure, only if `webException.Status == WebExceptionStatus.NameResolutionFailure ||
                     webException.Status == WebExceptionStatus.ConnectFailure` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:94`)
-        - 200. calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:111`)
-        - 201. calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:115`)
-        - 202. calls IProviderStatusServiceBase.RecordFailure, only if `(HttpException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:122`)
-        - 203. calls IProviderStatusServiceBase.RecordFailure, only if `(RequestLimitReachedException)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:127`)
-        - 204. calls IProviderStatusServiceBase.RecordFailure, only if `(CloudFlareCaptchaException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:132`)
-        - 205. calls ExceptionExtensions.WithData, only if `(CloudFlareCaptchaException ex)` — as in step 120 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:133`)
-        - 206. calls IProviderStatusServiceBase.RecordFailure, only if `(ImportListException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:146`)
-        - 207. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:151`)
-        - 208. calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step 120 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:152`)
-        - 209. calls ImportListBase.CleanupListItems 🟡 — as in step 40 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:156`)
-        - 210. calls TraktImportBase.CleanupListItems 🟡 — as in step 184 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:156`)
-      - 211. calls AniListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 212. calls AniListRequestGenerator.GetListItems (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:15`)
-          - 213. calls AniListRequestGenerator.GetRequestList (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
-            - 214. calls AniListRequestGenerator.GetRequest — as in step 189 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:49`)
-          - 215. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
-      - 216. calls MyAnimeListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 217. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
-        - 218. calls MyAnimeListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
-          - 219. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:33`)
-          - 220. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:34`)
-          - 221. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:35`)
-          - 222. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:36`)
-          - 223. calls HttpRequestBuilder.AddQueryParam, only if `status != MyAnimeListStatus.All && StatusMapping.TryGetValue(status, out var statusName)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:40`)
-          - 224. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:43`)
-      - 225. calls PlexListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 226. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
-        - 227. calls PlexListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
-          - 228. calls PlexTvService.GetWatchlist, only if `for (var page = 0; page < MaxPages; page++)` (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:34`)
-            - 229. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:111`)
-              - 230. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
-              - 231. calls PlexTvProxy.Ping, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
-                - 232. calls PlexTvProxy.BuildRequest — ends: depth, 8 real calls; not walked: PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:49`)
-                - 233. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:52`)
-                - 234. calls PlexTvProxy.ProcessRequest — ends: depth, 8 real calls; not walked: PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:54`)
-            - 235. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 236. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 237. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 238. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 239. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 240. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 241. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 242. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 243. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 244. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 245. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 246. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 247. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
-            - 248. calls HttpRequestBuilder.AddQueryParam, only if `!string.IsNullOrWhiteSpace(authToken)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:132`)
-            - 249. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:135`)
-      - 250. calls RssImportRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 251. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
-        - 252. calls RssImportRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
-      - 253. calls SimklUserRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 254. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
-        - 255. calls SimklUserRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
-          - 256. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:30`)
-      - 257. calls TmdbAccountRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 258. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
-        - 259. calls TmdbAccountRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
-          - steps 260–264: the same in other flows, written once in [`part-fd9eff2ce09d`](pieces/part-fd9eff2ce09d.md), where step 1 is step 260 here
-      - 265. calls TmdbDiscoverRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 266. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
-        - 267. calls TmdbDiscoverRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
-          - steps 268–287: the same in other flows, written once in [`part-28e49b614fbb`](pieces/part-28e49b614fbb.md), where step 1 is step 268 here
-      - 288. calls TmdbListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 289. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:11`)
-        - 290. calls TmdbListRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:11`)
-          - steps 291–296: the same in other flows, written once in [`part-45ce3a621123`](pieces/part-45ce3a621123.md), where step 1 is step 291 here
-      - 297. calls TmdbPersonRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 298. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
-        - 299. calls TmdbPersonRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
-          - 300. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
-          - 301. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
-          - 302. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
-          - 303. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:22`)
-      - 304. calls TraktRequestGeneratorBase.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
-        - 305. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
-        - 306. calls TraktRequestGeneratorBase.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
-          - steps 307–349: the same in other flows, written once in [`part-54fe3944ba1c`](pieces/part-54fe3944ba1c.md), where step 1 is step 307 here
-    - 350. calls AniListImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 351. calls AniListImportBase.CheckToken (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:69`)
-        - 352. calls AniListSettingsBase.Validate 🟡 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
-          - 353. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/AniList/AniListSettingsBase.cs:58`)
-        - 354. calls AniListSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
-          - 355. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/AniList/List/AniListSettings.cs:71`)
-        - 356. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
-        - 357. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
-        - 358. calls AniListSettingsBase.Validate 🟡, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — as in step 352 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
-        - 359. calls AniListSettings.Validate 🟡, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — as in step 354 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
-        - 360. calls NzbDroneValidationExtensions.Filter, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
-        - 361. calls NzbDroneValidationExtensions.ThrowOnError, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
-        - 362. calls HttpRequestBuilder.AddQueryParam, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:84`)
-        - 363. calls HttpRequestBuilder.Build, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:84`)
-        - 364. calls IHttpClient.Get, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90`)
-        - 365. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90`)
-        - 366. calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:101`)
-          - 367. saves ImportLists — ends: database, ImportLists (`src/NzbDrone.Core/ImportLists/ImportListRepository.cs:21`)
-      - 368. calls HttpImportListBase.Fetch — as in step 41 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:70`)
-    - 369. calls MyAnimeListImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 370. calls MyAnimeListImport.RefreshToken, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:39`)
-        - 371. calls MyAnimeListSettings.Validate (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:92`)
-          - 372. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListSettings.cs:57`)
-        - 373. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:92`)
-        - 374. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:92`)
-        - 375. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
-        - 376. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
-        - 377. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
-        - 378. calls IHttpRequestBuilderFactory.Create — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
-        - 379. calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100`)
-        - 380. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100`)
-        - 381. calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` — as in step 366 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:111`)
-      - 382. calls HttpImportListBase.FetchItems — as in step 42 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 383. calls AniListRequestGenerator.GetListItems 🟡 — as in step 211 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 384. calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step 216 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 385. calls PlexListRequestGenerator.GetListItems 🟡 — as in step 225 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 386. calls RssImportRequestGenerator.GetListItems 🟡 — as in step 250 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 387. calls SimklUserRequestGenerator.GetListItems 🟡 — as in step 253 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 388. calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step 257 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 389. calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step 265 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 390. calls TmdbListRequestGenerator.GetListItems 🟡 — as in step 288 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 391. calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step 297 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-      - 392. calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step 304 (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
-    - 393. calls PlexImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 394. calls PlexListSettings.Validate (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:40`)
-        - 395. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Plex/PlexListSettings.cs:38`)
-      - 396. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:40`)
-      - 397. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:40`)
-      - 398. calls HttpImportListBase.FetchItems — as in step 42 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 399. calls AniListRequestGenerator.GetListItems 🟡 — as in step 211 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 400. calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step 216 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 401. calls PlexListRequestGenerator.GetListItems 🟡 — as in step 225 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 402. calls RssImportRequestGenerator.GetListItems 🟡 — as in step 250 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 403. calls SimklUserRequestGenerator.GetListItems 🟡 — as in step 253 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 404. calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step 257 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 405. calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step 265 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 406. calls TmdbListRequestGenerator.GetListItems 🟡 — as in step 288 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 407. calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step 297 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-      - 408. calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step 304 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
-    - 409. calls RssImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 410. calls HttpImportListBase.FetchItems — as in step 42 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 411. calls AniListRequestGenerator.GetListItems 🟡 — as in step 211 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 412. calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step 216 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 413. calls PlexListRequestGenerator.GetListItems 🟡 — as in step 225 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 414. calls RssImportRequestGenerator.GetListItems 🟡 — as in step 250 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 415. calls SimklUserRequestGenerator.GetListItems 🟡 — as in step 253 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 416. calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step 257 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 417. calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step 265 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 418. calls TmdbListRequestGenerator.GetListItems 🟡 — as in step 288 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 419. calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step 297 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-      - 420. calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step 304 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
-    - 421. calls SimklImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 422. calls SimklSettingsBase.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
-        - 423. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Simkl/SimklSettingsBase.cs:56`)
-      - 424. calls SimklUserSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
-        - 425. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserSettings.cs:33`)
-      - 426. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
-      - 427. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
-      - 428. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:46`)
-      - 429. calls SimklImportBase.RefreshToken, only if `Settings.RefreshToken.IsNotNullOrWhiteSpace() && Settings.Expires < DateTime.UtcNow.AddMinutes(5)` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:48`)
-        - 430. calls SimklSettingsBase.Validate 🟡 — as in step 422 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
-        - 431. calls SimklUserSettings.Validate 🟡 — as in step 424 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
-        - 432. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
-        - 433. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
-        - 434. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:168`)
-        - 435. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:168`)
-        - 436. calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174`)
-        - 437. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174`)
-        - 438. calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` — as in step 366 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:185`)
-      - 439. calls ImportListStatusService.GetListStatus (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:51`)
-        - 440. calls ProviderStatusServiceBase.GetProviderStatus — as in step 163 (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:27`)
-      - 441. calls SimklImportBase.GetLastActivity (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:52`)
-        - 442. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:101`)
-        - 443. calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108`)
-        - 444. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108`)
-      - 445. calls HttpImportListBase.FetchItems, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 42 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 446. calls AniListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 211 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 447. calls MyAnimeListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 216 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 448. calls PlexListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 225 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 449. calls RssImportRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 250 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 450. calls SimklUserRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 253 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 451. calls TmdbAccountRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 257 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 452. calls TmdbDiscoverRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 265 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 453. calls TmdbListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 288 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 454. calls TmdbPersonRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 297 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-      - 455. calls TraktRequestGeneratorBase.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step 304 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
-    - 456. calls TraktImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 457. calls TraktSettingsBase.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-        - 458. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/TraktSettingsBase.cs:146`)
-      - 459. calls TraktListSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-        - 460. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListSettings.cs:37`)
-      - 461. calls TraktPopularSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-        - 462. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularSettings.cs:45`)
-      - 463. calls TraktSmartListSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-        - 464. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListSettings.cs:30`)
-      - 465. calls TraktUserSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-        - 466. calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserSettings.cs:51`)
-      - 467. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-      - 468. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
-      - 469. calls TraktImportBase.RefreshToken, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:50`)
-        - 470. calls TraktSettingsBase.Validate 🟡 — as in step 457 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 471. calls TraktListSettings.Validate 🟡 — as in step 459 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 472. calls TraktPopularSettings.Validate 🟡 — as in step 461 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 473. calls TraktSmartListSettings.Validate 🟡 — as in step 463 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 474. calls TraktUserSettings.Validate 🟡 — as in step 465 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 475. calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 476. calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
-        - 477. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:134`)
-        - 478. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:134`)
-        - 479. calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138`)
-        - 480. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138`)
-        - 481. calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` — as in step 366 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:153`)
-      - 482. calls HttpImportListBase.FetchItems — as in step 42 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 483. calls AniListRequestGenerator.GetListItems 🟡 — as in step 211 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 484. calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step 216 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 485. calls PlexListRequestGenerator.GetListItems 🟡 — as in step 225 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 486. calls RssImportRequestGenerator.GetListItems 🟡 — as in step 250 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 487. calls SimklUserRequestGenerator.GetListItems 🟡 — as in step 253 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 488. calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step 257 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 489. calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step 265 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 490. calls TmdbListRequestGenerator.GetListItems 🟡 — as in step 288 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 491. calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step 297 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-      - 492. calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step 304 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
-    - 493. calls SonarrImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
-      - 494. calls SonarrV3Proxy.GetSeries (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:41`)
-        - 495. calls SonarrV3Proxy.Execute (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:38`)
-          - 496. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
-          - 497. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
-          - 498. calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-          - 499. calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-          - 500. calls HttpRequestBuilder.Resource, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-          - 501. calls HttpRequestBuilder.SetHeader, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-          - 502. calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 24 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-          - 503. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-          - 504. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `(int)response.StatusCode >= 300` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:114`)
-      - 505. calls StringExtensions.ContainsIgnoreCase, only if `Settings.TagIds.Any() && !Settings.TagIds.Any(tagId => item.Tags.Any(itemTagId => itemTagId == tagId))` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:60`)
-      - 506. calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:83`)
-      - 507. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:89`)
-      - 508. calls ImportListBase.CleanupListItems — as in step 40 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:93`)
-    - 509. saves ImportListItems 🟡 — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:136`)
-    - 510. calls ImportListItemService.SyncSeriesForList, only if `!fetchResult.AnyFailure` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:137`)
-      - 511. calls ImportListItemService.GetAllForLists (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:28`)
-        - 512. calls ImportListItemRepository.GetAllForLists (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:71`)
-          - 513. reads ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemRepository.cs:22`)
-      - 514. calls ImportListItemService.FindItem (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:35`)
-        - 515. calls StringExtensions.IsNotNullOrWhiteSpace, only if `e.TvdbId > 0 && item.TvdbId > 0 && e.TvdbId == item.TvdbId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:89`)
-        - 516. calls StringExtensions.IsNotNullOrWhiteSpace, only if `e.TvdbId > 0 && item.TvdbId > 0 && e.TvdbId == item.TvdbId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:89`)
-      - 517. saves ImportListItems 🟡 — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:57`)
-      - 518. saves ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:58`)
-      - 519. saves ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:59`)
-    - 520. calls ImportListStatusService.UpdateListSyncStatus, only if `!fetchResult.AnyFailure` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:138`)
-      - 521. calls ProviderStatusServiceBase.GetProviderStatus — as in step 163 (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:34`)
-      - 522. saves ImportListStatus — ends: database, ImportListStatus (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:39`)
-  - 523. calls ImportListSyncService.ProcessListItems (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:115`)
-    - 524. calls LoggerExtensions.ProgressInfo, only if `items.Count == 0` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:128`)
-    - 525. calls LoggerExtensions.ProgressInfo, only if `items.Count == 0` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:133`)
-    - 526. calls ImportListExclusionService.All, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:137`)
-      - 527. reads ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:62`)
-    - 528. calls IProviderFactory.All, only if `items.Count == 0` is false (an earlier guard) — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:138`)
-    - 529. calls SeriesService.AllSeriesTvdbIds, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:140`)
-      - steps 530–532: the same in other flows, written once in [`part-6f35498e3972`](pieces/part-6f35498e3972.md), where step 1 is step 530 here
-    - 533. calls LoggerExtensions.ProgressTrace, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:147`)
-      - 534. calls LoggerExtensions.LogProgressMessage (`src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:22`)
-    - 535. calls StringExtensions.IsNotNullOrWhiteSpace, only if `!importList.EnableAutomaticAdd` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:159`)
-    - 536. calls SkyHookProxy.SearchForNewSeriesByImdbId, only if `item.TvdbId <= 0 && item.ImdbId.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:161`)
-      - 537. calls Parser.NormalizeImdbId (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:76`)
-      - 538. calls SkyHookProxy.SearchForNewSeries, only if `imdbId == null` is false (an earlier guard) (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:83`)
-        - 539. calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:111`)
-        - 540. calls StringExtensions.IsNullOrWhiteSpace, only if `lowerTitle.StartsWith("tvdb:") || lowerTitle.StartsWith("tvdbid:")` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:124`)
-        - 541. calls SeriesService.FindByTvdbId, only if `slug.IsNullOrWhiteSpace() || slug.Any(char.IsWhiteSpace) || !int.TryParse(slug, out var tvdbId) || tvdbId <= 0` is false (an earlier guard) (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:131`)
-          - 542. calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
-            - 543. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
-        - 544. calls SkyHookProxy.GetSeriesInfo, only if `existingSeries != null` is false (an earlier guard) (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:138`)
-          - steps 545–577: the same in other flows, written once in [`part-b71d612acaf1`](pieces/part-b71d612acaf1.md), where step 1 is step 545 here
-        - 578. calls IsoLanguages.Get, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:146`)
-        - 579. calls IsoLanguages.Get, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:146`)
-        - 580. calls HttpRequestBuilder.AddQueryParam, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
-        - 581. calls HttpRequestBuilder.AddQueryParam, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
-        - 582. calls HttpRequestBuilder.Build, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
-        - 583. calls HttpRequestBuilder.SetSegment, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
-        - 584. calls IHttpRequestBuilderFactory.Create, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
-        - 585. calls IHttpClient.Get, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153`)
-        - 586. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153`)
-        - 587. calls EnumerableExtensions.SelectList, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — as in step 147 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:155`)
-    - 588. calls SkyHookProxy.SearchForNewSeriesByTmdbId, only if `item.TvdbId <= 0 && item.TmdbId > 0` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:174`)
-      - 589. calls SkyHookProxy.SearchForNewSeries — as in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:97`)
-    - 590. calls SkyHookProxy.SearchForNewSeriesByAniListId, only if `item.TvdbId <= 0 && item.AniListId > 0` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:187`)
-      - 591. calls SkyHookProxy.SearchForNewSeries — as in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:90`)
-    - 592. calls SkyHookProxy.SearchForNewSeriesByMyAnimeListId, only if `item.TvdbId <= 0 && item.MalId > 0` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:204`)
-      - 593. calls SkyHookProxy.SearchForNewSeries — as in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:104`)
-    - 594. calls ImportListSyncService.QueueTagsOnPendingSeries, only if `existingSeriesIds.TryGetValue(item.TvdbId, out var existingSeriesId)` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:234`)
-    - 595. calls AddSeriesService.AddSeries, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:282`)
-      - 596. calls SeriesService.AllSeriesTvdbIds — as in step 529 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:61`)
-      - 597. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var s in newSeries)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:65`)
-      - 598. calls AddSeriesService.AddSkyhookData, only if `foreach (var s in newSeries)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:76`)
-        - 599. calls SkyHookProxy.GetSeriesInfo — as in step 544 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:113`)
-        - 600. calls Series.ApplyChanges (`src/NzbDrone.Core/Tv/AddSeriesService.cs:130`)
-      - 601. calls AddSeriesService.SetPropertiesAndValidate, only if `foreach (var s in newSeries)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:77`)
-        - 602. calls FileNameBuilder.GetSeriesFolder, only if `string.IsNullOrWhiteSpace(newSeries.Path)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:139`)
-          - 603. calls FileNameBuilder.GetSeriesFolder (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:261`)
-            - 604. calls NamingConfigService.GetConfig, only if `namingConfig == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:268`)
-              - steps 605–608: the same in other flows, written once in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), where step 1 is step 605 here
-            - 609. calls FileNameBuilder.AddSeriesTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:273`)
-              - 610. calls FileNameBuilder.Truncate (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:461`)
-                - 611. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1223`)
-                - 612. calls FileNameBuilder.GetMaxLengthFromFormatter, only if `input.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: depth, 8 real calls; not walked: FileNameBuilder.GetMaxLengthFromFormatter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1228`)
-                - 613. calls StringExtensions.Reverse, only if `maxLength < 0` — ends: depth, 8 real calls; not walked: StringExtensions.Reverse (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
-                - 614. calls StringExtensions.Reverse, only if `maxLength < 0` — ends: depth, 8 real calls; not walked: StringExtensions.Reverse (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
-                - 615. calls Fluent.Truncate, only if `maxLength < 0` — ends: depth, 8 real calls; not walked: Fluent.Truncate (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
-                - 616. calls Fluent.Truncate, only if `maxLength < 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: Fluent.Truncate (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1240`)
-              - 617. calls FileNameBuilder.CleanTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:462`)
-                - 618. calls StringExtensions.RemoveDiacritics — as in step 317 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
-              - 619. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:462`)
-              - 620. calls FileNameBuilder.TitleYear (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:463`)
-              - 621. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:463`)
-              - 622. calls FileNameBuilder.CleanTitle — as in step 617 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:464`)
-              - 623. calls FileNameBuilder.TitleYear — as in step 620 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:464`)
-              - 624. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:464`)
-              - 625. calls FileNameBuilder.TitleWithoutYear (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:465`)
-              - 626. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:465`)
-              - 627. calls FileNameBuilder.CleanTitle — as in step 617 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:466`)
-              - 628. calls FileNameBuilder.TitleWithoutYear — as in step 625 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:466`)
-              - 629. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:466`)
-              - 630. calls FileNameBuilder.TitleThe (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:467`)
-              - 631. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:467`)
-              - 632. calls FileNameBuilder.CleanTitleThe (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:468`)
-                - 633. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step 617 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
-                - 634. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step 617 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
-                - 635. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` is false (an earlier guard) — as in step 617 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:332`)
-              - 636. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:468`)
-              - 637. calls FileNameBuilder.TitleThe — as in step 630 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:469`)
-              - 638. calls FileNameBuilder.TitleYear — as in step 620 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:469`)
-              - 639. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:469`)
-              - 640. calls FileNameBuilder.CleanTitleTheYear (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:470`)
-                - 641. calls FileNameBuilder.CleanTitleThe, only if `year == 0` — as in step 632 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:357`)
-                - 642. calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` — as in step 632 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:365`)
-                - 643. calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` is false (an earlier guard) — as in step 632 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:368`)
-              - 644. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:470`)
-              - 645. calls FileNameBuilder.TitleThe — as in step 630 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:471`)
-              - 646. calls FileNameBuilder.TitleWithoutYear — as in step 625 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:471`)
-              - 647. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:471`)
-              - 648. calls FileNameBuilder.CleanTitleThe — as in step 632 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:472`)
-              - 649. calls FileNameBuilder.TitleWithoutYear — as in step 625 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:472`)
-              - 650. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:472`)
-              - 651. calls FileNameBuilder.TitleFirstCharacter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473`)
-                - 652. calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[0])` — as in step 317 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:382`)
-                - 653. calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[1])` — as in step 317 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:388`)
-              - 654. calls FileNameBuilder.TitleThe — as in step 630 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473`)
-              - 655. calls FileNameBuilder.Truncate — as in step 610 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473`)
-            - 656. calls FileNameBuilder.AddIdTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:274`)
-            - 657. calls FileNameBuilder.ReplaceTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:276`)
-              - steps 658–662: the same in other flows, written once in [`part-bf9cbb753c3a`](pieces/part-bf9cbb753c3a.md), where step 1 is step 658 here
-            - 663. calls FileNameBuilder.CleanFolderName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:278`)
-            - 664. calls FileNameBuilder.ReplaceReservedDeviceNames (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:279`)
-        - 665. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:143`)
-        - 666. calls SeriesTitleNormalizer.Normalize — as in step 558 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:144`)
-        - 667. calls IAddSeriesValidator.Validate (`src/NzbDrone.Core/Tv/AddSeriesService.cs:152`)
-      - 668. calls SeriesService.AddSeries (`src/NzbDrone.Core/Tv/AddSeriesService.cs:104`)
-        - steps 669–671: the same in other flows, written once in [`part-690139785d40`](pieces/part-690139785d40.md), where step 1 is step 669 here
-    - 672. calls ImportListSyncService.UpdateTagsOnPendingSeries, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:283`)
-      - 673. calls SeriesService.GetSeries, only if `existingSeriesToUpdate.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:315`)
-        - 674. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:82`)
-      - 675. calls SeriesService.UpdateTags, only if `existingSeriesToUpdate.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:335`)
-        - 676. saves Series, only if `series.Count == 0` is false (an earlier guard) — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:487`)
-        - 677. calls IEventAggregator.PublishEvent, only if `series.Count == 0` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tv/SeriesService.cs:488`)
-        - 678. sends SeriesBulkEditedEvent, only if `series.Count == 0` is false (an earlier guard) — ends: message, SeriesBulkEditedEvent (`src/NzbDrone.Core/Tv/SeriesService.cs:488`)
-    - 679. calls LoggerExtensions.ProgressInfo, only if `items.Count == 0` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:285`)
-  - 680. calls ImportListSyncService.RemoveTagsFromSeriesNotOnLists (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:117`)
-    - 681. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:340`)
-    - 682. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:347`)
-    - 683. calls ImportListSyncService.HasSyncedSuccessfully, only if `tagsToSync.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:356`)
-      - 684. calls ImportListStatusService.GetListStatus — as in step 439 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:401`)
-    - 685. calls EnumerableExtensions.Empty, only if `tagsToSync.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:367`)
-    - 686. calls ImportListItemService.GetAllForLists, only if `tagsToSync.Empty()` is false (an earlier guard) — as in step 511 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:372`)
-    - 687. calls SeriesService.GetAllSeries, only if `tagsToSync.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:378`)
-      - 688. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
-    - 689. calls ListItemIds.Contains, only if `foreach (var series in _seriesService.GetAllSeries())` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:382`)
-      - 690. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:428`)
-    - 691. calls EnumerableExtensions.Empty, only if `foreach (var series in _seriesService.GetAllSeries())` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:385`)
-    - 692. calls SeriesService.UpdateTags, only if `tagsToSync.Empty()` is false (an earlier guard) — as in step 675 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:396`)
-  - 693. calls ImportListSyncService.TryCleanLibrary (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:119`)
-    - 694. calls ImportListSyncService.AllListsSuccessfulWithAPendingClean, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:454`)
-      - 695. calls ImportListFactory.AutomaticAddEnabled (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:60`)
-        - steps 696–698: the same in other flows, written once in [`part-1d2aed3c083a`](pieces/part-1d2aed3c083a.md), where step 1 is step 696 here
-      - 699. calls ImportListStatusService.GetListStatus, only if `foreach (var list in lists)` — as in step 439 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:65`)
-    - 700. calls ImportListSyncService.CleanLibrary, only if `AllListsSuccessfulWithAPendingClean()` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:456`)
-      - 701. calls SeriesService.GetAllSeries, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) — as in step 687 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:468`)
-      - 702. calls ImportListItemService.All, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:469`)
-        - 703. reads ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:66`)
-      - 704. calls ListItemIds.Contains, only if `foreach (var series in seriesInLibrary)` — as in step 689 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:473`)
-      - 705. calls SeriesService.UpdateSeries, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:496`)
-        - 706. calls SeriesService.GetSeriesIdsWithPendingMove (`src/NzbDrone.Core/Tv/SeriesService.cs:270`)
-          - 707. calls CommandQueueManager.All (`src/NzbDrone.Core/Tv/SeriesService.cs:375`)
-            - 708. calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
-        - 709. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var s in series)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Tv/SeriesService.cs:278`)
-        - 710. calls SeriesPathBuilder.BuildPath, only if `pendingMoveSeriesIds.Contains(s.Id)` is false (`src/NzbDrone.Core/Tv/SeriesService.cs:286`)
-          - 711. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:30`)
-          - 712. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series.RootFolderPath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:35`)
-          - 713. calls SeriesPathBuilder.GetExistingRelativePath, only if `useExistingRelativeFolder && series.Path.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:37`)
-            - steps 714–717: the same in other flows, written once in [`part-f2136fb47135`](pieces/part-f2136fb47135.md), where step 1 is step 714 here
-          - 718. calls FileNameBuilder.GetSeriesFolder, only if `useExistingRelativeFolder && series.Path.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 602 (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:41`)
-        - 719. calls SeriesService.UpdateAutoTaggingTags, only if `foreach (var s in series)` (`src/NzbDrone.Core/Tv/SeriesService.cs:310`)
-          - 720. calls AutoTaggingService.GetTagChanges (`src/NzbDrone.Core/Tv/SeriesService.cs:448`)
-            - 721. calls AutoTaggingService.All (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:90`)
-              - 722. calls AutoTaggingService.AllDictionary (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:48`)
-                - 723. reads AutoTagging, only if `_cache.Get` finds nothing stored for the key — ends: database, AutoTagging (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:43`)
-            - 724. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:93`)
-            - 725. calls RootFolderService.GetBestRootFolderPath, only if `autoTags.Empty()` is false (an earlier guard) — ends: hub, RootFolderService.GetBestRootFolderPath: shared code used by 11 places (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:99`)
-            - 726. calls AutoTaggingSpecificationBase.IsSatisfiedBy, only if `foreach (var autoTag in autoTags)` (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:107`)
-              - 727. calls GenreSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-                - 728. calls StringExtensions.ContainsIgnoreCase — ends: depth, 8 real calls; not walked: StringExtensions.ContainsIgnoreCase (`src/NzbDrone.Core/AutoTagging/Specifications/GenreSpecification.cs:31`)
-              - 729. calls MonitoredSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-              - 730. calls NetworkSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-                - 731. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/AutoTagging/Specifications/NetworkSpecification.cs:31`)
-              - 732. calls OriginalCountrySpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-                - 733. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/AutoTagging/Specifications/OriginalCountrySpecification.cs:39`)
-              - 734. calls OriginalLanguageSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-              - 735. calls QualityProfileSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-              - 736. calls RootFolderSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-                - 737. calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Core/AutoTagging/Specifications/RootFolderSpecification.cs:30`)
-              - 738. calls SeriesTypeSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-              - 739. calls StatusSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-              - 740. calls TagSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-              - 741. calls YearSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
-        - 742. saves Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:313`)
-        - 743. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tv/SeriesService.cs:315`)
-        - 744. sends SeriesBulkEditedEvent — ends: message, SeriesBulkEditedEvent (`src/NzbDrone.Core/Tv/SeriesService.cs:315`)
-        - 745. queues BulkMoveSeriesCommand, which runs later, in the background 🟡, only if `moveQueue.Any()` (`src/NzbDrone.Core/Tv/SeriesService.cs:319`)
-      - 746. calls ImportListStatusService.MarkListsAsCleaned, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:497`)
-        - 747. reads ImportListStatus — ends: database, ImportListStatus (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:49`)
-        - 748. saves ImportListStatus — ends: database, ImportListStatus (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:55`)
-- 749. calls ProviderFactory.Get, only if `message.DefinitionId.HasValue` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:439`)
-  - 750. calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
-- 751. calls ImportListSyncService.SyncAll, only if `message.DefinitionId.HasValue` is false (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:443`)
-  - 752. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:87`)
-  - 753. calls ImportListFactory.AutomaticAddEnabled — as in step 695 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:87`)
-  - 754. calls LoggerExtensions.ProgressInfo, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:94`)
-  - 755. calls FetchAndParseImportListService.Fetch, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:96`)
-    - 756. calls ImportListFactory.AutomaticAddEnabled — as in step 695 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:36`)
-    - 757. calls ImportListStatusService.GetListStatus, only if `foreach (var importList in importLists)` — as in step 439 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:52`)
-    - 758. calls TaskExtensions.LogExceptions, only if `foreach (var importList in importLists)` — as in step 16 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:65`)
-    - 759. calls CustomImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 17 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 760. calls HttpImportListBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 41 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 761. calls AniListImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 350 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 762. calls MyAnimeListImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 369 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 763. calls PlexImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 393 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 764. calls RssImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 409 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 765. calls SimklImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 421 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 766. calls TraktImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 456 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 767. calls SonarrImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step 493 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
-    - 768. saves ImportListItems 🟡 — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:79`)
-    - 769. calls ImportListItemService.SyncSeriesForList, only if `!fetchResult.AnyFailure` — as in step 510 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:80`)
-    - 770. calls ImportListStatusService.UpdateListSyncStatus, only if `!fetchResult.AnyFailure` — as in step 520 (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:81`)
-  - 771. calls ImportListSyncService.ProcessListItems, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — as in step 523 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:100`)
-  - 772. calls ImportListSyncService.RemoveTagsFromSeriesNotOnLists, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — as in step 680 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:102`)
-  - 773. calls ImportListSyncService.TryCleanLibrary, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — as in step 693 (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:104`)
+        - `e8081924` calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:111`)
+        - `aaf635e5` calls IProviderStatusServiceBase.RecordFailure, only if `ex.RetryAfter != TimeSpan.Zero` is false — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:115`)
+        - `eef19750` calls IProviderStatusServiceBase.RecordFailure, only if `(HttpException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:122`)
+        - `51f0e90a` calls IProviderStatusServiceBase.RecordFailure, only if `(RequestLimitReachedException)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:127`)
+        - `1676d9b3` calls IProviderStatusServiceBase.RecordFailure, only if `(CloudFlareCaptchaException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:132`)
+        - `b843c14a` calls ExceptionExtensions.WithData, only if `(CloudFlareCaptchaException ex)` — as in step `a43b1877` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:133`)
+        - `571d52be` calls IProviderStatusServiceBase.RecordFailure, only if `(ImportListException ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:146`)
+        - `bf49f34c` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:151`)
+        - `498bb6e1` calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step `a43b1877` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:152`)
+        - `9964e8da` calls ImportListBase.CleanupListItems 🟡 — as in step `b9d5117b` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:156`)
+        - `1e76cdfb` calls TraktImportBase.CleanupListItems 🟡 — as in step `4f2ebe8c` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:156`)
+      - `616c7b22` calls AniListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `226ef352` calls AniListRequestGenerator.GetListItems (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:15`)
+          - `10b26598` calls AniListRequestGenerator.GetRequestList (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
+            - `0b4bc4f8` calls AniListRequestGenerator.GetRequest — as in step `8729d0f4` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:49`)
+          - `e6754fb4` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
+      - `9fcfc013` calls MyAnimeListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `29696fee` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
+        - `5e0e7740` calls MyAnimeListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:23`)
+          - `8cf2d4da` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:33`)
+          - `bbeafb83` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:34`)
+          - `8641263a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:35`)
+          - `8552ef59` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:36`)
+          - `5193d411` calls HttpRequestBuilder.AddQueryParam, only if `status != MyAnimeListStatus.All && StatusMapping.TryGetValue(status, out var statusName)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:40`)
+          - `9bf602f4` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:43`)
+      - `60b34eb1` calls PlexListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `a8abf24f` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
+        - `7da6005e` calls PlexListRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:25`)
+          - `4ca70a21` calls PlexTvService.GetWatchlist, only if `for (var page = 0; page < MaxPages; page++)` (`src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:34`)
+            - `1efaa44a` calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:111`)
+              - `fb990c1d` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
+              - `7caf067b` calls PlexTvProxy.Ping, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:96`)
+                - `6cdc0c71` calls PlexTvProxy.BuildRequest — ends: depth, 8 real calls; not walked: PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:49`)
+                - `0bee0b2c` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:52`)
+                - `99ebed5e` calls PlexTvProxy.ProcessRequest — ends: depth, 8 real calls; not walked: PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:54`)
+            - `7ced0f48` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `5102ed3f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `563d141e` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `1ae979ff` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `c00c9545` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `1a7e7497` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `e75c2c17` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `7a372130` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `2a644585` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `b7ba1c6c` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `1a1867f4` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `cdcb0d1e` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `0fff3a1d` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:115`)
+            - `a45d2cc7` calls HttpRequestBuilder.AddQueryParam, only if `!string.IsNullOrWhiteSpace(authToken)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:132`)
+            - `fa37e946` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvService.cs:135`)
+      - `32240e5f` calls RssImportRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `7372e2f6` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
+        - `1c61ce00` calls RssImportRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
+      - `e0147bf2` calls SimklUserRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `22eabbf0` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
+        - `a04896e1` calls SimklUserRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
+          - `ee7dcc76` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:30`)
+      - `0f437575` calls TmdbAccountRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `1afa0156` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
+        - `add32349` calls TmdbAccountRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:12`)
+          - the steps under `add32349` are the same in other flows, written once in [`part-58ac46ae`](pieces/part-58ac46ae.md)
+      - `b00cf90f` calls TmdbDiscoverRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `e58d0347` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
+        - `c5cd616e` calls TmdbDiscoverRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
+          - the steps under `c5cd616e` are the same in other flows, written once in [`part-06244e74`](pieces/part-06244e74.md)
+      - `499959ee` calls TmdbListRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `342ac42d` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:11`)
+        - `aeaea4a9` calls TmdbListRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:11`)
+          - the steps under `aeaea4a9` are the same in other flows, written once in [`part-fa69f5c2`](pieces/part-fa69f5c2.md)
+      - `6177c9c8` calls TmdbPersonRequestGenerator.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `5e7974b9` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
+        - `a511b429` calls TmdbPersonRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:11`)
+          - `020ebe2d` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
+          - `ebeca883` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
+          - `d4462fd5` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:17`)
+          - `ef753632` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:22`)
+      - `d28d2488` calls TraktRequestGeneratorBase.GetListItems 🟡 (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:43`)
+        - `4a4114e2` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
+        - `0d9de052` calls TraktRequestGeneratorBase.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
+          - the steps under `0d9de052` are the same in other flows, written once in [`part-4f365c77`](pieces/part-4f365c77.md)
+    - `ddd75b9f` calls AniListImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `e834e76a` calls AniListImportBase.CheckToken (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:69`)
+        - `535722bb` calls AniListSettingsBase.Validate 🟡 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
+          - `2b195b77` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/AniList/AniListSettingsBase.cs:58`)
+        - `7df17b14` calls AniListSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
+          - `ac668521` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/AniList/List/AniListSettings.cs:71`)
+        - `cd05e6d7` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
+        - `84f65221` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:75`)
+        - `8e33c5e7` calls AniListSettingsBase.Validate 🟡, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — as in step `535722bb` (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
+        - `c5b81155` calls AniListSettings.Validate 🟡, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — as in step `7df17b14` (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
+        - `8fe2ed4c` calls NzbDroneValidationExtensions.Filter, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
+        - `aa822739` calls NzbDroneValidationExtensions.ThrowOnError, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:82`)
+        - `8b1a674d` calls HttpRequestBuilder.AddQueryParam, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:84`)
+        - `8267dc21` calls HttpRequestBuilder.Build, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:84`)
+        - `ff29d655` calls IHttpClient.Get, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90`)
+        - `6a902167` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90`)
+        - `bc9d1335` calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:101`)
+          - `ffc7053d` saves ImportLists — ends: database, ImportLists (`src/NzbDrone.Core/ImportLists/ImportListRepository.cs:21`)
+      - `6483cf36` calls HttpImportListBase.Fetch — as in step `953d9fc1` (`src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:70`)
+    - `57dda6b4` calls MyAnimeListImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `7076d39e` calls MyAnimeListImport.RefreshToken, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:39`)
+        - `40f7b39d` calls MyAnimeListSettings.Validate (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:92`)
+          - `7093b529` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListSettings.cs:57`)
+        - `c84faafe` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:92`)
+        - `52e51f59` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:92`)
+        - `5a75df32` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
+        - `106fc5ae` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
+        - `f589bf6a` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
+        - `bd6e19b5` calls IHttpRequestBuilderFactory.Create — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:94`)
+        - `265cd5f4` calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100`)
+        - `4d1c12d3` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100`)
+        - `9a3ea612` calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` — as in step `bc9d1335` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:111`)
+      - `8f9e5dfa` calls HttpImportListBase.FetchItems — as in step `316d36b9` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `23521529` calls AniListRequestGenerator.GetListItems 🟡 — as in step `616c7b22` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `1f36131c` calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step `9fcfc013` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `d3a40883` calls PlexListRequestGenerator.GetListItems 🟡 — as in step `60b34eb1` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `12ad11ec` calls RssImportRequestGenerator.GetListItems 🟡 — as in step `32240e5f` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `601a6746` calls SimklUserRequestGenerator.GetListItems 🟡 — as in step `e0147bf2` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `ec539e17` calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step `0f437575` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `f5aa4737` calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step `b00cf90f` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `f2f5cdfe` calls TmdbListRequestGenerator.GetListItems 🟡 — as in step `499959ee` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `27100a5b` calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step `6177c9c8` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+      - `9a506d30` calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step `d28d2488` (`src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:42`)
+    - `0047a3ec` calls PlexImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `6188a1d7` calls PlexListSettings.Validate (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:40`)
+        - `6b9d9689` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Plex/PlexListSettings.cs:38`)
+      - `3a0bfb92` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:40`)
+      - `fbee8402` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:40`)
+      - `f345630c` calls HttpImportListBase.FetchItems — as in step `316d36b9` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `6f31a420` calls AniListRequestGenerator.GetListItems 🟡 — as in step `616c7b22` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `2b444c65` calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step `9fcfc013` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `ef86cbdb` calls PlexListRequestGenerator.GetListItems 🟡 — as in step `60b34eb1` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `950d72d3` calls RssImportRequestGenerator.GetListItems 🟡 — as in step `32240e5f` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `a0ede4de` calls SimklUserRequestGenerator.GetListItems 🟡 — as in step `e0147bf2` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `fd5cca0d` calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step `0f437575` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `53180fdb` calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step `b00cf90f` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `b0f7a826` calls TmdbListRequestGenerator.GetListItems 🟡 — as in step `499959ee` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `dcdc16e2` calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step `6177c9c8` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+      - `7e0935c4` calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step `d28d2488` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:42`)
+    - `1231ca17` calls RssImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `0c68a1f0` calls HttpImportListBase.FetchItems — as in step `316d36b9` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `2a467d51` calls AniListRequestGenerator.GetListItems 🟡 — as in step `616c7b22` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `a9aac354` calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step `9fcfc013` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `d8291b17` calls PlexListRequestGenerator.GetListItems 🟡 — as in step `60b34eb1` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `e565c686` calls RssImportRequestGenerator.GetListItems 🟡 — as in step `32240e5f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `e29742d1` calls SimklUserRequestGenerator.GetListItems 🟡 — as in step `e0147bf2` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `5a46f2c5` calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step `0f437575` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `cbe86746` calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step `b00cf90f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `86a6b1cb` calls TmdbListRequestGenerator.GetListItems 🟡 — as in step `499959ee` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `b6c01dd1` calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step `6177c9c8` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+      - `6f67ff28` calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step `d28d2488` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:29`)
+    - `64fd8195` calls SimklImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `5ca6670d` calls SimklSettingsBase.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
+        - `78b3c1ef` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Simkl/SimklSettingsBase.cs:56`)
+      - `76c21d57` calls SimklUserSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
+        - `966edae8` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserSettings.cs:33`)
+      - `865d462b` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
+      - `b0838d7f` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:42`)
+      - `28a5084b` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:46`)
+      - `b91ec21b` calls SimklImportBase.RefreshToken, only if `Settings.RefreshToken.IsNotNullOrWhiteSpace() && Settings.Expires < DateTime.UtcNow.AddMinutes(5)` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:48`)
+        - `1711c24f` calls SimklSettingsBase.Validate 🟡 — as in step `5ca6670d` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
+        - `2775afb3` calls SimklUserSettings.Validate 🟡 — as in step `76c21d57` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
+        - `6552b3aa` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
+        - `517dbd52` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:166`)
+        - `69e7e410` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:168`)
+        - `aa2f40a8` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:168`)
+        - `dfb0ac03` calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174`)
+        - `6fff3f91` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174`)
+        - `0771ec27` calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` — as in step `bc9d1335` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:185`)
+      - `2efcc574` calls ImportListStatusService.GetListStatus (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:51`)
+        - `95908081` calls ProviderStatusServiceBase.GetProviderStatus — as in step `c914417c` (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:27`)
+      - `2f241633` calls SimklImportBase.GetLastActivity (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:52`)
+        - `b3020ee9` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:101`)
+        - `4906c2a4` calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108`)
+        - `92fbaa9d` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108`)
+      - `74762d97` calls HttpImportListBase.FetchItems, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `316d36b9` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `ee63922d` calls AniListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `616c7b22` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `0709100f` calls MyAnimeListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `9fcfc013` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `a48d524e` calls PlexListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `60b34eb1` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `d234695d` calls RssImportRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `32240e5f` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `d77fc6e6` calls SimklUserRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `e0147bf2` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `91af7237` calls TmdbAccountRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `0f437575` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `70cd5597` calls TmdbDiscoverRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `b00cf90f` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `d68872a9` calls TmdbListRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `499959ee` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `56c9bc5e` calls TmdbPersonRequestGenerator.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `6177c9c8` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+      - `29e32483` calls TraktRequestGeneratorBase.GetListItems 🟡, only if `lastFetch.HasValue && lastActivity < lastFetch.Value.AddHours(-2)` is false (an earlier guard) — as in step `d28d2488` (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:61`)
+    - `144261d9` calls TraktImportBase.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `c3755a5d` calls TraktSettingsBase.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+        - `2bd40622` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/TraktSettingsBase.cs:146`)
+      - `bca1a917` calls TraktListSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+        - `86425218` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListSettings.cs:37`)
+      - `911b2366` calls TraktPopularSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+        - `fdbce50a` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularSettings.cs:45`)
+      - `b4aa6845` calls TraktSmartListSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+        - `859c6d9e` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListSettings.cs:30`)
+      - `055a45cb` calls TraktUserSettings.Validate 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+        - `d1002970` calls AbstractValidator.Validate in the package FluentValidation — ends: unknown, a package's code (FluentValidation), not walked (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserSettings.cs:51`)
+      - `81a560ae` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+      - `6a12630c` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:45`)
+      - `d89bfb5d` calls TraktImportBase.RefreshToken, only if `Settings.Expires < DateTime.UtcNow.AddMinutes(5)` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:50`)
+        - `ab821f99` calls TraktSettingsBase.Validate 🟡 — as in step `c3755a5d` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `1d455a56` calls TraktListSettings.Validate 🟡 — as in step `bca1a917` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `d47f6ddc` calls TraktPopularSettings.Validate 🟡 — as in step `911b2366` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `0f6b52c3` calls TraktSmartListSettings.Validate 🟡 — as in step `b4aa6845` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `9350273a` calls TraktUserSettings.Validate 🟡 — as in step `055a45cb` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `5b97b389` calls NzbDroneValidationExtensions.Filter — ends: hub, NzbDroneValidationExtensions.Filter: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `6d43879e` calls NzbDroneValidationExtensions.ThrowOnError — ends: hub, NzbDroneValidationExtensions.ThrowOnError: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:132`)
+        - `448e2b6e` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:134`)
+        - `a6f204c8` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:134`)
+        - `81063087` calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138`)
+        - `be654be1` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138`)
+        - `ad8e8de7` calls ImportListRepository.UpdateSettings, only if `Definition.Id > 0` — as in step `bc9d1335` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:153`)
+      - `3f63ed5b` calls HttpImportListBase.FetchItems — as in step `316d36b9` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `ef0bae60` calls AniListRequestGenerator.GetListItems 🟡 — as in step `616c7b22` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `ad38bd45` calls MyAnimeListRequestGenerator.GetListItems 🟡 — as in step `9fcfc013` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `d5247974` calls PlexListRequestGenerator.GetListItems 🟡 — as in step `60b34eb1` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `596b0d21` calls RssImportRequestGenerator.GetListItems 🟡 — as in step `32240e5f` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `31716d61` calls SimklUserRequestGenerator.GetListItems 🟡 — as in step `e0147bf2` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `fdc39ef9` calls TmdbAccountRequestGenerator.GetListItems 🟡 — as in step `0f437575` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `a7eeaaf6` calls TmdbDiscoverRequestGenerator.GetListItems 🟡 — as in step `b00cf90f` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `72844c71` calls TmdbListRequestGenerator.GetListItems 🟡 — as in step `499959ee` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `30b9268f` calls TmdbPersonRequestGenerator.GetListItems 🟡 — as in step `6177c9c8` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+      - `189d21b0` calls TraktRequestGeneratorBase.GetListItems 🟡 — as in step `d28d2488` (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:53`)
+    - `1eef7db4` calls SonarrImport.Fetch 🟡, only if `importList == null || !definition.EnableAutomaticAdd` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:126`)
+      - `0284e517` calls SonarrV3Proxy.GetSeries (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:41`)
+        - `9bac8272` calls SonarrV3Proxy.Execute (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:38`)
+          - `365a340f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
+          - `d6616eeb` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
+          - `42c75820` calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+          - `be06b05a` calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+          - `1354f217` calls HttpRequestBuilder.Resource, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+          - `be8e143c` calls HttpRequestBuilder.SetHeader, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+          - `0df90ed0` calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `bee845c3` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+          - `bef3ff31` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+          - `95dbf645` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `(int)response.StatusCode >= 300` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:114`)
+      - `f163ef3b` calls StringExtensions.ContainsIgnoreCase, only if `Settings.TagIds.Any() && !Settings.TagIds.Any(tagId => item.Tags.Any(itemTagId => itemTagId == tagId))` is false (an earlier guard) — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:60`)
+      - `31a1c775` calls IProviderStatusServiceBase.RecordSuccess — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:83`)
+      - `761bbe1e` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:89`)
+      - `0c7a905c` calls ImportListBase.CleanupListItems — as in step `b9d5117b` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:93`)
+    - `e5ea0cd1` saves ImportListItems 🟡 — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:136`)
+    - `ea5d956b` calls ImportListItemService.SyncSeriesForList, only if `!fetchResult.AnyFailure` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:137`)
+      - `fcbe6abf` calls ImportListItemService.GetAllForLists (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:28`)
+        - `5392e2bb` calls ImportListItemRepository.GetAllForLists (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:71`)
+          - `cf8a4e3a` reads ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemRepository.cs:22`)
+      - `a2ef84c0` calls ImportListItemService.FindItem (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:35`)
+        - `ab0a9b45` calls StringExtensions.IsNotNullOrWhiteSpace, only if `e.TvdbId > 0 && item.TvdbId > 0 && e.TvdbId == item.TvdbId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:89`)
+        - `b8a01d11` calls StringExtensions.IsNotNullOrWhiteSpace, only if `e.TvdbId > 0 && item.TvdbId > 0 && e.TvdbId == item.TvdbId` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:89`)
+      - `4754c41f` saves ImportListItems 🟡 — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:57`)
+      - `1265dc66` saves ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:58`)
+      - `a2abde5e` saves ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:59`)
+    - `49669ec5` calls ImportListStatusService.UpdateListSyncStatus, only if `!fetchResult.AnyFailure` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:138`)
+      - `ba884bdd` calls ProviderStatusServiceBase.GetProviderStatus — as in step `c914417c` (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:34`)
+      - `afd0b92e` saves ImportListStatus — ends: database, ImportListStatus (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:39`)
+  - `8dccff0c` calls ImportListSyncService.ProcessListItems (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:115`)
+    - `ca1100ca` calls LoggerExtensions.ProgressInfo, only if `items.Count == 0` — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:128`)
+    - `836d419f` calls LoggerExtensions.ProgressInfo, only if `items.Count == 0` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:133`)
+    - `1a07bbde` calls ImportListExclusionService.All, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:137`)
+      - `2f0ff10d` reads ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:62`)
+    - `177786cc` calls IProviderFactory.All, only if `items.Count == 0` is false (an earlier guard) — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:138`)
+    - `0e0c506f` calls SeriesService.AllSeriesTvdbIds, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:140`)
+      - the steps under `0e0c506f` are the same in other flows, written once in [`part-00218b91`](pieces/part-00218b91.md)
+    - `715dfcd3` calls LoggerExtensions.ProgressTrace, only if `foreach (var item in items)` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:147`)
+      - `b83f7a69` calls LoggerExtensions.LogProgressMessage (`src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:22`)
+    - `6c2ff074` calls StringExtensions.IsNotNullOrWhiteSpace, only if `!importList.EnableAutomaticAdd` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:159`)
+    - `db080345` calls SkyHookProxy.SearchForNewSeriesByImdbId, only if `item.TvdbId <= 0 && item.ImdbId.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:161`)
+      - `50aa4023` calls Parser.NormalizeImdbId (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:76`)
+      - `ae5c7c58` calls SkyHookProxy.SearchForNewSeries, only if `imdbId == null` is false (an earlier guard) (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:83`)
+        - `b5eb9ede` calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:111`)
+        - `80359020` calls StringExtensions.IsNullOrWhiteSpace, only if `lowerTitle.StartsWith("tvdb:") || lowerTitle.StartsWith("tvdbid:")` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:124`)
+        - `cd4cf86b` calls SeriesService.FindByTvdbId, only if `slug.IsNullOrWhiteSpace() || slug.Any(char.IsWhiteSpace) || !int.TryParse(slug, out var tvdbId) || tvdbId <= 0` is false (an earlier guard) (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:131`)
+          - `46b6544f` calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
+            - `ca7e4bec` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
+        - `f9ff9809` calls SkyHookProxy.GetSeriesInfo, only if `existingSeries != null` is false (an earlier guard) (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:138`)
+          - the steps under `f9ff9809` are the same in other flows, written once in [`part-de163257`](pieces/part-de163257.md)
+        - `2f83a10c` calls IsoLanguages.Get, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:146`)
+        - `e9b35a7f` calls IsoLanguages.Get, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:146`)
+        - `24168073` calls HttpRequestBuilder.AddQueryParam, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
+        - `8b84642d` calls HttpRequestBuilder.AddQueryParam, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
+        - `f7547279` calls HttpRequestBuilder.Build, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
+        - `e4e8d89e` calls HttpRequestBuilder.SetSegment, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
+        - `8ef2be8e` calls IHttpRequestBuilderFactory.Create, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:147`)
+        - `5aece62e` calls IHttpClient.Get, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153`)
+        - `49191808` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153`)
+        - `d921db5c` calls EnumerableExtensions.SelectList, only if `title.IsPathValid(PathValidationType.AnyOs)` is false (an earlier guard) — as in step `cc2f6db7` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:155`)
+    - `0de349ed` calls SkyHookProxy.SearchForNewSeriesByTmdbId, only if `item.TvdbId <= 0 && item.TmdbId > 0` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:174`)
+      - `8a176c26` calls SkyHookProxy.SearchForNewSeries — as in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:97`)
+    - `5db2c869` calls SkyHookProxy.SearchForNewSeriesByAniListId, only if `item.TvdbId <= 0 && item.AniListId > 0` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:187`)
+      - `d20888cb` calls SkyHookProxy.SearchForNewSeries — as in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:90`)
+    - `df65f1fb` calls SkyHookProxy.SearchForNewSeriesByMyAnimeListId, only if `item.TvdbId <= 0 && item.MalId > 0` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:204`)
+      - `b7881c75` calls SkyHookProxy.SearchForNewSeries — as in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:104`)
+    - `878a58ed` calls ImportListSyncService.QueueTagsOnPendingSeries, only if `existingSeriesIds.TryGetValue(item.TvdbId, out var existingSeriesId)` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:234`)
+    - `9ce86677` calls AddSeriesService.AddSeries, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:282`)
+      - `a82c2774` calls SeriesService.AllSeriesTvdbIds — as in step `0e0c506f` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:61`)
+      - `e1ca3a20` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var s in newSeries)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:65`)
+      - `4be3b623` calls AddSeriesService.AddSkyhookData, only if `foreach (var s in newSeries)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:76`)
+        - `caf14e30` calls SkyHookProxy.GetSeriesInfo — as in step `f9ff9809` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:113`)
+        - `4f8a305b` calls Series.ApplyChanges (`src/NzbDrone.Core/Tv/AddSeriesService.cs:130`)
+      - `2f8a6190` calls AddSeriesService.SetPropertiesAndValidate, only if `foreach (var s in newSeries)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:77`)
+        - `b798a2e2` calls FileNameBuilder.GetSeriesFolder, only if `string.IsNullOrWhiteSpace(newSeries.Path)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:139`)
+          - `b58900af` calls FileNameBuilder.GetSeriesFolder (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:261`)
+            - `a856a516` calls NamingConfigService.GetConfig, only if `namingConfig == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:268`)
+              - the steps under `a856a516` are the same in other flows, written once in [`part-89bec8f4`](pieces/part-89bec8f4.md)
+            - `095bf4d3` calls FileNameBuilder.AddSeriesTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:273`)
+              - `060ea782` calls FileNameBuilder.Truncate (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:461`)
+                - `bf6dfc84` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1223`)
+                - `a0474643` calls FileNameBuilder.GetMaxLengthFromFormatter, only if `input.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: depth, 8 real calls; not walked: FileNameBuilder.GetMaxLengthFromFormatter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1228`)
+                - `57d8d875` calls StringExtensions.Reverse, only if `maxLength < 0` — ends: depth, 8 real calls; not walked: StringExtensions.Reverse (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
+                - `255d15e4` calls StringExtensions.Reverse, only if `maxLength < 0` — ends: depth, 8 real calls; not walked: StringExtensions.Reverse (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
+                - `1b6abdc9` calls Fluent.Truncate, only if `maxLength < 0` — ends: depth, 8 real calls; not walked: Fluent.Truncate (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
+                - `1bf683c0` calls Fluent.Truncate, only if `maxLength < 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: Fluent.Truncate (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1240`)
+              - `0d49c52f` calls FileNameBuilder.CleanTitle (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:462`)
+                - `d8c11b6e` calls StringExtensions.RemoveDiacritics — as in step `756a4f0e` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
+              - `12fe7416` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:462`)
+              - `fb910777` calls FileNameBuilder.TitleYear (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:463`)
+              - `b5166f99` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:463`)
+              - `b3e20f2f` calls FileNameBuilder.CleanTitle — as in step `0d49c52f` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:464`)
+              - `fff70f17` calls FileNameBuilder.TitleYear — as in step `fb910777` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:464`)
+              - `794d71d0` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:464`)
+              - `b41806fd` calls FileNameBuilder.TitleWithoutYear (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:465`)
+              - `2cb0aecd` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:465`)
+              - `64a5d1cb` calls FileNameBuilder.CleanTitle — as in step `0d49c52f` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:466`)
+              - `0d2fb322` calls FileNameBuilder.TitleWithoutYear — as in step `b41806fd` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:466`)
+              - `fb5d511d` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:466`)
+              - `7a6e7360` calls FileNameBuilder.TitleThe (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:467`)
+              - `566a308d` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:467`)
+              - `f2b2c5ab` calls FileNameBuilder.CleanTitleThe (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:468`)
+                - `c0b8dcdf` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step `0d49c52f` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
+                - `7ed07dcd` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step `0d49c52f` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
+                - `6614726f` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` is false (an earlier guard) — as in step `0d49c52f` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:332`)
+              - `e4f7655d` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:468`)
+              - `f240b41e` calls FileNameBuilder.TitleThe — as in step `7a6e7360` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:469`)
+              - `6bae8760` calls FileNameBuilder.TitleYear — as in step `fb910777` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:469`)
+              - `1a87714f` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:469`)
+              - `0380534b` calls FileNameBuilder.CleanTitleTheYear (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:470`)
+                - `34eebe2e` calls FileNameBuilder.CleanTitleThe, only if `year == 0` — as in step `f2b2c5ab` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:357`)
+                - `fcbfbc14` calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` — as in step `f2b2c5ab` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:365`)
+                - `730709c3` calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` is false (an earlier guard) — as in step `f2b2c5ab` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:368`)
+              - `90bc3f9b` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:470`)
+              - `b541fecc` calls FileNameBuilder.TitleThe — as in step `7a6e7360` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:471`)
+              - `2031bd7f` calls FileNameBuilder.TitleWithoutYear — as in step `b41806fd` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:471`)
+              - `44fabb47` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:471`)
+              - `498cec93` calls FileNameBuilder.CleanTitleThe — as in step `f2b2c5ab` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:472`)
+              - `42c9bb79` calls FileNameBuilder.TitleWithoutYear — as in step `b41806fd` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:472`)
+              - `09b2c5c4` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:472`)
+              - `2a1f5690` calls FileNameBuilder.TitleFirstCharacter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473`)
+                - `f380ea24` calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[0])` — as in step `756a4f0e` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:382`)
+                - `acf0c5c6` calls StringExtensions.RemoveDiacritics, only if `char.IsLetterOrDigit(title[1])` — as in step `756a4f0e` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:388`)
+              - `ff80b21f` calls FileNameBuilder.TitleThe — as in step `7a6e7360` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473`)
+              - `1f9814f3` calls FileNameBuilder.Truncate — as in step `060ea782` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473`)
+            - `1dbb9a35` calls FileNameBuilder.AddIdTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:274`)
+            - `704336c1` calls FileNameBuilder.ReplaceTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:276`)
+              - the steps under `704336c1` are the same in other flows, written once in [`part-65ed2a38-a5c553`](pieces/part-65ed2a38-a5c553.md)
+            - `bb903f84` calls FileNameBuilder.CleanFolderName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:278`)
+            - `4e35afe0` calls FileNameBuilder.ReplaceReservedDeviceNames (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:279`)
+        - `8873ad7d` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:143`)
+        - `24959b06` calls SeriesTitleNormalizer.Normalize — as in step `8aecdff0` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:144`)
+        - `39575f7d` calls IAddSeriesValidator.Validate (`src/NzbDrone.Core/Tv/AddSeriesService.cs:152`)
+      - `9b23f944` calls SeriesService.AddSeries (`src/NzbDrone.Core/Tv/AddSeriesService.cs:104`)
+        - the steps under `9b23f944` are the same in other flows, written once in [`part-5a0e867c`](pieces/part-5a0e867c.md)
+    - `42bf79b1` calls ImportListSyncService.UpdateTagsOnPendingSeries, only if `items.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:283`)
+      - `25ee7d6a` calls SeriesService.GetSeries, only if `existingSeriesToUpdate.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:315`)
+        - `c024bdfd` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:82`)
+      - `73722895` calls SeriesService.UpdateTags, only if `existingSeriesToUpdate.Count == 0` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:335`)
+        - `7eb69132` saves Series, only if `series.Count == 0` is false (an earlier guard) — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:487`)
+        - `2bdc57eb` calls IEventAggregator.PublishEvent, only if `series.Count == 0` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tv/SeriesService.cs:488`)
+        - `9a73a251` sends SeriesBulkEditedEvent, only if `series.Count == 0` is false (an earlier guard) — ends: message, SeriesBulkEditedEvent (`src/NzbDrone.Core/Tv/SeriesService.cs:488`)
+    - `f6dbc78d` calls LoggerExtensions.ProgressInfo, only if `items.Count == 0` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:285`)
+  - `50255a72` calls ImportListSyncService.RemoveTagsFromSeriesNotOnLists (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:117`)
+    - `9829156c` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:340`)
+    - `9a22d1e8` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:347`)
+    - `480963a4` calls ImportListSyncService.HasSyncedSuccessfully, only if `tagsToSync.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:356`)
+      - `1ed0b527` calls ImportListStatusService.GetListStatus — as in step `2efcc574` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:401`)
+    - `2247fa66` calls EnumerableExtensions.Empty, only if `tagsToSync.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:367`)
+    - `b2162b79` calls ImportListItemService.GetAllForLists, only if `tagsToSync.Empty()` is false (an earlier guard) — as in step `fcbe6abf` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:372`)
+    - `b1ec035d` calls SeriesService.GetAllSeries, only if `tagsToSync.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:378`)
+      - `32d52e7f` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
+    - `42e0e12a` calls ListItemIds.Contains, only if `foreach (var series in _seriesService.GetAllSeries())` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:382`)
+      - `21826aa9` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:428`)
+    - `d2169b91` calls EnumerableExtensions.Empty, only if `foreach (var series in _seriesService.GetAllSeries())` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:385`)
+    - `9c9f7b8a` calls SeriesService.UpdateTags, only if `tagsToSync.Empty()` is false (an earlier guard) — as in step `73722895` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:396`)
+  - `317dcf30` calls ImportListSyncService.TryCleanLibrary (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:119`)
+    - `1ba635f3` calls ImportListSyncService.AllListsSuccessfulWithAPendingClean, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:454`)
+      - `0b879ad2` calls ImportListFactory.AutomaticAddEnabled (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:60`)
+        - the steps under `0b879ad2` are the same in other flows, written once in [`part-1eca224a`](pieces/part-1eca224a.md)
+      - `f206e470` calls ImportListStatusService.GetListStatus, only if `foreach (var list in lists)` — as in step `2efcc574` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:65`)
+    - `cbc6cc46` calls ImportListSyncService.CleanLibrary, only if `AllListsSuccessfulWithAPendingClean()` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:456`)
+      - `2ac2ae06` calls SeriesService.GetAllSeries, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) — as in step `b1ec035d` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:468`)
+      - `254bd7a8` calls ImportListItemService.All, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:469`)
+        - `c271f1ba` reads ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:66`)
+      - `c3d10d31` calls ListItemIds.Contains, only if `foreach (var series in seriesInLibrary)` — as in step `42e0e12a` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:473`)
+      - `f41c653b` calls SeriesService.UpdateSeries, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:496`)
+        - `83281f31` calls SeriesService.GetSeriesIdsWithPendingMove (`src/NzbDrone.Core/Tv/SeriesService.cs:270`)
+          - `4e997ad1` calls CommandQueueManager.All (`src/NzbDrone.Core/Tv/SeriesService.cs:375`)
+            - `01b361f4` calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
+        - `18cf7f46` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var s in series)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Tv/SeriesService.cs:278`)
+        - `41a51210` calls SeriesPathBuilder.BuildPath, only if `pendingMoveSeriesIds.Contains(s.Id)` is false (`src/NzbDrone.Core/Tv/SeriesService.cs:286`)
+          - `cd568b17` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:30`)
+          - `6db20af7` calls StringExtensions.IsNotNullOrWhiteSpace, only if `series.RootFolderPath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:35`)
+          - `64b14288` calls SeriesPathBuilder.GetExistingRelativePath, only if `useExistingRelativeFolder && series.Path.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:37`)
+            - the steps under `64b14288` are the same in other flows, written once in [`part-11b890cf`](pieces/part-11b890cf.md)
+          - `132bb979` calls FileNameBuilder.GetSeriesFolder, only if `useExistingRelativeFolder && series.Path.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `b798a2e2` (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:41`)
+        - `6198b4d5` calls SeriesService.UpdateAutoTaggingTags, only if `foreach (var s in series)` (`src/NzbDrone.Core/Tv/SeriesService.cs:310`)
+          - `117f45de` calls AutoTaggingService.GetTagChanges (`src/NzbDrone.Core/Tv/SeriesService.cs:448`)
+            - `fc16ca99` calls AutoTaggingService.All (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:90`)
+              - `738f9c5c` calls AutoTaggingService.AllDictionary (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:48`)
+                - `d4b64bc9` reads AutoTagging, only if `_cache.Get` finds nothing stored for the key — ends: database, AutoTagging (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:43`)
+            - `b0e9f9c4` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:93`)
+            - `0efc6b7a` calls RootFolderService.GetBestRootFolderPath, only if `autoTags.Empty()` is false (an earlier guard) — ends: hub, RootFolderService.GetBestRootFolderPath: shared code used by 11 places (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:99`)
+            - `27281873` calls AutoTaggingSpecificationBase.IsSatisfiedBy, only if `foreach (var autoTag in autoTags)` (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:107`)
+              - `6cfff532` calls GenreSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+                - `6ba63644` calls StringExtensions.ContainsIgnoreCase — ends: depth, 8 real calls; not walked: StringExtensions.ContainsIgnoreCase (`src/NzbDrone.Core/AutoTagging/Specifications/GenreSpecification.cs:31`)
+              - `25bb17fb` calls MonitoredSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+              - `4d794059` calls NetworkSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+                - `13d8e71d` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/AutoTagging/Specifications/NetworkSpecification.cs:31`)
+              - `eac2e156` calls OriginalCountrySpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+                - `e26d2295` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/AutoTagging/Specifications/OriginalCountrySpecification.cs:39`)
+              - `07340601` calls OriginalLanguageSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+              - `3e30eeba` calls QualityProfileSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+              - `9fa5e6b5` calls RootFolderSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+                - `a630f9e7` calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Core/AutoTagging/Specifications/RootFolderSpecification.cs:30`)
+              - `62dcb2d9` calls SeriesTypeSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+              - `b800e4c1` calls StatusSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+              - `c609bb01` calls TagSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+              - `f36cf46a` calls YearSpecification.IsSatisfiedByWithoutNegate 🟡 (`src/NzbDrone.Core/AutoTagging/Specifications/AutoTagSpecificationBase.cs:24`)
+        - `fe54ae4b` saves Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:313`)
+        - `41cd8140` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tv/SeriesService.cs:315`)
+        - `dad43946` sends SeriesBulkEditedEvent — ends: message, SeriesBulkEditedEvent (`src/NzbDrone.Core/Tv/SeriesService.cs:315`)
+        - `6dd6a576` queues BulkMoveSeriesCommand, which runs later, in the background 🟡, only if `moveQueue.Any()` (`src/NzbDrone.Core/Tv/SeriesService.cs:319`)
+      - `2c386d80` calls ImportListStatusService.MarkListsAsCleaned, only if `_configService.ListSyncLevel == ListSyncLevelType.Disabled` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:497`)
+        - `8a7b8bb5` reads ImportListStatus — ends: database, ImportListStatus (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:49`)
+        - `1370686a` saves ImportListStatus — ends: database, ImportListStatus (`src/NzbDrone.Core/ImportLists/ImportListStatusService.cs:55`)
+- `9ef4722c` calls ProviderFactory.Get, only if `message.DefinitionId.HasValue` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:439`)
+  - `c31c2e2e` calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
+- `f79f67b6` calls ImportListSyncService.SyncAll, only if `message.DefinitionId.HasValue` is false (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:443`)
+  - `1557317a` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:87`)
+  - `ff150de2` calls ImportListFactory.AutomaticAddEnabled — as in step `0b879ad2` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:87`)
+  - `f92f3953` calls LoggerExtensions.ProgressInfo, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:94`)
+  - `fbbf0cce` calls FetchAndParseImportListService.Fetch, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:96`)
+    - `6c9c235f` calls ImportListFactory.AutomaticAddEnabled — as in step `0b879ad2` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:36`)
+    - `2d012d14` calls ImportListStatusService.GetListStatus, only if `foreach (var importList in importLists)` — as in step `2efcc574` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:52`)
+    - `c393de3d` calls TaskExtensions.LogExceptions, only if `foreach (var importList in importLists)` — as in step `261193ed` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:65`)
+    - `c904940f` calls CustomImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `b78158a3` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `8dcf71e8` calls HttpImportListBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `953d9fc1` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `cb3e29cc` calls AniListImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `ddd75b9f` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `77a0b3e4` calls MyAnimeListImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `57dda6b4` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `a85e7665` calls PlexImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `0047a3ec` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `af71e242` calls RssImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `1231ca17` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `eda28db4` calls SimklImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `64fd8195` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `b3bac0d2` calls TraktImportBase.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `144261d9` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `05e004f2` calls SonarrImport.Fetch 🟡, only if `foreach (var importList in importLists)` — as in step `1eef7db4` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:69`)
+    - `fb83863a` saves ImportListItems 🟡 — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:79`)
+    - `90c95e96` calls ImportListItemService.SyncSeriesForList, only if `!fetchResult.AnyFailure` — as in step `ea5d956b` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:80`)
+    - `f860b6a5` calls ImportListStatusService.UpdateListSyncStatus, only if `!fetchResult.AnyFailure` — as in step `49669ec5` (`src/NzbDrone.Core/ImportLists/FetchAndParseImportListService.cs:81`)
+  - `c3b3cdf5` calls ImportListSyncService.ProcessListItems, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — as in step `8dccff0c` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:100`)
+  - `2b747e45` calls ImportListSyncService.RemoveTagsFromSeriesNotOnLists, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — as in step `50255a72` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:102`)
+  - `b904225c` calls ImportListSyncService.TryCleanLibrary, only if `_importListFactory.AutomaticAddEnabled().Empty()` is false (an earlier guard) — as in step `317dcf30` (`src/NzbDrone.Core/ImportLists/ImportListSyncService.cs:104`)
 
 ## Early exits
 
-- throws InvalidSearchTermException, only if `title.IsPathValid(PathValidationType.AnyOs)`, in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:113`)
-- throws SkyHookException, only if `(HttpException ex)`, in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:160`)
-- throws SkyHookException, only if `(WebException ex)`, in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:165`)
-- throws SkyHookException, only if `(Exception ex)`, in step 538 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:170`)
-- throws HttpException, turned into SkyHookException at src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:157, only if `httpResponse.StatusCode == HttpStatusCode.NotFound`, in step 544 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:64`)
-- throws an exception, only if `!ignoreErrors`, in step 595 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:97`)
-- throws ValidationException, only if `(SeriesNotFoundException)`, in step 598 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:119`)
-- throws ValidationException, only if `!validationResult.IsValid`, in step 601 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:156`)
-- throws ArgumentException, only if `series.RootFolderPath.IsNullOrWhiteSpace()`, in step 710 (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:32`)
+- throws InvalidSearchTermException, only if `title.IsPathValid(PathValidationType.AnyOs)`, in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:113`)
+- throws SkyHookException, only if `(HttpException ex)`, in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:160`)
+- throws SkyHookException, only if `(WebException ex)`, in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:165`)
+- throws SkyHookException, only if `(Exception ex)`, in step `ae5c7c58` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:170`)
+- throws HttpException, turned into SkyHookException at src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:157, only if `httpResponse.StatusCode == HttpStatusCode.NotFound`, in step `f9ff9809` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:64`)
+- throws an exception, only if `!ignoreErrors`, in step `9ce86677` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:97`)
+- throws ValidationException, only if `(SeriesNotFoundException)`, in step `4be3b623` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:119`)
+- throws ValidationException, only if `!validationResult.IsValid`, in step `2f8a6190` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:156`)
+- throws ArgumentException, only if `series.RootFolderPath.IsNullOrWhiteSpace()`, in step `41a51210` (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:32`)
 
 ## Handled errors
 
-- throws WebException, in step 26 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:55`, which returns new ImportListFetchResult(…)
-- throws TooManyRequestsException, in step 26 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:55`, which returns new ImportListFetchResult(…)
-- throws HttpException, in step 26 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:55`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 78 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 78 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 85 (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:59`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 85 (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:65`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws an exception, in step 90 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:50`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:161`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 91 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:67`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 91 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:73`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws an exception, in step 92 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:97`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:161`, which returns new ImportListFetchResult(…)
-- throws UnsupportedFeedException, in step 104 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:136`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:161`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 128 (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:87`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 128 (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:93`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 134 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:54`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 134 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:61`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 141 (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:50`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws ImportListException, in step 141 (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:56`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
-- throws Exception, in step 191 (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:149`, which returns new ImportListFetchResult(…)
-- throws HttpException, in step 495 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`), caught by `src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:85`, which returns new ImportListFetchResult(…)
-- throws SeriesNotFoundException, in step 544 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:60`), caught by `src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:140`, which returns new List<Series>(…)
+- throws WebException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:55`, which returns new ImportListFetchResult(…)
+- throws TooManyRequestsException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:55`, which returns new ImportListFetchResult(…)
+- throws HttpException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/ImportLists/Custom/CustomImport.cs:55`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `6594ee23` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `6594ee23` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `1b306523` (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:59`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `1b306523` (`src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:65`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws an exception, in step `b9107383` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:50`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:161`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `a3002e2f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:67`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `a3002e2f` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:73`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws an exception, in step `e0fc71f1` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:97`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:161`, which returns new ImportListFetchResult(…)
+- throws UnsupportedFeedException, in step `f5623e8c` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:136`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:161`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `56575fef` (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:87`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `56575fef` (`src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:93`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `b361ff16` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:54`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `b361ff16` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:61`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `a3076c76` (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:50`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws ImportListException, in step `a3076c76` (`src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:56`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:156`, which returns new ImportListFetchResult(…)
+- throws Exception, in step `9212b3a0` (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:149`, which returns new ImportListFetchResult(…)
+- throws HttpException, in step `9bac8272` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`), caught by `src/NzbDrone.Core/ImportLists/Sonarr/SonarrImport.cs:85`, which returns new ImportListFetchResult(…)
+- throws SeriesNotFoundException, in step `f9ff9809` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:60`), caught by `src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:140`, which returns new List<Series>(…)
 
 ## Scenarios
 
@@ -948,9 +925,6 @@
 - Stops here: shared code used by 14 places; XElementExtensions.TryGetValue's own walk continues it (src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:127) → [`shared-xelementextensions-trygetvalue`](shared-xelementextensions-trygetvalue.md)
 - Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:44) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
 - Stops here: shared code used by 14 places; XElementExtensions.TryGetValue's own walk continues it (src/NzbDrone.Core/Indexers/XElementExtensions.cs:21) → [`shared-xelementextensions-trygetvalue`](shared-xelementextensions-trygetvalue.md)
-- Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Trakt/TraktParser.cs:35) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
-- Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularParser.cs:40) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
-- Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserParser.cs:62) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordSuccess's own walk continues it (src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:95) → [`shared-providerstatusservicebase-recordsuccess`](shared-providerstatusservicebase-recordsuccess.md)
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordFailure's own walk continues it (src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:107) → [`shared-providerstatusservicebase-recordfailure`](shared-providerstatusservicebase-recordfailure.md)
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordFailure's own walk continues it (src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:124) → [`shared-providerstatusservicebase-recordfailure`](shared-providerstatusservicebase-recordfailure.md)

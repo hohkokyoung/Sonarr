@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls OsPath.Equals, only if `while (child.Directory != OsPath.Null)` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:130`)
+- `38ba5477` calls OsPath.Equals, only if `while (child.Directory != OsPath.Null)` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:130`)
 
 ## Scenarios
 

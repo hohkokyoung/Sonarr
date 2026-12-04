@@ -11,21 +11,21 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CloudFlareHttpInterceptor.PreRequest, TorCacheHttpRequestInterceptor.PreRequest; which one runs depends on the IHttpRequestInterceptor the call is made on at run time
-  - step 13: calls CloudFlareHttpInterceptor.PreRequest
-  - step 14: calls TorCacheHttpRequestInterceptor.PreRequest
+  - step `198e15f3`: calls CloudFlareHttpInterceptor.PreRequest
+  - step `1e1ff80b`: calls TorCacheHttpRequestInterceptor.PreRequest
 - 🟡 2 guesses, each because: one of 2: CloudFlareHttpInterceptor.PostResponse, TorCacheHttpRequestInterceptor.PostResponse; which one runs depends on the IHttpRequestInterceptor the call is made on at run time
-  - step 43: calls CloudFlareHttpInterceptor.PostResponse
-  - step 45: calls TorCacheHttpRequestInterceptor.PostResponse
+  - step `3ff77eab`: calls CloudFlareHttpInterceptor.PostResponse
+  - step `063a4a54`: calls TorCacheHttpRequestInterceptor.PostResponse
 - 🟡 3 guesses, each because: handlers found by the event's type
-  - step 79: Sends MediaCoversUpdatedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267)
-  - step 79: Sends MediaCoversUpdatedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267)
-  - step 79: Sends MediaCoversUpdatedEvent, handled by ExtraService.Handle (src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267)
+  - step `f4053b9f`: Sends MediaCoversUpdatedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267)
+  - step `f4053b9f`: Sends MediaCoversUpdatedEvent, handled by SeriesController.Handle (src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267)
+  - step `f4053b9f`: Sends MediaCoversUpdatedEvent, handled by ExtraService.Handle (src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267)
 
 ## Can't be followed
 
-- ❓ step 33: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-- ❓ step 53: outside HTTP HEAD through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29`)
-- ❓ step 64: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `62e1665c`: outside HTTP HEAD through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29`)
+- ❓ step `76ed7ae3`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206`)
 
 ## Checks
 
@@ -36,100 +36,100 @@
 
 ## Steps
 
-- 1. calls MediaCoverService.EnsureCovers (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:265`)
-  - 2. calls MediaCoverService.GetCoverPath, only if `cover.CoverType == MediaCoverTypes.Unknown` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:150`)
-    - 3. calls MediaCoverService.GetExtension (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
-    - 4. calls MediaCoverService.GetSeriesCoverPath (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
-  - 5. calls CoverAlreadyExistsSpecification.AlreadyExists, only if `cover.CoverType == MediaCoverTypes.Unknown` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:155`)
-    - 6. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:24`)
-    - 7. calls HttpClient.Head, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29`)
-      - 8. calls HttpClient.HeadAsync (`src/NzbDrone.Common/Http/HttpClient.cs:352`)
-        - 9. calls HttpClient.ExecuteAsync (`src/NzbDrone.Common/Http/HttpClient.cs:347`)
-          - 10. calls HttpClient.InitializeRequestCookies (`src/NzbDrone.Common/Http/HttpClient.cs:68`)
-            - 11. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:184`)
-          - 12. calls HttpClient.ExecuteRequestAsync (`src/NzbDrone.Common/Http/HttpClient.cs:70`)
-            - 13. calls CloudFlareHttpInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
-            - 14. calls TorCacheHttpRequestInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
-              - 15. calls HttpUri.SetQuery, only if `request.Url.Host == "torcache.net"` (`src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:13`)
-            - 16. calls RateLimitService.WaitAndPulseAsync, only if `request.RateLimit != TimeSpan.Zero` (`src/NzbDrone.Common/Http/HttpClient.cs:150`)
-              - 17. calls RateLimitService.GetDelay (`src/NzbDrone.Common/TPL/RateLimitService.cs:52`)
-                - 18. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/TPL/RateLimitService.cs:65`)
-            - 19. calls ManagedHttpDispatcher.GetResponseAsync (`src/NzbDrone.Common/Http/HttpClient.cs:157`)
-              - 20. calls UserAgentBuilder.GetUserAgent (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:52`)
-              - 21. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56`)
-              - 22. calls ManagedHttpDispatcher.GetCredentialCache, only if `request.Credentials is NetworkCredential nc` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:84`)
-                - 23. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
-              - 24. calls ManagedHttpDispatcher.AddRequestHeaders, only if `request.Headers != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:100`)
-                - 25. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — ends: depth, 8 real calls; not walked: ManagedHttpDispatcher.AddContentHeader (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
-                - 26. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — ends: depth, 8 real calls; not walked: ManagedHttpDispatcher.AddContentHeader (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
-                - 27. calls HttpHeader.ParseDateTime, only if `header.Key` — ends: depth, 8 real calls; not walked: HttpHeader.ParseDateTime (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
-                - 28. calls HttpHeader.ParseDateTime, only if `header.Key` — ends: depth, 8 real calls; not walked: HttpHeader.ParseDateTime (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
-              - 29. calls ManagedHttpDispatcher.GetClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:103`)
-                - 30. calls HttpProxySettingsProvider.GetProxySettings — ends: depth, 8 real calls; not walked: HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
-                - 31. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-                - 32. calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key — ends: depth, 8 real calls; not walked: ManagedHttpDispatcher.CreateHttpClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-              - 33. calls outside the app: outside HTTP call through HttpClient.SendAsync: method and path not followed — ends: outside-call, outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-              - 34. calls WebHeaderCollectionExtensions.ToNameValueCollection (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:127`)
-                - 35. calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
-              - 36. calls WebHeaderCollectionExtensions.ToNameValueCollection — as in step 34 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:129`)
-            - 37. calls HttpClient.HandleResponseCookies (`src/NzbDrone.Common/Http/HttpClient.cs:159`)
-              - 38. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpClient.cs:230`)
-              - 39. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpClient.cs:232`)
-              - 40. calls HttpClient.AddCookiesToContainer, only if `cookieHeaders.Empty()` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:237`)
-              - 41. calls ICached.Get, only if `response.Request.StoreResponseCookie` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:243`)
-              - 42. calls HttpClient.AddCookiesToContainer, only if `response.Request.StoreResponseCookie` — as in step 40 (`src/NzbDrone.Common/Http/HttpClient.cs:245`)
-            - 43. calls CloudFlareHttpInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
-              - 44. calls CloudFlareHttpInterceptor.CreateCaptchaRequest, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-            - 45. calls TorCacheHttpRequestInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
-          - 46. calls HttpUri.ToString, only if `request.AllowAutoRedirect && response.HasHttpRedirect` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Http/HttpClient.cs:74`)
-          - 47. calls HttpHeader.GetSingleValue, only if `do … while (response.HasHttpRedirect)` (`src/NzbDrone.Common/Http/HttpClient.cs:78`)
-            - 48. calls StringExtensions.Join, only if `values.Length > 1` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-          - 49. calls HttpUri.ToString, only if `do … while (response.HasHttpRedirect)` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Http/HttpClient.cs:79`)
-          - 50. calls StringExtensions.Join, only if `autoRedirectChain.Count > MaxRedirects` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-          - 51. calls HttpClient.RequestRequiresForceGet, only if `autoRedirectChain.Count > MaxRedirects` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:89`)
-          - 52. calls HttpClient.ExecuteRequestAsync, only if `autoRedirectChain.Count > MaxRedirects` is false (an earlier guard) — as in step 12 (`src/NzbDrone.Common/Http/HttpClient.cs:96`)
-    - 53. calls outside the app: outside HTTP HEAD through IHttpClient: URL built at runtime, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: outside-call, outside HTTP HEAD through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29`)
-    - 54. calls IDiskProvider.GetFileSize, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:30`)
-  - 55. calls MediaCoverService.DownloadCover, only if `!alreadyExists` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:159`)
-    - 56. calls MediaCoverService.GetCoverPath — as in step 2 (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:203`)
-    - 57. calls HttpClient.DownloadFile (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206`)
-      - 58. calls HttpClient.DownloadFileAsync (`src/NzbDrone.Common/Http/HttpClient.cs:316`)
-        - 59. calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:286`)
-          - 60. calls HttpClient.ExecuteAsync — as in step 9 (`src/NzbDrone.Common/Http/HttpClient.cs:322`)
-        - 61. deletes a file through File.Delete, only if `File.Exists(fileName)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:298`)
-        - 62. writes a file through File.Move, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")` is false (an earlier guard) — ends: file, writes a file (File.Move) (`src/NzbDrone.Common/Http/HttpClient.cs:301`)
-        - 63. deletes a file through File.Delete, only if `File.Exists(fileNamePart)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:308`)
-    - 64. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206`)
-  - 65. calls MediaCoverService.IsRecentlyAdded, only if `cover.CoverType == MediaCoverTypes.Unknown` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:163`)
-  - 66. calls ICached.Set, only if `IsRecentlyAdded(series.Added)` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:165`)
-  - 67. calls MediaCoverService.EnsureResizedCovers, only if `foreach (var tuple in toResize)` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:190`)
-    - 68. calls MediaCoverService.GetCoverPath, only if `foreach (var height in heights)` — as in step 2 (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:235`)
-    - 69. calls MediaCoverService.GetCoverPath, only if `foreach (var height in heights)` — as in step 2 (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:236`)
-    - 70. calls IDiskProvider.FileExists, only if `foreach (var height in heights)` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:238`)
-    - 71. calls IDiskProvider.GetFileSize, only if `foreach (var height in heights)` — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:238`)
-    - 72. calls ImageResizer.Resize, only if `forceResize || !_diskProvider.FileExists(resizeFileName) || _diskProvider.GetFileSize(resizeFileName) == 0` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:244`)
-      - 73. calls Image.Load in the package SixLabors.ImageSharp, only if `!_enabled` is false (an earlier guard) — ends: unknown, a package's code (SixLabors.ImageSharp), not walked (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:58`)
-      - 74. calls ProcessingExtensions.Mutate in the package SixLabors.ImageSharp, only if `!_enabled` is false (an earlier guard) — ends: unknown, a package's code (SixLabors.ImageSharp), not walked (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:59`)
-      - 75. calls ResizeExtensions.Resize in the package SixLabors.ImageSharp, only if `!_enabled` is false (an earlier guard) — ends: unknown, a package's code (SixLabors.ImageSharp), not walked (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:59`)
-      - 76. writes a file through ImageExtensions.Save, only if `!_enabled` is false (an earlier guard) — ends: file, writes a file (ImageExtensions.Save) (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:60`)
-      - 77. calls IDiskProvider.FileExists, only if `` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:64`)
-      - 78. calls IDiskProvider.DeleteFile, only if `_diskProvider.FileExists(destination)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:66`)
-- 79. sends MediaCoversUpdatedEvent — ends: message, MediaCoversUpdatedEvent (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267`)
-- 80. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267`)
+- `dcf899ac` calls MediaCoverService.EnsureCovers (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:265`)
+  - `ddba3ee7` calls MediaCoverService.GetCoverPath, only if `cover.CoverType == MediaCoverTypes.Unknown` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:150`)
+    - `c6c048b5` calls MediaCoverService.GetExtension (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
+    - `7c2cc617` calls MediaCoverService.GetSeriesCoverPath (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
+  - `7a7e3b02` calls CoverAlreadyExistsSpecification.AlreadyExists, only if `cover.CoverType == MediaCoverTypes.Unknown` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:155`)
+    - `d06beecb` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:24`)
+    - `1629b837` calls HttpClient.Head, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29`)
+      - `b8684471` calls HttpClient.HeadAsync (`src/NzbDrone.Common/Http/HttpClient.cs:352`)
+        - `1547bd96` calls HttpClient.ExecuteAsync (`src/NzbDrone.Common/Http/HttpClient.cs:347`)
+          - `07f6fa17` calls HttpClient.InitializeRequestCookies (`src/NzbDrone.Common/Http/HttpClient.cs:68`)
+            - `13e58dae` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:184`)
+          - `df790f17` calls HttpClient.ExecuteRequestAsync (`src/NzbDrone.Common/Http/HttpClient.cs:70`)
+            - `198e15f3` calls CloudFlareHttpInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
+            - `1e1ff80b` calls TorCacheHttpRequestInterceptor.PreRequest 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:145`)
+              - `c07d37c4` calls HttpUri.SetQuery, only if `request.Url.Host == "torcache.net"` (`src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:13`)
+            - `156a1d9e` calls RateLimitService.WaitAndPulseAsync, only if `request.RateLimit != TimeSpan.Zero` (`src/NzbDrone.Common/Http/HttpClient.cs:150`)
+              - `06519d6b` calls RateLimitService.GetDelay (`src/NzbDrone.Common/TPL/RateLimitService.cs:52`)
+                - `8949734e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/TPL/RateLimitService.cs:65`)
+            - `c3c6455e` calls ManagedHttpDispatcher.GetResponseAsync (`src/NzbDrone.Common/Http/HttpClient.cs:157`)
+              - `4f5f6714` calls UserAgentBuilder.GetUserAgent (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:52`)
+              - `4d117adc` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56`)
+              - `bbbfa494` calls ManagedHttpDispatcher.GetCredentialCache, only if `request.Credentials is NetworkCredential nc` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:84`)
+                - `e39cbff0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
+              - `ad58bac0` calls ManagedHttpDispatcher.AddRequestHeaders, only if `request.Headers != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:100`)
+                - `7630e452` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — ends: depth, 8 real calls; not walked: ManagedHttpDispatcher.AddContentHeader (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
+                - `3267e13f` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — ends: depth, 8 real calls; not walked: ManagedHttpDispatcher.AddContentHeader (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
+                - `958aa526` calls HttpHeader.ParseDateTime, only if `header.Key` — ends: depth, 8 real calls; not walked: HttpHeader.ParseDateTime (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
+                - `ac4ec43b` calls HttpHeader.ParseDateTime, only if `header.Key` — ends: depth, 8 real calls; not walked: HttpHeader.ParseDateTime (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
+              - `d011ef26` calls ManagedHttpDispatcher.GetClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:103`)
+                - `b2d4ef90` calls HttpProxySettingsProvider.GetProxySettings — ends: depth, 8 real calls; not walked: HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
+                - `fcd108ac` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
+                - `4ac95584` calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key — ends: depth, 8 real calls; not walked: ManagedHttpDispatcher.CreateHttpClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
+              - `38ffe3d7` calls outside the app: outside HTTP call through HttpClient.SendAsync: method and path not followed — ends: outside-call, outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+              - `19082f4e` calls WebHeaderCollectionExtensions.ToNameValueCollection (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:127`)
+                - `faa5679b` calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
+              - `f1e8caec` calls WebHeaderCollectionExtensions.ToNameValueCollection — as in step `19082f4e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:129`)
+            - `42cf237d` calls HttpClient.HandleResponseCookies (`src/NzbDrone.Common/Http/HttpClient.cs:159`)
+              - `ea807deb` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpClient.cs:230`)
+              - `ebb59a29` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpClient.cs:232`)
+              - `d2130c55` calls HttpClient.AddCookiesToContainer, only if `cookieHeaders.Empty()` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:237`)
+              - `0e04651c` calls ICached.Get, only if `response.Request.StoreResponseCookie` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/HttpClient.cs:243`)
+              - `2fb82578` calls HttpClient.AddCookiesToContainer, only if `response.Request.StoreResponseCookie` — as in step `d2130c55` (`src/NzbDrone.Common/Http/HttpClient.cs:245`)
+            - `3ff77eab` calls CloudFlareHttpInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
+              - `e69bdbd3` calls CloudFlareHttpInterceptor.CreateCaptchaRequest, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+            - `063a4a54` calls TorCacheHttpRequestInterceptor.PostResponse 🟡, only if `foreach (var interceptor in _requestInterceptors)` (`src/NzbDrone.Common/Http/HttpClient.cs:167`)
+          - `329c4406` calls HttpUri.ToString, only if `request.AllowAutoRedirect && response.HasHttpRedirect` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Http/HttpClient.cs:74`)
+          - `17bdfe4b` calls HttpHeader.GetSingleValue, only if `do … while (response.HasHttpRedirect)` (`src/NzbDrone.Common/Http/HttpClient.cs:78`)
+            - `fb2d3276` calls StringExtensions.Join, only if `values.Length > 1` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+          - `a0df8a27` calls HttpUri.ToString, only if `do … while (response.HasHttpRedirect)` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Http/HttpClient.cs:79`)
+          - `a8d04674` calls StringExtensions.Join, only if `autoRedirectChain.Count > MaxRedirects` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+          - `8bcf7ff3` calls HttpClient.RequestRequiresForceGet, only if `autoRedirectChain.Count > MaxRedirects` is false (an earlier guard) (`src/NzbDrone.Common/Http/HttpClient.cs:89`)
+          - `174e95c6` calls HttpClient.ExecuteRequestAsync, only if `autoRedirectChain.Count > MaxRedirects` is false (an earlier guard) — as in step `df790f17` (`src/NzbDrone.Common/Http/HttpClient.cs:96`)
+    - `62e1665c` calls outside the app: outside HTTP HEAD through IHttpClient: URL built at runtime, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: outside-call, outside HTTP HEAD through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29`)
+    - `34fff25d` calls IDiskProvider.GetFileSize, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:30`)
+  - `9c11f254` calls MediaCoverService.DownloadCover, only if `!alreadyExists` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:159`)
+    - `2ebb527f` calls MediaCoverService.GetCoverPath — as in step `ddba3ee7` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:203`)
+    - `5383d17a` calls HttpClient.DownloadFile (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206`)
+      - `d5e88e1f` calls HttpClient.DownloadFileAsync (`src/NzbDrone.Common/Http/HttpClient.cs:316`)
+        - `52861abe` calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:286`)
+          - `6bd8348b` calls HttpClient.ExecuteAsync — as in step `1547bd96` (`src/NzbDrone.Common/Http/HttpClient.cs:322`)
+        - `3858c18f` deletes a file through File.Delete, only if `File.Exists(fileName)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:298`)
+        - `b0d9b702` writes a file through File.Move, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")` is false (an earlier guard) — ends: file, writes a file (File.Move) (`src/NzbDrone.Common/Http/HttpClient.cs:301`)
+        - `62bd2043` deletes a file through File.Delete, only if `File.Exists(fileNamePart)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:308`)
+    - `76ed7ae3` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206`)
+  - `32f52163` calls MediaCoverService.IsRecentlyAdded, only if `cover.CoverType == MediaCoverTypes.Unknown` is false (an earlier guard) (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:163`)
+  - `49033b72` calls ICached.Set, only if `IsRecentlyAdded(series.Added)` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:165`)
+  - `4a101061` calls MediaCoverService.EnsureResizedCovers, only if `foreach (var tuple in toResize)` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:190`)
+    - `605fee20` calls MediaCoverService.GetCoverPath, only if `foreach (var height in heights)` — as in step `ddba3ee7` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:235`)
+    - `de40ffba` calls MediaCoverService.GetCoverPath, only if `foreach (var height in heights)` — as in step `ddba3ee7` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:236`)
+    - `333d4c43` calls IDiskProvider.FileExists, only if `foreach (var height in heights)` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:238`)
+    - `f37cc5af` calls IDiskProvider.GetFileSize, only if `foreach (var height in heights)` — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:238`)
+    - `bd0d2315` calls ImageResizer.Resize, only if `forceResize || !_diskProvider.FileExists(resizeFileName) || _diskProvider.GetFileSize(resizeFileName) == 0` (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:244`)
+      - `a59df970` calls Image.Load in the package SixLabors.ImageSharp, only if `!_enabled` is false (an earlier guard) — ends: unknown, a package's code (SixLabors.ImageSharp), not walked (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:58`)
+      - `456e571f` calls ProcessingExtensions.Mutate in the package SixLabors.ImageSharp, only if `!_enabled` is false (an earlier guard) — ends: unknown, a package's code (SixLabors.ImageSharp), not walked (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:59`)
+      - `97c0dff4` calls ResizeExtensions.Resize in the package SixLabors.ImageSharp, only if `!_enabled` is false (an earlier guard) — ends: unknown, a package's code (SixLabors.ImageSharp), not walked (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:59`)
+      - `813456cf` writes a file through ImageExtensions.Save, only if `!_enabled` is false (an earlier guard) — ends: file, writes a file (ImageExtensions.Save) (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:60`)
+      - `a3cf23fd` calls IDiskProvider.FileExists, only if `` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:64`)
+      - `0522d0b2` calls IDiskProvider.DeleteFile, only if `_diskProvider.FileExists(destination)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:66`)
+- `f4053b9f` sends MediaCoversUpdatedEvent — ends: message, MediaCoversUpdatedEvent (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267`)
+- `0fb7ffcf` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:267`)
 
 ## Handled errors
 
-- throws WebException, in step 9 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:172`
-- throws TooManyRequestsException, in step 9 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:168`
-- throws HttpException, in step 9 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:168`
-- throws WebException, in step 19 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:172`
-- throws WebException, in step 19 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:172`
-- throws NotImplementedException, in step 24 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
-- throws NotImplementedException, in step 24 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
-- throws CloudFlareCaptchaException, in step 43 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
-- throws ApplicationException, in step 47 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
-- throws HttpException, in step 58 (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:168`
-- throws an exception, in step 72 (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:69`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:246`
+- throws WebException, in step `1547bd96` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:172`
+- throws TooManyRequestsException, in step `1547bd96` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:168`
+- throws HttpException, in step `1547bd96` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:168`
+- throws WebException, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:172`
+- throws WebException, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:172`
+- throws NotImplementedException, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
+- throws NotImplementedException, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
+- throws CloudFlareCaptchaException, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
+- throws ApplicationException, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:176`
+- throws HttpException, in step `d5e88e1f` (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:168`
+- throws an exception, in step `bd0d2315` (`src/NzbDrone.Core/MediaCover/ImageResizer.cs:69`), caught by `src/NzbDrone.Core/MediaCover/MediaCoverService.cs:246`
 
 ## Scenarios
 

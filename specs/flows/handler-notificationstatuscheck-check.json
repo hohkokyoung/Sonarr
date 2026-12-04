@@ -19,23 +19,23 @@
   "links": [
     {
       "ref": "02095e77ac36",
-      "step": 1
+      "step": "405d35e7"
     },
     {
       "ref": "2be677491ef0",
-      "step": 2
+      "step": "f0d1ebe3"
     },
     {
       "ref": "19b20cc532b0",
-      "step": 3
+      "step": "c01ecf99"
     },
     {
       "ref": "1cea6a5c333d",
-      "step": 4
+      "step": "6cbed0bb"
     },
     {
       "ref": "1d75923ca9d3",
-      "step": 5
+      "step": "090afafb"
     }
   ],
   "name": "NotificationStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -66,26 +66,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "405d35e7",
       "ref": "0eb061e02c4f"
     },
     {
-      "n": 2,
+      "id": "f0d1ebe3",
       "ref": "b8ba92eb651c"
     },
     {
-      "n": 3,
+      "id": "c01ecf99",
       "ref": "85b9d1f9358b"
     },
     {
-      "n": 4,
+      "id": "6cbed0bb",
       "ref": "44a45e4ab1dd"
     },
     {
-      "n": 5,
+      "id": "090afafb",
       "ref": "45ca6b3720a5"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

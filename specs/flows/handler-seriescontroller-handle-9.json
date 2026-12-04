@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "3a05c1c5fbfd",
-      "step": 1
+      "step": "0e7137bd"
     }
   ],
   "name": "SeriesController.Handle on NzbDrone.Core.MediaCover.MediaCoversUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0e7137bd",
       "ref": "821ec72a7b0c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

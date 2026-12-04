@@ -8,20 +8,20 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerErrorButton onPress (frontend/src/AddSeries/AddNewSeries/AddNewSeriesModalContent.tsx:367)
 - **Inputs:** SeriesResource.AddOptions, SeriesResource.Added, SeriesResource.AirTime, SeriesResource.AlternateTitles, SeriesResource.AniListIds, SeriesResource.Certification, SeriesResource.CleanOriginalTitle, SeriesResource.CleanTitle, SeriesResource.Ended, SeriesResource.EpisodesChanged, SeriesResource.FirstAired, SeriesResource.Folder, SeriesResource.Folders, SeriesResource.Genres, SeriesResource.Images, SeriesResource.ImdbId, SeriesResource.IsExcluded, SeriesResource.Language, SeriesResource.LastAired, SeriesResource.MalIds, SeriesResource.MonitorNewItems, SeriesResource.Monitored, SeriesResource.Network, SeriesResource.NextAiring, SeriesResource.OriginalCountry, SeriesResource.OriginalLanguage, SeriesResource.OriginalTitle, SeriesResource.Overview, SeriesResource.Path, SeriesResource.PendingPath, SeriesResource.PreviousAiring, SeriesResource.ProfileName, SeriesResource.QualityProfileId, SeriesResource.Ratings, SeriesResource.RemotePoster, SeriesResource.RootFolderPath, SeriesResource.Runtime, SeriesResource.SeasonFolder, SeriesResource.SeasonType, SeriesResource.SeasonTypes, SeriesResource.Seasons, SeriesResource.SeriesType, SeriesResource.SortTitle, SeriesResource.Statistics, SeriesResource.Status, SeriesResource.Tags, SeriesResource.Title, SeriesResource.TitleSlug, SeriesResource.TmdbId, SeriesResource.Translations, SeriesResource.TvMazeId, SeriesResource.TvRageId, SeriesResource.TvdbId, SeriesResource.UseSceneNumbering, SeriesResource.Year
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 21–55 in [`part-777210a114a0`](pieces/part-777210a114a0.md), 58–120 in [`part-c19248bd7369`](pieces/part-c19248bd7369.md); each part lists their guesses and links too
+- **Shared steps:** under `b696a2f4` in [`part-a13d6456`](pieces/part-a13d6456.md), under `a900ec08` in [`part-caf14e30`](pieces/part-caf14e30.md), under `4ff2a9e4` in [`part-b798a2e2`](pieces/part-b798a2e2.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useAddSeries: calls a value taken from useAddSeries's result; what it runs isn't known, so useAddSeries stands for it
+- 🟡 step `be1df745`: calls useAddSeries: calls a value taken from useAddSeries's result; what it runs isn't known, so useAddSeries stands for it
 - 🟡 3 guesses, each because: handlers found by the event's type
-  - step 127: Sends SeriesAddedEvent, handled by SceneMappingService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93)
-  - step 127: Sends SeriesAddedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93)
-  - step 127: Sends SeriesAddedEvent, handled by SeriesAddedHandler.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93)
+  - step `fd7c562e`: Sends SeriesAddedEvent, handled by SceneMappingService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93)
+  - step `fd7c562e`: Sends SeriesAddedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93)
+  - step `fd7c562e`: Sends SeriesAddedEvent, handled by SeriesAddedHandler.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93)
 
 ## Can't be followed
 
-- ❓ step 29: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:54`)
-- ❓ step 50: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/DailySeries/DailySeriesDataProxy.cs:36`)
+- ❓ step `3f4eabcd`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:54`)
+- ❓ step `9f327931`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/DailySeries/DailySeriesDataProxy.cs:36`)
 
 ## Checks
 
@@ -61,41 +61,37 @@
 
 ## Steps
 
-- 1. calls useAddSeries 🟡 (`frontend/src/AddSeries/AddNewSeries/AddNewSeriesModalContent.tsx:142`)
-  - 2. calls POST {base}/api/v5/series, only when the mutation is started (`mutate(…)` is called) (`frontend/src/AddSeries/AddNewSeries/useAddSeries.ts:49`)
-    - 3. runs SeriesController.AddSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:196`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls SeriesResourceMapper.ToModel (`src/Sonarr.Api.V5/Series/SeriesController.cs:198`)
-        - 16. calls SeasonResourceMapper.ToModel, only if `resource.Seasons` is set (`src/Sonarr.Api.V5/Series/SeriesResource.cs:138`)
-      - 17. calls AddSeriesService.AddSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:198`)
-        - 18. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:46`)
-        - 19. calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:46`)
-        - 20. calls AddSeriesService.AddSkyhookData (`src/NzbDrone.Core/Tv/AddSeriesService.cs:48`)
-          - steps 21–55: the same in other flows, written once in [`part-777210a114a0`](pieces/part-777210a114a0.md), where step 1 is step 21 here
-        - 56. calls AddSeriesService.SetPropertiesAndValidate (`src/NzbDrone.Core/Tv/AddSeriesService.cs:49`)
-          - 57. calls FileNameBuilder.GetSeriesFolder, only if `string.IsNullOrWhiteSpace(newSeries.Path)` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:139`)
-            - steps 58–120: the same in other flows, written once in [`part-c19248bd7369`](pieces/part-c19248bd7369.md), where step 1 is step 58 here
-          - 121. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:143`)
-          - 122. calls SeriesTitleNormalizer.Normalize — as in step 35 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:144`)
-          - 123. calls IAddSeriesValidator.Validate (`src/NzbDrone.Core/Tv/AddSeriesService.cs:152`)
-        - 124. calls SeriesService.AddSeries (`src/NzbDrone.Core/Tv/AddSeriesService.cs:52`)
-          - 125. saves Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:92`)
-          - 126. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tv/SeriesService.cs:93`)
-          - 127. sends SeriesAddedEvent — ends: message, SeriesAddedEvent (`src/NzbDrone.Core/Tv/SeriesService.cs:93`)
-          - 128. reads Series through SeriesService.GetSeries — ends: database, Series (SeriesService.GetSeries, shared code used by 51 places) (`src/NzbDrone.Core/Tv/SeriesService.cs:93`)
-      - 129. calls RestController.TypedCreated — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:200`)
-  - 130. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/AddSeries/AddNewSeries/useAddSeries.ts:56`)
+- `be1df745` calls useAddSeries 🟡 (`frontend/src/AddSeries/AddNewSeries/AddNewSeriesModalContent.tsx:142`)
+  - `8ed113a2` calls POST {base}/api/v5/series, only when the mutation is started (`mutate(…)` is called) (`frontend/src/AddSeries/AddNewSeries/useAddSeries.ts:49`)
+    - `991813c4` runs SeriesController.AddSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:196`)
+      - `b696a2f4` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `b696a2f4` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `b17b6cea` calls SeriesResourceMapper.ToModel (`src/Sonarr.Api.V5/Series/SeriesController.cs:198`)
+        - `40247adf` calls SeasonResourceMapper.ToModel, only if `resource.Seasons` is set (`src/Sonarr.Api.V5/Series/SeriesResource.cs:138`)
+      - `9657c5ad` calls AddSeriesService.AddSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:198`)
+        - `656714b4` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:46`)
+        - `74772961` calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/NzbDrone.Core/Tv/AddSeriesService.cs:46`)
+        - `a900ec08` calls AddSeriesService.AddSkyhookData (`src/NzbDrone.Core/Tv/AddSeriesService.cs:48`)
+          - the steps under `a900ec08` are the same in other flows, written once in [`part-caf14e30`](pieces/part-caf14e30.md)
+        - `4ff2a9e4` calls AddSeriesService.SetPropertiesAndValidate (`src/NzbDrone.Core/Tv/AddSeriesService.cs:49`)
+          - the steps under `4ff2a9e4` are the same in other flows, written once in [`part-b798a2e2`](pieces/part-b798a2e2.md)
+        - `d1300fd8` calls SeriesService.AddSeries (`src/NzbDrone.Core/Tv/AddSeriesService.cs:52`)
+          - `54e080f8` saves Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:92`)
+          - `6146e1d1` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tv/SeriesService.cs:93`)
+          - `fd7c562e` sends SeriesAddedEvent — ends: message, SeriesAddedEvent (`src/NzbDrone.Core/Tv/SeriesService.cs:93`)
+          - `aef081f2` reads Series through SeriesService.GetSeries — ends: database, Series (SeriesService.GetSeries, shared code used by 51 places) (`src/NzbDrone.Core/Tv/SeriesService.cs:93`)
+      - `a00f1fd1` calls RestController.TypedCreated — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:200`)
+  - `3544da45` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/AddSeries/AddNewSeries/useAddSeries.ts:56`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ValidationException, only if `(SeriesNotFoundException)`, in step 20 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:119`)
-- throws SeriesNotFoundException, turned into ValidationException at src/NzbDrone.Core/Tv/AddSeriesService.cs:115, only if `httpResponse.StatusCode == HttpStatusCode.NotFound`, in step 21 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:60`)
-- throws HttpException, only if `httpResponse.StatusCode == HttpStatusCode.NotFound`, in step 21 (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:64`)
-- throws ValidationException, only if `!validationResult.IsValid`, in step 56 (`src/NzbDrone.Core/Tv/AddSeriesService.cs:156`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ValidationException, only if `(SeriesNotFoundException)`, in step `a900ec08` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:119`)
+- throws SeriesNotFoundException, turned into ValidationException at src/NzbDrone.Core/Tv/AddSeriesService.cs:115, only if `httpResponse.StatusCode == HttpStatusCode.NotFound`, in step `caf14e30` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:60`)
+- throws HttpException, only if `httpResponse.StatusCode == HttpStatusCode.NotFound`, in step `caf14e30` (`src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:64`)
+- throws ValidationException, only if `!validationResult.IsValid`, in step `4ff2a9e4` (`src/NzbDrone.Core/Tv/AddSeriesService.cs:156`)
 
 ## Scenarios
 
@@ -112,7 +108,6 @@
 
 - Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Core/Tv/AddSeriesService.cs:46) → [`shared-ensure-that`](shared-ensure-that.md)
 - Stops here: shared code used by 17 places; EnsureObjectExtensions.IsNotNull's own walk continues it (src/NzbDrone.Core/Tv/AddSeriesService.cs:46) → [`shared-ensureobjectextensions-isnotnull`](shared-ensureobjectextensions-isnotnull.md)
-- Stops here: shared code used by 15 places; Parser.CleanSeriesTitle's own walk continues it (src/NzbDrone.Core/Tv/AddSeriesService.cs:143) → [`shared-parser-cleanseriestitle`](shared-parser-cleanseriestitle.md)
 - Stops here: shared code used by 79 places; IEventAggregator.PublishEvent's own walk continues it (src/NzbDrone.Core/Tv/SeriesService.cs:93) → [`shared-eventaggregator-publishevent`](shared-eventaggregator-publishevent.md)
 - Sends SeriesAddedEvent, handled by SceneMappingService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93) → [`handler-scenemappingservice-handle`](handler-scenemappingservice-handle.md)
 - Sends SeriesAddedEvent, handled by TrackedDownloadService.Handle (src/NzbDrone.Core/Tv/SeriesService.cs:93) → [`handler-trackeddownloadservice-handle-3`](handler-trackeddownloadservice-handle-3.md)

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls RegexReplace.TryReplace, only if `foreach (var regex in CleanSeriesTitleRegex)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:44`)
-- 2. calls LanguageParser.RegexLanguage (`src/NzbDrone.Core/Parser/LanguageParser.cs:194`)
+- `75e1e7f7` calls RegexReplace.TryReplace, only if `foreach (var regex in CleanSeriesTitleRegex)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:44`)
+- `89cceb7e` calls LanguageParser.RegexLanguage (`src/NzbDrone.Core/Parser/LanguageParser.cs:194`)
 
 ## Scenarios
 

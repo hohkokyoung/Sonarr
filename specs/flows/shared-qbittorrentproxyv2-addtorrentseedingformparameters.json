@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "b9f405ccab5d",
-      "step": 1
+      "step": "7a480d6e"
     },
     {
       "ref": "c51b9c376adf",
-      "step": 2
+      "step": "1de6191b"
     },
     {
       "ref": "af21060f3e81",
-      "step": 5
+      "step": "579b31c8"
     },
     {
       "ref": "360eacdb073b",
-      "step": 6
+      "step": "991ea812"
     },
     {
       "ref": "42ed84baa714",
-      "step": 7
+      "step": "e4717e5f"
     }
   ],
   "name": "QBittorrentProxyV2.AddTorrentSeedingFormParameters",
@@ -60,38 +60,38 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7a480d6e",
       "ref": "98c749916a07"
     },
     {
-      "n": 2,
+      "id": "1de6191b",
       "ref": "af0b2d565896"
     },
     {
-      "n": 3,
+      "id": "3713a4a9",
       "ref": "ae8a5d09bf5a"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "3713a4a9",
+      "id": "51f33e5b",
       "ref": "cc741ce2e097"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "51f33e5b",
+      "id": "579b31c8",
       "ref": "b78d9c17b613"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "51f33e5b",
+      "id": "991ea812",
       "ref": "d8da21aae05d"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "51f33e5b",
+      "id": "e4717e5f",
       "ref": "cb8699ae5593"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "fabc21f5783e",
-      "step": 2
+      "step": "d5801a53"
     },
     {
       "ref": "7e61d91fff97",
-      "step": 3
+      "step": "79210ded"
     }
   ],
   "name": "FileSystemLookupService.GetFiles",
@@ -48,41 +48,41 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "9950da92",
       "ref": "97e417f846bf"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "9950da92",
+      "id": "d5801a53",
       "ref": "341b205a8102"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "9950da92",
+      "id": "79210ded",
       "ref": "89624aeff56c"
     },
     {
-      "n": 4,
+      "id": "66eb340b",
       "ref": "e5170a519bcf"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "66eb340b",
+      "id": "03dc137c",
       "ref": "0c2e95d5c7dc"
     },
     {
-      "backTo": 5,
-      "from": 5,
-      "n": 6,
+      "backTo": "03dc137c",
+      "from": "03dc137c",
+      "id": "15ef47f9",
       "ref": "2c9b599aa03f"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "66eb340b",
+      "id": "199c36db",
       "ref": "21327768b399",
-      "sameAs": 5
+      "sameAs": "03dc137c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

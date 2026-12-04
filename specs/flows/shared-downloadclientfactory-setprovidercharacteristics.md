@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:42`)
+- `c7ddb287` calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:42`)
 
 ## Scenarios
 

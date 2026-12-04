@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:23`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md); each part lists their guesses and links too
+- **Shared steps:** under `c4647434` in [`part-a4e02991`](pieces/part-a4e02991.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DelayProfileService.BestForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:25`)
-  - steps 2–6: the same in other flows, written once in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md), where step 1 is step 2 here
-- 7. calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Usenet && !delayProfile.EnableUsenet` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:30`)
-- 8. calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:36`)
-- 9. calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:39`)
+- `c4647434` calls DelayProfileService.BestForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:25`)
+  - the steps under `c4647434` are the same in other flows, written once in [`part-a4e02991`](pieces/part-a4e02991.md)
+- `eae6e3b3` calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Usenet && !delayProfile.EnableUsenet` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:30`)
+- `f1704970` calls DownloadSpecDecision.Reject, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:36`)
+- `96988f86` calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol == DownloadProtocol.Torrent && !delayProfile.EnableTorrent` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/ProtocolSpecification.cs:39`)
 
 ## Scenarios
 

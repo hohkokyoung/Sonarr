@@ -9,18 +9,18 @@
 
 ## Steps
 
-- 1. calls SabnzbdProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:160`)
-  - 2. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40`)
-  - 3. calls HttpUri.CombinePath (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:41`)
-    - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
-    - 5. calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
-- 6. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
-- 7. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
-- 8. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:168`)
-- 9. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:170`)
-- 10. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step 9 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:174`)
-- 11. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step 9 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:175`)
-- 12. calls HttpRequestBuilder.AddSuffixQueryParam — as in step 9 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:178`)
+- `03d15f99` calls SabnzbdProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:160`)
+  - `6085d93a` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40`)
+  - `aac6c53e` calls HttpUri.CombinePath (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:41`)
+    - `77d37e54` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
+    - `df5e773a` calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
+- `d684cee2` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
+- `4e8deecf` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
+- `a7a7d196` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:168`)
+- `371195e2` calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:170`)
+- `5ce974d6` calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step `371195e2` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:174`)
+- `ed86bda6` calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step `371195e2` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:175`)
+- `ff216ec4` calls HttpRequestBuilder.AddSuffixQueryParam — as in step `371195e2` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:178`)
 
 ## Scenarios
 

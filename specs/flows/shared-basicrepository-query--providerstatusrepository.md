@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked for the flows that run it on ProviderStatusRepository (D310), at `src/NzbDrone.Core/Datastore/BasicRepository.cs:100`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–27 in [`part-c062f4fbd2a6`](pieces/part-c062f4fbd2a6.md); each part lists their guesses and links too
+- **Shared steps:** under `71b0de3c` in [`part-1692ed01`](pieces/part-1692ed01.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:100`)
-- 2. calls BasicRepository.Query (`src/NzbDrone.Core/Datastore/BasicRepository.cs:100`)
-  - steps 3–27: the same in other flows, written once in [`part-c062f4fbd2a6`](pieces/part-c062f4fbd2a6.md), where step 1 is step 3 here
-- 28. calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:100`)
+- `027a1087` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:100`)
+- `71b0de3c` calls BasicRepository.Query (`src/NzbDrone.Core/Datastore/BasicRepository.cs:100`)
+  - the steps under `71b0de3c` are the same in other flows, written once in [`part-1692ed01`](pieces/part-1692ed01.md)
+- `afc13037` calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:100`)
 
 ## Early exits
 
-- throws an exception, only if `(Exception e)`, in step 21 (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:22`)
+- throws an exception, only if `(Exception e)`, in step `c16400e6` (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:22`)
 
 ## Scenarios
 

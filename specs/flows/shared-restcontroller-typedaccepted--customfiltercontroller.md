@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked for the flows that run it on CustomFilterController (D310), at `src/Sonarr.Http/REST/RestController.cs:161`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-47720b3b36c4`](pieces/part-47720b3b36c4.md); each part lists their guesses and links too
+- **Shared steps:** under `a2b91626` in [`part-0494532b`](pieces/part-0494532b.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls CustomFilterController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:163`)
-  - steps 2–5: the same in other flows, written once in [`part-47720b3b36c4`](pieces/part-47720b3b36c4.md), where step 1 is step 2 here
-- 6. calls TypedResults.Accepted in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:165`)
-- 7. calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:165`)
+- `a2b91626` calls CustomFilterController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:163`)
+  - the steps under `a2b91626` are the same in other flows, written once in [`part-0494532b`](pieces/part-0494532b.md)
+- `57bfd0d9` calls TypedResults.Accepted in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:165`)
+- `c88eccf0` calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:165`)
 
 ## Scenarios
 

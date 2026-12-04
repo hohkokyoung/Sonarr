@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:114`)
-- 2. calls CachedDictionary.Clear, only if `_ttl.HasValue && IsExpired(_ttl.Value)` — ends: hub, CachedDictionary.Clear: shared code used by 31 places (`src/NzbDrone.Common/Cache/CachedDictionary.cs:116`)
+- `42359d84` calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:114`)
+- `0fb5511f` calls CachedDictionary.Clear, only if `_ttl.HasValue && IsExpired(_ttl.Value)` — ends: hub, CachedDictionary.Clear: shared code used by 31 places (`src/NzbDrone.Common/Cache/CachedDictionary.cs:116`)
 
 ## Scenarios
 

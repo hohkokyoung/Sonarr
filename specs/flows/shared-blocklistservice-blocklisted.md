@@ -6,23 +6,23 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Blocklisting/BlocklistService.cs:38`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–8 in [`part-5674240336d4`](pieces/part-5674240336d4.md); each part lists their guesses and links too
+- **Shared steps:** under `81dced4d` in [`part-ff49c3c0`](pieces/part-ff49c3c0.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace, only if `release is not TorrentInfo torrentInfo` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:47`)
-- 2. calls BlocklistRepository.BlocklistedByTorrentInfoHash, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:49`)
-  - 3. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
-- 4. calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:51`)
-  - 5. calls ReleaseComparer.SameTorrent (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:118`)
-    - steps 6–8: the same in other flows, written once in [`part-5674240336d4`](pieces/part-5674240336d4.md), where step 1 is step 6 here
-- 9. calls BlocklistRepository.BlocklistedByTitle, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:54`)
-  - 10. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:26`)
-- 11. calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:56`)
-- 12. calls BlocklistRepository.BlocklistedByTitle, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) — as in step 9 (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:59`)
-- 13. calls BlocklistService.SameNzb, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:61`)
-  - 14. calls ReleaseComparer.SameNzb (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:113`)
-    - 15. calls ReleaseComparer.HasSameIndexer — as in step 7 (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
+- `8ece2708` calls StringExtensions.IsNotNullOrWhiteSpace, only if `release is not TorrentInfo torrentInfo` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:47`)
+- `37e9b8b7` calls BlocklistRepository.BlocklistedByTorrentInfoHash, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:49`)
+  - `58924a2c` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
+- `ba12b902` calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:51`)
+  - `81dced4d` calls ReleaseComparer.SameTorrent (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:118`)
+    - the steps under `81dced4d` are the same in other flows, written once in [`part-ff49c3c0`](pieces/part-ff49c3c0.md)
+- `81dbb34d` calls BlocklistRepository.BlocklistedByTitle, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:54`)
+  - `2657ac96` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:26`)
+- `7ac4c1b6` calls BlocklistService.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `ba12b902` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:56`)
+- `54ee8bd3` calls BlocklistRepository.BlocklistedByTitle, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) — as in step `81dbb34d` (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:59`)
+- `96900652` calls BlocklistService.SameNzb, only if `release.DownloadProtocol == DownloadProtocol.Torrent` is false (an earlier guard) (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:61`)
+  - `62df9950` calls ReleaseComparer.SameNzb (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:113`)
+    - `bc89e6ab` calls ReleaseComparer.HasSameIndexer — as in step `f1186fc8` (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
 
 ## Scenarios
 

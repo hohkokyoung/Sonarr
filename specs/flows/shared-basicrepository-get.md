@@ -13,8 +13,8 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Find (`src/NzbDrone.Core/Datastore/BasicRepository.cs:124`)
-  - 2. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:117`)
+- `b08499c0` calls BasicRepository.Find (`src/NzbDrone.Core/Datastore/BasicRepository.cs:124`)
+  - `46ac5036` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:117`)
 
 ## Early exits
 

@@ -6,36 +6,36 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexer.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 8–11 in [`part-8cbe8b055759`](pieces/part-8cbe8b055759.md), 21–24 in [`part-a2583374d1ac`](pieces/part-a2583374d1ac.md), 98–100 in [`part-4c2ed3a3f863`](pieces/part-4c2ed3a3f863.md); each part lists their guesses and links too
+- **Shared steps:** under `9d639dfe` in [`part-7faaff77`](pieces/part-7faaff77.md), under `b53e4809` in [`part-6b8d4696`](pieces/part-6b8d4696.md), under `143d356c` in [`part-720ef3f5`](pieces/part-720ef3f5.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 4 guesses, each because: one of 4: BroadcastheNetParser.ParseResponse, FileListParser.ParseResponse, HDBitsParser.ParseResponse, RssParser.ParseResponse; which one runs depends on the IParseIndexerResponse the call is made on at run time
-  - step 20: calls BroadcastheNetParser.ParseResponse
-  - step 25: calls FileListParser.ParseResponse
-  - step 35: calls HDBitsParser.ParseResponse
-  - step 46: calls RssParser.ParseResponse
+  - step `b53e4809`: calls BroadcastheNetParser.ParseResponse
+  - step `72657d3f`: calls FileListParser.ParseResponse
+  - step `46008962`: calls HDBitsParser.ParseResponse
+  - step `ed2b6a29`: calls RssParser.ParseResponse
 - 🟡 4 guesses, each because: one of 4: RssParser.PreProcess, EzrssTorrentRssParser.PreProcess, NewznabRssParser.PreProcess, TorznabRssParser.PreProcess; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 47: calls RssParser.PreProcess
-  - step 48: calls EzrssTorrentRssParser.PreProcess
-  - step 53: calls NewznabRssParser.PreProcess
-  - step 57: calls TorznabRssParser.PreProcess
+  - step `2c99f4bd`: calls RssParser.PreProcess
+  - step `a02c3f1b`: calls EzrssTorrentRssParser.PreProcess
+  - step `bc377ff1`: calls NewznabRssParser.PreProcess
+  - step `2f27fe51`: calls TorznabRssParser.PreProcess
 - 🟡 2 guesses, each because: one of 2: RssParser.CreateNewReleaseInfo, TorrentRssParser.CreateNewReleaseInfo; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 66: calls RssParser.CreateNewReleaseInfo
-  - step 67: calls TorrentRssParser.CreateNewReleaseInfo
+  - step `50f540e5`: calls RssParser.CreateNewReleaseInfo
+  - step `dbad6df6`: calls TorrentRssParser.CreateNewReleaseInfo
 - 🟡 4 guesses, each because: one of 4: RssParser.ProcessItem, NewznabRssParser.ProcessItem, TorrentRssParser.ProcessItem, TorznabRssParser.ProcessItem; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 68: calls RssParser.ProcessItem
-  - step 69: calls NewznabRssParser.ProcessItem
-  - step 70: calls TorrentRssParser.ProcessItem
-  - step 71: calls TorznabRssParser.ProcessItem
+  - step `c47354d6`: calls RssParser.ProcessItem
+  - step `17d8a021`: calls NewznabRssParser.ProcessItem
+  - step `b24f6f42`: calls TorrentRssParser.ProcessItem
+  - step `b123fa9f`: calls TorznabRssParser.ProcessItem
 - 🟡 3 guesses, each because: one of 3: RssParser.PostProcess, NewznabRssParser.PostProcess, TorznabRssParser.PostProcess; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 84: calls RssParser.PostProcess
-  - step 85: calls NewznabRssParser.PostProcess
-  - step 87: calls TorznabRssParser.PostProcess
+  - step `3fd79384`: calls RssParser.PostProcess
+  - step `04db664d`: calls NewznabRssParser.PostProcess
+  - step `327df122`: calls TorznabRssParser.PostProcess
 
 ## Can't be followed
 
-- ❓ step 13: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
+- ❓ step `45cc38e2`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
 
 ## Checks
 
@@ -68,154 +68,154 @@
 
 ## Steps
 
-- 1. calls TorrentRssParserFactory.GetParser (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexer.cs:34`)
-  - 2. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:31`)
-  - 3. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
-  - 4. calls TorrentRssParserFactory.DetectParserSettings, only if `_settingsCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
-    - 5. calls TorrentRssSettingsDetector.Detect (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:55`)
-      - 6. calls IndexerPageableRequestChain.GetAllTiers (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
-      - 7. calls TorrentRssIndexerRequestGenerator.GetRecentRequests (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
-        - steps 8–11: the same in other flows, written once in [`part-8cbe8b055759`](pieces/part-8cbe8b055759.md), where step 1 is step 8 here
-      - 12. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
-      - 13. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
-      - 14. calls TorrentRssSettingsDetector.GetParserSettings (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:59`)
-        - 15. calls TorrentRssSettingsDetector.GetEzrssParserSettings (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:70`)
-          - 16. calls TorrentRssSettingsDetector.IsEZTVFeed (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87`)
-            - 17. calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:203`)
-            - 18. calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:204`)
-          - 19. calls TorrentRssSettingsDetector.ParseResponse, only if `!IsEZTVFeed(response)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:95`)
-            - 20. calls BroadcastheNetParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
-              - steps 21–24: the same in other flows, written once in [`part-a2583374d1ac`](pieces/part-a2583374d1ac.md), where step 1 is step 21 here
-            - 25. calls FileListParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
-              - 26. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:35`)
-              - 27. calls FileListParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:46`)
-                - 28. calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
-                - 29. calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
-                - 30. calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
-              - 31. calls FileListParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:47`)
-                - 32. calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
-                - 33. calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
-              - 34. calls FileListParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:51`)
-            - 35. calls HDBitsParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
-              - 36. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:31`)
-              - 37. calls JToken.ToObject in the package Newtonsoft.Json, only if `jsonResponse.Data is not JArray responseData` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:47`)
-              - 38. calls HDBitsParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:59`)
-                - 39. calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
-                - 40. calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
-                - 41. calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
-              - 42. calls HDBitsParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:60`)
-                - 43. calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
-                - 44. calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
-              - 45. calls HDBitsParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:65`)
-            - 46. calls RssParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
-              - 47. calls RssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-              - 48. calls EzrssTorrentRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-                - 49. calls RssParser.PreProcess — as in step 47 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
-                - 50. calls RssParser.LoadXmlDocument — ends: depth, 8 real calls; not walked: RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
-                - 51. calls RssParser.GetItems — ends: depth, 8 real calls; not walked: RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
-                - 52. calls RssParser.GetTitle — ends: depth, 8 real calls; not walked: RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
-              - 53. calls NewznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-                - 54. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
-                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step 47 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:58`)
-                - 55. calls RssParser.LoadXmlDocument — ends: depth, 8 real calls; not walked: RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
-                - 56. calls NewznabRssParser.CheckError — ends: depth, 8 real calls; not walked: NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
-              - 57. calls TorznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
-                - 58. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
-                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step 47 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:27`)
-                - 59. calls RssParser.LoadXmlDocument — ends: depth, 8 real calls; not walked: RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
-              - 60. calls RssParser.LoadXmlDocument, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:61`)
-                - 61. calls XmlCleaner.ReplaceEntities — as in step 17 (`src/NzbDrone.Core/Indexers/RssParser.cs:98`)
-                - 62. calls XmlCleaner.ReplaceUnicode — as in step 18 (`src/NzbDrone.Core/Indexers/RssParser.cs:99`)
-                - 63. calls ExceptionExtensions.WithData, only if `(XmlException ex)` — ends: depth, 8 real calls; not walked: ExceptionExtensions.WithData (`src/NzbDrone.Core/Indexers/RssParser.cs:111`)
-              - 64. calls RssParser.GetItems, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:62`)
-              - 65. calls RssParser.ProcessItem, only if `foreach (var item in items)` (`src/NzbDrone.Core/Indexers/RssParser.cs:68`)
-                - 66. calls RssParser.CreateNewReleaseInfo 🟡 — ends: depth, 8 real calls; not walked: RssParser.CreateNewReleaseInfo (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
-                - 67. calls TorrentRssParser.CreateNewReleaseInfo 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.CreateNewReleaseInfo (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
-                - 68. calls RssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: RssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 69. calls NewznabRssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 70. calls TorrentRssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 71. calls TorznabRssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
-                - 72. calls RssParser.PostProcessItem — ends: depth, 8 real calls; not walked: RssParser.PostProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:152`)
-              - 73. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Indexers/RssParser.cs:70`)
-              - 74. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:74`)
-                - 75. calls ExceptionExtensions.AddData — ends: depth, 8 real calls; not walked: ExceptionExtensions.AddData (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
-                - 76. calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
-              - 77. calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
-                - 78. calls ExceptionExtensions.AddData — ends: depth, 8 real calls; not walked: ExceptionExtensions.AddData (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
-              - 79. calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
-                - 80. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
-              - 81. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 74 (`src/NzbDrone.Core/Indexers/RssParser.cs:80`)
-              - 82. calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step 77 (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
-              - 83. calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step 79 (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
-              - 84. calls RssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
-              - 85. calls NewznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
-                - 86. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:72`)
-              - 87. calls TorznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
-                - 88. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
-          - 89. calls TorrentRssSettingsDetector.ValidateReleases, only if `!IsEZTVFeed(response)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:99`)
-            - 90. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:257`)
-            - 91. calls TorrentInfo.ToString, only if `releases == null || releases.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:264`)
-              - 92. calls ReleaseInfo.ToString (`src/NzbDrone.Core/Parser/Model/TorrentInfo.cs:38`)
-                - 93. calls ReleaseInfo.ToString, only if `format.ToUpperInvariant()` — ends: depth, 8 real calls; not walked: ReleaseInfo.ToString (`src/NzbDrone.Core/Parser/Model/ReleaseInfo.cs:110`)
-            - 94. calls StringExtensions.IsNullOrWhiteSpace, only if `releases == null || releases.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:266`)
-            - 95. calls TorrentRssSettingsDetector.IsValidDownloadUrl, only if `releases.Any(r => r.Title.IsNullOrWhiteSpace())` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:271`)
-              - 96. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:300`)
-          - 97. calls TorrentRssSettingsDetector.ValidateReleaseSize, only if `!IsEZTVFeed(response)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:100`)
-            - steps 98–100: the same in other flows, written once in [`part-4c2ed3a3f863`](pieces/part-4c2ed3a3f863.md), where step 1 is step 98 here
-        - 101. calls TorrentRssSettingsDetector.GetGenericTorrentRssParserSettings, only if `settings != null` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:76`)
-          - 102. calls TorrentRssParser.GetItems (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:124`)
-            - 103. calls RssParser.LoadXmlDocument — as in step 60 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:41`)
-            - 104. calls RssParser.GetItems — as in step 64 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:42`)
-          - 105. calls TorrentRssSettingsDetector.ParseResponse, only if `item == null` is false (an earlier guard) — as in step 19 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:142`)
-          - 106. calls TorrentRssSettingsDetector.ValidateReleases, only if `item == null` is false (an earlier guard) — as in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:143`)
-          - 107. calls TorrentRssSettingsDetector.ParseResponse, only if `foreach (var sizeElementName in new[] { "size", "Size" })` — as in step 19 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:163`)
-          - 108. calls TorrentRssSettingsDetector.ValidateReleases, only if `foreach (var sizeElementName in new[] { "size", "Size" })` — as in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:164`)
-          - 109. calls TorrentRssSettingsDetector.ParseResponse, only if `!releases.Any(r => r.Size < ValidSizeThreshold)` is false (an earlier guard) — as in step 19 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:176`)
-          - 110. calls TorrentRssSettingsDetector.ValidateReleases, only if `!releases.Any(r => r.Size < ValidSizeThreshold)` is false (an earlier guard) — as in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:177`)
-          - 111. calls TorrentRssSettingsDetector.ParseResponse, only if `releases.Count(r => r.Size >= ValidSizeThreshold) > releases.Length / 2` is false (an earlier guard) — as in step 19 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:194`)
-          - 112. calls TorrentRssSettingsDetector.ValidateReleases, only if `releases.Count(r => r.Size >= ValidSizeThreshold) > releases.Length / 2` is false (an earlier guard) — as in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:195`)
-          - 113. calls TorrentRssSettingsDetector.ValidateReleaseSize, only if `releases.Count(r => r.Size >= ValidSizeThreshold) > releases.Length / 2` is false (an earlier guard) — as in step 97 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:196`)
-      - 114. calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step 77 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:63`)
+- `ba3b8c56` calls TorrentRssParserFactory.GetParser (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexer.cs:34`)
+  - `14a8871b` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:31`)
+  - `745223fd` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
+  - `8152478c` calls TorrentRssParserFactory.DetectParserSettings, only if `_settingsCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:32`)
+    - `bc35c019` calls TorrentRssSettingsDetector.Detect (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:55`)
+      - `521fce46` calls IndexerPageableRequestChain.GetAllTiers (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
+      - `9d639dfe` calls TorrentRssIndexerRequestGenerator.GetRecentRequests (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:45`)
+        - the steps under `9d639dfe` are the same in other flows, written once in [`part-7faaff77`](pieces/part-7faaff77.md)
+      - `97d561ca` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
+      - `45cc38e2` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50`)
+      - `d8b2010e` calls TorrentRssSettingsDetector.GetParserSettings (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:59`)
+        - `6542ef95` calls TorrentRssSettingsDetector.GetEzrssParserSettings (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:70`)
+          - `bc129b28` calls TorrentRssSettingsDetector.IsEZTVFeed (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87`)
+            - `1130217c` calls XmlCleaner.ReplaceEntities (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:203`)
+            - `a1b8f1ee` calls XmlCleaner.ReplaceUnicode (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:204`)
+          - `3d912953` calls TorrentRssSettingsDetector.ParseResponse, only if `!IsEZTVFeed(response)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:95`)
+            - `b53e4809` calls BroadcastheNetParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
+              - the steps under `b53e4809` are the same in other flows, written once in [`part-6b8d4696`](pieces/part-6b8d4696.md)
+            - `72657d3f` calls FileListParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
+              - `b9be58d9` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:35`)
+              - `34f743f5` calls FileListParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:46`)
+                - `ab693759` calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
+                - `625857c7` calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
+                - `b7106565` calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:84`)
+              - `b528a43a` calls FileListParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:47`)
+                - `a7314a10` calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
+                - `81009d9c` calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
+              - `7bd89d1d` calls FileListParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:51`)
+            - `46008962` calls HDBitsParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
+              - `2433bd41` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:31`)
+              - `184f7bb1` calls JToken.ToObject in the package Newtonsoft.Json, only if `jsonResponse.Data is not JArray responseData` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:47`)
+              - `aac46455` calls HDBitsParser.GetDownloadUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:59`)
+                - `d0dcd65d` calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
+                - `c5a15c81` calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
+                - `1b155cdf` calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:91`)
+              - `293cd10a` calls HDBitsParser.GetInfoUrl, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:60`)
+                - `9587d3fb` calls HttpUri.AddQueryParam — ends: depth, 8 real calls; not walked: HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
+                - `ea5f6f26` calls HttpUri.CombinePath — ends: depth, 8 real calls; not walked: HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
+              - `ca267327` calls HDBitsParser.GetIndexerFlags, only if `foreach (var result in queryResults)` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:65`)
+            - `ed2b6a29` calls RssParser.ParseResponse 🟡 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:245`)
+              - `2c99f4bd` calls RssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+              - `a02c3f1b` calls EzrssTorrentRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+                - `fa4865ad` calls RssParser.PreProcess — as in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:21`)
+                - `e564c317` calls RssParser.LoadXmlDocument — ends: depth, 8 real calls; not walked: RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:23`)
+                - `66d5d683` calls RssParser.GetItems — ends: depth, 8 real calls; not walked: RssParser.GetItems (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:24`)
+                - `c93dc366` calls RssParser.GetTitle — ends: depth, 8 real calls; not walked: RssParser.GetTitle (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26`)
+              - `bc377ff1` calls NewznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+                - `9591a078` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:58`)
+                - `f6b4b8cd` calls RssParser.LoadXmlDocument — ends: depth, 8 real calls; not walked: RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
+                - `1204033b` calls NewznabRssParser.CheckError — ends: depth, 8 real calls; not walked: NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
+              - `2f27fe51` calls TorznabRssParser.PreProcess 🟡 (`src/NzbDrone.Core/Indexers/RssParser.cs:56`)
+                - `2feb2992` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+                (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` — as in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:27`)
+                - `abfb0275` calls RssParser.LoadXmlDocument — ends: depth, 8 real calls; not walked: RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
+              - `31a6e608` calls RssParser.LoadXmlDocument, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:61`)
+                - `731c8092` calls XmlCleaner.ReplaceEntities — as in step `1130217c` (`src/NzbDrone.Core/Indexers/RssParser.cs:98`)
+                - `756f35ae` calls XmlCleaner.ReplaceUnicode — as in step `a1b8f1ee` (`src/NzbDrone.Core/Indexers/RssParser.cs:99`)
+                - `9311a01b` calls ExceptionExtensions.WithData, only if `(XmlException ex)` — ends: depth, 8 real calls; not walked: ExceptionExtensions.WithData (`src/NzbDrone.Core/Indexers/RssParser.cs:111`)
+              - `563416ed` calls RssParser.GetItems, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:62`)
+              - `eaf14818` calls RssParser.ProcessItem, only if `foreach (var item in items)` (`src/NzbDrone.Core/Indexers/RssParser.cs:68`)
+                - `50f540e5` calls RssParser.CreateNewReleaseInfo 🟡 — ends: depth, 8 real calls; not walked: RssParser.CreateNewReleaseInfo (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
+                - `dbad6df6` calls TorrentRssParser.CreateNewReleaseInfo 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.CreateNewReleaseInfo (`src/NzbDrone.Core/Indexers/RssParser.cs:146`)
+                - `c47354d6` calls RssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: RssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `17d8a021` calls NewznabRssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: NewznabRssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `b24f6f42` calls TorrentRssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: TorrentRssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `b123fa9f` calls TorznabRssParser.ProcessItem 🟡 — ends: depth, 8 real calls; not walked: TorznabRssParser.ProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:148`)
+                - `4240e61a` calls RssParser.PostProcessItem — ends: depth, 8 real calls; not walked: RssParser.PostProcessItem (`src/NzbDrone.Core/Indexers/RssParser.cs:152`)
+              - `f5111f44` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var item in items)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Indexers/RssParser.cs:70`)
+              - `811459bc` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:74`)
+                - `e7aacc23` calls ExceptionExtensions.AddData — ends: depth, 8 real calls; not walked: ExceptionExtensions.AddData (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
+                - `36011b87` calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
+              - `5c4c5ee6` calls ExceptionExtensions.WithData, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
+                - `5d626fa8` calls ExceptionExtensions.AddData — ends: depth, 8 real calls; not walked: ExceptionExtensions.AddData (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:10`)
+              - `265d504c` calls XElementExtensions.Title, only if `(UnsupportedFeedException itemEx)` (`src/NzbDrone.Core/Indexers/RssParser.cs:75`)
+                - `dcfe9d8b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+              - `937565ae` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `811459bc` (`src/NzbDrone.Core/Indexers/RssParser.cs:80`)
+              - `893c7413` calls ExceptionExtensions.WithData, only if `(Exception itemEx)` — as in step `5c4c5ee6` (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
+              - `dd34e364` calls XElementExtensions.Title, only if `(Exception itemEx)` — as in step `265d504c` (`src/NzbDrone.Core/Indexers/RssParser.cs:81`)
+              - `3fd79384` calls RssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
+              - `04db664d` calls NewznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
+                - `ad38aedd` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:72`)
+              - `327df122` calls TorznabRssParser.PostProcess 🟡, only if `!PreProcess(indexerResponse)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/RssParser.cs:86`)
+                - `c0bd1db6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
+          - `d779d101` calls TorrentRssSettingsDetector.ValidateReleases, only if `!IsEZTVFeed(response)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:99`)
+            - `78bd0228` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:257`)
+            - `6d225285` calls TorrentInfo.ToString, only if `releases == null || releases.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:264`)
+              - `9e050400` calls ReleaseInfo.ToString (`src/NzbDrone.Core/Parser/Model/TorrentInfo.cs:38`)
+                - `0028bb65` calls ReleaseInfo.ToString, only if `format.ToUpperInvariant()` — ends: depth, 8 real calls; not walked: ReleaseInfo.ToString (`src/NzbDrone.Core/Parser/Model/ReleaseInfo.cs:110`)
+            - `2da15319` calls StringExtensions.IsNullOrWhiteSpace, only if `releases == null || releases.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:266`)
+            - `01c3e2ff` calls TorrentRssSettingsDetector.IsValidDownloadUrl, only if `releases.Any(r => r.Title.IsNullOrWhiteSpace())` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:271`)
+              - `0e4e3a43` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:300`)
+          - `143d356c` calls TorrentRssSettingsDetector.ValidateReleaseSize, only if `!IsEZTVFeed(response)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:100`)
+            - the steps under `143d356c` are the same in other flows, written once in [`part-720ef3f5`](pieces/part-720ef3f5.md)
+        - `6aa3be1d` calls TorrentRssSettingsDetector.GetGenericTorrentRssParserSettings, only if `settings != null` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:76`)
+          - `af645699` calls TorrentRssParser.GetItems (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:124`)
+            - `ab2cc789` calls RssParser.LoadXmlDocument — as in step `31a6e608` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:41`)
+            - `246e1455` calls RssParser.GetItems — as in step `563416ed` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:42`)
+          - `6e2b6c66` calls TorrentRssSettingsDetector.ParseResponse, only if `item == null` is false (an earlier guard) — as in step `3d912953` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:142`)
+          - `9bb3fa38` calls TorrentRssSettingsDetector.ValidateReleases, only if `item == null` is false (an earlier guard) — as in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:143`)
+          - `22e4b4f8` calls TorrentRssSettingsDetector.ParseResponse, only if `foreach (var sizeElementName in new[] { "size", "Size" })` — as in step `3d912953` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:163`)
+          - `99dbe477` calls TorrentRssSettingsDetector.ValidateReleases, only if `foreach (var sizeElementName in new[] { "size", "Size" })` — as in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:164`)
+          - `256d0822` calls TorrentRssSettingsDetector.ParseResponse, only if `!releases.Any(r => r.Size < ValidSizeThreshold)` is false (an earlier guard) — as in step `3d912953` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:176`)
+          - `a41fbd24` calls TorrentRssSettingsDetector.ValidateReleases, only if `!releases.Any(r => r.Size < ValidSizeThreshold)` is false (an earlier guard) — as in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:177`)
+          - `f3f59220` calls TorrentRssSettingsDetector.ParseResponse, only if `releases.Count(r => r.Size >= ValidSizeThreshold) > releases.Length / 2` is false (an earlier guard) — as in step `3d912953` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:194`)
+          - `211ba56e` calls TorrentRssSettingsDetector.ValidateReleases, only if `releases.Count(r => r.Size >= ValidSizeThreshold) > releases.Length / 2` is false (an earlier guard) — as in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:195`)
+          - `858418dd` calls TorrentRssSettingsDetector.ValidateReleaseSize, only if `releases.Count(r => r.Size >= ValidSizeThreshold) > releases.Length / 2` is false (an earlier guard) — as in step `143d356c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:196`)
+      - `c911f478` calls ExceptionExtensions.WithData, only if `(Exception ex)` — as in step `5c4c5ee6` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:63`)
 
 ## Early exits
 
-- throws UnsupportedFeedException, only if `settings == null`, in step 4 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`)
-- throws an exception, only if `(Exception ex)`, in step 5 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:64`)
-- throws InvalidDataException, only if `document.Root == null`, in step 16 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:213`)
-- throws UnsupportedFeedException, only if `(Exception ex)`, in step 19 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:251`)
-- throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`)
-- throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode != HttpStatusCode.OK`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.Headers.ContentType != null && indexerHttpResponse.Headers.ContentType.Contains("text/html")`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`)
-- throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.Content.ContainsIgnoreCase("Call Limit Exceeded")`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.Content == "Query execution was interrupted"`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `jsonResponse.Error != null || jsonResponse.Result == null`, in step 20 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 25 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)`, in step 25 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step 35 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `jsonResponse.Status != StatusCode.Success`, in step 35 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `jsonResponse.Data is not JArray responseData`, in step 35 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`)
-- throws an exception, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `(UnsupportedFeedException itemEx)`, in step 46 (`src/NzbDrone.Core/Indexers/RssParser.cs:76`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step 47 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
+- throws UnsupportedFeedException, only if `settings == null`, in step `8152478c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`)
+- throws an exception, only if `(Exception ex)`, in step `bc35c019` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:64`)
+- throws InvalidDataException, only if `document.Root == null`, in step `bc129b28` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:213`)
+- throws UnsupportedFeedException, only if `(Exception ex)`, in step `3d912953` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:251`)
+- throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`)
+- throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.StatusCode != HttpStatusCode.OK`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerHttpResponse.Headers.ContentType != null && indexerHttpResponse.Headers.ContentType.Contains("text/html")`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`)
+- throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.Content.ContainsIgnoreCase("Call Limit Exceeded")`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.Content == "Query execution was interrupted"`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `jsonResponse.Error != null || jsonResponse.Result == null`, in step `b53e4809` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `72657d3f` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)`, in step `72657d3f` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK`, in step `46008962` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `jsonResponse.Status != StatusCode.Success`, in step `46008962` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `jsonResponse.Data is not JArray responseData`, in step `46008962` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`)
+- throws an exception, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `(UnsupportedFeedException itemEx)`, in step `ed2b6a29` (`src/NzbDrone.Core/Indexers/RssParser.cs:76`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
 - throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `indexerResponse.HttpResponse.Headers.ContentType != null && indexerResponse.HttpResponse.Headers.ContentType.Contains("text/html") &&
-                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step 47 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
-- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `items.Count == 1 && GetTitle(items.First()).Equals("No items exist - Try again later")`, in step 48 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`)
-- throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `code >= 100 && code <= 199`, in step 57 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`)
-- throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && errorMessage == "Missing parameter"`, in step 57 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`)
-- throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `errorMessage == "Request limit reached"`, in step 57 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`)
-- throws TorznabException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `errorMessage == "Request limit reached"`, in step 57 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`)
-- throws an exception, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `(XmlException ex)`, in step 60 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
-- throws UnsupportedFeedException, only if `item == null`, in step 101 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:127`)
+                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
+- throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `items.Count == 1 && GetTitle(items.First()).Equals("No items exist - Try again later")`, in step `a02c3f1b` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`)
+- throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `code >= 100 && code <= 199`, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`)
+- throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && errorMessage == "Missing parameter"`, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`)
+- throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `errorMessage == "Request limit reached"`, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`)
+- throws TorznabException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `errorMessage == "Request limit reached"`, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`)
+- throws an exception, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248, only if `(XmlException ex)`, in step `31a6e608` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
+- throws UnsupportedFeedException, only if `item == null`, in step `6aa3be1d` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:127`)
 
 ## Handled errors
 
-- throws UnsupportedFeedException, in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:259`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
-- throws UnsupportedFeedException, in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:268`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
-- throws UnsupportedFeedException, in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:273`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
-- throws UnsupportedFeedException, in step 89 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:281`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
-- throws UnsupportedFeedException, in step 97 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:289`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
-- throws UnsupportedFeedException, in step 97 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:294`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
+- throws UnsupportedFeedException, in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:259`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
+- throws UnsupportedFeedException, in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:268`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
+- throws UnsupportedFeedException, in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:273`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
+- throws UnsupportedFeedException, in step `d779d101` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:281`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
+- throws UnsupportedFeedException, in step `143d356c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:289`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
+- throws UnsupportedFeedException, in step `143d356c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:294`), caught by `src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:108`, which returns null
 
 ## Scenarios
 

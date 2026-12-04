@@ -14,11 +14,11 @@
   "exits": [
     {
       "ref": "5530644b682f",
-      "step": 1
+      "step": "1848d492"
     },
     {
       "ref": "edf1115cf654",
-      "step": 4
+      "step": "34d9e2c0"
     }
   ],
   "guesses": [],
@@ -30,11 +30,11 @@
   "links": [
     {
       "ref": "39e1c7a104f4",
-      "step": 2
+      "step": "eeebc027"
     },
     {
       "ref": "f2925da7d3bf",
-      "step": 3
+      "step": "155aa426"
     }
   ],
   "name": "TorznabRssParser.GetPublishDate",
@@ -96,25 +96,25 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1848d492",
       "ref": "572c65ef84ef"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "1848d492",
+      "id": "eeebc027",
       "ref": "56e0e60a3801"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "1848d492",
+      "id": "155aa426",
       "ref": "ba225ba78f6f"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "1848d492",
+      "id": "34d9e2c0",
       "ref": "d86f12f4c267"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

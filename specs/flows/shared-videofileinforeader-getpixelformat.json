@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "a3667e0d30ec",
-      "step": 1
+      "step": "30f1adea"
     }
   ],
   "name": "VideoFileInfoReader.GetPixelFormat",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "30f1adea",
       "ref": "b0c0aff1229c"
     },
     {
-      "n": 2,
+      "id": "bbcbc877",
       "ref": "c80d7211a928"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

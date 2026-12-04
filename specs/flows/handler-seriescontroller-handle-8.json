@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "cd27547ea653",
-      "step": 1
+      "step": "b94b247e"
     }
   ],
   "name": "SeriesController.Handle on NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b94b247e",
       "ref": "f20f9cbf6b4c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

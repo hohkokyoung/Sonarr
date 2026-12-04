@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:198`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–35 in [`part-ff75137cc3c2`](pieces/part-ff75137cc3c2.md); each part lists their guesses and links too
+- **Shared steps:** under `15ae1d25` in [`part-3bafe873`](pieces/part-3bafe873.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 16: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 27: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 34: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
 
 ## Checks
 
@@ -25,39 +25,39 @@
 
 ## Steps
 
-- 1. calls TransmissionProxy.AddTorrentFromUrl (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:200`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:65`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:70`)
-  - 4. calls TransmissionProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:75`)
-    - steps 5–35: the same in other flows, written once in [`part-ff75137cc3c2`](pieces/part-ff75137cc3c2.md), where step 1 is step 5 here
-- 36. calls TransmissionBase.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:200`)
-  - 37. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:253`)
-  - 38. calls StringExtensions.IsNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:258`)
-  - 39. calls TransmissionProxy.GetConfig, only if `SupportsLabels || Settings.TvCategory.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:263`)
-    - 40. calls TransmissionProxy.GetSessionVariables (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:154`)
-      - 41. calls TransmissionProxy.ProcessRequest — as in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:195`)
-    - 42. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
-    - 43. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
-- 44. calls TransmissionProxy.SetTorrentSeedingConfiguration (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:201`)
-  - 45. calls TransmissionProxy.ProcessRequest, only if `arguments.All(arg => arg.Key == "ids")` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:129`)
-- 46. calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:203`)
-- 47. calls TransmissionProxy.MoveTorrentToTopInQueue, only if `(isRecentEpisode && Settings.RecentTvPriority == (int)TransmissionPriority.First) ||
+- `247583d0` calls TransmissionProxy.AddTorrentFromUrl (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:200`)
+  - `58ce4b74` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:65`)
+  - `1cae474e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:70`)
+  - `15ae1d25` calls TransmissionProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:75`)
+    - the steps under `15ae1d25` are the same in other flows, written once in [`part-3bafe873`](pieces/part-3bafe873.md)
+- `13c689e6` calls TransmissionBase.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:200`)
+  - `ba101b55` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:253`)
+  - `ecfa12c8` calls StringExtensions.IsNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:258`)
+  - `53462661` calls TransmissionProxy.GetConfig, only if `SupportsLabels || Settings.TvCategory.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:263`)
+    - `9614393a` calls TransmissionProxy.GetSessionVariables (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:154`)
+      - `fcc0c1b0` calls TransmissionProxy.ProcessRequest — as in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:195`)
+    - `37257c30` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
+    - `8d69ea8a` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
+- `2a2cbc47` calls TransmissionProxy.SetTorrentSeedingConfiguration (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:201`)
+  - `a57c70a0` calls TransmissionProxy.ProcessRequest, only if `arguments.All(arg => arg.Key == "ids")` is false (an earlier guard) — as in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:129`)
+- `86d1dca1` calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:203`)
+- `0d15a176` calls TransmissionProxy.MoveTorrentToTopInQueue, only if `(isRecentEpisode && Settings.RecentTvPriority == (int)TransmissionPriority.First) ||
                 (!isRecentEpisode && Settings.OlderTvPriority == (int)TransmissionPriority.First)` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:208`)
-  - 48. calls TransmissionProxy.ProcessRequest — as in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:177`)
+  - `e198a163` calls TransmissionProxy.ProcessRequest — as in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:177`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
-- throws TransmissionException, only if `transmissionResponse == null`, in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
-- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 4 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
-- throws DownloadClientException, only if `response.StatusCode`, in step 10 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`)
-- throws DownloadClientException, only if `response.StatusCode`, in step 10 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
-- throws DownloadClientException, only if `sessionId == null`, in step 10 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode`, in step 10 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
-- throws ApplicationException, only if `values.Length > 1`, in step 17 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
+- throws TransmissionException, only if `transmissionResponse == null`, in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
+- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `15ae1d25` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
+- throws DownloadClientException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`)
+- throws DownloadClientException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
+- throws DownloadClientException, only if `sessionId == null`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
+- throws ApplicationException, only if `values.Length > 1`, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Scenarios
 

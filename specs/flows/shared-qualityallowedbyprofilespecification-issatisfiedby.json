@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "b1a34773fcb7",
-      "step": 3
+      "step": "d1226c42"
     },
     {
       "ref": "afe485ad1174",
-      "step": 4
+      "step": "457c7fd6"
     }
   ],
   "name": "QualityAllowedByProfileSpecification.IsSatisfiedBy",
@@ -48,23 +48,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "45dfeb74",
       "ref": "b3fac081fbcb"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "45dfeb74",
+      "id": "3efe188c",
       "ref": "878040b1dfa5"
     },
     {
-      "n": 3,
+      "id": "d1226c42",
       "ref": "3028b614e50c"
     },
     {
-      "n": 4,
+      "id": "457c7fd6",
       "ref": "00857d64e934"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

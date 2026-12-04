@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls MediaCoverService.GetExtension (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
-- 2. calls MediaCoverService.GetSeriesCoverPath (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
+- `1c60689a` calls MediaCoverService.GetExtension (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
+- `d3b525c5` calls MediaCoverService.GetSeriesCoverPath (`src/NzbDrone.Core/MediaCover/MediaCoverService.cs:76`)
 
 ## Scenarios
 

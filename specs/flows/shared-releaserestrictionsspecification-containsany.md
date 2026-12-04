@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:66`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–9 in [`part-9c042403ad4f`](pieces/part-9c042403ad4f.md); each part lists their guesses and links too
+- **Shared steps:** under `a5c322cb` in [`part-99d699ec`](pieces/part-99d699ec.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls TermMatcherService.IsMatch (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:68`)
-  - steps 2–9: the same in other flows, written once in [`part-9c042403ad4f`](pieces/part-9c042403ad4f.md), where step 1 is step 2 here
+- `a5c322cb` calls TermMatcherService.IsMatch (`src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:68`)
+  - the steps under `a5c322cb` are the same in other flows, written once in [`part-99d699ec`](pieces/part-99d699ec.md)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 7 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `1d7f6872` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls HDBitsRequestGenerator.GetRequest (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:19`)
-  - 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:154`)
-  - 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:154`)
-  - 4. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:172`)
-  - 5. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:172`)
-  - 6. calls Json.ToJson (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:173`)
-    - 7. calls JsonConvert.SerializeObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:144`)
-- 8. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:19`)
+- `83ff767e` calls HDBitsRequestGenerator.GetRequest (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:19`)
+  - `cb68dca5` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:154`)
+  - `6ebdf31f` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:154`)
+  - `4dfb5dd5` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:172`)
+  - `056fa34c` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:172`)
+  - `9d0fd8c9` calls Json.ToJson (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:173`)
+    - `04e5f325` calls JsonConvert.SerializeObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:144`)
+- `e048b37c` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:19`)
 
 ## Scenarios
 

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "bb13de47f389",
-      "step": 1
+      "step": "f50b6958"
     },
     {
       "ref": "7a246bb8ff6e",
-      "step": 3
+      "step": "552acfd9"
     }
   ],
   "name": "XbmcNfoDetector.IsXbmcNfoFile",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f50b6958",
       "ref": "f92f4ecc1cb8"
     },
     {
-      "n": 2,
+      "id": "e16b7fc7",
       "ref": "8b4a0b4e2a93"
     },
     {
-      "n": 3,
+      "id": "552acfd9",
       "ref": "f561d29c776f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

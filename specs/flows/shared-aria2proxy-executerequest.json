@@ -25,11 +25,11 @@
   "links": [
     {
       "ref": "2ca389339cf8",
-      "step": 1
+      "step": "56e8f206"
     },
     {
       "ref": "48a6cbf5f085",
-      "step": 5
+      "step": "cc5d614b"
     }
   ],
   "name": "Aria2Proxy.ExecuteRequest",
@@ -71,37 +71,37 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "56e8f206",
       "ref": "c3ab62b51864"
     },
     {
-      "n": 2,
+      "id": "e1328bdb",
       "ref": "459ca4a2d972"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "e1328bdb",
+      "id": "133cbf56",
       "ref": "5c56abbd63db"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "133cbf56",
+      "id": "22b636b2",
       "ref": "3618c2a8e629"
     },
     {
-      "n": 5,
+      "id": "cc5d614b",
       "ref": "b3d760fdeded"
     },
     {
-      "n": 6,
+      "id": "4fdb7082",
       "ref": "195716d35b5c"
     }
   ],
   "unknowns": [
     {
       "ref": "1fd38ec66826",
-      "step": 6
+      "step": "4fdb7082"
     }
   ],
-  "version": 8
+  "version": 9
 }

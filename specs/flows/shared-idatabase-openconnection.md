@@ -10,17 +10,17 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: Database.OpenConnection, LogDatabase.OpenConnection, MainDatabase.OpenConnection; which one runs depends on the IDatabase the call is made on at run time
-  - step 1: runs Database.OpenConnection
-  - step 2: runs LogDatabase.OpenConnection
-  - step 4: runs MainDatabase.OpenConnection
+  - step `46c78e84`: runs Database.OpenConnection
+  - step `06986a6d`: runs LogDatabase.OpenConnection
+  - step `0e42a561`: runs MainDatabase.OpenConnection
 
 ## Steps
 
-- 1. runs Database.OpenConnection 🟡 (`src/NzbDrone.Core/Datastore/Database.cs:32`)
-- 2. runs LogDatabase.OpenConnection 🟡 (`src/NzbDrone.Core/Datastore/LogDatabase.cs:21`)
-  - 3. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/LogDatabase.cs:23`)
-- 4. runs MainDatabase.OpenConnection 🟡 (`src/NzbDrone.Core/Datastore/MainDatabase.cs:23`)
-  - 5. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/MainDatabase.cs:25`)
+- `46c78e84` runs Database.OpenConnection 🟡 (`src/NzbDrone.Core/Datastore/Database.cs:32`)
+- `06986a6d` runs LogDatabase.OpenConnection 🟡 (`src/NzbDrone.Core/Datastore/LogDatabase.cs:21`)
+  - `4afbd861` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/LogDatabase.cs:23`)
+- `0e42a561` runs MainDatabase.OpenConnection 🟡 (`src/NzbDrone.Core/Datastore/MainDatabase.cs:23`)
+  - `d9352e7b` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/MainDatabase.cs:25`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:23`)
+- `db7a273d` reads DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:23`)
 
 ## Scenarios
 

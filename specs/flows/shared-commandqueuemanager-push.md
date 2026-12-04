@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:104`)
-- 2. calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:104`)
-- 3. calls CommandQueueManager.QueuedOrStarted (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:113`)
-  - 4. calls CommandQueue.QueuedOrStarted (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:271`)
-    - 5. calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueue.cs:100`)
-- 6. calls CommandEqualityComparer.Equals (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:114`)
-- 7. saves Commands, only if `existing != null` is false (an earlier guard) — ends: database, Commands (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:135`)
-- 8. calls CommandQueue.Add, only if `existing != null` is false (an earlier guard) (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:136`)
+- `b2fe7e6d` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:104`)
+- `e3b14144` calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:104`)
+- `7bf08ecc` calls CommandQueueManager.QueuedOrStarted (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:113`)
+  - `70defd76` calls CommandQueue.QueuedOrStarted (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:271`)
+    - `d8c8f020` calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueue.cs:100`)
+- `3fb77d51` calls CommandEqualityComparer.Equals (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:114`)
+- `f4047d93` saves Commands, only if `existing != null` is false (an earlier guard) — ends: database, Commands (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:135`)
+- `18341ce6` calls CommandQueue.Add, only if `existing != null` is false (an earlier guard) (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:136`)
 
 ## Scenarios
 

@@ -39,28 +39,28 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "db524042",
       "ref": "09ff4c36e8eb"
     },
     {
-      "n": 2,
+      "id": "5c36f166",
       "ref": "8b58beff1e51"
     },
     {
-      "n": 3,
+      "id": "c37c702b",
       "ref": "dcd1c38f1cfe",
-      "sameAs": 2
+      "sameAs": "5c36f166"
     },
     {
-      "n": 4,
+      "id": "eb03c694",
       "ref": "fb1cc53aeb4e",
-      "sameAs": 2
+      "sameAs": "5c36f166"
     },
     {
-      "n": 5,
+      "id": "65fe7a55",
       "ref": "97eed231737f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

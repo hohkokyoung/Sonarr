@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `foreach (var seriesId in message.SeriesIds)` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:451`)
+- `0084a72b` calls RestControllerWithSignalR.BroadcastResourceChange, only if `foreach (var seriesId in message.SeriesIds)` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:451`)
 
 ## Scenarios
 
