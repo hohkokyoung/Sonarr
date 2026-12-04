@@ -31,6 +31,12 @@ namespace NzbDrone.Core.DecisionEngine.Specifications
             var minimumAge = _configService.MinimumAge;
             var ageRounded = Math.Round(age, 1);
 
+            if (age < 0)
+            {
+                _logger.Debug("Report has a negative age ({0} minutes), accepting it", ageRounded);
+                return DownloadSpecDecision.Accept();
+            }
+
             if (minimumAge == 0)
             {
                 _logger.Debug("Minimum age is not set.");
