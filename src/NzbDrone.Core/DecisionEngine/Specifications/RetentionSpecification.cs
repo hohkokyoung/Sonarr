@@ -29,6 +29,12 @@ namespace NzbDrone.Core.DecisionEngine.Specifications
             var age = subject.Release.Age;
             var retention = _configService.Retention;
 
+            if (age < 0)
+            {
+                _logger.Debug("Report age is negative ({0}), treating it as new", age);
+                return DownloadSpecDecision.Accept();
+            }
+
             if (subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1))
             {
                 _logger.Debug("Report publish date is in the future: {0}", subject.Release.PublishDate);
