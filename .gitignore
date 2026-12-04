@@ -168,3 +168,22 @@ dotnet-tools.json
 .idea/
 
 frontend/src/**/*.module.css.d.ts
+# stangent: derived and run data
+.stangent/index.sqlite*
+.stangent/graph.sqlite*
+.stangent/graph-crosscheck.json
+.stangent/graph-enums.json
+.stangent/telemetry/
+.stangent/spec/
+.stangent/fsd/
+.stangent/fsd-disprove/
+.stangent/req/
+.stangent/tickets/
+.stangent/fix/
+.stangent/feature/
+.stangent/design/
+.stangent/skills/
+.stangent/tests/
+.stangent/tests-fill/
+.stangent/pr/
+.stangent/ci/

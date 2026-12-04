@@ -1,0 +1,95 @@
+version: 1
+store:
+  root: .stangent/store
+ai:
+  enabled: true
+  model: 
+  effort: 
+  steps: {}
+detectorSettings:
+  jobs:
+    jobInterfaces: ["NzbDrone.Core.Messaging.Commands.IExecute`1"]
+  frontend-http:
+    wrappers: ["useApiQuery:path:method@GET", "usePagedApiQuery:path:method@GET", "useApiMutation:path:method", "fetchJson:path:method@GET", "createAjaxRequest:url:method@GET"]
+  publish-handle:
+    handlerInterfaces: ["NzbDrone.Core.Messaging.Events.IHandle`1", "NzbDrone.Core.Messaging.Events.IHandleAsync`1", "NzbDrone.Core.Messaging.Commands.IExecute`1"]
+adapters:
+  tickets: 
+  codeHost: 
+  ci: 
+  archive: 
+history:
+  window: 10
+  minShared: 3
+  minShare: 0.2
+  maxFiles: 50
+  botAuthors: []
+  followRenames: true
+spec:
+  depth: 6
+  backendDepth: 4
+  splitAtEndpoints: true
+  hubCallers: 10
+  maxBundleChars: 260000
+fsd:
+  archive: 
+  scope: []
+  exportMaxLines: 1500
+  reviewBudget:
+    usd: 3
+    turns: 60
+  reviewRuns: 2
+  attachmentChars: 40000
+  excel:
+    largeSheets: 50
+    largeRows: 100000
+tickets:
+  site: 
+  endpoint: https://mcp.atlassian.com/v2/mcp
+  auth: oauth
+  email: 
+  projects: []
+  bugTypes:
+  - Bug
+  fields: {}
+  tone: internal
+  bundleChars: 40000
+  attachmentChars: 8000
+  replay: 
+  app: 
+  dotnetArgs: ''
+  testFilter: "TestCategory!=ManualTest&TestCategory!=WINDOWS&TestCategory!=IntegrationTest&TestCategory!=AutomationTest"
+  proveBudget:
+    usd: 1
+    turns: 30
+  findBudget:
+    usd: 1
+    turns: 30
+  textFiles: []
+  rank:
+    depthDecay: 
+    phraseBoost: 
+    winnerRatio: 
+    summaryWeight: 
+    lengthNorm: 
+fix:
+  callBudget:
+    usd: 1
+    turns: 30
+  ticketUsd: 3
+  localFiles: []
+  integrationProjects: []
+  testBudget:
+    usd: 1
+    turns: 30
+pages:
+  frameworkShare: 10
+  chartCap: 60
+flows:
+  outsideLibraries: []
+tests:
+  services: 
+review:
+  maxCost: 
+ci:
+  testCommand: dotnet test src/Sonarr.sln -p:SolutionDir=$PWD/src/ -p:NuGetAudit=false   # Phase 7 trial (D589): Sonarr's solution under src/
