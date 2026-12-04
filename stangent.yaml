@@ -92,6 +92,6 @@ flows:
 tests:
   services: 
 review:
-  maxCost: 
+  maxCost: none   # trial (h): CI refuses no-total-cap (D597), so only Stangent's review fails
 ci:
   testCommand: dotnet test src/Sonarr.sln -p:SolutionDir=$PWD/src/ -p:NuGetAudit=false   # Phase 7 trial (D589): Sonarr's solution under src/
