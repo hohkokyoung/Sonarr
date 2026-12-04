@@ -1,0 +1,93 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Mono/Disk",
+  "id": "shared-symboliclinkresolver-getcompleterealpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SymbolicLinkResolver.GetCompleteRealPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:22",
+    "code": "public string GetCompleteRealPath(string path)",
+    "point": "Sonarr.Mono|M:NzbDrone.Mono.Disk.SymbolicLinkResolver.GetCompleteRealPath(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 4,
+      "n": 10,
+      "ref": "481147ec029d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

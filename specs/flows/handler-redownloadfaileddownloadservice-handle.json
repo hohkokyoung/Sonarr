@@ -1,0 +1,120 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:33",
+    "code": "public void Handle(DownloadFailedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.DownloadFailedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "55c781225d5a",
+      "step": 1
+    },
+    {
+      "ref": "87cac06c0bfc",
+      "step": 6
+    },
+    {
+      "ref": "55c781225d5a",
+      "step": 7
+    },
+    {
+      "ref": "a413c63c18b4",
+      "step": 1
+    },
+    {
+      "ref": "1694a13b4d01",
+      "step": 6
+    },
+    {
+      "ref": "83f42f1514e1",
+      "step": 7
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download",
+  "id": "handler-redownloadfaileddownloadservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "a133c7c3de31",
+      "step": 1
+    },
+    {
+      "ref": "b26a0445f503",
+      "step": 2
+    },
+    {
+      "ref": "0b77bdbf234c",
+      "step": 6
+    },
+    {
+      "ref": "46c32dd7851e",
+      "step": 7
+    }
+  ],
+  "name": "RedownloadFailedDownloadService.Handle on NzbDrone.Core.Download.DownloadFailedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/RedownloadFailedDownloadService.cs:33",
+    "code": "public void Handle(DownloadFailedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.RedownloadFailedDownloadService.Handle(NzbDrone.Core.Download.DownloadFailedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.DownloadFailedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.DownloadFailedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f0357b9ff4b0"
+    },
+    {
+      "n": 2,
+      "ref": "4d4bd9838ae1"
+    },
+    {
+      "n": 3,
+      "ref": "e49cec0f2e9d"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "1210a7dbc616"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "9b9eee9771ea"
+    },
+    {
+      "n": 6,
+      "ref": "0196c73965eb"
+    },
+    {
+      "n": 7,
+      "ref": "e40151621293"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,147 @@
+{
+  "actor": {
+    "label": "guessed",
+    "who": "unknown",
+    "why": "the flow calls no endpoint and its screen has no guard"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "66e0e034a45a"
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings/ImportLists/ImportListExclusions",
+  "id": "click-editimportlistexclusionmodalcontent-handlesavepress",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "15c7995a4599",
+      "step": 2
+    },
+    {
+      "ref": "31a2c22192df",
+      "step": 5
+    }
+  ],
+  "name": "Save",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:128",
+    "code": "onPress={handleSavePress}",
+    "point": "ts|frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx#EditImportListExclusionModalContent.handleSavePress",
+    "triggers": [
+      "SpinnerErrorButton onPress (frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:128)"
+    ],
+    "what": "SpinnerErrorButton onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "637479217833"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d0d083d5d745"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "3119bca300d9"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "5bfc6878a872"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "678f702c1fcf"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "832f5bd56bf1"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "216283224e7e"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "3c954ed7d202"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "3090d1ea5ff6"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "971f008addc4"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "48e38a9f93df"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "c98e8dedff09",
+      "sameAs": 10
+    },
+    {
+      "from": 7,
+      "n": 13,
+      "ref": "a0acd617cab1",
+      "sameAs": 10
+    },
+    {
+      "from": 7,
+      "n": 14,
+      "ref": "0eb02be66172",
+      "sameAs": 10
+    },
+    {
+      "from": 7,
+      "n": 15,
+      "ref": "78316597cfbe"
+    },
+    {
+      "from": 7,
+      "n": 16,
+      "ref": "027482a1d15d",
+      "sameAs": 15
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "e8168c63e6a5",
+      "step": 6
+    }
+  ],
+  "version": 8
+}

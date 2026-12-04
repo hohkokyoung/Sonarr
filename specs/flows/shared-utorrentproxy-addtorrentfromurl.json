@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-addtorrentfromurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e0bdf1b85064",
+      "step": 1
+    },
+    {
+      "ref": "e0bdf1b85064",
+      "step": 2
+    },
+    {
+      "ref": "aeeb1f5cdbcd",
+      "step": 3
+    },
+    {
+      "ref": "eb0a7142ffc7",
+      "step": 4
+    }
+  ],
+  "name": "UTorrentProxy.AddTorrentFromUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:88",
+    "code": "public void AddTorrentFromUrl(string torrentUrl, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.AddTorrentFromUrl(System.String,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ce03ddc7d3c6"
+    },
+    {
+      "n": 2,
+      "ref": "ce03ddc7d3c6"
+    },
+    {
+      "n": 3,
+      "ref": "2c6ae9897b03"
+    },
+    {
+      "n": 4,
+      "ref": "f435f23fcdcb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

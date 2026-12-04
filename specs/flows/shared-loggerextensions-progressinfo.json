@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Instrumentation/Extensions",
+  "id": "shared-loggerextensions-progressinfo",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "LoggerExtensions.ProgressInfo",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Instrumentation/Extensions/LoggerExtensions.cs:8",
+    "code": "public static void ProgressInfo(this Logger logger, string message, params object[] args)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Instrumentation.Extensions.LoggerExtensions.ProgressInfo(NLog.Logger,System.String,System.Object[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5fa9b857c871"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

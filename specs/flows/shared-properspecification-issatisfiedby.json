@@ -1,0 +1,94 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications/RssSync",
+  "id": "shared-properspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "456e2e264eca",
+      "step": 1
+    },
+    {
+      "ref": "e5f54ae2c745",
+      "step": 2
+    },
+    {
+      "ref": "49339224279b",
+      "step": 5
+    },
+    {
+      "ref": "83199c916a20",
+      "step": 6
+    },
+    {
+      "ref": "45a9fe5d959a",
+      "step": 7
+    }
+  ],
+  "name": "ProperSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/ProperSpecification.cs:26",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.RssSync.ProperSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e0de83e54b57"
+    },
+    {
+      "n": 2,
+      "ref": "e428ae122a37"
+    },
+    {
+      "n": 3,
+      "ref": "8bc3488aa0a7"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "7192cb6035f9"
+    },
+    {
+      "n": 5,
+      "ref": "e8907c89aac6"
+    },
+    {
+      "n": 6,
+      "ref": "20f7fe0b2ae6"
+    },
+    {
+      "n": 7,
+      "ref": "9e2a3ec87cbb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

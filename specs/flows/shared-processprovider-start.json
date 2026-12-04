@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "3542c35b60c8"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Processes",
+  "id": "shared-processprovider-start",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ProcessProvider.Start",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:139",
+          "code": "(Exception e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:128",
+          "code": "foreach (DictionaryEntry environmentVariable in environmentVariables)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:126",
+          "code": "environmentVariables != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Common/Processes/ProcessProvider.cs:150)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:109",
+    "code": "public Process Start(string path, string args = null, StringDictionary environmentVariables = null, Action<string> onOutputDataReceived = null, Action<string> onErrorDataReceived = null)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Processes.ProcessProvider.Start(System.String,System.String,System.Collections.Specialized.StringDictionary,System.Action{System.String},System.Action{System.String})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "49137eb12698"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Reflection",
+  "id": "shared-reflectionextensions-issimpletype",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ReflectionExtensions.IsSimpleType",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:23",
+    "code": "public static bool IsSimpleType(this Type type)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Reflection.ReflectionExtensions.IsSimpleType(System.Type)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,95 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/FileList",
+  "id": "shared-filelistparser-getdownloadurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "59752158b727",
+      "step": 2
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 7
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 8
+    }
+  ],
+  "name": "FileListParser.GetDownloadUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:82",
+    "code": "private string GetDownloadUrl(string torrentId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.FileList.FileListParser.GetDownloadUrl(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c11d902e450d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3e0b7083e948"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "123e6975fb3b"
+    },
+    {
+      "n": 4,
+      "ref": "c11d902e450d",
+      "sameAs": 1
+    },
+    {
+      "n": 5,
+      "ref": "07e16b1d48a8"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "a48834d2e272"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "47974d1dad41"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

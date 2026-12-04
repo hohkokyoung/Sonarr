@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-enumerableextensions-none",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EnumerableExtensions.None",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/IEnumerableExtensions.cs:98",
+    "code": "public static bool None<TSource>(this IEnumerable<TSource> source, Func<TSource, bool> predicate)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.EnumerableExtensions.None``1(System.Collections.Generic.IEnumerable{``0},System.Func{``0,System.Boolean})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

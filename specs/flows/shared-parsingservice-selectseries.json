@@ -1,0 +1,65 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-selectseries",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ecb9d6ebd97a",
+      "step": 1
+    },
+    {
+      "ref": "67e8e1db5d55",
+      "step": 2
+    }
+  ],
+  "name": "ParsingService.SelectSeries",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:692",
+    "code": "private Series SelectSeries(List<Series> matches, string seriesTitle, List<Series> ambiguousSeries)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.SelectSeries(System.Collections.Generic.List{NzbDrone.Core.Tv.Series},System.String,System.Collections.Generic.List{NzbDrone.Core.Tv.Series})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "067503d0ad83"
+    },
+    {
+      "n": 2,
+      "ref": "b69a6e7f15a7"
+    },
+    {
+      "n": 3,
+      "ref": "f22935c5c01d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,81 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "e483a803e3af"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "dbf5ea59ce8a"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-basicrepository-get",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "13e38eb52519",
+      "step": 2
+    }
+  ],
+  "name": "BasicRepository.Get",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:126",
+          "code": "model == null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ModelNotFoundException (src/NzbDrone.Core/Datastore/BasicRepository.cs:128)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:122",
+    "code": "public TModel Get(int id)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.BasicRepository`1.Get(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bdd4a167736a"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "cddb5a972201"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

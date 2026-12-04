@@ -1,0 +1,109 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "ccf5d9931ee5",
+      "step": 1
+    },
+    {
+      "ref": "d9d0272b4520",
+      "step": 2
+    },
+    {
+      "ref": "5f7635e5eab8",
+      "step": 6
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-getcommenturl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a0c458aaf4d5",
+      "step": 4
+    },
+    {
+      "ref": "7e6dfc8e9936",
+      "step": 5
+    },
+    {
+      "ref": "f1d776289ed9",
+      "step": 8
+    }
+  ],
+  "name": "RssParser.GetCommentUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:227",
+    "code": "protected virtual string GetCommentUrl(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.GetCommentUrl(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "6380ec04d590"
+    },
+    {
+      "n": 2,
+      "ref": "6f6f712f70de"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "3b7e284a951c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "5e2f990cb7bf"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "9318c1b5f6fb"
+    },
+    {
+      "n": 6,
+      "ref": "8c9283b6bfc7"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "d461c0ac6494",
+      "sameAs": 3
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "e5843c67105b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

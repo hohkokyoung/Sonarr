@@ -1,0 +1,82 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-getoriginaltitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "255e8d9888fb",
+      "step": 1
+    },
+    {
+      "ref": "a0b597c35648",
+      "step": 2
+    },
+    {
+      "ref": "60770fc3a1ed",
+      "step": 4
+    },
+    {
+      "ref": "2373b634cdee",
+      "step": 5
+    }
+  ],
+  "name": "FileNameBuilder.GetOriginalTitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1130",
+    "code": "private string GetOriginalTitle(EpisodeFile episodeFile, bool useCurrentFilenameAsFallback)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.GetOriginalTitle(NzbDrone.Core.MediaFiles.EpisodeFile,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "85e70a57600c"
+    },
+    {
+      "n": 2,
+      "ref": "f14e44d39154"
+    },
+    {
+      "n": 3,
+      "ref": "fa890a4938b1"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "9429b5d8461c"
+    },
+    {
+      "n": 5,
+      "ref": "958e6861b4de"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

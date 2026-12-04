@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies",
+  "id": "shared-downloadstationtaskproxyv1-addtaskfromurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "389a4034c5bc",
+      "step": 1
+    },
+    {
+      "ref": "9b1801e4f3f8",
+      "step": 2
+    },
+    {
+      "ref": "6e82b9235283",
+      "step": 3
+    },
+    {
+      "ref": "277ad8f58973",
+      "step": 4
+    },
+    {
+      "ref": "fd605ba48216",
+      "step": 5
+    }
+  ],
+  "name": "DownloadStationTaskProxyV1.AddTaskFromUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:38",
+    "code": "public void AddTaskFromUrl(string url, string downloadDirectory, DownloadStationSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DownloadStationTaskProxyV1.AddTaskFromUrl(System.String,System.String,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e7a07ccf6627"
+    },
+    {
+      "n": 2,
+      "ref": "7f2193a096c1"
+    },
+    {
+      "n": 3,
+      "ref": "f71e6591e898"
+    },
+    {
+      "n": 4,
+      "ref": "77c6f70a2c63"
+    },
+    {
+      "n": 5,
+      "ref": "124a1f9f3a2d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

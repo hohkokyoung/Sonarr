@@ -1,0 +1,173 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "d8097dd1d711",
+      "step": 1
+    },
+    {
+      "ref": "81d3ed23f932",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-torrentrssparser-processitem",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c6d98846162b",
+      "step": 6
+    },
+    {
+      "ref": "5e3cbda2eafc",
+      "step": 9
+    },
+    {
+      "ref": "2a814b839b82",
+      "step": 12
+    },
+    {
+      "ref": "29888a485ae1",
+      "step": 18
+    },
+    {
+      "ref": "c1b3ef484103",
+      "step": 19
+    }
+  ],
+  "name": "TorrentRssParser.ProcessItem",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/TorrentRssParser.cs:52",
+    "code": "protected override ReleaseInfo ProcessItem(XElement item, ReleaseInfo releaseInfo)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRssParser.ProcessItem(System.Xml.Linq.XElement,NzbDrone.Core.Parser.Model.ReleaseInfo)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "589bffc40f14"
+    },
+    {
+      "n": 2,
+      "ref": "8655afaf495e"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 3,
+      "ref": "668f496f2bd1"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "670084a68f74"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d99ee2ac6878"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "6172e41d5bcb"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "ac8b8041d3c1"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7723e1e750f2",
+      "sameAs": 5
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "3bbc593bf160"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "a11f36ddde09"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "326dad913c68",
+      "sameAs": 5
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "ce13549ac39b"
+    },
+    {
+      "from": 2,
+      "n": 13,
+      "ref": "87e23d4579f9"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "75f5af6e62d0"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "690b5f0cf834",
+      "sameAs": 5
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "8df0ce3169fd",
+      "sameAs": 14
+    },
+    {
+      "from": 13,
+      "n": 17,
+      "ref": "79f952cd1a7b"
+    },
+    {
+      "from": 13,
+      "n": 18,
+      "ref": "e482fbfacfa9"
+    },
+    {
+      "from": 13,
+      "n": 19,
+      "ref": "c28198981ea3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

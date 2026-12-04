@@ -1,0 +1,83 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-getconfig",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "4b6db22cbe6f",
+      "step": 1
+    },
+    {
+      "ref": "c92034e5924d",
+      "step": 2
+    },
+    {
+      "ref": "11fafbabdf79",
+      "step": 4
+    },
+    {
+      "ref": "df67b3f32be2",
+      "step": 5
+    }
+  ],
+  "name": "QBittorrentProxyV2.GetConfig",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:89",
+    "code": "public QBittorrentPreferences GetConfig(QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.GetConfig(NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3d7bac105d19"
+    },
+    {
+      "n": 2,
+      "ref": "a0455ac9cb4b"
+    },
+    {
+      "n": 3,
+      "ref": "205132672218"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "790674a44448"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "067540d87d8e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

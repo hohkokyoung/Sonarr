@@ -1,0 +1,91 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/ImportListStatusCheck.cs:25",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-importliststatuscheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "3dfd90b646e5",
+      "step": 1
+    },
+    {
+      "ref": "94ad244de4c7",
+      "step": 2
+    },
+    {
+      "ref": "6e25bba95e40",
+      "step": 3
+    },
+    {
+      "ref": "d4bcb9dffc1b",
+      "step": 4
+    },
+    {
+      "ref": "ebf7ce704031",
+      "step": 5
+    }
+  ],
+  "name": "ImportListStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/ImportListStatusCheck.cs:25",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.ImportListStatusCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderStatusChangedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0a8999274656"
+    },
+    {
+      "n": 2,
+      "ref": "ae8c527251d0"
+    },
+    {
+      "n": 3,
+      "ref": "77add9e31db2"
+    },
+    {
+      "n": 4,
+      "ref": "a4f0ac4560aa"
+    },
+    {
+      "n": 5,
+      "ref": "80962397f913"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

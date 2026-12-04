@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "32d01ab36563",
+      "step": 1
+    },
+    {
+      "ref": "83533bc4b7d9",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-getpathroot",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3b7661078f93",
+      "step": 3
+    },
+    {
+      "ref": "e896eaa4db7d",
+      "step": 4
+    }
+  ],
+  "name": "DiskProviderBase.GetPathRoot",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:388",
+    "code": "public virtual string GetPathRoot(string path)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.GetPathRoot(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "b7cf5cb015c1"
+    },
+    {
+      "n": 2,
+      "ref": "7be44b44dc9a"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "1da69e8b212c"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "fa541ede97a8"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "614223cdce9a"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 6,
+      "ref": "cd3b60fc2436"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

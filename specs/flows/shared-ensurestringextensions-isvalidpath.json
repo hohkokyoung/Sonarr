@@ -1,0 +1,152 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "74933b50bd5e"
+    },
+    {
+      "ref": "c82f02b6c3f6"
+    },
+    {
+      "ref": "eeff60966733"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/EnsureThat",
+  "id": "shared-ensurestringextensions-isvalidpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "fa608db9fb10",
+      "step": 1
+    },
+    {
+      "ref": "5ec00b44604b",
+      "step": 2
+    },
+    {
+      "ref": "99eabfa52889",
+      "step": 3
+    },
+    {
+      "ref": "d21507eb7217",
+      "step": 4
+    }
+  ],
+  "name": "EnsureStringExtensions.IsValidPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:117",
+          "code": "string.IsNullOrWhiteSpace(param.Value)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentException (src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:119)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:127",
+          "code": "OsInfo.IsWindows",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:122",
+          "code": "param.Value.IsPathValid(validationType)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:117",
+          "code": "string.IsNullOrWhiteSpace(param.Value)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ArgumentException (src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:129)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:127",
+          "code": "OsInfo.IsWindows",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:122",
+          "code": "param.Value.IsPathValid(validationType)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:117",
+          "code": "string.IsNullOrWhiteSpace(param.Value)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ArgumentException (src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:132)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/EnsureThat/EnsureStringExtensions.cs:115",
+    "code": "public static Param<string> IsValidPath(this Param<string> param, PathValidationType validationType)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.EnsureThat.EnsureStringExtensions.IsValidPath(NzbDrone.Common.EnsureThat.Param{System.String},NzbDrone.Common.Disk.PathValidationType)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3aecc0979e62"
+    },
+    {
+      "n": 2,
+      "ref": "c6dd74aef792"
+    },
+    {
+      "n": 3,
+      "ref": "6edd98305151"
+    },
+    {
+      "n": 4,
+      "ref": "ce660838086f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

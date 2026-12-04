@@ -1,0 +1,193 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "05697cf1e3dd"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Apprise",
+  "id": "shared-appriseproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "acb0b9edb2c6",
+      "step": 1
+    },
+    {
+      "ref": "46978545d8f8",
+      "step": 2
+    },
+    {
+      "ref": "06b6435346f9",
+      "step": 3
+    },
+    {
+      "ref": "a79eeba55ae1",
+      "step": 4
+    },
+    {
+      "ref": "73410a6b85b8",
+      "step": 5
+    },
+    {
+      "ref": "61b44007c21d",
+      "step": 6
+    },
+    {
+      "ref": "f2a3ef387185",
+      "step": 7
+    },
+    {
+      "ref": "f1b77e3a2279",
+      "step": 8
+    },
+    {
+      "ref": "1fa1cc434287",
+      "step": 9
+    },
+    {
+      "ref": "e43ae45fcd3f",
+      "step": 10
+    },
+    {
+      "ref": "e43ae45fcd3f",
+      "step": 11
+    },
+    {
+      "ref": "61fe6db5d2d8",
+      "step": 12
+    },
+    {
+      "ref": "57b2893f668f",
+      "step": 13
+    },
+    {
+      "ref": "9e27fd80e8c1",
+      "step": 14
+    },
+    {
+      "ref": "5609eaff7fd8",
+      "step": 15
+    }
+  ],
+  "name": "AppriseProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:83",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws AppriseException (src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:86)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:33",
+    "code": "public void SendNotification(string title, string message, string posterUrl, AppriseSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Apprise.AppriseProxy.SendNotification(System.String,System.String,System.String,NzbDrone.Core.Notifications.Apprise.AppriseSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4ce0e96a003f"
+    },
+    {
+      "n": 2,
+      "ref": "544ee2b8a269"
+    },
+    {
+      "n": 3,
+      "ref": "c0f2dbff1ff6"
+    },
+    {
+      "n": 4,
+      "ref": "0f070f8ef242"
+    },
+    {
+      "n": 5,
+      "ref": "2320e1ec53d8"
+    },
+    {
+      "n": 6,
+      "ref": "8f6bf12ac112"
+    },
+    {
+      "n": 7,
+      "ref": "4da55d630929"
+    },
+    {
+      "n": 8,
+      "ref": "543c81d7f07f"
+    },
+    {
+      "n": 9,
+      "ref": "41ed863662ee"
+    },
+    {
+      "n": 10,
+      "ref": "d34aba3d21c4"
+    },
+    {
+      "n": 11,
+      "ref": "d34aba3d21c4"
+    },
+    {
+      "n": 12,
+      "ref": "ba664e05c7bf"
+    },
+    {
+      "n": 13,
+      "ref": "257be43c15a7"
+    },
+    {
+      "n": 14,
+      "ref": "6024c57edb92"
+    },
+    {
+      "n": 15,
+      "ref": "d54464f8a8cb"
+    },
+    {
+      "n": 16,
+      "ref": "abafb47b179e"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "db1c52e94ab4",
+      "step": 16
+    }
+  ],
+  "version": 8
+}

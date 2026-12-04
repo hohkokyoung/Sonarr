@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-converttobytes",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "RssParser.ConvertToBytes",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:410",
+    "code": "private static long ConvertToBytes(double value, int power, bool binaryPrefix)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.ConvertToBytes(System.Double,System.Int32,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

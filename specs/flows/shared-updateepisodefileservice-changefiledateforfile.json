@@ -1,0 +1,114 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-updateepisodefileservice-changefiledateforfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "aa099603b28c",
+      "step": 3
+    },
+    {
+      "ref": "d8a170180c6e",
+      "step": 9
+    },
+    {
+      "ref": "e0d33bfa42fc",
+      "step": 10
+    }
+  ],
+  "name": "UpdateEpisodeFileService.ChangeFileDateForFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:41",
+    "code": "public void ChangeFileDateForFile(EpisodeFile episodeFile, Series series, List<Episode> episodes)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.UpdateEpisodeFileService.ChangeFileDateForFile(NzbDrone.Core.MediaFiles.EpisodeFile,NzbDrone.Core.Tv.Series,System.Collections.Generic.List{NzbDrone.Core.Tv.Episode})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2b37afe1c0d7"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "289e701aafcc"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "f66d53fce5a4"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "c2c99e71b521"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "c2c99e71b521",
+      "sameAs": 4
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "0c1a021e7013"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "cbc21fae3457",
+      "sameAs": 4
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "28052ec8f8df"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "7f8664073393"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "699d7feaef68"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "de2ec533aee7",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

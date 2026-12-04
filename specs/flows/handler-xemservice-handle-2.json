@@ -1,0 +1,583 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:242",
+    "code": "public void Handle(SeriesUpdatedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesUpdatedEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    },
+    {
+      "ref": "fb6f55b1c683"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "42288273fbec",
+      "step": 18
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "87c2abeed3cd",
+      "step": 47
+    },
+    {
+      "ref": "cb10e65ce330",
+      "step": 49
+    },
+    {
+      "ref": "22feb46bb221",
+      "step": 50
+    },
+    {
+      "ref": "25b945e39309",
+      "step": 52
+    },
+    {
+      "ref": "097fc8d7e80c",
+      "step": 54
+    },
+    {
+      "ref": "632286e51e3c",
+      "step": 55
+    },
+    {
+      "ref": "173a69753b5a",
+      "step": 56
+    },
+    {
+      "ref": "90aa94bd292a",
+      "step": 58
+    },
+    {
+      "ref": "ca52064dc481",
+      "step": 59
+    },
+    {
+      "ref": "42c6eebc6c57",
+      "step": 60
+    },
+    {
+      "ref": "a397265d3f2e",
+      "step": 61
+    },
+    {
+      "ref": "2502459ef6d8",
+      "step": 64
+    },
+    {
+      "ref": "2502459ef6d8",
+      "step": 64
+    },
+    {
+      "ref": "06b6a2d19cf3",
+      "step": 64
+    },
+    {
+      "ref": "85a508e4643d",
+      "step": 64
+    },
+    {
+      "ref": "be40c7926ec9",
+      "step": 64
+    }
+  ],
+  "handled": [
+    {
+      "ref": "5621af6d76e4",
+      "step": 9
+    }
+  ],
+  "home": "src/NzbDrone.Core/DataAugmentation/Xem",
+  "id": "handler-xemservice-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "ac3baebc8479",
+      "step": 4
+    },
+    {
+      "ref": "d1ff7737e23a",
+      "step": 5
+    },
+    {
+      "ref": "b5c42b423e75",
+      "step": 6
+    },
+    {
+      "ref": "8faeebe6687e",
+      "step": 7
+    },
+    {
+      "ref": "b512275d831a",
+      "step": 23
+    },
+    {
+      "ref": "83b731923245",
+      "step": 24
+    },
+    {
+      "ref": "5e7066b499f9",
+      "step": 25
+    },
+    {
+      "ref": "e05b586418bc",
+      "step": 26
+    },
+    {
+      "ref": "fd65ed34564f",
+      "step": 27
+    },
+    {
+      "ref": "d40e883d34eb",
+      "step": 29
+    },
+    {
+      "ref": "41ca57b5bf71",
+      "step": 34
+    },
+    {
+      "ref": "7433466eac85",
+      "step": 37
+    },
+    {
+      "ref": "f468e9c288d6",
+      "step": 44
+    },
+    {
+      "ref": "82d94ac7fd57",
+      "step": 45
+    },
+    {
+      "ref": "4febc23ff7c8",
+      "step": 51
+    },
+    {
+      "ref": "499b17b0b5f9",
+      "step": 53
+    },
+    {
+      "ref": "6caab5872d8d",
+      "step": 57
+    },
+    {
+      "ref": "38bb81badb7c",
+      "step": 63
+    },
+    {
+      "ref": "ae78ed6510a4",
+      "step": 64
+    },
+    {
+      "ref": "3d484fdbfb73",
+      "step": 64
+    },
+    {
+      "ref": "ceda73e65c46",
+      "step": 64
+    },
+    {
+      "ref": "90759dfbdfac",
+      "step": 64
+    },
+    {
+      "ref": "f98c9d516229",
+      "step": 64
+    }
+  ],
+  "name": "XemService.Handle on NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:37",
+          "code": "IsExpired(ttl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:29",
+          "code": "_ttl.HasValue && _fetchFunc != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:249",
+          "code": "_cache.Count == 0",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:242",
+    "code": "public void Handle(SeriesUpdatedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Xem.XemService.Handle(NzbDrone.Core.Tv.Events.SeriesUpdatedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesUpdatedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesUpdatedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fc9709da999d"
+    },
+    {
+      "n": 2,
+      "ref": "9909619a0a69"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "b8478ea1c97f"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "f14e525b3649"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "184a15cc1a1e"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "9c17efe87da2"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "e082b8f4823f"
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "12e105115c22"
+    },
+    {
+      "from": 3,
+      "n": 9,
+      "ref": "7215e6d042f0"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "8e28dcef0120"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 2,
+      "n": 12,
+      "ref": "05143a27866a",
+      "sameAs": 11
+    },
+    {
+      "from": 2,
+      "n": 13,
+      "ref": "671eb36b69a3",
+      "sameAs": 11
+    },
+    {
+      "n": 14,
+      "ref": "1316e24c7997"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "bd4f4e6bb8f8"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "bea49a7cce29"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "6bd719a80242",
+      "sameAs": 1
+    },
+    {
+      "from": 16,
+      "n": 18,
+      "ref": "8c28e99286cf"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "ac929751dcb2",
+      "sameAs": 10
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "17cd12937c4a",
+      "sameAs": 11
+    },
+    {
+      "n": 21,
+      "ref": "4512af7e6410"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "90ee3ac4c506"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "11241c4e284a"
+    },
+    {
+      "from": 22,
+      "n": 24,
+      "ref": "7afe6fe3a4f7"
+    },
+    {
+      "from": 22,
+      "n": 25,
+      "ref": "02b8ce506efc"
+    },
+    {
+      "from": 22,
+      "n": 26,
+      "ref": "04ac81f5ac84"
+    },
+    {
+      "from": 22,
+      "n": 27,
+      "ref": "1d31dcbf8aca"
+    },
+    {
+      "from": 22,
+      "n": 28,
+      "ref": "784469c81c57"
+    },
+    {
+      "from": 21,
+      "n": 29,
+      "ref": "04456e6d4f58"
+    },
+    {
+      "from": 21,
+      "n": 30,
+      "ref": "baca32091baf"
+    },
+    {
+      "from": 21,
+      "n": 31,
+      "ref": "31adea3f8ac9"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "e2564630cb8c"
+    },
+    {
+      "from": 21,
+      "n": 33,
+      "ref": "77c72bfc23e4"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "65b99f83282d"
+    },
+    {
+      "from": 33,
+      "n": 35,
+      "ref": "5a69af42b832"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "f87b52762d10"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "5ed57b106d2f"
+    },
+    {
+      "from": 36,
+      "n": 38,
+      "ref": "3fccd3bc12ab"
+    },
+    {
+      "from": 33,
+      "n": 39,
+      "ref": "9eac56cd0e63"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "40b772dc0d63"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "7c77a3401650"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "ffe28d1a6e06"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "7fde8dffe241"
+    },
+    {
+      "from": 40,
+      "n": 44,
+      "ref": "59b01557bc0d"
+    },
+    {
+      "from": 40,
+      "n": 45,
+      "ref": "be3d48e165dd"
+    },
+    {
+      "from": 40,
+      "n": 46,
+      "ref": "c882bc29ca61"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "cecb670ffea5"
+    },
+    {
+      "from": 47,
+      "n": 48,
+      "ref": "77166b47758a"
+    },
+    {
+      "from": 46,
+      "n": 49,
+      "ref": "3fa597d3feee"
+    },
+    {
+      "from": 46,
+      "n": 50,
+      "ref": "9bedefd4d6f3"
+    },
+    {
+      "from": 50,
+      "n": 51,
+      "ref": "c13110380ed4"
+    },
+    {
+      "from": 46,
+      "n": 52,
+      "ref": "7da3b1e2349d"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "f30a4886bef6"
+    },
+    {
+      "from": 46,
+      "n": 54,
+      "ref": "f5ed406de474"
+    },
+    {
+      "from": 46,
+      "n": 55,
+      "ref": "f369216315dc"
+    },
+    {
+      "from": 46,
+      "n": 56,
+      "ref": "8b1b59bfc483"
+    },
+    {
+      "from": 56,
+      "n": 57,
+      "ref": "5a1227aede49"
+    },
+    {
+      "from": 46,
+      "n": 58,
+      "ref": "16ed3444b1fb"
+    },
+    {
+      "from": 46,
+      "n": 59,
+      "ref": "1ee3379e2937"
+    },
+    {
+      "from": 46,
+      "n": 60,
+      "ref": "cbd6d6693ea0"
+    },
+    {
+      "from": 46,
+      "n": 61,
+      "ref": "d506308d44d7"
+    },
+    {
+      "from": 33,
+      "n": 62,
+      "ref": "40174622e289"
+    },
+    {
+      "from": 33,
+      "n": 63,
+      "ref": "d53607981c9b"
+    },
+    {
+      "from": 33,
+      "n": 64,
+      "ref": "90206e21d514"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "d4c5f9e61b4d",
+      "step": 8
+    },
+    {
+      "ref": "33ad49b2109f",
+      "step": 28
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabrssparser-getflags",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c9704f9f5f01",
+      "step": 4
+    }
+  ],
+  "name": "NewznabRssParser.GetFlags",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:199",
+    "code": "protected IndexerFlags GetFlags(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabRssParser.GetFlags(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e6f757f1e7a6"
+    },
+    {
+      "n": 2,
+      "ref": "e6f757f1e7a6",
+      "sameAs": 1
+    },
+    {
+      "n": 3,
+      "ref": "77877569fef6",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "0bd9eaebee35"
+    },
+    {
+      "n": 5,
+      "ref": "ce6ed610302d",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

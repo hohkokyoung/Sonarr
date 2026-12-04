@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Nzbget",
+  "id": "shared-nzbgetproxy-getbaseurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8d0674257542",
+      "step": 1
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 3
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 4
+    }
+  ],
+  "name": "NzbgetProxy.GetBaseUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:41",
+    "code": "public string GetBaseUrl(NzbgetSettings settings, string relativePath = null)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Nzbget.NzbgetProxy.GetBaseUrl(NzbDrone.Core.Download.Clients.Nzbget.NzbgetSettings,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "831a61a2e3ce"
+    },
+    {
+      "n": 2,
+      "ref": "d3d1380c312a"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "47974d1dad41"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

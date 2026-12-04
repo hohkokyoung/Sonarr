@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-getenclosure-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8dc2eb360e29",
+      "step": 4
+    }
+  ],
+  "name": "RssParser.GetEnclosure",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:291",
+    "code": "protected RssEnclosure GetEnclosure(XElement item, bool enforceMimeType = true)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.GetEnclosure(System.Xml.Linq.XElement,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "aedee88b6b2b"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f7a27e8d270a"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "9c47e0cdc1b1"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "00ce5517b251"
+    },
+    {
+      "n": 5,
+      "ref": "90345bde113e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:674",
+    "code": "public void Handle(QualityProfileUpdatedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Profiles.Qualities.QualityProfileUpdatedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "handler-pendingreleaseservice-handle-5",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "870ee558f32d",
+      "step": 1
+    }
+  ],
+  "name": "PendingReleaseService.Handle on NzbDrone.Core.Profiles.Qualities.QualityProfileUpdatedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:674",
+    "code": "public void Handle(QualityProfileUpdatedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.Handle(NzbDrone.Core.Profiles.Qualities.QualityProfileUpdatedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Profiles.Qualities.QualityProfileUpdatedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Profiles.Qualities.QualityProfileUpdatedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "00e0a806013a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:173",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.EpisodeGrabbedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-downloadmonitoringservice-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "7f25d6809314",
+      "step": 1
+    }
+  ],
+  "name": "DownloadMonitoringService.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:173",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.Handle(NzbDrone.Core.Download.EpisodeGrabbedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.EpisodeGrabbedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.EpisodeGrabbedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e516dcaad825"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

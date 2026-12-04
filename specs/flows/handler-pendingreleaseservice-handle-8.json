@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:651",
+    "code": "public void Handle(SeriesUpdatedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesUpdatedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "handler-pendingreleaseservice-handle-8",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "fdcbe4956323",
+      "step": 1
+    }
+  ],
+  "name": "PendingReleaseService.Handle on NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:651",
+    "code": "public void Handle(SeriesUpdatedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.Handle(NzbDrone.Core.Tv.Events.SeriesUpdatedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesUpdatedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesUpdatedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "aedb2e71660d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

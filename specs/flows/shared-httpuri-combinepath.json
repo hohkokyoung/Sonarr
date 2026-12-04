@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httpuri-combinepath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3c930324e2b5",
+      "step": 2
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 3
+    }
+  ],
+  "name": "HttpUri.CombinePath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpUri.cs:138",
+    "code": "public HttpUri CombinePath(string path)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpUri.CombinePath(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a48834d2e272"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "47974d1dad41"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

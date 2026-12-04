@@ -1,0 +1,71 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/TorrentRss",
+  "id": "shared-torrentrssindexerrequestgenerator-getrecentrequests",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2bea225c2bf9",
+      "step": 1
+    },
+    {
+      "ref": "7233e5515c4c",
+      "step": 3
+    }
+  ],
+  "name": "TorrentRssIndexerRequestGenerator.GetRecentRequests",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:12",
+    "code": "public virtual IndexerPageableRequestChain GetRecentRequests()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRss.TorrentRssIndexerRequestGenerator.GetRecentRequests",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "61eac6119dd3"
+    },
+    {
+      "n": 2,
+      "ref": "11ab074651ac"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "6c7b6c2269b5"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "f711a8f34b2e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

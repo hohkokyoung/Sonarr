@@ -1,0 +1,113 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "299ad5fe1fb0"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "36024c530b04",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-addtorrentfromfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "055f8f90efac",
+      "step": 2
+    },
+    {
+      "ref": "055f8f90efac",
+      "step": 3
+    },
+    {
+      "ref": "a3f83907d5e1",
+      "step": 4
+    },
+    {
+      "ref": "818322b3856a",
+      "step": 5
+    },
+    {
+      "ref": "c6c7645b185f",
+      "step": 6
+    }
+  ],
+  "name": "UTorrentProxy.AddTorrentFromFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:381",
+          "code": "Method != HttpMethod.Post",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:97",
+    "code": "public void AddTorrentFromFile(string fileName, byte[] fileContent, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.AddTorrentFromFile(System.String,System.Byte[],NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bbaeb09f152e"
+    },
+    {
+      "n": 2,
+      "ref": "3b490f581503"
+    },
+    {
+      "n": 3,
+      "ref": "3b490f581503"
+    },
+    {
+      "n": 4,
+      "ref": "3ce635fed166"
+    },
+    {
+      "n": 5,
+      "ref": "c2bfbe4866fa"
+    },
+    {
+      "n": 6,
+      "ref": "6c23da4e5893"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

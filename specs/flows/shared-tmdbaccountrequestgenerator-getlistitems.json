@@ -1,0 +1,98 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Tmdb/Account",
+  "id": "shared-tmdbaccountrequestgenerator-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ec62d4da4ba2",
+      "step": 1
+    },
+    {
+      "ref": "f525573184bd",
+      "step": 4
+    },
+    {
+      "ref": "1bf56b013975",
+      "step": 5
+    },
+    {
+      "ref": "8e538f5c16fb",
+      "step": 6
+    },
+    {
+      "ref": "dcb6acc8f622",
+      "step": 7
+    }
+  ],
+  "name": "TmdbAccountRequestGenerator.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:9",
+    "code": "public ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.Account.TmdbAccountRequestGenerator.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4579d101fc4e"
+    },
+    {
+      "n": 2,
+      "ref": "477cf2c059f3"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c262ec3aaf39"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "55ddb3dd8afc"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "fab254942e7a"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "910cca7e1150"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "5c58f0eb6060"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

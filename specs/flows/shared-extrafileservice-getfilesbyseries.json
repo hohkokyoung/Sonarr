@@ -1,0 +1,58 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Extras/Files",
+  "id": "shared-extrafileservice-getfilesbyseries",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c86ca945bcf6",
+      "step": 2
+    }
+  ],
+  "name": "ExtraFileService.GetFilesBySeries",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:52",
+    "code": "public List<TExtraFile> GetFilesBySeries(int seriesId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Files.ExtraFileService`1.GetFilesBySeries(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6f0f56113d49"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "c78c9efd5dfd"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

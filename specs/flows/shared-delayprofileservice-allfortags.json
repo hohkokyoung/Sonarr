@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Profiles/Delay",
+  "id": "shared-delayprofileservice-allfortags",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c578b837ada9",
+      "step": 1
+    }
+  ],
+  "name": "DelayProfileService.AllForTags",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:86",
+    "code": "public List<DelayProfile> AllForTags(HashSet<int> tagIds)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Profiles.Delay.DelayProfileService.AllForTags(System.Collections.Generic.HashSet{System.Int32})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4b5a4c379b83"
+    },
+    {
+      "n": 2,
+      "ref": "29f334efbe7f"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d605dcf5b777"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

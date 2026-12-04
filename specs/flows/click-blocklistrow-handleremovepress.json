@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "4a9123569ca5",
+      "step": 1
+    },
+    {
+      "ref": "b079dac30462",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Activity/Blocklist",
+  "id": "click-blocklistrow-handleremovepress",
+  "inputs": [],
+  "kind": "click",
+  "links": [],
+  "name": "handleRemovePress",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Activity/Blocklist/BlocklistRow.tsx:160",
+    "code": "onPress={handleRemovePress}",
+    "point": "ts|frontend/src/Activity/Blocklist/BlocklistRow.tsx#BlocklistRow.handleRemovePress",
+    "triggers": [
+      "IconButton onPress (frontend/src/Activity/Blocklist/BlocklistRow.tsx:160)"
+    ],
+    "what": "IconButton onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bd5a8a8487cd"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "b310f07ca95b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "dabff6475364"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "44b0c8426cd2"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "0e57cdd53b61"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "f31481dde22c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

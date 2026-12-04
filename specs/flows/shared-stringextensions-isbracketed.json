@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-stringextensions-isbracketed",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "StringExtensions.IsBracketed",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/StringExtensions.cs:275",
+    "code": "private static bool IsBracketed(string input)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.StringExtensions.IsBracketed(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

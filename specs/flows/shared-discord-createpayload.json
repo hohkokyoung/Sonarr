@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Discord",
+  "id": "shared-discord-createpayload",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3113a31231a1",
+      "step": 1
+    },
+    {
+      "ref": "cc89b82c9cc8",
+      "step": 2
+    }
+  ],
+  "name": "Discord.CreatePayload",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Discord/Discord.cs:653",
+    "code": "private DiscordPayload CreatePayload(string message, List<Embed> embeds = null)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Discord.Discord.CreatePayload(System.String,System.Collections.Generic.List{NzbDrone.Core.Notifications.Discord.Payloads.Embed})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d67cffa2ddc4"
+    },
+    {
+      "n": 2,
+      "ref": "a5b41e441025"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,161 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "367d185e0fde",
+      "step": 1
+    },
+    {
+      "ref": "1d330a4a3e78",
+      "step": 4
+    },
+    {
+      "ref": "4074eaea7781",
+      "step": 8
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/System/Logs/Update",
+  "id": "click-updatelogfiles-handlerefreshpress",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "6e73112c7a8a",
+      "step": 5
+    },
+    {
+      "ref": "5f8cfd626d16",
+      "step": 7
+    },
+    {
+      "ref": "218429a20ef3",
+      "step": 9
+    },
+    {
+      "ref": "952bedb992dc",
+      "step": 11
+    },
+    {
+      "ref": "436e13fa7cc0",
+      "step": 12
+    },
+    {
+      "ref": "e32cb1c3b876",
+      "step": 14
+    }
+  ],
+  "name": "Refresh",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/System/Logs/Update/UpdateLogFiles.tsx:36",
+    "code": "onRefreshPress={handleRefreshPress}",
+    "point": "ts|frontend/src/System/Logs/Update/UpdateLogFiles.tsx#UpdateLogFiles.handleRefreshPress",
+    "triggers": [
+      "LogFiles onRefreshPress (frontend/src/System/Logs/Update/UpdateLogFiles.tsx:36)"
+    ],
+    "what": "LogFiles onRefreshPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ca626e45b66c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "361ed1a4da52"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "9f79cf6148e0"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "3ba65131b81e"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "e248e1d788f3"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "5d565cfe73b3"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "fa5bafd1afbd"
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "ee01abc3d4b7"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "a44ed8753f50"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "b70846e6b7d9"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "fbf6723d6dd2"
+    },
+    {
+      "from": 8,
+      "n": 12,
+      "ref": "7e8fcf787774"
+    },
+    {
+      "from": 8,
+      "n": 13,
+      "ref": "989d1d8cbbf2",
+      "sameAs": 10
+    },
+    {
+      "from": 3,
+      "n": 14,
+      "ref": "ec3650c54b04"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "d09fccf497c8"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

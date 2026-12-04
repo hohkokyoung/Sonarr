@@ -1,0 +1,94 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Trakt/SmartList",
+  "id": "shared-traktsmartlistrequestgenerator-getfilterparameters",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e5a4eb37355c",
+      "step": 2
+    },
+    {
+      "ref": "6052ae1824a7",
+      "step": 3
+    },
+    {
+      "ref": "5519e26ab4c0",
+      "step": 4
+    },
+    {
+      "ref": "e1e92e07aed9",
+      "step": 5
+    },
+    {
+      "ref": "997ce2793327",
+      "step": 6
+    }
+  ],
+  "name": "TraktSmartListRequestGenerator.GetFilterParameters",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListRequestGenerator.cs:23",
+    "code": "protected override Dictionary<string, string> GetFilterParameters()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Trakt.SmartList.TraktSmartListRequestGenerator.GetFilterParameters",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bf6964401bcd"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d59415e49968"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "fa78233efad5"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "1c42add646ae"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "86f6fcb1320c"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "2663a563ae65"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

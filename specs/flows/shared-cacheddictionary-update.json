@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Cache",
+  "id": "shared-cacheddictionary-update",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "CachedDictionary.Update",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:54",
+    "code": "public void Update(IDictionary<string, TValue> items)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Cache.CachedDictionary`1.Update(System.Collections.Generic.IDictionary{System.String,`0})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a62b863a3dbc"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "bd35823e1eee",
+      "step": 1
+    },
+    {
+      "ref": "661886e3a07b",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-torrentrssparser-getmagneturl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "TorrentRssParser.GetMagnetUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/TorrentRssParser.cs:95",
+    "code": "protected virtual string GetMagnetUrl(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRssParser.GetMagnetUrl(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "bbc1a0755dba"
+    },
+    {
+      "n": 2,
+      "ref": "0c0bb3bde245"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "9b4e310fa043"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

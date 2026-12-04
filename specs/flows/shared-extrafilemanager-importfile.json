@@ -1,0 +1,1573 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "58918fa4fc18"
+    },
+    {
+      "ref": "01099d629b9f"
+    },
+    {
+      "ref": "3ac1ca8d3325"
+    },
+    {
+      "ref": "68a6c43624e1"
+    },
+    {
+      "ref": "f51e8fdf969d"
+    },
+    {
+      "ref": "d0ab22cc6b9d"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e0bc993a4566",
+      "step": 2
+    },
+    {
+      "ref": "120c53cc6eca",
+      "step": 2
+    },
+    {
+      "ref": "e7da88937ba8",
+      "step": 2
+    },
+    {
+      "ref": "2154bef913bd",
+      "step": 2
+    },
+    {
+      "ref": "928c59cb1898",
+      "step": 2
+    },
+    {
+      "ref": "2e3d3cb6c75c",
+      "step": 19
+    },
+    {
+      "ref": "666f9055ef1a",
+      "step": 28
+    },
+    {
+      "ref": "0308681cdb52",
+      "step": 30
+    },
+    {
+      "ref": "a175279fbbb0",
+      "step": 40
+    },
+    {
+      "ref": "d71ba67f9f1f",
+      "step": 40
+    },
+    {
+      "ref": "3c71ce32d781",
+      "step": 48
+    },
+    {
+      "ref": "03ec0cf9cf56",
+      "step": 57
+    },
+    {
+      "ref": "23d8f0c4c735",
+      "step": 59
+    },
+    {
+      "ref": "021d807bd70a",
+      "step": 103
+    },
+    {
+      "ref": "9270b9d842fb",
+      "step": 104
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "d094cb55d3b0",
+      "step": 28
+    },
+    {
+      "ref": "786d04a235a0",
+      "step": 30
+    },
+    {
+      "ref": "71e5ef373744",
+      "step": 69
+    },
+    {
+      "ref": "71e5ef373744",
+      "step": 72
+    },
+    {
+      "ref": "8e50359ba7a4",
+      "step": 74
+    },
+    {
+      "ref": "afeba0508f71",
+      "step": 75
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 77
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 84
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 97
+    },
+    {
+      "ref": "8e50359ba7a4",
+      "step": 100
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 101
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 102
+    },
+    {
+      "ref": "140d930645ea",
+      "step": 110
+    },
+    {
+      "ref": "09748e981179",
+      "step": 111
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Extras/Files",
+  "id": "shared-extrafilemanager-importfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c8381eb4ce6c",
+      "step": 1
+    },
+    {
+      "ref": "d1f29bf1bc06",
+      "step": 3
+    },
+    {
+      "ref": "c93d151bf1da",
+      "step": 4
+    },
+    {
+      "ref": "6df5bde444a6",
+      "step": 5
+    },
+    {
+      "ref": "6064740c6690",
+      "step": 6
+    },
+    {
+      "ref": "f06c3b8d8f09",
+      "step": 8
+    },
+    {
+      "ref": "ed77fd8842dd",
+      "step": 17
+    },
+    {
+      "ref": "15ffd113521d",
+      "step": 18
+    },
+    {
+      "ref": "a7ffab7ed03a",
+      "step": 20
+    },
+    {
+      "ref": "753c97d50f41",
+      "step": 21
+    },
+    {
+      "ref": "3c4d2f1712b2",
+      "step": 22
+    },
+    {
+      "ref": "1a9734ce2d3d",
+      "step": 23
+    },
+    {
+      "ref": "9c4d63d1465c",
+      "step": 24
+    },
+    {
+      "ref": "6c524c58b0f6",
+      "step": 25
+    },
+    {
+      "ref": "c06d5ec57581",
+      "step": 26
+    },
+    {
+      "ref": "3d08032c4d0d",
+      "step": 49
+    },
+    {
+      "ref": "50caa23fb3a7",
+      "step": 50
+    },
+    {
+      "ref": "c8cda5cf91f4",
+      "step": 60
+    },
+    {
+      "ref": "3bf6cff6d1db",
+      "step": 62
+    },
+    {
+      "ref": "1feff0756cfc",
+      "step": 65
+    },
+    {
+      "ref": "21c522b3d52f",
+      "step": 66
+    },
+    {
+      "ref": "ea3a581b0cab",
+      "step": 67
+    },
+    {
+      "ref": "c83095e7473a",
+      "step": 81
+    },
+    {
+      "ref": "1debad5e1a1f",
+      "step": 82
+    },
+    {
+      "ref": "d612331a5639",
+      "step": 83
+    },
+    {
+      "ref": "34d5c957316d",
+      "step": 105
+    },
+    {
+      "ref": "a3ec483c0a02",
+      "step": 106
+    },
+    {
+      "ref": "d9f8c774c009",
+      "step": 107
+    },
+    {
+      "ref": "8fe4d866b07a",
+      "step": 108
+    },
+    {
+      "ref": "671f18baeeb5",
+      "step": 109
+    },
+    {
+      "ref": "2f1ff0e8ce33",
+      "step": 115
+    },
+    {
+      "ref": "995d5c28e5d6",
+      "step": 116
+    },
+    {
+      "ref": "3250d4ba53b1",
+      "step": 121
+    },
+    {
+      "ref": "196c3b99fd27",
+      "step": 127
+    },
+    {
+      "ref": "ae3b43798513",
+      "step": 128
+    },
+    {
+      "ref": "5a63fed4da1d",
+      "step": 130
+    },
+    {
+      "ref": "9179791c4d7b",
+      "step": 132
+    }
+  ],
+  "name": "ExtraFileManager.ImportFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskTransferService.cs:270)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskTransferService.cs:277)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:293",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws an exception (src/NzbDrone.Common/Disk/DiskTransferService.cs:296)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskTransferService.cs:314)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:327",
+          "code": "mode.HasFlag(TransferMode.Copy)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:322",
+          "code": "createdHardlink",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:319",
+          "code": "mode.HasFlag(TransferMode.HardLink)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskTransferService.cs:333)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskProviderBase.cs:271)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:293",
+          "code": "File.Exists(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 7,
+      "name": "throws FileAlreadyExistsException (src/NzbDrone.Common/Disk/DiskProviderBase.cs:295)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:307",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 8,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:311)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:382",
+          "code": "srcData[i] != dstData[i]",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:380",
+          "code": "for (var i = 0; i < checkLength; i++)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:363",
+          "code": "checkLength > 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 9,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:386)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 10,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:396)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:376",
+          "code": "overwrite",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:374",
+          "code": "_diskProvider.FileExists(targetPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 11,
+      "name": "throws DestinationAlreadyExistsException (src/NzbDrone.Common/Disk/DiskTransferService.cs:382)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:472",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:305",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:303",
+          "code": "sourcePath.GetParentPath() == targetPath.GetParentPath()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 12,
+      "name": "throws an exception (src/NzbDrone.Common/Disk/DiskTransferService.cs:479)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:496",
+          "code": "targetSize == originalSize",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:487",
+          "code": "targetSize == originalSize",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:305",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:303",
+          "code": "sourcePath.GetParentPath() == targetPath.GetParentPath()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 13,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskTransferService.cs:501)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:458",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:348",
+          "code": "mode.HasFlag(TransferMode.Copy)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 14,
+      "name": "throws an exception (src/NzbDrone.Common/Disk/DiskTransferService.cs:461)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:251",
+          "code": "source.PathEquals(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:348",
+          "code": "mode.HasFlag(TransferMode.Copy)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        }
+      ],
+      "exit": 15,
+      "name": "throws IOException (src/NzbDrone.Common/Disk/DiskProviderBase.cs:253)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Extras/Files/ExtraFileManager.cs:57",
+    "code": "protected TExtraFile ImportFile(Series series, EpisodeFile episodeFile, string path, bool readOnly, string extension, string fileNameSuffix = null)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Files.ExtraFileManager`1.ImportFile(NzbDrone.Core.Tv.Series,NzbDrone.Core.MediaFiles.EpisodeFile,System.String,System.Boolean,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d9bc47f50c23"
+    },
+    {
+      "n": 2,
+      "ref": "cfb55e06c0b6"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "1db895d17f4f"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "aa5ddfbe3c82"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "866f9b6901da"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "34c1e108fe9f"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "2b64e74eae08"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "ecd01378214b"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "ac37d32df729"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "8774b175ac94"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "1d0343307cb6",
+      "sameAs": 9
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "b21d19087eb1"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "0c2e95d5c7dc"
+    },
+    {
+      "backTo": 13,
+      "from": 13,
+      "n": 14,
+      "ref": "2c9b599aa03f"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "21327768b399",
+      "sameAs": 13
+    },
+    {
+      "from": 2,
+      "n": 16,
+      "ref": "61f4e1f332af",
+      "sameAs": 7
+    },
+    {
+      "from": 2,
+      "n": 17,
+      "ref": "a10022a03a8e"
+    },
+    {
+      "from": 2,
+      "n": 18,
+      "ref": "f1ab71fa095e"
+    },
+    {
+      "from": 2,
+      "n": 19,
+      "ref": "cbb1c67eaaa7"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "8f32b9141b67"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "614cd9ce367a"
+    },
+    {
+      "from": 19,
+      "n": 22,
+      "ref": "1d8715ea3cdb"
+    },
+    {
+      "from": 19,
+      "n": 23,
+      "ref": "8cfab5df8d55"
+    },
+    {
+      "from": 19,
+      "n": 24,
+      "ref": "dde8011e3e36"
+    },
+    {
+      "from": 19,
+      "n": 25,
+      "ref": "cd1d530e4423"
+    },
+    {
+      "from": 19,
+      "n": 26,
+      "ref": "3651e46734b5"
+    },
+    {
+      "from": 19,
+      "n": 27,
+      "ref": "b34f415aff01"
+    },
+    {
+      "from": 19,
+      "n": 28,
+      "ref": "782451adac5b"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "afe58be354ca"
+    },
+    {
+      "from": 19,
+      "n": 30,
+      "ref": "156bfb460868"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "ced2c1fdcd1d"
+    },
+    {
+      "from": 30,
+      "n": 32,
+      "ref": "70371996f351"
+    },
+    {
+      "from": 30,
+      "n": 33,
+      "ref": "70371996f351"
+    },
+    {
+      "from": 30,
+      "n": 34,
+      "ref": "f65add9d9a71"
+    },
+    {
+      "from": 30,
+      "n": 35,
+      "ref": "3f30f3f62c83"
+    },
+    {
+      "from": 30,
+      "n": 36,
+      "ref": "01fd4b208b88"
+    },
+    {
+      "from": 30,
+      "n": 37,
+      "ref": "af5d6888a27c"
+    },
+    {
+      "from": 30,
+      "n": 38,
+      "ref": "9c4a27d0e4ab"
+    },
+    {
+      "from": 30,
+      "n": 39,
+      "ref": "7b215804c9a0"
+    },
+    {
+      "from": 30,
+      "n": 40,
+      "ref": "7e24bd970bce"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "a7ff6de91b82"
+    },
+    {
+      "from": 40,
+      "n": 42,
+      "ref": "732f032674cb"
+    },
+    {
+      "from": 40,
+      "n": 43,
+      "ref": "6d60ae52f26d"
+    },
+    {
+      "from": 40,
+      "n": 44,
+      "ref": "e13b5a2412bb",
+      "sameAs": 28
+    },
+    {
+      "from": 40,
+      "n": 45,
+      "ref": "97fde6509a46"
+    },
+    {
+      "from": 45,
+      "n": 46,
+      "ref": "2b45179f7b33"
+    },
+    {
+      "from": 40,
+      "n": 47,
+      "ref": "de97bcf276f0"
+    },
+    {
+      "from": 2,
+      "n": 48,
+      "ref": "95946aa59733"
+    },
+    {
+      "from": 48,
+      "n": 49,
+      "ref": "2f6fb22894f9"
+    },
+    {
+      "from": 48,
+      "n": 50,
+      "ref": "e1c44e0bd8d8"
+    },
+    {
+      "from": 2,
+      "n": 51,
+      "ref": "be35f6da3763",
+      "sameAs": 19
+    },
+    {
+      "from": 2,
+      "n": 52,
+      "ref": "04106df978bc"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "2fd64bd7dd1d"
+    },
+    {
+      "from": 52,
+      "n": 54,
+      "ref": "664404652049",
+      "sameAs": 19
+    },
+    {
+      "from": 2,
+      "n": 55,
+      "ref": "b4e563e41e2d",
+      "sameAs": 9
+    },
+    {
+      "from": 2,
+      "n": 56,
+      "ref": "b4e563e41e2d",
+      "sameAs": 9
+    },
+    {
+      "from": 2,
+      "n": 57,
+      "ref": "127f421fa1e3"
+    },
+    {
+      "from": 57,
+      "n": 58,
+      "ref": "84d64d92c3ba",
+      "sameAs": 19
+    },
+    {
+      "from": 57,
+      "n": 59,
+      "ref": "c4f726ba7bcb"
+    },
+    {
+      "from": 59,
+      "n": 60,
+      "ref": "cedb04ebdb20"
+    },
+    {
+      "from": 59,
+      "n": 61,
+      "ref": "09a6b47b9bd6",
+      "sameAs": 53
+    },
+    {
+      "from": 59,
+      "n": 62,
+      "ref": "90a11296291e"
+    },
+    {
+      "from": 57,
+      "n": 63,
+      "ref": "a00996256755"
+    },
+    {
+      "from": 63,
+      "n": 64,
+      "ref": "dd39eca95dc7",
+      "sameAs": 53
+    },
+    {
+      "from": 63,
+      "n": 65,
+      "ref": "67016639c876"
+    },
+    {
+      "from": 63,
+      "n": 66,
+      "ref": "3e438df6aafb"
+    },
+    {
+      "from": 2,
+      "n": 67,
+      "ref": "ad6951744976"
+    },
+    {
+      "from": 2,
+      "n": 68,
+      "ref": "702cb807b4fe",
+      "sameAs": 48
+    },
+    {
+      "from": 2,
+      "n": 69,
+      "ref": "f4145f6e39c6"
+    },
+    {
+      "from": 69,
+      "n": 70,
+      "ref": "edbe0d622722"
+    },
+    {
+      "from": 69,
+      "n": 71,
+      "ref": "796e8abcbb49"
+    },
+    {
+      "from": 2,
+      "n": 72,
+      "ref": "1c31baf0ca80"
+    },
+    {
+      "from": 72,
+      "n": 73,
+      "ref": "4732c0f27d44"
+    },
+    {
+      "from": 2,
+      "n": 74,
+      "ref": "b777039ce8f1"
+    },
+    {
+      "from": 74,
+      "n": 75,
+      "ref": "8a355ab5fb1e"
+    },
+    {
+      "from": 75,
+      "n": 76,
+      "ref": "786f3995b845"
+    },
+    {
+      "from": 74,
+      "n": 77,
+      "ref": "e431c4640d76"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 77,
+      "n": 79,
+      "ref": "f207dee02f8a",
+      "sameAs": 76
+    },
+    {
+      "from": 77,
+      "n": 80,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 80,
+      "n": 81,
+      "ref": "3259d3beea07"
+    },
+    {
+      "from": 74,
+      "n": 82,
+      "ref": "17dd3cc95706"
+    },
+    {
+      "from": 74,
+      "n": 83,
+      "ref": "55146ac54ba1"
+    },
+    {
+      "from": 2,
+      "n": 84,
+      "ref": "3cd50be0d866"
+    },
+    {
+      "from": 84,
+      "n": 85,
+      "ref": "bacbfb2dea9d"
+    },
+    {
+      "from": 85,
+      "n": 86,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 86,
+      "n": 87,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 86,
+      "n": 88,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 86,
+      "n": 89,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 89,
+      "n": 90,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 89,
+      "n": 91,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 89,
+      "n": 92,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 89,
+      "n": 93,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 89,
+      "n": 94,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 89,
+      "n": 95,
+      "ref": "481147ec029d"
+    },
+    {
+      "from": 84,
+      "n": 96,
+      "ref": "bde8effc4f13",
+      "sameAs": 74
+    },
+    {
+      "from": 2,
+      "n": 97,
+      "ref": "0a6c82025ba1"
+    },
+    {
+      "from": 97,
+      "n": 98,
+      "ref": "c2161bc51d62"
+    },
+    {
+      "from": 97,
+      "n": 99,
+      "ref": "d92295ba9607",
+      "sameAs": 74
+    },
+    {
+      "from": 2,
+      "n": 100,
+      "ref": "a410df4a666e",
+      "sameAs": 74
+    },
+    {
+      "from": 2,
+      "n": 101,
+      "ref": "0934c6bb0498",
+      "sameAs": 84
+    },
+    {
+      "from": 2,
+      "n": 102,
+      "ref": "be9bd0d88fb9",
+      "sameAs": 97
+    },
+    {
+      "from": 2,
+      "n": 103,
+      "ref": "488b596ad4f4"
+    },
+    {
+      "from": 103,
+      "n": 104,
+      "ref": "578baa7c1976"
+    },
+    {
+      "from": 104,
+      "n": 105,
+      "ref": "9ef8e9b04ca7"
+    },
+    {
+      "from": 104,
+      "n": 106,
+      "ref": "ee3cafbc1ce6"
+    },
+    {
+      "from": 104,
+      "n": 107,
+      "ref": "90db874c24ef"
+    },
+    {
+      "from": 104,
+      "n": 108,
+      "ref": "a241e08670d5"
+    },
+    {
+      "from": 104,
+      "n": 109,
+      "ref": "640502474601"
+    },
+    {
+      "from": 104,
+      "n": 110,
+      "ref": "abd06cf5b4bd",
+      "sameAs": 45
+    },
+    {
+      "from": 104,
+      "n": 111,
+      "ref": "1565cca12de0"
+    },
+    {
+      "from": 111,
+      "n": 112,
+      "ref": "efa3eb75d3aa"
+    },
+    {
+      "from": 111,
+      "n": 113,
+      "ref": "e6f1c6ebb855"
+    },
+    {
+      "from": 111,
+      "n": 114,
+      "ref": "e6f1c6ebb855"
+    },
+    {
+      "from": 111,
+      "n": 115,
+      "ref": "465e5545c099"
+    },
+    {
+      "from": 111,
+      "n": 116,
+      "ref": "972580280c57"
+    },
+    {
+      "from": 111,
+      "n": 117,
+      "ref": "473cdc261883"
+    },
+    {
+      "from": 111,
+      "n": 118,
+      "ref": "2a381e86f49a"
+    },
+    {
+      "from": 111,
+      "n": 119,
+      "ref": "e191c53bea5f"
+    },
+    {
+      "from": 111,
+      "n": 120,
+      "ref": "dbc8afb43e0e"
+    },
+    {
+      "from": 111,
+      "n": 121,
+      "ref": "9feaba6c7647"
+    },
+    {
+      "from": 111,
+      "n": 122,
+      "ref": "2afd91bb4cd4",
+      "sameAs": 40
+    },
+    {
+      "from": 111,
+      "n": 123,
+      "ref": "28636f9c7b74",
+      "sameAs": 45
+    },
+    {
+      "from": 103,
+      "n": 124,
+      "ref": "f028d15901c4",
+      "sameAs": 59
+    },
+    {
+      "from": 103,
+      "n": 125,
+      "ref": "5741323a3b54"
+    },
+    {
+      "from": 125,
+      "n": 126,
+      "ref": "71bead19f0fa",
+      "sameAs": 53
+    },
+    {
+      "from": 125,
+      "n": 127,
+      "ref": "85d0b5d35997"
+    },
+    {
+      "from": 125,
+      "n": 128,
+      "ref": "7bd14e03b626"
+    },
+    {
+      "from": 2,
+      "n": 129,
+      "ref": "52a862c928ba",
+      "sameAs": 103
+    },
+    {
+      "from": 2,
+      "n": 130,
+      "ref": "320e3ceca323"
+    },
+    {
+      "from": 2,
+      "n": 131,
+      "ref": "45fe51d95816",
+      "sameAs": 57
+    },
+    {
+      "n": 132,
+      "ref": "0ff63ab68612"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

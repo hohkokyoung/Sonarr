@@ -1,0 +1,141 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "10f4118c0ba5",
+      "step": 1
+    },
+    {
+      "ref": "d155ac6722c6",
+      "step": 2
+    },
+    {
+      "ref": "d155ac6722c6",
+      "step": 13
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/System/Events",
+  "id": "click-logstable-handleclearlogspress",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "80069e31906a",
+      "step": 1
+    },
+    {
+      "ref": "2d326b1e2d7c",
+      "step": 9
+    },
+    {
+      "ref": "78bb5a11cde1",
+      "step": 10
+    },
+    {
+      "ref": "5658c513b510",
+      "step": 11
+    }
+  ],
+  "name": "Clear",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/System/Events/LogsTable.tsx:123",
+    "code": "onPress={handleClearLogsPress}",
+    "point": "ts|frontend/src/System/Events/LogsTable.tsx#LogsTable.handleClearLogsPress",
+    "triggers": [
+      "ToolbarItem onPress (frontend/src/System/Events/LogsTable.tsx:123)"
+    ],
+    "what": "ToolbarItem onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1096176f0761"
+    },
+    {
+      "n": 2,
+      "ref": "62109d2418cc"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "ce37a03c03ad"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c0e0b0a97a9d"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "7ed57e4babd9"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "60d3b2d900b0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "61cb7e5d5183"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "73c32f5cd6f7"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "95115269d773"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "c6803271f2bf"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "1e92f8272e2c"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "9c4e388c8baf"
+    },
+    {
+      "n": 13,
+      "ref": "53eded5647e1",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

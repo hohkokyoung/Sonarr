@@ -1,0 +1,88 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-filesystemlookupservice-getfiles",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "fabc21f5783e",
+      "step": 2
+    },
+    {
+      "ref": "7e61d91fff97",
+      "step": 3
+    }
+  ],
+  "name": "FileSystemLookupService.GetFiles",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/FileSystemLookupService.cs:135",
+    "code": "private List<FileSystemModel> GetFiles(string path)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.FileSystemLookupService.GetFiles(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "97e417f846bf"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "341b205a8102"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "89624aeff56c"
+    },
+    {
+      "n": 4,
+      "ref": "e5170a519bcf"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "0c2e95d5c7dc"
+    },
+    {
+      "backTo": 5,
+      "from": 5,
+      "n": 6,
+      "ref": "2c9b599aa03f"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "21327768b399",
+      "sameAs": 5
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,578 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [
+    "AdvancedSettingsButton",
+    "Alert",
+    "Button",
+    "ConfirmModal",
+    "ErrorBoundary",
+    "FieldSet",
+    "Icon",
+    "IconButton",
+    "InlineMarkdown",
+    "InternalOverflowItem",
+    "Link",
+    "LoadingIndicator",
+    "Menu",
+    "MenuButton",
+    "MenuContent",
+    "MenuItem",
+    "Modal",
+    "ModalBody",
+    "ModalContent",
+    "ModalFooter",
+    "ModalHeader",
+    "MoreButton",
+    "Overflow",
+    "OverflowDivider",
+    "OverflowMenuItemEntry",
+    "PageContent",
+    "PageContentBody",
+    "PageHeading",
+    "PageSectionContent",
+    "PageToolbar",
+    "PageToolbarButton",
+    "PageToolbarOverflowMenuItem",
+    "PageToolbarSeparator",
+    "PendingChangesModal",
+    "QualityDefinition",
+    "Scroller",
+    "SectionHeading",
+    "SettingsPage",
+    "SettingsSaveItems",
+    "SpinnerButton",
+    "SpinnerIcon",
+    "TextInput",
+    "ToolbarItem",
+    "ToolbarItemButtonMode",
+    "ToolbarItemChildrenMode",
+    "ToolbarMenuButton"
+  ],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 11
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 11
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 17
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "1f73e13df2ac",
+      "step": 42
+    },
+    {
+      "ref": "ceb74de5388b",
+      "step": 48
+    },
+    {
+      "ref": "602698ffc412",
+      "step": 49
+    },
+    {
+      "ref": "cd87876343fd",
+      "step": 50
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/App",
+  "id": "screen-opens-settings-quality",
+  "inputs": [],
+  "kind": "screen-opens",
+  "links": [
+    {
+      "ref": "94977a204efb",
+      "step": 24
+    },
+    {
+      "ref": "b03733359b48",
+      "step": 25
+    },
+    {
+      "ref": "b8b762d03fdf",
+      "step": 26
+    },
+    {
+      "ref": "f84c7418a044",
+      "step": 27
+    },
+    {
+      "ref": "e92d5ef4cd0a",
+      "step": 40
+    },
+    {
+      "ref": "38b19f373f2e",
+      "step": 49
+    },
+    {
+      "ref": "543c0568cb1e",
+      "step": 53
+    },
+    {
+      "ref": "88f3cca7dc68",
+      "step": 54
+    },
+    {
+      "ref": "b13ef14be4d7",
+      "step": 55
+    },
+    {
+      "ref": "ee3927153c72",
+      "step": 56
+    },
+    {
+      "ref": "3b54af7ac90e",
+      "step": 57
+    },
+    {
+      "ref": "f47dd7e333a4",
+      "step": 58
+    },
+    {
+      "ref": "2251d9b8550d",
+      "step": 59
+    },
+    {
+      "ref": "0689d6e352f9",
+      "step": 60
+    },
+    {
+      "ref": "e3d8ed37254c",
+      "step": 61
+    }
+  ],
+  "name": "Quality Settings (/settings/quality)",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/App/AppRoutes.tsx:113",
+    "code": "<Route path=\"/settings/quality\" element={<Quality />} />",
+    "point": "page:tsconfig.json|/settings/quality",
+    "triggers": [
+      "/settings/quality"
+    ],
+    "what": "the screen opens"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8057ff775202"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "4fce8a68d63f"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "e02b0ec2a6b3"
+    },
+    {
+      "n": 4,
+      "ref": "4211eb01ee99"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "0474d1213558"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "0c7e8e83ffef"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7ad6abd2cbd4"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "c72718c97366"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 11,
+      "n": 14,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 11,
+      "n": 15,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 11,
+      "n": 16,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 9,
+      "n": 17,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 9,
+      "n": 18,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 9,
+      "n": 19,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 8,
+      "n": 20,
+      "ref": "bf123b69303d"
+    },
+    {
+      "from": 8,
+      "n": 21,
+      "ref": "b01fb3c0897b"
+    },
+    {
+      "from": 8,
+      "n": 22,
+      "ref": "b938705c3a35"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "0f1de75a2c48"
+    },
+    {
+      "n": 24,
+      "ref": "399cc06259ff"
+    },
+    {
+      "n": 25,
+      "ref": "3e76a8931f22"
+    },
+    {
+      "n": 26,
+      "ref": "5bbad4ea232b"
+    },
+    {
+      "n": 27,
+      "ref": "ed0bd28d8931"
+    },
+    {
+      "n": 28,
+      "ref": "a6b83003531e"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "803d042348fe"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "132755b8a195"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "31b2990bab89"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "07165f31220b"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "dbd609a284ac",
+      "sameAs": 9
+    },
+    {
+      "from": 32,
+      "n": 34,
+      "ref": "fd662ca92637"
+    },
+    {
+      "from": 32,
+      "n": 35,
+      "ref": "04d05b565b1d"
+    },
+    {
+      "from": 32,
+      "n": 36,
+      "ref": "b6ae26c7387c"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "e33a7c322b78"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "24ec2d787912"
+    },
+    {
+      "from": 29,
+      "n": 39,
+      "ref": "a9b430e2693f"
+    },
+    {
+      "from": 29,
+      "n": 40,
+      "ref": "4f94b0c9d789"
+    },
+    {
+      "from": 29,
+      "n": 41,
+      "ref": "d449c59e8ba8"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "ce99700d75e4",
+      "sameAs": 39
+    },
+    {
+      "from": 28,
+      "n": 43,
+      "ref": "66d04fbc94ef"
+    },
+    {
+      "from": 43,
+      "n": 44,
+      "ref": "201ab323d3ec"
+    },
+    {
+      "from": 28,
+      "n": 45,
+      "ref": "535df7c64006"
+    },
+    {
+      "from": 45,
+      "n": 46,
+      "ref": "909f550fe1e1"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "9e6e324a7f1b"
+    },
+    {
+      "from": 47,
+      "n": 48,
+      "ref": "6ff836becb80",
+      "sameAs": 39
+    },
+    {
+      "from": 46,
+      "n": 49,
+      "ref": "c7470786fcb8"
+    },
+    {
+      "from": 46,
+      "n": 50,
+      "ref": "1eca52a43a12",
+      "sameAs": 29
+    },
+    {
+      "from": 28,
+      "n": 51,
+      "ref": "a916d1888f09"
+    },
+    {
+      "from": 28,
+      "n": 52,
+      "ref": "fbbd836a944c"
+    },
+    {
+      "from": 28,
+      "n": 53,
+      "ref": "e85b3a764b44"
+    },
+    {
+      "from": 28,
+      "n": 54,
+      "ref": "afa27c2c660c"
+    },
+    {
+      "from": 28,
+      "n": 55,
+      "ref": "3b38e293cb55"
+    },
+    {
+      "from": 28,
+      "n": 56,
+      "ref": "bc9d05ff31f8"
+    },
+    {
+      "from": 28,
+      "n": 57,
+      "ref": "d6a0a75df633"
+    },
+    {
+      "from": 28,
+      "n": 58,
+      "ref": "35a3913b8b24"
+    },
+    {
+      "n": 59,
+      "ref": "79d7e6e386b7"
+    },
+    {
+      "n": 60,
+      "ref": "358736c63af6"
+    },
+    {
+      "n": 61,
+      "ref": "0b8a3d2acd1c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

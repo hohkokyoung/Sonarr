@@ -1,0 +1,126 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:662",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.EpisodeGrabbedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "handler-pendingreleaseservice-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "088baac4b3fb",
+      "step": 3
+    },
+    {
+      "ref": "221c9b411654",
+      "step": 14
+    }
+  ],
+  "name": "PendingReleaseService.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:662",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.Handle(NzbDrone.Core.Download.EpisodeGrabbedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.EpisodeGrabbedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.EpisodeGrabbedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2e99c6271ac1"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "6b017ebc5003"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "e077fd587bdc"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "b0e42e0d889a"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "e1ce22edf942"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "0604ba1fa16b"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "1238f3c4bf84"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "878040b1dfa5"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "a9c3b445a4f6",
+      "sameAs": 7
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "47bd765a0768"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "19e035a560d1"
+    },
+    {
+      "from": 1,
+      "n": 12,
+      "ref": "467b99641936"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "90bec024b6ac"
+    },
+    {
+      "n": 14,
+      "ref": "5b55c6c9ea25"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

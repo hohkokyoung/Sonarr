@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:195",
+    "code": "public void Handle(EpisodeFileAddedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Api.V5/EpisodeFiles",
+  "id": "handler-episodefilecontroller-handle-3",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "3691ab5cc726",
+      "step": 1
+    }
+  ],
+  "name": "EpisodeFileController.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:195",
+    "code": "public void Handle(EpisodeFileAddedEvent message)",
+    "point": "Sonarr.Api.V5|M:Sonarr.Api.V5.EpisodeFiles.EpisodeFileController.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "974f34a8626c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

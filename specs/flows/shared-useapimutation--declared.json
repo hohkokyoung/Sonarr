@@ -1,0 +1,60 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Helpers/Hooks",
+  "id": "shared-useapimutation--declared",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useApiMutation, where no mutation is started",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Helpers/Hooks/useApiMutation.ts:33",
+    "code": "function useApiMutation<T, TData, TVariables = TData>(",
+    "point": "ts|frontend/src/Helpers/Hooks/useApiMutation.ts#useApiMutation",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it; entered where no mutation is started, so the requests its mutation hooks declare aren't followed (D316)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "97367095a494"
+    },
+    {
+      "n": 2,
+      "ref": "5f6a4436918a"
+    },
+    {
+      "n": 3,
+      "ref": "49ce18f66f63"
+    },
+    {
+      "n": 4,
+      "ref": "8dab2b8d8ff8"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

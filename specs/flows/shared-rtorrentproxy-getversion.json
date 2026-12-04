@@ -1,0 +1,125 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0a3012a42165"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "d3b82c258ccd",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/rTorrent",
+  "id": "shared-rtorrentproxy-getversion",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2055f6be0f8f",
+      "step": 2
+    },
+    {
+      "ref": "b888e23fe537",
+      "step": 3
+    },
+    {
+      "ref": "25bb312a63f3",
+      "step": 7
+    }
+  ],
+  "name": "RTorrentProxy.GetVersion",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:208",
+          "code": "faultElement != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:35",
+    "code": "public string GetVersion(RTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RTorrent.RTorrentProxy.GetVersion(NzbDrone.Core.Download.Clients.RTorrent.RTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0cff104d6355"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d71432baf60c"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "cc6b7eb3d5e9"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "1115b09a2ea2"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "5c56abbd63db"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "3618c2a8e629"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "4bfcf1e96ee9"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "9d4ab4e5e733"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "1fd525a745fe",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

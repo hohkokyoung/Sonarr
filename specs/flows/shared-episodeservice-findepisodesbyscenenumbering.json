@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "shared-episodeservice-findepisodesbyscenenumbering",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EpisodeService.FindEpisodesBySceneNumbering",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:91",
+    "code": "public List<Episode> FindEpisodesBySceneNumbering(int seriesId, int sceneAbsoluteEpisodeNumber)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeService.FindEpisodesBySceneNumbering(System.Int32,System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a0e1e9fc4a69"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "db4d01ad89aa"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

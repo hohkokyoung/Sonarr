@@ -1,0 +1,147 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-deletefolder",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "90d55ed5a9a9",
+      "step": 1
+    },
+    {
+      "ref": "59b81dd9af35",
+      "step": 2
+    },
+    {
+      "ref": "c06d11962ead",
+      "step": 3
+    },
+    {
+      "ref": "167c0052911e",
+      "step": 5
+    },
+    {
+      "ref": "0e58cfa266ef",
+      "step": 6
+    },
+    {
+      "ref": "750bde63ce1d",
+      "step": 7
+    },
+    {
+      "ref": "9d4e130555cb",
+      "step": 8
+    },
+    {
+      "ref": "35be1fa0dcd2",
+      "step": 9
+    },
+    {
+      "ref": "9e900a425dcb",
+      "step": 10
+    },
+    {
+      "ref": "3ccbd269163c",
+      "step": 11
+    },
+    {
+      "ref": "7a004923bc3a",
+      "step": 12
+    }
+  ],
+  "name": "DiskProviderBase.DeleteFolder",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:308",
+    "code": "public void DeleteFolder(string path, bool recursive)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.DeleteFolder(System.String,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3cc4cd92ac58"
+    },
+    {
+      "n": 2,
+      "ref": "8a817028357d"
+    },
+    {
+      "n": 3,
+      "ref": "8eec62f39563"
+    },
+    {
+      "n": 4,
+      "ref": "375c64f92f7d"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "fad8862ec550"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "39078b58d7d6"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "1d6ae3d98ddf"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "6fe637fd6dc5"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "c7f0a6a1a1b2"
+    },
+    {
+      "from": 4,
+      "n": 10,
+      "ref": "93f1ea138d42"
+    },
+    {
+      "n": 11,
+      "ref": "9b387062db5b"
+    },
+    {
+      "n": 12,
+      "ref": "1b8b97d06b79"
+    },
+    {
+      "n": 13,
+      "ref": "a0c5216dba6a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

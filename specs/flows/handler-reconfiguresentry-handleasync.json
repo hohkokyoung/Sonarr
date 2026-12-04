@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Instrumentation/ReconfigureSentry.cs:37",
+    "code": "public void HandleAsync(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Instrumentation",
+  "id": "handler-reconfiguresentry-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "ReconfigureSentry.HandleAsync on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Instrumentation/ReconfigureSentry.cs:37",
+    "code": "public void HandleAsync(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Instrumentation.ReconfigureSentry.HandleAsync(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1f5f9b1d19e1"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "83d18eb90c19"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c1b0011ee727"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "72546fa43ebb"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "1eaf10b2b908"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "b52a337baea5"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

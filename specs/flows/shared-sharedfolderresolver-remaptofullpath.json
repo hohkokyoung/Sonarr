@@ -1,0 +1,137 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6843bd9f2ab9",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation",
+  "id": "shared-sharedfolderresolver-remaptofullpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "1fc41d17cbbc",
+      "step": 1
+    },
+    {
+      "ref": "cf965cde5b03",
+      "step": 5
+    },
+    {
+      "ref": "aaabff6d63cc",
+      "step": 6
+    },
+    {
+      "ref": "dc594cc31166",
+      "step": 7
+    },
+    {
+      "ref": "4f4f8ec761a8",
+      "step": 8
+    },
+    {
+      "ref": "379d2a85a835",
+      "step": 9
+    }
+  ],
+  "name": "SharedFolderResolver.RemapToFullPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:36",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:49",
+          "code": "_cache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:44",
+    "code": "public OsPath RemapToFullPath(OsPath sharedFolderPath, DownloadStationSettings settings, string serialNumber)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.SharedFolderResolver.RemapToFullPath(NzbDrone.Common.Disk.OsPath,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fabd4503cedd"
+    },
+    {
+      "n": 2,
+      "ref": "f739313d08df"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "5ded66d6413e"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "cf1e2cfb772a"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "5f7781b1a7cb"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "c5069f83c36b"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "1ba2deba4705"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "92d70c88d124"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "9daf442fc510"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,65 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http/Proxy",
+  "id": "shared-managedwebproxyfactory-createwebproxy",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "68f17af43f28",
+      "step": 2
+    },
+    {
+      "ref": "68f17af43f28",
+      "step": 3
+    }
+  ],
+  "name": "ManagedWebProxyFactory.CreateWebProxy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:31",
+    "code": "private IWebProxy CreateWebProxy(HttpProxySettings proxySettings)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.Proxy.ManagedWebProxyFactory.CreateWebProxy(NzbDrone.Common.Http.Proxy.HttpProxySettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "87e64439ebc4"
+    },
+    {
+      "n": 2,
+      "ref": "6826d27b138e"
+    },
+    {
+      "n": 3,
+      "ref": "6826d27b138e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

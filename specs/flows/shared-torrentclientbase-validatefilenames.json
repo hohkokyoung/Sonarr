@@ -1,0 +1,108 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b0eb9086f0f3"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download",
+  "id": "shared-torrentclientbase-validatefilenames",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0bf4dd653ae9",
+      "step": 2
+    },
+    {
+      "ref": "fc7de0e8d241",
+      "step": 4
+    },
+    {
+      "ref": "d823538448ee",
+      "step": 5
+    }
+  ],
+  "name": "TorrentClientBase.ValidateFileNames",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/TorrentClientBase.cs:343",
+          "code": "rejections.Count == 0",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ReleaseBlockedException (src/NzbDrone.Core/Download/TorrentClientBase.cs:353)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TorrentClientBase.cs:291",
+    "code": "private void ValidateFileNames(RemoteEpisode remoteEpisode, List<string> fileNames, HashSet<FailDownloads> failDownloads)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TorrentClientBase`1.ValidateFileNames(NzbDrone.Core.Parser.Model.RemoteEpisode,System.Collections.Generic.List{System.String},System.Collections.Generic.HashSet{NzbDrone.Core.Indexers.FailDownloads})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "771028e65315"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "708dccf4366e"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "8ee65f2982b2"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "0a377fe194bb"
+    },
+    {
+      "n": 5,
+      "ref": "6378cb158491"
+    },
+    {
+      "n": 6,
+      "ref": "927f2354ad60"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "940864e75b79"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

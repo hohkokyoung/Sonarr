@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "12dd6a24f370"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Http/REST",
+  "id": "shared-restcontroller-validateid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "RestController.ValidateId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/REST/RestController.cs:33",
+    "code": "protected void ValidateId(int id)",
+    "point": "Sonarr.Http|M:Sonarr.Http.REST.RestController`1.ValidateId(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

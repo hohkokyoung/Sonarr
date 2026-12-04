@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Simkl/User",
+  "id": "shared-simkluserrequestgenerator-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "60097be36106",
+      "step": 1
+    },
+    {
+      "ref": "b960a5e9323f",
+      "step": 3
+    }
+  ],
+  "name": "SimklUserRequestGenerator.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:13",
+    "code": "public virtual ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Simkl.User.SimklUserRequestGenerator.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a892a72d10e3"
+    },
+    {
+      "n": 2,
+      "ref": "6f13f72a2e02"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "445da1b03cc0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

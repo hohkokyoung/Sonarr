@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabrssparser-getimdbid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f9a05eafc0aa",
+      "step": 2
+    }
+  ],
+  "name": "NewznabRssParser.GetImdbId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:187",
+    "code": "protected virtual string GetImdbId(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabRssParser.GetImdbId(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "626c0ee4e193"
+    },
+    {
+      "n": 2,
+      "ref": "827edfd7d632"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

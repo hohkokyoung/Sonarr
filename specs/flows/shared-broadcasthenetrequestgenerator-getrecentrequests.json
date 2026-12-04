@@ -1,0 +1,108 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/BroadcastheNet",
+  "id": "shared-broadcasthenetrequestgenerator-getrecentrequests",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8707f8eb32d1",
+      "step": 5
+    },
+    {
+      "ref": "7c821519ff88",
+      "step": 6
+    },
+    {
+      "ref": "a4513ab0eec6",
+      "step": 9
+    },
+    {
+      "ref": "853665131603",
+      "step": 10
+    }
+  ],
+  "name": "BroadcastheNetRequestGenerator.GetRecentRequests",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:22",
+    "code": "public virtual IndexerPageableRequestChain GetRecentRequests()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.BroadcastheNet.BroadcastheNetRequestGenerator.GetRecentRequests",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "baff74e537d3"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3f71fe795f01"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "038a1b1304ac"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "a04c5885bc3e"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "bd5b907fa801"
+    },
+    {
+      "n": 6,
+      "ref": "6ffa2c461524"
+    },
+    {
+      "n": 7,
+      "ref": "b333f92504ff",
+      "sameAs": 1
+    },
+    {
+      "n": 8,
+      "ref": "485efd22dcff"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "30cae0c6aef3"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "cc56fd1b6fac"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

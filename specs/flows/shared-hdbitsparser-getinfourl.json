@@ -1,0 +1,90 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/HDBits",
+  "id": "shared-hdbitsparser-getinfourl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "59752158b727",
+      "step": 2
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 6
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 7
+    }
+  ],
+  "name": "HDBitsParser.GetInfoUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:99",
+    "code": "private string GetInfoUrl(string torrentId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.HDBits.HDBitsParser.GetInfoUrl(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f4a34a755556"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3e0b7083e948"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "123e6975fb3b"
+    },
+    {
+      "n": 4,
+      "ref": "962121b32dac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "a48834d2e272"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "47974d1dad41"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

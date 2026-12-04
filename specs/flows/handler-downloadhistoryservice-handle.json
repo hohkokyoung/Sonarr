@@ -1,0 +1,52 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:165",
+    "code": "public void Handle(DownloadCompletedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.DownloadCompletedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/History",
+  "id": "handler-downloadhistoryservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "DownloadHistoryService.Handle on NzbDrone.Core.Download.DownloadCompletedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:165",
+    "code": "public void Handle(DownloadCompletedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.History.DownloadHistoryService.Handle(NzbDrone.Core.Download.DownloadCompletedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.DownloadCompletedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.DownloadCompletedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b388713553ac"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

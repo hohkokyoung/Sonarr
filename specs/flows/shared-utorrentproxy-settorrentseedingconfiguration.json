@@ -1,0 +1,125 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-settorrentseedingconfiguration",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d9177ea84170",
+      "step": 1
+    },
+    {
+      "ref": "d9177ea84170",
+      "step": 2
+    },
+    {
+      "ref": "3a0dbcbb9b69",
+      "step": 3
+    },
+    {
+      "ref": "8b9a70500ed8",
+      "step": 4
+    },
+    {
+      "ref": "8b9a70500ed8",
+      "step": 5
+    },
+    {
+      "ref": "e030bd391f4a",
+      "step": 6
+    },
+    {
+      "ref": "e030bd391f4a",
+      "step": 7
+    },
+    {
+      "ref": "018328f54a11",
+      "step": 8
+    },
+    {
+      "ref": "018328f54a11",
+      "step": 9
+    },
+    {
+      "ref": "85520c5fe835",
+      "step": 10
+    }
+  ],
+  "name": "UTorrentProxy.SetTorrentSeedingConfiguration",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:108",
+    "code": "public void SetTorrentSeedingConfiguration(string hash, TorrentSeedConfiguration seedConfiguration, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.SetTorrentSeedingConfiguration(System.String,NzbDrone.Core.Download.Clients.TorrentSeedConfiguration,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8356b66c1924"
+    },
+    {
+      "n": 2,
+      "ref": "8356b66c1924"
+    },
+    {
+      "n": 3,
+      "ref": "f2823aa46d9a"
+    },
+    {
+      "n": 4,
+      "ref": "620a6d3938aa"
+    },
+    {
+      "n": 5,
+      "ref": "620a6d3938aa"
+    },
+    {
+      "n": 6,
+      "ref": "9430814a31e0"
+    },
+    {
+      "n": 7,
+      "ref": "9430814a31e0"
+    },
+    {
+      "n": 8,
+      "ref": "48aa01918b70"
+    },
+    {
+      "n": 9,
+      "ref": "48aa01918b70"
+    },
+    {
+      "n": 10,
+      "ref": "de83e28ff69d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

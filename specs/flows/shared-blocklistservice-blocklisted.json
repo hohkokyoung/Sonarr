@@ -1,0 +1,128 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Blocklisting",
+  "id": "shared-blocklistservice-blocklisted",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "696597efd3da",
+      "step": 1
+    },
+    {
+      "ref": "dd8f5a3812e6",
+      "step": 6
+    },
+    {
+      "ref": "2445ba2d77cb",
+      "step": 8
+    }
+  ],
+  "name": "BlocklistService.Blocklisted",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Blocklisting/BlocklistService.cs:38",
+    "code": "public bool Blocklisted(int seriesId, ReleaseInfo release)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Blocklisting.BlocklistService.Blocklisted(System.Int32,NzbDrone.Core.Parser.Model.ReleaseInfo)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "51451da5c519"
+    },
+    {
+      "n": 2,
+      "ref": "b4c1e5a373bb"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "41da26503231"
+    },
+    {
+      "n": 4,
+      "ref": "3b339dd6c6b5"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "b9ab9d484043"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "2997c20291fc"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "bec2c2023e72"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "446cffeb7a05"
+    },
+    {
+      "n": 9,
+      "ref": "ee5859aed1f2"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "46c598adfd7e"
+    },
+    {
+      "n": 11,
+      "ref": "1b51ec389155",
+      "sameAs": 4
+    },
+    {
+      "n": 12,
+      "ref": "659c3f0a5a25",
+      "sameAs": 9
+    },
+    {
+      "n": 13,
+      "ref": "4f38b28c3023"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "0f6a5d174267"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "9d87617ce429",
+      "sameAs": 7
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

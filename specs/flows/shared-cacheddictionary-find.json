@@ -1,0 +1,113 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "42288273fbec",
+      "step": 4
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Cache",
+  "id": "shared-cacheddictionary-find",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "CachedDictionary.Find",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:37",
+          "code": "IsExpired(ttl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:29",
+          "code": "_ttl.HasValue && _fetchFunc != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:97",
+    "code": "public TValue Find(string key)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Cache.CachedDictionary`1.Find(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bd4f4e6bb8f8"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "bea49a7cce29"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "6bd719a80242"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "8c28e99286cf"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "ac929751dcb2"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "17cd12937c4a",
+      "sameAs": 6
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

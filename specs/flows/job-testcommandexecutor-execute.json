@@ -1,0 +1,65 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:7",
+    "code": "public class TestCommandExecutor : IExecute<TestCommand>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Messaging/Commands",
+  "id": "job-testcommandexecutor-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [
+    {
+      "ref": "0512faf018d7",
+      "step": 1
+    },
+    {
+      "ref": "a9f8b5cc3dc5",
+      "step": 2
+    }
+  ],
+  "name": "NzbDrone.Core.Messaging.Commands.TestCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:7",
+    "code": "public class TestCommandExecutor : IExecute<TestCommand>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Messaging.Commands.TestCommandExecutor.Execute(NzbDrone.Core.Messaging.Commands.TestCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:7)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1d1968105531"
+    },
+    {
+      "n": 2,
+      "ref": "c3b6455181d3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

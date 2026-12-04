@@ -1,0 +1,146 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e9fc460f545d",
+      "step": 2
+    },
+    {
+      "ref": "0c2476f1040b",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Helpers/Hooks",
+  "id": "shared-useapimutation",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useApiMutation",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:77",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:71",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Helpers/Hooks/useApiMutation.ts:59",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ApiError (frontend/src/Utilities/Fetch/fetchJson.ts:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:71",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Helpers/Hooks/useApiMutation.ts:59",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ApiError (frontend/src/Utilities/Fetch/fetchJson.ts:81)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Helpers/Hooks/useApiMutation.ts:33",
+    "code": "function useApiMutation<T, TData, TVariables = TData>(",
+    "point": "ts|frontend/src/Helpers/Hooks/useApiMutation.ts#useApiMutation",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "97367095a494"
+    },
+    {
+      "n": 2,
+      "ref": "185817b94c2b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "6b61934b691b"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "fa365d38ab61"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "c11fe1d42f58"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "807dd3495b34",
+      "sameAs": 5
+    },
+    {
+      "n": 7,
+      "ref": "a5407b900605"
+    },
+    {
+      "n": 8,
+      "ref": "cfacea2fdbe8"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "3f950db276ac",
+      "step": 3
+    },
+    {
+      "ref": "92b571b85ec4",
+      "step": 7
+    }
+  ],
+  "version": 8
+}

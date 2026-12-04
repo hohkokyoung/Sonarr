@@ -1,0 +1,73 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Qualities",
+  "id": "shared-qualitymodelcomparer-compare-4",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "QualityModelComparer.Compare",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Qualities/QualityModelComparer.cs:45",
+    "code": "public int Compare(QualityModel left, QualityModel right, bool respectGroupOrder)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Qualities.QualityModelComparer.Compare(NzbDrone.Core.Qualities.QualityModel,NzbDrone.Core.Qualities.QualityModel,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0604ba1fa16b"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1238f3c4bf84"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "878040b1dfa5"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a9c3b445a4f6",
+      "sameAs": 2
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "47bd765a0768"
+    },
+    {
+      "n": 6,
+      "ref": "19e035a560d1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications/Search",
+  "id": "shared-singleepisodesearchmatchspecification-issatisfiedby-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "27ebd344596c",
+      "step": 1
+    },
+    {
+      "ref": "c72d4c4737ed",
+      "step": 2
+    }
+  ],
+  "name": "SingleEpisodeSearchMatchSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/Search/SingleEpisodeSearchMatchSpecification.cs:74",
+    "code": "private DownloadSpecDecision IsSatisfiedBy(RemoteEpisode remoteEpisode, AnimeEpisodeSearchCriteria animeEpisodeSpec)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.Search.SingleEpisodeSearchMatchSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.IndexerSearch.Definitions.AnimeEpisodeSearchCriteria)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4bb19341c923"
+    },
+    {
+      "n": 2,
+      "ref": "70ef5a884c9d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

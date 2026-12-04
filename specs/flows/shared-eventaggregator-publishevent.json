@@ -1,0 +1,103 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "48da45c7550c",
+      "step": 5
+    },
+    {
+      "ref": "b220bf9e1820",
+      "step": 7
+    },
+    {
+      "ref": "b220bf9e1820",
+      "step": 9
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Messaging/Events",
+  "id": "shared-eventaggregator-publishevent",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0d19ffbf83e9",
+      "step": 1
+    },
+    {
+      "ref": "95ce656932e6",
+      "step": 2
+    }
+  ],
+  "name": "EventAggregator.PublishEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:53",
+    "code": "public void PublishEvent<TEvent>(TEvent @event)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Messaging.Events.EventAggregator.PublishEvent``1(``0)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b6db761324ee"
+    },
+    {
+      "n": 2,
+      "ref": "06a72ffb40eb"
+    },
+    {
+      "n": 3,
+      "ref": "24a9679186d0"
+    },
+    {
+      "n": 4,
+      "ref": "5a02d0b5a280"
+    },
+    {
+      "n": 5,
+      "ref": "7fd468d18edf"
+    },
+    {
+      "n": 6,
+      "ref": "4a8b45e52580"
+    },
+    {
+      "n": 7,
+      "ref": "686ead194d84"
+    },
+    {
+      "n": 8,
+      "ref": "5c29530c1532",
+      "sameAs": 6
+    },
+    {
+      "n": 9,
+      "ref": "64ebeb46ae27"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

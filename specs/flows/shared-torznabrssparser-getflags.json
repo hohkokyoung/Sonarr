@@ -1,0 +1,79 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getflags",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "29888a485ae1",
+      "step": 5
+    },
+    {
+      "ref": "c1b3ef484103",
+      "step": 6
+    }
+  ],
+  "name": "TorznabRssParser.GetFlags",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:235",
+    "code": "protected IndexerFlags GetFlags(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetFlags(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "75f5af6e62d0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "690b5f0cf834"
+    },
+    {
+      "n": 3,
+      "ref": "8df0ce3169fd",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "79f952cd1a7b"
+    },
+    {
+      "n": 5,
+      "ref": "e482fbfacfa9"
+    },
+    {
+      "n": 6,
+      "ref": "c28198981ea3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

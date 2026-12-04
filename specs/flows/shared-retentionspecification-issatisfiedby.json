@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-retentionspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "fcae2d90ac75",
+      "step": 1
+    },
+    {
+      "ref": "fcae18b16973",
+      "step": 2
+    },
+    {
+      "ref": "61f815e25b1d",
+      "step": 3
+    }
+  ],
+  "name": "RetentionSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:21",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.RetentionSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "702cad877dd8"
+    },
+    {
+      "n": 2,
+      "ref": "7b3c45f20e22"
+    },
+    {
+      "n": 3,
+      "ref": "1af81c523e5a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

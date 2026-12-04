@@ -1,0 +1,146 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "874cb70b5b4d"
+    },
+    {
+      "ref": "b319742500f8"
+    },
+    {
+      "ref": "5ffe0126db6c"
+    },
+    {
+      "ref": "315ffa85d28e"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "41d99435c3e8",
+      "step": 1
+    },
+    {
+      "ref": "41d99435c3e8",
+      "step": 13
+    }
+  ],
+  "handled": [
+    {
+      "ref": "4b78a77b2fcc",
+      "step": 4
+    },
+    {
+      "ref": "8b57e8ea3fdb",
+      "step": 4
+    },
+    {
+      "ref": "5629cc6a3f2f",
+      "step": 4
+    },
+    {
+      "ref": "7fb95bde3bb0",
+      "step": 9
+    }
+  ],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-mediafileattributeservice-setmonopermissions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "MediaFileAttributeService.SetMonoPermissions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:78",
+    "code": "private void SetMonoPermissions(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaFileAttributeService.SetMonoPermissions(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9331dbcababf"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "c55127b9ef24"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "23b45b09a337"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "27eaa15b0851"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "9998e7a5dda7"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "b719c507df1f"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "2d9a40a7c4ba"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "1716d22634b6"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "ac4bfb2be09e"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "8c7e47d9831d"
+    },
+    {
+      "from": 4,
+      "n": 11,
+      "ref": "424412663df2"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "edd201b0a3e8"
+    },
+    {
+      "n": 13,
+      "ref": "195c568cb0d9"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Utilities/Filter",
+  "id": "shared-sort",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "sort",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:96",
+    "code": "const sort = <T extends ModelBase, TFilter = null, TSort = null>(",
+    "point": "ts|frontend/src/Utilities/Filter/clientSideFilterAndSort.ts#sort",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "103f9ae8ec77"
+    },
+    {
+      "n": 2,
+      "ref": "23e533497849",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

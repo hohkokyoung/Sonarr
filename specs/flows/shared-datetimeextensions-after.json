@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-datetimeextensions-after",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DateTimeExtensions.After",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/DateTimeExtensions.cs:34",
+    "code": "public static bool After(this DateTime dateTime, DateTime afterDateTime)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.DateTimeExtensions.After(System.DateTime,System.DateTime)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

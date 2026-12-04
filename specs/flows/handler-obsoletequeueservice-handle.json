@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:98",
+    "code": "public void Handle(TrackedDownloadRefreshedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "ac64139224e1",
+      "step": 2
+    },
+    {
+      "ref": "2797386ea2ab",
+      "step": 2
+    },
+    {
+      "ref": "8400cbc0f11e",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Queue",
+  "id": "handler-obsoletequeueservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "cd7d1969556c",
+      "step": 1
+    },
+    {
+      "ref": "302e1b40db8e",
+      "step": 2
+    },
+    {
+      "ref": "817c6270987e",
+      "step": 2
+    },
+    {
+      "ref": "ee099be15e88",
+      "step": 2
+    }
+  ],
+  "name": "ObsoleteQueueService.Handle on NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:98",
+    "code": "public void Handle(TrackedDownloadRefreshedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Queue.ObsoleteQueueService.Handle(NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "cd91ce27846e"
+    },
+    {
+      "n": 2,
+      "ref": "e4a5ac2cf605"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

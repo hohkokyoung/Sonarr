@@ -1,0 +1,214 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "f37c657502fd"
+    },
+    {
+      "ref": "63e66ec03276"
+    },
+    {
+      "ref": "9e39630aa883"
+    },
+    {
+      "ref": "c07d35a832f5"
+    },
+    {
+      "ref": "60234a7cbf5c"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/OAuth",
+  "id": "shared-oauthrequest-validateclientauthaccessrequeststate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "OAuthRequest.ValidateClientAuthAccessRequestState",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:381",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:383)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:386",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:381",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:388)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:391",
+          "code": "IsNullOrBlank(ConsumerKey)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:386",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:381",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:393)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:396",
+          "code": "IsNullOrBlank(ConsumerSecret)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:391",
+          "code": "IsNullOrBlank(ConsumerKey)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:386",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:381",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:398)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:401",
+          "code": "IsNullOrBlank(ClientUsername) || IsNullOrBlank(ClientPassword)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:396",
+          "code": "IsNullOrBlank(ConsumerSecret)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:391",
+          "code": "IsNullOrBlank(ConsumerKey)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:386",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:381",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:403)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:379",
+    "code": "private void ValidateClientAuthAccessRequestState()",
+    "point": "Sonarr.Common|M:NzbDrone.Common.OAuth.OAuthRequest.ValidateClientAuthAccessRequestState",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2c5d9ec94e43"
+    },
+    {
+      "n": 2,
+      "ref": "769976ba1d73",
+      "sameAs": 1
+    },
+    {
+      "n": 3,
+      "ref": "15035b960434",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "3734e932b211",
+      "sameAs": 1
+    },
+    {
+      "n": 5,
+      "ref": "08512d0d3194",
+      "sameAs": 1
+    },
+    {
+      "n": 6,
+      "ref": "08512d0d3194",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

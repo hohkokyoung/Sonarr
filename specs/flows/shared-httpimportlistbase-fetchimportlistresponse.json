@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists",
+  "id": "shared-httpimportlistbase-fetchimportlistresponse",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "500840efa7b3",
+      "step": 2
+    },
+    {
+      "ref": "512fafdd8e79",
+      "step": 3
+    }
+  ],
+  "name": "HttpImportListBase.FetchImportListResponse",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:193",
+    "code": "protected virtual ImportListResponse FetchImportListResponse(ImportListRequest request)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.HttpImportListBase`1.FetchImportListResponse(NzbDrone.Core.ImportLists.ImportListRequest)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f497f697ecd0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "47e21bb07b50"
+    },
+    {
+      "n": 3,
+      "ref": "f1f60f1a6ba3"
+    },
+    {
+      "n": 4,
+      "ref": "befc45179fa7"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "307f0ae170d2",
+      "step": 4
+    }
+  ],
+  "version": 8
+}

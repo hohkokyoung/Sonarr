@@ -1,0 +1,166 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "171f945fd539"
+    },
+    {
+      "ref": "4f62bb68b317"
+    },
+    {
+      "ref": "d8995ec501b8"
+    },
+    {
+      "ref": "25f63522826d"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/OAuth",
+  "id": "shared-oauthrequest-validaterequeststate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "OAuthRequest.ValidateRequestState",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:330",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:332)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:335",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:330",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:337)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:340",
+          "code": "IsNullOrBlank(ConsumerKey)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:335",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:330",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:342)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:345",
+          "code": "IsNullOrBlank(ConsumerSecret)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:340",
+          "code": "IsNullOrBlank(ConsumerKey)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:335",
+          "code": "IsNullOrBlank(RequestUrl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:330",
+          "code": "IsNullOrBlank(Method)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws ArgumentException (src/NzbDrone.Common/OAuth/OAuthRequest.cs:347)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:328",
+    "code": "private void ValidateRequestState()",
+    "point": "Sonarr.Common|M:NzbDrone.Common.OAuth.OAuthRequest.ValidateRequestState",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2ae66ce88a80"
+    },
+    {
+      "n": 2,
+      "ref": "05055f905a79",
+      "sameAs": 1
+    },
+    {
+      "n": 3,
+      "ref": "cdf23788770d",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "357d4f611191",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

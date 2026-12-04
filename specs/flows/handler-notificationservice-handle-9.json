@@ -1,0 +1,703 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Notifications/NotificationService.cs:302",
+    "code": "public void Handle(SeriesRenamedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "61e80d3d300a"
+    },
+    {
+      "ref": "b606cdc05622"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "b19270fd51a2",
+      "step": 7
+    },
+    {
+      "ref": "67d089d5a955",
+      "step": 8
+    },
+    {
+      "ref": "7f534716d1f8",
+      "step": 17
+    },
+    {
+      "ref": "53323c7f4427",
+      "step": 20
+    },
+    {
+      "ref": "e58186f7489a",
+      "step": 24
+    },
+    {
+      "ref": "e793ee2e8a7e",
+      "step": 34
+    },
+    {
+      "ref": "1f74dfb2cfcf",
+      "step": 37
+    },
+    {
+      "ref": "a31e6f05f0fa",
+      "step": 52
+    },
+    {
+      "ref": "03a01edb8f82",
+      "step": 71
+    },
+    {
+      "ref": "78f9b2866d62",
+      "step": 74
+    },
+    {
+      "ref": "29fb28dce289",
+      "step": 81
+    },
+    {
+      "ref": "50a560278ece",
+      "step": 84
+    }
+  ],
+  "handled": [
+    {
+      "ref": "26fb967de330",
+      "step": 66
+    },
+    {
+      "ref": "14dc3e840524",
+      "step": 66
+    },
+    {
+      "ref": "e79102612729",
+      "step": 77
+    },
+    {
+      "ref": "d41618bba82a",
+      "step": 77
+    },
+    {
+      "ref": "b90d1a1692e2",
+      "step": 79
+    }
+  ],
+  "home": "src/NzbDrone.Core/Notifications",
+  "id": "handler-notificationservice-handle-9",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "ba35b4a4fe03",
+      "step": 2
+    },
+    {
+      "ref": "ef5b48863a7b",
+      "step": 3
+    },
+    {
+      "ref": "ace8d0006125",
+      "step": 4
+    },
+    {
+      "ref": "b90a7edabcc4",
+      "step": 6
+    },
+    {
+      "ref": "cbdd68a8630a",
+      "step": 9
+    },
+    {
+      "ref": "8c32b69fb783",
+      "step": 11
+    },
+    {
+      "ref": "eb2137302777",
+      "step": 15
+    },
+    {
+      "ref": "ec85d07ade2e",
+      "step": 16
+    },
+    {
+      "ref": "206ba157c511",
+      "step": 18
+    },
+    {
+      "ref": "057fe52d330f",
+      "step": 19
+    },
+    {
+      "ref": "ced3907c914b",
+      "step": 23
+    },
+    {
+      "ref": "6abba0b0e377",
+      "step": 25
+    },
+    {
+      "ref": "8274fc56af8e",
+      "step": 30
+    },
+    {
+      "ref": "c041ed8d9ef5",
+      "step": 33
+    },
+    {
+      "ref": "ff8212073c80",
+      "step": 36
+    },
+    {
+      "ref": "ab47923ad93b",
+      "step": 40
+    },
+    {
+      "ref": "ee626866c84f",
+      "step": 46
+    },
+    {
+      "ref": "0a9f9a9306a1",
+      "step": 47
+    },
+    {
+      "ref": "8a5524a9dde7",
+      "step": 51
+    },
+    {
+      "ref": "08abb9921f75",
+      "step": 55
+    },
+    {
+      "ref": "59e714444a91",
+      "step": 58
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 59
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 60
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 61
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 62
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 63
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 64
+    },
+    {
+      "ref": "15e71fbd32c1",
+      "step": 65
+    },
+    {
+      "ref": "a0f5d6983582",
+      "step": 67
+    },
+    {
+      "ref": "5e37f6770607",
+      "step": 68
+    },
+    {
+      "ref": "3e88ce44014c",
+      "step": 72
+    },
+    {
+      "ref": "b1a9d9becac2",
+      "step": 73
+    },
+    {
+      "ref": "8d5cc581259e",
+      "step": 82
+    },
+    {
+      "ref": "6bba1ff8ebd8",
+      "step": 87
+    },
+    {
+      "ref": "da49c797e87f",
+      "step": 88
+    }
+  ],
+  "name": "NotificationService.Handle on NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/NotificationService.cs:302",
+    "code": "public void Handle(SeriesRenamedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.NotificationService.Handle(NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "51268207112a"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1eb9fdb6bfed"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "a5bb09cf1639"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "02837b89c698"
+    },
+    {
+      "n": 5,
+      "ref": "3727ebb8f978"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "1750bc79f55e"
+    },
+    {
+      "n": 7,
+      "ref": "9577ad67f792"
+    },
+    {
+      "n": 8,
+      "ref": "a6d620d55779"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "7d4e14c90eef"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "90a7ca7821c6"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "0da6587c06fd"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "9fb2599d4df6"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "08721e96da91"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "d7a52f50697d"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "8c3b3a72bc40"
+    },
+    {
+      "from": 8,
+      "n": 16,
+      "ref": "964171fb2df8"
+    },
+    {
+      "n": 17,
+      "ref": "c29ead9e858d"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "5b26085a58fa"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "4fcd8f8b2a4a"
+    },
+    {
+      "n": 20,
+      "ref": "77d624e2d96a"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "45abcc9811f8"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "847f8b159ee9"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "f0283f4649c3"
+    },
+    {
+      "n": 24,
+      "ref": "e0f5ca3b4be2"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "5d7ea7f52caf"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "4be559e36c0f"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "50c2901b9fb5"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "5044ff9d6de8"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "9121f78c1d7a"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "acfe4f4f14ff"
+    },
+    {
+      "from": 29,
+      "n": 31,
+      "ref": "0676872b8db0"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "9cdbb67f6dec"
+    },
+    {
+      "from": 29,
+      "n": 33,
+      "ref": "9b608db66e00"
+    },
+    {
+      "from": 29,
+      "n": 34,
+      "ref": "efc7d291bec7"
+    },
+    {
+      "from": 34,
+      "n": 35,
+      "ref": "7b31ea0f4466"
+    },
+    {
+      "from": 34,
+      "n": 36,
+      "ref": "a2ccc6200fe5"
+    },
+    {
+      "from": 29,
+      "n": 37,
+      "ref": "6816b4088956"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "ae604bf786a0"
+    },
+    {
+      "from": 28,
+      "n": 39,
+      "ref": "f549d0dca85e"
+    },
+    {
+      "from": 28,
+      "n": 40,
+      "ref": "0153738248a4"
+    },
+    {
+      "from": 28,
+      "n": 41,
+      "ref": "82cfda3d2e41"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "302a354178e3"
+    },
+    {
+      "from": 41,
+      "n": 43,
+      "ref": "6a1a47691df6"
+    },
+    {
+      "from": 43,
+      "n": 44,
+      "ref": "c93aea450c30",
+      "sameAs": 39
+    },
+    {
+      "from": 43,
+      "n": 45,
+      "ref": "8a298bb02cbe"
+    },
+    {
+      "from": 41,
+      "n": 46,
+      "ref": "478fcfabf9a7"
+    },
+    {
+      "from": 41,
+      "n": 47,
+      "ref": "45dcd8091c2d"
+    },
+    {
+      "from": 28,
+      "n": 48,
+      "ref": "453ffb57c9c0",
+      "sameAs": 31
+    },
+    {
+      "from": 27,
+      "n": 49,
+      "ref": "48c5dbdb0852"
+    },
+    {
+      "from": 49,
+      "n": 50,
+      "ref": "91f7a445831a",
+      "sameAs": 13
+    },
+    {
+      "from": 49,
+      "n": 51,
+      "ref": "a77c17025dac"
+    },
+    {
+      "n": 52,
+      "ref": "f20e41c9a0cd"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "a089de0dff91"
+    },
+    {
+      "from": 53,
+      "n": 54,
+      "ref": "237999e276c2"
+    },
+    {
+      "from": 54,
+      "n": 55,
+      "ref": "2112c50bb542"
+    },
+    {
+      "from": 54,
+      "n": 56,
+      "ref": "30a573625267"
+    },
+    {
+      "from": 56,
+      "n": 57,
+      "ref": "1bdd8a3f0237"
+    },
+    {
+      "from": 57,
+      "n": 58,
+      "ref": "cada3841f5bd"
+    },
+    {
+      "from": 57,
+      "n": 59,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 57,
+      "n": 60,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 57,
+      "n": 61,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 57,
+      "n": 62,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 57,
+      "n": 63,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 57,
+      "n": 64,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 56,
+      "n": 65,
+      "ref": "4e23cb321a16"
+    },
+    {
+      "from": 56,
+      "n": 66,
+      "ref": "821050f0cdba"
+    },
+    {
+      "from": 66,
+      "n": 67,
+      "ref": "de453e792137"
+    },
+    {
+      "from": 66,
+      "n": 68,
+      "ref": "3f981192363c"
+    },
+    {
+      "from": 66,
+      "n": 69,
+      "ref": "e99450168832"
+    },
+    {
+      "from": 53,
+      "n": 70,
+      "ref": "7ffd632b8010",
+      "sameAs": 22
+    },
+    {
+      "n": 71,
+      "ref": "39a31032c386"
+    },
+    {
+      "from": 71,
+      "n": 72,
+      "ref": "0047e77607b1"
+    },
+    {
+      "from": 71,
+      "n": 73,
+      "ref": "3badd04454e5"
+    },
+    {
+      "n": 74,
+      "ref": "9273faa9b95c"
+    },
+    {
+      "from": 74,
+      "n": 75,
+      "ref": "f0b9cfd8cbb0"
+    },
+    {
+      "from": 75,
+      "n": 76,
+      "ref": "7999a2bbb4fc"
+    },
+    {
+      "from": 75,
+      "n": 77,
+      "ref": "269a7b5f6bc9"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "9897b4c8e03d"
+    },
+    {
+      "from": 78,
+      "n": 79,
+      "ref": "3acee64215e3"
+    },
+    {
+      "from": 79,
+      "n": 80,
+      "ref": "49137eb12698"
+    },
+    {
+      "n": 81,
+      "ref": "1388bbd2f193"
+    },
+    {
+      "from": 81,
+      "n": 82,
+      "ref": "0cba44cdff5b"
+    },
+    {
+      "from": 81,
+      "n": 83,
+      "ref": "96a91f8924b2",
+      "sameAs": 26
+    },
+    {
+      "n": 84,
+      "ref": "79a41e0bf14f"
+    },
+    {
+      "from": 84,
+      "n": 85,
+      "ref": "bfa9ee9d137b"
+    },
+    {
+      "from": 85,
+      "n": 86,
+      "ref": "03e516c8adc6",
+      "sameAs": 22
+    },
+    {
+      "n": 87,
+      "ref": "3dcdc506de05"
+    },
+    {
+      "n": 88,
+      "ref": "90367503a090"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "daa284fed463",
+      "step": 69
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-exceptionextensions-withdata-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ea520a8e2506",
+      "step": 2
+    },
+    {
+      "ref": "65a8ecf82b15",
+      "step": 3
+    }
+  ],
+  "name": "ExceptionExtensions.WithData",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:23",
+    "code": "public static T WithData<T>(this T ex, string key, Http.HttpUri value)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.ExceptionExtensions.WithData``1(``0,System.String,NzbDrone.Common.Http.HttpUri)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6452b31ff45c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0c609c047f4c"
+    },
+    {
+      "n": 3,
+      "ref": "9186cfe9d404"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

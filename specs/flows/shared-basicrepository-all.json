@@ -1,0 +1,333 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "3fc8301aed5f",
+      "step": 21
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "7afa2eab08fd",
+      "step": 2
+    },
+    {
+      "ref": "a990832218ae",
+      "step": 26
+    },
+    {
+      "ref": "a990832218ae",
+      "step": 27
+    },
+    {
+      "ref": "b7825dc16c1a",
+      "step": 28
+    },
+    {
+      "ref": "7b7f45c3951f",
+      "step": 31
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-basicrepository-all",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "4370ad522175",
+      "step": 1
+    },
+    {
+      "ref": "49996db0bf56",
+      "step": 11
+    },
+    {
+      "ref": "6a029928cd76",
+      "step": 12
+    },
+    {
+      "ref": "3f92c99b7929",
+      "step": 14
+    },
+    {
+      "ref": "44f94c6316bf",
+      "step": 15
+    },
+    {
+      "ref": "e47757fe8834",
+      "step": 18
+    },
+    {
+      "ref": "3cf43720eee4",
+      "step": 19
+    },
+    {
+      "ref": "da53a7cfa32e",
+      "step": 20
+    },
+    {
+      "ref": "ce1f7513b1f4",
+      "step": 22
+    },
+    {
+      "ref": "347ca06d98a0",
+      "step": 29
+    },
+    {
+      "ref": "2303846055b3",
+      "step": 34
+    },
+    {
+      "ref": "16bf08d8a6cf",
+      "step": 39
+    }
+  ],
+  "name": "BasicRepository.All",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:19",
+          "code": "(Exception e)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:22)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:110",
+    "code": "public virtual IEnumerable<TModel> All()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.BasicRepository`1.All",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a0934f99a57c"
+    },
+    {
+      "n": 2,
+      "ref": "1fbc010d0db9"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d4aceb9e3af6"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "59f8f11bfa4d"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "c3ffe29c4898"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "964abf650ab6"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "face7910d540"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "39bbd2093fc5"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "7ee9781e93ea"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "d3de68f61e09"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "4516b88bc626"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "2cfc99f3feb3"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "3961e651dcb7"
+    },
+    {
+      "from": 7,
+      "n": 15,
+      "ref": "289b90a0765d"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "7b49147cc622"
+    },
+    {
+      "from": 3,
+      "n": 17,
+      "ref": "4d3191cb5303"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "3a1c1aae54ff"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "a3e1dc2d9b34"
+    },
+    {
+      "from": 17,
+      "n": 20,
+      "ref": "c44b884be92a"
+    },
+    {
+      "from": 3,
+      "n": 21,
+      "ref": "cb35b371ed34"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "2bd27b6de572"
+    },
+    {
+      "from": 21,
+      "n": 23,
+      "ref": "77184d1fd624"
+    },
+    {
+      "from": 21,
+      "n": 24,
+      "ref": "667521aa84c9",
+      "sameAs": 7
+    },
+    {
+      "from": 21,
+      "n": 25,
+      "ref": "074b5fd2efb3"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "71f87d46e60b"
+    },
+    {
+      "from": 25,
+      "n": 27,
+      "ref": "459f79d7cb77"
+    },
+    {
+      "n": 28,
+      "ref": "8c673c585c0f"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "c3ec40223b2a"
+    },
+    {
+      "from": 28,
+      "n": 30,
+      "ref": "7f93e15292c7"
+    },
+    {
+      "n": 31,
+      "ref": "09116233fd50"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "17ddd48886b5",
+      "sameAs": 4
+    },
+    {
+      "from": 31,
+      "n": 33,
+      "ref": "96ec5ec64d60",
+      "sameAs": 17
+    },
+    {
+      "from": 31,
+      "n": 34,
+      "ref": "7a22e8edf756"
+    },
+    {
+      "from": 31,
+      "n": 35,
+      "ref": "4d29966bcef7"
+    },
+    {
+      "from": 31,
+      "n": 36,
+      "ref": "9f494b23d609"
+    },
+    {
+      "from": 31,
+      "n": 37,
+      "ref": "4eafde2c055b"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "af1cdcec7351"
+    },
+    {
+      "from": 31,
+      "n": 39,
+      "ref": "c274e2fb2ae0"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "75f4410648fc",
+      "step": 38
+    }
+  ],
+  "version": 8
+}

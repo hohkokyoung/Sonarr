@@ -1,0 +1,81 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "42288273fbec"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Cache",
+  "id": "shared-cacheddictionary-refresh",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "CachedDictionary.Refresh",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:43",
+    "code": "public void Refresh()",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Cache.CachedDictionary`1.Refresh",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ac929751dcb2"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "n": 3,
+      "ref": "17cd12937c4a",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

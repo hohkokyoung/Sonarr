@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-basicrepository-delete",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "04f0a3675811",
+      "step": 1
+    }
+  ],
+  "name": "BasicRepository.Delete",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:296",
+    "code": "public void Delete(int id)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.BasicRepository`1.Delete(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0bb7253e8753"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

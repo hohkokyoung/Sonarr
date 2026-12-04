@@ -1,0 +1,189 @@
+{
+  "actor": {
+    "label": "guessed",
+    "who": "unknown",
+    "why": "the flow calls no endpoint and its screen has no guard"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e9fc460f545d",
+      "step": 6
+    },
+    {
+      "ref": "0c2476f1040b",
+      "step": 6
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "66e0e034a45a"
+    },
+    {
+      "ref": "f00b756eb8be",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings/Indexers/Indexers",
+  "id": "click-editindexermodalcontent-handlesavepress",
+  "inputs": [],
+  "kind": "click",
+  "links": [],
+  "name": "Save",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:77",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:71",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/useProviderSettings.ts:111",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ApiError (frontend/src/Utilities/Fetch/fetchJson.ts:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:71",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/useProviderSettings.ts:111",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ApiError (frontend/src/Utilities/Fetch/fetchJson.ts:81)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/Indexers/Indexers/EditIndexerModalContent.tsx:313",
+    "code": "onPress={handleSavePress}",
+    "point": "ts|frontend/src/Settings/Indexers/Indexers/EditIndexerModalContent.tsx#EditIndexerModalContent.handleSavePress",
+    "triggers": [
+      "SpinnerErrorButton onPress (frontend/src/Settings/Indexers/Indexers/EditIndexerModalContent.tsx:313)"
+    ],
+    "what": "SpinnerErrorButton onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "63a2a8343ace"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0877da5d8641"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "8f229f9c62ec"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "e26e7339a4ba"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "24e1ebb1e54a"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9d8cb87bce85"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "6b61934b691b"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "fa365d38ab61"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "c11fe1d42f58"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "807dd3495b34",
+      "sameAs": 9
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "266a2e5f7554"
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "83d04f57f8cc"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "09a1b231255b"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "70ca6d43eddd"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "3f950db276ac",
+      "step": 7
+    },
+    {
+      "ref": "8e5da38c6e2c",
+      "step": 11
+    }
+  ],
+  "version": 8
+}

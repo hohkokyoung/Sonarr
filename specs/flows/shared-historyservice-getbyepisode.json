@@ -1,0 +1,99 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/History",
+  "id": "shared-historyservice-getbyepisode",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "32bd906445bf",
+      "step": 2
+    },
+    {
+      "ref": "7eac3a4d9ca5",
+      "step": 3
+    },
+    {
+      "ref": "7eac3a4d9ca5",
+      "step": 4
+    },
+    {
+      "ref": "4a1c12c7533e",
+      "step": 5
+    },
+    {
+      "ref": "720f074f9f53",
+      "step": 6
+    }
+  ],
+  "name": "HistoryService.GetByEpisode",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/History/HistoryService.cs:86",
+    "code": "public List<EpisodeHistory> GetByEpisode(int episodeId, EpisodeHistoryEventType? eventType)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.History.HistoryService.GetByEpisode(System.Int32,System.Nullable{NzbDrone.Core.History.EpisodeHistoryEventType})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8112eee4071f"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "cd5c7ef06a0b"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "79a737226b18"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "79a737226b18"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "d385d519ead3"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "96c038fb8b64"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "07fa45041b45"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

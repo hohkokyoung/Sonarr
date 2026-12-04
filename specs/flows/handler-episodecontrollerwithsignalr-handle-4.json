@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "at": "src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:123",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.EpisodeGrabbedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Api.V5/Episodes",
+  "id": "handler-episodecontrollerwithsignalr-handle-4",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "9164e70b87a8",
+      "step": 2
+    }
+  ],
+  "name": "EpisodeControllerWithSignalR.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:123",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "point": "Sonarr.Api.V5|M:Sonarr.Api.V5.Episodes.EpisodeControllerWithSignalR.Handle(NzbDrone.Core.Download.EpisodeGrabbedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.EpisodeGrabbedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.EpisodeGrabbedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b91f7f011ed6"
+    },
+    {
+      "n": 2,
+      "ref": "23555391ccfb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

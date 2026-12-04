@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Settings",
+  "id": "shared-useprovidersettings",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "cc540d766af4",
+      "step": 1
+    }
+  ],
+  "name": "useProviderSettings",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/useProviderSettings.ts:75",
+    "code": "export const useProviderSettings = <T extends ModelBase>(",
+    "point": "ts|frontend/src/Settings/useProviderSettings.ts#useProviderSettings",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c905df273776"
+    },
+    {
+      "n": 2,
+      "ref": "b1dc83d60752"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "0ee009c7d6f9",
+      "step": 2
+    }
+  ],
+  "version": 8
+}

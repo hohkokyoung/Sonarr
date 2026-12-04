@@ -1,0 +1,113 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/MediaInfo",
+  "id": "shared-mediainfoformatter-formatvideocodec",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f5b6033425ff",
+      "step": 1
+    },
+    {
+      "ref": "5363b2f33e8d",
+      "step": 3
+    },
+    {
+      "ref": "206f502aacab",
+      "step": 4
+    },
+    {
+      "ref": "d54c19ae1113",
+      "step": 5
+    }
+  ],
+  "name": "MediaInfoFormatter.FormatVideoCodec",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:156",
+    "code": "public static string FormatVideoCodec(MediaInfoModel mediaInfo, string sceneName)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaInfo.MediaInfoFormatter.FormatVideoCodec(NzbDrone.Core.MediaFiles.MediaInfo.MediaInfoModel,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9a781c6e0859"
+    },
+    {
+      "n": 2,
+      "ref": "9932b15adc92"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d09f5c212a37"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "0d7442785b5a"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "f70deeee1d78"
+    },
+    {
+      "n": 6,
+      "ref": "761cc53ed477",
+      "sameAs": 2
+    },
+    {
+      "n": 7,
+      "ref": "dddf09107aff",
+      "sameAs": 2
+    },
+    {
+      "n": 8,
+      "ref": "0ec8ca173862"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "dc493798e455"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "fa345aaa6d3f"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "f8391d1ed467"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

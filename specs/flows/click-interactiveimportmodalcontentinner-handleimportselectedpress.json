@@ -1,0 +1,1033 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 15
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 15
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 21
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "5f3e2e738854",
+      "step": 10
+    },
+    {
+      "ref": "8aed78d125fb",
+      "step": 39
+    },
+    {
+      "ref": "55f4a9be8e0a",
+      "step": 40
+    },
+    {
+      "ref": "05398e2d0a55",
+      "step": 41
+    },
+    {
+      "ref": "79a996636dba",
+      "step": 42
+    },
+    {
+      "ref": "208d10932ca5",
+      "step": 44
+    },
+    {
+      "ref": "667aec6f9ae1",
+      "step": 47
+    },
+    {
+      "ref": "bc70a2260176",
+      "step": 48
+    },
+    {
+      "ref": "3d7a26529fbf",
+      "step": 49
+    },
+    {
+      "ref": "80c74775d363",
+      "step": 52
+    },
+    {
+      "ref": "e010ff4546cd",
+      "step": 53
+    },
+    {
+      "ref": "10f4118c0ba5",
+      "step": 118
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/InteractiveImport/Interactive",
+  "id": "click-interactiveimportmodalcontentinner-handleimportselectedpress",
+  "inputs": [
+    "EpisodeFileResource.CustomFormatScore",
+    "EpisodeFileResource.CustomFormats",
+    "EpisodeFileResource.DateAdded",
+    "EpisodeFileResource.IndexerFlags",
+    "EpisodeFileResource.Languages",
+    "EpisodeFileResource.MediaInfo",
+    "EpisodeFileResource.Path",
+    "EpisodeFileResource.Quality",
+    "EpisodeFileResource.QualityCutoffNotMet",
+    "EpisodeFileResource.RelativePath",
+    "EpisodeFileResource.ReleaseGroup",
+    "EpisodeFileResource.ReleaseType",
+    "EpisodeFileResource.SceneName",
+    "EpisodeFileResource.SeasonNumber",
+    "EpisodeFileResource.SeriesId",
+    "EpisodeFileResource.Size"
+  ],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "7b9550c55254",
+      "step": 1
+    },
+    {
+      "ref": "cd5ad58410f9",
+      "step": 2
+    },
+    {
+      "ref": "86a611435dde",
+      "step": 3
+    },
+    {
+      "ref": "0a9f5a33d6e8",
+      "step": 4
+    },
+    {
+      "ref": "82a050e411c6",
+      "step": 5
+    },
+    {
+      "ref": "7cd88699cc32",
+      "step": 6
+    },
+    {
+      "ref": "eaf7a6c3e5c2",
+      "step": 9
+    },
+    {
+      "ref": "05e46602f063",
+      "step": 27
+    },
+    {
+      "ref": "b56d5e718ea6",
+      "step": 30
+    },
+    {
+      "ref": "1667a54299db",
+      "step": 35
+    },
+    {
+      "ref": "8d7d072b071a",
+      "step": 36
+    },
+    {
+      "ref": "1bee2486d478",
+      "step": 37
+    },
+    {
+      "ref": "c53478ddda45",
+      "step": 56
+    },
+    {
+      "ref": "9781bc9b2cc2",
+      "step": 57
+    },
+    {
+      "ref": "f5b6033425ff",
+      "step": 60
+    },
+    {
+      "ref": "5363b2f33e8d",
+      "step": 62
+    },
+    {
+      "ref": "206f502aacab",
+      "step": 63
+    },
+    {
+      "ref": "d54c19ae1113",
+      "step": 64
+    },
+    {
+      "ref": "c762ec92dc6b",
+      "step": 76
+    },
+    {
+      "ref": "adfb3acb7a23",
+      "step": 94
+    },
+    {
+      "ref": "bc8b3a87226b",
+      "step": 95
+    },
+    {
+      "ref": "edde429422fb",
+      "step": 98
+    },
+    {
+      "ref": "03774ef535e2",
+      "step": 99
+    },
+    {
+      "ref": "537bc98970fd",
+      "step": 100
+    },
+    {
+      "ref": "7790f569332b",
+      "step": 101
+    },
+    {
+      "ref": "abb13684bfb6",
+      "step": 102
+    },
+    {
+      "ref": "c79a922f7c01",
+      "step": 103
+    },
+    {
+      "ref": "2fc63ed257e1",
+      "step": 104
+    },
+    {
+      "ref": "c46dcb74903a",
+      "step": 105
+    },
+    {
+      "ref": "03e3a419fcda",
+      "step": 106
+    },
+    {
+      "ref": "350da7c2eda5",
+      "step": 107
+    },
+    {
+      "ref": "afba5ee3efbf",
+      "step": 108
+    },
+    {
+      "ref": "5a8121451545",
+      "step": 109
+    },
+    {
+      "ref": "d203e84b3d15",
+      "step": 110
+    },
+    {
+      "ref": "af4b8d2f73be",
+      "step": 111
+    },
+    {
+      "ref": "87a09aedfd38",
+      "step": 112
+    },
+    {
+      "ref": "04f0ba1a4988",
+      "step": 113
+    },
+    {
+      "ref": "59cbbdc48191",
+      "step": 114
+    },
+    {
+      "ref": "36f18ed3e89b",
+      "step": 115
+    },
+    {
+      "ref": "0885443d62ce",
+      "step": 118
+    }
+  ],
+  "name": "Apply",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:89",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:618",
+          "code": "existingFiles.length",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:608",
+          "code": "hasDuplicateEpisodes",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:497",
+          "code": "finalImportMode === 'chooseImportMode'",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:89",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:618",
+          "code": "existingFiles.length",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:608",
+          "code": "hasDuplicateEpisodes",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:497",
+          "code": "finalImportMode === 'chooseImportMode'",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:89",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:618",
+          "code": "existingFiles.length",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:608",
+          "code": "hasDuplicateEpisodes",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:497",
+          "code": "finalImportMode === 'chooseImportMode'",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:993",
+    "code": "onPress={handleImportSelectedPress}",
+    "point": "ts|frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx#InteractiveImportModalContentInner.handleImportSelectedPress",
+    "triggers": [
+      "Button onPress (frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:993)"
+    ],
+    "what": "Button onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b559a624bc16"
+    },
+    {
+      "n": 2,
+      "ref": "ab2cebd12485"
+    },
+    {
+      "n": 3,
+      "ref": "50ddea5e1288"
+    },
+    {
+      "n": 4,
+      "ref": "3d423146e956"
+    },
+    {
+      "n": 5,
+      "ref": "ec9da912a256"
+    },
+    {
+      "n": 6,
+      "ref": "782dda4db438"
+    },
+    {
+      "n": 7,
+      "ref": "37fde25e11eb"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "47988662c99c"
+    },
+    {
+      "n": 9,
+      "ref": "9d0e4a96a9ff"
+    },
+    {
+      "n": 10,
+      "ref": "a786a11d453e"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "c274e64ffc94"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "fa9a42de4101"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 15,
+      "n": 17,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 15,
+      "n": 18,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 15,
+      "n": 19,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 15,
+      "n": 20,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 13,
+      "n": 21,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 13,
+      "n": 22,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 13,
+      "n": 23,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 12,
+      "n": 24,
+      "ref": "e3c0d575e916"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "eda310bb141d"
+    },
+    {
+      "from": 12,
+      "n": 26,
+      "ref": "f5d1eb342492"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "8e819069130c"
+    },
+    {
+      "from": 12,
+      "n": 28,
+      "ref": "a9574913d179"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "ce14a669ed71"
+    },
+    {
+      "from": 12,
+      "n": 30,
+      "ref": "29b3bea83405"
+    },
+    {
+      "from": 12,
+      "n": 31,
+      "ref": "7da772e360dd"
+    },
+    {
+      "from": 12,
+      "n": 32,
+      "ref": "24adde4e9f27"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "0ffafe9cbe3c"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "17745e187465"
+    },
+    {
+      "from": 34,
+      "n": 35,
+      "ref": "448824d38d75"
+    },
+    {
+      "from": 34,
+      "n": 36,
+      "ref": "bbed1b0d8657"
+    },
+    {
+      "from": 34,
+      "n": 37,
+      "ref": "32458fc82478"
+    },
+    {
+      "from": 34,
+      "n": 38,
+      "ref": "1481247af2e6"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "d2902dc18fe3"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "cb77c652860f"
+    },
+    {
+      "from": 39,
+      "n": 41,
+      "ref": "6e6764ee5374"
+    },
+    {
+      "from": 39,
+      "n": 42,
+      "ref": "9f3061dd16d8"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "6fe539ac4975"
+    },
+    {
+      "from": 39,
+      "n": 44,
+      "ref": "bc3bdb880c8b"
+    },
+    {
+      "from": 44,
+      "n": 45,
+      "ref": "efa02540db5c",
+      "sameAs": 43
+    },
+    {
+      "from": 44,
+      "n": 46,
+      "ref": "efa02540db5c",
+      "sameAs": 43
+    },
+    {
+      "from": 39,
+      "n": 47,
+      "ref": "00d6f5edc695"
+    },
+    {
+      "from": 39,
+      "n": 48,
+      "ref": "0bf18de36f83"
+    },
+    {
+      "from": 39,
+      "n": 49,
+      "ref": "cb7fe84658ef"
+    },
+    {
+      "from": 49,
+      "n": 50,
+      "ref": "ebf64d5f7eb1"
+    },
+    {
+      "from": 49,
+      "n": 51,
+      "ref": "ebf64d5f7eb1",
+      "sameAs": 50
+    },
+    {
+      "from": 39,
+      "n": 52,
+      "ref": "951892d2b2d2"
+    },
+    {
+      "from": 38,
+      "n": 53,
+      "ref": "c380557212c5"
+    },
+    {
+      "from": 53,
+      "n": 54,
+      "ref": "99a88d82d3dc"
+    },
+    {
+      "from": 53,
+      "n": 55,
+      "ref": "c191c25f2838",
+      "sameAs": 41
+    },
+    {
+      "from": 33,
+      "n": 56,
+      "ref": "44104a5c5e94"
+    },
+    {
+      "from": 32,
+      "n": 57,
+      "ref": "a7d987269e65"
+    },
+    {
+      "from": 32,
+      "n": 58,
+      "ref": "e0c218b299e5"
+    },
+    {
+      "from": 58,
+      "n": 59,
+      "ref": "f464ca2ab0ae"
+    },
+    {
+      "from": 59,
+      "n": 60,
+      "ref": "9a781c6e0859"
+    },
+    {
+      "from": 59,
+      "n": 61,
+      "ref": "9932b15adc92"
+    },
+    {
+      "from": 61,
+      "n": 62,
+      "ref": "d09f5c212a37"
+    },
+    {
+      "from": 61,
+      "n": 63,
+      "ref": "0d7442785b5a"
+    },
+    {
+      "from": 61,
+      "n": 64,
+      "ref": "f70deeee1d78"
+    },
+    {
+      "from": 59,
+      "n": 65,
+      "ref": "761cc53ed477",
+      "sameAs": 61
+    },
+    {
+      "from": 59,
+      "n": 66,
+      "ref": "dddf09107aff",
+      "sameAs": 61
+    },
+    {
+      "from": 59,
+      "n": 67,
+      "ref": "0ec8ca173862"
+    },
+    {
+      "from": 67,
+      "n": 68,
+      "ref": "dc493798e455"
+    },
+    {
+      "from": 68,
+      "n": 69,
+      "ref": "fa345aaa6d3f"
+    },
+    {
+      "from": 68,
+      "n": 70,
+      "ref": "f8391d1ed467"
+    },
+    {
+      "from": 58,
+      "n": 71,
+      "ref": "a06ba84922a5"
+    },
+    {
+      "from": 58,
+      "n": 72,
+      "ref": "7a455b6bb896"
+    },
+    {
+      "from": 58,
+      "n": 73,
+      "ref": "ca6fc7ba5d28"
+    },
+    {
+      "from": 58,
+      "n": 74,
+      "ref": "5e8d215e132e"
+    },
+    {
+      "from": 74,
+      "n": 75,
+      "ref": "0803500a4d0f"
+    },
+    {
+      "from": 75,
+      "n": 76,
+      "ref": "f6385ddf124e"
+    },
+    {
+      "from": 75,
+      "n": 77,
+      "ref": "0c03606759e2",
+      "sameAs": 67
+    },
+    {
+      "from": 74,
+      "n": 78,
+      "ref": "74dce7c2351c"
+    },
+    {
+      "from": 78,
+      "n": 79,
+      "ref": "8f10076b1afd"
+    },
+    {
+      "from": 79,
+      "n": 80,
+      "ref": "7a4f04df9511"
+    },
+    {
+      "from": 58,
+      "n": 81,
+      "ref": "1cb8b7bfce9e"
+    },
+    {
+      "from": 32,
+      "n": 82,
+      "ref": "c1dfe82a021c"
+    },
+    {
+      "from": 82,
+      "n": 83,
+      "ref": "0a25e8ac2a03"
+    },
+    {
+      "from": 82,
+      "n": 84,
+      "ref": "b54442f80529"
+    },
+    {
+      "from": 84,
+      "n": 85,
+      "ref": "831b918a3a21"
+    },
+    {
+      "from": 84,
+      "n": 86,
+      "ref": "9fdb0d7ccaf0",
+      "sameAs": 85
+    },
+    {
+      "from": 84,
+      "n": 87,
+      "ref": "2693f21aa059"
+    },
+    {
+      "from": 82,
+      "n": 88,
+      "ref": "1295dca73efe"
+    },
+    {
+      "from": 88,
+      "n": 89,
+      "ref": "7192cb6035f9"
+    },
+    {
+      "from": 32,
+      "n": 90,
+      "ref": "21a0c57696a0"
+    },
+    {
+      "from": 90,
+      "n": 91,
+      "ref": "d9969b942306"
+    },
+    {
+      "from": 91,
+      "n": 92,
+      "ref": "cb8863263ca7"
+    },
+    {
+      "from": 92,
+      "n": 93,
+      "ref": "6a8d6ed13712"
+    },
+    {
+      "from": 93,
+      "n": 94,
+      "ref": "3f7814f16b70"
+    },
+    {
+      "from": 93,
+      "n": 95,
+      "ref": "b1a2bd843d42"
+    },
+    {
+      "from": 93,
+      "n": 96,
+      "ref": "8d5e434fe2c7"
+    },
+    {
+      "from": 96,
+      "n": 97,
+      "ref": "a74f26d49f60"
+    },
+    {
+      "from": 97,
+      "n": 98,
+      "ref": "57340c5c9c3d"
+    },
+    {
+      "from": 97,
+      "n": 99,
+      "ref": "2cec8926c101"
+    },
+    {
+      "from": 97,
+      "n": 100,
+      "ref": "956db732549c"
+    },
+    {
+      "from": 97,
+      "n": 101,
+      "ref": "67740991ec5d"
+    },
+    {
+      "from": 97,
+      "n": 102,
+      "ref": "6740b7de2802"
+    },
+    {
+      "from": 97,
+      "n": 103,
+      "ref": "777552aa0bc3"
+    },
+    {
+      "from": 97,
+      "n": 104,
+      "ref": "1af7270674cd"
+    },
+    {
+      "from": 97,
+      "n": 105,
+      "ref": "a12b371da5b1"
+    },
+    {
+      "from": 97,
+      "n": 106,
+      "ref": "883842bb3333"
+    },
+    {
+      "from": 97,
+      "n": 107,
+      "ref": "26fa530723d1"
+    },
+    {
+      "from": 97,
+      "n": 108,
+      "ref": "d62bb2f48760"
+    },
+    {
+      "from": 97,
+      "n": 109,
+      "ref": "fb12b05938c1"
+    },
+    {
+      "from": 97,
+      "n": 110,
+      "ref": "f3a3f499ab3f"
+    },
+    {
+      "from": 97,
+      "n": 111,
+      "ref": "e22ad8dc9032"
+    },
+    {
+      "from": 97,
+      "n": 112,
+      "ref": "8bd536b8a516"
+    },
+    {
+      "from": 97,
+      "n": 113,
+      "ref": "7120fbd80163"
+    },
+    {
+      "from": 97,
+      "n": 114,
+      "ref": "29284a57fb03"
+    },
+    {
+      "from": 97,
+      "n": 115,
+      "ref": "7b30613fea67"
+    },
+    {
+      "backTo": 97,
+      "from": 97,
+      "n": 116,
+      "ref": "a6109dfbacd0"
+    },
+    {
+      "from": 93,
+      "n": 117,
+      "ref": "3d0384f52087"
+    },
+    {
+      "n": 118,
+      "ref": "ee77cca792ba"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

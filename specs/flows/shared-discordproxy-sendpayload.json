@@ -1,0 +1,113 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "dd5842433c82"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Discord",
+  "id": "shared-discordproxy-sendpayload",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "620246835e10",
+      "step": 1
+    },
+    {
+      "ref": "53f0d1e2db57",
+      "step": 2
+    },
+    {
+      "ref": "73953e31da67",
+      "step": 3
+    },
+    {
+      "ref": "4ad0b6be69b2",
+      "step": 4
+    },
+    {
+      "ref": "1e9835470279",
+      "step": 5
+    }
+  ],
+  "name": "DiscordProxy.SendPayload",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:39",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DiscordException (src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:25",
+    "code": "public void SendPayload(DiscordPayload payload, DiscordSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Discord.DiscordProxy.SendPayload(NzbDrone.Core.Notifications.Discord.Payloads.DiscordPayload,NzbDrone.Core.Notifications.Discord.DiscordSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d87ac962b4ee"
+    },
+    {
+      "n": 2,
+      "ref": "b75e28a7f4c7"
+    },
+    {
+      "n": 3,
+      "ref": "66a4e16d4b53"
+    },
+    {
+      "n": 4,
+      "ref": "6136082c6462"
+    },
+    {
+      "n": 5,
+      "ref": "0c160e1f8ecd"
+    },
+    {
+      "n": 6,
+      "ref": "6455d455d254"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "149fdbdca67c",
+      "step": 6
+    }
+  ],
+  "version": 8
+}

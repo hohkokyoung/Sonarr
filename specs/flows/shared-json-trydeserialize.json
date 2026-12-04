@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Serializer/Newtonsoft.Json",
+  "id": "shared-json-trydeserialize",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f0d707e63e0f",
+      "step": 1
+    }
+  ],
+  "name": "Json.TryDeserialize",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:117",
+    "code": "public static bool TryDeserialize<T>(string json, out T result)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Serializer.Json.TryDeserialize``1(System.String,``0@)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5d3120b96a1c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,113 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "a242296da377",
+      "step": 1
+    },
+    {
+      "ref": "5ae338286574",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-torrentrssparser-getpeers",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b2987dc5167d",
+      "step": 4
+    },
+    {
+      "ref": "8fa70e37fb5b",
+      "step": 7
+    },
+    {
+      "ref": "8fa70e37fb5b",
+      "step": 8
+    }
+  ],
+  "name": "TorrentRssParser.GetPeers",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/TorrentRssParser.cs:149",
+    "code": "protected virtual int? GetPeers(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRssParser.GetPeers(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "a51904db42f0"
+    },
+    {
+      "n": 2,
+      "ref": "c18b96642db5"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4c763f3debd7"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "a4bace83b81b"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "54de300c1cf5",
+      "sameAs": 3
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "6daa89463b94",
+      "sameAs": 3
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "e8575c6baec8"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "e8575c6baec8"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 9,
+      "ref": "69309665fe83"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,90 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-torrentseedingspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "32204493bf13",
+      "step": 1
+    },
+    {
+      "ref": "16234018c903",
+      "step": 3
+    },
+    {
+      "ref": "467db721df72",
+      "step": 4
+    },
+    {
+      "ref": "e06f6c98ac8e",
+      "step": 5
+    },
+    {
+      "ref": "caa78d1fa6a6",
+      "step": 6
+    }
+  ],
+  "name": "TorrentSeedingSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:22",
+    "code": "public DownloadSpecDecision IsSatisfiedBy(RemoteEpisode remoteEpisode, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.TorrentSeedingSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "550322175183"
+    },
+    {
+      "n": 2,
+      "ref": "6b9528eed96c"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "0fccdd798d76"
+    },
+    {
+      "n": 4,
+      "ref": "dcad994c9c80"
+    },
+    {
+      "n": 5,
+      "ref": "1234b73c9989"
+    },
+    {
+      "n": 6,
+      "ref": "b7547533cd0d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,76 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Http/REST",
+  "id": "shared-restcontroller-typedcreated--customfiltercontroller",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "RestController.TypedCreated on CustomFilterController",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/REST/RestController.cs:168",
+    "code": "protected Results<Created<TResource>, NotFound> TypedCreated(int id)",
+    "point": "Sonarr.Http|M:Sonarr.Http.REST.RestController`1.TypedCreated(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked for the flows that run it on CustomFilterController (D310)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d757fab98bbb"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "fa058393726f"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "38674ad6221c"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "561666dee10c"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "6f0178f26f48"
+    },
+    {
+      "n": 6,
+      "ref": "1e152cfd5a24"
+    },
+    {
+      "n": 7,
+      "ref": "53e49ce069f0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

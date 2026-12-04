@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Settings",
+  "id": "shared-usedeleteprovider--declared",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useDeleteProvider, where no mutation is started",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/useProviderSettings.ts:397",
+    "code": "export const useDeleteProvider = <T extends ModelBase>(",
+    "point": "ts|frontend/src/Settings/useProviderSettings.ts#useDeleteProvider",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it; entered where no mutation is started, so the requests its mutation hooks declare aren't followed (D316)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "45ec3d7fb13d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

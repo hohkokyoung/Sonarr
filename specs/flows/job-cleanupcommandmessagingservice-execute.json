@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:3",
+    "code": "public class CleanupCommandMessagingService : IExecute<MessagingCleanupCommand>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Messaging/Commands",
+  "id": "job-cleanupcommandmessagingservice-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [],
+  "name": "NzbDrone.Core.Messaging.Commands.MessagingCleanupCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:3",
+    "code": "public class CleanupCommandMessagingService : IExecute<MessagingCleanupCommand>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Messaging.Commands.CleanupCommandMessagingService.Execute(NzbDrone.Core.Messaging.Commands.MessagingCleanupCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:3)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3bf7a69e0ac4"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "ac71df59fab0"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "6848d7cb4f1d"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "ac05a8929069"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "c65c3be78f1a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,52 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaCover",
+  "id": "shared-mediacoverservice-getcoverpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "MediaCoverService.GetCoverPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaCover/MediaCoverService.cs:72",
+    "code": "public string GetCoverPath(int seriesId, MediaCoverTypes coverType, int? height = null)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaCover.MediaCoverService.GetCoverPath(System.Int32,NzbDrone.Core.MediaCover.MediaCoverTypes,System.Nullable{System.Int32})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c93aea450c30"
+    },
+    {
+      "n": 2,
+      "ref": "8a298bb02cbe"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

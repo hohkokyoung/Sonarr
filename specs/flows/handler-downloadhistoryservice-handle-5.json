@@ -1,0 +1,83 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:124",
+    "code": "public void Handle(EpisodeImportedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/History",
+  "id": "handler-downloadhistoryservice-handle-5",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "da02aeba333d",
+      "step": 1
+    },
+    {
+      "ref": "2f33e3cd01c5",
+      "step": 5
+    }
+  ],
+  "name": "DownloadHistoryService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:124",
+    "code": "public void Handle(EpisodeImportedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.History.DownloadHistoryService.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d3234c52bf71"
+    },
+    {
+      "n": 2,
+      "ref": "55cf17d2c486"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "621d41b676e9"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c0adf31488bc"
+    },
+    {
+      "n": 5,
+      "ref": "6ff815918e7d"
+    },
+    {
+      "n": 6,
+      "ref": "81367b6d72d5"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

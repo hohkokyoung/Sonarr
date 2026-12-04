@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/MediaInfo",
+  "id": "shared-mediainfoformatter-getscenenamematch",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5363b2f33e8d",
+      "step": 1
+    },
+    {
+      "ref": "206f502aacab",
+      "step": 2
+    },
+    {
+      "ref": "d54c19ae1113",
+      "step": 3
+    }
+  ],
+  "name": "MediaInfoFormatter.GetSceneNameMatch",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:295",
+    "code": "private static string GetSceneNameMatch(string sceneName, params string[] tokens)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaInfo.MediaInfoFormatter.GetSceneNameMatch(System.String,System.String[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d09f5c212a37"
+    },
+    {
+      "n": 2,
+      "ref": "0d7442785b5a"
+    },
+    {
+      "n": 3,
+      "ref": "f70deeee1d78"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

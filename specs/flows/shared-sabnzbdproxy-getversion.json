@@ -1,0 +1,310 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "529e8a0e7ded"
+    },
+    {
+      "ref": "81962670f984"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "50f9d087e0ca",
+      "step": 17
+    },
+    {
+      "ref": "a28a52625fc4",
+      "step": 17
+    },
+    {
+      "ref": "af8b2978e909",
+      "step": 17
+    },
+    {
+      "ref": "b98604d8be23",
+      "step": 17
+    },
+    {
+      "ref": "1c9057b9e83c",
+      "step": 21
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Sabnzbd",
+  "id": "shared-sabnzbdproxy-getversion",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e67c407ae0ab",
+      "step": 3
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 5
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 6
+    },
+    {
+      "ref": "c85a6e2fba82",
+      "step": 7
+    },
+    {
+      "ref": "ded4abb3b52f",
+      "step": 8
+    },
+    {
+      "ref": "bfbc8ed9ec2d",
+      "step": 9
+    },
+    {
+      "ref": "f0d707e63e0f",
+      "step": 15
+    },
+    {
+      "ref": "7b63454fc016",
+      "step": 18
+    },
+    {
+      "ref": "0fbb48af88a8",
+      "step": 19
+    }
+  ],
+  "name": "SabnzbdProxy.GetVersion",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:229",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:233",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:239",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:239",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:270",
+          "code": "result.Failed",
+          "kind": "if"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:85",
+    "code": "public string GetVersion(SabnzbdSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdProxy.GetVersion(NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1173707c775e"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "9ccb952f716b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "aef93bc15de0"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "1c5e5f420bd8"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "47974d1dad41"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "3ec30341feb9"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "289b2de62c67"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "85f1fc757779"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "5edeb9c494f2"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "79c6ee16999d",
+      "sameAs": 10
+    },
+    {
+      "from": 1,
+      "n": 12,
+      "ref": "7acc77516457",
+      "sameAs": 10
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "ad0e2808c23d",
+      "sameAs": 10
+    },
+    {
+      "n": 14,
+      "ref": "f680c2023a02"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "5d3120b96a1c"
+    },
+    {
+      "n": 16,
+      "ref": "1148aa6659cd"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "6f1685248d79"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "875a32048a0f"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "f9e6822766ca"
+    },
+    {
+      "from": 17,
+      "n": 20,
+      "ref": "51e77025701e"
+    },
+    {
+      "from": 16,
+      "n": 21,
+      "ref": "f66ed6c42ba0"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "02b258268223",
+      "sameAs": 14
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "dce6c94f668e",
+      "step": 20
+    }
+  ],
+  "version": 8
+}

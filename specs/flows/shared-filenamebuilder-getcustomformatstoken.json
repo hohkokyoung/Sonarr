@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-getcustomformatstoken",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "08d5ad51ccbb",
+      "step": 1
+    }
+  ],
+  "name": "FileNameBuilder.GetCustomFormatsToken",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:738",
+    "code": "private string GetCustomFormatsToken(List<CustomFormat> customFormats, string filter)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.GetCustomFormatsToken(System.Collections.Generic.List{NzbDrone.Core.CustomFormats.CustomFormat},System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9f0fdb360396"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

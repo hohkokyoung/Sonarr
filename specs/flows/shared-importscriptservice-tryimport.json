@@ -1,0 +1,658 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "ec5677105b8f"
+    },
+    {
+      "ref": "ff12c04091c7"
+    },
+    {
+      "ref": "dcb0a1d00256"
+    },
+    {
+      "ref": "88b82cfee397"
+    },
+    {
+      "ref": "da1bf5436393"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e89a1a64c43d"
+    },
+    {
+      "ref": "3542c35b60c8",
+      "step": 27
+    },
+    {
+      "ref": "bf0c7a9d6e60",
+      "step": 29
+    },
+    {
+      "ref": "de938d2e3a79",
+      "step": 29
+    },
+    {
+      "ref": "93ff35959789",
+      "step": 29
+    },
+    {
+      "ref": "544cadfda2c7",
+      "step": 33
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-importscriptservice-tryimport",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "210e441248b8",
+      "step": 1
+    },
+    {
+      "ref": "c762ec92dc6b",
+      "step": 8
+    },
+    {
+      "ref": "606deae4bf41",
+      "step": 13
+    },
+    {
+      "ref": "213f12fa3354",
+      "step": 14
+    },
+    {
+      "ref": "c7cf3f15a88f",
+      "step": 15
+    },
+    {
+      "ref": "f5b6033425ff",
+      "step": 17
+    },
+    {
+      "ref": "5363b2f33e8d",
+      "step": 19
+    },
+    {
+      "ref": "206f502aacab",
+      "step": 20
+    },
+    {
+      "ref": "d54c19ae1113",
+      "step": 21
+    },
+    {
+      "ref": "b0615c646c34",
+      "step": 30
+    },
+    {
+      "ref": "18e290d14f56",
+      "step": 31
+    },
+    {
+      "ref": "9e513f18e7bd",
+      "step": 32
+    },
+    {
+      "ref": "5b8413c5072c",
+      "step": 34
+    },
+    {
+      "ref": "60f62d9a88f3",
+      "step": 37
+    },
+    {
+      "ref": "c966ab7f5dbd",
+      "step": 40
+    },
+    {
+      "ref": "a3667e0d30ec",
+      "step": 42
+    },
+    {
+      "ref": "3ac0de754955",
+      "step": 45
+    },
+    {
+      "ref": "5fce5129a47f",
+      "step": 47
+    },
+    {
+      "ref": "a50fc9adb3b7",
+      "step": 48
+    },
+    {
+      "ref": "86ca8a9c03dc",
+      "step": 49
+    },
+    {
+      "ref": "bade64daefdd",
+      "step": 50
+    },
+    {
+      "ref": "a5f712dc3817",
+      "step": 51
+    }
+  ],
+  "name": "ImportScriptService.TryImport",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:206",
+          "code": "processOutput.ExitCode != 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:120",
+          "code": "!_configService.UseScriptImport",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ScriptImportException (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:208)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:139",
+          "code": "(Exception e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:128",
+          "code": "foreach (DictionaryEntry environmentVariable in environmentVariables)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:126",
+          "code": "environmentVariables != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:120",
+          "code": "!_configService.UseScriptImport",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Common/Processes/ProcessProvider.cs:150)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:65",
+          "code": "mediaFile is not null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:63",
+          "code": "match.Groups[\"mediaFile\"].Success",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:59",
+          "code": "foreach (var line in processOutputLines)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:206",
+          "code": "processOutput.ExitCode != 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:120",
+          "code": "!_configService.UseScriptImport",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ScriptImportException (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:67)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:72",
+          "code": "!MediaFileExtensions.Extensions.Contains(Path.GetExtension(mediaFile))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:65",
+          "code": "mediaFile is not null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:63",
+          "code": "match.Groups[\"mediaFile\"].Success",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:59",
+          "code": "foreach (var line in processOutputLines)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:206",
+          "code": "processOutput.ExitCode != 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:120",
+          "code": "!_configService.UseScriptImport",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws ScriptImportException (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:74)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:76",
+          "code": "!_diskProvider.FileExists(mediaFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:72",
+          "code": "!MediaFileExtensions.Extensions.Contains(Path.GetExtension(mediaFile))",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:65",
+          "code": "mediaFile is not null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:63",
+          "code": "match.Groups[\"mediaFile\"].Success",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:59",
+          "code": "foreach (var line in processOutputLines)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:206",
+          "code": "processOutput.ExitCode != 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:120",
+          "code": "!_configService.UseScriptImport",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws ScriptImportException (src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:43",
+          "code": "!_diskProvider.FileExists(filename)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:228",
+          "code": "scriptImportInfo.Decision == ScriptImportDecision.RenameRequested",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:206",
+          "code": "processOutput.ExitCode != 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:120",
+          "code": "!_configService.UseScriptImport",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws FileNotFoundException (src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/ScriptImportDecider.cs:113",
+    "code": "public ScriptImportDecision TryImport(string sourcePath, string destinationFilePath, LocalEpisode localEpisode, EpisodeFile episodeFile, TransferMode mode)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.ImportScriptService.TryImport(System.String,System.String,NzbDrone.Core.Parser.Model.LocalEpisode,NzbDrone.Core.MediaFiles.EpisodeFile,NzbDrone.Common.Disk.TransferMode)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2eeb77c91d8e"
+    },
+    {
+      "n": 2,
+      "ref": "e7f80f0fc42a"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d7a52f50697d"
+    },
+    {
+      "n": 4,
+      "ref": "9c9691b41c88"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "8f10076b1afd"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "7a4f04df9511"
+    },
+    {
+      "n": 7,
+      "ref": "713ba946da88"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "f6385ddf124e"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "0c03606759e2"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "dc493798e455"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "fa345aaa6d3f"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "f8391d1ed467"
+    },
+    {
+      "n": 13,
+      "ref": "f1cd5448318c"
+    },
+    {
+      "n": 14,
+      "ref": "70d7571fa836"
+    },
+    {
+      "n": 15,
+      "ref": "fb5950e7d040"
+    },
+    {
+      "n": 16,
+      "ref": "6f978827225d"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "9a781c6e0859"
+    },
+    {
+      "from": 16,
+      "n": 18,
+      "ref": "9932b15adc92"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "d09f5c212a37"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "0d7442785b5a"
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "f70deeee1d78"
+    },
+    {
+      "from": 16,
+      "n": 22,
+      "ref": "761cc53ed477",
+      "sameAs": 18
+    },
+    {
+      "from": 16,
+      "n": 23,
+      "ref": "dddf09107aff",
+      "sameAs": 18
+    },
+    {
+      "from": 16,
+      "n": 24,
+      "ref": "0ec8ca173862",
+      "sameAs": 9
+    },
+    {
+      "n": 25,
+      "ref": "fc756100f069"
+    },
+    {
+      "n": 26,
+      "ref": "3a009b758268"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "3acee64215e3"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "49137eb12698"
+    },
+    {
+      "n": 29,
+      "ref": "971a1c20bedf"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "d1e7ff75d282"
+    },
+    {
+      "from": 29,
+      "n": 31,
+      "ref": "2aef63d5b1fc"
+    },
+    {
+      "n": 32,
+      "ref": "67ef82117c6e"
+    },
+    {
+      "n": 33,
+      "ref": "2e7d041cb79d"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "2af6bc58aeab"
+    },
+    {
+      "from": 33,
+      "n": 35,
+      "ref": "43b359180996"
+    },
+    {
+      "from": 33,
+      "n": 36,
+      "ref": "e5598178fb82"
+    },
+    {
+      "from": 33,
+      "n": 37,
+      "ref": "e1080a05b0c8"
+    },
+    {
+      "from": 33,
+      "n": 38,
+      "ref": "fba44ef81fd4"
+    },
+    {
+      "from": 33,
+      "n": 39,
+      "ref": "484e0096ada7"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "f5a96d3d9249"
+    },
+    {
+      "from": 33,
+      "n": 41,
+      "ref": "e6d0f48e04eb"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "b0c0aff1229c"
+    },
+    {
+      "from": 41,
+      "n": 43,
+      "ref": "c80d7211a928"
+    },
+    {
+      "from": 33,
+      "n": 44,
+      "ref": "da83d5edcb3d"
+    },
+    {
+      "from": 33,
+      "n": 45,
+      "ref": "402870e6315d"
+    },
+    {
+      "from": 33,
+      "n": 46,
+      "ref": "c1b3f6c6bdec",
+      "sameAs": 39
+    },
+    {
+      "from": 33,
+      "n": 47,
+      "ref": "1490a2925933"
+    },
+    {
+      "from": 33,
+      "n": 48,
+      "ref": "db0c337a06d4"
+    },
+    {
+      "from": 33,
+      "n": 49,
+      "ref": "7e9fd448ef16"
+    },
+    {
+      "from": 33,
+      "n": 50,
+      "ref": "415b2ecb5df6"
+    },
+    {
+      "from": 33,
+      "n": 51,
+      "ref": "adf3971d9326"
+    },
+    {
+      "from": 33,
+      "n": 52,
+      "ref": "37eac942edb6"
+    },
+    {
+      "from": 33,
+      "n": 53,
+      "ref": "5fc83ca17e1a"
+    },
+    {
+      "from": 53,
+      "n": 54,
+      "ref": "7917830c1481"
+    },
+    {
+      "from": 53,
+      "n": 55,
+      "ref": "14fb8901c03a",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 56,
+      "ref": "580140388f3a",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 57,
+      "ref": "27c1b9d5d9f2",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 58,
+      "ref": "a36c8e22368a",
+      "sameAs": 54
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-getepisodetitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "FileNameBuilder.GetEpisodeTitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1055",
+    "code": "private string GetEpisodeTitle(List<string> titles, string separator, int maxLength, string formatter)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.GetEpisodeTitle(System.Collections.Generic.List{System.String},System.String,System.Int32,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "09ff4c36e8eb"
+    },
+    {
+      "n": 2,
+      "ref": "8b58beff1e51"
+    },
+    {
+      "n": 3,
+      "ref": "dcd1c38f1cfe",
+      "sameAs": 2
+    },
+    {
+      "n": 4,
+      "ref": "fb1cc53aeb4e",
+      "sameAs": 2
+    },
+    {
+      "n": 5,
+      "ref": "97eed231737f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

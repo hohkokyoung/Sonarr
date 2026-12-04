@@ -1,0 +1,134 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:158",
+    "code": "public void HandleAsync(ConfigFileSavedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Instrumentation",
+  "id": "handler-reconfigurelogging-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "39e903c460c9",
+      "step": 2
+    },
+    {
+      "ref": "986e07832f45",
+      "step": 3
+    }
+  ],
+  "name": "ReconfigureLogging.HandleAsync on NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Instrumentation/ReconfigureLogging.cs:158",
+    "code": "public void HandleAsync(ConfigFileSavedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Instrumentation.ReconfigureLogging.HandleAsync(NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f1de0cc0b3f3"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "9a04ee8648b1"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "c00a6b1e1fb1"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "5e0eb1e9820e"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "c45d0fb52192"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "1a376f92b903"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "473237941749"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "e42d1ef71e1a"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "3d4881717da6"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "2293871ce7e2",
+      "sameAs": 7
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "02299221a036",
+      "sameAs": 7
+    },
+    {
+      "from": 1,
+      "n": 12,
+      "ref": "430bdd27ceb3",
+      "sameAs": 7
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "1b9406bbf0da"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "b52ca270eeb0"
+    },
+    {
+      "from": 1,
+      "n": 15,
+      "ref": "7291d4ccef2b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

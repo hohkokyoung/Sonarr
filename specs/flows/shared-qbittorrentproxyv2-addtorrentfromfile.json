@@ -1,0 +1,267 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "299ad5fe1fb0"
+    },
+    {
+      "ref": "5a0954623ad9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1445a3558108"
+    },
+    {
+      "ref": "36024c530b04",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-addtorrentfromfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b3c63e6cef0b",
+      "step": 2
+    },
+    {
+      "ref": "d72b5a3ac94d",
+      "step": 3
+    },
+    {
+      "ref": "7574053c96dd",
+      "step": 4
+    },
+    {
+      "ref": "8c6f558a4b72",
+      "step": 6
+    },
+    {
+      "ref": "6a985b7528b0",
+      "step": 7
+    },
+    {
+      "ref": "af21060f3e81",
+      "step": 9
+    },
+    {
+      "ref": "360eacdb073b",
+      "step": 10
+    },
+    {
+      "ref": "42ed84baa714",
+      "step": 11
+    },
+    {
+      "ref": "833ee77fdff7",
+      "step": 12
+    },
+    {
+      "ref": "c5b80118fc5e",
+      "step": 13
+    },
+    {
+      "ref": "7210511b0fc6",
+      "step": 14
+    },
+    {
+      "ref": "26e6217508ab",
+      "step": 15
+    },
+    {
+      "ref": "37d0d49f35fb",
+      "step": 16
+    },
+    {
+      "ref": "624bb4bc3bd1",
+      "step": 17
+    },
+    {
+      "ref": "b9f405ccab5d",
+      "step": 19
+    },
+    {
+      "ref": "c51b9c376adf",
+      "step": 20
+    },
+    {
+      "ref": "0059763fa878",
+      "step": 23
+    }
+  ],
+  "name": "QBittorrentProxyV2.AddTorrentFromFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:184",
+          "code": "result == \"Fails.\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:186)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:381",
+          "code": "Method != HttpMethod.Post",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NotSupportedException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:168",
+    "code": "public void AddTorrentFromFile(string fileName, byte[] fileContent, TorrentSeedConfiguration seedConfiguration, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.AddTorrentFromFile(System.String,System.Byte[],NzbDrone.Core.Download.Clients.TorrentSeedConfiguration,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bb2b950dd444"
+    },
+    {
+      "n": 2,
+      "ref": "50cc7a1c3ccc"
+    },
+    {
+      "n": 3,
+      "ref": "eb77637e029f"
+    },
+    {
+      "n": 4,
+      "ref": "fd49687e1879"
+    },
+    {
+      "n": 5,
+      "ref": "9e09d64b3788"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "738a9463e80b"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "27104e5931a5"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "32f7137339c7"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "b78d9c17b613"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "d8da21aae05d"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "cb8699ae5593"
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "1464ec4e3b3e"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "002f2f4eaee0"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "371befcf96a7"
+    },
+    {
+      "from": 5,
+      "n": 15,
+      "ref": "2e0f7cbf06d6"
+    },
+    {
+      "from": 5,
+      "n": 16,
+      "ref": "baf1c277bac6"
+    },
+    {
+      "from": 5,
+      "n": 17,
+      "ref": "ddea7f69fcb1"
+    },
+    {
+      "n": 18,
+      "ref": "33ed3b850c42"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "98c749916a07"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "af0b2d565896"
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "ae8a5d09bf5a"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "cc741ce2e097",
+      "sameAs": 8
+    },
+    {
+      "n": 23,
+      "ref": "45cb1aad8af8"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

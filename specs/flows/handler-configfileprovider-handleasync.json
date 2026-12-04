@@ -1,0 +1,447 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:523",
+    "code": "public void HandleAsync(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "a6369dd65680"
+    },
+    {
+      "ref": "af1d498652f9"
+    },
+    {
+      "ref": "827991fc3eae"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "bc8c45c9ca8b",
+      "step": 6
+    },
+    {
+      "ref": "391c80bc2ddf",
+      "step": 6
+    },
+    {
+      "ref": "d6f01960f2e2",
+      "step": 6
+    },
+    {
+      "ref": "cacbcd4ba53e",
+      "step": 6
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "b9b50995a2c0",
+      "step": 26
+    },
+    {
+      "ref": "3210774551cf",
+      "step": 26
+    },
+    {
+      "ref": "8403a0c03a12",
+      "step": 26
+    },
+    {
+      "ref": "24bdb32edf29",
+      "step": 26
+    },
+    {
+      "ref": "634e7a3871fd",
+      "step": 26
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Configuration",
+  "id": "handler-configfileprovider-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "25a544398dd2",
+      "step": 2
+    },
+    {
+      "ref": "c91665ee88b1",
+      "step": 3
+    },
+    {
+      "ref": "fd253f1565ea",
+      "step": 4
+    },
+    {
+      "ref": "747646a382ca",
+      "step": 7
+    },
+    {
+      "ref": "b577dd780ad2",
+      "step": 8
+    },
+    {
+      "ref": "a644149d4a6b",
+      "step": 9
+    },
+    {
+      "ref": "dafb5bf4e97f",
+      "step": 10
+    },
+    {
+      "ref": "e6d98cec5b5f",
+      "step": 11
+    },
+    {
+      "ref": "1981d29e320c",
+      "step": 14
+    },
+    {
+      "ref": "9bd9de2860b4",
+      "step": 15
+    },
+    {
+      "ref": "dbe1ced47394",
+      "step": 22
+    },
+    {
+      "ref": "d326b8830841",
+      "step": 26
+    },
+    {
+      "ref": "3e5157fd5db5",
+      "step": 26
+    },
+    {
+      "ref": "f422412f8b10",
+      "step": 26
+    },
+    {
+      "ref": "5ac2d7be62f4",
+      "step": 26
+    },
+    {
+      "ref": "bc3e7e833580",
+      "step": 26
+    },
+    {
+      "ref": "3ed626530373",
+      "step": 27
+    }
+  ],
+  "name": "ConfigFileProvider.HandleAsync on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434",
+          "code": "EnableSsl && (GetValue(\"SslCertHash\", string.Empty, false).IsNotNullOrWhiteSpace() || SslCertPath.IsNullOrWhiteSpace())",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:428",
+          "code": "!File.Exists(_configFile)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:482",
+          "code": "contents.All(char.IsControl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434",
+          "code": "EnableSsl && (GetValue(\"SslCertHash\", string.Empty, false).IsNotNullOrWhiteSpace() || SslCertPath.IsNullOrWhiteSpace())",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:428",
+          "code": "!File.Exists(_configFile)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:490",
+          "code": "config.Count != 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:482",
+          "code": "contents.All(char.IsControl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434",
+          "code": "EnableSsl && (GetValue(\"SslCertHash\", string.Empty, false).IsNotNullOrWhiteSpace() || SslCertPath.IsNullOrWhiteSpace())",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:428",
+          "code": "!File.Exists(_configFile)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:504",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:434",
+          "code": "EnableSsl && (GetValue(\"SslCertHash\", string.Empty, false).IsNotNullOrWhiteSpace() || SslCertPath.IsNullOrWhiteSpace())",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:428",
+          "code": "!File.Exists(_configFile)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:523",
+    "code": "public void HandleAsync(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Configuration.ConfigFileProvider.HandleAsync(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5dcf7b0547a4"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "e86e99b715a4"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "1b1a165e9536"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "ee2f9e3f486a"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "63eda41e7f54"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "0704b868fcae"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "2e596f952b37"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "4ae61c4f5dad"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "f32d3079fa71"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "1293a86a11da"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "920ca32c3103"
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "d339ff43c1b5"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "8869626e6251"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "12a351a6a1bf"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "d82b706e83ae"
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "68dfa04fb9fc"
+    },
+    {
+      "from": 1,
+      "n": 17,
+      "ref": "c34c38d2095b"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "05f7a6a3a6eb",
+      "sameAs": 5
+    },
+    {
+      "n": 19,
+      "ref": "03f3a59a58ae"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "c5280c71eff0"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "a959721e790a"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "f2a091405819"
+    },
+    {
+      "from": 21,
+      "n": 23,
+      "ref": "8c038eb24a2c",
+      "sameAs": 20
+    },
+    {
+      "from": 21,
+      "n": 24,
+      "ref": "3037dedc74b3"
+    },
+    {
+      "from": 21,
+      "n": 25,
+      "ref": "72aebba2c9a5",
+      "sameAs": 5
+    },
+    {
+      "from": 21,
+      "n": 26,
+      "ref": "fca59c9b1d76"
+    },
+    {
+      "from": 21,
+      "n": 27,
+      "ref": "78e96bf29b42"
+    },
+    {
+      "n": 28,
+      "ref": "4ed465d7da05"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "ea69b28ac93a",
+      "sameAs": 6
+    },
+    {
+      "from": 28,
+      "n": 30,
+      "ref": "90e57935b21d",
+      "sameAs": 12
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

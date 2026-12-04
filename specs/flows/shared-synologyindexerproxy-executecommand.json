@@ -1,0 +1,136 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "61e80d3d300a"
+    },
+    {
+      "ref": "b606cdc05622"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "bfbe420b1515"
+    },
+    {
+      "ref": "c3e12ee3bbe5"
+    },
+    {
+      "ref": "3542c35b60c8",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Synology",
+  "id": "shared-synologyindexerproxy-executecommand",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SynologyIndexerProxy.ExecuteCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:79",
+          "code": "output.Standard.Count != 0 && throwOnStdOut",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws SynologyException (src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:84",
+          "code": "output.Error.Count != 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:79",
+          "code": "output.Standard.Count != 0 && throwOnStdOut",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws SynologyException (src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:139",
+          "code": "(Exception e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:128",
+          "code": "foreach (DictionaryEntry environmentVariable in environmentVariables)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Processes/ProcessProvider.cs:126",
+          "code": "environmentVariables != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws an exception (src/NzbDrone.Common/Processes/ProcessProvider.cs:150)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:75",
+    "code": "private void ExecuteCommand(string args, bool throwOnStdOut = true)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Synology.SynologyIndexerProxy.ExecuteCommand(System.String,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9897b4c8e03d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3acee64215e3"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "49137eb12698"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

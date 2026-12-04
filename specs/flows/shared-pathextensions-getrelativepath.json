@@ -1,0 +1,76 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "22bfd61ee958"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "2e35de9441f5"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-pathextensions-getrelativepath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b953f2039f6a",
+      "step": 1
+    }
+  ],
+  "name": "PathExtensions.GetRelativePath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:87",
+          "code": "!parentPath.IsParentPath(childPath)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotParentException (src/NzbDrone.Common/Extensions/PathExtensions.cs:89)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:85",
+    "code": "public static string GetRelativePath(this string parentPath, string childPath)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.PathExtensions.GetRelativePath(System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "eb73093fcc38"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

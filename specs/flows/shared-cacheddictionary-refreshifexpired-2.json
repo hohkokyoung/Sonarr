@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "42288273fbec",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Cache",
+  "id": "shared-cacheddictionary-refreshifexpired-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "CachedDictionary.RefreshIfExpired",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:37",
+          "code": "IsExpired(ttl)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:35",
+    "code": "public void RefreshIfExpired(TimeSpan ttl)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Cache.CachedDictionary`1.RefreshIfExpired(System.TimeSpan)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6bd719a80242"
+    },
+    {
+      "n": 2,
+      "ref": "8c28e99286cf"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "ac929751dcb2"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "17cd12937c4a",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

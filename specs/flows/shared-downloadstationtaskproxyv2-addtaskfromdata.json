@@ -1,0 +1,129 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "299ad5fe1fb0"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "36024c530b04",
+      "step": 7
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies",
+  "id": "shared-downloadstationtaskproxyv2-addtaskfromdata",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "bc3dfe27da8b",
+      "step": 1
+    },
+    {
+      "ref": "44ff1ffc0787",
+      "step": 2
+    },
+    {
+      "ref": "58d656a238b4",
+      "step": 3
+    },
+    {
+      "ref": "6c5f3a644046",
+      "step": 4
+    },
+    {
+      "ref": "98dcb4dd6d44",
+      "step": 5
+    },
+    {
+      "ref": "b0287cb58a2d",
+      "step": 6
+    },
+    {
+      "ref": "e380e6596e72",
+      "step": 8
+    }
+  ],
+  "name": "DownloadStationTaskProxyV2.AddTaskFromData",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:381",
+          "code": "Method != HttpMethod.Post",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:25",
+    "code": "public void AddTaskFromData(byte[] data, string filename, string downloadDirectory, DownloadStationSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DownloadStationTaskProxyV2.AddTaskFromData(System.Byte[],System.String,System.String,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "825c5a15f8d0"
+    },
+    {
+      "n": 2,
+      "ref": "afeff6b591e4"
+    },
+    {
+      "n": 3,
+      "ref": "4318e4a7ac24"
+    },
+    {
+      "n": 4,
+      "ref": "0239e630c73c"
+    },
+    {
+      "n": 5,
+      "ref": "6b5bb6e710c0"
+    },
+    {
+      "n": 6,
+      "ref": "87b5a8a89d83"
+    },
+    {
+      "n": 7,
+      "ref": "aa0b3fcd7454"
+    },
+    {
+      "n": 8,
+      "ref": "0f8b26268a7c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

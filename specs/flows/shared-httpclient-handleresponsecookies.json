@@ -1,0 +1,74 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httpclient-handleresponsecookies",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "08800ce2364d",
+      "step": 2
+    },
+    {
+      "ref": "6a5d4113b4c2",
+      "step": 4
+    }
+  ],
+  "name": "HttpClient.HandleResponseCookies",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpClient.cs:223",
+    "code": "private void HandleResponseCookies(HttpResponse response, CookieContainer container)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpClient.HandleResponseCookies(NzbDrone.Common.Http.HttpResponse,System.Net.CookieContainer)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e5b1473516fd"
+    },
+    {
+      "n": 2,
+      "ref": "e6927f548a9f"
+    },
+    {
+      "n": 3,
+      "ref": "608654362f63"
+    },
+    {
+      "n": 4,
+      "ref": "7690f4530960"
+    },
+    {
+      "n": 5,
+      "ref": "3b69eb8ac546",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

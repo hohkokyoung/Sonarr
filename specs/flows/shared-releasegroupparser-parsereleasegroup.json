@@ -1,0 +1,71 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-releasegroupparser-parsereleasegroup",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c305aafb0352",
+      "step": 1
+    }
+  ],
+  "name": "ReleaseGroupParser.ParseReleaseGroup",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:28",
+    "code": "public static string ParseReleaseGroup(string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ReleaseGroupParser.ParseReleaseGroup(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "554be7e7bb0d"
+    },
+    {
+      "n": 2,
+      "ref": "859808b78eca"
+    },
+    {
+      "n": 3,
+      "ref": "6527cb52b2a3"
+    },
+    {
+      "n": 4,
+      "ref": "7c9b68d3e6db",
+      "sameAs": 3
+    },
+    {
+      "n": 5,
+      "ref": "76762614c839",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

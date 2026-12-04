@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/RootFolders",
+  "id": "shared-rootfolderservice-getbestrootfolderpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "bec7dcca2b6e",
+      "step": 1
+    },
+    {
+      "ref": "f75964e1be8f",
+      "step": 3
+    }
+  ],
+  "name": "RootFolderService.GetBestRootFolderPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/RootFolders/RootFolderService.cs:195",
+    "code": "public string GetBestRootFolderPath(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.RootFolders.RootFolderService.GetBestRootFolderPath(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d47623765f92"
+    },
+    {
+      "n": 2,
+      "ref": "ddaf46fa3626"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d858dd92f009"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "06951b4a62f5"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "251b8717f18a"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "34cac2451c8f"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "126e8071f79a"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "610bbfa50ac9",
+      "sameAs": 7
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

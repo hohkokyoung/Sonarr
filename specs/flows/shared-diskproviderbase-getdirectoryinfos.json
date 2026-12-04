@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-getdirectoryinfos",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0d55b38eb3de",
+      "step": 1
+    },
+    {
+      "ref": "cad019820f66",
+      "step": 2
+    }
+  ],
+  "name": "DiskProviderBase.GetDirectoryInfos",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:517",
+    "code": "public List<DirectoryInfo> GetDirectoryInfos(string path)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.GetDirectoryInfos(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d61ff35cbf5c"
+    },
+    {
+      "n": 2,
+      "ref": "747a47d92c5d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

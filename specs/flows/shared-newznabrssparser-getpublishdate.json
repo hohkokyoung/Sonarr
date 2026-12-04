@@ -1,0 +1,142 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "9b90dcb1aafd"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "edf1115cf654",
+      "step": 3
+    },
+    {
+      "ref": "5530644b682f",
+      "step": 4
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabrssparser-getpublishdate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c2e763289c59",
+      "step": 2
+    },
+    {
+      "ref": "39e1c7a104f4",
+      "step": 5
+    },
+    {
+      "ref": "f2925da7d3bf",
+      "step": 6
+    }
+  ],
+  "name": "NewznabRssParser.GetPublishDate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/XElementExtensions.cs:50",
+          "code": "(FormatException e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:155",
+          "code": "!dateString.IsNullOrWhiteSpace()",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/XElementExtensions.cs:53)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:198",
+          "code": "dateString.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:155",
+          "code": "!dateString.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws UnsupportedFeedException (src/NzbDrone.Core/Indexers/RssParser.cs:200)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:152",
+    "code": "protected override DateTime GetPublishDate(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabRssParser.GetPublishDate(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "09ecf8a1bb99"
+    },
+    {
+      "n": 2,
+      "ref": "dd8c3e1f573d"
+    },
+    {
+      "n": 3,
+      "ref": "bc514fa18bdf"
+    },
+    {
+      "n": 4,
+      "ref": "1c4a043dbdce"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "56e0e60a3801"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "ba225ba78f6f"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "d86f12f4c267",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

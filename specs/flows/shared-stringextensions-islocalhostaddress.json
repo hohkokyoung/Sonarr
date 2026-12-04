@@ -1,0 +1,71 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-stringextensions-islocalhostaddress",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "9753219de695",
+      "step": 1
+    },
+    {
+      "ref": "427c41284157",
+      "step": 4
+    }
+  ],
+  "name": "StringExtensions.IsLocalhostAddress",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/StringExtensions.cs:238",
+    "code": "public static bool IsLocalhostAddress(this string input)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.StringExtensions.IsLocalhostAddress(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d0ba71dd1a0e"
+    },
+    {
+      "n": 2,
+      "ref": "d2867f9a50ee"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "28198b26e169"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "eb2f63fe488c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

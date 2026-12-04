@@ -1,0 +1,208 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "36fb19afa01f",
+      "step": 12
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "210639c7b8ec",
+      "step": 13
+    },
+    {
+      "ref": "7a6ee20529d2",
+      "step": 14
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-releaserestrictionsspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f8f40ed28d20",
+      "step": 4
+    },
+    {
+      "ref": "42b6eff73802",
+      "step": 8
+    },
+    {
+      "ref": "fef0d64599c5",
+      "step": 15
+    },
+    {
+      "ref": "360b1fd3f3c5",
+      "step": 16
+    },
+    {
+      "ref": "42ad296f58b1",
+      "step": 18
+    },
+    {
+      "ref": "a7c5a06bce68",
+      "step": 19
+    }
+  ],
+  "name": "ReleaseRestrictionsSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:60",
+          "case": "default",
+          "code": "modifier",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:36",
+          "code": "foreach (var modifier in modifiers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:14",
+          "code": "!match.Success",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34",
+          "code": "_matcherCache.Get",
+          "kind": "cache-miss"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:36",
+          "code": "foreach (var r in required)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentException (src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/ReleaseRestrictionsSpecification.cs:26",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.ReleaseRestrictionsSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "96d97ddd58c9"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f88b38d04b59"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "baea5bdf001b"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "25dde06f1d49"
+    },
+    {
+      "n": 5,
+      "ref": "2bcbb743c680"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "f37b9f0a1ea8"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "bd1017811804"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7d0b72fde5c5"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "91fb0871cc1f"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "d301e5ea29d7"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "5ae7acb3d53e"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "cd215e0692a6"
+    },
+    {
+      "from": 6,
+      "n": 13,
+      "ref": "9202c9f0da2b"
+    },
+    {
+      "from": 6,
+      "n": 14,
+      "ref": "0904fe575796"
+    },
+    {
+      "n": 15,
+      "ref": "71fa5190ea26"
+    },
+    {
+      "n": 16,
+      "ref": "a2fa7424d767"
+    },
+    {
+      "n": 17,
+      "ref": "9904ec4cf5a5",
+      "sameAs": 5
+    },
+    {
+      "n": 18,
+      "ref": "9918e70c37bb"
+    },
+    {
+      "n": 19,
+      "ref": "61f6ded16d69"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

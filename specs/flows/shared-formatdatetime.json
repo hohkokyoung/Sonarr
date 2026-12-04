@@ -1,0 +1,111 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Utilities/Date",
+  "id": "shared-formatdatetime",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "fa10f59f8ad5",
+      "step": 3
+    },
+    {
+      "ref": "25cfbd6528d7",
+      "step": 5
+    },
+    {
+      "ref": "47cff085ca1b",
+      "step": 7
+    },
+    {
+      "ref": "4ee588c134ff",
+      "step": 9
+    },
+    {
+      "ref": "71c7df3efb52",
+      "step": 10
+    }
+  ],
+  "name": "formatDateTime",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Utilities/Date/formatDateTime.ts:28",
+    "code": "function formatDateTime(",
+    "point": "ts|frontend/src/Utilities/Date/formatDateTime.ts#formatDateTime",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "27abe5ad07cd"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "bbc6fbf6495d"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "0121ff8b6e23"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a0268b5e5e7c"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "2e32186f3a30"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "b8983576b894"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "4c3b60305270"
+    },
+    {
+      "n": 8,
+      "ref": "7fb57c5f4f16"
+    },
+    {
+      "n": 9,
+      "ref": "e8d7b0750222"
+    },
+    {
+      "n": 10,
+      "ref": "690b2a4a7a9e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

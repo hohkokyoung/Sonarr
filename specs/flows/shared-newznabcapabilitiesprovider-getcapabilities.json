@@ -1,0 +1,1018 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0610fcf6b8fe"
+    },
+    {
+      "ref": "97e2aa482d7c"
+    },
+    {
+      "ref": "690d742d8507"
+    },
+    {
+      "ref": "0a7549b76316"
+    },
+    {
+      "ref": "27c4f35d3884"
+    },
+    {
+      "ref": "e855fb3e516e"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1f6431443f82",
+      "step": 3
+    },
+    {
+      "ref": "e3bc3280b0da",
+      "step": 3
+    },
+    {
+      "ref": "7d72e56770a1",
+      "step": 3
+    },
+    {
+      "ref": "f0e264bcbb8f",
+      "step": 7
+    },
+    {
+      "ref": "452cf983f4cc",
+      "step": 7
+    },
+    {
+      "ref": "25880d3aa4d6",
+      "step": 7
+    },
+    {
+      "ref": "d13be1c4dfee",
+      "step": 17
+    },
+    {
+      "ref": "0e208e0ee6a4",
+      "step": 17
+    },
+    {
+      "ref": "76b331bd4206",
+      "step": 22
+    },
+    {
+      "ref": "5329d5a7ac1a",
+      "step": 22
+    },
+    {
+      "ref": "e6c861481ca4",
+      "step": 45
+    },
+    {
+      "ref": "b30dc10aa903",
+      "step": 49
+    },
+    {
+      "ref": "99e7427e980d",
+      "step": 56
+    },
+    {
+      "ref": "78870a6c9846",
+      "step": 56
+    },
+    {
+      "ref": "75ed4f3cc053",
+      "step": 66
+    },
+    {
+      "ref": "dbbd5144f226",
+      "step": 66
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "64f82cf03e81",
+      "step": 11
+    },
+    {
+      "ref": "461cf7a3c112",
+      "step": 12
+    },
+    {
+      "ref": "e16162c07025",
+      "step": 45
+    },
+    {
+      "ref": "2828ebdd49d2",
+      "step": 47
+    }
+  ],
+  "handled": [
+    {
+      "ref": "be5684dbb1ce",
+      "step": 66
+    },
+    {
+      "ref": "60ef6932894c",
+      "step": 66
+    }
+  ],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabcapabilitiesprovider-getcapabilities",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2bfc6fa0f3ec",
+      "step": 1
+    },
+    {
+      "ref": "4a9b902e0c12",
+      "step": 2
+    },
+    {
+      "ref": "19f555b503bc",
+      "step": 4
+    },
+    {
+      "ref": "d2199cc2afe7",
+      "step": 9
+    },
+    {
+      "ref": "6dda32b93ecd",
+      "step": 16
+    },
+    {
+      "ref": "616d27cc5dcc",
+      "step": 19
+    },
+    {
+      "ref": "4de47ef3f43a",
+      "step": 21
+    },
+    {
+      "ref": "6d3f27025315",
+      "step": 29
+    },
+    {
+      "ref": "c74f787bbc5d",
+      "step": 30
+    },
+    {
+      "ref": "0a2830ad33db",
+      "step": 31
+    },
+    {
+      "ref": "ed78503a204a",
+      "step": 34
+    },
+    {
+      "ref": "22896cb4635b",
+      "step": 37
+    },
+    {
+      "ref": "08800ce2364d",
+      "step": 41
+    },
+    {
+      "ref": "6a5d4113b4c2",
+      "step": 43
+    },
+    {
+      "ref": "b600548e5e8e",
+      "step": 48
+    },
+    {
+      "ref": "c6a130e4a610",
+      "step": 50
+    },
+    {
+      "ref": "ecb65d9ee002",
+      "step": 51
+    },
+    {
+      "ref": "9ab585a26070",
+      "step": 52
+    },
+    {
+      "ref": "ea520a8e2506",
+      "step": 59
+    },
+    {
+      "ref": "c54540177240",
+      "step": 60
+    }
+  ],
+  "name": "NewznabCapabilitiesProvider.GetCapabilities",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:60",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:63)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:70",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:75)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:77",
+          "code": "(ApiKeyException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 3,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:82)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:83",
+          "code": "autoRedirectChain.Count > MaxRedirects",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:76",
+          "code": "do … while (response.HasHttpRedirect)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:72",
+          "code": "request.AllowAutoRedirect && response.HasHttpRedirect",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 4,
+      "name": "throws WebException (src/NzbDrone.Common/Http/HttpClient.cs:85)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:113",
+          "code": "(int)response.StatusCode == 429",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:106",
+          "code": "!request.SuppressHttpError && response.HasHttpError && (request.SuppressHttpErrorStatusCodes == null || !request.SuppressHttpErrorStatusCodes.Contains(response.StatusCode))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 5,
+      "name": "throws TooManyRequestsException (src/NzbDrone.Common/Http/HttpClient.cs:115)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:113",
+          "code": "(int)response.StatusCode == 429",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:106",
+          "code": "!request.SuppressHttpError && response.HasHttpError && (request.SuppressHttpErrorStatusCodes == null || !request.SuppressHttpErrorStatusCodes.Contains(response.StatusCode))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 6,
+      "name": "throws HttpException (src/NzbDrone.Common/Http/HttpClient.cs:119)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:122",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 7,
+      "name": "throws WebException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:133",
+          "code": "(OperationCanceledException ex) when (cts.IsCancellationRequested)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 8,
+      "name": "throws WebException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:213",
+          "case": "\"Range\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:98",
+          "code": "request.Headers != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 9,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:224",
+          "case": "\"Proxy-Connection\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:98",
+          "code": "request.Headers != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 10,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:28",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:165",
+          "code": "foreach (var interceptor in _requestInterceptors)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 11,
+      "name": "throws CloudFlareCaptchaException (src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:57",
+          "code": "values.Length > 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:52",
+          "code": "values == null || values.Length == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:76",
+          "code": "do … while (response.HasHttpRedirect)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:72",
+          "code": "request.AllowAutoRedirect && response.HasHttpRedirect",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 12,
+      "name": "throws ApplicationException (src/NzbDrone.Common/Http/HttpHeader.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:100",
+          "code": "xDoc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 13,
+      "name": "throws XmlException (src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:102)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:109",
+          "code": "xmlRoot == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:100",
+          "code": "xDoc == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 14,
+      "name": "throws XmlException (src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:111)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:100",
+          "code": "xDoc == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 15,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:100",
+          "code": "xDoc == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:35",
+          "code": "_capabilitiesCache.Get",
+          "kind": "cache-miss"
+        }
+      ],
+      "exit": 16,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:32",
+    "code": "public NewznabCapabilities GetCapabilities(NewznabSettings indexerSettings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.GetCapabilities(NzbDrone.Core.Indexers.Newznab.NewznabSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0ebe24b31582"
+    },
+    {
+      "n": 2,
+      "ref": "910b039a1c82"
+    },
+    {
+      "n": 3,
+      "ref": "be36e546d9f2"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c747d370359a"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "6bb131a840ec"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "1a5ff87617d9"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "754b520a0615"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "e430de0fe43a"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "c42a7c78e2f6"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "64288454ec9d"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "65a7804d52f6"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "1a9235eaff09"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "fe88719fe136"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "1ee59e019e33"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "b6e4ac001065"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "746839c073f1"
+    },
+    {
+      "from": 10,
+      "n": 17,
+      "ref": "a74109d7998c"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "5b7fa70c5513"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "9a6a2d8d8909"
+    },
+    {
+      "from": 17,
+      "n": 20,
+      "ref": "7a5ce8e90832"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "5e56f33bb9c9"
+    },
+    {
+      "from": 17,
+      "n": 22,
+      "ref": "8e0f488be221"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "1a241bb90a49"
+    },
+    {
+      "from": 22,
+      "n": 24,
+      "ref": "efb632c4bc39",
+      "sameAs": 23
+    },
+    {
+      "from": 22,
+      "n": 25,
+      "ref": "947ae424b122"
+    },
+    {
+      "from": 22,
+      "n": 26,
+      "ref": "c7034c2c3a30",
+      "sameAs": 25
+    },
+    {
+      "from": 17,
+      "n": 27,
+      "ref": "fb1a6c1014a3"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "9697993ee17f"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "772c73aa5707"
+    },
+    {
+      "from": 28,
+      "n": 30,
+      "ref": "fcc14028c594"
+    },
+    {
+      "from": 27,
+      "n": 31,
+      "ref": "ca3aaa81519f"
+    },
+    {
+      "from": 27,
+      "n": 32,
+      "ref": "0682c7e7b90d"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "dc8503726e5e",
+      "sameAs": 20
+    },
+    {
+      "from": 32,
+      "n": 34,
+      "ref": "076c08913d6c"
+    },
+    {
+      "from": 17,
+      "n": 35,
+      "ref": "7533ba253ba6"
+    },
+    {
+      "from": 17,
+      "n": 36,
+      "ref": "06e973e50c2a"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "22635e0f35e4"
+    },
+    {
+      "from": 17,
+      "n": 38,
+      "ref": "428e20e38734",
+      "sameAs": 36
+    },
+    {
+      "from": 10,
+      "n": 39,
+      "ref": "87ad789dde91"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "e5b1473516fd"
+    },
+    {
+      "from": 39,
+      "n": 41,
+      "ref": "e6927f548a9f"
+    },
+    {
+      "from": 39,
+      "n": 42,
+      "ref": "608654362f63"
+    },
+    {
+      "from": 39,
+      "n": 43,
+      "ref": "7690f4530960"
+    },
+    {
+      "from": 39,
+      "n": 44,
+      "ref": "3b69eb8ac546",
+      "sameAs": 42
+    },
+    {
+      "from": 10,
+      "n": 45,
+      "ref": "74a9a740f511"
+    },
+    {
+      "from": 45,
+      "n": 46,
+      "ref": "614bf3701bd7"
+    },
+    {
+      "from": 10,
+      "n": 47,
+      "ref": "3975e4c9b8c3"
+    },
+    {
+      "from": 7,
+      "n": 48,
+      "ref": "31ebf0eba6bd"
+    },
+    {
+      "from": 7,
+      "n": 49,
+      "ref": "28655a8a9e5a"
+    },
+    {
+      "from": 49,
+      "n": 50,
+      "ref": "58bf0931b9b8"
+    },
+    {
+      "from": 7,
+      "n": 51,
+      "ref": "8767d73a5b1f"
+    },
+    {
+      "from": 7,
+      "n": 52,
+      "ref": "54ab59509ec6"
+    },
+    {
+      "from": 7,
+      "n": 53,
+      "ref": "5cd19e7756d1"
+    },
+    {
+      "from": 7,
+      "n": 54,
+      "ref": "5694f864bf3f",
+      "sameAs": 10
+    },
+    {
+      "from": 3,
+      "n": 55,
+      "ref": "a6994bb03b9d"
+    },
+    {
+      "from": 3,
+      "n": 56,
+      "ref": "fa7b9d92044e"
+    },
+    {
+      "from": 56,
+      "n": 57,
+      "ref": "c314497bd231"
+    },
+    {
+      "from": 57,
+      "n": 58,
+      "ref": "6328a6359c0a"
+    },
+    {
+      "from": 58,
+      "n": 59,
+      "ref": "0c609c047f4c"
+    },
+    {
+      "from": 57,
+      "n": 60,
+      "ref": "8556be2dbb8e"
+    },
+    {
+      "from": 57,
+      "n": 61,
+      "ref": "026742ef000f",
+      "sameAs": 58
+    },
+    {
+      "from": 57,
+      "n": 62,
+      "ref": "8f13f3039098",
+      "sameAs": 58
+    },
+    {
+      "from": 57,
+      "n": 63,
+      "ref": "3be709156ba4",
+      "sameAs": 58
+    },
+    {
+      "from": 57,
+      "n": 64,
+      "ref": "c4ec6c721eae",
+      "sameAs": 58
+    },
+    {
+      "from": 57,
+      "n": 65,
+      "ref": "689ad4912286",
+      "sameAs": 58
+    },
+    {
+      "from": 56,
+      "n": 66,
+      "ref": "882c13a7a127"
+    },
+    {
+      "from": 56,
+      "n": 67,
+      "ref": "33a297a78dc6",
+      "sameAs": 57
+    },
+    {
+      "from": 3,
+      "n": 68,
+      "ref": "cdd214f1635a",
+      "sameAs": 57
+    },
+    {
+      "from": 3,
+      "n": 69,
+      "ref": "987f270dcdd0",
+      "sameAs": 57
+    },
+    {
+      "from": 3,
+      "n": 70,
+      "ref": "002a7136484d",
+      "sameAs": 57
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "fcbafea290c6",
+      "step": 35
+    },
+    {
+      "ref": "107133cb4040",
+      "step": 55
+    }
+  ],
+  "version": 8
+}

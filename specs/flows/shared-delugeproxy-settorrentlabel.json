@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Deluge",
+  "id": "shared-delugeproxy-settorrentlabel",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d4fc69fe33a8",
+      "step": 1
+    }
+  ],
+  "name": "DelugeProxy.SetTorrentLabel",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:203",
+    "code": "public void SetTorrentLabel(string hash, string label, DelugeSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.SetTorrentLabel(System.String,System.String,NzbDrone.Core.Download.Clients.Deluge.DelugeSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8269ddbd9cd6"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

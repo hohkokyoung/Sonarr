@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-truncate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "94b6b7e343dd",
+      "step": 1
+    }
+  ],
+  "name": "FileNameBuilder.Truncate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1221",
+    "code": "private string Truncate(string input, string formatter)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.Truncate(System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "39715d7427d8"
+    },
+    {
+      "n": 2,
+      "ref": "5343302177fc"
+    },
+    {
+      "n": 3,
+      "ref": "6f949f2ca59c"
+    },
+    {
+      "n": 4,
+      "ref": "6f949f2ca59c",
+      "sameAs": 3
+    },
+    {
+      "n": 5,
+      "ref": "7656256f6620"
+    },
+    {
+      "n": 6,
+      "ref": "9cc5dbadc0e1",
+      "sameAs": 5
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

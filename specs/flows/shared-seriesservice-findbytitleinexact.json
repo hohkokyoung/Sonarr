@@ -1,0 +1,106 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "shared-seriesservice-findbytitleinexact",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "899538d881b2",
+      "step": 1
+    },
+    {
+      "ref": "7abb161195b8",
+      "step": 3
+    },
+    {
+      "ref": "15d718a807ae",
+      "step": 4
+    },
+    {
+      "ref": "464a40fd9deb",
+      "step": 5
+    },
+    {
+      "ref": "f51bbadcdf6a",
+      "step": 6
+    },
+    {
+      "ref": "84c2c6e30473",
+      "step": 8
+    }
+  ],
+  "name": "SeriesService.FindByTitleInexact",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/SeriesService.cs:126",
+    "code": "public Series FindByTitleInexact(string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.SeriesService.FindByTitleInexact(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "195b78f372df"
+    },
+    {
+      "n": 2,
+      "ref": "5127d0fb6b83"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "24a6e45ce9aa"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "fea0fba0211a"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "868733087e35"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "fe65270330f8"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "60a3c0feec2a"
+    },
+    {
+      "n": 8,
+      "ref": "88fb99639197"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

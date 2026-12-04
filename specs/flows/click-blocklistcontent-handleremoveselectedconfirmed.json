@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "e1510aca1478",
+      "step": 1
+    },
+    {
+      "ref": "bd7b74b7e1ac",
+      "step": 7
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Activity/Blocklist",
+  "id": "click-blocklistcontent-handleremoveselectedconfirmed",
+  "inputs": [
+    "BlocklistBulkResource.Ids"
+  ],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "8f3b2567ec51",
+      "step": 7
+    }
+  ],
+  "name": "Remove Selected",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Activity/Blocklist/Blocklist.tsx:280",
+    "code": "onConfirm={handleRemoveSelectedConfirmed}",
+    "point": "ts|frontend/src/Activity/Blocklist/Blocklist.tsx#BlocklistContent.handleRemoveSelectedConfirmed",
+    "triggers": [
+      "ConfirmModal onConfirm (frontend/src/Activity/Blocklist/Blocklist.tsx:280)"
+    ],
+    "what": "ConfirmModal onConfirm"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7db503de2d27"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f4026ca1f9cf"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "e4f76a52bd93"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "311da19d75eb"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "5bd69850479b"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "646530764719"
+    },
+    {
+      "n": 7,
+      "ref": "cd01f9153028"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

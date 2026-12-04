@@ -1,0 +1,531 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "13d16d1ec742"
+    },
+    {
+      "ref": "de871d397303"
+    },
+    {
+      "ref": "956bb72ac686"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6b8db9bc412a",
+      "step": 10
+    },
+    {
+      "ref": "f35e0401fd5f",
+      "step": 10
+    },
+    {
+      "ref": "55524df72556",
+      "step": 10
+    },
+    {
+      "ref": "b582acdcd46e",
+      "step": 10
+    },
+    {
+      "ref": "955bc7c82e89",
+      "step": 10
+    },
+    {
+      "ref": "d18fd9cb6126",
+      "step": 11
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/NzbVortex",
+  "id": "shared-nzbvortexproxy-getqueue",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0e028e00c385",
+      "step": 1
+    },
+    {
+      "ref": "8006711e05a3",
+      "step": 3
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 5
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 6
+    },
+    {
+      "ref": "79337d141da8",
+      "step": 7
+    },
+    {
+      "ref": "528fb35888c6",
+      "step": 8
+    },
+    {
+      "ref": "60926efa37b0",
+      "step": 9
+    },
+    {
+      "ref": "e9374a3827e5",
+      "step": 12
+    },
+    {
+      "ref": "a4708ae8ff25",
+      "step": 13
+    },
+    {
+      "ref": "0b34dda84378",
+      "step": 14
+    },
+    {
+      "ref": "fd377fc5ccf8",
+      "step": 15
+    },
+    {
+      "ref": "5c042a4075d7",
+      "step": 17
+    },
+    {
+      "ref": "85312d8d0d7a",
+      "step": 19
+    },
+    {
+      "ref": "72678254e755",
+      "step": 23
+    },
+    {
+      "ref": "72678254e755",
+      "step": 24
+    },
+    {
+      "ref": "72678254e755",
+      "step": 25
+    },
+    {
+      "ref": "a2a8baed9b60",
+      "step": 26
+    },
+    {
+      "ref": "d0bb8a4c5cb6",
+      "step": 27
+    },
+    {
+      "ref": "1f651c383bed",
+      "step": 29
+    },
+    {
+      "ref": "68815d7eb0b6",
+      "step": 31
+    },
+    {
+      "ref": "4eda9ed217aa",
+      "step": 32
+    },
+    {
+      "ref": "d52805af4cb4",
+      "step": 33
+    },
+    {
+      "ref": "c555488bde91",
+      "step": 34
+    },
+    {
+      "ref": "a282f25c22ca",
+      "step": 35
+    },
+    {
+      "ref": "2589f2e62748",
+      "step": 37
+    },
+    {
+      "ref": "7e94623d9934",
+      "step": 39
+    },
+    {
+      "ref": "9869ed6d18fb",
+      "step": 40
+    },
+    {
+      "ref": "756284b37f26",
+      "step": 42
+    }
+  ],
+  "name": "NzbVortexProxy.GetQueue",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:150",
+          "code": "result.Result == NzbVortexResultType.NotLoggedIn",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:141",
+          "code": "result.Result == NzbVortexResultType.NotLoggedIn",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:158",
+          "code": "(JsonException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:162",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:168",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:166",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:168",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:166",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:205",
+          "code": "authResult.LoginResult == NzbVortexLoginResultType.Failed",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:183",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:129",
+          "code": "requiresAuthentication",
+          "kind": "if"
+        }
+      ],
+      "exit": 6,
+      "name": "throws NzbVortexAuthenticationException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:91",
+    "code": "public List<NzbVortexQueueItem> GetQueue(int doneLimit, NzbVortexSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexProxy.GetQueue(System.Int32,NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f58e818f2c89"
+    },
+    {
+      "n": 2,
+      "ref": "16d339ff8003"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "8aa0239e4325"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "054457e2c5db"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "47974d1dad41"
+    },
+    {
+      "n": 7,
+      "ref": "0e6c2319749b"
+    },
+    {
+      "n": 8,
+      "ref": "4687bf59d364"
+    },
+    {
+      "n": 9,
+      "ref": "ef5a0a3a092d"
+    },
+    {
+      "n": 10,
+      "ref": "8e6c4695f0b2"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "bc5dd2f6e132"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "dba52d76f752"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "fe113d856534"
+    },
+    {
+      "from": 11,
+      "n": 14,
+      "ref": "f77a238f0a4e"
+    },
+    {
+      "from": 11,
+      "n": 15,
+      "ref": "edc75916c261"
+    },
+    {
+      "from": 11,
+      "n": 16,
+      "ref": "347518aa5621",
+      "sameAs": 2
+    },
+    {
+      "from": 11,
+      "n": 17,
+      "ref": "ba75c7ca3804"
+    },
+    {
+      "from": 11,
+      "n": 18,
+      "ref": "17f4b438e69a"
+    },
+    {
+      "from": 11,
+      "n": 19,
+      "ref": "67e79977eed9"
+    },
+    {
+      "from": 11,
+      "n": 20,
+      "ref": "7ab07431e037"
+    },
+    {
+      "from": 11,
+      "n": 21,
+      "ref": "1f21c1ae40c0"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "9cdbb67f6dec"
+    },
+    {
+      "from": 11,
+      "n": 23,
+      "ref": "e8c1a5724b60"
+    },
+    {
+      "from": 11,
+      "n": 24,
+      "ref": "e8c1a5724b60"
+    },
+    {
+      "from": 11,
+      "n": 25,
+      "ref": "e8c1a5724b60"
+    },
+    {
+      "from": 11,
+      "n": 26,
+      "ref": "488339b45f37"
+    },
+    {
+      "from": 11,
+      "n": 27,
+      "ref": "b11ff49a9597"
+    },
+    {
+      "from": 11,
+      "n": 28,
+      "ref": "81cc0d8a5c85",
+      "sameAs": 2
+    },
+    {
+      "from": 11,
+      "n": 29,
+      "ref": "eddffd3d7d59"
+    },
+    {
+      "from": 11,
+      "n": 30,
+      "ref": "52693a224ee0"
+    },
+    {
+      "from": 11,
+      "n": 31,
+      "ref": "68d459ae4569"
+    },
+    {
+      "from": 11,
+      "n": 32,
+      "ref": "a0504dbe5e8b"
+    },
+    {
+      "from": 11,
+      "n": 33,
+      "ref": "649e37343b13"
+    },
+    {
+      "from": 10,
+      "n": 34,
+      "ref": "a616c2189b14"
+    },
+    {
+      "from": 10,
+      "n": 35,
+      "ref": "893fa2b1317d"
+    },
+    {
+      "from": 10,
+      "n": 36,
+      "ref": "77e05696ec78"
+    },
+    {
+      "from": 10,
+      "n": 37,
+      "ref": "9a505bcedfc4"
+    },
+    {
+      "from": 10,
+      "n": 38,
+      "ref": "e1163668e82b",
+      "sameAs": 11
+    },
+    {
+      "from": 10,
+      "n": 39,
+      "ref": "aade6a8795db"
+    },
+    {
+      "from": 10,
+      "n": 40,
+      "ref": "33f9b186fa1b"
+    },
+    {
+      "from": 10,
+      "n": 41,
+      "ref": "9436f3a81441"
+    },
+    {
+      "from": 10,
+      "n": 42,
+      "ref": "895d5298a5f2"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "ec19d9402038",
+      "step": 18
+    },
+    {
+      "ref": "b57f12103475",
+      "step": 30
+    },
+    {
+      "ref": "d0e1e4be0d49",
+      "step": 36
+    },
+    {
+      "ref": "448090937980",
+      "step": 41
+    }
+  ],
+  "version": 8
+}

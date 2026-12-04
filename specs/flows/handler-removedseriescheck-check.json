@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:23",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesUpdatedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-removedseriescheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "f5ceda66265d",
+      "step": 4
+    },
+    {
+      "ref": "edba14c75eaf",
+      "step": 5
+    },
+    {
+      "ref": "fe346d9cdb79",
+      "step": 6
+    },
+    {
+      "ref": "5f610ac6e68b",
+      "step": 7
+    }
+  ],
+  "name": "RemovedSeriesCheck.Check on NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:23",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.RemovedSeriesCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
+      "NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
+      "NzbDrone.Core.Tv.Events.SeriesRefreshCompleteEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesUpdatedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e0769b8edf37"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1e8caa65e556"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "353954bc36db"
+    },
+    {
+      "n": 4,
+      "ref": "e1662de04a30"
+    },
+    {
+      "n": 5,
+      "ref": "c835c856042b"
+    },
+    {
+      "n": 6,
+      "ref": "79598d5d8f1f"
+    },
+    {
+      "n": 7,
+      "ref": "ef65c7c16f40"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

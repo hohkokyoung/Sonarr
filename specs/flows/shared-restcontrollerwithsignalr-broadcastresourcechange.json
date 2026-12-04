@@ -1,0 +1,58 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Http/REST",
+  "id": "shared-restcontrollerwithsignalr-broadcastresourcechange",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "RestControllerWithSignalR.BroadcastResourceChange",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:93",
+    "code": "protected void BroadcastResourceChange(ModelAction action)",
+    "point": "Sonarr.Http|M:Sonarr.Http.REST.RestControllerWithSignalR`2.BroadcastResourceChange(NzbDrone.Core.Datastore.Events.ModelAction)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "abc951bc31c2"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3cf76a2301d0"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "f08ae0563084"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

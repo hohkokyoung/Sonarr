@@ -1,0 +1,2814 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "58918fa4fc18"
+    },
+    {
+      "ref": "01099d629b9f"
+    },
+    {
+      "ref": "3ac1ca8d3325"
+    },
+    {
+      "ref": "68a6c43624e1"
+    },
+    {
+      "ref": "f51e8fdf969d"
+    },
+    {
+      "ref": "d0ab22cc6b9d"
+    },
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 6
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 6
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 12
+    },
+    {
+      "ref": "4172a7584c7d",
+      "step": 18
+    },
+    {
+      "ref": "ae0b2a98b019",
+      "step": 18
+    },
+    {
+      "ref": "481254ea75a6",
+      "step": 18
+    },
+    {
+      "ref": "e0e85c87e30d",
+      "step": 32
+    },
+    {
+      "ref": "5716ec74db04",
+      "step": 32
+    },
+    {
+      "ref": "48cb304f8bff",
+      "step": 41
+    },
+    {
+      "ref": "a050e929245d",
+      "step": 41
+    },
+    {
+      "ref": "1ffcb476a87a",
+      "step": 41
+    },
+    {
+      "ref": "5a6dbfc0fc00",
+      "step": 41
+    },
+    {
+      "ref": "c246462c77c9",
+      "step": 41
+    },
+    {
+      "ref": "c72ca7f12e9f",
+      "step": 58
+    },
+    {
+      "ref": "312fc1194298",
+      "step": 67
+    },
+    {
+      "ref": "1fd629a8386e",
+      "step": 69
+    },
+    {
+      "ref": "fabc4214ad0e",
+      "step": 79
+    },
+    {
+      "ref": "892b8d8f7d7f",
+      "step": 79
+    },
+    {
+      "ref": "f2069d0d331d",
+      "step": 87
+    },
+    {
+      "ref": "40c79b8293b4",
+      "step": 96
+    },
+    {
+      "ref": "07dd120a866f",
+      "step": 98
+    },
+    {
+      "ref": "25623bcad56c",
+      "step": 142
+    },
+    {
+      "ref": "000e31e2903f",
+      "step": 143
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "24088a31bb18",
+      "step": 1
+    },
+    {
+      "ref": "d094cb55d3b0",
+      "step": 67
+    },
+    {
+      "ref": "786d04a235a0",
+      "step": 69
+    },
+    {
+      "ref": "71e5ef373744",
+      "step": 108
+    },
+    {
+      "ref": "71e5ef373744",
+      "step": 111
+    },
+    {
+      "ref": "8e50359ba7a4",
+      "step": 113
+    },
+    {
+      "ref": "afeba0508f71",
+      "step": 114
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 116
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 123
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 136
+    },
+    {
+      "ref": "8e50359ba7a4",
+      "step": 139
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 140
+    },
+    {
+      "ref": "975e28c79a99",
+      "step": 141
+    },
+    {
+      "ref": "140d930645ea",
+      "step": 149
+    },
+    {
+      "ref": "09748e981179",
+      "step": 150
+    },
+    {
+      "ref": "bf18d2b16f74",
+      "step": 176
+    },
+    {
+      "ref": "bf18d2b16f74",
+      "step": 177
+    },
+    {
+      "ref": "ef46a6076287",
+      "step": 179
+    },
+    {
+      "ref": "8cbc9dc3d90b",
+      "step": 179
+    },
+    {
+      "ref": "8ae4fb9f697b",
+      "step": 179
+    },
+    {
+      "ref": "ef46a6076287",
+      "step": 179
+    },
+    {
+      "ref": "8cbc9dc3d90b",
+      "step": 179
+    },
+    {
+      "ref": "8ae4fb9f697b",
+      "step": 179
+    },
+    {
+      "ref": "965e9621dd04",
+      "step": 179
+    },
+    {
+      "ref": "1ecd1391e9e3",
+      "step": 179
+    },
+    {
+      "ref": "b7eb0a0fc098",
+      "step": 179
+    },
+    {
+      "ref": "162746317705",
+      "step": 179
+    },
+    {
+      "ref": "803446306edc",
+      "step": 179
+    },
+    {
+      "ref": "fa47e9cd666a",
+      "step": 181
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/InteractiveImport/Interactive",
+  "id": "click-interactiveimportmodalcontentinner-handleconfirmdelete",
+  "inputs": [
+    "EpisodeFileListResource.EpisodeFileIds"
+  ],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "0b4f3a638644",
+      "step": 17
+    },
+    {
+      "ref": "588428b81e79",
+      "step": 19
+    },
+    {
+      "ref": "fa62b7e2cbeb",
+      "step": 20
+    },
+    {
+      "ref": "fe35e3a6b36d",
+      "step": 22
+    },
+    {
+      "ref": "7d1df5fc7ce6",
+      "step": 23
+    },
+    {
+      "ref": "384ceaff732b",
+      "step": 24
+    },
+    {
+      "ref": "48227a57b584",
+      "step": 25
+    },
+    {
+      "ref": "537a72cdc85e",
+      "step": 26
+    },
+    {
+      "ref": "9755b47fd899",
+      "step": 28
+    },
+    {
+      "ref": "21bce1336455",
+      "step": 29
+    },
+    {
+      "ref": "27c918d79471",
+      "step": 31
+    },
+    {
+      "ref": "b93db3c67fce",
+      "step": 34
+    },
+    {
+      "ref": "eb9e4a99f727",
+      "step": 36
+    },
+    {
+      "ref": "552f28bbd8be",
+      "step": 37
+    },
+    {
+      "ref": "73f841feccd2",
+      "step": 39
+    },
+    {
+      "ref": "15736a611200",
+      "step": 40
+    },
+    {
+      "ref": "d1f29bf1bc06",
+      "step": 42
+    },
+    {
+      "ref": "c93d151bf1da",
+      "step": 43
+    },
+    {
+      "ref": "6df5bde444a6",
+      "step": 44
+    },
+    {
+      "ref": "6064740c6690",
+      "step": 45
+    },
+    {
+      "ref": "f06c3b8d8f09",
+      "step": 47
+    },
+    {
+      "ref": "ed77fd8842dd",
+      "step": 56
+    },
+    {
+      "ref": "15ffd113521d",
+      "step": 57
+    },
+    {
+      "ref": "a7ffab7ed03a",
+      "step": 59
+    },
+    {
+      "ref": "753c97d50f41",
+      "step": 60
+    },
+    {
+      "ref": "3c4d2f1712b2",
+      "step": 61
+    },
+    {
+      "ref": "1a9734ce2d3d",
+      "step": 62
+    },
+    {
+      "ref": "9c4d63d1465c",
+      "step": 63
+    },
+    {
+      "ref": "6c524c58b0f6",
+      "step": 64
+    },
+    {
+      "ref": "c06d5ec57581",
+      "step": 65
+    },
+    {
+      "ref": "3d08032c4d0d",
+      "step": 88
+    },
+    {
+      "ref": "50caa23fb3a7",
+      "step": 89
+    },
+    {
+      "ref": "c8cda5cf91f4",
+      "step": 99
+    },
+    {
+      "ref": "3bf6cff6d1db",
+      "step": 101
+    },
+    {
+      "ref": "1feff0756cfc",
+      "step": 104
+    },
+    {
+      "ref": "21c522b3d52f",
+      "step": 105
+    },
+    {
+      "ref": "ea3a581b0cab",
+      "step": 106
+    },
+    {
+      "ref": "c83095e7473a",
+      "step": 120
+    },
+    {
+      "ref": "1debad5e1a1f",
+      "step": 121
+    },
+    {
+      "ref": "d612331a5639",
+      "step": 122
+    },
+    {
+      "ref": "34d5c957316d",
+      "step": 144
+    },
+    {
+      "ref": "a3ec483c0a02",
+      "step": 145
+    },
+    {
+      "ref": "d9f8c774c009",
+      "step": 146
+    },
+    {
+      "ref": "8fe4d866b07a",
+      "step": 147
+    },
+    {
+      "ref": "671f18baeeb5",
+      "step": 148
+    },
+    {
+      "ref": "2f1ff0e8ce33",
+      "step": 154
+    },
+    {
+      "ref": "995d5c28e5d6",
+      "step": 155
+    },
+    {
+      "ref": "3250d4ba53b1",
+      "step": 160
+    },
+    {
+      "ref": "196c3b99fd27",
+      "step": 166
+    },
+    {
+      "ref": "ae3b43798513",
+      "step": 167
+    },
+    {
+      "ref": "5a63fed4da1d",
+      "step": 169
+    },
+    {
+      "ref": "d8a170180c6e",
+      "step": 173
+    },
+    {
+      "ref": "e0d33bfa42fc",
+      "step": 174
+    },
+    {
+      "ref": "037613b09b0a",
+      "step": 179
+    },
+    {
+      "ref": "9c1c88004f84",
+      "step": 179
+    },
+    {
+      "ref": "b9d7ce96b2aa",
+      "step": 179
+    },
+    {
+      "ref": "ebe3caf115c4",
+      "step": 179
+    },
+    {
+      "ref": "21ac9851a239",
+      "step": 179
+    },
+    {
+      "ref": "06f55c9b0367",
+      "step": 179
+    },
+    {
+      "ref": "6a294693b9d9",
+      "step": 179
+    },
+    {
+      "ref": "2754dd230233",
+      "step": 179
+    },
+    {
+      "ref": "4341de42f54c",
+      "step": 179
+    },
+    {
+      "ref": "11b1cd2877b5",
+      "step": 179
+    },
+    {
+      "ref": "14b8077065ea",
+      "step": 179
+    },
+    {
+      "ref": "97e115b70c8f",
+      "step": 180
+    },
+    {
+      "ref": "af21357165ca",
+      "step": 181
+    },
+    {
+      "ref": "20b9c257022b",
+      "step": 182
+    }
+  ],
+  "name": "Delete Selected Episode Files",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 4,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:70)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 5,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:76)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89",
+          "code": "(Exception e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 6,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:92)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:100",
+          "code": "(IOException e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 7,
+      "name": "throws RecycleBinException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125",
+          "code": "(IOException e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 8,
+      "name": "throws RecycleBinException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 9,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:270)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 10,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:277)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:293",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 11,
+      "name": "throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:296)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 12,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:314)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:327",
+          "code": "mode.HasFlag(TransferMode.Copy)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:322",
+          "code": "createdHardlink",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:319",
+          "code": "mode.HasFlag(TransferMode.HardLink)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 13,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:333)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 14,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskProviderBase.cs:271)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:293",
+          "code": "File.Exists(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 15,
+      "name": "throws FileAlreadyExistsException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskProviderBase.cs:295)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:307",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 16,
+      "name": "throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Mono/Disk/DiskProvider.cs:311)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:382",
+          "code": "srcData[i] != dstData[i]",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:380",
+          "code": "for (var i = 0; i < checkLength; i++)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:363",
+          "code": "checkLength > 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 17,
+      "name": "throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Mono/Disk/DiskProvider.cs:386)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:269",
+          "code": "source.PathEquals(destination)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 18,
+      "name": "throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Mono/Disk/DiskProvider.cs:396)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:376",
+          "code": "overwrite",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:374",
+          "code": "_diskProvider.FileExists(targetPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:280",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:275",
+          "code": "mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 19,
+      "name": "throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:382)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:472",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:305",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:303",
+          "code": "sourcePath.GetParentPath() == targetPath.GetParentPath()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 20,
+      "name": "throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:479)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:496",
+          "code": "targetSize == originalSize",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:487",
+          "code": "targetSize == originalSize",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:305",
+          "code": "mode.HasFlag(TransferMode.Move)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:303",
+          "code": "sourcePath.GetParentPath() == targetPath.GetParentPath()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 21,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:501)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:458",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:348",
+          "code": "mode.HasFlag(TransferMode.Copy)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 22,
+      "name": "throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskTransferService.cs:461)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:251",
+          "code": "source.PathEquals(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:348",
+          "code": "mode.HasFlag(TransferMode.Copy)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:312",
+          "code": "sourcePath.IsParentPath(targetPath)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:273",
+          "code": "sourcePath.PathEquals(targetPath, StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:268",
+          "code": "sourcePath == targetPath",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:75",
+          "code": "string.IsNullOrWhiteSpace(recyclingBin)",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:79",
+          "code": "_diskProvider.FolderExists(series.Path) && _diskProvider.FileExists(fullPath)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:73",
+          "code": "_diskProvider.GetDirectories(rootFolder).Empty()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:67",
+          "code": "!_diskProvider.FolderExists(rootFolder)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:137",
+          "code": "foreach (var episodeFile in episodeFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "frontend/src/EpisodeFile/useEpisodeFiles.ts:68",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 23,
+      "name": "throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 (src/NzbDrone.Common/Disk/DiskProviderBase.cs:253)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:1089",
+    "code": "onConfirm={handleConfirmDelete}",
+    "point": "ts|frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx#InteractiveImportModalContentInner.handleConfirmDelete",
+    "triggers": [
+      "ConfirmModal onConfirm (frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:1089)"
+    ],
+    "what": "ConfirmModal onConfirm"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1ab1c0574901"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "199373532481"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "16dc82db37ab"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "b6265636ab1e"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "eda310bb141d"
+    },
+    {
+      "from": 3,
+      "n": 17,
+      "ref": "1e84a5c51329"
+    },
+    {
+      "from": 3,
+      "n": 18,
+      "ref": "b3bbfc788831"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "d02788df51a1"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "c20607e0ae09"
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "4c937e6ae374"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "1ade7632bd28"
+    },
+    {
+      "from": 21,
+      "n": 23,
+      "ref": "65e90e2cc5d5"
+    },
+    {
+      "from": 18,
+      "n": 24,
+      "ref": "5468af861a28"
+    },
+    {
+      "from": 18,
+      "n": 25,
+      "ref": "ada20f01073c"
+    },
+    {
+      "from": 18,
+      "n": 26,
+      "ref": "70533b335b98"
+    },
+    {
+      "from": 18,
+      "n": 27,
+      "ref": "ea0d0b31d1e7"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "c2a96a40247e"
+    },
+    {
+      "from": 27,
+      "n": 29,
+      "ref": "c50168ac0dbc"
+    },
+    {
+      "from": 18,
+      "n": 30,
+      "ref": "ea0d0b31d1e7",
+      "sameAs": 27
+    },
+    {
+      "from": 18,
+      "n": 31,
+      "ref": "a7c26999dcfe"
+    },
+    {
+      "from": 18,
+      "n": 32,
+      "ref": "7a40e14e6988"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "4067c75c7464"
+    },
+    {
+      "from": 32,
+      "n": 34,
+      "ref": "93cf59a91eac"
+    },
+    {
+      "from": 32,
+      "n": 35,
+      "ref": "1cb41085d423"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "567c6256fb2b"
+    },
+    {
+      "from": 35,
+      "n": 37,
+      "ref": "373f6df1a5dd"
+    },
+    {
+      "from": 35,
+      "n": 38,
+      "ref": "c3f2e9193b37"
+    },
+    {
+      "from": 32,
+      "n": 39,
+      "ref": "43885e2f0df8"
+    },
+    {
+      "from": 32,
+      "n": 40,
+      "ref": "91f2cb22f449"
+    },
+    {
+      "from": 32,
+      "n": 41,
+      "ref": "fe846e026708"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "1db895d17f4f"
+    },
+    {
+      "from": 41,
+      "n": 43,
+      "ref": "aa5ddfbe3c82"
+    },
+    {
+      "from": 41,
+      "n": 44,
+      "ref": "866f9b6901da"
+    },
+    {
+      "from": 41,
+      "n": 45,
+      "ref": "34c1e108fe9f"
+    },
+    {
+      "from": 41,
+      "n": 46,
+      "ref": "2b64e74eae08"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "ecd01378214b"
+    },
+    {
+      "from": 46,
+      "n": 48,
+      "ref": "ac37d32df729"
+    },
+    {
+      "from": 46,
+      "n": 49,
+      "ref": "8774b175ac94"
+    },
+    {
+      "from": 46,
+      "n": 50,
+      "ref": "1d0343307cb6",
+      "sameAs": 48
+    },
+    {
+      "from": 46,
+      "n": 51,
+      "ref": "b21d19087eb1"
+    },
+    {
+      "from": 51,
+      "n": 52,
+      "ref": "0c2e95d5c7dc"
+    },
+    {
+      "backTo": 52,
+      "from": 52,
+      "n": 53,
+      "ref": "2c9b599aa03f"
+    },
+    {
+      "from": 51,
+      "n": 54,
+      "ref": "21327768b399",
+      "sameAs": 52
+    },
+    {
+      "from": 41,
+      "n": 55,
+      "ref": "61f4e1f332af",
+      "sameAs": 46
+    },
+    {
+      "from": 41,
+      "n": 56,
+      "ref": "a10022a03a8e"
+    },
+    {
+      "from": 41,
+      "n": 57,
+      "ref": "f1ab71fa095e"
+    },
+    {
+      "from": 41,
+      "n": 58,
+      "ref": "cbb1c67eaaa7"
+    },
+    {
+      "from": 58,
+      "n": 59,
+      "ref": "8f32b9141b67"
+    },
+    {
+      "from": 58,
+      "n": 60,
+      "ref": "614cd9ce367a"
+    },
+    {
+      "from": 58,
+      "n": 61,
+      "ref": "1d8715ea3cdb"
+    },
+    {
+      "from": 58,
+      "n": 62,
+      "ref": "8cfab5df8d55"
+    },
+    {
+      "from": 58,
+      "n": 63,
+      "ref": "dde8011e3e36"
+    },
+    {
+      "from": 58,
+      "n": 64,
+      "ref": "cd1d530e4423"
+    },
+    {
+      "from": 58,
+      "n": 65,
+      "ref": "3651e46734b5"
+    },
+    {
+      "from": 58,
+      "n": 66,
+      "ref": "b34f415aff01"
+    },
+    {
+      "from": 58,
+      "n": 67,
+      "ref": "782451adac5b"
+    },
+    {
+      "from": 67,
+      "n": 68,
+      "ref": "afe58be354ca"
+    },
+    {
+      "from": 58,
+      "n": 69,
+      "ref": "156bfb460868"
+    },
+    {
+      "from": 69,
+      "n": 70,
+      "ref": "ced2c1fdcd1d"
+    },
+    {
+      "from": 69,
+      "n": 71,
+      "ref": "70371996f351"
+    },
+    {
+      "from": 69,
+      "n": 72,
+      "ref": "70371996f351"
+    },
+    {
+      "from": 69,
+      "n": 73,
+      "ref": "f65add9d9a71"
+    },
+    {
+      "from": 69,
+      "n": 74,
+      "ref": "3f30f3f62c83"
+    },
+    {
+      "from": 69,
+      "n": 75,
+      "ref": "01fd4b208b88"
+    },
+    {
+      "from": 69,
+      "n": 76,
+      "ref": "af5d6888a27c"
+    },
+    {
+      "from": 69,
+      "n": 77,
+      "ref": "9c4a27d0e4ab"
+    },
+    {
+      "from": 69,
+      "n": 78,
+      "ref": "7b215804c9a0"
+    },
+    {
+      "from": 69,
+      "n": 79,
+      "ref": "7e24bd970bce"
+    },
+    {
+      "from": 79,
+      "n": 80,
+      "ref": "a7ff6de91b82"
+    },
+    {
+      "from": 79,
+      "n": 81,
+      "ref": "732f032674cb"
+    },
+    {
+      "from": 79,
+      "n": 82,
+      "ref": "6d60ae52f26d"
+    },
+    {
+      "from": 79,
+      "n": 83,
+      "ref": "e13b5a2412bb",
+      "sameAs": 67
+    },
+    {
+      "from": 79,
+      "n": 84,
+      "ref": "97fde6509a46"
+    },
+    {
+      "from": 84,
+      "n": 85,
+      "ref": "2b45179f7b33"
+    },
+    {
+      "from": 79,
+      "n": 86,
+      "ref": "de97bcf276f0"
+    },
+    {
+      "from": 41,
+      "n": 87,
+      "ref": "95946aa59733"
+    },
+    {
+      "from": 87,
+      "n": 88,
+      "ref": "2f6fb22894f9"
+    },
+    {
+      "from": 87,
+      "n": 89,
+      "ref": "e1c44e0bd8d8"
+    },
+    {
+      "from": 41,
+      "n": 90,
+      "ref": "be35f6da3763",
+      "sameAs": 58
+    },
+    {
+      "from": 41,
+      "n": 91,
+      "ref": "04106df978bc"
+    },
+    {
+      "from": 91,
+      "n": 92,
+      "ref": "2fd64bd7dd1d"
+    },
+    {
+      "from": 91,
+      "n": 93,
+      "ref": "664404652049",
+      "sameAs": 58
+    },
+    {
+      "from": 41,
+      "n": 94,
+      "ref": "b4e563e41e2d",
+      "sameAs": 48
+    },
+    {
+      "from": 41,
+      "n": 95,
+      "ref": "b4e563e41e2d",
+      "sameAs": 48
+    },
+    {
+      "from": 41,
+      "n": 96,
+      "ref": "127f421fa1e3"
+    },
+    {
+      "from": 96,
+      "n": 97,
+      "ref": "84d64d92c3ba",
+      "sameAs": 58
+    },
+    {
+      "from": 96,
+      "n": 98,
+      "ref": "c4f726ba7bcb"
+    },
+    {
+      "from": 98,
+      "n": 99,
+      "ref": "cedb04ebdb20"
+    },
+    {
+      "from": 98,
+      "n": 100,
+      "ref": "09a6b47b9bd6",
+      "sameAs": 92
+    },
+    {
+      "from": 98,
+      "n": 101,
+      "ref": "90a11296291e"
+    },
+    {
+      "from": 96,
+      "n": 102,
+      "ref": "a00996256755"
+    },
+    {
+      "from": 102,
+      "n": 103,
+      "ref": "dd39eca95dc7",
+      "sameAs": 92
+    },
+    {
+      "from": 102,
+      "n": 104,
+      "ref": "67016639c876"
+    },
+    {
+      "from": 102,
+      "n": 105,
+      "ref": "3e438df6aafb"
+    },
+    {
+      "from": 41,
+      "n": 106,
+      "ref": "ad6951744976"
+    },
+    {
+      "from": 41,
+      "n": 107,
+      "ref": "702cb807b4fe",
+      "sameAs": 87
+    },
+    {
+      "from": 41,
+      "n": 108,
+      "ref": "f4145f6e39c6"
+    },
+    {
+      "from": 108,
+      "n": 109,
+      "ref": "edbe0d622722"
+    },
+    {
+      "from": 108,
+      "n": 110,
+      "ref": "796e8abcbb49"
+    },
+    {
+      "from": 41,
+      "n": 111,
+      "ref": "1c31baf0ca80"
+    },
+    {
+      "from": 111,
+      "n": 112,
+      "ref": "4732c0f27d44"
+    },
+    {
+      "from": 41,
+      "n": 113,
+      "ref": "b777039ce8f1"
+    },
+    {
+      "from": 113,
+      "n": 114,
+      "ref": "8a355ab5fb1e"
+    },
+    {
+      "from": 114,
+      "n": 115,
+      "ref": "786f3995b845"
+    },
+    {
+      "from": 113,
+      "n": 116,
+      "ref": "e431c4640d76"
+    },
+    {
+      "from": 116,
+      "n": 117,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 116,
+      "n": 118,
+      "ref": "f207dee02f8a",
+      "sameAs": 115
+    },
+    {
+      "from": 116,
+      "n": 119,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 119,
+      "n": 120,
+      "ref": "3259d3beea07"
+    },
+    {
+      "from": 113,
+      "n": 121,
+      "ref": "17dd3cc95706"
+    },
+    {
+      "from": 113,
+      "n": 122,
+      "ref": "55146ac54ba1"
+    },
+    {
+      "from": 41,
+      "n": 123,
+      "ref": "3cd50be0d866"
+    },
+    {
+      "from": 123,
+      "n": 124,
+      "ref": "bacbfb2dea9d"
+    },
+    {
+      "from": 124,
+      "n": 125,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 125,
+      "n": 126,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 125,
+      "n": 127,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 125,
+      "n": 128,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 128,
+      "n": 129,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 128,
+      "n": 130,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 128,
+      "n": 131,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 128,
+      "n": 132,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 128,
+      "n": 133,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 128,
+      "n": 134,
+      "ref": "481147ec029d"
+    },
+    {
+      "from": 123,
+      "n": 135,
+      "ref": "bde8effc4f13",
+      "sameAs": 113
+    },
+    {
+      "from": 41,
+      "n": 136,
+      "ref": "0a6c82025ba1"
+    },
+    {
+      "from": 136,
+      "n": 137,
+      "ref": "c2161bc51d62"
+    },
+    {
+      "from": 136,
+      "n": 138,
+      "ref": "d92295ba9607",
+      "sameAs": 113
+    },
+    {
+      "from": 41,
+      "n": 139,
+      "ref": "a410df4a666e",
+      "sameAs": 113
+    },
+    {
+      "from": 41,
+      "n": 140,
+      "ref": "0934c6bb0498",
+      "sameAs": 123
+    },
+    {
+      "from": 41,
+      "n": 141,
+      "ref": "be9bd0d88fb9",
+      "sameAs": 136
+    },
+    {
+      "from": 41,
+      "n": 142,
+      "ref": "488b596ad4f4"
+    },
+    {
+      "from": 142,
+      "n": 143,
+      "ref": "578baa7c1976"
+    },
+    {
+      "from": 143,
+      "n": 144,
+      "ref": "9ef8e9b04ca7"
+    },
+    {
+      "from": 143,
+      "n": 145,
+      "ref": "ee3cafbc1ce6"
+    },
+    {
+      "from": 143,
+      "n": 146,
+      "ref": "90db874c24ef"
+    },
+    {
+      "from": 143,
+      "n": 147,
+      "ref": "a241e08670d5"
+    },
+    {
+      "from": 143,
+      "n": 148,
+      "ref": "640502474601"
+    },
+    {
+      "from": 143,
+      "n": 149,
+      "ref": "abd06cf5b4bd",
+      "sameAs": 84
+    },
+    {
+      "from": 143,
+      "n": 150,
+      "ref": "1565cca12de0"
+    },
+    {
+      "from": 150,
+      "n": 151,
+      "ref": "efa3eb75d3aa"
+    },
+    {
+      "from": 150,
+      "n": 152,
+      "ref": "e6f1c6ebb855"
+    },
+    {
+      "from": 150,
+      "n": 153,
+      "ref": "e6f1c6ebb855"
+    },
+    {
+      "from": 150,
+      "n": 154,
+      "ref": "465e5545c099"
+    },
+    {
+      "from": 150,
+      "n": 155,
+      "ref": "972580280c57"
+    },
+    {
+      "from": 150,
+      "n": 156,
+      "ref": "473cdc261883"
+    },
+    {
+      "from": 150,
+      "n": 157,
+      "ref": "2a381e86f49a"
+    },
+    {
+      "from": 150,
+      "n": 158,
+      "ref": "e191c53bea5f"
+    },
+    {
+      "from": 150,
+      "n": 159,
+      "ref": "dbc8afb43e0e"
+    },
+    {
+      "from": 150,
+      "n": 160,
+      "ref": "9feaba6c7647"
+    },
+    {
+      "from": 150,
+      "n": 161,
+      "ref": "2afd91bb4cd4",
+      "sameAs": 79
+    },
+    {
+      "from": 150,
+      "n": 162,
+      "ref": "28636f9c7b74",
+      "sameAs": 84
+    },
+    {
+      "from": 142,
+      "n": 163,
+      "ref": "f028d15901c4",
+      "sameAs": 98
+    },
+    {
+      "from": 142,
+      "n": 164,
+      "ref": "5741323a3b54"
+    },
+    {
+      "from": 164,
+      "n": 165,
+      "ref": "71bead19f0fa",
+      "sameAs": 92
+    },
+    {
+      "from": 164,
+      "n": 166,
+      "ref": "85d0b5d35997"
+    },
+    {
+      "from": 164,
+      "n": 167,
+      "ref": "7bd14e03b626"
+    },
+    {
+      "from": 41,
+      "n": 168,
+      "ref": "52a862c928ba",
+      "sameAs": 142
+    },
+    {
+      "from": 41,
+      "n": 169,
+      "ref": "320e3ceca323"
+    },
+    {
+      "from": 41,
+      "n": 170,
+      "ref": "45fe51d95816",
+      "sameAs": 96
+    },
+    {
+      "from": 32,
+      "n": 171,
+      "ref": "2a2832cdafbd"
+    },
+    {
+      "from": 171,
+      "n": 172,
+      "ref": "b66f8e552b08"
+    },
+    {
+      "from": 172,
+      "n": 173,
+      "ref": "7f8664073393"
+    },
+    {
+      "from": 172,
+      "n": 174,
+      "ref": "699d7feaef68"
+    },
+    {
+      "from": 18,
+      "n": 175,
+      "ref": "0a94dc4a23e6"
+    },
+    {
+      "from": 175,
+      "n": 176,
+      "ref": "b5f15376715f"
+    },
+    {
+      "from": 175,
+      "n": 177,
+      "ref": "6aefa1858703"
+    },
+    {
+      "from": 175,
+      "n": 178,
+      "ref": "ea0987be2148"
+    },
+    {
+      "from": 175,
+      "n": 179,
+      "ref": "2af087c57191"
+    },
+    {
+      "from": 175,
+      "n": 180,
+      "ref": "06ac20800fce"
+    },
+    {
+      "from": 18,
+      "n": 181,
+      "ref": "3c584dd20a46"
+    },
+    {
+      "from": 18,
+      "n": 182,
+      "ref": "788911857fc9"
+    },
+    {
+      "from": 3,
+      "n": 183,
+      "ref": "80d1ce630dc4"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

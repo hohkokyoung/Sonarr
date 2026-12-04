@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-folderwritable",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a58d0f2fda2a",
+      "step": 1
+    },
+    {
+      "ref": "44b7b95156b2",
+      "step": 2
+    },
+    {
+      "ref": "1981d29e320c",
+      "step": 4
+    },
+    {
+      "ref": "9bd9de2860b4",
+      "step": 5
+    }
+  ],
+  "name": "DiskProviderBase.FolderWritable",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:129",
+    "code": "public bool FolderWritable(string path)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.FolderWritable(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "df581a18a8fa"
+    },
+    {
+      "n": 2,
+      "ref": "d01db6a7e4c5"
+    },
+    {
+      "n": 3,
+      "ref": "4a7618200ee8"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "12a351a6a1bf"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "d82b706e83ae"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "68dfa04fb9fc"
+    },
+    {
+      "n": 7,
+      "ref": "f4c335dd7d3b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

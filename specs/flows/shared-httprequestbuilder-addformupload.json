@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "299ad5fe1fb0"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "36024c530b04"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httprequestbuilder-addformupload",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "HttpRequestBuilder.AddFormUpload",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:381",
+          "code": "Method != HttpMethod.Post",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:379",
+    "code": "public virtual HttpRequestBuilder AddFormUpload(string name, string fileName, byte[] data, string contentType = \"application/octet-stream\")",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpRequestBuilder.AddFormUpload(System.String,System.String,System.Byte[],System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

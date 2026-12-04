@@ -1,0 +1,386 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "281da9f15c16"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "60d48f4e385f"
+    },
+    {
+      "ref": "62e58d934f5b"
+    },
+    {
+      "ref": "756d6649a455"
+    },
+    {
+      "ref": "c37288de59a7",
+      "step": 1
+    },
+    {
+      "ref": "379f7c0f33d1",
+      "step": 1
+    },
+    {
+      "ref": "80d54cc1e8a7",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-processrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "eaf3ed4e149d",
+      "step": 2
+    },
+    {
+      "ref": "e1b08e95089a",
+      "step": 3
+    },
+    {
+      "ref": "0c9d5decb025",
+      "step": 4
+    },
+    {
+      "ref": "7ae7dde74d7f",
+      "step": 5
+    },
+    {
+      "ref": "acc333a50f3c",
+      "step": 6
+    },
+    {
+      "ref": "c722d28a04d8",
+      "step": 7
+    },
+    {
+      "ref": "9863813a5d89",
+      "step": 8
+    },
+    {
+      "ref": "bb7fb6133b95",
+      "step": 9
+    },
+    {
+      "ref": "6e193484ffe0",
+      "step": 13
+    },
+    {
+      "ref": "49d7fbbfa7f6",
+      "step": 14
+    },
+    {
+      "ref": "9fab6c7f6eb5",
+      "step": 17
+    },
+    {
+      "ref": "6ea64751dfe5",
+      "step": 18
+    },
+    {
+      "ref": "566724a49db7",
+      "step": 21
+    },
+    {
+      "ref": "cedf7892479b",
+      "step": 22
+    },
+    {
+      "ref": "79e15106073d",
+      "step": 24
+    }
+  ],
+  "name": "UTorrentProxy.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:217",
+          "code": "ex.Response.StatusCode == HttpStatusCode.BadRequest || ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:215",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:229)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:234",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:232",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:236)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:234",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:232",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:239)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:272",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:270",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:252",
+          "code": "cookies == null || authToken == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:275)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:272",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:270",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:252",
+          "code": "cookies == null || authToken == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:278)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:280",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:252",
+          "code": "cookies == null || authToken == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 6,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:282)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:204",
+    "code": "public UTorrentResponse ProcessRequest(HttpRequestBuilder requestBuilder, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d947e7a1cb0a"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d2749fa90423"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "c695d2daec4b"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "27ceda6b1caf"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "4335fd4b71ea"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "47f26c38f2ee"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "76ec4dd69d0a"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "754ab0a4d59d"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "db9f94d394b5"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "17751ab806b4"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "c918920fae03"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "0e175301ee7a"
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "bf5ea7fbbf35"
+    },
+    {
+      "from": 1,
+      "n": 14,
+      "ref": "94467508a5da"
+    },
+    {
+      "from": 1,
+      "n": 15,
+      "ref": "c58bb868cf10"
+    },
+    {
+      "from": 1,
+      "n": 16,
+      "ref": "92f38131d4b0"
+    },
+    {
+      "n": 17,
+      "ref": "e578d07858cf"
+    },
+    {
+      "n": 18,
+      "ref": "9daed8b3a4f1"
+    },
+    {
+      "n": 19,
+      "ref": "bc62ff279078"
+    },
+    {
+      "n": 20,
+      "ref": "6c86d6885b74",
+      "sameAs": 1
+    },
+    {
+      "n": 21,
+      "ref": "e38dc2d4cd5d"
+    },
+    {
+      "n": 22,
+      "ref": "05a6bf0f7ee8"
+    },
+    {
+      "n": 23,
+      "ref": "3110aa7b491d"
+    },
+    {
+      "n": 24,
+      "ref": "2f5b499eef91"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "6cb5c7c1f2ab",
+      "step": 10
+    },
+    {
+      "ref": "e9050992bf90",
+      "step": 19
+    },
+    {
+      "ref": "37237b6321ad",
+      "step": 23
+    }
+  ],
+  "version": 8
+}

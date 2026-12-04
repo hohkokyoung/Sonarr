@@ -1,0 +1,163 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6d76c8ef4ef6"
+    },
+    {
+      "ref": "797ce6c5d8e2"
+    },
+    {
+      "ref": "9caf6e717130"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Flood",
+  "id": "shared-floodproxy-handlerequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a53be8d147e9",
+      "step": 1
+    },
+    {
+      "ref": "24d8d79fac4c",
+      "step": 3
+    },
+    {
+      "ref": "e94984849c70",
+      "step": 8
+    }
+  ],
+  "name": "FloodProxy.HandleRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:80",
+          "code": "",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:63",
+    "code": "private HttpResponse HandleRequest(HttpRequest request, FloodSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Flood.FloodProxy.HandleRequest(NzbDrone.Common.Http.HttpRequest,NzbDrone.Core.Download.Clients.Flood.FloodSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6d3d278059be"
+    },
+    {
+      "n": 2,
+      "ref": "542e1010e9b6"
+    },
+    {
+      "n": 3,
+      "ref": "ee08af56c7b4"
+    },
+    {
+      "n": 4,
+      "ref": "bb9b3620926a"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "8567fb0ec2ef"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "8f177bacdad0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "0e9025e3e143"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b451e94bc910",
+      "step": 2
+    }
+  ],
+  "version": 8
+}

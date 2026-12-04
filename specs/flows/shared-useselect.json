@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6df72448b96c"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/App/Select",
+  "id": "shared-useselect",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useSelect",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/App/Select/SelectContext.tsx:30",
+          "code": "context === undefined",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws Error (frontend/src/App/Select/SelectContext.tsx:31)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/App/Select/SelectContext.tsx:27",
+    "code": "export function useSelect<T extends SelectStoreModel<Id>>() {",
+    "point": "ts|frontend/src/App/Select/SelectContext.tsx#useSelect",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

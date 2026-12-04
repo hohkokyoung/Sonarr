@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:136",
+    "code": "public void Handle(EpisodeImportedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Api.V3/Episodes",
+  "id": "handler-episodecontrollerwithsignalr-handle-3",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "550dd25eac88",
+      "step": 1
+    }
+  ],
+  "name": "EpisodeControllerWithSignalR.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V3/Episodes/EpisodeControllerWithSignalR.cs:136",
+    "code": "public void Handle(EpisodeImportedEvent message)",
+    "point": "Sonarr.Api.V3|M:Sonarr.Api.V3.Episodes.EpisodeControllerWithSignalR.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fa0934555741"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

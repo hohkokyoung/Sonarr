@@ -1,0 +1,388 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fc984a3fc527",
+      "step": 7
+    },
+    {
+      "ref": "0862fe585b2e",
+      "step": 21
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "f547ee4f5685",
+      "step": 25
+    },
+    {
+      "ref": "a96248efa3dd",
+      "step": 26
+    },
+    {
+      "ref": "f47a29c2b9d0",
+      "step": 27
+    },
+    {
+      "ref": "3844cddcdcf9",
+      "step": 28
+    }
+  ],
+  "handled": [],
+  "home": "src/Sonarr.Api.V5/CustomFormats",
+  "id": "shared-customformatspecificationschemamapper-toschema",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "adfb3acb7a23",
+      "step": 2
+    },
+    {
+      "ref": "bc8b3a87226b",
+      "step": 3
+    },
+    {
+      "ref": "537bc98970fd",
+      "step": 9
+    },
+    {
+      "ref": "7790f569332b",
+      "step": 10
+    },
+    {
+      "ref": "c79a922f7c01",
+      "step": 12
+    },
+    {
+      "ref": "2fc63ed257e1",
+      "step": 13
+    },
+    {
+      "ref": "03e3a419fcda",
+      "step": 15
+    },
+    {
+      "ref": "350da7c2eda5",
+      "step": 16
+    },
+    {
+      "ref": "af4b8d2f73be",
+      "step": 20
+    },
+    {
+      "ref": "f4386bc08826",
+      "step": 22
+    },
+    {
+      "ref": "a090a1d88d11",
+      "step": 23
+    }
+  ],
+  "name": "CustomFormatSpecificationSchemaMapper.ToSchema",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:56",
+          "code": "attribute == null && isRequired",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentException (src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:256",
+          "code": "typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:218",
+          "code": "selectOptions.IsEnum",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:150",
+          "code": "fieldAttribute.SelectOptionsProviderAction.IsNotNullOrWhiteSpace()",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:148",
+          "code": "fieldAttribute.Type is FieldType.Select or FieldType.TagSelect",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:115",
+          "code": "propertyInfo.PropertyType.IsSimpleType()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:112",
+          "code": "foreach (var property in GetProperties(type))",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NotSupportedException (src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatSpecificationSchema.cs:21",
+    "code": "public static CustomFormatSpecificationSchema ToSchema(this ICustomFormatSpecification model)",
+    "point": "Sonarr.Api.V5|M:Sonarr.Api.V5.CustomFormats.CustomFormatSpecificationSchemaMapper.ToSchema(NzbDrone.Core.CustomFormats.ICustomFormatSpecification)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6a8d6ed13712"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3f7814f16b70"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b1a2bd843d42"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "8d5e434fe2c7"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "a74f26d49f60"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9d908038f951"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "dc9527f2d65a"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "922c07d108aa"
+    },
+    {
+      "from": 5,
+      "n": 9,
+      "ref": "956db732549c"
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "67740991ec5d"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "dc5488433cd9"
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "777552aa0bc3"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "1af7270674cd"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "8b07ac826303",
+      "sameAs": 11
+    },
+    {
+      "from": 5,
+      "n": 15,
+      "ref": "883842bb3333"
+    },
+    {
+      "from": 5,
+      "n": 16,
+      "ref": "26fa530723d1"
+    },
+    {
+      "from": 5,
+      "n": 17,
+      "ref": "cce20f811f8b",
+      "sameAs": 11
+    },
+    {
+      "from": 5,
+      "n": 18,
+      "ref": "f5321c230df2"
+    },
+    {
+      "from": 5,
+      "n": 19,
+      "ref": "12f558b5f3d3"
+    },
+    {
+      "from": 5,
+      "n": 20,
+      "ref": "e22ad8dc9032"
+    },
+    {
+      "from": 5,
+      "n": 21,
+      "ref": "d95b08f795d8"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "7d07c6edd893"
+    },
+    {
+      "from": 21,
+      "n": 23,
+      "ref": "bd6ade250d7f"
+    },
+    {
+      "from": 21,
+      "n": 24,
+      "ref": "250915cf4703",
+      "sameAs": 11
+    },
+    {
+      "from": 21,
+      "n": 25,
+      "ref": "0f043be02fe4"
+    },
+    {
+      "from": 21,
+      "n": 26,
+      "ref": "30c154b82781"
+    },
+    {
+      "from": 21,
+      "n": 27,
+      "ref": "0427ec703d5c"
+    },
+    {
+      "from": 21,
+      "n": 28,
+      "ref": "889bf7ccb8c1"
+    },
+    {
+      "from": 5,
+      "n": 29,
+      "ref": "6428bb9a4f69",
+      "sameAs": 19
+    },
+    {
+      "from": 5,
+      "n": 30,
+      "ref": "a5b3136686fa"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "32b99b529155"
+    },
+    {
+      "from": 30,
+      "n": 32,
+      "ref": "47490ff616ac"
+    },
+    {
+      "from": 30,
+      "n": 33,
+      "ref": "3f092019bd14"
+    },
+    {
+      "from": 30,
+      "n": 34,
+      "ref": "bbe78ba9da48",
+      "sameAs": 31
+    },
+    {
+      "from": 30,
+      "n": 35,
+      "ref": "5aea09066dff",
+      "sameAs": 32
+    },
+    {
+      "from": 30,
+      "n": 36,
+      "ref": "77ede401ff75",
+      "sameAs": 33
+    },
+    {
+      "from": 30,
+      "n": 37,
+      "ref": "c4a32b2cfbed"
+    },
+    {
+      "from": 5,
+      "n": 38,
+      "ref": "85a821def8dc",
+      "sameAs": 18
+    },
+    {
+      "backTo": 5,
+      "from": 5,
+      "n": 39,
+      "ref": "a6109dfbacd0"
+    },
+    {
+      "from": 1,
+      "n": 40,
+      "ref": "3d0384f52087"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

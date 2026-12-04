@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-setstate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "99fa55a0919d",
+      "step": 1
+    },
+    {
+      "ref": "99fa55a0919d",
+      "step": 2
+    },
+    {
+      "ref": "deda2bb9f8cc",
+      "step": 3
+    },
+    {
+      "ref": "085bb2a86eb4",
+      "step": 4
+    }
+  ],
+  "name": "UTorrentProxy.SetState",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:181",
+    "code": "public void SetState(string hash, UTorrentState state, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.SetState(System.String,NzbDrone.Core.Download.Clients.UTorrent.UTorrentState,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c0e0580c7ca0"
+    },
+    {
+      "n": 2,
+      "ref": "c0e0580c7ca0"
+    },
+    {
+      "n": 3,
+      "ref": "1417cecffc1f"
+    },
+    {
+      "n": 4,
+      "ref": "2e80738eb3be"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

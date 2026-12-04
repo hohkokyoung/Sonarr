@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "c58abef5b6a4"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e1af388fbd68"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Validation",
+  "id": "shared-nzbdronevalidationextensions-throwonerror",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "NzbDroneValidationExtensions.ThrowOnError",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Validation/NzbDroneValidationExtensions.cs:19",
+          "code": "!result.IsValid",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ValidationException (src/NzbDrone.Core/Validation/NzbDroneValidationExtensions.cs:21)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Validation/NzbDroneValidationExtensions.cs:17",
+    "code": "public static void ThrowOnError(this NzbDroneValidationResult result)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Validation.NzbDroneValidationExtensions.ThrowOnError(NzbDrone.Core.Validation.NzbDroneValidationResult)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

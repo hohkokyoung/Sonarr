@@ -1,0 +1,892 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [
+    "Alert",
+    "Button",
+    "CheckInput",
+    "ConfirmModal",
+    "ErrorBoundary",
+    "Form",
+    "FormInput",
+    "FormInputGroupProvider",
+    "FormInputHelpText",
+    "FormLabel",
+    "FormRow",
+    "FormRowProvider",
+    "Icon",
+    "IconButton",
+    "InternalOverflowItem",
+    "Link",
+    "LoadingIndicator",
+    "Menu",
+    "MenuButton",
+    "MenuContent",
+    "MenuItem",
+    "Modal",
+    "ModalBody",
+    "ModalContent",
+    "ModalFooter",
+    "ModalHeader",
+    "MoreButton",
+    "Overflow",
+    "OverflowMenuItemEntry",
+    "PageContent",
+    "PageContentBody",
+    "PageHeading",
+    "PageToolbar",
+    "PageToolbarButton",
+    "PageToolbarOverflowMenuItem",
+    "RelativeDateCell",
+    "Scroller",
+    "SortableHandle",
+    "SortableHandleButton",
+    "SpinnerButton",
+    "SpinnerIcon",
+    "Table",
+    "TableBody",
+    "TableHeader",
+    "TableHeaderCell",
+    "TableOptionsButton",
+    "TableOptionsColumn",
+    "TableOptionsModal",
+    "TableOptionsModalWrapper",
+    "TableRow",
+    "TableRowCell",
+    "TableSelectAllHeaderCell",
+    "TextInput",
+    "ToolbarItem",
+    "ToolbarItemButtonMode",
+    "ToolbarItemChildrenMode",
+    "ToolbarMenuButton"
+  ],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 27
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 27
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 33
+    },
+    {
+      "ref": "73ad2f4b313c",
+      "step": 67
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "1a1149d67396",
+      "step": 43
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/App",
+  "id": "screen-opens-system-backups",
+  "inputs": [],
+  "kind": "screen-opens",
+  "links": [
+    {
+      "ref": "be779c2f849b",
+      "step": 10
+    },
+    {
+      "ref": "7779c94ea0d8",
+      "step": 11
+    },
+    {
+      "ref": "4d4c27f40746",
+      "step": 13
+    },
+    {
+      "ref": "d8d1058fb5ed",
+      "step": 14
+    },
+    {
+      "ref": "91188a1a4b7d",
+      "step": 15
+    },
+    {
+      "ref": "e785be43cbf5",
+      "step": 44
+    },
+    {
+      "ref": "3c806e4a5468",
+      "step": 45
+    },
+    {
+      "ref": "f3ba45a89650",
+      "step": 46
+    },
+    {
+      "ref": "2e5d01570363",
+      "step": 47
+    },
+    {
+      "ref": "2e5d01570363",
+      "step": 48
+    },
+    {
+      "ref": "3e7b7a447695",
+      "step": 49
+    },
+    {
+      "ref": "a70a771eda46",
+      "step": 50
+    },
+    {
+      "ref": "1a44570df434",
+      "step": 54
+    },
+    {
+      "ref": "c18f72c00bb4",
+      "step": 55
+    },
+    {
+      "ref": "be136ebaed71",
+      "step": 56
+    },
+    {
+      "ref": "6189458cd72f",
+      "step": 57
+    },
+    {
+      "ref": "a9413d45f5e5",
+      "step": 58
+    },
+    {
+      "ref": "0ebf666798df",
+      "step": 59
+    },
+    {
+      "ref": "4b58c071bdc3",
+      "step": 73
+    },
+    {
+      "ref": "b51a31b5c50d",
+      "step": 80
+    },
+    {
+      "ref": "667ce8b677fc",
+      "step": 81
+    },
+    {
+      "ref": "638f6f6e0d75",
+      "step": 82
+    },
+    {
+      "ref": "7a2e27e6cf53",
+      "step": 89
+    },
+    {
+      "ref": "7dd337feda18",
+      "step": 92
+    },
+    {
+      "ref": "05af9f3d3aa6",
+      "step": 93
+    },
+    {
+      "ref": "52d99923c2b6",
+      "step": 95
+    },
+    {
+      "ref": "ff6b9faf090c",
+      "step": 97
+    },
+    {
+      "ref": "69fcf7f296f2",
+      "step": 98
+    },
+    {
+      "ref": "e60a4fd03372",
+      "step": 99
+    },
+    {
+      "ref": "c8b7d9d3c0b0",
+      "step": 100
+    },
+    {
+      "ref": "d3c6e2bb3695",
+      "step": 101
+    },
+    {
+      "ref": "9e6b4d24dfdb",
+      "step": 102
+    }
+  ],
+  "name": "Backups (/system/backups)",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/System/Backup/useBackups.ts:92",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/System/Backup/RestoreBackupModal.tsx:19",
+          "case": "Modal draws nothing otherwise; here isOpen=isOpen",
+          "code": "isOpen",
+          "kind": "drawn"
+        }
+      ],
+      "exit": 4,
+      "name": "throws Error (frontend/src/System/Backup/useBackups.ts:93)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/App/AppRoutes.tsx:152",
+    "code": "<Route path=\"/system/backups\" element={<Backups />} />",
+    "point": "page:tsconfig.json|/system/backups",
+    "triggers": [
+      "/system/backups"
+    ],
+    "what": "the screen opens"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f09a8cc94412"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "4fce8a68d63f"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "e02b0ec2a6b3"
+    },
+    {
+      "n": 4,
+      "ref": "f340315d8c29"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "c6c133c40bca"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "0a7e8991066e"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "fd37e7cc7ba8"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "e4cb03f01d1c"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "0b39e051c346"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "d4c56f91ce3f"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "4fa6c68452ac"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "fa46a136b02c"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "8afd43dfe4c5"
+    },
+    {
+      "from": 7,
+      "n": 14,
+      "ref": "4e121c072b99"
+    },
+    {
+      "from": 7,
+      "n": 15,
+      "ref": "62b15b6de107"
+    },
+    {
+      "from": 6,
+      "n": 16,
+      "ref": "32d8eb6828eb"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "832a1cb4a28c"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "3502b81d78c1"
+    },
+    {
+      "from": 6,
+      "n": 19,
+      "ref": "177a3103dd67"
+    },
+    {
+      "n": 20,
+      "ref": "ae35625bca3a"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "0474d1213558"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "0c7e8e83ffef"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "7ad6abd2cbd4"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "c72718c97366"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 25,
+      "n": 27,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 27,
+      "n": 29,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 27,
+      "n": 30,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 27,
+      "n": 31,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 27,
+      "n": 32,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 25,
+      "n": 33,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 25,
+      "n": 34,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 25,
+      "n": 35,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 24,
+      "n": 36,
+      "ref": "bf123b69303d"
+    },
+    {
+      "from": 24,
+      "n": 37,
+      "ref": "b01fb3c0897b"
+    },
+    {
+      "from": 24,
+      "n": 38,
+      "ref": "b938705c3a35"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "0f1de75a2c48"
+    },
+    {
+      "n": 40,
+      "ref": "c313e9646ec8"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "201ab323d3ec"
+    },
+    {
+      "n": 42,
+      "ref": "3f5c40d45d9b"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "d0db8f0ffcfa",
+      "sameAs": 4
+    },
+    {
+      "n": 44,
+      "ref": "e7b4ad74fc96"
+    },
+    {
+      "n": 45,
+      "ref": "64ddf8ffc7f3"
+    },
+    {
+      "n": 46,
+      "ref": "b3c3a6afd8ba"
+    },
+    {
+      "n": 47,
+      "ref": "65a95b530b7e"
+    },
+    {
+      "n": 48,
+      "ref": "65a95b530b7e"
+    },
+    {
+      "n": 49,
+      "ref": "52150c025e0d"
+    },
+    {
+      "n": 50,
+      "ref": "1b396eba3b0f"
+    },
+    {
+      "n": 51,
+      "ref": "078ff73aadbe"
+    },
+    {
+      "from": 51,
+      "n": 52,
+      "ref": "bcafebdc30a7"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "feb55bd9c177"
+    },
+    {
+      "from": 51,
+      "n": 54,
+      "ref": "835e5974c53f"
+    },
+    {
+      "from": 51,
+      "n": 55,
+      "ref": "71b4659f6810"
+    },
+    {
+      "from": 51,
+      "n": 56,
+      "ref": "9800dcbecd80"
+    },
+    {
+      "from": 51,
+      "n": 57,
+      "ref": "8e1022b54525"
+    },
+    {
+      "from": 51,
+      "n": 58,
+      "ref": "bca8392e6f11"
+    },
+    {
+      "from": 51,
+      "n": 59,
+      "ref": "15e2bb39521e"
+    },
+    {
+      "from": 51,
+      "n": 60,
+      "ref": "fa9541c8aaa0"
+    },
+    {
+      "from": 60,
+      "n": 61,
+      "ref": "ce99c2c9993a"
+    },
+    {
+      "from": 61,
+      "n": 62,
+      "ref": "f9643cdc793a"
+    },
+    {
+      "from": 62,
+      "n": 63,
+      "ref": "68a1b1eeaded"
+    },
+    {
+      "from": 63,
+      "n": 64,
+      "ref": "27c030b27d7b"
+    },
+    {
+      "from": 61,
+      "n": 65,
+      "ref": "66c73aa854c9"
+    },
+    {
+      "from": 65,
+      "n": 66,
+      "ref": "7a3f412549df"
+    },
+    {
+      "from": 61,
+      "n": 67,
+      "ref": "7f9a5b8cdb2b"
+    },
+    {
+      "from": 67,
+      "n": 68,
+      "ref": "80c21a99cc70"
+    },
+    {
+      "from": 67,
+      "n": 69,
+      "ref": "db6810805293"
+    },
+    {
+      "from": 61,
+      "n": 70,
+      "ref": "3a7531e57e7b"
+    },
+    {
+      "from": 70,
+      "n": 71,
+      "ref": "cf618c45fc20"
+    },
+    {
+      "from": 61,
+      "n": 72,
+      "ref": "f9bb29d5818c",
+      "sameAs": 40
+    },
+    {
+      "from": 61,
+      "n": 73,
+      "ref": "a25cd941440e"
+    },
+    {
+      "from": 61,
+      "n": 74,
+      "ref": "63295e1b33c3"
+    },
+    {
+      "from": 74,
+      "n": 75,
+      "ref": "ab2ba2e1fb71"
+    },
+    {
+      "from": 75,
+      "n": 76,
+      "ref": "6fccc19c1109"
+    },
+    {
+      "from": 75,
+      "n": 77,
+      "ref": "fff241a86a97"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "e65a6151cf36"
+    },
+    {
+      "from": 78,
+      "n": 79,
+      "ref": "3b9411ddcdbc"
+    },
+    {
+      "from": 78,
+      "n": 80,
+      "ref": "b51e51ee2e22"
+    },
+    {
+      "from": 80,
+      "n": 81,
+      "ref": "e42177fc209c"
+    },
+    {
+      "from": 80,
+      "n": 82,
+      "ref": "7b9f60073c8c"
+    },
+    {
+      "from": 80,
+      "n": 83,
+      "ref": "aa2236987d5b"
+    },
+    {
+      "from": 78,
+      "n": 84,
+      "ref": "8adc30105cf0"
+    },
+    {
+      "from": 78,
+      "n": 85,
+      "ref": "bc9d49295290"
+    },
+    {
+      "from": 78,
+      "n": 86,
+      "ref": "3b4481aa3d3f",
+      "sameAs": 76
+    },
+    {
+      "from": 78,
+      "n": 87,
+      "ref": "efa05e8130f7",
+      "sameAs": 76
+    },
+    {
+      "from": 61,
+      "n": 88,
+      "ref": "f764a6f7bbfe"
+    },
+    {
+      "from": 61,
+      "n": 89,
+      "ref": "2306d668da44"
+    },
+    {
+      "from": 61,
+      "n": 90,
+      "ref": "254df639f104"
+    },
+    {
+      "from": 90,
+      "n": 91,
+      "ref": "908b192f3b11"
+    },
+    {
+      "from": 91,
+      "n": 92,
+      "ref": "92ad2627d263"
+    },
+    {
+      "from": 61,
+      "n": 93,
+      "ref": "0486e6424b0f"
+    },
+    {
+      "from": 61,
+      "n": 94,
+      "ref": "14540875aed0",
+      "sameAs": 90
+    },
+    {
+      "from": 61,
+      "n": 95,
+      "ref": "52b43541a47e"
+    },
+    {
+      "from": 61,
+      "n": 96,
+      "ref": "3900ed8964d9",
+      "sameAs": 90
+    },
+    {
+      "from": 61,
+      "n": 97,
+      "ref": "8c7c753032dc"
+    },
+    {
+      "from": 61,
+      "n": 98,
+      "ref": "3757faa2460d"
+    },
+    {
+      "from": 61,
+      "n": 99,
+      "ref": "e7e1c7a936ae"
+    },
+    {
+      "from": 61,
+      "n": 100,
+      "ref": "1ea313517d75"
+    },
+    {
+      "from": 51,
+      "n": 101,
+      "ref": "e3391212e378"
+    },
+    {
+      "from": 51,
+      "n": 102,
+      "ref": "0522636a33f4"
+    },
+    {
+      "n": 103,
+      "ref": "d444a78d39b5",
+      "sameAs": 60
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "00e06bd61d79",
+      "step": 68
+    },
+    {
+      "ref": "0d69a09ef8b7",
+      "step": 83
+    },
+    {
+      "ref": "64a175eb5c36",
+      "step": 84
+    }
+  ],
+  "version": 8
+}

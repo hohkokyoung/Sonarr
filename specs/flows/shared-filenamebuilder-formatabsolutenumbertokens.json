@@ -1,0 +1,58 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-formatabsolutenumbertokens",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "FileNameBuilder.FormatAbsoluteNumberTokens",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:943",
+    "code": "private string FormatAbsoluteNumberTokens(string basePattern, string formatPattern, List<Episode> episodes)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.FormatAbsoluteNumberTokens(System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Tv.Episode})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "73de62028a86"
+    },
+    {
+      "n": 2,
+      "ref": "e8e4fc48e830"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "252aa38972f0",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

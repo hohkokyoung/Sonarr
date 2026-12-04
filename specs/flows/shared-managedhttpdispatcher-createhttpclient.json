@@ -1,0 +1,137 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "e793ee2e8a7e",
+      "step": 9
+    },
+    {
+      "ref": "1f74dfb2cfcf",
+      "step": 12
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http/Dispatchers",
+  "id": "shared-managedhttpdispatcher-createhttpclient",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "4de47ef3f43a",
+      "step": 2
+    },
+    {
+      "ref": "17b64370d482",
+      "step": 4
+    },
+    {
+      "ref": "68f17af43f28",
+      "step": 7
+    },
+    {
+      "ref": "68f17af43f28",
+      "step": 8
+    },
+    {
+      "ref": "ff8212073c80",
+      "step": 11
+    }
+  ],
+  "name": "ManagedHttpDispatcher.CreateHttpClient",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:148",
+    "code": "protected virtual System.Net.Http.HttpClient CreateHttpClient(HttpProxySettings proxySettings)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.CreateHttpClient(NzbDrone.Common.Http.Proxy.HttpProxySettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "dc8503726e5e"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5e56f33bb9c9"
+    },
+    {
+      "n": 3,
+      "ref": "501bdb2de7b8"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "ba7b5897c7d6"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "a76b34c655ca"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "87e64439ebc4"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "6826d27b138e"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "6826d27b138e"
+    },
+    {
+      "from": 3,
+      "n": 9,
+      "ref": "698380f835f4"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "7b31ea0f4466"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "a2ccc6200fe5"
+    },
+    {
+      "from": 3,
+      "n": 12,
+      "ref": "1926f2763410"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "ae604bf786a0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

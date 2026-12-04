@@ -1,0 +1,140 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-addtorrentdownloadformparameters",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8c6f558a4b72",
+      "step": 1
+    },
+    {
+      "ref": "6a985b7528b0",
+      "step": 2
+    },
+    {
+      "ref": "af21060f3e81",
+      "step": 4
+    },
+    {
+      "ref": "360eacdb073b",
+      "step": 5
+    },
+    {
+      "ref": "42ed84baa714",
+      "step": 6
+    },
+    {
+      "ref": "833ee77fdff7",
+      "step": 7
+    },
+    {
+      "ref": "c5b80118fc5e",
+      "step": 8
+    },
+    {
+      "ref": "7210511b0fc6",
+      "step": 9
+    },
+    {
+      "ref": "26e6217508ab",
+      "step": 10
+    },
+    {
+      "ref": "37d0d49f35fb",
+      "step": 11
+    },
+    {
+      "ref": "624bb4bc3bd1",
+      "step": 12
+    }
+  ],
+  "name": "QBittorrentProxyV2.AddTorrentDownloadFormParameters",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:261",
+    "code": "private void AddTorrentDownloadFormParameters(HttpRequestBuilder request, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.AddTorrentDownloadFormParameters(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "738a9463e80b"
+    },
+    {
+      "n": 2,
+      "ref": "27104e5931a5"
+    },
+    {
+      "n": 3,
+      "ref": "32f7137339c7"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "b78d9c17b613"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "d8da21aae05d"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "cb8699ae5593"
+    },
+    {
+      "n": 7,
+      "ref": "1464ec4e3b3e"
+    },
+    {
+      "n": 8,
+      "ref": "002f2f4eaee0"
+    },
+    {
+      "n": 9,
+      "ref": "371befcf96a7"
+    },
+    {
+      "n": 10,
+      "ref": "2e0f7cbf06d6"
+    },
+    {
+      "n": 11,
+      "ref": "baf1c277bac6"
+    },
+    {
+      "n": 12,
+      "ref": "ddea7f69fcb1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

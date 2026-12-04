@@ -1,0 +1,257 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "7344a7c1e08a"
+    },
+    {
+      "ref": "4603373f0323"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ecbb5822ce75",
+      "step": 1
+    },
+    {
+      "ref": "477cc0c15fe0",
+      "step": 1
+    },
+    {
+      "ref": "170ed64dbea5",
+      "step": 1
+    },
+    {
+      "ref": "fd22eff9a506",
+      "step": 1
+    },
+    {
+      "ref": "17526620a38d",
+      "step": 1
+    },
+    {
+      "ref": "87b7b6a99a2a",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies",
+  "id": "shared-diskstationproxybase-processrequest-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d8bef2f5963e",
+      "step": 2
+    },
+    {
+      "ref": "874e9965463f",
+      "step": 3
+    },
+    {
+      "ref": "34e42c517f20",
+      "step": 5
+    },
+    {
+      "ref": "4d0d992a8d33",
+      "step": 7
+    }
+  ],
+  "name": "DiskStationProxyBase.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:83",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:89",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:87",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:89",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:87",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:116",
+          "code": "responseContent.Error.Code == 105",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:112",
+          "code": "responseContent.Error.SessionError",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:103",
+          "code": "responseContent.Success",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:99",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:103",
+          "code": "responseContent.Success",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:99",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:99",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "else"
+        }
+      ],
+      "exit": 6,
+      "name": "throws HttpException (src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:62",
+    "code": "protected DiskStationResponse<T> ProcessRequest<T>(HttpRequestBuilder requestBuilder,",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DiskStationProxyBase.ProcessRequest``1(NzbDrone.Common.Http.HttpRequestBuilder,System.String,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "77d1d6504c89"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1afe2fb37560"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "dee3d7fd7dc9"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "3f9a1be9e7ce"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "d4b9537a78f7"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "61e7633231b5"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "324fd74060cf"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "7a3735765172"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "92656e0c9c16",
+      "step": 4
+    }
+  ],
+  "version": 8
+}

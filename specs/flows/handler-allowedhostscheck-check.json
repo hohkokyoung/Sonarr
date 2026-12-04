@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:25",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-allowedhostscheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "30291452f81b",
+      "step": 3
+    },
+    {
+      "ref": "d5baa269def5",
+      "step": 4
+    }
+  ],
+  "name": "AllowedHostsCheck.Check on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/AllowedHostsCheck.cs:25",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.AllowedHostsCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+      "NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "468753088dc6"
+    },
+    {
+      "n": 2,
+      "ref": "767072f770ee"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "15bb8e38dad9"
+    },
+    {
+      "n": 4,
+      "ref": "e8595ba9e812"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

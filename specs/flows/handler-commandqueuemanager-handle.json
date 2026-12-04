@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:276",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Messaging/Commands",
+  "id": "handler-commandqueuemanager-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "6bc7cd341b6d",
+      "step": 2
+    }
+  ],
+  "name": "CommandQueueManager.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:276",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Messaging.Commands.CommandQueueManager.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3a07b7da2627"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "a85beaa0b0cc"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "3ada7c04bb17"
+    },
+    {
+      "n": 4,
+      "ref": "25bca80b51f1"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "b2fdd35f42c2"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "31c3e350a34c"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "02de038a24d1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

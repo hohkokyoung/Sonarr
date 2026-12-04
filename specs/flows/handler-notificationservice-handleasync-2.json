@@ -1,0 +1,904 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Notifications/NotificationService.cs:552",
+    "code": "public void HandleAsync(HealthCheckCompleteEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "39dba6b5837a"
+    },
+    {
+      "ref": "1e7f19cc06c3"
+    },
+    {
+      "ref": "f897827811d6"
+    },
+    {
+      "ref": "86901224d928"
+    },
+    {
+      "ref": "be05f7664d22"
+    },
+    {
+      "ref": "24a68feeea2a"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "d66401c84bae",
+      "step": 3
+    },
+    {
+      "ref": "8ea08d0a3681",
+      "step": 4
+    },
+    {
+      "ref": "7606e8d118ff",
+      "step": 33
+    },
+    {
+      "ref": "ce05cf585f5a",
+      "step": 84
+    }
+  ],
+  "handled": [
+    {
+      "ref": "a0f6c1adaa23",
+      "step": 5
+    },
+    {
+      "ref": "f54e4b4068b1",
+      "step": 35
+    },
+    {
+      "ref": "2c15c9d447c7",
+      "step": 52
+    },
+    {
+      "ref": "c5ad38d5bd8f",
+      "step": 52
+    },
+    {
+      "ref": "e41e2f7c32f0",
+      "step": 52
+    },
+    {
+      "ref": "23e4e206d5b7",
+      "step": 52
+    },
+    {
+      "ref": "3f014afaabe0",
+      "step": 56
+    },
+    {
+      "ref": "d207483647ca",
+      "step": 63
+    },
+    {
+      "ref": "816ce8fdfe5e",
+      "step": 95
+    },
+    {
+      "ref": "528b0b9c0b90",
+      "step": 95
+    }
+  ],
+  "home": "src/NzbDrone.Core/Notifications",
+  "id": "handler-notificationservice-handleasync-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "f86540fb945b",
+      "step": 2
+    },
+    {
+      "ref": "90728fc3f84f",
+      "step": 6
+    },
+    {
+      "ref": "671095a23923",
+      "step": 7
+    },
+    {
+      "ref": "514af849a212",
+      "step": 10
+    },
+    {
+      "ref": "514af849a212",
+      "step": 11
+    },
+    {
+      "ref": "514af849a212",
+      "step": 12
+    },
+    {
+      "ref": "514af849a212",
+      "step": 13
+    },
+    {
+      "ref": "73c3fcc3e06d",
+      "step": 14
+    },
+    {
+      "ref": "cce467f60eea",
+      "step": 17
+    },
+    {
+      "ref": "aa228bbc932d",
+      "step": 19
+    },
+    {
+      "ref": "d75c13e2b66e",
+      "step": 22
+    },
+    {
+      "ref": "7864117eda1e",
+      "step": 25
+    },
+    {
+      "ref": "4e1ea7c64aab",
+      "step": 27
+    },
+    {
+      "ref": "e6294ffa3762",
+      "step": 28
+    },
+    {
+      "ref": "f74de867e412",
+      "step": 30
+    },
+    {
+      "ref": "09bb0943db61",
+      "step": 36
+    },
+    {
+      "ref": "e94984849c70",
+      "step": 42
+    },
+    {
+      "ref": "8aaef010cad0",
+      "step": 43
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 44
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 45
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 46
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 47
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 48
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 49
+    },
+    {
+      "ref": "6c4af8ad651c",
+      "step": 50
+    },
+    {
+      "ref": "1336ee2c02f3",
+      "step": 51
+    },
+    {
+      "ref": "e03979bf9dd9",
+      "step": 53
+    },
+    {
+      "ref": "ca8b30e68388",
+      "step": 54
+    },
+    {
+      "ref": "d711afb90d0c",
+      "step": 57
+    },
+    {
+      "ref": "9dab106dbf83",
+      "step": 58
+    },
+    {
+      "ref": "3b3bc17588a6",
+      "step": 59
+    },
+    {
+      "ref": "1e719d68ab50",
+      "step": 60
+    },
+    {
+      "ref": "70e40a7ebf8a",
+      "step": 61
+    },
+    {
+      "ref": "225cc07f174f",
+      "step": 62
+    },
+    {
+      "ref": "603eaab02e33",
+      "step": 69
+    },
+    {
+      "ref": "07ea0b3a6e95",
+      "step": 70
+    },
+    {
+      "ref": "1ea492787d83",
+      "step": 72
+    },
+    {
+      "ref": "b5f74a359691",
+      "step": 73
+    },
+    {
+      "ref": "d250a6bc322d",
+      "step": 74
+    },
+    {
+      "ref": "518539b15b8d",
+      "step": 75
+    },
+    {
+      "ref": "602936cd3c7b",
+      "step": 80
+    },
+    {
+      "ref": "3de973805c7e",
+      "step": 90
+    },
+    {
+      "ref": "ac5a0f35850f",
+      "step": 91
+    },
+    {
+      "ref": "80936059f6bb",
+      "step": 92
+    },
+    {
+      "ref": "029024cd5816",
+      "step": 93
+    },
+    {
+      "ref": "32987d6f7276",
+      "step": 96
+    },
+    {
+      "ref": "dcfbe730eebb",
+      "step": 97
+    },
+    {
+      "ref": "7ef39d85f551",
+      "step": 102
+    },
+    {
+      "ref": "5aacf2fc51eb",
+      "step": 106
+    }
+  ],
+  "name": "NotificationService.HandleAsync on NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/NotificationService.cs:552",
+    "code": "public void HandleAsync(HealthCheckCompleteEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.NotificationService.HandleAsync(NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent)",
+    "triggers": [
+      "NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent"
+    ],
+    "what": "handles NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b3894cdf6a40"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "c47966f77ccd"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "3a4c1f26e0e1"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "53e02bb9a6b8"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "bf1887b5e8a5"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9374e11491b2"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "845fe34fe95c"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "1a0911763106"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "5035c955a13e"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "6a779e76a15d"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "6a779e76a15d"
+    },
+    {
+      "from": 9,
+      "n": 12,
+      "ref": "6a779e76a15d"
+    },
+    {
+      "from": 9,
+      "n": 13,
+      "ref": "6a779e76a15d"
+    },
+    {
+      "from": 9,
+      "n": 14,
+      "ref": "ee537da366ea"
+    },
+    {
+      "from": 9,
+      "n": 15,
+      "ref": "c0de77c3c81a"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "37a18f6039d5"
+    },
+    {
+      "from": 15,
+      "n": 17,
+      "ref": "e32d5a72b89c"
+    },
+    {
+      "from": 9,
+      "n": 18,
+      "ref": "acc5682bed7c"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "49205b7dd6ef"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "16d4643d466d"
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "b0f8d615c629"
+    },
+    {
+      "from": 8,
+      "n": 22,
+      "ref": "8bab54cffcc7"
+    },
+    {
+      "from": 8,
+      "n": 23,
+      "ref": "f868981a54b4"
+    },
+    {
+      "from": 8,
+      "n": 24,
+      "ref": "3baa47688e98"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "22cbdad9e765"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "3cd5453c29ca",
+      "sameAs": 15
+    },
+    {
+      "from": 24,
+      "n": 27,
+      "ref": "e55696dac5f9"
+    },
+    {
+      "from": 24,
+      "n": 28,
+      "ref": "07fea98eedf3"
+    },
+    {
+      "from": 24,
+      "n": 29,
+      "ref": "03107a0c7554"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "c6af760640b4"
+    },
+    {
+      "from": 29,
+      "n": 31,
+      "ref": "2b3c848c4dee"
+    },
+    {
+      "from": 29,
+      "n": 32,
+      "ref": "833b5f4bc2ed",
+      "sameAs": 21
+    },
+    {
+      "from": 1,
+      "n": 33,
+      "ref": "5ed8f14219ce"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "d254facac4e2",
+      "sameAs": 5
+    },
+    {
+      "from": 33,
+      "n": 35,
+      "ref": "b50c0d0fd050"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "787d451b009b"
+    },
+    {
+      "from": 35,
+      "n": 37,
+      "ref": "972b3ae8a886"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "cfc539ade5cb"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "a86103d0e8cb"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "0ad76bc8d1d4"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 40,
+      "n": 42,
+      "ref": "0e9025e3e143"
+    },
+    {
+      "from": 39,
+      "n": 43,
+      "ref": "aaa0dcebfa25"
+    },
+    {
+      "from": 39,
+      "n": 44,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 39,
+      "n": 45,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 39,
+      "n": 46,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 39,
+      "n": 47,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 39,
+      "n": 48,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 39,
+      "n": 49,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 39,
+      "n": 50,
+      "ref": "a3520668455a"
+    },
+    {
+      "from": 39,
+      "n": 51,
+      "ref": "7915a8ee4ff9"
+    },
+    {
+      "from": 38,
+      "n": 52,
+      "ref": "94c42a263833"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "3511341d9d25"
+    },
+    {
+      "from": 52,
+      "n": 54,
+      "ref": "0bd5b147fedf"
+    },
+    {
+      "from": 52,
+      "n": 55,
+      "ref": "c05d076e76c6"
+    },
+    {
+      "from": 38,
+      "n": 56,
+      "ref": "b9d361b4f8ff"
+    },
+    {
+      "from": 56,
+      "n": 57,
+      "ref": "f05bad841716"
+    },
+    {
+      "from": 56,
+      "n": 58,
+      "ref": "9046a36c761a"
+    },
+    {
+      "from": 56,
+      "n": 59,
+      "ref": "eb695c8adc84"
+    },
+    {
+      "from": 56,
+      "n": 60,
+      "ref": "9e82df15dba6"
+    },
+    {
+      "from": 38,
+      "n": 61,
+      "ref": "f90365b3f5c3"
+    },
+    {
+      "from": 38,
+      "n": 62,
+      "ref": "cc35bdd4bda2"
+    },
+    {
+      "from": 35,
+      "n": 63,
+      "ref": "b6d167ad190d"
+    },
+    {
+      "from": 35,
+      "n": 64,
+      "ref": "0071c69a7abf"
+    },
+    {
+      "from": 64,
+      "n": 65,
+      "ref": "b42af0e0607d"
+    },
+    {
+      "from": 65,
+      "n": 66,
+      "ref": "97d43b531695",
+      "sameAs": 39
+    },
+    {
+      "from": 65,
+      "n": 67,
+      "ref": "615a92b44634",
+      "sameAs": 52
+    },
+    {
+      "from": 65,
+      "n": 68,
+      "ref": "390438208213",
+      "sameAs": 56
+    },
+    {
+      "from": 65,
+      "n": 69,
+      "ref": "868f5db0a407"
+    },
+    {
+      "from": 65,
+      "n": 70,
+      "ref": "b9a511463045"
+    },
+    {
+      "from": 35,
+      "n": 71,
+      "ref": "6332fe96b10b"
+    },
+    {
+      "from": 71,
+      "n": 72,
+      "ref": "18e2d184c374"
+    },
+    {
+      "from": 71,
+      "n": 73,
+      "ref": "c3c03f024c36"
+    },
+    {
+      "from": 71,
+      "n": 74,
+      "ref": "4e63461d1b80"
+    },
+    {
+      "from": 71,
+      "n": 75,
+      "ref": "7bceb70bb5a4"
+    },
+    {
+      "from": 71,
+      "n": 76,
+      "ref": "52b7ac853f43"
+    },
+    {
+      "from": 76,
+      "n": 77,
+      "ref": "8007808a17e9"
+    },
+    {
+      "from": 76,
+      "n": 78,
+      "ref": "083667cac6b4"
+    },
+    {
+      "from": 78,
+      "n": 79,
+      "ref": "1a7054dcb98b",
+      "sameAs": 39
+    },
+    {
+      "from": 78,
+      "n": 80,
+      "ref": "02c9b1754d3b"
+    },
+    {
+      "from": 78,
+      "n": 81,
+      "ref": "b0fd322656fd",
+      "sameAs": 52
+    },
+    {
+      "from": 78,
+      "n": 82,
+      "ref": "40a455b6f68c",
+      "sameAs": 56
+    },
+    {
+      "from": 71,
+      "n": 83,
+      "ref": "f60054cdd2f0",
+      "sameAs": 76
+    },
+    {
+      "from": 1,
+      "n": 84,
+      "ref": "82185cd94bdb"
+    },
+    {
+      "from": 84,
+      "n": 85,
+      "ref": "7fe442923475",
+      "sameAs": 5
+    },
+    {
+      "from": 84,
+      "n": 86,
+      "ref": "900b3c65c416"
+    },
+    {
+      "from": 86,
+      "n": 87,
+      "ref": "1d08aba990d8"
+    },
+    {
+      "from": 87,
+      "n": 88,
+      "ref": "f9595e8976be"
+    },
+    {
+      "from": 88,
+      "n": 89,
+      "ref": "8184412d8921"
+    },
+    {
+      "from": 89,
+      "n": 90,
+      "ref": "afa7e85d4a10"
+    },
+    {
+      "from": 89,
+      "n": 91,
+      "ref": "db1ac005e03a"
+    },
+    {
+      "from": 89,
+      "n": 92,
+      "ref": "c76d22f8eca0"
+    },
+    {
+      "from": 89,
+      "n": 93,
+      "ref": "202c4bf687ce"
+    },
+    {
+      "from": 89,
+      "n": 94,
+      "ref": "62664a00d21c"
+    },
+    {
+      "from": 89,
+      "n": 95,
+      "ref": "340705a00ddc"
+    },
+    {
+      "from": 95,
+      "n": 96,
+      "ref": "6cb6b4a7e2bf"
+    },
+    {
+      "from": 88,
+      "n": 97,
+      "ref": "e74cde48165a"
+    },
+    {
+      "from": 86,
+      "n": 98,
+      "ref": "23cc8699e9ac"
+    },
+    {
+      "from": 98,
+      "n": 99,
+      "ref": "56423bb055b3"
+    },
+    {
+      "from": 99,
+      "n": 100,
+      "ref": "f6e9c6d35124"
+    },
+    {
+      "from": 100,
+      "n": 101,
+      "ref": "fcc72cd2a60b",
+      "sameAs": 89
+    },
+    {
+      "from": 100,
+      "n": 102,
+      "ref": "8b445cec3251"
+    },
+    {
+      "from": 98,
+      "n": 103,
+      "ref": "bb8e45651c9b"
+    },
+    {
+      "from": 103,
+      "n": 104,
+      "ref": "7fe6b0f39dc9",
+      "sameAs": 89
+    },
+    {
+      "from": 103,
+      "n": 105,
+      "ref": "7bcf5658c1e6",
+      "sameAs": 89
+    },
+    {
+      "from": 103,
+      "n": 106,
+      "ref": "236d90b5f3be"
+    },
+    {
+      "from": 84,
+      "n": 107,
+      "ref": "92fc412cdf51"
+    },
+    {
+      "from": 107,
+      "n": 108,
+      "ref": "09103aa1bf0c",
+      "sameAs": 87
+    },
+    {
+      "from": 107,
+      "n": 109,
+      "ref": "aa2dacf72a6c"
+    },
+    {
+      "from": 109,
+      "n": 110,
+      "ref": "505336d4c042",
+      "sameAs": 89
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "afd5d37000f1",
+      "step": 20
+    },
+    {
+      "ref": "320946fe7ac7",
+      "step": 31
+    },
+    {
+      "ref": "e5e1a29216ab",
+      "step": 55
+    },
+    {
+      "ref": "f7873076f913",
+      "step": 94
+    }
+  ],
+  "version": 8
+}

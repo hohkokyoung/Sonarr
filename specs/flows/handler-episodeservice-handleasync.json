@@ -1,0 +1,74 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:330",
+    "code": "public void HandleAsync(SeriesScannedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-episodeservice-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "5247a28e4c88",
+      "step": 1
+    },
+    {
+      "ref": "b0c61f150629",
+      "step": 4
+    }
+  ],
+  "name": "EpisodeService.HandleAsync on NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:330",
+    "code": "public void HandleAsync(SeriesScannedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeService.HandleAsync(NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9017a57ac7be"
+    },
+    {
+      "n": 2,
+      "ref": "82d9058ed038"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "0abdf72d83c8"
+    },
+    {
+      "n": 4,
+      "ref": "4ce55660c815"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

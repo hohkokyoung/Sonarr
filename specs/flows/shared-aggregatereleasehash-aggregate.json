@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators",
+  "id": "shared-aggregatereleasehash-aggregate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ea7ab189c118",
+      "step": 2
+    },
+    {
+      "ref": "3cef6bee82bf",
+      "step": 4
+    }
+  ],
+  "name": "AggregateReleaseHash.Aggregate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:11",
+    "code": "public LocalEpisode Aggregate(LocalEpisode localEpisode, DownloadClientItem downloadClientItem)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.Aggregation.Aggregators.AggregateReleaseHash.Aggregate(NzbDrone.Core.Parser.Model.LocalEpisode,NzbDrone.Core.Download.DownloadClientItem)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fb45dd68dc05"
+    },
+    {
+      "n": 2,
+      "ref": "05d1c1bc24aa"
+    },
+    {
+      "n": 3,
+      "ref": "b2310687603b",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "1c3c7cda9ac0"
+    },
+    {
+      "n": 5,
+      "ref": "70e2a922bdda",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

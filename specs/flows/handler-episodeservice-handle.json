@@ -1,0 +1,139 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:304",
+    "code": "public void Handle(EpisodeFileAddedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "15e39c2214e1",
+      "step": 5
+    },
+    {
+      "ref": "232e83381eb4",
+      "step": 5
+    },
+    {
+      "ref": "8064a6181b3e",
+      "step": 5
+    },
+    {
+      "ref": "a78786191d68",
+      "step": 5
+    },
+    {
+      "ref": "6973dc55e2fe",
+      "step": 5
+    },
+    {
+      "ref": "75a37419d40d",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-episodeservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "897734316e85",
+      "step": 5
+    },
+    {
+      "ref": "3cf470f07b14",
+      "step": 5
+    },
+    {
+      "ref": "c8f49abc2a52",
+      "step": 5
+    },
+    {
+      "ref": "aff8d3a81112",
+      "step": 5
+    },
+    {
+      "ref": "a4c95c8d15d9",
+      "step": 5
+    },
+    {
+      "ref": "ecab90c78e11",
+      "step": 5
+    },
+    {
+      "ref": "0463d6d1e1b2",
+      "step": 6
+    },
+    {
+      "ref": "d788daafd29f",
+      "step": 7
+    }
+  ],
+  "name": "EpisodeService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:304",
+    "code": "public void Handle(EpisodeFileAddedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeService.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a58c83ad3a79"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "7ddbfce6581f"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b64e38a0305a"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "7cb184797b0e"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "89a31597faee"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "ff505d08319e"
+    },
+    {
+      "n": 7,
+      "ref": "094c317a4082"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

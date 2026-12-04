@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/SeriesAddedHandler.cs:25",
+    "code": "public void Handle(SeriesImportedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesImportedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "abacc019b53b",
+      "step": 1
+    },
+    {
+      "ref": "f4a36cf4d19b",
+      "step": 1
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-seriesaddedhandler-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "7d21c2beaad6",
+      "step": 1
+    }
+  ],
+  "name": "SeriesAddedHandler.Handle on NzbDrone.Core.Tv.Events.SeriesImportedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/SeriesAddedHandler.cs:25",
+    "code": "public void Handle(SeriesImportedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.SeriesAddedHandler.Handle(NzbDrone.Core.Tv.Events.SeriesImportedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesImportedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesImportedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6246b076a8da"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

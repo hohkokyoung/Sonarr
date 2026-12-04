@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-gettorrents",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e8f01fbb1a83",
+      "step": 1
+    },
+    {
+      "ref": "02583622ae9d",
+      "step": 2
+    },
+    {
+      "ref": "781f59a87263",
+      "step": 3
+    },
+    {
+      "ref": "c90631b0cb59",
+      "step": 4
+    },
+    {
+      "ref": "cab01067531f",
+      "step": 5
+    }
+  ],
+  "name": "UTorrentProxy.GetTorrents",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:73",
+    "code": "public UTorrentResponse GetTorrents(string cacheId, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.GetTorrents(System.String,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "93879910794c"
+    },
+    {
+      "n": 2,
+      "ref": "cacebdc5e85a"
+    },
+    {
+      "n": 3,
+      "ref": "e1a3fdef6918"
+    },
+    {
+      "n": 4,
+      "ref": "3963592ae8df"
+    },
+    {
+      "n": 5,
+      "ref": "c81ddcee499f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

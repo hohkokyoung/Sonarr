@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Cache",
+  "id": "shared-cached-set",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "da2060feabd7",
+      "step": 1
+    },
+    {
+      "ref": "4e080547e5ec",
+      "step": 2
+    }
+  ],
+  "name": "Cached.Set",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Cache/Cached.cs:42",
+    "code": "public void Set(string key, T value, TimeSpan? lifeTime = null)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Cache.Cached`1.Set(System.String,`0,System.Nullable{System.TimeSpan})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fb038a32a1ee"
+    },
+    {
+      "n": 2,
+      "ref": "52a56ef9e631"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,139 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0a3012a42165"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [
+    {
+      "ref": "267d55c04896",
+      "step": 2
+    }
+  ],
+  "home": "src/NzbDrone.Core/Download/Clients/rTorrent",
+  "id": "shared-rtorrent-waitfortorrent",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2055f6be0f8f",
+      "step": 3
+    },
+    {
+      "ref": "b888e23fe537",
+      "step": 4
+    },
+    {
+      "ref": "25bb312a63f3",
+      "step": 8
+    },
+    {
+      "ref": "e7294fbc3be7",
+      "step": 13
+    }
+  ],
+  "name": "RTorrent.WaitForTorrent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:307",
+    "code": "private bool WaitForTorrent(string hash, int tries, int retryDelay)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RTorrent.RTorrent.WaitForTorrent(System.String,System.Int32,System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "461190dc9cd6"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "c1c87772fb04"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d71432baf60c"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "cc6b7eb3d5e9"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "1115b09a2ea2"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "5c56abbd63db"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "3618c2a8e629"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "4bfcf1e96ee9"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "9d4ab4e5e733"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "ebfeae0887fc"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "ac97ae17090c"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "791782b327d1"
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "7a670b0103aa"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "1fd525a745fe",
+      "step": 9
+    }
+  ],
+  "version": 8
+}

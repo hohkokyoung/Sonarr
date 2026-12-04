@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-episodefile-getsceneorfilename",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "913db4196f8a",
+      "step": 1
+    },
+    {
+      "ref": "a53f65409b13",
+      "step": 2
+    },
+    {
+      "ref": "893c63595dd2",
+      "step": 3
+    }
+  ],
+  "name": "EpisodeFile.GetSceneOrFileName",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:38",
+    "code": "public string GetSceneOrFileName()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeFile.GetSceneOrFileName",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7daf48c44f7f"
+    },
+    {
+      "n": 2,
+      "ref": "6018a81c77a1"
+    },
+    {
+      "n": 3,
+      "ref": "7ac0b96eaeaa"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,100 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Lifecycle/LifecycleService.cs:15",
+    "code": "public class LifecycleService : ILifecycleService, IExecute<ShutdownCommand>, IExecute<RestartCommand>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "601bdfb16a94",
+      "step": 2
+    },
+    {
+      "ref": "7187ff9cc499",
+      "step": 2
+    },
+    {
+      "ref": "476bd42427cd",
+      "step": 2
+    },
+    {
+      "ref": "6713489156dc",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Lifecycle",
+  "id": "job-lifecycleservice-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [
+    {
+      "ref": "54efcc45b4f2",
+      "step": 2
+    },
+    {
+      "ref": "896dfa25c005",
+      "step": 2
+    },
+    {
+      "ref": "ece7b955055d",
+      "step": 2
+    },
+    {
+      "ref": "69956fb13810",
+      "step": 2
+    },
+    {
+      "ref": "6cccdcf5d8fc",
+      "step": 3
+    }
+  ],
+  "name": "NzbDrone.Core.Lifecycle.Commands.RestartCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Lifecycle/LifecycleService.cs:15",
+    "code": "public class LifecycleService : ILifecycleService, IExecute<ShutdownCommand>, IExecute<RestartCommand>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Lifecycle.LifecycleService.Execute(NzbDrone.Core.Lifecycle.Commands.RestartCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:15)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8b7e7852fb1a"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "b80f353cba34"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "d4cfe43cabe6"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,142 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "a8083408600e",
+      "step": 1
+    },
+    {
+      "ref": "35a52da8a82b",
+      "step": 2
+    },
+    {
+      "ref": "35a52da8a82b",
+      "step": 15
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-getmount",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DiskProviderBase.GetMount",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:493",
+    "code": "public virtual IMount GetMount(string path)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.GetMount(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "69dd609cd618"
+    },
+    {
+      "n": 2,
+      "ref": "74e6a1776290"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "bacbfb2dea9d"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 7,
+      "n": 13,
+      "ref": "481147ec029d"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 14,
+      "ref": "bde8effc4f13"
+    },
+    {
+      "n": 15,
+      "ref": "738a625a9a6f"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "c2161bc51d62"
+    },
+    {
+      "backTo": 0,
+      "from": 15,
+      "n": 17,
+      "ref": "d92295ba9607"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

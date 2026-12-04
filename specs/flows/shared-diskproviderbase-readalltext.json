@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-readalltext",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ca45e52cdacf",
+      "step": 1
+    },
+    {
+      "ref": "c7661c77b7dd",
+      "step": 2
+    }
+  ],
+  "name": "DiskProviderBase.ReadAllText",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:336",
+    "code": "public string ReadAllText(string filePath)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.ReadAllText(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ec383b65054c"
+    },
+    {
+      "n": 2,
+      "ref": "581f403f22fa"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

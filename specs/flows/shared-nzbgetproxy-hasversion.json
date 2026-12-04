@@ -1,0 +1,255 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "342186d0f62a"
+    },
+    {
+      "ref": "10bb572298d9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fa519bba0457",
+      "step": 8
+    },
+    {
+      "ref": "f3c233a430d8",
+      "step": 8
+    },
+    {
+      "ref": "656d734e5e1d",
+      "step": 8
+    },
+    {
+      "ref": "289c02aeeae1",
+      "step": 8
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Nzbget",
+  "id": "shared-nzbgetproxy-hasversion",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2863246f75d5",
+      "step": 1
+    },
+    {
+      "ref": "8d0674257542",
+      "step": 3
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 5
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 6
+    },
+    {
+      "ref": "f05b98dfbc75",
+      "step": 10
+    },
+    {
+      "ref": "126887e2db3f",
+      "step": 11
+    },
+    {
+      "ref": "204a48d1a307",
+      "step": 13
+    },
+    {
+      "ref": "abafbb96d299",
+      "step": 15
+    }
+  ],
+  "name": "NzbgetProxy.HasVersion",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:243",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:241",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:243",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:241",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:250",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:257",
+          "code": "result.Error != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:49",
+    "code": "private bool HasVersion(int minimumVersion, NzbgetSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Nzbget.NzbgetProxy.HasVersion(System.Int32,NzbDrone.Core.Download.Clients.Nzbget.NzbgetSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fa19c86711ca"
+    },
+    {
+      "n": 2,
+      "ref": "5f41f48f0f27"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "831a61a2e3ce"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "d3d1380c312a"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "47974d1dad41"
+    },
+    {
+      "n": 7,
+      "ref": "bfd865b546bf"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "91bd4d21b33d"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "25415bc070d4",
+      "sameAs": 2
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "63afef74f207"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "e04f9588280d"
+    },
+    {
+      "from": 8,
+      "n": 12,
+      "ref": "8a02c8450715"
+    },
+    {
+      "from": 8,
+      "n": 13,
+      "ref": "e8863654f655"
+    },
+    {
+      "from": 8,
+      "n": 14,
+      "ref": "829983ab5c2d"
+    },
+    {
+      "from": 7,
+      "n": 15,
+      "ref": "88a32d3578ca"
+    },
+    {
+      "from": 7,
+      "n": 16,
+      "ref": "a87674935bc8",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "f50750a0b9f0",
+      "step": 12
+    }
+  ],
+  "version": 8
+}

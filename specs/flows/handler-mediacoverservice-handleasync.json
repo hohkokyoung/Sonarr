@@ -1,0 +1,98 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/MediaCover/MediaCoverService.cs:270",
+    "code": "public void HandleAsync(SeriesDeletedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesDeletedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaCover",
+  "id": "handler-mediacoverservice-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "fe671b21a7e2",
+      "step": 2
+    },
+    {
+      "ref": "83be321baa46",
+      "step": 7
+    },
+    {
+      "ref": "cba29f63530f",
+      "step": 8
+    }
+  ],
+  "name": "MediaCoverService.HandleAsync on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaCover/MediaCoverService.cs:270",
+    "code": "public void HandleAsync(SeriesDeletedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaCover.MediaCoverService.HandleAsync(NzbDrone.Core.Tv.Events.SeriesDeletedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesDeletedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesDeletedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ed02168cc499"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "45b8ce2c3c6d"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "ab63509785ee"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c93aea450c30"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "8a298bb02cbe"
+    },
+    {
+      "n": 6,
+      "ref": "2528d0eb506c",
+      "sameAs": 5
+    },
+    {
+      "n": 7,
+      "ref": "72c436e13403"
+    },
+    {
+      "n": 8,
+      "ref": "f8c515c37f8f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

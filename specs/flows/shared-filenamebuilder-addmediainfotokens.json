@@ -1,0 +1,250 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-addmediainfotokens",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "913db4196f8a",
+      "step": 2
+    },
+    {
+      "ref": "a53f65409b13",
+      "step": 3
+    },
+    {
+      "ref": "893c63595dd2",
+      "step": 4
+    },
+    {
+      "ref": "f5b6033425ff",
+      "step": 6
+    },
+    {
+      "ref": "5363b2f33e8d",
+      "step": 8
+    },
+    {
+      "ref": "206f502aacab",
+      "step": 9
+    },
+    {
+      "ref": "d54c19ae1113",
+      "step": 10
+    },
+    {
+      "ref": "c762ec92dc6b",
+      "step": 18
+    },
+    {
+      "ref": "d1121361f711",
+      "step": 24
+    },
+    {
+      "ref": "4457c0c3105f",
+      "step": 25
+    },
+    {
+      "ref": "6c7b2ebce758",
+      "step": 26
+    }
+  ],
+  "name": "FileNameBuilder.AddMediaInfoTokens",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:665",
+    "code": "private void AddMediaInfoTokens(Dictionary<string, Func<TokenMatch, string>> tokenHandlers, EpisodeFile episodeFile)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.AddMediaInfoTokens(System.Collections.Generic.Dictionary{System.String,System.Func{NzbDrone.Core.Organizer.TokenMatch,System.String}},NzbDrone.Core.MediaFiles.EpisodeFile)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4303b97d6258"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "7daf48c44f7f"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "6018a81c77a1"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "7ac0b96eaeaa"
+    },
+    {
+      "n": 5,
+      "ref": "28a3d5aadddc"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9a781c6e0859"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "9932b15adc92"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "d09f5c212a37"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "0d7442785b5a"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "f70deeee1d78"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "761cc53ed477",
+      "sameAs": 7
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "dddf09107aff",
+      "sameAs": 7
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "0ec8ca173862"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "dc493798e455"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "fa345aaa6d3f"
+    },
+    {
+      "from": 14,
+      "n": 16,
+      "ref": "f8391d1ed467"
+    },
+    {
+      "n": 17,
+      "ref": "229392c21678"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "f6385ddf124e"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "0c03606759e2",
+      "sameAs": 13
+    },
+    {
+      "n": 20,
+      "ref": "10b2e8f874ce"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "8f10076b1afd"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "7a4f04df9511"
+    },
+    {
+      "n": 23,
+      "ref": "bdff0a71ac75"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "8e98d2abe8fd"
+    },
+    {
+      "from": 23,
+      "n": 25,
+      "ref": "6ffb77574f53"
+    },
+    {
+      "from": 23,
+      "n": 26,
+      "ref": "bb1b7c493116"
+    },
+    {
+      "n": 27,
+      "ref": "1dce06794ee2",
+      "sameAs": 23
+    },
+    {
+      "n": 28,
+      "ref": "394203e76f96",
+      "sameAs": 23
+    },
+    {
+      "n": 29,
+      "ref": "b93a5caef6d7",
+      "sameAs": 23
+    },
+    {
+      "n": 30,
+      "ref": "7ece7956365f",
+      "sameAs": 23
+    },
+    {
+      "n": 31,
+      "ref": "7ece7956365f",
+      "sameAs": 23
+    },
+    {
+      "n": 32,
+      "ref": "c67faa2e2ec9"
+    },
+    {
+      "n": 33,
+      "ref": "3a4822e8e8fd"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

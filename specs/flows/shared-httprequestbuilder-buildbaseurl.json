@@ -1,0 +1,71 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httprequestbuilder-buildbaseurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e255ecc4b01b",
+      "step": 1
+    },
+    {
+      "ref": "e94984849c70",
+      "step": 4
+    }
+  ],
+  "name": "HttpRequestBuilder.BuildBaseUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:56",
+    "code": "public static string BuildBaseUrl(bool useHttps, string host, int port, string urlBase = null)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpRequestBuilder.BuildBaseUrl(System.Boolean,System.String,System.Int32,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "64d840cbcb70"
+    },
+    {
+      "n": 2,
+      "ref": "c35fceda7c7e"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "0e9025e3e143"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Serializer/Newtonsoft.Json",
+  "id": "shared-json-tojson",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "Json.ToJson",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:137",
+    "code": "public static string ToJson(this object obj)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Serializer.Json.ToJson(System.Object)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "69557c62f540"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

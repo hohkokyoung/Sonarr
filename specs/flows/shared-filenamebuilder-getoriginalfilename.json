@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-getoriginalfilename",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "60770fc3a1ed",
+      "step": 1
+    }
+  ],
+  "name": "FileNameBuilder.GetOriginalFileName",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1140",
+    "code": "private string GetOriginalFileName(EpisodeFile episodeFile, bool useCurrentFilenameAsFallback)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.GetOriginalFileName(NzbDrone.Core.MediaFiles.EpisodeFile,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9429b5d8461c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,74 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Deluge",
+  "id": "shared-delugeproxy-getversion",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "392ff9611e33",
+      "step": 2
+    },
+    {
+      "ref": "cbe2f8dab82c",
+      "step": 3
+    },
+    {
+      "ref": "49099079cff0",
+      "step": 4
+    }
+  ],
+  "name": "DelugeProxy.GetVersion",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:52",
+    "code": "public string GetVersion(DelugeSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.GetVersion(NzbDrone.Core.Download.Clients.Deluge.DelugeSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b0d9aa5a1aff"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "4411fa7bb061"
+    },
+    {
+      "n": 3,
+      "ref": "dd7ee3e882e7"
+    },
+    {
+      "n": 4,
+      "ref": "63fa69f9f148"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

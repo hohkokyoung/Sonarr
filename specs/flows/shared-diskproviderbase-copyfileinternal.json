@@ -1,0 +1,294 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "3ac1ca8d3325"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "a175279fbbb0",
+      "step": 13
+    },
+    {
+      "ref": "d71ba67f9f1f",
+      "step": 13
+    },
+    {
+      "ref": "666f9055ef1a",
+      "step": 17
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "b97f017a2bef",
+      "step": 1
+    },
+    {
+      "ref": "a6e177ba04b8",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-copyfileinternal",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2f1ff0e8ce33",
+      "step": 6
+    },
+    {
+      "ref": "995d5c28e5d6",
+      "step": 7
+    },
+    {
+      "ref": "3250d4ba53b1",
+      "step": 12
+    }
+  ],
+  "name": "DiskProviderBase.CopyFileInternal",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:382",
+          "code": "srcData[i] != dstData[i]",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:380",
+          "code": "for (var i = 0; i < checkLength; i++)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:363",
+          "code": "checkLength > 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:269",
+          "code": "!FileExists(destination) || overwrite",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:245",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:386)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:269",
+          "code": "!FileExists(destination) || overwrite",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:245",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:396)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:293",
+          "code": "File.Exists(destination)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:341",
+          "code": "move",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:269",
+          "code": "!FileExists(destination) || overwrite",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:245",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        }
+      ],
+      "exit": 3,
+      "name": "throws FileAlreadyExistsException (src/NzbDrone.Common/Disk/DiskProviderBase.cs:295)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:259",
+    "code": "protected virtual void CopyFileInternal(string source, string destination, bool overwrite = false)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.CopyFileInternal(System.String,System.String,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "f0e40550652b"
+    },
+    {
+      "n": 2,
+      "ref": "c98e9bdf90f0"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "efa3eb75d3aa"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "e6f1c6ebb855"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "e6f1c6ebb855"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "465e5545c099"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "972580280c57"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "473cdc261883"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "2a381e86f49a"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "e191c53bea5f"
+    },
+    {
+      "from": 2,
+      "n": 11,
+      "ref": "dbc8afb43e0e"
+    },
+    {
+      "from": 2,
+      "n": 12,
+      "ref": "9feaba6c7647"
+    },
+    {
+      "from": 2,
+      "n": 13,
+      "ref": "2afd91bb4cd4"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "a7ff6de91b82"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "732f032674cb"
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "6d60ae52f26d"
+    },
+    {
+      "from": 13,
+      "n": 17,
+      "ref": "e13b5a2412bb"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "afe58be354ca"
+    },
+    {
+      "backTo": 0,
+      "from": 13,
+      "n": 19,
+      "ref": "97fde6509a46"
+    },
+    {
+      "from": 13,
+      "n": 20,
+      "ref": "de97bcf276f0"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 21,
+      "ref": "28636f9c7b74"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

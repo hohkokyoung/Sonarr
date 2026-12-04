@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-requiresepisodetitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d6e729f49951",
+      "step": 6
+    }
+  ],
+  "name": "FileNameBuilder.RequiresEpisodeTitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:407",
+    "code": "public bool RequiresEpisodeTitle(Series series, List<Episode> episodes)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.RequiresEpisodeTitle(NzbDrone.Core.Tv.Series,System.Collections.Generic.List{NzbDrone.Core.Tv.Episode})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ebd073053ba2"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0dc43ff268c7"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "88c3eae7229c"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a7058e09fe34"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "19d24ae5fd15"
+    },
+    {
+      "n": 6,
+      "ref": "ea5b62bdcdf4"
+    },
+    {
+      "n": 7,
+      "ref": "3e7c674e9e55"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "172576d46f33"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "172576d46f33",
+      "sameAs": 8
+    },
+    {
+      "n": 10,
+      "ref": "5878d81810c4",
+      "sameAs": 7
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

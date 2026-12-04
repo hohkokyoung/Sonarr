@@ -1,0 +1,82 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-parsesize",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a1536296833f",
+      "step": 1
+    }
+  ],
+  "name": "RssParser.ParseSize",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:368",
+    "code": "public static long ParseSize(string sizeString, bool defaultToBinaryPrefix)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.ParseSize(System.String,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "631a5cd3af41"
+    },
+    {
+      "n": 2,
+      "ref": "0c49dde0e217"
+    },
+    {
+      "n": 3,
+      "ref": "3defd06e0b96",
+      "sameAs": 2
+    },
+    {
+      "n": 4,
+      "ref": "34cf46b1ad05",
+      "sameAs": 2
+    },
+    {
+      "n": 5,
+      "ref": "237d415e0ced",
+      "sameAs": 2
+    },
+    {
+      "n": 6,
+      "ref": "bd68453d139c",
+      "sameAs": 2
+    },
+    {
+      "n": 7,
+      "ref": "c3dca21574d3",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

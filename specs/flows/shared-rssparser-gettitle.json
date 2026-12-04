@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-gettitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "170efe07063e",
+      "step": 1
+    }
+  ],
+  "name": "RssParser.GetTitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:187",
+    "code": "protected virtual string GetTitle(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.GetTitle(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "63d785d8deca"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

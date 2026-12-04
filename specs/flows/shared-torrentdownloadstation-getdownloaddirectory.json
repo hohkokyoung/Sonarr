@@ -1,0 +1,96 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation",
+  "id": "shared-torrentdownloadstation-getdownloaddirectory",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "22e56d361b80",
+      "step": 1
+    },
+    {
+      "ref": "3b36d35d68fa",
+      "step": 4
+    },
+    {
+      "ref": "5288df22bdd0",
+      "step": 5
+    },
+    {
+      "ref": "f7abb693f8e8",
+      "step": 6
+    },
+    {
+      "ref": "f7abb693f8e8",
+      "step": 7
+    }
+  ],
+  "name": "TorrentDownloadStation.GetDownloadDirectory",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:449",
+    "code": "protected string GetDownloadDirectory()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.TorrentDownloadStation.GetDownloadDirectory",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "58066b28d6a3"
+    },
+    {
+      "n": 2,
+      "ref": "106a1142e751"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "a1a2c218ad91"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c2f4c9ee23a4"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "20eaf122a04f"
+    },
+    {
+      "n": 6,
+      "ref": "e493bc135028"
+    },
+    {
+      "n": 7,
+      "ref": "e493bc135028"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

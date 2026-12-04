@@ -1,0 +1,126 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-repackspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "21451f9ce5bf",
+      "step": 1
+    },
+    {
+      "ref": "24d6427927d2",
+      "step": 2
+    },
+    {
+      "ref": "954ccde0df04",
+      "step": 5
+    },
+    {
+      "ref": "f56164a225ac",
+      "step": 6
+    },
+    {
+      "ref": "3e8d1755ed24",
+      "step": 7
+    },
+    {
+      "ref": "834498192fa7",
+      "step": 8
+    },
+    {
+      "ref": "ad4779a41b5c",
+      "step": 9
+    },
+    {
+      "ref": "1faf67882b33",
+      "step": 10
+    },
+    {
+      "ref": "be4268740c07",
+      "step": 11
+    }
+  ],
+  "name": "RepackSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RepackSpecification.cs:27",
+    "code": "public DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.RepackSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "cb2b074d3c91"
+    },
+    {
+      "n": 2,
+      "ref": "245325751797"
+    },
+    {
+      "n": 3,
+      "ref": "bc095408fe64"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "7192cb6035f9"
+    },
+    {
+      "n": 5,
+      "ref": "71712ecbfd7f"
+    },
+    {
+      "n": 6,
+      "ref": "8a00c55d8fc8"
+    },
+    {
+      "n": 7,
+      "ref": "cbbfe1e27f68"
+    },
+    {
+      "n": 8,
+      "ref": "775c01a9561e"
+    },
+    {
+      "n": 9,
+      "ref": "30274bffc5bd"
+    },
+    {
+      "n": 10,
+      "ref": "829a0cd406fd"
+    },
+    {
+      "n": 11,
+      "ref": "3b6191c22f32"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

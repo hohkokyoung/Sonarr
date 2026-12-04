@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-getlanguagestoken",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d1121361f711",
+      "step": 1
+    },
+    {
+      "ref": "4457c0c3105f",
+      "step": 2
+    },
+    {
+      "ref": "6c7b2ebce758",
+      "step": 3
+    }
+  ],
+  "name": "FileNameBuilder.GetLanguagesToken",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:761",
+    "code": "private string GetLanguagesToken(List<string> mediaInfoLanguages, string filter, bool skipEnglishOnly, bool quoted)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.GetLanguagesToken(System.Collections.Generic.List{System.String},System.String,System.Boolean,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8e98d2abe8fd"
+    },
+    {
+      "n": 2,
+      "ref": "6ffb77574f53"
+    },
+    {
+      "n": 3,
+      "ref": "bb1b7c493116"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

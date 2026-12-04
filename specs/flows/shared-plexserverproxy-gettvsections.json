@@ -1,0 +1,368 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "39dba6b5837a"
+    },
+    {
+      "ref": "1e7f19cc06c3"
+    },
+    {
+      "ref": "f897827811d6"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "971d837784fd",
+      "step": 14
+    },
+    {
+      "ref": "44507cb1c65c",
+      "step": 14
+    },
+    {
+      "ref": "333711fbd644",
+      "step": 14
+    },
+    {
+      "ref": "6468d0b18632",
+      "step": 14
+    },
+    {
+      "ref": "14ff876afd35",
+      "step": 18
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Plex/Server",
+  "id": "shared-plexserverproxy-gettvsections",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e94984849c70",
+      "step": 4
+    },
+    {
+      "ref": "8aaef010cad0",
+      "step": 5
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 6
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 7
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 8
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 9
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 10
+    },
+    {
+      "ref": "ddd7aff80903",
+      "step": 11
+    },
+    {
+      "ref": "6c4af8ad651c",
+      "step": 12
+    },
+    {
+      "ref": "1336ee2c02f3",
+      "step": 13
+    },
+    {
+      "ref": "e03979bf9dd9",
+      "step": 15
+    },
+    {
+      "ref": "ca8b30e68388",
+      "step": 16
+    },
+    {
+      "ref": "d711afb90d0c",
+      "step": 19
+    },
+    {
+      "ref": "9dab106dbf83",
+      "step": 20
+    },
+    {
+      "ref": "3b3bc17588a6",
+      "step": 21
+    },
+    {
+      "ref": "1e719d68ab50",
+      "step": 22
+    },
+    {
+      "ref": "603eaab02e33",
+      "step": 23
+    },
+    {
+      "ref": "07ea0b3a6e95",
+      "step": 24
+    }
+  ],
+  "name": "PlexServerProxy.GetTvSections",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:131",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:129",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws PlexAuthenticationException (src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:131",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:129",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws PlexException (src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:140",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:138",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws PlexException (src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:140",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:138",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws PlexException (src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:165",
+          "code": "error != null && !error.Error.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:155",
+          "code": "response.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws PlexException (src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:34",
+    "code": "public List<PlexSection> GetTvSections(PlexServerSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Plex.Server.PlexServerProxy.GetTvSections(NzbDrone.Core.Notifications.Plex.Server.PlexServerSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "97d43b531695"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0ad76bc8d1d4"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "0e9025e3e143"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "aaa0dcebfa25"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "ee3d432eb49f"
+    },
+    {
+      "from": 1,
+      "n": 12,
+      "ref": "a3520668455a"
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "7915a8ee4ff9"
+    },
+    {
+      "n": 14,
+      "ref": "615a92b44634"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "3511341d9d25"
+    },
+    {
+      "from": 14,
+      "n": 16,
+      "ref": "0bd5b147fedf"
+    },
+    {
+      "from": 14,
+      "n": 17,
+      "ref": "c05d076e76c6"
+    },
+    {
+      "n": 18,
+      "ref": "390438208213"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "f05bad841716"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "9046a36c761a"
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "eb695c8adc84"
+    },
+    {
+      "from": 18,
+      "n": 22,
+      "ref": "9e82df15dba6"
+    },
+    {
+      "n": 23,
+      "ref": "868f5db0a407"
+    },
+    {
+      "n": 24,
+      "ref": "b9a511463045"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "e5e1a29216ab",
+      "step": 17
+    }
+  ],
+  "version": 8
+}

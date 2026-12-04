@@ -1,0 +1,221 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "10e9037b678c",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Settings",
+  "id": "shared-usemanageprovidersettings--declared",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "abbae4b3ea96",
+      "step": 2
+    }
+  ],
+  "name": "useManageProviderSettings, where no mutation is started",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Settings/useProviderSettings.ts:67",
+          "code": "!provider",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/useProviderSettings.ts:61",
+          "code": "!id",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws Error (frontend/src/Settings/useProviderSettings.ts:68)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/useProviderSettings.ts:186",
+    "code": "export const useManageProviderSettings = <T extends ModelBase>(",
+    "point": "ts|frontend/src/Settings/useProviderSettings.ts#useManageProviderSettings",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it; entered where no mutation is started, so the requests its mutation hooks declare aren't followed (D316)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bc95341229e4"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "208cef9b8e7e"
+    },
+    {
+      "n": 3,
+      "ref": "72d7a8045d17"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "5bfc6878a872"
+    },
+    {
+      "n": 5,
+      "ref": "229d5c46dadc"
+    },
+    {
+      "n": 6,
+      "ref": "12fd5b00cc73"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7d16e1fddb49"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "587e76412080"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "9c88302897d4"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "dfd71a4fd678"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "09274969069b"
+    },
+    {
+      "n": 12,
+      "ref": "ac9e24ca01fb"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "7875028d53d3"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "834d3dec693d"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "c6107071f97f"
+    },
+    {
+      "from": 12,
+      "n": 16,
+      "ref": "b262e8a53672"
+    },
+    {
+      "from": 12,
+      "n": 17,
+      "ref": "c1612dd40566"
+    },
+    {
+      "from": 12,
+      "n": 18,
+      "ref": "2993b5f08731"
+    },
+    {
+      "from": 12,
+      "n": 19,
+      "ref": "80b6e443598b"
+    },
+    {
+      "n": 20,
+      "ref": "d674404b6726"
+    },
+    {
+      "n": 21,
+      "ref": "350fd86c63da"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "3c954ed7d202"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "3090d1ea5ff6"
+    },
+    {
+      "from": 21,
+      "n": 24,
+      "ref": "971f008addc4"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "48e38a9f93df"
+    },
+    {
+      "from": 21,
+      "n": 26,
+      "ref": "c98e8dedff09",
+      "sameAs": 24
+    },
+    {
+      "from": 21,
+      "n": 27,
+      "ref": "a0acd617cab1",
+      "sameAs": 24
+    },
+    {
+      "from": 21,
+      "n": 28,
+      "ref": "0eb02be66172",
+      "sameAs": 24
+    },
+    {
+      "from": 21,
+      "n": 29,
+      "ref": "78316597cfbe"
+    },
+    {
+      "from": 21,
+      "n": 30,
+      "ref": "027482a1d15d",
+      "sameAs": 29
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

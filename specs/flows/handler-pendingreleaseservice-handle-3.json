@@ -1,0 +1,81 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:668",
+    "code": "public void Handle(RssSyncCompleteEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Indexers.RssSyncCompleteEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "handler-pendingreleaseservice-handle-3",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "145c2b848ae7",
+      "step": 6
+    }
+  ],
+  "name": "PendingReleaseService.Handle on NzbDrone.Core.Indexers.RssSyncCompleteEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:668",
+    "code": "public void Handle(RssSyncCompleteEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.Handle(NzbDrone.Core.Indexers.RssSyncCompleteEvent)",
+    "triggers": [
+      "NzbDrone.Core.Indexers.RssSyncCompleteEvent"
+    ],
+    "what": "handles NzbDrone.Core.Indexers.RssSyncCompleteEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a3c4cc5e8bb3"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "6abb3af7aea9"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "2ebc7a1efd85"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "533db69a62a7"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "90bec024b6ac"
+    },
+    {
+      "n": 6,
+      "ref": "cb95426750b9"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

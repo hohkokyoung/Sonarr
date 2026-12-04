@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/MediaInfo",
+  "id": "shared-videofileinforeader-getpixelformat",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a3667e0d30ec",
+      "step": 1
+    }
+  ],
+  "name": "VideoFileInfoReader.GetPixelFormat",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:233",
+    "code": "private static FFProbePixelFormat GetPixelFormat(string format)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaInfo.VideoFileInfoReader.GetPixelFormat(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b0c0aff1229c"
+    },
+    {
+      "n": 2,
+      "ref": "c80d7211a928"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

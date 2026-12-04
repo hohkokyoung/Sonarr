@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications/RssSync",
+  "id": "shared-monitoredepisodespecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "80dfe5dc29fa",
+      "step": 1
+    },
+    {
+      "ref": "40bac9214f17",
+      "step": 2
+    },
+    {
+      "ref": "b0f929b2422a",
+      "step": 3
+    },
+    {
+      "ref": "d4184d28036c",
+      "step": 4
+    },
+    {
+      "ref": "7ee7a71167af",
+      "step": 5
+    }
+  ],
+  "name": "MonitoredEpisodeSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:19",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.RssSync.MonitoredEpisodeSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8ebc7f27fd36"
+    },
+    {
+      "n": 2,
+      "ref": "04cdb934d44b"
+    },
+    {
+      "n": 3,
+      "ref": "c91518f023b9"
+    },
+    {
+      "n": 4,
+      "ref": "d9bdcbcc8c92"
+    },
+    {
+      "n": 5,
+      "ref": "418adc6f658f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

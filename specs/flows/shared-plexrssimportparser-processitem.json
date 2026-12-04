@@ -1,0 +1,98 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Rss/Plex",
+  "id": "shared-plexrssimportparser-processitem",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8c0a1f7cea7c",
+      "step": 1
+    },
+    {
+      "ref": "88954d76452a",
+      "step": 2
+    },
+    {
+      "ref": "cebd9bd9c6c9",
+      "step": 3
+    },
+    {
+      "ref": "b7859660baaf",
+      "step": 4
+    },
+    {
+      "ref": "28b711fa9dde",
+      "step": 6
+    },
+    {
+      "ref": "480130cf5e53",
+      "step": 7
+    }
+  ],
+  "name": "PlexRssImportParser.ProcessItem",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:21",
+    "code": "protected override ImportListItemInfo ProcessItem(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Rss.Plex.PlexRssImportParser.ProcessItem(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c173bd9a72ed"
+    },
+    {
+      "n": 2,
+      "ref": "d11e1c733af2"
+    },
+    {
+      "n": 3,
+      "ref": "d5028a4949c0"
+    },
+    {
+      "n": 4,
+      "ref": "f468cb58967a"
+    },
+    {
+      "n": 5,
+      "ref": "c106a50f1240"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "f47e80ab05d4"
+    },
+    {
+      "n": 7,
+      "ref": "dca0ed467f02"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

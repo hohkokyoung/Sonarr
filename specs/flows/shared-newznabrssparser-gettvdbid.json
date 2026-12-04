@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabrssparser-gettvdbid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b809ebadd6bd",
+      "step": 2
+    }
+  ],
+  "name": "NewznabRssParser.GetTvdbId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:163",
+    "code": "protected virtual int GetTvdbId(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabRssParser.GetTvdbId(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "901bf4b728ae"
+    },
+    {
+      "n": 2,
+      "ref": "b287a8bcca15"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,63 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Flood",
+  "id": "shared-floodproxy-buildurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e94984849c70",
+      "step": 3
+    }
+  ],
+  "name": "FloodProxy.BuildUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:39",
+    "code": "private string BuildUrl(FloodSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Flood.FloodProxy.BuildUrl(NzbDrone.Core.Download.Clients.Flood.FloodSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8f177bacdad0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "0e9025e3e143"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/SeriesEditedService.cs:17",
+    "code": "public void Handle(SeriesEditedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesEditedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "abacc019b53b",
+      "step": 1
+    },
+    {
+      "ref": "85af029cebc4",
+      "step": 1
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-serieseditedservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "d3cf4f195173",
+      "step": 1
+    }
+  ],
+  "name": "SeriesEditedService.Handle on NzbDrone.Core.Tv.Events.SeriesEditedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/SeriesEditedService.cs:17",
+    "code": "public void Handle(SeriesEditedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.SeriesEditedService.Handle(NzbDrone.Core.Tv.Events.SeriesEditedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesEditedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesEditedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e29981c198fd"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

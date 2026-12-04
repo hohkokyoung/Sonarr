@@ -1,0 +1,300 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "690d742d8507"
+    },
+    {
+      "ref": "8762aef1e2df"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "c75ab3e7080d"
+    },
+    {
+      "ref": "e1578d583107"
+    },
+    {
+      "ref": "388b96e034b7"
+    },
+    {
+      "ref": "c677ba7f10ca"
+    },
+    {
+      "ref": "b30dc10aa903",
+      "step": 11
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Transmission",
+  "id": "shared-transmissionproxy-authenticateclient",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "1ca78404e02e",
+      "step": 1
+    },
+    {
+      "ref": "ad22602dbbd2",
+      "step": 2
+    },
+    {
+      "ref": "877b8a7445ee",
+      "step": 3
+    },
+    {
+      "ref": "e29dff2ac496",
+      "step": 5
+    },
+    {
+      "ref": "ace0822ca223",
+      "step": 6
+    },
+    {
+      "ref": "f7cc17bf89b8",
+      "step": 8
+    },
+    {
+      "ref": "e14db110e015",
+      "step": 9
+    },
+    {
+      "ref": "c6a130e4a610",
+      "step": 12
+    },
+    {
+      "ref": "33ef6e7a11c9",
+      "step": 14
+    },
+    {
+      "ref": "155fd2798cd0",
+      "step": 15
+    }
+  ],
+  "name": "TransmissionProxy.AuthenticateClient",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:280",
+          "case": "HttpStatusCode.MovedPermanently",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:284",
+          "case": "HttpStatusCode.Forbidden",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:289",
+          "code": "sessionId == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:286",
+          "case": "HttpStatusCode.Conflict",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:295",
+          "case": "default",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:57",
+          "code": "values.Length > 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:52",
+          "code": "values == null || values.Length == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:280",
+          "case": "HttpStatusCode.MovedPermanently",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 5,
+      "name": "throws ApplicationException (src/NzbDrone.Common/Http/HttpHeader.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:263",
+    "code": "private void AuthenticateClient(HttpRequestBuilder requestBuilder, TransmissionSettings settings, bool reauthenticate = false)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Transmission.TransmissionProxy.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.Transmission.TransmissionSettings,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3f9a4a9e6711"
+    },
+    {
+      "n": 2,
+      "ref": "c2af6c308b26"
+    },
+    {
+      "n": 3,
+      "ref": "4632ec947394"
+    },
+    {
+      "n": 4,
+      "ref": "8fe35f49f486"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "b46718c11eb7"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "c5ac51069423"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "16f4a80f2f8c"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "c72246c08a85"
+    },
+    {
+      "n": 9,
+      "ref": "13b84205c6bc"
+    },
+    {
+      "n": 10,
+      "ref": "9713cc46f778"
+    },
+    {
+      "n": 11,
+      "ref": "42ce1a2aed60"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "58bf0931b9b8"
+    },
+    {
+      "n": 13,
+      "ref": "336ddd543807",
+      "sameAs": 11
+    },
+    {
+      "n": 14,
+      "ref": "cae1c4c6207b"
+    },
+    {
+      "n": 15,
+      "ref": "4bfd712c9073"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "5f9f1bcb2178",
+      "step": 10
+    }
+  ],
+  "version": 8
+}

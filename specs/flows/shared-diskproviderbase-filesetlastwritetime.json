@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-filesetlastwritetime",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d8a170180c6e",
+      "step": 1
+    },
+    {
+      "ref": "e0d33bfa42fc",
+      "step": 2
+    }
+  ],
+  "name": "DiskProviderBase.FileSetLastWriteTime",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:366",
+    "code": "public void FileSetLastWriteTime(string path, DateTime dateTime)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.FileSetLastWriteTime(System.String,System.DateTime)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7f8664073393"
+    },
+    {
+      "n": 2,
+      "ref": "699d7feaef68"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

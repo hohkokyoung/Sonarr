@@ -1,0 +1,54 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-numberextensions-sizesuffix",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "NumberExtensions.SizeSuffix",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/NumberExtensions.cs:10",
+    "code": "public static string SizeSuffix(this long bytes)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.NumberExtensions.SizeSuffix(System.Int64)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "6931ba9cb34c"
+    },
+    {
+      "backTo": 0,
+      "n": 2,
+      "ref": "d2cf57af4d4f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

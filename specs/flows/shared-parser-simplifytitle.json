@@ -1,0 +1,80 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parser-simplifytitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ac1fda9c0835",
+      "step": 2
+    },
+    {
+      "ref": "fb3bd197b636",
+      "step": 3
+    }
+  ],
+  "name": "Parser.SimplifyTitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/Parser.cs:674",
+    "code": "public static string SimplifyTitle(string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.Parser.SimplifyTitle(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a09d46ca62b2"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "29dcc22a050b"
+    },
+    {
+      "n": 3,
+      "ref": "444c2b5c5d1b"
+    },
+    {
+      "n": 4,
+      "ref": "9b7a4f6d6883"
+    },
+    {
+      "n": 5,
+      "ref": "cf0e6a4f1dbe",
+      "sameAs": 4
+    },
+    {
+      "n": 6,
+      "ref": "e6360fcd6b14",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

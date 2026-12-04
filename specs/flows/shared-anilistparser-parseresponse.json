@@ -1,0 +1,107 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "265ea0b50298"
+    },
+    {
+      "ref": "21608b5af981"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "2b318fa38bc2",
+      "step": 1
+    },
+    {
+      "ref": "10db8ac32bba",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/AniList/List",
+  "id": "shared-anilistparser-parseresponse",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "AniListParser.ParseResponse",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:95",
+          "code": "netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:100",
+          "code": "netImportResponse.HttpResponse.Headers.ContentType != null && !netImportResponse.HttpResponse.Headers.ContentType.Contains(\"text/json\") &&\n                netImportResponse.HttpRequest.Headers.Accept != null && netImportResponse.HttpRequest.Headers.Accept.Contains(\"text/json\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:95",
+          "code": "netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:24",
+    "code": "public IList<ImportListItemInfo> ParseResponse(ImportListResponse importListResponse, out PageInfo pageInfo)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.AniList.List.AniListParser.ParseResponse(NzbDrone.Core.ImportLists.ImportListResponse,NzbDrone.Core.ImportLists.AniList.PageInfo@)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bdd22463dce5"
+    },
+    {
+      "n": 2,
+      "ref": "0808c99eb958"
+    },
+    {
+      "n": 3,
+      "ref": "3d61efaa1a33"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

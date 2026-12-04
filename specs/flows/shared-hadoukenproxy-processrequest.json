@@ -1,0 +1,202 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "d73bf69e3b9e"
+    },
+    {
+      "ref": "dbf76b5d1ebd"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "952079bf70f0"
+    },
+    {
+      "ref": "73812c66ac19"
+    },
+    {
+      "ref": "2d074fa895ce"
+    },
+    {
+      "ref": "db11e3be4d94"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Hadouken",
+  "id": "shared-hadoukenproxy-processrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e3f540dddda0",
+      "step": 1
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 3
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 4
+    },
+    {
+      "ref": "bf624e8d53e6",
+      "step": 5
+    },
+    {
+      "ref": "a519eb2b7d89",
+      "step": 6
+    },
+    {
+      "ref": "b45c2bbad0f9",
+      "step": 8
+    }
+  ],
+  "name": "HadoukenProxy.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:87",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:93",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:91",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:93",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:91",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:103",
+          "code": "result.Error != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:70",
+    "code": "private T ProcessRequest<T>(HadoukenSettings settings, string method, params object[] parameters)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Hadouken.HadoukenProxy.ProcessRequest``1(NzbDrone.Core.Download.Clients.Hadouken.HadoukenSettings,System.String,System.Object[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4f49ba3c56da"
+    },
+    {
+      "n": 2,
+      "ref": "dd73c90f525b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "47974d1dad41"
+    },
+    {
+      "n": 5,
+      "ref": "2a361bcb5493"
+    },
+    {
+      "n": 6,
+      "ref": "740213f84192"
+    },
+    {
+      "n": 7,
+      "ref": "bfae65ba120d"
+    },
+    {
+      "n": 8,
+      "ref": "7d98f0d85c0c"
+    },
+    {
+      "n": 9,
+      "ref": "208a2786a9aa"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "ac198205d147",
+      "step": 7
+    }
+  ],
+  "version": 8
+}

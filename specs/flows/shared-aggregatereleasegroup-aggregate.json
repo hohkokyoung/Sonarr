@@ -1,0 +1,101 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators",
+  "id": "shared-aggregatereleasegroup-aggregate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d7542b000887",
+      "step": 2
+    },
+    {
+      "ref": "bfc39aeb3074",
+      "step": 4
+    },
+    {
+      "ref": "420c6325574e",
+      "step": 6
+    },
+    {
+      "ref": "450cec27705f",
+      "step": 8
+    }
+  ],
+  "name": "AggregateReleaseGroup.Aggregate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:11",
+    "code": "public LocalEpisode Aggregate(LocalEpisode localEpisode, DownloadClientItem downloadClientItem)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.Aggregation.Aggregators.AggregateReleaseGroup.Aggregate(NzbDrone.Core.Parser.Model.LocalEpisode,NzbDrone.Core.Download.DownloadClientItem)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4231e569825f"
+    },
+    {
+      "n": 2,
+      "ref": "aea442e78ce1"
+    },
+    {
+      "n": 3,
+      "ref": "8005f76f0da4",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "7fc546bfec7b"
+    },
+    {
+      "n": 5,
+      "ref": "8ef803e66daa",
+      "sameAs": 1
+    },
+    {
+      "n": 6,
+      "ref": "83efe99314b2"
+    },
+    {
+      "n": 7,
+      "ref": "4e87d3cecce2",
+      "sameAs": 1
+    },
+    {
+      "n": 8,
+      "ref": "f8610b7da2ca"
+    },
+    {
+      "n": 9,
+      "ref": "38c7692cb7f8",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

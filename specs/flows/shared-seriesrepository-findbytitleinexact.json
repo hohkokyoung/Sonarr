@@ -1,0 +1,81 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "shared-seriesrepository-findbytitleinexact",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "7abb161195b8",
+      "step": 1
+    },
+    {
+      "ref": "15d718a807ae",
+      "step": 2
+    },
+    {
+      "ref": "464a40fd9deb",
+      "step": 3
+    },
+    {
+      "ref": "f51bbadcdf6a",
+      "step": 4
+    }
+  ],
+  "name": "SeriesRepository.FindByTitleInexact",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/SeriesRepository.cs:58",
+    "code": "public List<Series> FindByTitleInexact(string cleanTitle)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.SeriesRepository.FindByTitleInexact(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "24a6e45ce9aa"
+    },
+    {
+      "n": 2,
+      "ref": "fea0fba0211a"
+    },
+    {
+      "n": 3,
+      "ref": "868733087e35"
+    },
+    {
+      "n": 4,
+      "ref": "fe65270330f8"
+    },
+    {
+      "n": 5,
+      "ref": "60a3c0feec2a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

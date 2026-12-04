@@ -1,0 +1,137 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "dd65c91cec0d",
+      "step": 1
+    },
+    {
+      "ref": "f225e2c45d8f",
+      "step": 3
+    },
+    {
+      "ref": "db2983cbdf2e",
+      "step": 5
+    },
+    {
+      "ref": "8d02e3b25245",
+      "step": 7
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators",
+  "id": "shared-aggregatelanguage-aggregate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "67b1a8132aeb",
+      "step": 2
+    },
+    {
+      "ref": "2695e1382a08",
+      "step": 4
+    },
+    {
+      "ref": "0fab1aacfb52",
+      "step": 6
+    },
+    {
+      "ref": "2d489656e04d",
+      "step": 8
+    },
+    {
+      "ref": "7dbb01324d23",
+      "step": 10
+    },
+    {
+      "ref": "bd503528ad01",
+      "step": 11
+    }
+  ],
+  "name": "AggregateLanguage.Aggregate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateLanguage.cs:25",
+    "code": "public LocalEpisode Aggregate(LocalEpisode localEpisode, DownloadClientItem downloadClientItem)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.Aggregation.Aggregators.AggregateLanguage.Aggregate(NzbDrone.Core.Parser.Model.LocalEpisode,NzbDrone.Core.Download.DownloadClientItem)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0a9f8a32887f"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "9174aa060732"
+    },
+    {
+      "n": 3,
+      "ref": "cf9bdcee7a2b"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "b2748413058b"
+    },
+    {
+      "n": 5,
+      "ref": "543dd95e0d86"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "8ef9814adb38"
+    },
+    {
+      "n": 7,
+      "ref": "3379ae714b20"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "78a845c600b9"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "512c5d9463e2"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "eaa4a0a5b370"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "63bb082714ef"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

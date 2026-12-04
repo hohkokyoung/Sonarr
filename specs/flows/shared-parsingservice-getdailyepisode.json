@@ -1,0 +1,103 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "89ecfbb11069",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-getdailyepisode",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ParsingService.GetDailyEpisode",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:265",
+          "code": "part.HasValue && part.Value <= regularEpisodes.Count",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:260",
+          "code": "regularEpisodes.Count == 1 && !part.HasValue",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:251",
+          "code": "episodes.Count == 1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:246",
+          "code": "!episodes.Any()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/ParsingService.cs:745",
+          "code": "episodeInfo == null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Tv/EpisodeService.cs:274)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:735",
+    "code": "private Episode GetDailyEpisode(Series series, string airDate, int? part, SearchCriteriaBase searchCriteria)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.GetDailyEpisode(NzbDrone.Core.Tv.Series,System.String,System.Nullable{System.Int32},NzbDrone.Core.IndexerSearch.Definitions.SearchCriteriaBase)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "24309b912cc3"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "beb5cb37ee88"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "2a9f8c337ad7"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "295484223b3b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

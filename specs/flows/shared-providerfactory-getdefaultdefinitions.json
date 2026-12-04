@@ -1,0 +1,68 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "c48646154718",
+      "step": 1
+    },
+    {
+      "ref": "1601d554463b",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider",
+  "id": "shared-providerfactory-getdefaultdefinitions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ProviderFactory.GetDefaultDefinitions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:42",
+    "code": "public virtual IEnumerable<TProviderDefinition> GetDefaultDefinitions()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.ProviderFactory`2.GetDefaultDefinitions",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "5e1005416168"
+    },
+    {
+      "n": 2,
+      "ref": "3eeaa92fe50f"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 3,
+      "ref": "9f601aa18f1c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

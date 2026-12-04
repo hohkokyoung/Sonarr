@@ -1,0 +1,81 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-languageparser-parsebasicsubtitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3fdf6e0e7d96",
+      "step": 2
+    },
+    {
+      "ref": "7dbb01324d23",
+      "step": 5
+    }
+  ],
+  "name": "LanguageParser.ParseBasicSubtitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/LanguageParser.cs:264",
+    "code": "public static SubtitleTitleInfo ParseBasicSubtitle(string fileName)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.LanguageParser.ParseBasicSubtitle(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ca03a8088c7b"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "6bfc175c94d4"
+    },
+    {
+      "n": 3,
+      "ref": "ea7ecddd4c2c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "03e998d4b549"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "eaa4a0a5b370"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "cce2e5855b38"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

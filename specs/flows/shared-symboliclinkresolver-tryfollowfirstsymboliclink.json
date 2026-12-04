@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Mono/Disk",
+  "id": "shared-symboliclinkresolver-tryfollowfirstsymboliclink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SymbolicLinkResolver.TryFollowFirstSymbolicLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:84",
+    "code": "private bool TryFollowFirstSymbolicLink(ref string path)",
+    "point": "Sonarr.Mono|M:NzbDrone.Mono.Disk.SymbolicLinkResolver.TryFollowFirstSymbolicLink(System.String@)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "n": 2,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "n": 3,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 3,
+      "n": 9,
+      "ref": "481147ec029d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

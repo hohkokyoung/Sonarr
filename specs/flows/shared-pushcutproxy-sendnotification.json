@@ -1,0 +1,134 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "913d6cf85dbe"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Pushcut",
+  "id": "shared-pushcutproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0cfa5aedad10",
+      "step": 1
+    },
+    {
+      "ref": "42f60603445a",
+      "step": 2
+    },
+    {
+      "ref": "906faf71d12a",
+      "step": 3
+    },
+    {
+      "ref": "e4162fee7605",
+      "step": 4
+    },
+    {
+      "ref": "8705390a7770",
+      "step": 5
+    },
+    {
+      "ref": "ca442982fc18",
+      "step": 6
+    },
+    {
+      "ref": "4d9d92e7e102",
+      "step": 7
+    }
+  ],
+  "name": "PushcutProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:71",
+          "code": "(HttpException exception)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:34",
+          "code": "settings == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws PushcutException (src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:74)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:32",
+    "code": "public void SendNotification(string title, string message, string posterUrl, List<NotificationMetadataLink> links, PushcutSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Pushcut.PushcutProxy.SendNotification(System.String,System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Notifications.NotificationMetadataLink},NzbDrone.Core.Notifications.Pushcut.PushcutSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4ad39bb98c8d"
+    },
+    {
+      "n": 2,
+      "ref": "409993fbdfa0"
+    },
+    {
+      "n": 3,
+      "ref": "36966daa05fd"
+    },
+    {
+      "n": 4,
+      "ref": "e5bd8f2eb177"
+    },
+    {
+      "n": 5,
+      "ref": "92c5162a9ece"
+    },
+    {
+      "n": 6,
+      "ref": "b74d0f555b8a"
+    },
+    {
+      "n": 7,
+      "ref": "ee65856a3e3d"
+    },
+    {
+      "n": 8,
+      "ref": "3c22fd6c5ab1"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "8283765a340e",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

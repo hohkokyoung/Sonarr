@@ -1,0 +1,120 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "afeba0508f71",
+      "step": 3
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Windows/Disk",
+  "id": "shared-diskprovider-getmount-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c83095e7473a",
+      "step": 9
+    },
+    {
+      "ref": "1debad5e1a1f",
+      "step": 10
+    },
+    {
+      "ref": "d612331a5639",
+      "step": 11
+    }
+  ],
+  "name": "DiskProvider.GetMount",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Windows/Disk/DiskProvider.cs:30",
+    "code": "public override IMount GetMount(string path)",
+    "point": "Sonarr.Windows|M:NzbDrone.Windows.Disk.DiskProvider.GetMount(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c2161bc51d62"
+    },
+    {
+      "n": 2,
+      "ref": "d92295ba9607"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "8a355ab5fb1e"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "786f3995b845"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "e431c4640d76"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "f207dee02f8a",
+      "sameAs": 4
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "3259d3beea07"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "17dd3cc95706"
+    },
+    {
+      "from": 2,
+      "n": 11,
+      "ref": "55146ac54ba1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

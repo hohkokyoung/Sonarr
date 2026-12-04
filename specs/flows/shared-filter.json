@@ -1,0 +1,80 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "c3b96caeb5c5",
+      "step": 3
+    },
+    {
+      "ref": "c3b96caeb5c5",
+      "step": 4
+    },
+    {
+      "ref": "c3b96caeb5c5",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Utilities/Filter",
+  "id": "shared-filter",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "filter",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:47",
+    "code": "return data.filter((item: T) => {",
+    "point": "ts|frontend/src/Utilities/Filter/clientSideFilterAndSort.ts#filter",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0d5eae64272b"
+    },
+    {
+      "n": 2,
+      "ref": "101a3f867ff3"
+    },
+    {
+      "n": 3,
+      "ref": "a531058cd67d",
+      "sameAs": 2
+    },
+    {
+      "n": 4,
+      "ref": "146209f75990",
+      "sameAs": 2
+    },
+    {
+      "n": 5,
+      "ref": "15dbd9053771",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

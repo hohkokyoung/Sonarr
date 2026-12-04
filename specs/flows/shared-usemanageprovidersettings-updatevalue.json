@@ -1,0 +1,63 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "6aec366cfeec",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings",
+  "id": "shared-usemanageprovidersettings-updatevalue",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useManageProviderSettings.updateValue",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/useProviderSettings.ts:358",
+    "code": "const updateValue = useCallback(",
+    "point": "ts|frontend/src/Settings/useProviderSettings.ts#useManageProviderSettings.updateValue",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "53e2d7cbfbfa"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "93d7ab3c4c09"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "5bfc6878a872"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

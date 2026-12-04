@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "shared-pendingreleaseservice-prioritizedownloadprotocol",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "402ab5e8f0bd",
+      "step": 2
+    },
+    {
+      "ref": "29fb5dd0c924",
+      "step": 3
+    },
+    {
+      "ref": "40d3b5cf38bb",
+      "step": 6
+    }
+  ],
+  "name": "PendingReleaseService.PrioritizeDownloadProtocol",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:627",
+    "code": "private int PrioritizeDownloadProtocol(Series series, DownloadProtocol downloadProtocol)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.PrioritizeDownloadProtocol(NzbDrone.Core.Tv.Series,NzbDrone.Core.Indexers.DownloadProtocol)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4773297d57b2"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "cecbf8c2064a"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "82c4ed590c10"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "cf6ccd0da3be"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "ce30f7080b49"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "cca7bccf89a2"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

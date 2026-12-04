@@ -1,0 +1,172 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "8aed78d125fb",
+      "step": 1
+    },
+    {
+      "ref": "55f4a9be8e0a",
+      "step": 2
+    },
+    {
+      "ref": "05398e2d0a55",
+      "step": 3
+    },
+    {
+      "ref": "79a996636dba",
+      "step": 4
+    },
+    {
+      "ref": "208d10932ca5",
+      "step": 6
+    },
+    {
+      "ref": "667aec6f9ae1",
+      "step": 9
+    },
+    {
+      "ref": "bc70a2260176",
+      "step": 10
+    },
+    {
+      "ref": "3d7a26529fbf",
+      "step": 11
+    },
+    {
+      "ref": "80c74775d363",
+      "step": 14
+    },
+    {
+      "ref": "e010ff4546cd",
+      "step": 15
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/CustomFormats",
+  "id": "shared-customformatcalculationservice-parsecustomformat",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "CustomFormatCalculationService.ParseCustomFormat",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:147",
+    "code": "private static List<CustomFormat> ParseCustomFormat(CustomFormatInput input, List<CustomFormat> allCustomFormats)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.CustomFormats.CustomFormatCalculationService.ParseCustomFormat(NzbDrone.Core.CustomFormats.CustomFormatInput,System.Collections.Generic.List{NzbDrone.Core.CustomFormats.CustomFormat})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d2902dc18fe3"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "cb77c652860f"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "6e6764ee5374"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "9f3061dd16d8"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "6fe539ac4975"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "bc3bdb880c8b"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "efa02540db5c",
+      "sameAs": 5
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "efa02540db5c",
+      "sameAs": 5
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "00d6f5edc695"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "0bf18de36f83"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "cb7fe84658ef"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "ebf64d5f7eb1"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "ebf64d5f7eb1",
+      "sameAs": 12
+    },
+    {
+      "from": 1,
+      "n": 14,
+      "ref": "951892d2b2d2"
+    },
+    {
+      "n": 15,
+      "ref": "c380557212c5"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "99a88d82d3dc"
+    },
+    {
+      "from": 15,
+      "n": 17,
+      "ref": "c191c25f2838",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,140 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators",
+  "id": "shared-aggregatesubtitleinfo-aggregate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "756ca80edd0f",
+      "step": 1
+    },
+    {
+      "ref": "3fdf6e0e7d96",
+      "step": 6
+    },
+    {
+      "ref": "7dbb01324d23",
+      "step": 9
+    },
+    {
+      "ref": "05f4c7102282",
+      "step": 12
+    },
+    {
+      "ref": "173202df426b",
+      "step": 13
+    }
+  ],
+  "name": "AggregateSubtitleInfo.Aggregate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:24",
+    "code": "public LocalEpisode Aggregate(LocalEpisode localEpisode, DownloadClientItem downloadClientItem)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.Aggregation.Aggregators.AggregateSubtitleInfo.Aggregate(NzbDrone.Core.Parser.Model.LocalEpisode,NzbDrone.Core.Download.DownloadClientItem)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4709a4610b18"
+    },
+    {
+      "n": 2,
+      "ref": "786d445b3053"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "f5cbe05df547"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c1efcb183311"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "ca03a8088c7b"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "6bfc175c94d4"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "ea7ecddd4c2c"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "03e998d4b549"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "eaa4a0a5b370"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "cce2e5855b38"
+    },
+    {
+      "from": 3,
+      "n": 11,
+      "ref": "b4dba1226f8f",
+      "sameAs": 8
+    },
+    {
+      "from": 3,
+      "n": 12,
+      "ref": "f94535be6426"
+    },
+    {
+      "from": 3,
+      "n": 13,
+      "ref": "0fe5d2252f14"
+    },
+    {
+      "from": 3,
+      "n": 14,
+      "ref": "bb251ab8c39a"
+    },
+    {
+      "from": 2,
+      "n": 15,
+      "ref": "cbde616c7be7",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

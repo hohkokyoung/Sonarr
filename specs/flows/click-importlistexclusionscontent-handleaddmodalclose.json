@@ -1,0 +1,279 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 10
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 10
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 16
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "55233d1f0b6c",
+      "step": 1
+    },
+    {
+      "ref": "9e63342b329d",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings/ImportLists/ImportListExclusions",
+  "id": "click-importlistexclusionscontent-handleaddmodalclose",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "32ef43c755a1",
+      "step": 1
+    },
+    {
+      "ref": "1a3253fe45ef",
+      "step": 19
+    },
+    {
+      "ref": "bcab7bd90df1",
+      "step": 21
+    }
+  ],
+  "name": "Cancel",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:225",
+    "code": "onModalClose={handleAddModalClose}",
+    "point": "ts|frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx#ImportListExclusionsContent.handleAddModalClose",
+    "triggers": [
+      "EditImportListExclusionModal onModalClose (frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:225)"
+    ],
+    "what": "EditImportListExclusionModal onModalClose"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5a55ff7196aa"
+    },
+    {
+      "n": 2,
+      "ref": "45da63dd2063"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "43bbf09c1c83"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c0e0b0a97a9d"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "7ed57e4babd9"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "f9a4de61e909"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "a6d072064713"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 10,
+      "n": 15,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 8,
+      "n": 16,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 8,
+      "n": 17,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 8,
+      "n": 18,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 7,
+      "n": 19,
+      "ref": "69dd7157bae6"
+    },
+    {
+      "from": 7,
+      "n": 20,
+      "ref": "ebd9f2e3c55e"
+    },
+    {
+      "from": 7,
+      "n": 21,
+      "ref": "0a37651f780a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

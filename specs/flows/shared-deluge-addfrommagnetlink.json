@@ -1,0 +1,162 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "d5f4d4f71884"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "abe8a0e5b1eb"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Deluge",
+  "id": "shared-deluge-addfrommagnetlink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "963625e1c5ab",
+      "step": 2
+    },
+    {
+      "ref": "275834634bb9",
+      "step": 3
+    },
+    {
+      "ref": "3b3e74a461d6",
+      "step": 4
+    },
+    {
+      "ref": "cefdc2b5477c",
+      "step": 5
+    },
+    {
+      "ref": "34320a1c8a85",
+      "step": 7
+    },
+    {
+      "ref": "811b4852796c",
+      "step": 8
+    },
+    {
+      "ref": "d4fc69fe33a8",
+      "step": 10
+    },
+    {
+      "ref": "61f70f1b0c15",
+      "step": 11
+    },
+    {
+      "ref": "7822032d81a9",
+      "step": 13
+    }
+  ],
+  "name": "Deluge.AddFromMagnetLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:62",
+          "code": "actualHash.IsNullOrWhiteSpace()",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:64)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:58",
+    "code": "protected override string AddFromMagnetLink(RemoteEpisode remoteEpisode, string hash, string magnetLink)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.Deluge.AddFromMagnetLink(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7cac496df273"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d587dc4c2322"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "1e53b84cfb4a"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "c9dea12f5c94"
+    },
+    {
+      "n": 5,
+      "ref": "3f4fc5df1e7d"
+    },
+    {
+      "n": 6,
+      "ref": "a53a4d3293b2"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "34d4d5ce8298"
+    },
+    {
+      "n": 8,
+      "ref": "7d55aa30260d"
+    },
+    {
+      "n": 9,
+      "ref": "3b55065bbd50"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "8269ddbd9cd6"
+    },
+    {
+      "n": 11,
+      "ref": "84b118f6141f"
+    },
+    {
+      "n": 12,
+      "ref": "d7538e55f1b2"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "50377ff65ae0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

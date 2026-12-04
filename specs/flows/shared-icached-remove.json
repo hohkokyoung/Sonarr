@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "bbe833ff82d3",
+      "step": 1
+    },
+    {
+      "ref": "2518bf375303",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Cache",
+  "id": "shared-icached-remove",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ICached.Remove",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Cache/ICached.cs:10",
+    "code": "void Remove(string key);",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Cache.ICached.Remove(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "76a9cd8eeaae"
+    },
+    {
+      "n": 2,
+      "ref": "dde0e2763162"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-releasecomparer-hassameindexer",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2445ba2d77cb",
+      "step": 1
+    }
+  ],
+  "name": "ReleaseComparer.HasSameIndexer",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ReleaseComparer.cs:29",
+    "code": "private static bool HasSameIndexer(ReleaseComparerModel item, string indexer)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ReleaseComparer.HasSameIndexer(NzbDrone.Core.Parser.Model.ReleaseComparerModel,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "446cffeb7a05"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

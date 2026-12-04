@@ -1,0 +1,148 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fd98ab99c843"
+    },
+    {
+      "ref": "04bbd1cc33f1"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Webhook",
+  "id": "shared-webhookproxy-sendwebhook",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "778526912efc",
+      "step": 1
+    },
+    {
+      "ref": "f030f902c478",
+      "step": 2
+    },
+    {
+      "ref": "62a5c2a3f91c",
+      "step": 3
+    },
+    {
+      "ref": "af215300655a",
+      "step": 4
+    },
+    {
+      "ref": "54e1ad0935e3",
+      "step": 5
+    },
+    {
+      "ref": "54e1ad0935e3",
+      "step": 6
+    },
+    {
+      "ref": "75cfabbc8e55",
+      "step": 7
+    }
+  ],
+  "name": "WebhookProxy.SendWebhook",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Webhook/WebhookProxy.cs:35",
+          "case": "_",
+          "code": "settings.Method",
+          "kind": "case"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentOutOfRangeException (src/NzbDrone.Core/Notifications/Webhook/WebhookProxy.cs:35)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Webhook/WebhookProxy.cs:53",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws WebhookException (src/NzbDrone.Core/Notifications/Webhook/WebhookProxy.cs:55)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Webhook/WebhookProxy.cs:23",
+    "code": "public void SendWebhook(WebhookPayload body, WebhookSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Webhook.WebhookProxy.SendWebhook(NzbDrone.Core.Notifications.Webhook.WebhookPayload,NzbDrone.Core.Notifications.Webhook.WebhookSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0ba825e6af12"
+    },
+    {
+      "n": 2,
+      "ref": "15829c0df768"
+    },
+    {
+      "n": 3,
+      "ref": "4e3ad605893a"
+    },
+    {
+      "n": 4,
+      "ref": "619372be3d37"
+    },
+    {
+      "n": 5,
+      "ref": "1264bf6347b5"
+    },
+    {
+      "n": 6,
+      "ref": "1264bf6347b5"
+    },
+    {
+      "n": 7,
+      "ref": "8c9993c2d9d4"
+    },
+    {
+      "n": 8,
+      "ref": "4b5f9fd28aa1"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "659fde527c70",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

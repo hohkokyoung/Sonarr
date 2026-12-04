@@ -1,0 +1,60 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore/Extensions",
+  "id": "shared-mappingextensions-ismappableproperty",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "MappingExtensions.IsMappableProperty",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:21",
+    "code": "public static bool IsMappableProperty(this MemberInfo memberInfo)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.MappingExtensions.IsMappableProperty(System.Reflection.MemberInfo)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "de232ba0cdba"
+    },
+    {
+      "n": 2,
+      "ref": "f33bb84fc8f1"
+    },
+    {
+      "n": 3,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "n": 4,
+      "ref": "eb3c061fd8cc"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

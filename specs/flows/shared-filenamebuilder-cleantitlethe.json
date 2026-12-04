@@ -1,0 +1,68 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-cleantitlethe",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "FileNameBuilder.CleanTitleThe",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:324",
+    "code": "public static string CleanTitleThe(string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.CleanTitleThe(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "87f889841d84"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "8ed0e90cb79c"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "31c48d68ff1b"
+    },
+    {
+      "n": 4,
+      "ref": "87f889841d84",
+      "sameAs": 1
+    },
+    {
+      "n": 5,
+      "ref": "57236d010703",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

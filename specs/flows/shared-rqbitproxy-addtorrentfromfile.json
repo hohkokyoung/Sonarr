@@ -1,0 +1,98 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/RQBit",
+  "id": "shared-rqbitproxy-addtorrentfromfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5ef70c446886",
+      "step": 1
+    },
+    {
+      "ref": "4958d50a6515",
+      "step": 2
+    },
+    {
+      "ref": "4e3b54bf882e",
+      "step": 3
+    },
+    {
+      "ref": "a881f04b3897",
+      "step": 6
+    }
+  ],
+  "name": "RQbitProxy.AddTorrentFromFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:175",
+    "code": "public string AddTorrentFromFile(string fileName, byte[] fileContent, RQbitSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.AddTorrentFromFile(System.String,System.Byte[],NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "51d939cac8cf"
+    },
+    {
+      "n": 2,
+      "ref": "32385861740b"
+    },
+    {
+      "n": 3,
+      "ref": "7766a67142eb"
+    },
+    {
+      "n": 4,
+      "ref": "b4bfbd98f077"
+    },
+    {
+      "n": 5,
+      "ref": "e27fbae005cd"
+    },
+    {
+      "n": 6,
+      "ref": "8c04418ab33b"
+    },
+    {
+      "n": 7,
+      "ref": "fe4933235aa1"
+    },
+    {
+      "n": 8,
+      "ref": "465e1774b6d0"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "6b00287be4da",
+      "step": 7
+    }
+  ],
+  "version": 8
+}

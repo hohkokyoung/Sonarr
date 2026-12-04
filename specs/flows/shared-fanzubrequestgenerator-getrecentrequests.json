@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Fanzub",
+  "id": "shared-fanzubrequestgenerator-getrecentrequests",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c55371d2fe5c",
+      "step": 2
+    },
+    {
+      "ref": "816c7dea8bbc",
+      "step": 3
+    }
+  ],
+  "name": "FanzubRequestGenerator.GetRecentRequests",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Fanzub/FanzubRequestGenerator.cs:23",
+    "code": "public virtual IndexerPageableRequestChain GetRecentRequests()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Fanzub.FanzubRequestGenerator.GetRecentRequests",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2f3dbccc0bb0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1214dc864e7d"
+    },
+    {
+      "n": 3,
+      "ref": "23c401e44f81"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,248 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fde3f0ef18d5",
+      "step": 4
+    },
+    {
+      "ref": "6b6407b026ad",
+      "step": 4
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "2ab4ea8d001f",
+      "step": 1
+    },
+    {
+      "ref": "33ef579ab7e3",
+      "step": 9
+    },
+    {
+      "ref": "cf280eb4d0d6",
+      "step": 9
+    },
+    {
+      "ref": "b2c233cab758",
+      "step": 9
+    },
+    {
+      "ref": "98b55a498824",
+      "step": 9
+    },
+    {
+      "ref": "058f72909ce4",
+      "step": 9
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Episode/History",
+  "id": "click-episodehistoryrow-handleconfirmmarkasfailed",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "25c819c8f587",
+      "step": 7
+    },
+    {
+      "ref": "8b15b39d8f95",
+      "step": 9
+    },
+    {
+      "ref": "55be2319336e",
+      "step": 9
+    },
+    {
+      "ref": "f896a63b2065",
+      "step": 9
+    },
+    {
+      "ref": "d474e1d6ae31",
+      "step": 9
+    },
+    {
+      "ref": "5b307d1320da",
+      "step": 9
+    },
+    {
+      "ref": "bd579512b4bc",
+      "step": 10
+    }
+  ],
+  "name": "Mark as Failed",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/FailedDownloadService.cs:43",
+          "code": "history.EventType == EpisodeHistoryEventType.Grabbed",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/FailedDownloadService.cs:41",
+          "code": "downloadId.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Activity/History/useHistory.ts:169",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Download/FailedDownloadService.cs:49)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/FailedDownloadService.cs:64",
+          "code": "grabbedHistory.Any()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/FailedDownloadService.cs:41",
+          "code": "downloadId.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/History/useHistory.ts:169",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Download/FailedDownloadService.cs:70)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Episode/History/EpisodeHistoryRow.tsx:150",
+    "code": "onConfirm={handleConfirmMarkAsFailed}",
+    "point": "ts|frontend/src/Episode/History/EpisodeHistoryRow.tsx#EpisodeHistoryRow.handleConfirmMarkAsFailed",
+    "triggers": [
+      "ConfirmModal onConfirm (frontend/src/Episode/History/EpisodeHistoryRow.tsx:150)"
+    ],
+    "what": "ConfirmModal onConfirm"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "af003fa8326c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "2288d70e27a1"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "7a583f3558d8"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "5d397bcbc1a0"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "b005d018c147"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "22b5d570db46"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "c313cb573a9a"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "c6d49f0c47f8"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "e883b77bc53c"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "87c2cf2809a2"
+    },
+    {
+      "from": 4,
+      "n": 11,
+      "ref": "9bd9f6106ac1"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "8cb319e26f93"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "b582b6c81911"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "0e997493abef"
+    },
+    {
+      "from": 4,
+      "n": 15,
+      "ref": "68fc54b97085"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "3fb9ab1566cd",
+      "sameAs": 8
+    },
+    {
+      "from": 3,
+      "n": 17,
+      "ref": "e619bf7cf6ab"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

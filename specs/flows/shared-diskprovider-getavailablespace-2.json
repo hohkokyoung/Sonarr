@@ -1,0 +1,169 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "08b26c00d122"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fcb4426b9f79"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Windows/Disk",
+  "id": "shared-diskprovider-getavailablespace-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "95d799678209",
+      "step": 1
+    },
+    {
+      "ref": "b920cd9e9c43",
+      "step": 2
+    },
+    {
+      "ref": "3b7661078f93",
+      "step": 4
+    },
+    {
+      "ref": "e896eaa4db7d",
+      "step": 5
+    },
+    {
+      "ref": "551275caf16c",
+      "step": 8
+    },
+    {
+      "ref": "a6de64164b4a",
+      "step": 9
+    },
+    {
+      "ref": "c76245f6a684",
+      "step": 10
+    },
+    {
+      "ref": "85e57583f50e",
+      "step": 12
+    },
+    {
+      "ref": "02e75c9d65fc",
+      "step": 13
+    }
+  ],
+  "name": "DiskProvider.GetAvailableSpace",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Windows/Disk/DiskProvider.cs:52",
+          "code": "!FolderExists(root)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DirectoryNotFoundException (src/NzbDrone.Windows/Disk/DiskProvider.cs:54)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Windows/Disk/DiskProvider.cs:46",
+    "code": "public override long? GetAvailableSpace(string path)",
+    "point": "Sonarr.Windows|M:NzbDrone.Windows.Disk.DiskProvider.GetAvailableSpace(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "50b922ecebaa"
+    },
+    {
+      "n": 2,
+      "ref": "6b0cd5398b89"
+    },
+    {
+      "n": 3,
+      "ref": "ec8b6e0d6556"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "1da69e8b212c"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "fa541ede97a8"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "614223cdce9a"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "cd3b60fc2436"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "0cfdf8d7fc22"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "f3632bfaf969"
+    },
+    {
+      "n": 10,
+      "ref": "c5622885ebe7"
+    },
+    {
+      "n": 11,
+      "ref": "89682b14c96a"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "55189465e83f"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "3ad141dd8495"
+    },
+    {
+      "from": 11,
+      "n": 14,
+      "ref": "6853b451c0e4"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

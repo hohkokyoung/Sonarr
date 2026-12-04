@@ -1,0 +1,113 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ecfd2fd23fe2"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Slack",
+  "id": "shared-slackproxy-sendpayload",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "11129a6aa0b3",
+      "step": 1
+    },
+    {
+      "ref": "e914ac2c102b",
+      "step": 2
+    },
+    {
+      "ref": "ba59bf3bce47",
+      "step": 3
+    },
+    {
+      "ref": "aafa74c04457",
+      "step": 4
+    },
+    {
+      "ref": "8ecb28b44006",
+      "step": 5
+    }
+  ],
+  "name": "SlackProxy.SendPayload",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:39",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws SlackExeption (src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:25",
+    "code": "public void SendPayload(SlackPayload payload, SlackSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Slack.SlackProxy.SendPayload(NzbDrone.Core.Notifications.Slack.Payloads.SlackPayload,NzbDrone.Core.Notifications.Slack.SlackSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d25ff5cf92d5"
+    },
+    {
+      "n": 2,
+      "ref": "7408cbbff075"
+    },
+    {
+      "n": 3,
+      "ref": "c70dd8922740"
+    },
+    {
+      "n": 4,
+      "ref": "fdb4123723d1"
+    },
+    {
+      "n": 5,
+      "ref": "2b8e5be9fece"
+    },
+    {
+      "n": 6,
+      "ref": "3c89f6da8fef"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "0717c58a8571",
+      "step": 6
+    }
+  ],
+  "version": 8
+}

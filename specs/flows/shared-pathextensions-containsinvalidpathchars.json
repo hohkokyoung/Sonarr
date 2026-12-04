@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ca22e9012907"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-pathextensions-containsinvalidpathchars",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "dc7db3cd47c5",
+      "step": 1
+    }
+  ],
+  "name": "PathExtensions.ContainsInvalidPathChars",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:210",
+          "code": "text.IsNullOrWhiteSpace()",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentNullException (src/NzbDrone.Common/Extensions/PathExtensions.cs:212)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:208",
+    "code": "public static bool ContainsInvalidPathChars(this string text)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.PathExtensions.ContainsInvalidPathChars(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "36a094507785"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

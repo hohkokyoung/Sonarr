@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "5e8fc08fbeb2"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "28e53e991aca"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httprequestbuilder-addformparameter",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "HttpRequestBuilder.AddFormParameter",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:365",
+          "code": "Method != HttpMethod.Post",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:367)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:363",
+    "code": "public virtual HttpRequestBuilder AddFormParameter(string key, object value)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpRequestBuilder.AddFormParameter(System.String,System.Object)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

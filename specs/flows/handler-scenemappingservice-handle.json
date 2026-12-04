@@ -1,0 +1,287 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:349",
+    "code": "public void Handle(SeriesAddedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesAddedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "a186f4f73bd1",
+      "step": 2
+    },
+    {
+      "ref": "be57b07989fc",
+      "step": 9
+    },
+    {
+      "ref": "5216f81fa224",
+      "step": 26
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DataAugmentation/Scene",
+  "id": "handler-scenemappingservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "53b00844ac65",
+      "step": 4
+    },
+    {
+      "ref": "3386decbb215",
+      "step": 5
+    },
+    {
+      "ref": "4c3a3d7c9c6b",
+      "step": 6
+    },
+    {
+      "ref": "f956bbecd7d2",
+      "step": 7
+    },
+    {
+      "ref": "e671f5341f6e",
+      "step": 11
+    },
+    {
+      "ref": "cebf9223d248",
+      "step": 12
+    },
+    {
+      "ref": "19b491888fd1",
+      "step": 13
+    },
+    {
+      "ref": "d3364cdfe5db",
+      "step": 14
+    },
+    {
+      "ref": "c68523fd9109",
+      "step": 15
+    },
+    {
+      "ref": "0e3983f7a595",
+      "step": 18
+    },
+    {
+      "ref": "bfb396645537",
+      "step": 19
+    },
+    {
+      "ref": "ef7d1c138170",
+      "step": 20
+    },
+    {
+      "ref": "18c734cd7097",
+      "step": 23
+    },
+    {
+      "ref": "727de1f3ffcc",
+      "step": 32
+    }
+  ],
+  "name": "SceneMappingService.Handle on NzbDrone.Core.Tv.Events.SeriesAddedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:349",
+    "code": "public void Handle(SeriesAddedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Scene.SceneMappingService.Handle(NzbDrone.Core.Tv.Events.SeriesAddedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesAddedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesAddedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "835b9045729f"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f96965fa2509"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "1696db772254"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "e8dfa497af43"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "e73b95a172ca"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "4cf6beedd728"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "99d052179de1"
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "c6ae51b50555"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "410cc71e35fe"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "1f85662ca9f8"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "670b6378f8d1"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "8dc90c0c5a17"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "06a8f893cb05"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "cbc09a8812f7"
+    },
+    {
+      "from": 10,
+      "n": 15,
+      "ref": "70b153e59e99"
+    },
+    {
+      "from": 10,
+      "n": 16,
+      "ref": "c04884e0f963"
+    },
+    {
+      "from": 10,
+      "n": 17,
+      "ref": "a51409b3c752"
+    },
+    {
+      "from": 1,
+      "n": 18,
+      "ref": "85e810d61b5b"
+    },
+    {
+      "from": 1,
+      "n": 19,
+      "ref": "68e073f05a2c"
+    },
+    {
+      "from": 1,
+      "n": 20,
+      "ref": "5c42fa92f38d"
+    },
+    {
+      "from": 1,
+      "n": 21,
+      "ref": "1ee50a41769c"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "0e65379cf3dd"
+    },
+    {
+      "from": 1,
+      "n": 23,
+      "ref": "93806490bfc0"
+    },
+    {
+      "from": 1,
+      "n": 24,
+      "ref": "8136c9492be6"
+    },
+    {
+      "from": 1,
+      "n": 25,
+      "ref": "d9dfb3f79f4b"
+    },
+    {
+      "from": 1,
+      "n": 26,
+      "ref": "008bbe203571"
+    },
+    {
+      "from": 1,
+      "n": 27,
+      "ref": "8e1251570963"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "4c1ea596a24b"
+    },
+    {
+      "from": 27,
+      "n": 29,
+      "ref": "40567cc4cff2"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 27,
+      "n": 31,
+      "ref": "e1d0cb3bf390",
+      "sameAs": 29
+    },
+    {
+      "from": 1,
+      "n": 32,
+      "ref": "3b2489331d00"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "7e44d8483381",
+      "step": 8
+    },
+    {
+      "ref": "dec251d4c7b4",
+      "step": 16
+    }
+  ],
+  "version": 8
+}

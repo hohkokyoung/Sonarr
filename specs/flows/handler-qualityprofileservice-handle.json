@@ -1,0 +1,133 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:170",
+    "code": "public void Handle(CustomFormatAddedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "1f1232d8a0ec",
+      "step": 9
+    },
+    {
+      "ref": "ab8500778b19",
+      "step": 13
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Profiles/Qualities",
+  "id": "handler-qualityprofileservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "07386913cb19",
+      "step": 11
+    },
+    {
+      "ref": "2102648f965d",
+      "step": 12
+    },
+    {
+      "ref": "429b01c3252e",
+      "step": 13
+    }
+  ],
+  "name": "QualityProfileService.Handle on NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:170",
+    "code": "public void Handle(CustomFormatAddedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Profiles.Qualities.QualityProfileService.Handle(NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent)",
+    "triggers": [
+      "NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent"
+    ],
+    "what": "handles NzbDrone.Core.CustomFormats.Events.CustomFormatAddedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "228439b7d408"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "079541ab664f"
+    },
+    {
+      "n": 3,
+      "ref": "15dbfa938a43"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "7bd08954b36f"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "bc8b7d038f2b"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "a3cdd8a2b235"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "d3f02c4a95c7"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "42a6d9c1a90b"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "dabf4150d9a0"
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "3a16f75828f9"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "c764bf1484b1"
+    },
+    {
+      "from": 3,
+      "n": 12,
+      "ref": "2098bb132ffc"
+    },
+    {
+      "from": 3,
+      "n": 13,
+      "ref": "ec84a741dba6"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

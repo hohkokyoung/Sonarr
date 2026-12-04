@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-addlabel",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "eb093ab706c9",
+      "step": 1
+    },
+    {
+      "ref": "6e542285d88d",
+      "step": 2
+    },
+    {
+      "ref": "283194e9e5b7",
+      "step": 3
+    },
+    {
+      "ref": "aa4460e668b1",
+      "step": 4
+    },
+    {
+      "ref": "fadb43efa993",
+      "step": 5
+    }
+  ],
+  "name": "QBittorrentProxyV2.AddLabel",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:213",
+    "code": "public void AddLabel(string label, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.AddLabel(System.String,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6488de960499"
+    },
+    {
+      "n": 2,
+      "ref": "71dac158c746"
+    },
+    {
+      "n": 3,
+      "ref": "ee6f6e98e38c"
+    },
+    {
+      "n": 4,
+      "ref": "053084c12dbb"
+    },
+    {
+      "n": 5,
+      "ref": "83814c8048c3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

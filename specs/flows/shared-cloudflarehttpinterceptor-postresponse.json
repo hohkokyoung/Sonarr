@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e6c861481ca4"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Http/CloudFlare",
+  "id": "shared-cloudflarehttpinterceptor-postresponse",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "CloudFlareHttpInterceptor.PostResponse",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:28",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws CloudFlareCaptchaException (src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:26",
+    "code": "public HttpResponse PostResponse(HttpResponse response)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Http.CloudFlare.CloudFlareHttpInterceptor.PostResponse(NzbDrone.Common.Http.HttpResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "614bf3701bd7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

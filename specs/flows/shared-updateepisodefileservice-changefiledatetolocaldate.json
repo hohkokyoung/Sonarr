@@ -1,0 +1,94 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-updateepisodefileservice-changefiledatetolocaldate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "aa099603b28c",
+      "step": 1
+    },
+    {
+      "ref": "d8a170180c6e",
+      "step": 7
+    },
+    {
+      "ref": "e0d33bfa42fc",
+      "step": 8
+    }
+  ],
+  "name": "UpdateEpisodeFileService.ChangeFileDateToLocalDate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:71",
+    "code": "private bool ChangeFileDateToLocalDate(string filePath, DateTime localDate)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.UpdateEpisodeFileService.ChangeFileDateToLocalDate(System.String,System.DateTime)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f66d53fce5a4"
+    },
+    {
+      "n": 2,
+      "ref": "c2c99e71b521"
+    },
+    {
+      "n": 3,
+      "ref": "c2c99e71b521",
+      "sameAs": 2
+    },
+    {
+      "n": 4,
+      "ref": "0c1a021e7013"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "cbc21fae3457",
+      "sameAs": 2
+    },
+    {
+      "n": 6,
+      "ref": "28052ec8f8df"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7f8664073393"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "699d7feaef68"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

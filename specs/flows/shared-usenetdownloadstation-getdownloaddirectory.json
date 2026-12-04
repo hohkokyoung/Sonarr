@@ -1,0 +1,96 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation",
+  "id": "shared-usenetdownloadstation-getdownloaddirectory",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c3455b04cefb",
+      "step": 1
+    },
+    {
+      "ref": "3b36d35d68fa",
+      "step": 4
+    },
+    {
+      "ref": "5288df22bdd0",
+      "step": 5
+    },
+    {
+      "ref": "8c280f34a18c",
+      "step": 6
+    },
+    {
+      "ref": "8c280f34a18c",
+      "step": 7
+    }
+  ],
+  "name": "UsenetDownloadStation.GetDownloadDirectory",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:429",
+    "code": "protected string GetDownloadDirectory()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.UsenetDownloadStation.GetDownloadDirectory",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e3a8606a9156"
+    },
+    {
+      "n": 2,
+      "ref": "dc2c7202bc35"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "138e0ed85dee"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c2f4c9ee23a4"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "20eaf122a04f"
+    },
+    {
+      "n": 6,
+      "ref": "1090b202b5f6"
+    },
+    {
+      "n": 7,
+      "ref": "1090b202b5f6"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

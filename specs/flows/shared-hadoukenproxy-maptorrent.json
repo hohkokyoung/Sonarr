@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Hadouken",
+  "id": "shared-hadoukenproxy-maptorrent",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "HadoukenProxy.MapTorrent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:133",
+    "code": "private HadoukenTorrent MapTorrent(object[] item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Hadouken.HadoukenProxy.MapTorrent(System.Object[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e9e774bbccf3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-getversion",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d594a1de2325",
+      "step": 1
+    },
+    {
+      "ref": "a456b5112776",
+      "step": 2
+    },
+    {
+      "ref": "bc29867fee63",
+      "step": 3
+    }
+  ],
+  "name": "UTorrentProxy.GetVersion",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:46",
+    "code": "public int GetVersion(UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.GetVersion(NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bde678a18d65"
+    },
+    {
+      "n": 2,
+      "ref": "ef646bff6e2d"
+    },
+    {
+      "n": 3,
+      "ref": "280062c8e4ae"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

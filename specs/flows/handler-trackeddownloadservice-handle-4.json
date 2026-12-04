@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:362",
+    "code": "public void Handle(SeriesBulkEditedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesBulkEditedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "4dddba7998f8",
+      "step": 1
+    },
+    {
+      "ref": "4efd9a17a74b",
+      "step": 1
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-trackeddownloadservice-handle-4",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "8fa0d15634b8",
+      "step": 1
+    },
+    {
+      "ref": "7eb225d4756d",
+      "step": 1
+    },
+    {
+      "ref": "72ba5102c941",
+      "step": 2
+    },
+    {
+      "ref": "57629942bfed",
+      "step": 3
+    }
+  ],
+  "name": "TrackedDownloadService.Handle on NzbDrone.Core.Tv.Events.SeriesBulkEditedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:362",
+    "code": "public void Handle(SeriesBulkEditedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadService.Handle(NzbDrone.Core.Tv.Events.SeriesBulkEditedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesBulkEditedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesBulkEditedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d694d97486c4"
+    },
+    {
+      "n": 2,
+      "ref": "b6f84e21d44a"
+    },
+    {
+      "n": 3,
+      "ref": "d693f9a6b850"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

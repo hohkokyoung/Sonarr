@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Series",
+  "id": "shared-usesingleseries",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "9706ca5c3308",
+      "step": 1
+    }
+  ],
+  "name": "useSingleSeries",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Series/useSeries.ts:675",
+    "code": "export const useSingleSeries = (seriesId?: number) => {",
+    "point": "ts|frontend/src/Series/useSeries.ts#useSingleSeries",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c15fd382e3b3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

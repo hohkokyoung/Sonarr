@@ -1,0 +1,105 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:23",
+    "code": "public class RecycleBinProvider : IExecute<CleanUpRecycleBinCommand>, IRecycleBinProvider",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "job-recyclebinprovider-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [
+    {
+      "ref": "0106fa2cc608",
+      "step": 2
+    },
+    {
+      "ref": "e9aff74d7209",
+      "step": 3
+    },
+    {
+      "ref": "9af189411c0d",
+      "step": 4
+    },
+    {
+      "ref": "94de6dad939b",
+      "step": 7
+    }
+  ],
+  "name": "NzbDrone.Core.MediaFiles.Commands.CleanUpRecycleBinCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:23",
+    "code": "public class RecycleBinProvider : IExecute<CleanUpRecycleBinCommand>, IRecycleBinProvider",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.RecycleBinProvider.Execute(NzbDrone.Core.MediaFiles.Commands.CleanUpRecycleBinCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:23)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "170e452c275c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1ef95c681502"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "27810cdf8bbd"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a044e46bae7b"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "50d0f7b8aaf5"
+    },
+    {
+      "backTo": 5,
+      "from": 5,
+      "n": 6,
+      "ref": "3fe3812cfea9"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "05812fb1b386"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "3f47a01121e2"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

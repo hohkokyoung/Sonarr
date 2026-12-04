@@ -1,0 +1,103 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/HDBits",
+  "id": "shared-hdbitsrequestgenerator-getrecentrequests",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2df424de2490",
+      "step": 2
+    },
+    {
+      "ref": "c7f21ec1c09b",
+      "step": 3
+    },
+    {
+      "ref": "77a6ab1ebe23",
+      "step": 4
+    },
+    {
+      "ref": "6bd075ec40b8",
+      "step": 5
+    },
+    {
+      "ref": "eecb625dc853",
+      "step": 8
+    }
+  ],
+  "name": "HDBitsRequestGenerator.GetRecentRequests",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsRequestGenerator.cs:15",
+    "code": "public virtual IndexerPageableRequestChain GetRecentRequests()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.HDBits.HDBitsRequestGenerator.GetRecentRequests",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b132cfb5f36e"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "35f282ecefe6"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "cce16ab951cd"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "d06cae14a4e1"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "86412c36318a"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "c5b198849e88"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "9a8390720666"
+    },
+    {
+      "n": 8,
+      "ref": "04597de15084"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

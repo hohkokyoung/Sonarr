@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httpuri-addqueryparam",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "59752158b727",
+      "step": 1
+    }
+  ],
+  "name": "HttpUri.AddQueryParam",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpUri.cs:185",
+    "code": "public HttpUri AddQueryParam(string key, object value)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpUri.AddQueryParam(System.String,System.Object)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3e0b7083e948"
+    },
+    {
+      "n": 2,
+      "ref": "123e6975fb3b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

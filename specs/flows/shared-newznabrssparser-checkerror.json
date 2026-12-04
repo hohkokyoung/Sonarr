@@ -1,0 +1,171 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0a7549b76316"
+    },
+    {
+      "ref": "27c4f35d3884"
+    },
+    {
+      "ref": "e855fb3e516e"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "75ed4f3cc053"
+    },
+    {
+      "ref": "dbbd5144f226"
+    },
+    {
+      "ref": "4da13225aaa5"
+    },
+    {
+      "ref": "5463137ba267"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabrssparser-checkerror",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "NewznabRssParser.CheckError",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:45",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws RequestLimitReachedException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:45",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws NewznabException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:23",
+    "code": "public static void CheckError(XDocument xdoc, IndexerResponse indexerResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabRssParser.CheckError(System.Xml.Linq.XDocument,NzbDrone.Core.Indexers.IndexerResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

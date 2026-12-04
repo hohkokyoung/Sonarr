@@ -1,0 +1,58 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-titlefirstcharacter",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "FileNameBuilder.TitleFirstCharacter",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:378",
+    "code": "public static string TitleFirstCharacter(string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.TitleFirstCharacter(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a8db1b74d97d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "31c48d68ff1b"
+    },
+    {
+      "n": 3,
+      "ref": "2175a9cff563",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

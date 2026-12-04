@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-gettvdbid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c6d98846162b",
+      "step": 2
+    }
+  ],
+  "name": "TorznabRssParser.GetTvdbId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:157",
+    "code": "protected virtual int GetTvdbId(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetTvdbId(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d99ee2ac6878"
+    },
+    {
+      "n": 2,
+      "ref": "6172e41d5bcb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

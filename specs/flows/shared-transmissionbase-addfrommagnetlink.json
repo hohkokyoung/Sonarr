@@ -1,0 +1,715 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "690d742d8507"
+    },
+    {
+      "ref": "8762aef1e2df"
+    },
+    {
+      "ref": "e7911b60d29f"
+    },
+    {
+      "ref": "85ac565b3095"
+    },
+    {
+      "ref": "37927f5a8494"
+    },
+    {
+      "ref": "77af2a724075"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "d02d39afd814",
+      "step": 4
+    },
+    {
+      "ref": "9ab4248debed",
+      "step": 4
+    },
+    {
+      "ref": "b93b7267fa07",
+      "step": 4
+    },
+    {
+      "ref": "edae1f3e8b13",
+      "step": 4
+    },
+    {
+      "ref": "d98660850892",
+      "step": 4
+    },
+    {
+      "ref": "e66d0b4b0c63",
+      "step": 4
+    },
+    {
+      "ref": "c75ab3e7080d",
+      "step": 10
+    },
+    {
+      "ref": "e1578d583107",
+      "step": 10
+    },
+    {
+      "ref": "388b96e034b7",
+      "step": 10
+    },
+    {
+      "ref": "c677ba7f10ca",
+      "step": 10
+    },
+    {
+      "ref": "b30dc10aa903",
+      "step": 17
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Transmission",
+  "id": "shared-transmissionbase-addfrommagnetlink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "bf6921eff197",
+      "step": 2
+    },
+    {
+      "ref": "74969a867a67",
+      "step": 3
+    },
+    {
+      "ref": "e29dff2ac496",
+      "step": 6
+    },
+    {
+      "ref": "ace0822ca223",
+      "step": 7
+    },
+    {
+      "ref": "f7cc17bf89b8",
+      "step": 9
+    },
+    {
+      "ref": "1ca78404e02e",
+      "step": 11
+    },
+    {
+      "ref": "ad22602dbbd2",
+      "step": 12
+    },
+    {
+      "ref": "877b8a7445ee",
+      "step": 13
+    },
+    {
+      "ref": "e14db110e015",
+      "step": 15
+    },
+    {
+      "ref": "c6a130e4a610",
+      "step": 18
+    },
+    {
+      "ref": "33ef6e7a11c9",
+      "step": 20
+    },
+    {
+      "ref": "155fd2798cd0",
+      "step": 21
+    },
+    {
+      "ref": "6107f680acd4",
+      "step": 22
+    },
+    {
+      "ref": "af19cd93fba1",
+      "step": 23
+    },
+    {
+      "ref": "9c52dd6ee8ab",
+      "step": 24
+    },
+    {
+      "ref": "9c025f8861cc",
+      "step": 25
+    },
+    {
+      "ref": "ec90b109bcec",
+      "step": 26
+    },
+    {
+      "ref": "686675c38d3f",
+      "step": 29
+    },
+    {
+      "ref": "2e4b4a942827",
+      "step": 30
+    },
+    {
+      "ref": "7d07123e0257",
+      "step": 31
+    },
+    {
+      "ref": "4e2502d7d614",
+      "step": 32
+    },
+    {
+      "ref": "1016a5e89bd6",
+      "step": 33
+    },
+    {
+      "ref": "be4d377432a0",
+      "step": 35
+    },
+    {
+      "ref": "0ee7f59a3878",
+      "step": 37
+    },
+    {
+      "ref": "2f33c8affc2a",
+      "step": 38
+    },
+    {
+      "ref": "f5343d4c82b6",
+      "step": 42
+    },
+    {
+      "ref": "569fba8cbb92",
+      "step": 43
+    },
+    {
+      "ref": "99f192a26701",
+      "step": 46
+    }
+  ],
+  "name": "TransmissionBase.AddFromMagnetLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:343",
+          "code": "response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:332",
+          "code": "response.StatusCode == HttpStatusCode.Conflict",
+          "kind": "else"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:350",
+          "code": "transmissionResponse == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:343",
+          "code": "response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws TransmissionException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:354",
+          "code": "transmissionResponse.Result != \"success\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:350",
+          "code": "transmissionResponse == null",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:343",
+          "code": "response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws TransmissionException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:361",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:367",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:365",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:367",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:365",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 6,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:280",
+          "case": "HttpStatusCode.MovedPermanently",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 7,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:284",
+          "case": "HttpStatusCode.Forbidden",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 8,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:289",
+          "code": "sessionId == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:286",
+          "case": "HttpStatusCode.Conflict",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 9,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:295",
+          "case": "default",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 10,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:57",
+          "code": "values.Length > 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:52",
+          "code": "values == null || values.Length == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:280",
+          "case": "HttpStatusCode.MovedPermanently",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 11,
+      "name": "throws ApplicationException (src/NzbDrone.Common/Http/HttpHeader.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:198",
+    "code": "protected override string AddFromMagnetLink(RemoteEpisode remoteEpisode, string hash, string magnetLink)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Transmission.TransmissionBase.AddFromMagnetLink(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3d19a7d7c979"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d6bd2b5459f9"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "c2c4cbe4ac99"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "f5ab72228d09"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "e63ca3f87e2f"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "b46718c11eb7"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "c5ac51069423"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "16f4a80f2f8c"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "c72246c08a85"
+    },
+    {
+      "from": 4,
+      "n": 10,
+      "ref": "32110daa892d"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "3f9a4a9e6711"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "c2af6c308b26"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "4632ec947394"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "8fe35f49f486",
+      "sameAs": 5
+    },
+    {
+      "from": 10,
+      "n": 15,
+      "ref": "13b84205c6bc"
+    },
+    {
+      "from": 10,
+      "n": 16,
+      "ref": "9713cc46f778"
+    },
+    {
+      "from": 10,
+      "n": 17,
+      "ref": "42ce1a2aed60"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "58bf0931b9b8"
+    },
+    {
+      "from": 10,
+      "n": 19,
+      "ref": "336ddd543807",
+      "sameAs": 17
+    },
+    {
+      "from": 10,
+      "n": 20,
+      "ref": "cae1c4c6207b"
+    },
+    {
+      "from": 10,
+      "n": 21,
+      "ref": "4bfd712c9073"
+    },
+    {
+      "from": 4,
+      "n": 22,
+      "ref": "fffda94378b5"
+    },
+    {
+      "from": 4,
+      "n": 23,
+      "ref": "41a9af20e9c6"
+    },
+    {
+      "from": 4,
+      "n": 24,
+      "ref": "05706ea7fc2a"
+    },
+    {
+      "from": 4,
+      "n": 25,
+      "ref": "f4fea26cbc3e"
+    },
+    {
+      "from": 4,
+      "n": 26,
+      "ref": "e3f07b1b3515"
+    },
+    {
+      "from": 4,
+      "n": 27,
+      "ref": "9d4b7ce7ed4a"
+    },
+    {
+      "from": 4,
+      "n": 28,
+      "ref": "2042d59d9081",
+      "sameAs": 10
+    },
+    {
+      "from": 4,
+      "n": 29,
+      "ref": "f57312178516"
+    },
+    {
+      "from": 4,
+      "n": 30,
+      "ref": "d68bf3193721"
+    },
+    {
+      "from": 4,
+      "n": 31,
+      "ref": "6e8b7e69d595"
+    },
+    {
+      "from": 4,
+      "n": 32,
+      "ref": "6937945a1552"
+    },
+    {
+      "from": 4,
+      "n": 33,
+      "ref": "b043bfab774c"
+    },
+    {
+      "from": 4,
+      "n": 34,
+      "ref": "32b23b01aa64"
+    },
+    {
+      "from": 4,
+      "n": 35,
+      "ref": "a3a29cfb4437"
+    },
+    {
+      "n": 36,
+      "ref": "69efed387949"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "8631c3068bb4"
+    },
+    {
+      "from": 36,
+      "n": 38,
+      "ref": "d6014a7ce6cd"
+    },
+    {
+      "from": 36,
+      "n": 39,
+      "ref": "0f47af95bd2c"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "ab669d692943"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "20a5525889ea",
+      "sameAs": 4
+    },
+    {
+      "from": 39,
+      "n": 42,
+      "ref": "27c3bd9099e7"
+    },
+    {
+      "from": 39,
+      "n": 43,
+      "ref": "35efea9a6708"
+    },
+    {
+      "n": 44,
+      "ref": "ee28c11d91be"
+    },
+    {
+      "from": 44,
+      "n": 45,
+      "ref": "d0c10ccf7a77",
+      "sameAs": 4
+    },
+    {
+      "n": 46,
+      "ref": "15aeceabdb8b"
+    },
+    {
+      "n": 47,
+      "ref": "215b18c69677"
+    },
+    {
+      "from": 47,
+      "n": 48,
+      "ref": "da461f2e734c",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "5f9f1bcb2178",
+      "step": 16
+    },
+    {
+      "ref": "5741f8e41e57",
+      "step": 27
+    },
+    {
+      "ref": "218fc09802fc",
+      "step": 34
+    }
+  ],
+  "version": 8
+}

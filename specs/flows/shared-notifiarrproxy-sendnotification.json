@@ -1,0 +1,214 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1f4542696d1b",
+      "step": 1
+    },
+    {
+      "ref": "74d5b56f9aa4",
+      "step": 1
+    },
+    {
+      "ref": "afaa7d9fe8c1",
+      "step": 1
+    },
+    {
+      "ref": "3b346d3a1964",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Notifiarr",
+  "id": "shared-notifiarrproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f7be478aadf4",
+      "step": 2
+    },
+    {
+      "ref": "1d17c7699336",
+      "step": 3
+    },
+    {
+      "ref": "c340cfeac29a",
+      "step": 4
+    },
+    {
+      "ref": "e506fd12b9f3",
+      "step": 5
+    },
+    {
+      "ref": "1d5d876dd0db",
+      "step": 6
+    },
+    {
+      "ref": "cbea52c1cb98",
+      "step": 7
+    }
+  ],
+  "name": "NotifiarrProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:52",
+          "case": "401",
+          "code": "(int)responseCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:47",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotifiarrException (src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:54)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:60",
+          "case": "502 | 503 | 504",
+          "code": "(int)responseCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:47",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NotifiarrException (src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:64)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:65",
+          "case": "520 | 521 | 522 | 523 | 524",
+          "code": "(int)responseCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:47",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws NotifiarrException (src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:70)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:71",
+          "case": "default",
+          "code": "(int)responseCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:47",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws NotifiarrException (src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:73)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:26",
+    "code": "public void SendNotification(WebhookPayload payload, NotifiarrSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Notifiarr.NotifiarrProxy.SendNotification(NzbDrone.Core.Notifications.Webhook.WebhookPayload,NzbDrone.Core.Notifications.Notifiarr.NotifiarrSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0df555c7db57"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "defef56225ff"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "f738d85ddbff"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "7dbf1849a81b"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "e3f036452ff2"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "1e938b26a1ab"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "4e5a44226f80"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "9baf4daf7ba7"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "12bee1afd775",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

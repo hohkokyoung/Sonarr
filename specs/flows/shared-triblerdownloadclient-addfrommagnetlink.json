@@ -1,0 +1,281 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "dd0ffb219c2c"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "4c78b96bd149",
+      "step": 13
+    },
+    {
+      "ref": "17178dd34087",
+      "step": 13
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Tribler",
+  "id": "shared-triblerdownloadclient-addfrommagnetlink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "320d8b374647",
+      "step": 2
+    },
+    {
+      "ref": "d01f8e3e509c",
+      "step": 3
+    },
+    {
+      "ref": "78796304ae8d",
+      "step": 6
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 8
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 9
+    },
+    {
+      "ref": "c4281f979f1a",
+      "step": 10
+    },
+    {
+      "ref": "4f7d668833ed",
+      "step": 12
+    },
+    {
+      "ref": "206fa006722b",
+      "step": 14
+    },
+    {
+      "ref": "0471047c8190",
+      "step": 16
+    },
+    {
+      "ref": "d64e1979284d",
+      "step": 19
+    },
+    {
+      "ref": "c6edec468601",
+      "step": 20
+    },
+    {
+      "ref": "231f0749a1ae",
+      "step": 21
+    }
+  ],
+  "name": "TriblerDownloadClient.AddFromMagnetLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:64",
+          "code": "ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:62",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:257",
+          "code": "!Settings.TvCategory.IsNotNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:252",
+          "code": "Settings.TvDirectory.IsNotNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:64",
+          "code": "ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:62",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:257",
+          "code": "!Settings.TvCategory.IsNotNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:252",
+          "code": "Settings.TvDirectory.IsNotNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:221",
+    "code": "protected override string AddFromMagnetLink(RemoteEpisode remoteEpisode, string hash, string magnetLink)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Tribler.TriblerDownloadClient.AddFromMagnetLink(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "67bc2533a932"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3096ab617ab2"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "689f15a7f556"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "e69fb60b91f1"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "c03f8f3bc105"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "50a6822738b9"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "a8cf78f520dd"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "47974d1dad41"
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "f43307c3377c"
+    },
+    {
+      "from": 4,
+      "n": 11,
+      "ref": "ac37e5faa9d9"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "5b3c3e7ec707"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "a2c0e861ca0a"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "cb83a50d1327"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "7036c769d77a"
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "107aee982555"
+    },
+    {
+      "n": 17,
+      "ref": "78d422906e56"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "44575f2d4fd7",
+      "sameAs": 5
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "4e4ce75836c2"
+    },
+    {
+      "from": 17,
+      "n": 20,
+      "ref": "e974f281de95"
+    },
+    {
+      "from": 17,
+      "n": 21,
+      "ref": "3cd6c361039f"
+    },
+    {
+      "from": 17,
+      "n": 22,
+      "ref": "d4a3517624fd",
+      "sameAs": 13
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "31c3074f7f7b",
+      "step": 15
+    }
+  ],
+  "version": 8
+}

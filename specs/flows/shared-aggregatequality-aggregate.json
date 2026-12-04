@@ -1,0 +1,421 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ca22e9012907",
+      "step": 44
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "1c81bce90270",
+      "step": 1
+    },
+    {
+      "ref": "c177e4a866ab",
+      "step": 2
+    },
+    {
+      "ref": "f246a892c3c4",
+      "step": 3
+    },
+    {
+      "ref": "e4f07b5fb2ed",
+      "step": 4
+    },
+    {
+      "ref": "a157daedd04f",
+      "step": 37
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators",
+  "id": "shared-aggregatequality-aggregate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2bbad3ee7f4b",
+      "step": 5
+    },
+    {
+      "ref": "86308334dd0a",
+      "step": 9
+    },
+    {
+      "ref": "a5ab7e59cf22",
+      "step": 10
+    },
+    {
+      "ref": "4bd37e7c83c6",
+      "step": 11
+    },
+    {
+      "ref": "44ed1c75407d",
+      "step": 12
+    },
+    {
+      "ref": "b075f1336086",
+      "step": 13
+    },
+    {
+      "ref": "f96bc8cd727d",
+      "step": 14
+    },
+    {
+      "ref": "6dff62f305ac",
+      "step": 15
+    },
+    {
+      "ref": "ef64048e98c6",
+      "step": 16
+    },
+    {
+      "ref": "baf9de3ec7f6",
+      "step": 23
+    },
+    {
+      "ref": "cd39873e791e",
+      "step": 24
+    },
+    {
+      "ref": "a3485f362720",
+      "step": 25
+    },
+    {
+      "ref": "535383088588",
+      "step": 26
+    },
+    {
+      "ref": "2d324b7774f3",
+      "step": 27
+    },
+    {
+      "ref": "b3f49d83f613",
+      "step": 28
+    },
+    {
+      "ref": "42701d5addfd",
+      "step": 29
+    },
+    {
+      "ref": "0a4c4ee4bfdb",
+      "step": 30
+    },
+    {
+      "ref": "0c423b790727",
+      "step": 42
+    },
+    {
+      "ref": "dc7db3cd47c5",
+      "step": 45
+    }
+  ],
+  "name": "AggregateQuality.Aggregate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:210",
+          "code": "text.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/QualityParser.cs:72",
+          "code": "name.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Quality/AugmentQualityFromReleaseName.cs:31",
+          "code": "history == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Quality/AugmentQualityFromReleaseName.cs:24",
+          "code": "downloadClientItem == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:34",
+          "code": "foreach (var augmentQuality in _augmentQualities)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentNullException (src/NzbDrone.Common/Extensions/PathExtensions.cs:212)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:25",
+    "code": "public LocalEpisode Aggregate(LocalEpisode localEpisode, DownloadClientItem downloadClientItem)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.Aggregation.Aggregators.AggregateQuality.Aggregate(NzbDrone.Core.Parser.Model.LocalEpisode,NzbDrone.Core.Download.DownloadClientItem)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2378e1b788e5"
+    },
+    {
+      "n": 2,
+      "ref": "6e4892b57840"
+    },
+    {
+      "n": 3,
+      "ref": "1e47e1b1a7a9"
+    },
+    {
+      "n": 4,
+      "ref": "34435c322b38"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "e788a6c03a35"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "f8d97f562048"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "078ec6a37e79"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "7c4f9309776e"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "ec181f365d44"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "375ca19ec029"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "d805d875013d"
+    },
+    {
+      "from": 6,
+      "n": 12,
+      "ref": "c83814fcdbb8"
+    },
+    {
+      "from": 6,
+      "n": 13,
+      "ref": "aa761b3e6f32"
+    },
+    {
+      "from": 6,
+      "n": 14,
+      "ref": "3ad988378683"
+    },
+    {
+      "from": 6,
+      "n": 15,
+      "ref": "96c5ccd4d505"
+    },
+    {
+      "from": 6,
+      "n": 16,
+      "ref": "c38f4d7a49c0"
+    },
+    {
+      "from": 6,
+      "n": 17,
+      "ref": "b28ef3a40e67"
+    },
+    {
+      "from": 6,
+      "n": 18,
+      "ref": "99439bc9136f"
+    },
+    {
+      "from": 6,
+      "n": 19,
+      "ref": "57352144c512"
+    },
+    {
+      "from": 6,
+      "n": 20,
+      "ref": "f66e0acc5d35",
+      "sameAs": 19
+    },
+    {
+      "from": 6,
+      "n": 21,
+      "ref": "c01e16250e30",
+      "sameAs": 19
+    },
+    {
+      "from": 6,
+      "n": 22,
+      "ref": "0aeac372c6d0",
+      "sameAs": 19
+    },
+    {
+      "from": 6,
+      "n": 23,
+      "ref": "ee4b4e2f175b"
+    },
+    {
+      "from": 6,
+      "n": 24,
+      "ref": "50ab238bfd4d"
+    },
+    {
+      "from": 6,
+      "n": 25,
+      "ref": "063dfd33e3cd"
+    },
+    {
+      "from": 6,
+      "n": 26,
+      "ref": "986f2ddab092"
+    },
+    {
+      "from": 6,
+      "n": 27,
+      "ref": "8f8182c7d553"
+    },
+    {
+      "from": 6,
+      "n": 28,
+      "ref": "23fd9bf53cfa"
+    },
+    {
+      "from": 6,
+      "n": 29,
+      "ref": "0e5c03c2ecdb"
+    },
+    {
+      "from": 6,
+      "n": 30,
+      "ref": "b5360221b51c"
+    },
+    {
+      "from": 6,
+      "n": 31,
+      "ref": "d2d56832f2f4"
+    },
+    {
+      "from": 4,
+      "n": 32,
+      "ref": "d0deded2c1da"
+    },
+    {
+      "from": 4,
+      "n": 33,
+      "ref": "f7d6368ca237",
+      "sameAs": 32
+    },
+    {
+      "from": 4,
+      "n": 34,
+      "ref": "6128a8a1e9ba",
+      "sameAs": 32
+    },
+    {
+      "from": 4,
+      "n": 35,
+      "ref": "0960a08b528b",
+      "sameAs": 32
+    },
+    {
+      "from": 4,
+      "n": 36,
+      "ref": "6101c39b6143",
+      "sameAs": 32
+    },
+    {
+      "n": 37,
+      "ref": "f04f7bbc2ad0"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "8b5878ca59a3"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "8e7d1e3e7c40"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "ae7e7e14fdd0"
+    },
+    {
+      "from": 37,
+      "n": 41,
+      "ref": "49cced2c0ac8"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "1d2cf5e5d169"
+    },
+    {
+      "from": 41,
+      "n": 43,
+      "ref": "efef4425b4ec",
+      "sameAs": 6
+    },
+    {
+      "from": 41,
+      "n": 44,
+      "ref": "421af1a66d0e"
+    },
+    {
+      "from": 44,
+      "n": 45,
+      "ref": "36a094507785"
+    },
+    {
+      "from": 41,
+      "n": 46,
+      "ref": "1e0a7f60efcf",
+      "sameAs": 18
+    },
+    {
+      "n": 47,
+      "ref": "fc35704581c2",
+      "sameAs": 19
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

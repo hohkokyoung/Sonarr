@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/OAuth",
+  "id": "shared-oauthrequest-writeauthorizationheader",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "OAuthRequest.WriteAuthorizationHeader",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:97",
+    "code": "private string WriteAuthorizationHeader(WebParameterCollection parameters)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.OAuth.OAuthRequest.WriteAuthorizationHeader(NzbDrone.Common.OAuth.WebParameterCollection)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f879141f91e9"
+    },
+    {
+      "n": 2,
+      "ref": "8c655a98b1f9"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c2eac4d3bf17"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "8833297ef463",
+      "sameAs": 3
+    },
+    {
+      "n": 5,
+      "ref": "d85578427e42"
+    },
+    {
+      "n": 6,
+      "ref": "deffe891aa8b",
+      "sameAs": 1
+    },
+    {
+      "n": 7,
+      "ref": "453cab6c18aa",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

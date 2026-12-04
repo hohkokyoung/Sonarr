@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Qualities",
+  "id": "shared-qualitydefinitionservice-getall",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "QualityDefinitionService.GetAll",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:35",
+    "code": "private Dictionary<Quality, QualityDefinition> GetAll()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Qualities.QualityDefinitionService.GetAll",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "24ec2d787912"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

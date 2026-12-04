@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parser-cleanseriestitle",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "08ccc46cca16",
+      "step": 1
+    }
+  ],
+  "name": "Parser.CleanSeriesTitle",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/Parser.cs:910",
+    "code": "public static string CleanSeriesTitle(this string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.Parser.CleanSeriesTitle(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2366312b71fc"
+    },
+    {
+      "n": 2,
+      "ref": "212d54915512"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "31c48d68ff1b"
+    },
+    {
+      "n": 4,
+      "ref": "1590bb5476ff"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

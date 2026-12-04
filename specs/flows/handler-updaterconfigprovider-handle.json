@@ -1,0 +1,475 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:29",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "a6369dd65680"
+    },
+    {
+      "ref": "af1d498652f9"
+    },
+    {
+      "ref": "827991fc3eae"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "bc8c45c9ca8b",
+      "step": 7
+    },
+    {
+      "ref": "391c80bc2ddf",
+      "step": 7
+    },
+    {
+      "ref": "d6f01960f2e2",
+      "step": 7
+    },
+    {
+      "ref": "cacbcd4ba53e",
+      "step": 7
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "b9b50995a2c0",
+      "step": 18
+    },
+    {
+      "ref": "3210774551cf",
+      "step": 18
+    },
+    {
+      "ref": "8403a0c03a12",
+      "step": 18
+    },
+    {
+      "ref": "24bdb32edf29",
+      "step": 18
+    },
+    {
+      "ref": "634e7a3871fd",
+      "step": 18
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Update",
+  "id": "handler-updaterconfigprovider-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "dbe1ced47394",
+      "step": 3
+    },
+    {
+      "ref": "747646a382ca",
+      "step": 8
+    },
+    {
+      "ref": "b577dd780ad2",
+      "step": 9
+    },
+    {
+      "ref": "a644149d4a6b",
+      "step": 10
+    },
+    {
+      "ref": "dafb5bf4e97f",
+      "step": 11
+    },
+    {
+      "ref": "e6d98cec5b5f",
+      "step": 12
+    },
+    {
+      "ref": "1981d29e320c",
+      "step": 15
+    },
+    {
+      "ref": "9bd9de2860b4",
+      "step": 16
+    },
+    {
+      "ref": "d326b8830841",
+      "step": 18
+    },
+    {
+      "ref": "3e5157fd5db5",
+      "step": 18
+    },
+    {
+      "ref": "f422412f8b10",
+      "step": 18
+    },
+    {
+      "ref": "5ac2d7be62f4",
+      "step": 18
+    },
+    {
+      "ref": "bc3e7e833580",
+      "step": 18
+    },
+    {
+      "ref": "3ed626530373",
+      "step": 19
+    },
+    {
+      "ref": "828c09467d67",
+      "step": 20
+    }
+  ],
+  "name": "UpdaterConfigProvider.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:163",
+          "code": "!equal",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:156",
+          "code": "currentValue == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:150",
+          "code": "configValue.Key.Equals(\"ApiKey\", StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:148",
+          "code": "foreach (var configValue in configValues)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:41",
+          "code": "(packageUpdateMechanism != externalMechanism && updateMechanism == externalMechanism) ||\n                    (packageUpdateMechanism == externalMechanism && updateMechanism == UpdateMechanism.BuiltIn)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:39",
+          "code": "foreach (var externalMechanism in externalMechanisms)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:482",
+          "code": "contents.All(char.IsControl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:163",
+          "code": "!equal",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:156",
+          "code": "currentValue == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:150",
+          "code": "configValue.Key.Equals(\"ApiKey\", StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:148",
+          "code": "foreach (var configValue in configValues)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:41",
+          "code": "(packageUpdateMechanism != externalMechanism && updateMechanism == externalMechanism) ||\n                    (packageUpdateMechanism == externalMechanism && updateMechanism == UpdateMechanism.BuiltIn)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:39",
+          "code": "foreach (var externalMechanism in externalMechanisms)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:490",
+          "code": "config.Count != 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:482",
+          "code": "contents.All(char.IsControl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:163",
+          "code": "!equal",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:156",
+          "code": "currentValue == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:150",
+          "code": "configValue.Key.Equals(\"ApiKey\", StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:148",
+          "code": "foreach (var configValue in configValues)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:41",
+          "code": "(packageUpdateMechanism != externalMechanism && updateMechanism == externalMechanism) ||\n                    (packageUpdateMechanism == externalMechanism && updateMechanism == UpdateMechanism.BuiltIn)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:39",
+          "code": "foreach (var externalMechanism in externalMechanisms)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 3,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:504",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:163",
+          "code": "!equal",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:156",
+          "code": "currentValue == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:150",
+          "code": "configValue.Key.Equals(\"ApiKey\", StringComparison.InvariantCultureIgnoreCase)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:148",
+          "code": "foreach (var configValue in configValues)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:41",
+          "code": "(packageUpdateMechanism != externalMechanism && updateMechanism == externalMechanism) ||\n                    (packageUpdateMechanism == externalMechanism && updateMechanism == UpdateMechanism.BuiltIn)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:39",
+          "code": "foreach (var externalMechanism in externalMechanisms)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 4,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Update/ConfigureUpdateMechanism.cs:29",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Update.UpdaterConfigProvider.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8e15a33f39fb"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "b9b1fc9b5dd1"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "f2a091405819"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "8c038eb24a2c"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "3037dedc74b3"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "72aebba2c9a5"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "0704b868fcae"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "2e596f952b37"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "4ae61c4f5dad"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "f32d3079fa71"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "1293a86a11da"
+    },
+    {
+      "from": 6,
+      "n": 12,
+      "ref": "920ca32c3103"
+    },
+    {
+      "from": 6,
+      "n": 13,
+      "ref": "d339ff43c1b5"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "8869626e6251"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "12a351a6a1bf"
+    },
+    {
+      "from": 14,
+      "n": 16,
+      "ref": "d82b706e83ae"
+    },
+    {
+      "from": 14,
+      "n": 17,
+      "ref": "68dfa04fb9fc"
+    },
+    {
+      "from": 2,
+      "n": 18,
+      "ref": "fca59c9b1d76"
+    },
+    {
+      "from": 2,
+      "n": 19,
+      "ref": "78e96bf29b42"
+    },
+    {
+      "n": 20,
+      "ref": "881111e131b9"
+    },
+    {
+      "n": 21,
+      "ref": "3269c8c51983"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "e66a2c171477",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

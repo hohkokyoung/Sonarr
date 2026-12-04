@@ -1,0 +1,91 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "8397bd27175d"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Flood",
+  "id": "shared-flood-handletags",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "607960d11617",
+      "step": 3
+    }
+  ],
+  "name": "Flood.HandleTags",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:78",
+          "case": "default",
+          "code": "additionalTag",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:53",
+          "code": "foreach (var additionalTag in settings.AdditionalTags)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:51",
+          "code": "settings.AdditionalTags.Any()",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:79)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:42",
+    "code": "private static IEnumerable<string> HandleTags(RemoteEpisode remoteEpisode, FloodSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Flood.Flood.HandleTags(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.Download.Clients.Flood.FloodSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7d980f86d1b4"
+    },
+    {
+      "n": 2,
+      "ref": "add1555cc5ed"
+    },
+    {
+      "n": 3,
+      "ref": "ba2647d5b416"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

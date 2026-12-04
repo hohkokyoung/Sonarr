@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/MediaInfo",
+  "id": "shared-mediainfoformatter-formataudiochannels",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "MediaInfoFormatter.FormatAudioChannels",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:20",
+    "code": "public static decimal FormatAudioChannels(MediaInfoAudioStreamModel audioStream)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaInfo.MediaInfoFormatter.FormatAudioChannels(NzbDrone.Core.MediaFiles.MediaInfo.MediaInfoAudioStreamModel)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8f10076b1afd"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "7a4f04df9511"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

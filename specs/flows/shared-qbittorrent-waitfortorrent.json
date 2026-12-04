@@ -1,0 +1,125 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "497487c3c0f1",
+      "step": 1
+    },
+    {
+      "ref": "12427434a6f4",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrent-waitfortorrent",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a83f9883272b",
+      "step": 2
+    },
+    {
+      "ref": "50cdb6177485",
+      "step": 3
+    },
+    {
+      "ref": "7e7ca81b4faf",
+      "step": 4
+    },
+    {
+      "ref": "36267277757b",
+      "step": 6
+    },
+    {
+      "ref": "46507da462be",
+      "step": 7
+    },
+    {
+      "ref": "4f936bac9789",
+      "step": 8
+    },
+    {
+      "ref": "50d5f250c026",
+      "step": 9
+    }
+  ],
+  "name": "QBittorrent.WaitForTorrent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:233",
+    "code": "protected bool WaitForTorrent(string hash)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrent.WaitForTorrent(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "655cf35df9de"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "6402dd25f91e"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "af4075a82535"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "89e8a306a7b2"
+    },
+    {
+      "n": 5,
+      "ref": "15336d2d9cfa"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "06ce22a64cfe"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "9479c6c4056f"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "c431f4f6795a"
+    },
+    {
+      "from": 5,
+      "n": 9,
+      "ref": "37273746a536"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

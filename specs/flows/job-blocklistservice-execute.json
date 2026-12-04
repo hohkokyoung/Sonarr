@@ -1,0 +1,52 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Blocklisting/BlocklistService.cs:26",
+    "code": "public class BlocklistService : IBlocklistService,",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Blocklisting",
+  "id": "job-blocklistservice-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [],
+  "name": "NzbDrone.Core.Blocklisting.ClearBlocklistCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Blocklisting/BlocklistService.cs:26",
+    "code": "public class BlocklistService : IBlocklistService,",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Blocklisting.BlocklistService.Execute(NzbDrone.Core.Blocklisting.ClearBlocklistCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Blocklisting/BlocklistService.cs:26)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8b22d4042553"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Http",
+  "id": "shared-torcachehttprequestinterceptor-postresponse",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "TorCacheHttpRequestInterceptor.PostResponse",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:20",
+    "code": "public HttpResponse PostResponse(HttpResponse response)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Http.TorCacheHttpRequestInterceptor.PostResponse(NzbDrone.Common.Http.HttpResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

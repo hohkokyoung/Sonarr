@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:679",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "handler-pendingreleaseservice-handle-4",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "55bc68f66e5c",
+      "step": 1
+    }
+  ],
+  "name": "PendingReleaseService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:679",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b617442d7bcf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

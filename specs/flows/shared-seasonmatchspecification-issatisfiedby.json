@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications/Search",
+  "id": "shared-seasonmatchspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "508a0cfcb899",
+      "step": 1
+    },
+    {
+      "ref": "e6a3db588079",
+      "step": 2
+    },
+    {
+      "ref": "574ddac72021",
+      "step": 3
+    },
+    {
+      "ref": "90dfe08202df",
+      "step": 4
+    }
+  ],
+  "name": "SeasonMatchSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:19",
+    "code": "public DownloadSpecDecision IsSatisfiedBy(RemoteEpisode remoteEpisode, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.Search.SeasonMatchSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "44a9c4ec30b4"
+    },
+    {
+      "n": 2,
+      "ref": "10f7c89757b7"
+    },
+    {
+      "n": 3,
+      "ref": "be9a87d541ab"
+    },
+    {
+      "n": 4,
+      "ref": "a226868312cc"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

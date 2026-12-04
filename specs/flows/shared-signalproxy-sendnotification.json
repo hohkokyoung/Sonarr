@@ -1,0 +1,118 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Signal",
+  "id": "shared-signalproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c72b2e28ef1d",
+      "step": 1
+    },
+    {
+      "ref": "b0b63891c5c5",
+      "step": 2
+    },
+    {
+      "ref": "227166dcfc87",
+      "step": 3
+    },
+    {
+      "ref": "227166dcfc87",
+      "step": 4
+    },
+    {
+      "ref": "370a51b73a3c",
+      "step": 5
+    },
+    {
+      "ref": "afe61941501e",
+      "step": 6
+    },
+    {
+      "ref": "92fac987751b",
+      "step": 7
+    },
+    {
+      "ref": "3bb5660ca763",
+      "step": 8
+    }
+  ],
+  "name": "SignalProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:33",
+    "code": "public void SendNotification(string title, string message, SignalSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Signal.SignalProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Signal.SignalSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c0261d6e36bf"
+    },
+    {
+      "n": 2,
+      "ref": "b25966d193e6"
+    },
+    {
+      "n": 3,
+      "ref": "d217a655f8cf"
+    },
+    {
+      "n": 4,
+      "ref": "d217a655f8cf"
+    },
+    {
+      "n": 5,
+      "ref": "f7879e54b30c"
+    },
+    {
+      "n": 6,
+      "ref": "4d5ae2e377f7"
+    },
+    {
+      "n": 7,
+      "ref": "8d153267aaad"
+    },
+    {
+      "n": 8,
+      "ref": "16514f89eaa0"
+    },
+    {
+      "n": 9,
+      "ref": "b93a96018e74"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b933e71531bc",
+      "step": 9
+    }
+  ],
+  "version": 8
+}

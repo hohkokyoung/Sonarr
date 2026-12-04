@@ -1,0 +1,199 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "874cb70b5b4d"
+    },
+    {
+      "ref": "b319742500f8"
+    },
+    {
+      "ref": "5ffe0126db6c"
+    },
+    {
+      "ref": "315ffa85d28e"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1839e1791f16"
+    },
+    {
+      "ref": "830aa31be3c9"
+    },
+    {
+      "ref": "c34324b4678b"
+    },
+    {
+      "ref": "c86c8f6993f7",
+      "step": 5
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Mono/Disk",
+  "id": "shared-diskprovider-setpermissions-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DiskProvider.SetPermissions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:92",
+          "code": "Syscall.stat(path, out var curStat) < 0",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws LinuxPermissionsException (src/NzbDrone.Mono/Disk/DiskProvider.cs:96)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:105",
+          "code": "Syscall.chmod(path, permissions) < 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:92",
+          "code": "Syscall.stat(path, out var curStat) < 0",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws LinuxPermissionsException (src/NzbDrone.Mono/Disk/DiskProvider.cs:109)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:114",
+          "code": "Syscall.chown(path, -1, groupId) < 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:105",
+          "code": "Syscall.chmod(path, permissions) < 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:92",
+          "code": "Syscall.stat(path, out var curStat) < 0",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws LinuxPermissionsException (src/NzbDrone.Mono/Disk/DiskProvider.cs:118)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:494",
+          "code": "g == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:487",
+          "code": "int.TryParse(group, out var groupId)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:482",
+          "code": "string.IsNullOrWhiteSpace(group)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:105",
+          "code": "Syscall.chmod(path, permissions) < 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:92",
+          "code": "Syscall.stat(path, out var curStat) < 0",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws LinuxPermissionsException (src/NzbDrone.Mono/Disk/DiskProvider.cs:496)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:87",
+    "code": "protected void SetPermissions(string path, string mask, string group, FilePermissions permissions)",
+    "point": "Sonarr.Mono|M:NzbDrone.Mono.Disk.DiskProvider.SetPermissions(System.String,System.String,System.String,Mono.Unix.Native.FilePermissions)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9998e7a5dda7"
+    },
+    {
+      "n": 2,
+      "ref": "b719c507df1f"
+    },
+    {
+      "n": 3,
+      "ref": "2d9a40a7c4ba"
+    },
+    {
+      "n": 4,
+      "ref": "1716d22634b6"
+    },
+    {
+      "n": 5,
+      "ref": "ac4bfb2be09e"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "8c7e47d9831d"
+    },
+    {
+      "n": 7,
+      "ref": "424412663df2"
+    },
+    {
+      "n": 8,
+      "ref": "edd201b0a3e8"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,153 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:277",
+    "code": "public void Handle(EpisodeFileDeletedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "15e39c2214e1",
+      "step": 9
+    },
+    {
+      "ref": "232e83381eb4",
+      "step": 9
+    },
+    {
+      "ref": "8064a6181b3e",
+      "step": 9
+    },
+    {
+      "ref": "a78786191d68",
+      "step": 9
+    },
+    {
+      "ref": "6973dc55e2fe",
+      "step": 9
+    },
+    {
+      "ref": "75a37419d40d",
+      "step": 9
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-episodeservice-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "6c48ca4d8b51",
+      "step": 4
+    },
+    {
+      "ref": "897734316e85",
+      "step": 9
+    },
+    {
+      "ref": "3cf470f07b14",
+      "step": 9
+    },
+    {
+      "ref": "c8f49abc2a52",
+      "step": 9
+    },
+    {
+      "ref": "aff8d3a81112",
+      "step": 9
+    },
+    {
+      "ref": "a4c95c8d15d9",
+      "step": 9
+    },
+    {
+      "ref": "ecab90c78e11",
+      "step": 9
+    },
+    {
+      "ref": "0463d6d1e1b2",
+      "step": 10
+    }
+  ],
+  "name": "EpisodeService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:277",
+    "code": "public void Handle(EpisodeFileDeletedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeService.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4dc0817f95bf"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "4125d6821237"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "fb53006c6b08"
+    },
+    {
+      "n": 4,
+      "ref": "1276753d189d"
+    },
+    {
+      "n": 5,
+      "ref": "43a406390027"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "78b243ba87ca"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "6365fac80744"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7cb184797b0e"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "89a31597faee"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "ff505d08319e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,292 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "33f7d23a288d",
+      "step": 25
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "a990832218ae",
+      "step": 28
+    },
+    {
+      "ref": "a990832218ae",
+      "step": 29
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/History",
+  "id": "shared-historyservice-getbyseason",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "14bdd20b48a0",
+      "step": 2
+    },
+    {
+      "ref": "e2bb6fa8c2d8",
+      "step": 3
+    },
+    {
+      "ref": "e2bb6fa8c2d8",
+      "step": 4
+    },
+    {
+      "ref": "9290d9be3e7b",
+      "step": 5
+    },
+    {
+      "ref": "57041e655b64",
+      "step": 6
+    },
+    {
+      "ref": "49996db0bf56",
+      "step": 15
+    },
+    {
+      "ref": "6a029928cd76",
+      "step": 16
+    },
+    {
+      "ref": "3f92c99b7929",
+      "step": 18
+    },
+    {
+      "ref": "44f94c6316bf",
+      "step": 19
+    },
+    {
+      "ref": "e47757fe8834",
+      "step": 22
+    },
+    {
+      "ref": "3cf43720eee4",
+      "step": 23
+    },
+    {
+      "ref": "da53a7cfa32e",
+      "step": 24
+    },
+    {
+      "ref": "27f17749ed68",
+      "step": 31
+    }
+  ],
+  "name": "HistoryService.GetBySeason",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:52",
+          "code": "(Exception e)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:55)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/History/HistoryService.cs:81",
+    "code": "public List<EpisodeHistory> GetBySeason(int seriesId, int seasonNumber, EpisodeHistoryEventType? eventType)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.History.HistoryService.GetBySeason(System.Int32,System.Int32,System.Nullable{NzbDrone.Core.History.EpisodeHistoryEventType})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8888dfdeb0e0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "73261ddae0fb"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "df21084917d7"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "df21084917d7"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "c843219b4c29"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "e9781043511a"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "1e2abe8f0782"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "ae4e5b20b606"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "c3ffe29c4898"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "964abf650ab6"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "face7910d540"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "39bbd2093fc5"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "7ee9781e93ea"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "d3de68f61e09"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "4516b88bc626"
+    },
+    {
+      "from": 14,
+      "n": 16,
+      "ref": "2cfc99f3feb3"
+    },
+    {
+      "from": 14,
+      "n": 17,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "from": 14,
+      "n": 18,
+      "ref": "3961e651dcb7"
+    },
+    {
+      "from": 11,
+      "n": 19,
+      "ref": "289b90a0765d"
+    },
+    {
+      "from": 8,
+      "n": 20,
+      "ref": "7b49147cc622"
+    },
+    {
+      "from": 7,
+      "n": 21,
+      "ref": "e86531f3d5d4"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "3a1c1aae54ff"
+    },
+    {
+      "from": 21,
+      "n": 23,
+      "ref": "a3e1dc2d9b34"
+    },
+    {
+      "from": 21,
+      "n": 24,
+      "ref": "c44b884be92a"
+    },
+    {
+      "from": 7,
+      "n": 25,
+      "ref": "a44109cfce20"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "778866f3e82a"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "0e9899a71ca5"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "71f87d46e60b"
+    },
+    {
+      "from": 27,
+      "n": 29,
+      "ref": "459f79d7cb77"
+    },
+    {
+      "from": 25,
+      "n": 30,
+      "ref": "084fb0767da3",
+      "sameAs": 26
+    },
+    {
+      "from": 25,
+      "n": 31,
+      "ref": "f822bdba9a7c"
+    },
+    {
+      "from": 25,
+      "n": 32,
+      "ref": "e169836bdf43"
+    },
+    {
+      "from": 25,
+      "n": 33,
+      "ref": "2038a7070fc4",
+      "sameAs": 11
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

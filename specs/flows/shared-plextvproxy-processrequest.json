@@ -1,0 +1,107 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "513af0551d3c"
+    },
+    {
+      "ref": "a15fadce3914"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Plex/PlexTv",
+  "id": "shared-plextvproxy-processrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a0f5d6983582",
+      "step": 1
+    },
+    {
+      "ref": "5e37f6770607",
+      "step": 2
+    }
+  ],
+  "name": "PlexTvProxy.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:120",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:124",
+          "code": "(WebException)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:108",
+    "code": "private string ProcessRequest(HttpRequestBuilder requestBuilder)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Plex.PlexTv.PlexTvProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "de453e792137"
+    },
+    {
+      "n": 2,
+      "ref": "3f981192363c"
+    },
+    {
+      "n": 3,
+      "ref": "e99450168832"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "daa284fed463",
+      "step": 3
+    }
+  ],
+  "version": 8
+}

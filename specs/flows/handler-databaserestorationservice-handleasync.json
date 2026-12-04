@@ -1,0 +1,70 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Datastore/DatabaseRestorationService.cs:75",
+    "code": "public void HandleAsync(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "handler-databaserestorationservice-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "fbb926940587",
+      "step": 2
+    },
+    {
+      "ref": "c7d8191c5490",
+      "step": 3
+    }
+  ],
+  "name": "DatabaseRestorationService.HandleAsync on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/DatabaseRestorationService.cs:75",
+    "code": "public void HandleAsync(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.DatabaseRestorationService.HandleAsync(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "148276b0b2cc"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "31da547665f3"
+    },
+    {
+      "n": 3,
+      "ref": "485921532afd"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

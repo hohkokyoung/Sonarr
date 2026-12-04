@@ -1,0 +1,47 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/CommandExecutor.cs:137",
+    "code": "public void Handle(ApplicationShutdownRequested message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationShutdownRequested is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Messaging/Commands",
+  "id": "handler-commandexecutor-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "CommandExecutor.Handle on NzbDrone.Core.Lifecycle.ApplicationShutdownRequested",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/CommandExecutor.cs:137",
+    "code": "public void Handle(ApplicationShutdownRequested message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Messaging.Commands.CommandExecutor.Handle(NzbDrone.Core.Lifecycle.ApplicationShutdownRequested)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationShutdownRequested"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationShutdownRequested"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

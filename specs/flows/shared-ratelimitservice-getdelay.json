@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/TPL",
+  "id": "shared-ratelimitservice-getdelay",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "6dda32b93ecd",
+      "step": 1
+    }
+  ],
+  "name": "RateLimitService.GetDelay",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/TPL/RateLimitService.cs:61",
+    "code": "private TimeSpan GetDelay(string key, string subKey, TimeSpan interval)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.TPL.RateLimitService.GetDelay(System.String,System.String,System.TimeSpan)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "746839c073f1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

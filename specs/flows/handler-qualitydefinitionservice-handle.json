@@ -1,0 +1,87 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:105",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "4217ef25cbc0",
+      "step": 3
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Qualities",
+  "id": "handler-qualitydefinitionservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "4fa7d8dc37ba",
+      "step": 6
+    }
+  ],
+  "name": "QualityDefinitionService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:105",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Qualities.QualityDefinitionService.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c820c123efda"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "e4ceca5d89a4"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b14d383f9847"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "1290ae7df8cc"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "069eee111fd2"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "4b530a341f12"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

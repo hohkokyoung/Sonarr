@@ -1,0 +1,52 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/CustomFormats/Specifications",
+  "id": "shared-languagespecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "LanguageSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:36",
+    "code": "public override bool IsSatisfiedBy(CustomFormatInput input)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.CustomFormats.LanguageSpecification.IsSatisfiedBy(NzbDrone.Core.CustomFormats.CustomFormatInput)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "99a88d82d3dc"
+    },
+    {
+      "n": 2,
+      "ref": "c191c25f2838"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

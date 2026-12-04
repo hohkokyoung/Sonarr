@@ -1,0 +1,70 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getinfourl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a0c458aaf4d5",
+      "step": 3
+    },
+    {
+      "ref": "ebad44543f9c",
+      "step": 4
+    }
+  ],
+  "name": "TorznabRssParser.GetInfoUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:93",
+    "code": "protected override string GetInfoUrl(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetInfoUrl(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b9e64181343d"
+    },
+    {
+      "n": 2,
+      "ref": "ca95614ca49c"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "5e2f990cb7bf"
+    },
+    {
+      "n": 4,
+      "ref": "53751261086c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

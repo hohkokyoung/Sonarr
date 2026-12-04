@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0aefdf2b0128"
+    },
+    {
+      "ref": "e6ab716ce78c"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "756e18906b2f"
+    },
+    {
+      "ref": "637272215a2f"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Simkl",
+  "id": "shared-simklparser-preprocess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SimklParser.PreProcess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:85",
+          "code": "netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:87)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:90",
+          "code": "netImportResponse.HttpResponse.Headers.ContentType != null && netImportResponse.HttpResponse.Headers.ContentType.Contains(\"text/json\") &&\n                netImportResponse.HttpRequest.Headers.Accept != null && !netImportResponse.HttpRequest.Headers.Accept.Contains(\"text/json\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:85",
+          "code": "netImportResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:93)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklParser.cs:83",
+    "code": "protected virtual bool PreProcess(ImportListResponse netImportResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Simkl.SimklParser.PreProcess(NzbDrone.Core.ImportLists.ImportListResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

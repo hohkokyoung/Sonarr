@@ -1,0 +1,118 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Telegram",
+  "id": "shared-telegramproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0ab63e08a1c0",
+      "step": 1
+    },
+    {
+      "ref": "fc412801e8a6",
+      "step": 2
+    },
+    {
+      "ref": "e9ad525ab8da",
+      "step": 3
+    },
+    {
+      "ref": "86fcb80347f9",
+      "step": 4
+    },
+    {
+      "ref": "09efe25cab0d",
+      "step": 5
+    },
+    {
+      "ref": "599777af6ec4",
+      "step": 6
+    },
+    {
+      "ref": "4ea371fea00c",
+      "step": 7
+    },
+    {
+      "ref": "e388364068ca",
+      "step": 8
+    }
+  ],
+  "name": "TelegramProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:39",
+    "code": "public void SendNotification(string title, string message, List<NotificationMetadataLink> links, TelegramSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Telegram.TelegramProxy.SendNotification(System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Notifications.NotificationMetadataLink},NzbDrone.Core.Notifications.Telegram.TelegramSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0f7fc9c0235b"
+    },
+    {
+      "n": 2,
+      "ref": "f2d35fc004c7"
+    },
+    {
+      "n": 3,
+      "ref": "87d755c2c92d"
+    },
+    {
+      "n": 4,
+      "ref": "6824945acf7e"
+    },
+    {
+      "n": 5,
+      "ref": "ca0851bf898d"
+    },
+    {
+      "n": 6,
+      "ref": "5b01100903b1"
+    },
+    {
+      "n": 7,
+      "ref": "d863f3888a0c"
+    },
+    {
+      "n": 8,
+      "ref": "69d45bb7fbfd"
+    },
+    {
+      "n": 9,
+      "ref": "32873a3545d3"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "8146dc983a53",
+      "step": 9
+    }
+  ],
+  "version": 8
+}

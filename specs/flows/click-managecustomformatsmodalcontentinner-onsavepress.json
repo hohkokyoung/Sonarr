@@ -1,0 +1,725 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "e2acc0e000ad"
+    },
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "f6e04015d521"
+    },
+    {
+      "ref": "ccd4c9498dc7"
+    },
+    {
+      "ref": "e976075695f0"
+    },
+    {
+      "ref": "800a73b6ceed"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1603f294eacb",
+      "step": 3
+    },
+    {
+      "ref": "e5288b6372a4",
+      "step": 6
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 6
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 12
+    },
+    {
+      "ref": "fc984a3fc527",
+      "step": 30
+    },
+    {
+      "ref": "0862fe585b2e",
+      "step": 44
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "3c1d3a67e8a4",
+      "step": 1
+    },
+    {
+      "ref": "f547ee4f5685",
+      "step": 48
+    },
+    {
+      "ref": "a96248efa3dd",
+      "step": 49
+    },
+    {
+      "ref": "f47a29c2b9d0",
+      "step": 50
+    },
+    {
+      "ref": "3844cddcdcf9",
+      "step": 51
+    },
+    {
+      "ref": "bd7b74b7e1ac",
+      "step": 64
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings/CustomFormats/CustomFormats/Manage",
+  "id": "click-managecustomformatsmodalcontentinner-onsavepress",
+  "inputs": [
+    "CustomFormatBulkResource.Ids",
+    "CustomFormatBulkResource.IncludeCustomFormatWhenRenaming"
+  ],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "46af0d7e48bf",
+      "step": 20
+    },
+    {
+      "ref": "adfb3acb7a23",
+      "step": 25
+    },
+    {
+      "ref": "bc8b3a87226b",
+      "step": 26
+    },
+    {
+      "ref": "537bc98970fd",
+      "step": 32
+    },
+    {
+      "ref": "7790f569332b",
+      "step": 33
+    },
+    {
+      "ref": "c79a922f7c01",
+      "step": 35
+    },
+    {
+      "ref": "2fc63ed257e1",
+      "step": 36
+    },
+    {
+      "ref": "03e3a419fcda",
+      "step": 38
+    },
+    {
+      "ref": "350da7c2eda5",
+      "step": 39
+    },
+    {
+      "ref": "af4b8d2f73be",
+      "step": 43
+    },
+    {
+      "ref": "f4386bc08826",
+      "step": 45
+    },
+    {
+      "ref": "a090a1d88d11",
+      "step": 46
+    },
+    {
+      "ref": "2404ab1c34a8",
+      "step": 64
+    }
+  ],
+  "name": "onSavePress",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:94",
+          "code": "!resource.Ids.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:96)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 4,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:56",
+          "code": "attribute == null && isRequired",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatResource.cs:27",
+          "code": "includeDetails",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:94",
+          "code": "!resource.Ids.Any()",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 5,
+      "name": "throws ArgumentException (src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:256",
+          "code": "typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:218",
+          "code": "selectOptions.IsEnum",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:150",
+          "code": "fieldAttribute.SelectOptionsProviderAction.IsNotNullOrWhiteSpace()",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:148",
+          "code": "fieldAttribute.Type is FieldType.Select or FieldType.TagSelect",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:115",
+          "code": "propertyInfo.PropertyType.IsSimpleType()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:112",
+          "code": "foreach (var property in GetProperties(type))",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatResource.cs:27",
+          "code": "includeDetails",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:94",
+          "code": "!resource.Ids.Any()",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 6,
+      "name": "throws NotSupportedException (src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:228",
+    "code": "onSavePress={onSavePress}",
+    "point": "ts|frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx#ManageCustomFormatsModalContentInner.onSavePress",
+    "triggers": [
+      "ManageCustomFormatsEditModal onSavePress (frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:228)"
+    ],
+    "what": "ManageCustomFormatsEditModal onSavePress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "32028926b329"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5cc7aa401753"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "26d429799b94"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "c6c7fce75e68"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "d81e69418101"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "763b1ecd899c"
+    },
+    {
+      "from": 3,
+      "n": 18,
+      "ref": "1f40dec5034c"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "b4f6834111c4"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "e9e92009b8aa"
+    },
+    {
+      "from": 3,
+      "n": 21,
+      "ref": "de1ecbdc39c6"
+    },
+    {
+      "from": 3,
+      "n": 22,
+      "ref": "39bb64a34ad4"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "cb8863263ca7"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "6a8d6ed13712"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "3f7814f16b70"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "b1a2bd843d42"
+    },
+    {
+      "from": 24,
+      "n": 27,
+      "ref": "8d5e434fe2c7"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "a74f26d49f60"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "9d908038f951"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "dc9527f2d65a"
+    },
+    {
+      "from": 28,
+      "n": 31,
+      "ref": "922c07d108aa"
+    },
+    {
+      "from": 28,
+      "n": 32,
+      "ref": "956db732549c"
+    },
+    {
+      "from": 28,
+      "n": 33,
+      "ref": "67740991ec5d"
+    },
+    {
+      "from": 28,
+      "n": 34,
+      "ref": "dc5488433cd9"
+    },
+    {
+      "from": 28,
+      "n": 35,
+      "ref": "777552aa0bc3"
+    },
+    {
+      "from": 28,
+      "n": 36,
+      "ref": "1af7270674cd"
+    },
+    {
+      "from": 28,
+      "n": 37,
+      "ref": "8b07ac826303",
+      "sameAs": 34
+    },
+    {
+      "from": 28,
+      "n": 38,
+      "ref": "883842bb3333"
+    },
+    {
+      "from": 28,
+      "n": 39,
+      "ref": "26fa530723d1"
+    },
+    {
+      "from": 28,
+      "n": 40,
+      "ref": "cce20f811f8b",
+      "sameAs": 34
+    },
+    {
+      "from": 28,
+      "n": 41,
+      "ref": "f5321c230df2"
+    },
+    {
+      "from": 28,
+      "n": 42,
+      "ref": "12f558b5f3d3"
+    },
+    {
+      "from": 28,
+      "n": 43,
+      "ref": "e22ad8dc9032"
+    },
+    {
+      "from": 28,
+      "n": 44,
+      "ref": "d95b08f795d8"
+    },
+    {
+      "from": 44,
+      "n": 45,
+      "ref": "7d07c6edd893"
+    },
+    {
+      "from": 44,
+      "n": 46,
+      "ref": "bd6ade250d7f"
+    },
+    {
+      "from": 44,
+      "n": 47,
+      "ref": "250915cf4703",
+      "sameAs": 34
+    },
+    {
+      "from": 44,
+      "n": 48,
+      "ref": "0f043be02fe4"
+    },
+    {
+      "from": 44,
+      "n": 49,
+      "ref": "30c154b82781"
+    },
+    {
+      "from": 44,
+      "n": 50,
+      "ref": "0427ec703d5c"
+    },
+    {
+      "from": 44,
+      "n": 51,
+      "ref": "889bf7ccb8c1"
+    },
+    {
+      "from": 28,
+      "n": 52,
+      "ref": "6428bb9a4f69",
+      "sameAs": 42
+    },
+    {
+      "from": 28,
+      "n": 53,
+      "ref": "a5b3136686fa"
+    },
+    {
+      "from": 53,
+      "n": 54,
+      "ref": "32b99b529155"
+    },
+    {
+      "from": 53,
+      "n": 55,
+      "ref": "47490ff616ac"
+    },
+    {
+      "from": 53,
+      "n": 56,
+      "ref": "3f092019bd14"
+    },
+    {
+      "from": 53,
+      "n": 57,
+      "ref": "bbe78ba9da48",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 58,
+      "ref": "5aea09066dff",
+      "sameAs": 55
+    },
+    {
+      "from": 53,
+      "n": 59,
+      "ref": "77ede401ff75",
+      "sameAs": 56
+    },
+    {
+      "from": 53,
+      "n": 60,
+      "ref": "c4a32b2cfbed"
+    },
+    {
+      "from": 28,
+      "n": 61,
+      "ref": "85a821def8dc",
+      "sameAs": 41
+    },
+    {
+      "backTo": 28,
+      "from": 28,
+      "n": 62,
+      "ref": "a6109dfbacd0"
+    },
+    {
+      "from": 24,
+      "n": 63,
+      "ref": "3d0384f52087"
+    },
+    {
+      "n": 64,
+      "ref": "04c0136b7577"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

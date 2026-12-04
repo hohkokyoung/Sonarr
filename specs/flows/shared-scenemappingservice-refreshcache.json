@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DataAugmentation/Scene",
+  "id": "shared-scenemappingservice-refreshcache",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SceneMappingService.RefreshCache",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:286",
+    "code": "private void RefreshCache()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Scene.SceneMappingService.RefreshCache",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4c1ea596a24b"
+    },
+    {
+      "n": 2,
+      "ref": "40567cc4cff2"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "n": 4,
+      "ref": "e1d0cb3bf390",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

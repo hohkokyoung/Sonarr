@@ -1,0 +1,402 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "ec95d6f9b7b6"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fe9fdf0d7f74"
+    },
+    {
+      "ref": "91db1e3a7870"
+    },
+    {
+      "ref": "79e10b2e47d0",
+      "step": 1
+    },
+    {
+      "ref": "b62cc8da8841",
+      "step": 1
+    },
+    {
+      "ref": "a5faa8022f68",
+      "step": 1
+    },
+    {
+      "ref": "4d3a58046985",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv1-processrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c7e87b10a19a",
+      "step": 2
+    },
+    {
+      "ref": "c7e87b10a19a",
+      "step": 3
+    },
+    {
+      "ref": "d80def1a9f9a",
+      "step": 4
+    },
+    {
+      "ref": "b42ecd5e063d",
+      "step": 5
+    },
+    {
+      "ref": "0e8a0f4e811b",
+      "step": 6
+    },
+    {
+      "ref": "0e8a0f4e811b",
+      "step": 7
+    },
+    {
+      "ref": "7681b03ce34d",
+      "step": 8
+    },
+    {
+      "ref": "bb240ff8668d",
+      "step": 9
+    },
+    {
+      "ref": "007759838653",
+      "step": 10
+    },
+    {
+      "ref": "90b085df2a31",
+      "step": 11
+    },
+    {
+      "ref": "e5a1df490872",
+      "step": 12
+    },
+    {
+      "ref": "293fe4fd3b3e",
+      "step": 16
+    },
+    {
+      "ref": "4663ade75f8f",
+      "step": 18
+    },
+    {
+      "ref": "1cfdbe310a35",
+      "step": 19
+    },
+    {
+      "ref": "39d76fb2f297",
+      "step": 22
+    },
+    {
+      "ref": "8759b6af3f8f",
+      "step": 23
+    }
+  ],
+  "name": "QBittorrentProxyV1.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:323",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:325)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:327",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:329)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:364",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:361",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:346",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337",
+          "code": "settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:366)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:364",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:361",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:346",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337",
+          "code": "settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:369)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:371",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:346",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337",
+          "code": "settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:373)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:376",
+          "code": "response.Content != \"Ok.\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:346",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:337",
+          "code": "settings.Username.IsNullOrWhiteSpace() || settings.Password.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:380)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:299",
+    "code": "private string ProcessRequest(HttpRequestBuilder requestBuilder, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b9257633d43b"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "08631c5a8cd7"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "08631c5a8cd7"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a8881cd864e2"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "7b92df161108"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "eb3394279175"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "eb3394279175"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "0b87afd83212"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "4fae3784d016"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "6014fab3efba"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "2f8ed6516546"
+    },
+    {
+      "from": 1,
+      "n": 12,
+      "ref": "10cd9b630e6f"
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "2d669114e44d"
+    },
+    {
+      "from": 1,
+      "n": 14,
+      "ref": "d57877c099bd"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "0e175301ee7a"
+    },
+    {
+      "from": 1,
+      "n": 16,
+      "ref": "0328b446364f"
+    },
+    {
+      "from": 1,
+      "n": 17,
+      "ref": "94228d87fc23"
+    },
+    {
+      "n": 18,
+      "ref": "862184d50fce"
+    },
+    {
+      "n": 19,
+      "ref": "611c07a21b3a"
+    },
+    {
+      "n": 20,
+      "ref": "cfed9fb38bfa"
+    },
+    {
+      "n": 21,
+      "ref": "35c175722014",
+      "sameAs": 1
+    },
+    {
+      "n": 22,
+      "ref": "bd23110eafd7"
+    },
+    {
+      "n": 23,
+      "ref": "9b1c75a8b255"
+    },
+    {
+      "n": 24,
+      "ref": "24a60e3f6fd4"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "c26c82725ccf",
+      "step": 13
+    },
+    {
+      "ref": "8571461fe636",
+      "step": 20
+    },
+    {
+      "ref": "b0f802ea3dd8",
+      "step": 24
+    }
+  ],
+  "version": 8
+}

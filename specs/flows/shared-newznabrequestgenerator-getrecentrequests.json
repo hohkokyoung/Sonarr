@@ -1,0 +1,96 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Newznab",
+  "id": "shared-newznabrequestgenerator-getrecentrequests",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "bdab9ec622e0",
+      "step": 1
+    },
+    {
+      "ref": "2aefa1c77a66",
+      "step": 2
+    },
+    {
+      "ref": "0ce8894743f3",
+      "step": 4
+    },
+    {
+      "ref": "18409130c9d6",
+      "step": 5
+    },
+    {
+      "ref": "95048266a5eb",
+      "step": 6
+    }
+  ],
+  "name": "NewznabRequestGenerator.GetRecentRequests",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRequestGenerator.cs:196",
+    "code": "public virtual IndexerPageableRequestChain GetRecentRequests()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabRequestGenerator.GetRecentRequests",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ed0a6d7f49ef"
+    },
+    {
+      "n": 2,
+      "ref": "1b78bfbc7a83"
+    },
+    {
+      "n": 3,
+      "ref": "d72d41f8c471"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "4fd29dc01f92"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "42e794a6cdd0"
+    },
+    {
+      "n": 6,
+      "ref": "5f6c73f8835b"
+    },
+    {
+      "n": 7,
+      "ref": "4eca639d3b72",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

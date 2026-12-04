@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Slack",
+  "id": "shared-slack-createpayload",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "35cb6e4e519a",
+      "step": 1
+    },
+    {
+      "ref": "3c1dbc3e5492",
+      "step": 2
+    }
+  ],
+  "name": "Slack.CreatePayload",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Slack/Slack.cs:235",
+    "code": "private SlackPayload CreatePayload(string message, List<Attachment> attachments = null)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Slack.Slack.CreatePayload(System.String,System.Collections.Generic.List{NzbDrone.Core.Notifications.Slack.Payloads.Attachment})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "378bc59497a0"
+    },
+    {
+      "n": 2,
+      "ref": "e307b8af0593"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

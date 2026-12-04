@@ -1,0 +1,214 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "2b1313ae90a0"
+    },
+    {
+      "ref": "924e5d58901a",
+      "step": 6
+    },
+    {
+      "ref": "69d2f2eaf818",
+      "step": 7
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Localization",
+  "id": "shared-localizationservice-getlocalizedstring-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e55713da3a56",
+      "step": 3
+    },
+    {
+      "ref": "e55713da3a56",
+      "step": 4
+    },
+    {
+      "ref": "fab01a067642",
+      "step": 5
+    },
+    {
+      "ref": "33b435ea0d7d",
+      "step": 13
+    }
+  ],
+  "name": "LocalizationService.GetLocalizedString",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:67",
+          "code": "string.IsNullOrEmpty(phrase)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentNullException (src/NzbDrone.Core/Localization/LocalizationService.cs:69)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:127",
+          "code": "string.IsNullOrEmpty(language)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:67",
+          "code": "string.IsNullOrEmpty(phrase)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ArgumentNullException (src/NzbDrone.Core/Localization/LocalizationService.cs:129)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:147",
+          "code": "string.IsNullOrEmpty(culture)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:137",
+          "code": "BuildInfo.IsDebug",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:127",
+          "code": "string.IsNullOrEmpty(language)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:67",
+          "code": "string.IsNullOrEmpty(phrase)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ArgumentNullException (src/NzbDrone.Core/Localization/LocalizationService.cs:149)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:63",
+    "code": "public string GetLocalizedString(string phrase, Dictionary<string, object> tokens)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Localization.LocalizationService.GetLocalizedString(System.String,System.Collections.Generic.Dictionary{System.String,System.Object})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "eeef5043aae8"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "6dc483dfcb90"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "a60d482843fd"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "a60d482843fd"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "868a65147924"
+    },
+    {
+      "n": 6,
+      "ref": "0c0330b8afce"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "e17596e4d83c"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "87459f9637ed"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "cad56cb7a827"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "5ee75861c627",
+      "sameAs": 8
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "73996d999d47",
+      "sameAs": 9
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "280523d0140e",
+      "sameAs": 9
+    },
+    {
+      "from": 6,
+      "n": 13,
+      "ref": "5da035fc9422"
+    },
+    {
+      "from": 6,
+      "n": 14,
+      "ref": "aa7e3203f4d4",
+      "sameAs": 7
+    },
+    {
+      "n": 15,
+      "ref": "8583280e540d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

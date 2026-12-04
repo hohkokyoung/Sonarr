@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-getapiversion",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "af21060f3e81",
+      "step": 1
+    },
+    {
+      "ref": "360eacdb073b",
+      "step": 2
+    },
+    {
+      "ref": "42ed84baa714",
+      "step": 3
+    }
+  ],
+  "name": "QBittorrentProxyV2.GetApiVersion",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:72",
+    "code": "public Version GetApiVersion(QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.GetApiVersion(NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b78d9c17b613"
+    },
+    {
+      "n": 2,
+      "ref": "d8da21aae05d"
+    },
+    {
+      "n": 3,
+      "ref": "cb8699ae5593"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

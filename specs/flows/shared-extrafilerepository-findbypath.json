@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Extras/Files",
+  "id": "shared-extrafilerepository-findbypath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c24335f3c72b",
+      "step": 1
+    }
+  ],
+  "name": "ExtraFileRepository.FindByPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:58",
+    "code": "public TExtraFile FindByPath(int seriesId, string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Files.ExtraFileRepository`1.FindByPath(System.Int32,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0c12b280c5c7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

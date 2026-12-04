@@ -1,0 +1,142 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:216",
+    "code": "public void Handle(EpisodeFileDeletedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "handler-mediafiledeletionservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "de261dffc2e2",
+      "step": 2
+    },
+    {
+      "ref": "9dff42752fb7",
+      "step": 3
+    },
+    {
+      "ref": "94de6dad939b",
+      "step": 6
+    },
+    {
+      "ref": "9c198d97de54",
+      "step": 11
+    },
+    {
+      "ref": "8523cf486bac",
+      "step": 12
+    },
+    {
+      "ref": "8381efccf465",
+      "step": 13
+    },
+    {
+      "ref": "96af5b50600b",
+      "step": 14
+    }
+  ],
+  "name": "MediaFileDeletionService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:216",
+    "code": "public void Handle(EpisodeFileDeletedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaFileDeletionService.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4872cd01f70d"
+    },
+    {
+      "n": 2,
+      "ref": "9808e4c05e99"
+    },
+    {
+      "n": 3,
+      "ref": "6c53e6d38cac"
+    },
+    {
+      "n": 4,
+      "ref": "23e7569baf7d"
+    },
+    {
+      "backTo": 4,
+      "from": 4,
+      "n": 5,
+      "ref": "3fe3812cfea9"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "05812fb1b386"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "3f47a01121e2"
+    },
+    {
+      "n": 8,
+      "ref": "294ca3aaafd3",
+      "sameAs": 1
+    },
+    {
+      "n": 9,
+      "ref": "778853ec4aea",
+      "sameAs": 4
+    },
+    {
+      "n": 10,
+      "ref": "c1afae957b0e"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "c52c61e12760"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "f3690ca24de5"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "3ff0bb2dea16"
+    },
+    {
+      "n": 14,
+      "ref": "49a23898479d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

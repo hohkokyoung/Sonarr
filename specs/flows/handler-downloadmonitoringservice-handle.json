@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:198",
+    "code": "public void Handle(DownloadsProcessedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.DownloadsProcessedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "beb18fe0a087",
+      "step": 3
+    },
+    {
+      "ref": "aa63e718be32",
+      "step": 3
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-downloadmonitoringservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "12f7a20f5c87",
+      "step": 3
+    },
+    {
+      "ref": "8756740827c2",
+      "step": 3
+    },
+    {
+      "ref": "7cbc1cc43915",
+      "step": 4
+    }
+  ],
+  "name": "DownloadMonitoringService.Handle on NzbDrone.Core.Download.DownloadsProcessedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:198",
+    "code": "public void Handle(DownloadsProcessedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.Handle(NzbDrone.Core.Download.DownloadsProcessedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.DownloadsProcessedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.DownloadsProcessedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "77d9a17eaa94"
+    },
+    {
+      "n": 2,
+      "ref": "ac5b85442854"
+    },
+    {
+      "n": 3,
+      "ref": "d8964ace35ee"
+    },
+    {
+      "n": 4,
+      "ref": "d64c29395941"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

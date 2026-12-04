@@ -1,0 +1,116 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "743e2e6073eb",
+      "step": 1
+    },
+    {
+      "ref": "ef3a8c2f097f",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-torrentrssparser-getsize",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "fdaedfdb4692",
+      "step": 4
+    },
+    {
+      "ref": "8dc2eb360e29",
+      "step": 10
+    }
+  ],
+  "name": "TorrentRssParser.GetSize",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/TorrentRssParser.cs:178",
+    "code": "protected override long GetSize(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRssParser.GetSize(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "e3bbfac8c4d5"
+    },
+    {
+      "n": 2,
+      "ref": "87479f3128e2"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "97db882f9f2b"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "c79fd8138ad7"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "b4d2271843dc"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "56d37dcad454"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "aedee88b6b2b"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "f7a27e8d270a"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "9c47e0cdc1b1"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "00ce5517b251"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "90345bde113e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

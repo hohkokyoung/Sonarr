@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:312",
+    "code": "public void Handle(EpisodeInfoRefreshedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "7132bdbc73b3",
+      "step": 1
+    },
+    {
+      "ref": "1c78db97ea07",
+      "step": 1
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-trackeddownloadservice-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "69a20be437ad",
+      "step": 1
+    },
+    {
+      "ref": "593495f7740f",
+      "step": 1
+    },
+    {
+      "ref": "938b7f69314b",
+      "step": 2
+    },
+    {
+      "ref": "0fd5717dc6fa",
+      "step": 3
+    }
+  ],
+  "name": "TrackedDownloadService.Handle on NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:312",
+    "code": "public void Handle(EpisodeInfoRefreshedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadService.Handle(NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1be2b63d31a5"
+    },
+    {
+      "n": 2,
+      "ref": "dc2529a425ae"
+    },
+    {
+      "n": 3,
+      "ref": "6b0a56c4114d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

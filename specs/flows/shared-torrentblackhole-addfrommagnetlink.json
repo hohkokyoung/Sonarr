@@ -1,0 +1,80 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "1b1b1cad442c"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "2c69d1aa2f03"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Blackhole",
+  "id": "shared-torrentblackhole-addfrommagnetlink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c538a179a1c5",
+      "step": 1
+    }
+  ],
+  "name": "TorrentBlackhole.AddFromMagnetLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:46",
+          "code": "!Settings.SaveMagnetFiles",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:48)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:44",
+    "code": "protected override string AddFromMagnetLink(RemoteEpisode remoteEpisode, string hash, string magnetLink)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Blackhole.TorrentBlackhole.AddFromMagnetLink(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6b16cb2dba02"
+    },
+    {
+      "n": 2,
+      "ref": "d24207430fd9"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

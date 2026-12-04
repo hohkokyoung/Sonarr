@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Trakt",
+  "id": "shared-traktproxy-buildrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "4cda105d6270",
+      "step": 1
+    },
+    {
+      "ref": "09af41177f27",
+      "step": 2
+    },
+    {
+      "ref": "832af8da7bc7",
+      "step": 3
+    }
+  ],
+  "name": "TraktProxy.BuildRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:85",
+    "code": "private HttpRequest BuildRequest(string resource, HttpMethod method, string accessToken)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Trakt.TraktProxy.BuildRequest(System.String,System.Net.Http.HttpMethod,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "aec4986f8e9c"
+    },
+    {
+      "n": 2,
+      "ref": "8fdeb54bafdf"
+    },
+    {
+      "n": 3,
+      "ref": "a0a76a2665df"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

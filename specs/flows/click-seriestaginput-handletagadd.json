@@ -1,0 +1,359 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "3c02157bdfdc"
+    },
+    {
+      "ref": "773bf83d0820"
+    },
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 6
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 6
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 12
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "87e382bb1e73",
+      "step": 1
+    },
+    {
+      "ref": "ad0f33eccab1",
+      "step": 21
+    },
+    {
+      "ref": "ad0f33eccab1",
+      "step": 21
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Components/Form/Tag",
+  "id": "click-seriestaginput-handletagadd",
+  "inputs": [
+    "TagResource.Label"
+  ],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "cc884f3a28c1",
+      "step": 20
+    },
+    {
+      "ref": "f8ab54c330c6",
+      "step": 21
+    },
+    {
+      "ref": "d02116dd31da",
+      "step": 21
+    },
+    {
+      "ref": "1076cd177f6d",
+      "step": 22
+    }
+  ],
+  "name": "handleTagAdd",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:51",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:100",
+          "code": "!existingTag",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:88",
+          "code": "newTag.id",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:51",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:100",
+          "code": "!existingTag",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:88",
+          "code": "newTag.id",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:51",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:100",
+          "code": "!existingTag",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:88",
+          "code": "newTag.id",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Components/Form/Tag/SeriesTagInput.tsx:134",
+    "code": "onTagAdd={handleTagAdd}",
+    "point": "ts|frontend/src/Components/Form/Tag/SeriesTagInput.tsx#SeriesTagInput.handleTagAdd",
+    "triggers": [
+      "TagInput onTagAdd (frontend/src/Components/Form/Tag/SeriesTagInput.tsx:134)"
+    ],
+    "what": "TagInput onTagAdd"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "838c4c9f6a9a"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5561bde9ce23"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "def34db6a26a"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "f53f7d417c6e"
+    },
+    {
+      "from": 3,
+      "n": 16,
+      "ref": "097b6f5936a2"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "062171d8224e"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "1c6fb4559bfa"
+    },
+    {
+      "from": 16,
+      "n": 19,
+      "ref": "ad6d2cf89386"
+    },
+    {
+      "from": 16,
+      "n": 20,
+      "ref": "1c5f55da7839"
+    },
+    {
+      "from": 16,
+      "n": 21,
+      "ref": "498e86673583"
+    },
+    {
+      "from": 3,
+      "n": 22,
+      "ref": "2e0815d184a6"
+    },
+    {
+      "from": 1,
+      "n": 23,
+      "ref": "3ee8b611ba5e"
+    },
+    {
+      "from": 1,
+      "n": 24,
+      "ref": "03ddb57036c2"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

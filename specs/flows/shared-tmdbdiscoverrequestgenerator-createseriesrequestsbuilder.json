@@ -1,0 +1,161 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Tmdb/Discover",
+  "id": "shared-tmdbdiscoverrequestgenerator-createseriesrequestsbuilder",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a4b6ab2eeeba",
+      "step": 1
+    },
+    {
+      "ref": "2eccc4785f86",
+      "step": 2
+    },
+    {
+      "ref": "2eccc4785f86",
+      "step": 3
+    },
+    {
+      "ref": "3cffd73c8f80",
+      "step": 4
+    },
+    {
+      "ref": "dbfab2cfac38",
+      "step": 5
+    },
+    {
+      "ref": "9c680f645f2f",
+      "step": 6
+    },
+    {
+      "ref": "9ad61f858ebd",
+      "step": 7
+    },
+    {
+      "ref": "db13686e5c88",
+      "step": 9
+    },
+    {
+      "ref": "cfb579c49798",
+      "step": 12
+    },
+    {
+      "ref": "cd675380ec36",
+      "step": 13
+    }
+  ],
+  "name": "TmdbDiscoverRequestGenerator.CreateSeriesRequestsBuilder",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:49",
+    "code": "private HttpRequestBuilder CreateSeriesRequestsBuilder()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.Discover.TmdbDiscoverRequestGenerator.CreateSeriesRequestsBuilder",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3dc7b4d2ad10"
+    },
+    {
+      "n": 2,
+      "ref": "67e5eacea804"
+    },
+    {
+      "n": 3,
+      "ref": "67e5eacea804"
+    },
+    {
+      "n": 4,
+      "ref": "b907381b6ea6"
+    },
+    {
+      "n": 5,
+      "ref": "706dbbc776f6"
+    },
+    {
+      "n": 6,
+      "ref": "b07cab4cb018"
+    },
+    {
+      "n": 7,
+      "ref": "0ac3cd0a3922"
+    },
+    {
+      "n": 8,
+      "ref": "bea5449836fb"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "cfef223aa705"
+    },
+    {
+      "n": 10,
+      "ref": "5345f027a319",
+      "sameAs": 8
+    },
+    {
+      "n": 11,
+      "ref": "ecb915465506"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "6fb27d0f0a29"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "a17cd7a5a771"
+    },
+    {
+      "n": 14,
+      "ref": "f6cac6ec1727",
+      "sameAs": 11
+    },
+    {
+      "n": 15,
+      "ref": "228f793dfdb9",
+      "sameAs": 11
+    },
+    {
+      "n": 16,
+      "ref": "1bd310d7c270",
+      "sameAs": 11
+    },
+    {
+      "n": 17,
+      "ref": "16e010a72ce2",
+      "sameAs": 11
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

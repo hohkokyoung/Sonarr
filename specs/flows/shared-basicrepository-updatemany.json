@@ -1,0 +1,149 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "8f1dd18a0393"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b494386962fd"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-basicrepository-updatemany",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "835adba68908",
+      "step": 1
+    },
+    {
+      "ref": "44f94c6316bf",
+      "step": 13
+    }
+  ],
+  "name": "BasicRepository.UpdateMany",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:263",
+          "code": "models.Any(x => x.Id == 0)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Datastore/BasicRepository.cs:265)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:261",
+    "code": "public void UpdateMany(IList<TModel> models)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.BasicRepository`1.UpdateMany(System.Collections.Generic.IList{`0})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8710b7e898ee"
+    },
+    {
+      "n": 2,
+      "ref": "91780d6c3314"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c67136aa7e7d"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "24bc03030e5f"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "daa53d90c020"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "39bbd2093fc5"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7ee9781e93ea"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "d3de68f61e09"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "de232ba0cdba"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "f33bb84fc8f1"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "from": 8,
+      "n": 12,
+      "ref": "eb3c061fd8cc"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "289b90a0765d"
+    },
+    {
+      "from": 2,
+      "n": 14,
+      "ref": "47958fe2b34a"
+    },
+    {
+      "from": 2,
+      "n": 15,
+      "ref": "1214d1e03a58"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

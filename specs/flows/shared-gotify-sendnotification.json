@@ -1,0 +1,204 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a8b999c638bd"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "8aa5d2794b95",
+      "step": 5
+    },
+    {
+      "ref": "18e1d4348583",
+      "step": 5
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Gotify",
+  "id": "shared-gotify-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3892997767a3",
+      "step": 2
+    },
+    {
+      "ref": "7fe53523de30",
+      "step": 6
+    },
+    {
+      "ref": "cd41dd84c2df",
+      "step": 7
+    },
+    {
+      "ref": "40f3e74b257d",
+      "step": 8
+    },
+    {
+      "ref": "b2a18b0f2f81",
+      "step": 9
+    },
+    {
+      "ref": "9ebbc23ecd5c",
+      "step": 10
+    },
+    {
+      "ref": "22e43afb503d",
+      "step": 11
+    },
+    {
+      "ref": "ce8ebd6fe375",
+      "step": 12
+    },
+    {
+      "ref": "ca71d419b324",
+      "step": 13
+    }
+  ],
+  "name": "Gotify.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:40",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:38",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws GotifyException (src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:40",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:38",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws GotifyException (src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:131",
+    "code": "private void SendNotification(string title, string message, Series series)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Gotify.Gotify.SendNotification(System.String,System.String,NzbDrone.Core.Tv.Series)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e822d92cc630"
+    },
+    {
+      "n": 2,
+      "ref": "5d67b29439c6"
+    },
+    {
+      "n": 3,
+      "ref": "ace908264a2a"
+    },
+    {
+      "n": 4,
+      "ref": "2367a6c5354a"
+    },
+    {
+      "n": 5,
+      "ref": "a1c39c874449"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d4f2be719994"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "ed613b9b45e9"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "9e1aa427627c"
+    },
+    {
+      "from": 5,
+      "n": 9,
+      "ref": "1e72dd13fedf"
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "5166a5de8e99"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "d554d9e21e4d"
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "da512fcf2183"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "00684bdff475"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "b9ae76216173"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "c8b523cb62e9",
+      "step": 14
+    }
+  ],
+  "version": 8
+}

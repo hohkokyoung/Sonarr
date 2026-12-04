@@ -1,0 +1,215 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ef8141874a31",
+      "step": 8
+    },
+    {
+      "ref": "7cf0d9fc5c01",
+      "step": 21
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/OAuth",
+  "id": "shared-oauthrequest-getnewsignaturexauth",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "OAuthRequest.GetNewSignatureXAuth",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthTools.cs:243",
+          "code": "url == null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentNullException (src/NzbDrone.Common/OAuth/OAuthTools.cs:245)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/OAuth/OAuthTools.cs:386",
+          "case": "default",
+          "code": "signatureMethod",
+          "kind": "case"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/OAuth/OAuthTools.cs:387)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/OAuth/OAuthRequest.cs:221",
+    "code": "private string GetNewSignatureXAuth(WebParameterCollection parameters)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.OAuth.OAuthRequest.GetNewSignatureXAuth(NzbDrone.Common.OAuth.WebParameterCollection)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c5420c071733"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "2f3a162e3efd"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "b271708634e3"
+    },
+    {
+      "n": 4,
+      "ref": "3b581ae2dc06"
+    },
+    {
+      "n": 5,
+      "ref": "f56d88ffe043"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9011d3da90dc"
+    },
+    {
+      "n": 7,
+      "ref": "ece168c3db7a"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "e6ec2203b4e3"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "c705a2ff26b9"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "c2eac4d3bf17"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "8833297ef463",
+      "sameAs": 10
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "52ac80456750"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "c65c2daf63b8"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "89c7af44baac"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "7eeb1e87ae28"
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "3ba118b98f98"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "ec151a74e64e",
+      "sameAs": 10
+    },
+    {
+      "from": 13,
+      "n": 18,
+      "ref": "5041dfe0d3bc"
+    },
+    {
+      "from": 12,
+      "n": 19,
+      "ref": "3fc1fba6a013"
+    },
+    {
+      "from": 7,
+      "n": 20,
+      "ref": "2344c22daa27",
+      "sameAs": 9
+    },
+    {
+      "n": 21,
+      "ref": "45dec061268c"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "c66945c6392b"
+    },
+    {
+      "from": 21,
+      "n": 23,
+      "ref": "f20c1f7977f7",
+      "sameAs": 9
+    },
+    {
+      "from": 21,
+      "n": 24,
+      "ref": "c330be583d91",
+      "sameAs": 9
+    },
+    {
+      "from": 21,
+      "n": 25,
+      "ref": "1978912ed26b"
+    },
+    {
+      "from": 21,
+      "n": 26,
+      "ref": "16aaac4ba88c",
+      "sameAs": 9
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,124 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "7c1148cbada0",
+      "step": 1
+    },
+    {
+      "ref": "1d4753d6cb47",
+      "step": 5
+    },
+    {
+      "ref": "e1ee9c635bbe",
+      "step": 5
+    },
+    {
+      "ref": "f5a41bc07ba2",
+      "step": 5
+    },
+    {
+      "ref": "e06363476224",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Components/Page/Header",
+  "id": "click-pageheaderactionsmenu-handleshutdownpress",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "09549b1ac528",
+      "step": 5
+    },
+    {
+      "ref": "10ea9cc65957",
+      "step": 5
+    },
+    {
+      "ref": "ccce10f88088",
+      "step": 5
+    },
+    {
+      "ref": "4ef5c0165840",
+      "step": 5
+    },
+    {
+      "ref": "dd68c02778e4",
+      "step": 6
+    }
+  ],
+  "name": "Shutdown",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:63",
+    "code": "<MenuItem onPress={handleShutdownPress}>",
+    "point": "ts|frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx#PageHeaderActionsMenu.handleShutdownPress",
+    "triggers": [
+      "MenuItem onPress (frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:63)"
+    ],
+    "what": "MenuItem onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4b830a541615"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "b27948f2fd5a"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "e21710818d9c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "49b843072e14"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d3507003e9b0"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "bde793093316"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "b85cc33531b1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

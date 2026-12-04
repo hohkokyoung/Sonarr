@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/FreeboxDownload",
+  "id": "shared-encodingforbase64-encodebase64",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EncodingForBase64.EncodeBase64",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadEncoding.cs:5",
+    "code": "public static string EncodeBase64(this string text)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.FreeboxDownload.EncodingForBase64.EncodeBase64(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

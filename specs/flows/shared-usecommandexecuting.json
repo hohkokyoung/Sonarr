@@ -1,0 +1,244 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 7
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 7
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 13
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Commands",
+  "id": "shared-usecommandexecuting",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useCommandExecuting",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Commands/useCommands.ts:162",
+    "code": "export const useCommandExecuting = (",
+    "point": "ts|frontend/src/Commands/useCommands.ts#useCommandExecuting",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0474d1213558"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0c7e8e83ffef"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "7ad6abd2cbd4"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c72718c97366"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 5,
+      "n": 15,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "bf123b69303d"
+    },
+    {
+      "from": 4,
+      "n": 17,
+      "ref": "b01fb3c0897b"
+    },
+    {
+      "from": 4,
+      "n": 18,
+      "ref": "b938705c3a35"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "0f1de75a2c48"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

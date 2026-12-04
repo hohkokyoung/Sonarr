@@ -1,0 +1,93 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "89ecfbb11069",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "shared-episodeservice-findepisode-3",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EpisodeService.FindEpisode",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:265",
+          "code": "part.HasValue && part.Value <= regularEpisodes.Count",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:260",
+          "code": "regularEpisodes.Count == 1 && !part.HasValue",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:251",
+          "code": "episodes.Count == 1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:246",
+          "code": "!episodes.Any()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Tv/EpisodeService.cs:274)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:96",
+    "code": "public Episode FindEpisode(int seriesId, string date, int? part)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeService.FindEpisode(System.Int32,System.String,System.Nullable{System.Int32})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "beb5cb37ee88"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "2a9f8c337ad7"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "295484223b3b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

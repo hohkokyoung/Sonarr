@@ -1,0 +1,105 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/SeriesService.cs:399",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-seriesservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "c014b913b906",
+      "step": 3
+    },
+    {
+      "ref": "872e842f246b",
+      "step": 4
+    },
+    {
+      "ref": "8963b8d3cfbf",
+      "step": 8
+    }
+  ],
+  "name": "SeriesService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/SeriesService.cs:399",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.SeriesService.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1a2c865d57b1"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3121f2ca20cd"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "fa7d7b9c5f80"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "92bd78780af8"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "39580f7c05ac"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "416f82e883bd"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "0f1de75a2c48"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "6c1d07ecfff2"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "05257eb9ba79"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

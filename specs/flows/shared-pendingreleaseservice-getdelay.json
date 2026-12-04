@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "shared-pendingreleaseservice-getdelay",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c578b837ada9",
+      "step": 2
+    }
+  ],
+  "name": "PendingReleaseService.GetDelay",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:549",
+    "code": "private int GetDelay(RemoteEpisode remoteEpisode)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.GetDelay(NzbDrone.Core.Parser.Model.RemoteEpisode)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "10dcaea9c508"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "4b5a4c379b83"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "29f334efbe7f"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "d605dcf5b777"
+    },
+    {
+      "n": 5,
+      "ref": "b5026e3c2c61"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

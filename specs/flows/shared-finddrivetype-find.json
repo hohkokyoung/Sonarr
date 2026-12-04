@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Mono/Disk",
+  "id": "shared-finddrivetype-find",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c83095e7473a",
+      "step": 1
+    }
+  ],
+  "name": "FindDriveType.Find",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Mono/Disk/FindDriveType.cs:21",
+    "code": "public static DriveType Find(string driveFormat)",
+    "point": "Sonarr.Mono|M:NzbDrone.Mono.Disk.FindDriveType.Find(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3259d3beea07"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:193",
+    "code": "public void Handle(ProviderDeletedEvent<IDownloadClient> message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-downloadmonitoringservice-handle-6",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "217fd76a4a82",
+      "step": 1
+    }
+  ],
+  "name": "DownloadMonitoringService.Handle on NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:193",
+    "code": "public void Handle(ProviderDeletedEvent<IDownloadClient> message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.Handle(NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent{NzbDrone.Core.Download.IDownloadClient})",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "082a951d262e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

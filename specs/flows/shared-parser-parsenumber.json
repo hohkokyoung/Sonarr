@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "a5a9bf96b5e9"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parser-parsenumber",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "Parser.ParseNumber",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:1349",
+          "code": "number != -1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:1342",
+          "code": "int.TryParse(normalized, out var number)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws FormatException (src/NzbDrone.Core/Parser/Parser.cs:1354)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/Parser.cs:1338",
+    "code": "private static int ParseNumber(string value)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.Parser.ParseNumber(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "02f8ea44fc4f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

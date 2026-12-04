@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httprequestbuilder-resource",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3338abdc5582",
+      "step": 1
+    }
+  ],
+  "name": "HttpRequestBuilder.Resource",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:244",
+    "code": "public virtual HttpRequestBuilder Resource(string resourceUrl)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpRequestBuilder.Resource(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "167b5189c6c8"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

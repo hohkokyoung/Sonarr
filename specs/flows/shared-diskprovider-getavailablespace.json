@@ -1,0 +1,192 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "afeba0508f71",
+      "step": 16
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 18
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Mono/Disk",
+  "id": "shared-diskprovider-getavailablespace",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ea03ee7a3cc1",
+      "step": 1
+    },
+    {
+      "ref": "9ab5cd171aed",
+      "step": 2
+    },
+    {
+      "ref": "c83095e7473a",
+      "step": 22
+    },
+    {
+      "ref": "1debad5e1a1f",
+      "step": 23
+    },
+    {
+      "ref": "d612331a5639",
+      "step": 24
+    }
+  ],
+  "name": "DiskProvider.GetAvailableSpace",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:37",
+    "code": "public override long? GetAvailableSpace(string path)",
+    "point": "Sonarr.Mono|M:NzbDrone.Mono.Disk.DiskProvider.GetAvailableSpace(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1e5a830bbdd0"
+    },
+    {
+      "n": 2,
+      "ref": "a711a8bd254c"
+    },
+    {
+      "n": 3,
+      "ref": "a97407999ef5"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "bacbfb2dea9d"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 8,
+      "n": 12,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 8,
+      "n": 13,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 8,
+      "n": 14,
+      "ref": "481147ec029d"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "bde8effc4f13"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "8a355ab5fb1e"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "786f3995b845"
+    },
+    {
+      "from": 15,
+      "n": 18,
+      "ref": "e431c4640d76"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "f207dee02f8a",
+      "sameAs": 17
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "3259d3beea07"
+    },
+    {
+      "from": 15,
+      "n": 23,
+      "ref": "17dd3cc95706"
+    },
+    {
+      "from": 15,
+      "n": 24,
+      "ref": "55146ac54ba1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

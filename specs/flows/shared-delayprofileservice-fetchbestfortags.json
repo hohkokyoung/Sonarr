@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Profiles/Delay",
+  "id": "shared-delayprofileservice-fetchbestfortags",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "40d3b5cf38bb",
+      "step": 2
+    }
+  ],
+  "name": "DelayProfileService.FetchBestForTags",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:97",
+    "code": "private DelayProfile FetchBestForTags(HashSet<int> tagIds)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Profiles.Delay.DelayProfileService.FetchBestForTags(System.Collections.Generic.HashSet{System.Int32})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ce30f7080b49"
+    },
+    {
+      "n": 2,
+      "ref": "cca7bccf89a2"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

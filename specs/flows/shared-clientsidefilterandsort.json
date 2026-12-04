@@ -1,0 +1,104 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "c3b96caeb5c5",
+      "step": 4
+    },
+    {
+      "ref": "c3b96caeb5c5",
+      "step": 5
+    },
+    {
+      "ref": "c3b96caeb5c5",
+      "step": 6
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Utilities/Filter",
+  "id": "shared-clientsidefilterandsort",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "clientSideFilterAndSort",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:150",
+    "code": "const clientSideFilterAndSort = <",
+    "point": "ts|frontend/src/Utilities/Filter/clientSideFilterAndSort.ts#clientSideFilterAndSort",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8ac6b73b76ca"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0d5eae64272b"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "101a3f867ff3"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a531058cd67d",
+      "sameAs": 3
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "146209f75990",
+      "sameAs": 3
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "15dbd9053771",
+      "sameAs": 3
+    },
+    {
+      "n": 7,
+      "ref": "304fbffe1780"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "103f9ae8ec77"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "23e533497849",
+      "sameAs": 8
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,122 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "0862fe585b2e"
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "f547ee4f5685",
+      "step": 4
+    },
+    {
+      "ref": "a96248efa3dd",
+      "step": 5
+    },
+    {
+      "ref": "f47a29c2b9d0",
+      "step": 6
+    },
+    {
+      "ref": "3844cddcdcf9",
+      "step": 7
+    }
+  ],
+  "handled": [],
+  "home": "src/Sonarr.Http/ClientSchema",
+  "id": "shared-schemabuilder-getselectoptions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f4386bc08826",
+      "step": 1
+    },
+    {
+      "ref": "a090a1d88d11",
+      "step": 2
+    }
+  ],
+  "name": "SchemaBuilder.GetSelectOptions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:256",
+          "code": "typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:218",
+          "code": "selectOptions.IsEnum",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:216",
+    "code": "private static List<SelectOption> GetSelectOptions(Type selectOptions)",
+    "point": "Sonarr.Http|M:Sonarr.Http.ClientSchema.SchemaBuilder.GetSelectOptions(System.Type)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7d07c6edd893"
+    },
+    {
+      "n": 2,
+      "ref": "bd6ade250d7f"
+    },
+    {
+      "n": 3,
+      "ref": "250915cf4703"
+    },
+    {
+      "n": 4,
+      "ref": "0f043be02fe4"
+    },
+    {
+      "n": 5,
+      "ref": "30c154b82781"
+    },
+    {
+      "n": 6,
+      "ref": "0427ec703d5c"
+    },
+    {
+      "n": 7,
+      "ref": "889bf7ccb8c1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

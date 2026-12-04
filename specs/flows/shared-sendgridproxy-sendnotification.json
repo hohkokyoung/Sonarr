@@ -1,0 +1,160 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "6605dbf20f48"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "71d50415b935"
+    },
+    {
+      "ref": "a91c2df4dfb0"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/SendGrid",
+  "id": "shared-sendgridproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3f286760f58b",
+      "step": 2
+    },
+    {
+      "ref": "4c69a516eb3e",
+      "step": 3
+    },
+    {
+      "ref": "3840ac1b521a",
+      "step": 4
+    },
+    {
+      "ref": "f2af77fc903f",
+      "step": 5
+    },
+    {
+      "ref": "fb5ada0626ae",
+      "step": 6
+    },
+    {
+      "ref": "f7aedfb2f4ed",
+      "step": 7
+    }
+  ],
+  "name": "SendGridProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:63",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:61",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws SendGridException (src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:65)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:63",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:61",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws SendGridException (src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:68)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:22",
+    "code": "public void SendNotification(string title, string message, SendGridSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.SendGrid.SendGridProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.SendGrid.SendGridSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9f2f26087776"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0a15580fedcd"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "fc54f1b83183"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "6b05edcdc520"
+    },
+    {
+      "n": 5,
+      "ref": "0debb64ef2d7"
+    },
+    {
+      "n": 6,
+      "ref": "aedc52cc840a"
+    },
+    {
+      "n": 7,
+      "ref": "d2c53b50060b"
+    },
+    {
+      "n": 8,
+      "ref": "2744aa3a9597"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "8611b62d1b43",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

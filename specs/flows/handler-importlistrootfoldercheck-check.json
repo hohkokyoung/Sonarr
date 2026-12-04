@@ -1,0 +1,129 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:36",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-importlistrootfoldercheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "8510ae245390",
+      "step": 1
+    },
+    {
+      "ref": "25a0654e5216",
+      "step": 4
+    },
+    {
+      "ref": "ff7f7e029afe",
+      "step": 5
+    },
+    {
+      "ref": "e924d9f7d5ff",
+      "step": 6
+    },
+    {
+      "ref": "834e8e06169d",
+      "step": 7
+    },
+    {
+      "ref": "933b6e0fee66",
+      "step": 8
+    },
+    {
+      "ref": "45c268370948",
+      "step": 10
+    }
+  ],
+  "name": "ImportListRootFolderCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/ImportListRootFolderCheck.cs:36",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.ImportListRootFolderCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+      "NzbDrone.Core.Datastore.Events.ModelEvent<TModel>",
+      "NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
+      "NzbDrone.Core.Tv.Events.SeriesMovedEvent",
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportFailedEvent"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7420ccfcdb1e"
+    },
+    {
+      "n": 2,
+      "ref": "1616b4c3d06e"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "251b8717f18a"
+    },
+    {
+      "n": 4,
+      "ref": "b812e6d418fa"
+    },
+    {
+      "n": 5,
+      "ref": "1785ce3b0f3b"
+    },
+    {
+      "n": 6,
+      "ref": "766e1a262037"
+    },
+    {
+      "n": 7,
+      "ref": "e6be201b6f8d"
+    },
+    {
+      "n": 8,
+      "ref": "29549b713536"
+    },
+    {
+      "n": 9,
+      "ref": "3c1069048a17"
+    },
+    {
+      "n": 10,
+      "ref": "d0bddc260928"
+    },
+    {
+      "n": 11,
+      "ref": "e84af0651ac6",
+      "sameAs": 9
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

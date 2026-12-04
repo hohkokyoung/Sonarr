@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/OAuth",
+  "id": "shared-oauthtools-urlencodestrict",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "OAuthTools.UrlEncodeStrict",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/OAuth/OAuthTools.cs:153",
+    "code": "public static string UrlEncodeStrict(string value)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.OAuth.OAuthTools.UrlEncodeStrict(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ec151a74e64e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

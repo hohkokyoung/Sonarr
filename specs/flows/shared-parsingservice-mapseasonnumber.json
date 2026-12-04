@@ -1,0 +1,58 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-mapseasonnumber",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ParsingService.MapSeasonNumber",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:443",
+    "code": "private static int? MapSeasonNumber(SceneMapping sceneMapping, int? seasonNumber, bool isSeasonTitle)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.MapSeasonNumber(NzbDrone.Core.DataAugmentation.Scene.SceneMapping,System.Nullable{System.Int32},System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fe2d628f425a"
+    },
+    {
+      "n": 2,
+      "ref": "fe2d628f425a",
+      "sameAs": 1
+    },
+    {
+      "n": 3,
+      "ref": "da081008d47a",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

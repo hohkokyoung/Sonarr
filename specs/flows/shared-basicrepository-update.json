@@ -1,0 +1,221 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "f446c9277f51"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e2e5db1e0590"
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "15e39c2214e1",
+      "step": 18
+    },
+    {
+      "ref": "232e83381eb4",
+      "step": 18
+    },
+    {
+      "ref": "8064a6181b3e",
+      "step": 18
+    },
+    {
+      "ref": "a78786191d68",
+      "step": 18
+    },
+    {
+      "ref": "6973dc55e2fe",
+      "step": 18
+    },
+    {
+      "ref": "75a37419d40d",
+      "step": 18
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-basicrepository-update",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d6a6e2b1f2d2",
+      "step": 1
+    },
+    {
+      "ref": "44f94c6316bf",
+      "step": 13
+    },
+    {
+      "ref": "897734316e85",
+      "step": 18
+    },
+    {
+      "ref": "3cf470f07b14",
+      "step": 18
+    },
+    {
+      "ref": "c8f49abc2a52",
+      "step": 18
+    },
+    {
+      "ref": "aff8d3a81112",
+      "step": 18
+    },
+    {
+      "ref": "a4c95c8d15d9",
+      "step": 18
+    },
+    {
+      "ref": "ecab90c78e11",
+      "step": 18
+    },
+    {
+      "ref": "0463d6d1e1b2",
+      "step": 19
+    }
+  ],
+  "name": "BasicRepository.Update",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:246",
+          "code": "model.Id == 0",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Datastore/BasicRepository.cs:248)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:244",
+    "code": "public TModel Update(TModel model)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.BasicRepository`1.Update(`0)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4b10e5c802e1"
+    },
+    {
+      "n": 2,
+      "ref": "4ac1839a5f99"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "684e6b3b5ec8"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "fcc6e96ca209"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "daa53d90c020"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "39bbd2093fc5"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7ee9781e93ea"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "d3de68f61e09"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "de232ba0cdba"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "f33bb84fc8f1"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "from": 8,
+      "n": 12,
+      "ref": "eb3c061fd8cc"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "289b90a0765d"
+    },
+    {
+      "from": 2,
+      "n": 14,
+      "ref": "b717203f2829"
+    },
+    {
+      "from": 2,
+      "n": 15,
+      "ref": "0957a6acc02b"
+    },
+    {
+      "n": 16,
+      "ref": "08da2a125f3b"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "7cb184797b0e"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "89a31597faee"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "ff505d08319e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

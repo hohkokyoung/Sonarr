@@ -1,0 +1,52 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Instrumentation/LogService.cs:12",
+    "code": "public class LogService : ILogService, IExecute<ClearLogCommand>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Instrumentation",
+  "id": "job-logservice-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [],
+  "name": "NzbDrone.Core.Instrumentation.Commands.ClearLogCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Instrumentation/LogService.cs:12",
+    "code": "public class LogService : ILogService, IExecute<ClearLogCommand>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Instrumentation.LogService.Execute(NzbDrone.Core.Instrumentation.Commands.ClearLogCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Instrumentation/LogService.cs:12)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "32f0d4ddee67"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

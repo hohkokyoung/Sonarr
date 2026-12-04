@@ -1,0 +1,107 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-maximumsizespecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "7e2d4c90ed86",
+      "step": 2
+    },
+    {
+      "ref": "936bf0c6c5fc",
+      "step": 3
+    },
+    {
+      "ref": "9802158d51c4",
+      "step": 9
+    },
+    {
+      "ref": "f78cc4ccf0b7",
+      "step": 10
+    }
+  ],
+  "name": "MaximumSizeSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/MaximumSizeSpecification.cs:22",
+    "code": "public DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.MaximumSizeSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ab53d6a5ab46"
+    },
+    {
+      "n": 2,
+      "ref": "2a73d2bd31e9"
+    },
+    {
+      "n": 3,
+      "ref": "cda4985b2608"
+    },
+    {
+      "n": 4,
+      "ref": "deff46af4ffd"
+    },
+    {
+      "backTo": 4,
+      "from": 4,
+      "n": 5,
+      "ref": "6931ba9cb34c"
+    },
+    {
+      "backTo": 4,
+      "from": 4,
+      "n": 6,
+      "ref": "d2cf57af4d4f"
+    },
+    {
+      "n": 7,
+      "ref": "16e88ee046bf",
+      "sameAs": 4
+    },
+    {
+      "n": 8,
+      "ref": "16e88ee046bf",
+      "sameAs": 4
+    },
+    {
+      "n": 9,
+      "ref": "4bff520afdca"
+    },
+    {
+      "n": 10,
+      "ref": "04e6f8dacc83"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,110 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "99b72659e7ca",
+      "step": 1
+    },
+    {
+      "ref": "565f7dfb1d33",
+      "step": 2
+    },
+    {
+      "ref": "4d9bb218f652",
+      "step": 4
+    },
+    {
+      "ref": "dffa55d320a2",
+      "step": 6
+    },
+    {
+      "ref": "e34ff5196d59",
+      "step": 8
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider",
+  "id": "shared-providerfactory-setprovidercharacteristics",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ProviderFactory.SetProviderCharacteristics",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:193",
+    "code": "public virtual void SetProviderCharacteristics(TProvider provider, TProviderDefinition definition)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.ProviderFactory`2.SetProviderCharacteristics(`0,`1)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "39bc9f1050af"
+    },
+    {
+      "n": 2,
+      "ref": "f0433a22ac87"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 3,
+      "ref": "708e07646a58"
+    },
+    {
+      "n": 4,
+      "ref": "07c43d72ec92"
+    },
+    {
+      "backTo": 0,
+      "from": 4,
+      "n": 5,
+      "ref": "7bfdf6b01afc"
+    },
+    {
+      "n": 6,
+      "ref": "d63e2c83d257"
+    },
+    {
+      "backTo": 0,
+      "from": 6,
+      "n": 7,
+      "ref": "672ed906fdc7"
+    },
+    {
+      "n": 8,
+      "ref": "4484b63b5183"
+    },
+    {
+      "backTo": 0,
+      "from": 8,
+      "n": 9,
+      "ref": "840cfc0c831c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

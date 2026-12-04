@@ -1,0 +1,102 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "590e496ce4e2"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "33ddedf89486",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/AniList/List",
+  "id": "shared-anilistrequestgenerator-getrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a592bfbaa1c7",
+      "step": 1
+    },
+    {
+      "ref": "375acde89565",
+      "step": 3
+    },
+    {
+      "ref": "1dac54c7c7e6",
+      "step": 5
+    }
+  ],
+  "name": "AniListRequestGenerator.GetRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:62",
+          "code": "string.IsNullOrEmpty(querySource)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws Exception (src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:27",
+    "code": "public ImportListRequest GetRequest(int page = 1)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.AniList.List.AniListRequestGenerator.GetRequest(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b0a02806e6aa"
+    },
+    {
+      "n": 2,
+      "ref": "40ff64c09c9b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "9e8166182018"
+    },
+    {
+      "n": 4,
+      "ref": "351a052fa99b"
+    },
+    {
+      "n": 5,
+      "ref": "a069c4f846e6"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

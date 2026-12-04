@@ -1,0 +1,142 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "4abbc50e0f84"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "cd350694dcf9",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Aria2",
+  "id": "shared-aria2proxy-addtorrent",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "9cd7c3f5fb20",
+      "step": 1
+    },
+    {
+      "ref": "2ca389339cf8",
+      "step": 3
+    },
+    {
+      "ref": "48a6cbf5f085",
+      "step": 7
+    }
+  ],
+  "name": "Aria2Proxy.AddTorrent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:169",
+          "code": "faultElement != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:114",
+    "code": "public string AddTorrent(Aria2Settings settings, byte[] torrent)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Aria2.Aria2Proxy.AddTorrent(NzbDrone.Core.Download.Clients.Aria2.Aria2Settings,System.Byte[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "33226cb426f4"
+    },
+    {
+      "n": 2,
+      "ref": "d47815375163"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c3ab62b51864"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "459ca4a2d972"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "5c56abbd63db"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "3618c2a8e629"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "b3d760fdeded"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "195716d35b5c"
+    },
+    {
+      "n": 9,
+      "ref": "bc279dd523bd"
+    },
+    {
+      "n": 10,
+      "ref": "3602eb38e1fd"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "ac97ae17090c"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "791782b327d1"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "1fd38ec66826",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

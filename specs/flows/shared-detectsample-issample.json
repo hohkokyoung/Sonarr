@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport",
+  "id": "shared-detectsample-issample",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DetectSample.IsSample",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:47",
+    "code": "public DetectSampleResult IsSample(LocalEpisode localEpisode)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.DetectSample.IsSample(NzbDrone.Core.Parser.Model.LocalEpisode)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b5569658059f"
+    },
+    {
+      "n": 2,
+      "ref": "e25ccf92c10a"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "ad545f7561db"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

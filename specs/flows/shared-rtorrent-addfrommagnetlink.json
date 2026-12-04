@@ -1,0 +1,248 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "d0f01a44baea"
+    },
+    {
+      "ref": "0a3012a42165"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "bfb0221bff46",
+      "step": 2
+    },
+    {
+      "ref": "d3b82c258ccd",
+      "step": 6
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/rTorrent",
+  "id": "shared-rtorrent-addfrommagnetlink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a5d747810ef2",
+      "step": 1
+    },
+    {
+      "ref": "d8bcf0646830",
+      "step": 4
+    },
+    {
+      "ref": "70030cbae784",
+      "step": 5
+    },
+    {
+      "ref": "2055f6be0f8f",
+      "step": 7
+    },
+    {
+      "ref": "b888e23fe537",
+      "step": 8
+    },
+    {
+      "ref": "25bb312a63f3",
+      "step": 12
+    },
+    {
+      "ref": "e7294fbc3be7",
+      "step": 24
+    }
+  ],
+  "name": "RTorrent.AddFromMagnetLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:86",
+          "code": "response.GetIntResponse() != 0",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:88)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:208",
+          "code": "faultElement != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:77",
+          "code": "settings.AddStopped",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:82",
+    "code": "protected override string AddFromMagnetLink(RemoteEpisode remoteEpisode, string hash, string magnetLink)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RTorrent.RTorrent.AddFromMagnetLink(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "99b4bdd3f5c1"
+    },
+    {
+      "n": 2,
+      "ref": "b5bd10171113"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c9e252edf342"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "b10c15c01094"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "8d0f9acf70d7"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "a0aed38beff3"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "d71432baf60c"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "cc6b7eb3d5e9"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "1115b09a2ea2"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "5c56abbd63db"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "3618c2a8e629"
+    },
+    {
+      "from": 6,
+      "n": 12,
+      "ref": "4bfcf1e96ee9"
+    },
+    {
+      "from": 6,
+      "n": 13,
+      "ref": "9d4ab4e5e733"
+    },
+    {
+      "from": 2,
+      "n": 14,
+      "ref": "0d37d3f25bf1",
+      "sameAs": 6
+    },
+    {
+      "from": 2,
+      "n": 15,
+      "ref": "9833b59ac3ef"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "d26c42910051"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "77bb70a44e57"
+    },
+    {
+      "n": 18,
+      "ref": "d8f12fe77fb8"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "461190dc9cd6"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "c1c87772fb04",
+      "sameAs": 6
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "ebfeae0887fc"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "ac97ae17090c"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "791782b327d1"
+    },
+    {
+      "from": 19,
+      "n": 24,
+      "ref": "7a670b0103aa"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "1fd525a745fe",
+      "step": 13
+    }
+  ],
+  "version": 8
+}

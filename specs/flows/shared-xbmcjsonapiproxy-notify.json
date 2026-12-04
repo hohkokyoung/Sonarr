@@ -1,0 +1,160 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "be05f7664d22"
+    },
+    {
+      "ref": "24a68feeea2a"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b13e257d0550",
+      "step": 7
+    },
+    {
+      "ref": "b2e6c4c8c1c4",
+      "step": 7
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Xbmc",
+  "id": "shared-xbmcjsonapiproxy-notify",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3de973805c7e",
+      "step": 2
+    },
+    {
+      "ref": "ac5a0f35850f",
+      "step": 3
+    },
+    {
+      "ref": "80936059f6bb",
+      "step": 4
+    },
+    {
+      "ref": "029024cd5816",
+      "step": 5
+    },
+    {
+      "ref": "32987d6f7276",
+      "step": 8
+    }
+  ],
+  "name": "XbmcJsonApiProxy.Notify",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:100",
+          "code": "string.IsNullOrWhiteSpace(response.Content)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws XbmcJsonException (src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:102)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:107",
+          "code": "response.Content.StartsWith(\"{\\\"error\\\"\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:100",
+          "code": "string.IsNullOrWhiteSpace(response.Content)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws XbmcJsonException (src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:114)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:36",
+    "code": "public void Notify(XbmcSettings settings, string title, string message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Xbmc.XbmcJsonApiProxy.Notify(NzbDrone.Core.Notifications.Xbmc.XbmcSettings,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bad734f10e8d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "afa7e85d4a10"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "db1ac005e03a"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "c76d22f8eca0"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "202c4bf687ce"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "62664a00d21c"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "340705a00ddc"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "6cb6b4a7e2bf"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "f7873076f913",
+      "step": 6
+    }
+  ],
+  "version": 8
+}

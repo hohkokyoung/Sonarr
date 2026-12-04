@@ -1,0 +1,363 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6d76c8ef4ef6",
+      "step": 22
+    },
+    {
+      "ref": "797ce6c5d8e2",
+      "step": 22
+    },
+    {
+      "ref": "9caf6e717130",
+      "step": 22
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Flood",
+  "id": "shared-floodproxy-addtorrentbyfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d08ab4553c77",
+      "step": 1
+    },
+    {
+      "ref": "28386a243e58",
+      "step": 2
+    },
+    {
+      "ref": "f955c8e54bf8",
+      "step": 3
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 6
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 7
+    },
+    {
+      "ref": "e94984849c70",
+      "step": 11
+    },
+    {
+      "ref": "f462a44f8afd",
+      "step": 14
+    },
+    {
+      "ref": "1469dd85389c",
+      "step": 17
+    },
+    {
+      "ref": "620e923d9024",
+      "step": 18
+    },
+    {
+      "ref": "440816d23681",
+      "step": 19
+    },
+    {
+      "ref": "dadfa0b5f455",
+      "step": 20
+    },
+    {
+      "ref": "db6482fb38c0",
+      "step": 21
+    },
+    {
+      "ref": "a53be8d147e9",
+      "step": 23
+    },
+    {
+      "ref": "24d8d79fac4c",
+      "step": 25
+    },
+    {
+      "ref": "334d54d2b4f0",
+      "step": 29
+    },
+    {
+      "ref": "34a5d8d00721",
+      "step": 31
+    },
+    {
+      "ref": "a3b55f72f25d",
+      "step": 32
+    }
+  ],
+  "name": "FloodProxy.AddTorrentByFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:80",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:118",
+    "code": "public void AddTorrentByFile(string file, IEnumerable<string> tags, FloodSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Flood.FloodProxy.AddTorrentByFile(System.String,System.Collections.Generic.IEnumerable{System.String},NzbDrone.Core.Download.Clients.Flood.FloodSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e51d5c3868d9"
+    },
+    {
+      "n": 2,
+      "ref": "f6bcb05ef0fb"
+    },
+    {
+      "n": 3,
+      "ref": "bfb2e3e43cd0"
+    },
+    {
+      "n": 4,
+      "ref": "ff9a44e1096e"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "7f9a773fec0c"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "47974d1dad41"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "0a8b7b1e1889"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "8f177bacdad0"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "0e9025e3e143"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "ef6db94cbc33"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "20583c29c573"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "5899a2b00154"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "867961d38410"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "8567fb0ec2ef",
+      "sameAs": 8
+    },
+    {
+      "from": 13,
+      "n": 17,
+      "ref": "7fe012d8e253"
+    },
+    {
+      "from": 13,
+      "n": 18,
+      "ref": "49c17561fe17"
+    },
+    {
+      "from": 13,
+      "n": 19,
+      "ref": "04fc8dd63df7"
+    },
+    {
+      "from": 13,
+      "n": 20,
+      "ref": "0e2e78322a97"
+    },
+    {
+      "from": 13,
+      "n": 21,
+      "ref": "88deec282fd7"
+    },
+    {
+      "from": 13,
+      "n": 22,
+      "ref": "7a9352fa98e6"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "6d3d278059be"
+    },
+    {
+      "from": 22,
+      "n": 24,
+      "ref": "542e1010e9b6"
+    },
+    {
+      "from": 22,
+      "n": 25,
+      "ref": "ee08af56c7b4"
+    },
+    {
+      "from": 22,
+      "n": 26,
+      "ref": "bb9b3620926a",
+      "sameAs": 15
+    },
+    {
+      "from": 13,
+      "n": 27,
+      "ref": "d1efd4f67312"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "0e175301ee7a"
+    },
+    {
+      "from": 13,
+      "n": 29,
+      "ref": "3c99d0bd9157"
+    },
+    {
+      "from": 13,
+      "n": 30,
+      "ref": "6fde3fefd27a",
+      "sameAs": 15
+    },
+    {
+      "n": 31,
+      "ref": "3e8821fd1957"
+    },
+    {
+      "n": 32,
+      "ref": "41bd0b0b3363"
+    },
+    {
+      "n": 33,
+      "ref": "8cb49a109df2",
+      "sameAs": 22
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b451e94bc910",
+      "step": 24
+    }
+  ],
+  "version": 8
+}

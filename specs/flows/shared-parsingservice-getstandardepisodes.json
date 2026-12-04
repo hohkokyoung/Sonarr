@@ -1,0 +1,72 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-getstandardepisodes",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ParsingService.GetStandardEpisodes",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:826",
+    "code": "private List<Episode> GetStandardEpisodes(Series series, ParsedEpisodeInfo parsedEpisodeInfo, int mappedSeasonNumber, bool sceneSource, SearchCriteriaBase searchCriteria)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.GetStandardEpisodes(NzbDrone.Core.Tv.Series,NzbDrone.Core.Parser.Model.ParsedEpisodeInfo,System.Int32,System.Boolean,NzbDrone.Core.IndexerSearch.Definitions.SearchCriteriaBase)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0d9aa8219da9"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f39616de7830"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "035cf532e521"
+    },
+    {
+      "n": 4,
+      "ref": "83500ecc9931"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "bc6e5b0988a1"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "56db1669fd81"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

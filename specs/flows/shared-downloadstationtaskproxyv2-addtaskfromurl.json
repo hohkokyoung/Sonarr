@@ -1,0 +1,101 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies",
+  "id": "shared-downloadstationtaskproxyv2-addtaskfromurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8b5823489b54",
+      "step": 1
+    },
+    {
+      "ref": "b90ddeeef429",
+      "step": 2
+    },
+    {
+      "ref": "5a7db80e5319",
+      "step": 3
+    },
+    {
+      "ref": "87cdef548fbc",
+      "step": 4
+    },
+    {
+      "ref": "95a02420c87f",
+      "step": 5
+    },
+    {
+      "ref": "47c536a95f7c",
+      "step": 6
+    },
+    {
+      "ref": "462d521a8ff8",
+      "step": 7
+    }
+  ],
+  "name": "DownloadStationTaskProxyV2.AddTaskFromUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:43",
+    "code": "public void AddTaskFromUrl(string url, string downloadDirectory, DownloadStationSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DownloadStationTaskProxyV2.AddTaskFromUrl(System.String,System.String,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1fdfc05e70fe"
+    },
+    {
+      "n": 2,
+      "ref": "cd131e0681eb"
+    },
+    {
+      "n": 3,
+      "ref": "7edfb5a36c68"
+    },
+    {
+      "n": 4,
+      "ref": "640cebb10b49"
+    },
+    {
+      "n": 5,
+      "ref": "7b96b575f894"
+    },
+    {
+      "n": 6,
+      "ref": "2666fb3e868e"
+    },
+    {
+      "n": 7,
+      "ref": "330f17a956f4"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

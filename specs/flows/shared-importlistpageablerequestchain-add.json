@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists",
+  "id": "shared-importlistpageablerequestchain-add",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ImportListPageableRequestChain.Add",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/ImportListPageableRequestChain.cs:28",
+    "code": "public void Add(IEnumerable<ImportListRequest> request)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.ImportListPageableRequestChain.Add(System.Collections.Generic.IEnumerable{NzbDrone.Core.ImportLists.ImportListRequest})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

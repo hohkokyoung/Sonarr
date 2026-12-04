@@ -1,0 +1,114 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:33",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Configuration.Events.ConfigSavedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-proxycheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "45f1e2cc2a19",
+      "step": 1
+    },
+    {
+      "ref": "42658f32cf8b",
+      "step": 2
+    },
+    {
+      "ref": "c882dd5b1b36",
+      "step": 3
+    },
+    {
+      "ref": "2e773f03a4ad",
+      "step": 4
+    },
+    {
+      "ref": "1e75111092bd",
+      "step": 5
+    },
+    {
+      "ref": "a1f6b5dfb909",
+      "step": 7
+    },
+    {
+      "ref": "e0c9bfd8fe53",
+      "step": 8
+    }
+  ],
+  "name": "ProxyCheck.Check on NzbDrone.Core.Configuration.Events.ConfigSavedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:33",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.ProxyCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.Configuration.Events.ConfigSavedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Configuration.Events.ConfigSavedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "edb1ff878e29"
+    },
+    {
+      "n": 2,
+      "ref": "d3e6f4bb4454"
+    },
+    {
+      "n": 3,
+      "ref": "0c13d9ad540c"
+    },
+    {
+      "n": 4,
+      "ref": "7ce7dc0e5ff7"
+    },
+    {
+      "n": 5,
+      "ref": "0822b935ed24"
+    },
+    {
+      "n": 6,
+      "ref": "dfbb47b6f325"
+    },
+    {
+      "n": 7,
+      "ref": "c13bbfe120df"
+    },
+    {
+      "n": 8,
+      "ref": "a85edc318a55"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "4c1d45535979",
+      "step": 6
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "3c71ce32d781"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-disktransferservice-cleartargetpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3d08032c4d0d",
+      "step": 1
+    },
+    {
+      "ref": "50caa23fb3a7",
+      "step": 2
+    }
+  ],
+  "name": "DiskTransferService.ClearTargetPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:376",
+          "code": "overwrite",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:374",
+          "code": "_diskProvider.FileExists(targetPath)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DestinationAlreadyExistsException (src/NzbDrone.Common/Disk/DiskTransferService.cs:382)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskTransferService.cs:372",
+    "code": "private void ClearTargetPath(string sourcePath, string targetPath, bool overwrite)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskTransferService.ClearTargetPath(System.String,System.String,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2f6fb22894f9"
+    },
+    {
+      "n": 2,
+      "ref": "e1c44e0bd8d8"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

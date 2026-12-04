@@ -1,0 +1,108 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:329",
+    "code": "public void Handle(SeriesAddedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesAddedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "60d514ffff99",
+      "step": 4
+    },
+    {
+      "ref": "bb254c9bbed0",
+      "step": 4
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-trackeddownloadservice-handle-3",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "9747b2fc1dba",
+      "step": 2
+    },
+    {
+      "ref": "37c8d21a89a3",
+      "step": 3
+    },
+    {
+      "ref": "6bfa38a4b7b5",
+      "step": 4
+    },
+    {
+      "ref": "6dd0ed0230a8",
+      "step": 4
+    },
+    {
+      "ref": "bdca008edda2",
+      "step": 5
+    },
+    {
+      "ref": "218a9f558d81",
+      "step": 6
+    }
+  ],
+  "name": "TrackedDownloadService.Handle on NzbDrone.Core.Tv.Events.SeriesAddedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:329",
+    "code": "public void Handle(SeriesAddedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadService.Handle(NzbDrone.Core.Tv.Events.SeriesAddedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesAddedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesAddedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "05e3caa5d375"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "efa2371092c8"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "336a4c522173"
+    },
+    {
+      "n": 4,
+      "ref": "88345ae15b63"
+    },
+    {
+      "n": 5,
+      "ref": "dc156649dfff"
+    },
+    {
+      "n": 6,
+      "ref": "f07b4eaabc61"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

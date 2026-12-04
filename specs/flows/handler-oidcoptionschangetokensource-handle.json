@@ -1,0 +1,56 @@
+{
+  "actor": {
+    "at": "src/Sonarr.Http/Authentication/OidcOptionsChangeTokenSource.cs:33",
+    "code": "public void Handle(ConfigFileSavedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Http/Authentication",
+  "id": "handler-oidcoptionschangetokensource-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "OidcOptionsChangeTokenSource.Handle on NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/Authentication/OidcOptionsChangeTokenSource.cs:33",
+    "code": "public void Handle(ConfigFileSavedEvent message)",
+    "point": "Sonarr.Http|M:Sonarr.Http.Authentication.OidcOptionsChangeTokenSource.Handle(NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e9bca4d6a2f3"
+    },
+    {
+      "n": 2,
+      "ref": "6ed7a504a4be"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

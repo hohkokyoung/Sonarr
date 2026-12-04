@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-fileextensions-parseuserrejectedextensions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "0bf4dd653ae9",
+      "step": 1
+    },
+    {
+      "ref": "fc7de0e8d241",
+      "step": 3
+    }
+  ],
+  "name": "FileExtensions.ParseUserRejectedExtensions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/FileExtensions.cs:65",
+    "code": "public static HashSet<string> ParseUserRejectedExtensions(string input)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.FileExtensions.ParseUserRejectedExtensions(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "708dccf4366e"
+    },
+    {
+      "n": 2,
+      "ref": "8ee65f2982b2"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "0a377fe194bb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,126 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "45a3dbd8de00"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "d5bebbcee12b",
+      "step": 1
+    },
+    {
+      "ref": "5cc70beca480",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Rss",
+  "id": "shared-rssimportbaseparser-processitem",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8c0a1f7cea7c",
+      "step": 3
+    },
+    {
+      "ref": "88954d76452a",
+      "step": 4
+    },
+    {
+      "ref": "cebd9bd9c6c9",
+      "step": 5
+    },
+    {
+      "ref": "b7859660baaf",
+      "step": 6
+    },
+    {
+      "ref": "28b711fa9dde",
+      "step": 8
+    },
+    {
+      "ref": "480130cf5e53",
+      "step": 9
+    }
+  ],
+  "name": "RssImportBaseParser.ProcessItem",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:120",
+    "code": "protected virtual ImportListItemInfo ProcessItem(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Rss.RssImportBaseParser.ProcessItem(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "fd57da3c8e67"
+    },
+    {
+      "n": 2,
+      "ref": "3fc6ab890374"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c173bd9a72ed"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "d11e1c733af2"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "d5028a4949c0"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "f468cb58967a"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "c106a50f1240"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "f47e80ab05d4"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "dca0ed467f02"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

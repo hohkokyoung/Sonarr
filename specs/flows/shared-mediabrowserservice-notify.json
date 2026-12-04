@@ -1,0 +1,124 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/MediaBrowser",
+  "id": "shared-mediabrowserservice-notify",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "95a781480266",
+      "step": 2
+    },
+    {
+      "ref": "cce467f60eea",
+      "step": 5
+    },
+    {
+      "ref": "36b3c4773904",
+      "step": 6
+    },
+    {
+      "ref": "5bc87a7a773c",
+      "step": 7
+    },
+    {
+      "ref": "f74de867e412",
+      "step": 9
+    }
+  ],
+  "name": "MediaBrowserService.Notify",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:34",
+    "code": "public void Notify(MediaBrowserSettings settings, string title, string message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Emby.MediaBrowserService.Notify(NzbDrone.Core.Notifications.Emby.MediaBrowserSettings,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b044e48d69ae"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "6b3d86177771"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "416bfbbf2720"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "37a18f6039d5"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "e32d5a72b89c"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "4205200a2c06"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "59fa02ce8a6f"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "1fe89b608f8d"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "c6af760640b4"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "2b3c848c4dee"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "833b5f4bc2ed"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "320946fe7ac7",
+      "step": 10
+    }
+  ],
+  "version": 8
+}

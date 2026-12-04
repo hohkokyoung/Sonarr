@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:684",
+    "code": "public void Handle(ConfigSavedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Configuration.Events.ConfigSavedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "handler-pendingreleaseservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "1aa37af5f08b",
+      "step": 1
+    }
+  ],
+  "name": "PendingReleaseService.Handle on NzbDrone.Core.Configuration.Events.ConfigSavedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:684",
+    "code": "public void Handle(ConfigSavedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.Handle(NzbDrone.Core.Configuration.Events.ConfigSavedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Configuration.Events.ConfigSavedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Configuration.Events.ConfigSavedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "64089f39814f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

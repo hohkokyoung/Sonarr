@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:178",
+    "code": "public void Handle(ManualInteractionRequiredEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.ManualInteractionRequiredEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-downloadmonitoringservice-handle-3",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "9cc5f83462b3",
+      "step": 1
+    }
+  ],
+  "name": "DownloadMonitoringService.Handle on NzbDrone.Core.Download.ManualInteractionRequiredEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:178",
+    "code": "public void Handle(ManualInteractionRequiredEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.DownloadMonitoringService.Handle(NzbDrone.Core.Download.ManualInteractionRequiredEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.ManualInteractionRequiredEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.ManualInteractionRequiredEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "380a42ab17f2"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

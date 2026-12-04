@@ -1,0 +1,487 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "9bc3ab205a1b",
+      "step": 12
+    },
+    {
+      "ref": "42288273fbec",
+      "step": 24
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-getseriesmatch",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "54b5fc5a7922",
+      "step": 2
+    },
+    {
+      "ref": "60d4f29f25fb",
+      "step": 7
+    },
+    {
+      "ref": "089cc50717c6",
+      "step": 13
+    },
+    {
+      "ref": "ca44e00027a7",
+      "step": 27
+    },
+    {
+      "ref": "28e0435222ef",
+      "step": 29
+    },
+    {
+      "ref": "b653cd8d0c54",
+      "step": 30
+    },
+    {
+      "ref": "ac1fda9c0835",
+      "step": 33
+    },
+    {
+      "ref": "fb3bd197b636",
+      "step": 34
+    },
+    {
+      "ref": "2018c94652ec",
+      "step": 49
+    }
+  ],
+  "name": "ParsingService.GetSeriesMatch",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:118",
+          "code": "distinctMappings.Count == 1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:113",
+          "code": "distinctMappings.Count == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:104",
+          "code": "mappings == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:97",
+          "code": "seriesTitle.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/ParsingService.cs:67",
+          "code": "parsedEpisodeInfo == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidSceneMappingException (src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:37",
+          "code": "IsExpired(ttl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:29",
+          "code": "_ttl.HasValue && _fetchFunc != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:97",
+          "code": "seriesTitle.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/ParsingService.cs:67",
+          "code": "parsedEpisodeInfo == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:49",
+    "code": "public FindSeriesResult GetSeriesMatch(string title)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.GetSeriesMatch(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5d40f1d62ca0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1f137d3a187a"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "f29ec2273ceb"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "9fed3745603b"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "7648e1dda659"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "e62393e95037"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "ac1e79c0fa99"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "281b29f5de36"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "c55477b59e01"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "59df725073b1"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "7c8839020269"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "b00f24e585bf"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "e963f3fddcc7"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "b9218149db1e"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "e819e21b4b9b"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "4c1ea596a24b"
+    },
+    {
+      "from": 15,
+      "n": 17,
+      "ref": "40567cc4cff2"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 15,
+      "n": 19,
+      "ref": "e1d0cb3bf390",
+      "sameAs": 17
+    },
+    {
+      "from": 14,
+      "n": 20,
+      "ref": "29b612186e57"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "bd4f4e6bb8f8"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "bea49a7cce29"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "6bd719a80242"
+    },
+    {
+      "from": 22,
+      "n": 24,
+      "ref": "8c28e99286cf"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "ac929751dcb2",
+      "sameAs": 17
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "17cd12937c4a",
+      "sameAs": 18
+    },
+    {
+      "from": 14,
+      "n": 27,
+      "ref": "bc7de7a2d66d"
+    },
+    {
+      "from": 14,
+      "n": 28,
+      "ref": "c91f7ffba547"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "46634e4d5cc1"
+    },
+    {
+      "from": 28,
+      "n": 30,
+      "ref": "d655f7c04bde"
+    },
+    {
+      "from": 28,
+      "n": 31,
+      "ref": "9a3acf851e53"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "a09d46ca62b2"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "29dcc22a050b"
+    },
+    {
+      "from": 31,
+      "n": 34,
+      "ref": "444c2b5c5d1b"
+    },
+    {
+      "from": 31,
+      "n": 35,
+      "ref": "9b7a4f6d6883"
+    },
+    {
+      "from": 31,
+      "n": 36,
+      "ref": "cf0e6a4f1dbe",
+      "sameAs": 35
+    },
+    {
+      "from": 31,
+      "n": 37,
+      "ref": "e6360fcd6b14",
+      "sameAs": 35
+    },
+    {
+      "from": 14,
+      "n": 38,
+      "ref": "8c541bfc237e"
+    },
+    {
+      "from": 12,
+      "n": 39,
+      "ref": "08d0a0a2c690"
+    },
+    {
+      "from": 1,
+      "n": 40,
+      "ref": "e319f483f329",
+      "sameAs": 3
+    },
+    {
+      "from": 1,
+      "n": 41,
+      "ref": "3021eb24dd27"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "34195ab785e0"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "3e6f0ab780d5"
+    },
+    {
+      "from": 1,
+      "n": 44,
+      "ref": "36ac85ecdb5e",
+      "sameAs": 4
+    },
+    {
+      "from": 1,
+      "n": 45,
+      "ref": "965b53d63f73",
+      "sameAs": 6
+    },
+    {
+      "from": 1,
+      "n": 46,
+      "ref": "6dbd3d86df97"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "f4ff4ae481f9",
+      "sameAs": 4
+    },
+    {
+      "from": 46,
+      "n": 48,
+      "ref": "daa82129e04c"
+    },
+    {
+      "from": 48,
+      "n": 49,
+      "ref": "ebc3bf452abc"
+    },
+    {
+      "from": 48,
+      "n": 50,
+      "ref": "f7b1ed0af1f0"
+    },
+    {
+      "from": 50,
+      "n": 51,
+      "ref": "7726e9debb91"
+    },
+    {
+      "from": 50,
+      "n": 52,
+      "ref": "f25413aaf254",
+      "sameAs": 10
+    },
+    {
+      "from": 46,
+      "n": 53,
+      "ref": "c46c364d70b0",
+      "sameAs": 4
+    },
+    {
+      "from": 46,
+      "n": 54,
+      "ref": "2474db8d22a5",
+      "sameAs": 6
+    },
+    {
+      "from": 46,
+      "n": 55,
+      "ref": "7c8002fd5ad4",
+      "sameAs": 4
+    },
+    {
+      "from": 46,
+      "n": 56,
+      "ref": "9e1288a4d97f",
+      "sameAs": 6
+    },
+    {
+      "from": 46,
+      "n": 57,
+      "ref": "1b1e6f1246ab",
+      "sameAs": 11
+    },
+    {
+      "from": 46,
+      "n": 58,
+      "ref": "c1356818552e",
+      "sameAs": 41
+    },
+    {
+      "from": 1,
+      "n": 59,
+      "ref": "b3b20b9ae484",
+      "sameAs": 4
+    },
+    {
+      "from": 1,
+      "n": 60,
+      "ref": "03fa7ca079a2",
+      "sameAs": 48
+    },
+    {
+      "from": 1,
+      "n": 61,
+      "ref": "b1b47ad84043",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

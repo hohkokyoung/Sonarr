@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/History/HistoryService.cs:196",
+    "code": "public void Handle(EpisodeImportedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/History",
+  "id": "handler-historyservice-handle-6",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "3c4bac98e486",
+      "step": 1
+    }
+  ],
+  "name": "HistoryService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/History/HistoryService.cs:196",
+    "code": "public void Handle(EpisodeImportedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.History.HistoryService.Handle(NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a24865225626"
+    },
+    {
+      "n": 2,
+      "ref": "e51f3c89af70"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "621d41b676e9"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c0adf31488bc"
+    },
+    {
+      "n": 5,
+      "ref": "c40c722bc6ec"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

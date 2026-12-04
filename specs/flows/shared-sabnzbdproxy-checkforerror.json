@@ -1,0 +1,81 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "81962670f984"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1c9057b9e83c"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Sabnzbd",
+  "id": "shared-sabnzbdproxy-checkforerror",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f0d707e63e0f",
+      "step": 2
+    }
+  ],
+  "name": "SabnzbdProxy.CheckForError",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:270",
+          "code": "result.Failed",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:250",
+    "code": "private void CheckForError(HttpResponse response)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdProxy.CheckForError(NzbDrone.Common.Http.HttpResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "02b258268223"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5d3120b96a1c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

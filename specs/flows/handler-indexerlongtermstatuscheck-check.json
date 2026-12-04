@@ -1,0 +1,99 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerLongTermStatusCheck.cs:26",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-indexerlongtermstatuscheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "e34f60c92ed3",
+      "step": 1
+    },
+    {
+      "ref": "469292a2570c",
+      "step": 2
+    },
+    {
+      "ref": "c0b3f28fa32b",
+      "step": 3
+    },
+    {
+      "ref": "bfb9effb3ee8",
+      "step": 4
+    },
+    {
+      "ref": "63e169002e1f",
+      "step": 5
+    },
+    {
+      "ref": "fd1173a0074d",
+      "step": 6
+    }
+  ],
+  "name": "IndexerLongTermStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerLongTermStatusCheck.cs:26",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.IndexerLongTermStatusCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderStatusChangedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c6765d35e1fd"
+    },
+    {
+      "n": 2,
+      "ref": "248ac29ebbf8"
+    },
+    {
+      "n": 3,
+      "ref": "4bcd41461005"
+    },
+    {
+      "n": 4,
+      "ref": "ea1c14aa83ad"
+    },
+    {
+      "n": 5,
+      "ref": "10455184e8dc"
+    },
+    {
+      "n": 6,
+      "ref": "f48ec5adddee"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,201 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "8aed78d125fb",
+      "step": 4
+    },
+    {
+      "ref": "55f4a9be8e0a",
+      "step": 5
+    },
+    {
+      "ref": "05398e2d0a55",
+      "step": 6
+    },
+    {
+      "ref": "79a996636dba",
+      "step": 7
+    },
+    {
+      "ref": "208d10932ca5",
+      "step": 9
+    },
+    {
+      "ref": "667aec6f9ae1",
+      "step": 12
+    },
+    {
+      "ref": "bc70a2260176",
+      "step": 13
+    },
+    {
+      "ref": "3d7a26529fbf",
+      "step": 14
+    },
+    {
+      "ref": "80c74775d363",
+      "step": 17
+    },
+    {
+      "ref": "e010ff4546cd",
+      "step": 18
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/CustomFormats",
+  "id": "shared-customformatcalculationservice-parsecustomformat-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d4a1cc245ecf",
+      "step": 1
+    },
+    {
+      "ref": "3441d1ba8076",
+      "step": 21
+    }
+  ],
+  "name": "CustomFormatCalculationService.ParseCustomFormat",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:87",
+    "code": "public List<CustomFormat> ParseCustomFormat(EpisodeHistory history, Series series)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.CustomFormats.CustomFormatCalculationService.ParseCustomFormat(NzbDrone.Core.History.EpisodeHistory,NzbDrone.Core.Tv.Series)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "14aedd71bbd0"
+    },
+    {
+      "n": 2,
+      "ref": "651ad2f43305"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "e42773f3e40b"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "d2902dc18fe3"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "cb77c652860f"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "6e6764ee5374"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "9f3061dd16d8"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "6fe539ac4975"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "bc3bdb880c8b"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "efa02540db5c",
+      "sameAs": 8
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "efa02540db5c",
+      "sameAs": 8
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "00d6f5edc695"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "0bf18de36f83"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "cb7fe84658ef"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "ebf64d5f7eb1"
+    },
+    {
+      "from": 14,
+      "n": 16,
+      "ref": "ebf64d5f7eb1",
+      "sameAs": 15
+    },
+    {
+      "from": 4,
+      "n": 17,
+      "ref": "951892d2b2d2"
+    },
+    {
+      "from": 3,
+      "n": 18,
+      "ref": "c380557212c5"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "99a88d82d3dc"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "c191c25f2838",
+      "sameAs": 6
+    },
+    {
+      "from": 2,
+      "n": 21,
+      "ref": "d9d9c55aa202"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

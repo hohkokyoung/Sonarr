@@ -1,0 +1,111 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-upgradablespecification-isupgradeallowed",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "9e6a8db365b9",
+      "step": 9
+    },
+    {
+      "ref": "9e6a8db365b9",
+      "step": 10
+    }
+  ],
+  "name": "UpgradableSpecification.IsUpgradeAllowed",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:184",
+    "code": "public bool IsUpgradeAllowed(QualityProfile qualityProfile, QualityModel currentQuality, List<CustomFormat> currentCustomFormats, QualityModel newQuality, List<CustomFormat> newCustomFormats)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.UpgradableSpecification.IsUpgradeAllowed(NzbDrone.Core.Profiles.Qualities.QualityProfile,NzbDrone.Core.Qualities.QualityModel,System.Collections.Generic.List{NzbDrone.Core.CustomFormats.CustomFormat},NzbDrone.Core.Qualities.QualityModel,System.Collections.Generic.List{NzbDrone.Core.CustomFormats.CustomFormat})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f94845e0c4b9"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "e1ce22edf942"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "0604ba1fa16b"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "1238f3c4bf84"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "878040b1dfa5"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "a9c3b445a4f6",
+      "sameAs": 4
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "47bd765a0768"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "19e035a560d1"
+    },
+    {
+      "n": 9,
+      "ref": "6c242d5ad0a5"
+    },
+    {
+      "n": 10,
+      "ref": "6c242d5ad0a5"
+    },
+    {
+      "n": 11,
+      "ref": "f8cf2672a1f6"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "7192cb6035f9",
+      "sameAs": 8
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

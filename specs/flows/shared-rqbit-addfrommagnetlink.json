@@ -1,0 +1,114 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/RQBit",
+  "id": "shared-rqbit-addfrommagnetlink",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b09b227f2e28",
+      "step": 2
+    },
+    {
+      "ref": "c8e825e50935",
+      "step": 3
+    },
+    {
+      "ref": "0e12a6f795d7",
+      "step": 4
+    },
+    {
+      "ref": "67d359cbd382",
+      "step": 6
+    },
+    {
+      "ref": "275b4ca649bc",
+      "step": 7
+    }
+  ],
+  "name": "RQBit.AddFromMagnetLink",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQBit.cs:201",
+    "code": "protected override string AddFromMagnetLink(RemoteEpisode remoteEpisode, string hash, string magnetLink)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQBit.AddFromMagnetLink(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0a9b720fabfb"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "e4808a50a123"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "3440ea6f8b0e"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "126f26086e5f"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "8b1824fb5ebd"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "8e5738a55f0f"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "d37f6f86f992"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "ea28c8ea9404"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "5b4518f5a49b"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "6f73c0b78226",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

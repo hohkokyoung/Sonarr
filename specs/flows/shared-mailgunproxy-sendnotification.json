@@ -1,0 +1,170 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "d4a638276d5a"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "0be32f0a0e17"
+    },
+    {
+      "ref": "28c7f2084c83"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Mailgun",
+  "id": "shared-mailgunproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3f28209e2bea",
+      "step": 1
+    },
+    {
+      "ref": "8a327db5d081",
+      "step": 3
+    },
+    {
+      "ref": "dfd8f8982245",
+      "step": 4
+    },
+    {
+      "ref": "399d3ea7a95f",
+      "step": 5
+    },
+    {
+      "ref": "a3ef803f418f",
+      "step": 6
+    },
+    {
+      "ref": "06ebbc644bb2",
+      "step": 7
+    },
+    {
+      "ref": "ea4d5f8b9ce8",
+      "step": 8
+    }
+  ],
+  "name": "MailgunProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:36",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:34",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws MailgunException (src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:38)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:36",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:34",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws MailgunException (src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:41)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:27",
+    "code": "public void SendNotification(string title, string message, MailgunSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Mailgun.MailgunProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Mailgun.MailgunSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c7077f385eb0"
+    },
+    {
+      "n": 2,
+      "ref": "aa71e98866c5"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "cfb979421f9c"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "34861dcba830"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "34faf8fb40f4"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "625d92daf9c5"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "7b5cc5298592"
+    },
+    {
+      "n": 8,
+      "ref": "5f547073cedb"
+    },
+    {
+      "n": 9,
+      "ref": "1e07e1663423"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b42d651dca95",
+      "step": 9
+    }
+  ],
+  "version": 8
+}

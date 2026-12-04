@@ -1,0 +1,151 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:22",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-indexersearchcheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "05e3a9060286",
+      "step": 2
+    },
+    {
+      "ref": "8c7c3d84e98a",
+      "step": 4
+    },
+    {
+      "ref": "5551b70f5170",
+      "step": 5
+    },
+    {
+      "ref": "f2de9465f765",
+      "step": 6
+    },
+    {
+      "ref": "c919899767fb",
+      "step": 8
+    },
+    {
+      "ref": "6c8d7f66afec",
+      "step": 10
+    },
+    {
+      "ref": "bffbcf8385e5",
+      "step": 11
+    },
+    {
+      "ref": "bb9148c9f1e3",
+      "step": 13
+    },
+    {
+      "ref": "b8d5e9f1f89a",
+      "step": 14
+    }
+  ],
+  "name": "IndexerSearchCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:22",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.IndexerSearchCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderStatusChangedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d18670c47c25"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d7e969735ba5"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "ac62739a4107"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "dc5ec7be0be7"
+    },
+    {
+      "n": 5,
+      "ref": "df8911bc9abb"
+    },
+    {
+      "n": 6,
+      "ref": "423bd0bb8aae"
+    },
+    {
+      "n": 7,
+      "ref": "7f8628ee08a2"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "220873741941"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "dcb6268fc2bc",
+      "sameAs": 3
+    },
+    {
+      "n": 10,
+      "ref": "f59299ae9e81"
+    },
+    {
+      "n": 11,
+      "ref": "cc4d13b47b7e"
+    },
+    {
+      "n": 12,
+      "ref": "e991972e0d62",
+      "sameAs": 1
+    },
+    {
+      "n": 13,
+      "ref": "8e1f8578f4e6"
+    },
+    {
+      "n": 14,
+      "ref": "ac276299aba0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

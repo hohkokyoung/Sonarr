@@ -1,0 +1,108 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Pending",
+  "id": "shared-pendingreleaseservice-getqueueitem",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c578b837ada9",
+      "step": 3
+    },
+    {
+      "ref": "9b39a67df8d4",
+      "step": 7
+    },
+    {
+      "ref": "a9a4f0b1f9db",
+      "step": 8
+    }
+  ],
+  "name": "PendingReleaseService.GetQueueItem",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:416",
+    "code": "private Queue.Queue GetQueueItem(PendingRelease pendingRelease, Lazy<DateTime> nextRssSync, List<Episode> episodes)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Pending.PendingReleaseService.GetQueueItem(NzbDrone.Core.Download.Pending.PendingRelease,System.Lazy{System.DateTime},System.Collections.Generic.List{NzbDrone.Core.Tv.Episode})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a3366761b64d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "10dcaea9c508"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4b5a4c379b83"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "29f334efbe7f"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d605dcf5b777"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "b5026e3c2c61"
+    },
+    {
+      "n": 7,
+      "ref": "2afc1f55c4bf"
+    },
+    {
+      "n": 8,
+      "ref": "a219d093bce9"
+    },
+    {
+      "n": 9,
+      "ref": "f13f1a4c3727"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "04511e858ebc"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "3502b81d78c1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

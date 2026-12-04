@@ -1,0 +1,326 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "7518546bc57b"
+    },
+    {
+      "ref": "6e1d9abd957b"
+    },
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "203526ecf9f0",
+      "step": 2
+    },
+    {
+      "ref": "e5288b6372a4",
+      "step": 5
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 5
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 11
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Commands",
+  "id": "shared-useexecutecommand",
+  "inputs": [
+    "CommandResource.Body",
+    "CommandResource.ClientUserAgent",
+    "CommandResource.CommandName",
+    "CommandResource.CompletionMessage",
+    "CommandResource.Duration",
+    "CommandResource.Ended",
+    "CommandResource.Exception",
+    "CommandResource.LastExecutionTime",
+    "CommandResource.Message",
+    "CommandResource.Name",
+    "CommandResource.Priority",
+    "CommandResource.Queued",
+    "CommandResource.Result",
+    "CommandResource.SendUpdatesToClient",
+    "CommandResource.Started",
+    "CommandResource.StateChangeTime",
+    "CommandResource.Status",
+    "CommandResource.Trigger",
+    "CommandResource.UpdateScheduledTask"
+  ],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "11b738ed4917",
+      "step": 16
+    },
+    {
+      "ref": "56573c9827b9",
+      "step": 18
+    }
+  ],
+  "name": "useExecuteCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Commands/CommandController.cs:64",
+          "code": "command == null",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Commands/useCommands.ts:46",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/Commands/CommandController.cs:66)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Commands/useCommands.ts:46",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Commands/useCommands.ts:46",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Commands/useCommands.ts:46",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 4,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Commands/useCommands.ts:39",
+    "code": "export const useExecuteCommand = () => {",
+    "point": "ts|frontend/src/Commands/useCommands.ts#useExecuteCommand",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c00cb23e3af6"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "d6d427cf1167"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 5,
+      "n": 9,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 3,
+      "n": 11,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 3,
+      "n": 12,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 3,
+      "n": 13,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 2,
+      "n": 14,
+      "ref": "52f19c7b30b9"
+    },
+    {
+      "from": 2,
+      "n": 15,
+      "ref": "bb7b685d9699"
+    },
+    {
+      "from": 2,
+      "n": 16,
+      "ref": "115492d86f4e"
+    },
+    {
+      "from": 2,
+      "n": 17,
+      "ref": "0839795363f6"
+    },
+    {
+      "from": 2,
+      "n": 18,
+      "ref": "27f2e79d4254"
+    },
+    {
+      "n": 19,
+      "ref": "e02b0ec2a6b3"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "960e4fe37d4a",
+      "step": 17
+    }
+  ],
+  "version": 8
+}

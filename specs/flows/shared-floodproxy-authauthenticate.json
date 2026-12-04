@@ -1,0 +1,264 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6d76c8ef4ef6",
+      "step": 12
+    },
+    {
+      "ref": "797ce6c5d8e2",
+      "step": 12
+    },
+    {
+      "ref": "9caf6e717130",
+      "step": 12
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Flood",
+  "id": "shared-floodproxy-authauthenticate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f462a44f8afd",
+      "step": 1
+    },
+    {
+      "ref": "e94984849c70",
+      "step": 6
+    },
+    {
+      "ref": "1469dd85389c",
+      "step": 7
+    },
+    {
+      "ref": "620e923d9024",
+      "step": 8
+    },
+    {
+      "ref": "440816d23681",
+      "step": 9
+    },
+    {
+      "ref": "dadfa0b5f455",
+      "step": 10
+    },
+    {
+      "ref": "db6482fb38c0",
+      "step": 11
+    },
+    {
+      "ref": "a53be8d147e9",
+      "step": 13
+    },
+    {
+      "ref": "24d8d79fac4c",
+      "step": 15
+    },
+    {
+      "ref": "334d54d2b4f0",
+      "step": 19
+    }
+  ],
+  "name": "FloodProxy.AuthAuthenticate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:80",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:86",
+    "code": "private Dictionary<string, string> AuthAuthenticate(HttpRequestBuilder requestBuilder, FloodSettings settings, bool force = false)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Flood.FloodProxy.AuthAuthenticate(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.Flood.FloodSettings,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5899a2b00154"
+    },
+    {
+      "n": 2,
+      "ref": "867961d38410"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "8567fb0ec2ef"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "8f177bacdad0"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "0e9025e3e143"
+    },
+    {
+      "n": 7,
+      "ref": "7fe012d8e253"
+    },
+    {
+      "n": 8,
+      "ref": "49c17561fe17"
+    },
+    {
+      "n": 9,
+      "ref": "04fc8dd63df7"
+    },
+    {
+      "n": 10,
+      "ref": "0e2e78322a97"
+    },
+    {
+      "n": 11,
+      "ref": "88deec282fd7"
+    },
+    {
+      "n": 12,
+      "ref": "7a9352fa98e6"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "6d3d278059be"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "542e1010e9b6"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "ee08af56c7b4"
+    },
+    {
+      "from": 12,
+      "n": 16,
+      "ref": "bb9b3620926a",
+      "sameAs": 2
+    },
+    {
+      "n": 17,
+      "ref": "d1efd4f67312"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "0e175301ee7a"
+    },
+    {
+      "n": 19,
+      "ref": "3c99d0bd9157"
+    },
+    {
+      "n": 20,
+      "ref": "6fde3fefd27a",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b451e94bc910",
+      "step": 14
+    }
+  ],
+  "version": 8
+}

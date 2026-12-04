@@ -1,0 +1,529 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "b8f0aac46951"
+    },
+    {
+      "ref": "fc648db14b1b"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "aa87792bc4fa"
+    },
+    {
+      "ref": "591ae751e35d"
+    },
+    {
+      "ref": "1f7a1b631737",
+      "step": 4
+    },
+    {
+      "ref": "e66af971a01a",
+      "step": 18
+    },
+    {
+      "ref": "c1d61a18c17f",
+      "step": 19
+    },
+    {
+      "ref": "a76e496321f8",
+      "step": 19
+    },
+    {
+      "ref": "dc4507f6a855",
+      "step": 19
+    },
+    {
+      "ref": "b7cbde1fd225",
+      "step": 26
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Deluge",
+  "id": "shared-delugeproxy-processrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f870b3a1caad",
+      "step": 2
+    },
+    {
+      "ref": "40079fb78f70",
+      "step": 3
+    },
+    {
+      "ref": "1dc3cddf619f",
+      "step": 5
+    },
+    {
+      "ref": "13bd7b53d7ff",
+      "step": 6
+    },
+    {
+      "ref": "f047d79811c8",
+      "step": 7
+    },
+    {
+      "ref": "1c6da11496b9",
+      "step": 11
+    },
+    {
+      "ref": "101d24b31b04",
+      "step": 13
+    },
+    {
+      "ref": "a5fdf92553bc",
+      "step": 16
+    },
+    {
+      "ref": "a095c307688a",
+      "step": 20
+    },
+    {
+      "ref": "899d76706cc4",
+      "step": 22
+    },
+    {
+      "ref": "70cbe62be601",
+      "step": 24
+    }
+  ],
+  "name": "DelugeProxy.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:244",
+          "code": "response.Error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:238",
+          "code": "error.Code == 1 || error.Code == 2",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:235",
+          "code": "response.Error != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:251)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:238",
+          "code": "error.Code == 1 || error.Code == 2",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:235",
+          "code": "response.Error != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DelugeException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:254)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:319",
+          "code": "!result.Result",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:312",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:322)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:346",
+          "code": "resultConnected.Result",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:319",
+          "code": "!result.Result",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:312",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:368)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:273",
+          "code": "ex.Response.StatusCode == HttpStatusCode.RequestTimeout",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:271",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:319",
+          "code": "!result.Result",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:312",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:283)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:288",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:286",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:319",
+          "code": "!result.Result",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:312",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 6,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:290)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:288",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:286",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:319",
+          "code": "!result.Result",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:312",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 7,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:293)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:299",
+          "code": "response.Error != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:319",
+          "code": "!result.Result",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:312",
+          "code": "cookies == null || reauthenticate",
+          "kind": "if"
+        }
+      ],
+      "exit": 8,
+      "name": "throws DelugeException (src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:302)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:229",
+    "code": "protected TResult ProcessRequest<TResult>(DelugeSettings settings, string method, params object[] arguments)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.ProcessRequest``1(NzbDrone.Core.Download.Clients.Deluge.DelugeSettings,System.String,System.Object[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1ca0b81d496d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "098ecbbf4c58"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "1be718b71e8a"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "054f601ade11"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "1c6f24e5ff6f"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "08cbb910856f"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "4b9ac4114230"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "8c8744a80651"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "038a1b1304ac"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "a04c5885bc3e"
+    },
+    {
+      "from": 4,
+      "n": 11,
+      "ref": "9a1c2911190c"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "5ad8bfe0de4c"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "2ab275431562"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "e1dba99ed480"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "0e175301ee7a"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "588cac52359d"
+    },
+    {
+      "from": 4,
+      "n": 17,
+      "ref": "21903bb1f93a"
+    },
+    {
+      "from": 4,
+      "n": 18,
+      "ref": "247aa1678e2e"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "3012f9cbed1c"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "a20a59c15e82"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "e29a2bc342aa",
+      "sameAs": 8
+    },
+    {
+      "from": 19,
+      "n": 22,
+      "ref": "aa016bc93938"
+    },
+    {
+      "from": 19,
+      "n": 23,
+      "ref": "e29c1292a46e"
+    },
+    {
+      "from": 19,
+      "n": 24,
+      "ref": "2b06a55911f4"
+    },
+    {
+      "from": 19,
+      "n": 25,
+      "ref": "0d99023c96c5"
+    },
+    {
+      "from": 18,
+      "n": 26,
+      "ref": "2d612905ee09"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "c6c1640653df"
+    },
+    {
+      "from": 18,
+      "n": 28,
+      "ref": "e0f9214efd99",
+      "sameAs": 19
+    },
+    {
+      "from": 18,
+      "n": 29,
+      "ref": "dbed6718b12a",
+      "sameAs": 26
+    },
+    {
+      "from": 18,
+      "n": 30,
+      "ref": "a53d39d303c1",
+      "sameAs": 19
+    },
+    {
+      "from": 18,
+      "n": 31,
+      "ref": "2f036bb8633a",
+      "sameAs": 26
+    },
+    {
+      "from": 4,
+      "n": 32,
+      "ref": "2118a44d37af",
+      "sameAs": 17
+    },
+    {
+      "n": 33,
+      "ref": "427a39a367dc",
+      "sameAs": 19
+    },
+    {
+      "n": 34,
+      "ref": "254c895f9ac1"
+    },
+    {
+      "n": 35,
+      "ref": "f1d4bfc9cbdb",
+      "sameAs": 4
+    },
+    {
+      "n": 36,
+      "ref": "559d04ebea4a",
+      "sameAs": 19
+    },
+    {
+      "n": 37,
+      "ref": "17bc6fbe36da"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "94ce322e0bb6",
+      "step": 12
+    },
+    {
+      "ref": "111a55e8fb73",
+      "step": 23
+    }
+  ],
+  "version": 8
+}

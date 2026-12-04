@@ -1,0 +1,157 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "529e8a0e7ded"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "50f9d087e0ca"
+    },
+    {
+      "ref": "a28a52625fc4"
+    },
+    {
+      "ref": "af8b2978e909"
+    },
+    {
+      "ref": "b98604d8be23"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Sabnzbd",
+  "id": "shared-sabnzbdproxy-executerequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "7b63454fc016",
+      "step": 1
+    },
+    {
+      "ref": "0fbb48af88a8",
+      "step": 2
+    }
+  ],
+  "name": "SabnzbdProxy.ExecuteRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:229",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:233",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:239",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:239",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:217",
+    "code": "private HttpResponse ExecuteRequest(HttpRequestBuilder requestBuilder, SabnzbdSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdProxy.ExecuteRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "875a32048a0f"
+    },
+    {
+      "n": 2,
+      "ref": "f9e6822766ca"
+    },
+    {
+      "n": 3,
+      "ref": "51e77025701e"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "dce6c94f668e",
+      "step": 3
+    }
+  ],
+  "version": 8
+}

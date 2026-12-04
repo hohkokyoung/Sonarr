@@ -1,0 +1,89 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "7420ec16df5a",
+      "step": 1
+    },
+    {
+      "ref": "09308fc49206",
+      "step": 2
+    },
+    {
+      "ref": "031975cfcd83",
+      "step": 4
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-postprocess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "77dcab0eb856",
+      "step": 3
+    },
+    {
+      "ref": "593f3cf1769d",
+      "step": 5
+    }
+  ],
+  "name": "RssParser.PostProcess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:139",
+    "code": "protected virtual bool PostProcess(IndexerResponse indexerResponse, List<XElement> elements, List<ReleaseInfo> releases)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.PostProcess(NzbDrone.Core.Indexers.IndexerResponse,System.Collections.Generic.List{System.Xml.Linq.XElement},System.Collections.Generic.List{NzbDrone.Core.Parser.Model.ReleaseInfo})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "e0af99b3bc50"
+    },
+    {
+      "n": 2,
+      "ref": "056bd6ff8ff2"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "71ce832212d6"
+    },
+    {
+      "n": 4,
+      "ref": "7b7b58f23db4"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "daebd1ba08a7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

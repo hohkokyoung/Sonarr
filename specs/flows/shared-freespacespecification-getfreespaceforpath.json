@@ -1,0 +1,326 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "08b26c00d122"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "e6dacf097eed",
+      "step": 1
+    },
+    {
+      "ref": "afeba0508f71",
+      "step": 17
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 19
+    },
+    {
+      "ref": "e6dacf097eed",
+      "step": 26
+    }
+  ],
+  "handled": [
+    {
+      "ref": "d0571f1c65c8",
+      "step": 26
+    }
+  ],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-freespacespecification-getfreespaceforpath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ea03ee7a3cc1",
+      "step": 2
+    },
+    {
+      "ref": "9ab5cd171aed",
+      "step": 3
+    },
+    {
+      "ref": "c83095e7473a",
+      "step": 23
+    },
+    {
+      "ref": "1debad5e1a1f",
+      "step": 24
+    },
+    {
+      "ref": "d612331a5639",
+      "step": 25
+    },
+    {
+      "ref": "95d799678209",
+      "step": 27
+    },
+    {
+      "ref": "b920cd9e9c43",
+      "step": 28
+    },
+    {
+      "ref": "3b7661078f93",
+      "step": 30
+    },
+    {
+      "ref": "e896eaa4db7d",
+      "step": 31
+    },
+    {
+      "ref": "551275caf16c",
+      "step": 34
+    },
+    {
+      "ref": "a6de64164b4a",
+      "step": 35
+    },
+    {
+      "ref": "c76245f6a684",
+      "step": 36
+    },
+    {
+      "ref": "85e57583f50e",
+      "step": 38
+    },
+    {
+      "ref": "02e75c9d65fc",
+      "step": 39
+    }
+  ],
+  "name": "FreeSpaceSpecification.GetFreeSpaceForPath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:73",
+    "code": "private long? GetFreeSpaceForPath(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.FreeSpaceSpecification.GetFreeSpaceForPath(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e8a16be08ee9"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1e5a830bbdd0"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "a711a8bd254c"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "a97407999ef5"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "bacbfb2dea9d"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 9,
+      "n": 12,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 9,
+      "n": 13,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 9,
+      "n": 14,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 9,
+      "n": 15,
+      "ref": "481147ec029d"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "bde8effc4f13"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "8a355ab5fb1e"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "786f3995b845"
+    },
+    {
+      "from": 16,
+      "n": 19,
+      "ref": "e431c4640d76"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "f207dee02f8a",
+      "sameAs": 18
+    },
+    {
+      "from": 19,
+      "n": 22,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "3259d3beea07"
+    },
+    {
+      "from": 16,
+      "n": 24,
+      "ref": "17dd3cc95706"
+    },
+    {
+      "from": 16,
+      "n": 25,
+      "ref": "55146ac54ba1"
+    },
+    {
+      "n": 26,
+      "ref": "801f998370ac"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "50b922ecebaa"
+    },
+    {
+      "from": 26,
+      "n": 28,
+      "ref": "6b0cd5398b89"
+    },
+    {
+      "from": 26,
+      "n": 29,
+      "ref": "ec8b6e0d6556"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "1da69e8b212c"
+    },
+    {
+      "from": 29,
+      "n": 31,
+      "ref": "fa541ede97a8"
+    },
+    {
+      "from": 29,
+      "n": 32,
+      "ref": "614223cdce9a"
+    },
+    {
+      "from": 29,
+      "n": 33,
+      "ref": "cd3b60fc2436"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "0cfdf8d7fc22"
+    },
+    {
+      "from": 33,
+      "n": 35,
+      "ref": "f3632bfaf969"
+    },
+    {
+      "from": 26,
+      "n": 36,
+      "ref": "c5622885ebe7"
+    },
+    {
+      "from": 26,
+      "n": 37,
+      "ref": "89682b14c96a"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "55189465e83f"
+    },
+    {
+      "from": 37,
+      "n": 39,
+      "ref": "3ad141dd8495"
+    },
+    {
+      "from": 37,
+      "n": 40,
+      "ref": "6853b451c0e4"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

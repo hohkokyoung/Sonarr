@@ -1,0 +1,187 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "874cb70b5b4d"
+    },
+    {
+      "ref": "b319742500f8"
+    },
+    {
+      "ref": "5ffe0126db6c"
+    },
+    {
+      "ref": "315ffa85d28e"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "9b62f22edb41",
+      "step": 1
+    },
+    {
+      "ref": "9b62f22edb41",
+      "step": 2
+    },
+    {
+      "ref": "41d99435c3e8",
+      "step": 6
+    },
+    {
+      "ref": "41d99435c3e8",
+      "step": 18
+    }
+  ],
+  "handled": [
+    {
+      "ref": "4b78a77b2fcc",
+      "step": 9
+    },
+    {
+      "ref": "8b57e8ea3fdb",
+      "step": 9
+    },
+    {
+      "ref": "5629cc6a3f2f",
+      "step": 9
+    },
+    {
+      "ref": "7fb95bde3bb0",
+      "step": 14
+    }
+  ],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-mediafileattributeservice-setfilepermissions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d1fcc89a62d7",
+      "step": 3
+    },
+    {
+      "ref": "b7ea424658ba",
+      "step": 4
+    }
+  ],
+  "name": "MediaFileAttributeService.SetFilePermissions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:32",
+    "code": "public void SetFilePermissions(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaFileAttributeService.SetFilePermissions(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9f223717c00e"
+    },
+    {
+      "n": 2,
+      "ref": "a9862a5e446b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "e1b9d85db9ac"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "1f0a7405e20d"
+    },
+    {
+      "n": 5,
+      "ref": "fac2ce7a4ff3"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9331dbcababf"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "c55127b9ef24"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "23b45b09a337"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "27eaa15b0851"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "9998e7a5dda7"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "b719c507df1f"
+    },
+    {
+      "from": 9,
+      "n": 12,
+      "ref": "2d9a40a7c4ba"
+    },
+    {
+      "from": 9,
+      "n": 13,
+      "ref": "1716d22634b6"
+    },
+    {
+      "from": 9,
+      "n": 14,
+      "ref": "ac4bfb2be09e"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "8c7e47d9831d"
+    },
+    {
+      "from": 9,
+      "n": 16,
+      "ref": "424412663df2"
+    },
+    {
+      "from": 9,
+      "n": 17,
+      "ref": "edd201b0a3e8"
+    },
+    {
+      "from": 5,
+      "n": 18,
+      "ref": "195c568cb0d9"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

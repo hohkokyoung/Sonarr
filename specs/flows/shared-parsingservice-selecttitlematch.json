@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-selecttitlematch",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ParsingService.SelectTitleMatch",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:718",
+    "code": "private static Series SelectTitleMatch(List<Series> titleMatches, List<Series> ambiguousSeries)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.SelectTitleMatch(System.Collections.Generic.List{NzbDrone.Core.Tv.Series},System.Collections.Generic.List{NzbDrone.Core.Tv.Series})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7648e1dda659"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

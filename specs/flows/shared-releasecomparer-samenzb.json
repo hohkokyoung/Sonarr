@@ -1,0 +1,58 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-releasecomparer-samenzb",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2445ba2d77cb",
+      "step": 2
+    }
+  ],
+  "name": "ReleaseComparer.SameNzb",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ReleaseComparer.cs:9",
+    "code": "public static bool SameNzb(ReleaseComparerModel item, ReleaseInfo release)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ReleaseComparer.SameNzb(NzbDrone.Core.Parser.Model.ReleaseComparerModel,NzbDrone.Core.Parser.Model.ReleaseInfo)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9d87617ce429"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "446cffeb7a05"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

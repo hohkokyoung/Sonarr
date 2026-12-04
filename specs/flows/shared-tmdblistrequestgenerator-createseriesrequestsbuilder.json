@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Tmdb/List",
+  "id": "shared-tmdblistrequestgenerator-createseriesrequestsbuilder",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ec722e74aecf",
+      "step": 1
+    },
+    {
+      "ref": "9f422e71df2c",
+      "step": 2
+    },
+    {
+      "ref": "0a8d7de20c79",
+      "step": 3
+    }
+  ],
+  "name": "TmdbListRequestGenerator.CreateSeriesRequestsBuilder",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:26",
+    "code": "private HttpRequestBuilder CreateSeriesRequestsBuilder()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.List.TmdbListRequestGenerator.CreateSeriesRequestsBuilder",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0553e884ea88"
+    },
+    {
+      "n": 2,
+      "ref": "8eb655e26a39"
+    },
+    {
+      "n": 3,
+      "ref": "ab1d7033afef"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

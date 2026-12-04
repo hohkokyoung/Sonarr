@@ -1,0 +1,83 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "39d7ed59aa92",
+      "step": 1
+    },
+    {
+      "ref": "468e2c8b6891",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-getdownloadurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a0c458aaf4d5",
+      "step": 5
+    }
+  ],
+  "name": "RssParser.GetDownloadUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:206",
+    "code": "protected virtual string GetDownloadUrl(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.GetDownloadUrl(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "98e50e1da370"
+    },
+    {
+      "n": 2,
+      "ref": "2720e9f71559"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 3,
+      "ref": "b532e3f43ace"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "1f1ddf2e478b"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "5e2f990cb7bf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies",
+  "id": "shared-downloadstationtaskproxyv1-gettasks",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "70659440bcc4",
+      "step": 1
+    },
+    {
+      "ref": "d1ea01acaa23",
+      "step": 2
+    },
+    {
+      "ref": "b81412dba993",
+      "step": 3
+    }
+  ],
+  "name": "DownloadStationTaskProxyV1.GetTasks",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:51",
+    "code": "public IEnumerable<DownloadStationTask> GetTasks(DownloadStationSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DownloadStationTaskProxyV1.GetTasks(NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b808abaf4104"
+    },
+    {
+      "n": 2,
+      "ref": "123c0b562c0b"
+    },
+    {
+      "n": 3,
+      "ref": "5f609b5947e7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

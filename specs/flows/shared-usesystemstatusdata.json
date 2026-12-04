@@ -1,0 +1,73 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/System/Status",
+  "id": "shared-usesystemstatusdata",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "9a6f6bc229a1",
+      "step": 5
+    }
+  ],
+  "name": "useSystemStatusData",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/System/Status/useSystemStatus.ts:20",
+    "code": "export const useSystemStatusData = () => {",
+    "point": "ts|frontend/src/System/Status/useSystemStatus.ts#useSystemStatusData",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "62f4441ee96f"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "b7ee7e4354a2"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "2cc975af5560"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "b0703b8c248c"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "8eb4a2e31ace"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

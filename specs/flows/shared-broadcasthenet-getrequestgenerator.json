@@ -1,0 +1,68 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/BroadcastheNet",
+  "id": "shared-broadcasthenet-getrequestgenerator",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5a3049ac50b6",
+      "step": 4
+    }
+  ],
+  "name": "BroadcastheNet.GetRequestGenerator",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNet.cs:25",
+    "code": "public override IIndexerRequestGenerator GetRequestGenerator()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.BroadcastheNet.BroadcastheNet.GetRequestGenerator",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "91f6a52b3d81"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "99703e4b0124"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "794c53e2fad9"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "32030ef13c82"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,107 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "4abbc50e0f84"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "cd350694dcf9"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Aria2",
+  "id": "shared-aria2proxy-executerequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2ca389339cf8",
+      "step": 1
+    },
+    {
+      "ref": "48a6cbf5f085",
+      "step": 5
+    }
+  ],
+  "name": "Aria2Proxy.ExecuteRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:169",
+          "code": "faultElement != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:154",
+    "code": "private XDocument ExecuteRequest(Aria2Settings settings, string methodName, params object[] args)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Aria2.Aria2Proxy.ExecuteRequest(NzbDrone.Core.Download.Clients.Aria2.Aria2Settings,System.String,System.Object[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c3ab62b51864"
+    },
+    {
+      "n": 2,
+      "ref": "459ca4a2d972"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "5c56abbd63db"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "3618c2a8e629"
+    },
+    {
+      "n": 5,
+      "ref": "b3d760fdeded"
+    },
+    {
+      "n": 6,
+      "ref": "195716d35b5c"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "1fd38ec66826",
+      "step": 6
+    }
+  ],
+  "version": 8
+}

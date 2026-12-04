@@ -1,0 +1,257 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:82",
+    "code": "public class ConfigFileProvider : IConfigFileProvider",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [
+    {
+      "ref": "a6369dd65680"
+    },
+    {
+      "ref": "af1d498652f9"
+    },
+    {
+      "ref": "827991fc3eae"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "bc8c45c9ca8b",
+      "step": 3
+    },
+    {
+      "ref": "391c80bc2ddf",
+      "step": 3
+    },
+    {
+      "ref": "d6f01960f2e2",
+      "step": 3
+    },
+    {
+      "ref": "cacbcd4ba53e",
+      "step": 3
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Configuration",
+  "id": "job-configfileprovider-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [
+    {
+      "ref": "747646a382ca",
+      "step": 4
+    },
+    {
+      "ref": "b577dd780ad2",
+      "step": 5
+    },
+    {
+      "ref": "a644149d4a6b",
+      "step": 6
+    },
+    {
+      "ref": "dafb5bf4e97f",
+      "step": 7
+    },
+    {
+      "ref": "e6d98cec5b5f",
+      "step": 8
+    },
+    {
+      "ref": "1981d29e320c",
+      "step": 11
+    },
+    {
+      "ref": "9bd9de2860b4",
+      "step": 12
+    }
+  ],
+  "name": "NzbDrone.Core.Configuration.ResetApiKeyCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:482",
+          "code": "contents.All(char.IsControl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:490",
+          "code": "config.Count != 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:482",
+          "code": "contents.All(char.IsControl)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477",
+          "code": "contents.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473",
+          "code": "_diskProvider.FileExists(_configFile)",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:504",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 4,
+      "name": "throws InvalidConfigFileException (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:82",
+    "code": "public class ConfigFileProvider : IConfigFileProvider",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Configuration.ConfigFileProvider.Execute(NzbDrone.Core.Configuration.ResetApiKeyCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:82)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "89d66cf6309f"
+    },
+    {
+      "n": 2,
+      "ref": "150ba24e5eb6"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "0704b868fcae"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "2e596f952b37"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "4ae61c4f5dad"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "f32d3079fa71"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "1293a86a11da"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "920ca32c3103"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "d339ff43c1b5"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "8869626e6251"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "12a351a6a1bf"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "d82b706e83ae"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "68dfa04fb9fc"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

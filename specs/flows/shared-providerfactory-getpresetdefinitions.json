@@ -1,0 +1,68 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "1c51e8804e90",
+      "step": 1
+    },
+    {
+      "ref": "ea0f8da7b500",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider",
+  "id": "shared-providerfactory-getpresetdefinitions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ProviderFactory.GetPresetDefinitions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:67",
+    "code": "public virtual IEnumerable<TProviderDefinition> GetPresetDefinitions(TProviderDefinition providerDefinition)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.ProviderFactory`2.GetPresetDefinitions(`1)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "3827e984ee0c"
+    },
+    {
+      "n": 2,
+      "ref": "ecd560da7e82"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 3,
+      "ref": "11d466c09e9f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

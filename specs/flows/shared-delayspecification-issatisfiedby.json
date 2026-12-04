@@ -1,0 +1,206 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications/RssSync",
+  "id": "shared-delayspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "1a5ba4e8f69b",
+      "step": 1
+    },
+    {
+      "ref": "402ab5e8f0bd",
+      "step": 3
+    },
+    {
+      "ref": "29fb5dd0c924",
+      "step": 4
+    },
+    {
+      "ref": "40d3b5cf38bb",
+      "step": 7
+    },
+    {
+      "ref": "33985d5834b0",
+      "step": 9
+    },
+    {
+      "ref": "a7019bcff04d",
+      "step": 17
+    },
+    {
+      "ref": "788062bf5400",
+      "step": 20
+    },
+    {
+      "ref": "47c5a7122105",
+      "step": 21
+    },
+    {
+      "ref": "1222a94f43f6",
+      "step": 24
+    },
+    {
+      "ref": "def800ac5770",
+      "step": 25
+    },
+    {
+      "ref": "497f623d03ad",
+      "step": 26
+    }
+  ],
+  "name": "DelaySpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:32",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.RssSync.DelaySpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "05924ee1b600"
+    },
+    {
+      "n": 2,
+      "ref": "8855da3c2e48"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "cecbf8c2064a"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "82c4ed590c10"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "cf6ccd0da3be"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "ce30f7080b49"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "cca7bccf89a2"
+    },
+    {
+      "n": 8,
+      "ref": "965e40e75e23"
+    },
+    {
+      "n": 9,
+      "ref": "704b725abb87"
+    },
+    {
+      "n": 10,
+      "ref": "34259e1d7396"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "2ae999d48292"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "1238f3c4bf84"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "878040b1dfa5"
+    },
+    {
+      "from": 11,
+      "n": 14,
+      "ref": "a9c3b445a4f6",
+      "sameAs": 12
+    },
+    {
+      "from": 11,
+      "n": 15,
+      "ref": "47bd765a0768"
+    },
+    {
+      "n": 16,
+      "ref": "673307fac23b"
+    },
+    {
+      "n": 17,
+      "ref": "15d40cdf6050"
+    },
+    {
+      "n": 18,
+      "ref": "4fac560579db"
+    },
+    {
+      "n": 19,
+      "ref": "17086116ae67",
+      "sameAs": 10
+    },
+    {
+      "n": 20,
+      "ref": "d0d1b800fd06"
+    },
+    {
+      "n": 21,
+      "ref": "c6a20de3cdda"
+    },
+    {
+      "n": 22,
+      "ref": "44e080903dd2"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "f8c18351e0d9"
+    },
+    {
+      "n": 24,
+      "ref": "8a590a4bb893"
+    },
+    {
+      "n": 25,
+      "ref": "9174ca363db6"
+    },
+    {
+      "n": 26,
+      "ref": "5555e068a746"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

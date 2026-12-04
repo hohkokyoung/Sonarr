@@ -1,0 +1,168 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Authentication/InitialUserService.cs:46",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Authentication",
+  "id": "handler-initialuserservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "93da62ad8223",
+      "step": 6
+    },
+    {
+      "ref": "2de28def725f",
+      "step": 7
+    },
+    {
+      "ref": "535b49268b53",
+      "step": 8
+    },
+    {
+      "ref": "535b49268b53",
+      "step": 9
+    },
+    {
+      "ref": "9ee710e8bcc3",
+      "step": 16
+    },
+    {
+      "ref": "63689e5d6400",
+      "step": 17
+    }
+  ],
+  "name": "InitialUserService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Authentication/InitialUserService.cs:46",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Authentication.InitialUserService.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2027e271d56d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5270e713395d"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d0a9493d80c7"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "e1a1c0c9ea11"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d4a739bd25c3"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "c16e7712dab2"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "4f11e95082d4"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "2cc02aaf59db"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "2cc02aaf59db"
+    },
+    {
+      "from": 4,
+      "n": 10,
+      "ref": "49ee1da9fc11"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "ed7a803ec51f"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "51852348f6c4"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "dd1fcf8ad5a0"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "0a2b9113db2d"
+    },
+    {
+      "from": 10,
+      "n": 15,
+      "ref": "37ed7e67e7b7"
+    },
+    {
+      "from": 1,
+      "n": 16,
+      "ref": "6fccb676de24"
+    },
+    {
+      "from": 1,
+      "n": 17,
+      "ref": "17a4aca2a1c8"
+    },
+    {
+      "from": 1,
+      "n": 18,
+      "ref": "c1d20e4570b5"
+    },
+    {
+      "from": 1,
+      "n": 19,
+      "ref": "6658187b3c7e",
+      "sameAs": 10
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

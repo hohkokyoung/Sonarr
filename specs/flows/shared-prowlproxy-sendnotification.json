@@ -1,0 +1,183 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "00638d3d78fd"
+    },
+    {
+      "ref": "fc3b348730c1"
+    },
+    {
+      "ref": "0cf6ee81aef4"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Prowl",
+  "id": "shared-prowlproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "eb034460f1f1",
+      "step": 1
+    },
+    {
+      "ref": "eb034460f1f1",
+      "step": 2
+    },
+    {
+      "ref": "eb034460f1f1",
+      "step": 3
+    },
+    {
+      "ref": "eb034460f1f1",
+      "step": 4
+    },
+    {
+      "ref": "eb034460f1f1",
+      "step": 5
+    },
+    {
+      "ref": "38928c43be8b",
+      "step": 6
+    },
+    {
+      "ref": "23d195af3eae",
+      "step": 7
+    },
+    {
+      "ref": "2c971c5fda2b",
+      "step": 8
+    }
+  ],
+  "name": "ProwlProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:50",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:48",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ProwlException (src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:53)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:50",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:48",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ProwlException (src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:56)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:58",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ProwlException (src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:60)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:32",
+    "code": "public void SendNotification(string title, string message, ProwlSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Prowl.ProwlProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Prowl.ProwlSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7440d018ee67"
+    },
+    {
+      "n": 2,
+      "ref": "7440d018ee67"
+    },
+    {
+      "n": 3,
+      "ref": "7440d018ee67"
+    },
+    {
+      "n": 4,
+      "ref": "7440d018ee67"
+    },
+    {
+      "n": 5,
+      "ref": "7440d018ee67"
+    },
+    {
+      "n": 6,
+      "ref": "4775f42be54c"
+    },
+    {
+      "n": 7,
+      "ref": "64d74daa8acd"
+    },
+    {
+      "n": 8,
+      "ref": "3348fbebcfdc"
+    },
+    {
+      "n": 9,
+      "ref": "ad6c5bb8d95c"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "384938776cf7",
+      "step": 9
+    }
+  ],
+  "version": 8
+}

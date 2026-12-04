@@ -1,0 +1,108 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getdownloadurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8dc2eb360e29",
+      "step": 6
+    },
+    {
+      "ref": "a0c458aaf4d5",
+      "step": 9
+    }
+  ],
+  "name": "TorznabRssParser.GetDownloadUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:145",
+    "code": "protected override string GetDownloadUrl(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetDownloadUrl(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b532e3f43ace"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "7f20554536ce"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "aedee88b6b2b"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "f7a27e8d270a"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "9c47e0cdc1b1"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "00ce5517b251"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "90345bde113e"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "acaa72dad210"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "5e2f990cb7bf"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "b3f72d334e5e",
+      "sameAs": 8
+    },
+    {
+      "n": 11,
+      "ref": "1f1ddf2e478b",
+      "sameAs": 8
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

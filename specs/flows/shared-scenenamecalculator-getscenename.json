@@ -1,0 +1,128 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport",
+  "id": "shared-scenenamecalculator-getscenename",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "603b7e589d0f",
+      "step": 1
+    },
+    {
+      "ref": "8f84c18198bd",
+      "step": 3
+    },
+    {
+      "ref": "737c245f1d05",
+      "step": 4
+    },
+    {
+      "ref": "c618e371a43b",
+      "step": 5
+    },
+    {
+      "ref": "94be6bb502b7",
+      "step": 6
+    },
+    {
+      "ref": "b8e63ca48600",
+      "step": 7
+    },
+    {
+      "ref": "05e46602f063",
+      "step": 9
+    },
+    {
+      "ref": "6b0dac5dbf59",
+      "step": 10
+    }
+  ],
+  "name": "SceneNameCalculator.GetSceneName",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/SceneNameCalculator.cs:10",
+    "code": "public static string GetSceneName(LocalEpisode localEpisode)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.SceneNameCalculator.GetSceneName(NzbDrone.Core.Parser.Model.LocalEpisode)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2c9e26567d8a"
+    },
+    {
+      "n": 2,
+      "ref": "8dae0dbb2707"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "590b2003c23b"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "c92bd7e18d42"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "cfbea68d4f98"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "21b64ebbba48"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "4298cae4e8e9"
+    },
+    {
+      "n": 8,
+      "ref": "3e54303575e9"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "8e819069130c"
+    },
+    {
+      "n": 10,
+      "ref": "53566771eb03"
+    },
+    {
+      "n": 11,
+      "ref": "fffbfc303e32",
+      "sameAs": 8
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

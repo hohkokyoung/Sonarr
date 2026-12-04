@@ -1,0 +1,616 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fc984a3fc527",
+      "step": 25
+    },
+    {
+      "ref": "0862fe585b2e",
+      "step": 39
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "4e0d60c00780",
+      "step": 9
+    },
+    {
+      "ref": "b06847729bd0",
+      "step": 10
+    },
+    {
+      "ref": "d827e7253dd0",
+      "step": 12
+    },
+    {
+      "ref": "b6d376172791",
+      "step": 14
+    },
+    {
+      "ref": "fe477133e561",
+      "step": 16
+    },
+    {
+      "ref": "79f420dba3ad",
+      "step": 18
+    },
+    {
+      "ref": "f547ee4f5685",
+      "step": 43
+    },
+    {
+      "ref": "a96248efa3dd",
+      "step": 44
+    },
+    {
+      "ref": "f47a29c2b9d0",
+      "step": 45
+    },
+    {
+      "ref": "3844cddcdcf9",
+      "step": 46
+    },
+    {
+      "ref": "d7d4337235c9",
+      "step": 59
+    },
+    {
+      "ref": "62bb72e7c0b6",
+      "step": 61
+    },
+    {
+      "ref": "a7278d162e07",
+      "step": 63
+    },
+    {
+      "ref": "04178b253330",
+      "step": 65
+    },
+    {
+      "ref": "d58750a5f070",
+      "step": 67
+    }
+  ],
+  "handled": [],
+  "home": "src/Sonarr.Http/REST",
+  "id": "shared-restcontrollerwithsignalr-broadcastresourcechange--sonarr-api-v3-providercontrollerbase",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f52c1bf80096",
+      "step": 1
+    },
+    {
+      "ref": "16234018c903",
+      "step": 4
+    },
+    {
+      "ref": "adfb3acb7a23",
+      "step": 20
+    },
+    {
+      "ref": "bc8b3a87226b",
+      "step": 21
+    },
+    {
+      "ref": "537bc98970fd",
+      "step": 27
+    },
+    {
+      "ref": "7790f569332b",
+      "step": 28
+    },
+    {
+      "ref": "c79a922f7c01",
+      "step": 30
+    },
+    {
+      "ref": "2fc63ed257e1",
+      "step": 31
+    },
+    {
+      "ref": "03e3a419fcda",
+      "step": 33
+    },
+    {
+      "ref": "350da7c2eda5",
+      "step": 34
+    },
+    {
+      "ref": "af4b8d2f73be",
+      "step": 38
+    },
+    {
+      "ref": "f4386bc08826",
+      "step": 40
+    },
+    {
+      "ref": "a090a1d88d11",
+      "step": 41
+    },
+    {
+      "ref": "84ba5ab3c8f1",
+      "step": 69
+    }
+  ],
+  "name": "RestControllerWithSignalR.BroadcastResourceChange on ProviderControllerBase",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:56",
+          "code": "attribute == null && isRequired",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:59",
+          "code": "action == ModelAction.Deleted",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:54",
+          "code": "!_signalRBroadcaster.IsConnected",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentException (src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:256",
+          "code": "typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:218",
+          "code": "selectOptions.IsEnum",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:150",
+          "code": "fieldAttribute.SelectOptionsProviderAction.IsNotNullOrWhiteSpace()",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:148",
+          "code": "fieldAttribute.Type is FieldType.Select or FieldType.TagSelect",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:115",
+          "code": "propertyInfo.PropertyType.IsSimpleType()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:112",
+          "code": "foreach (var property in GetProperties(type))",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:59",
+          "code": "action == ModelAction.Deleted",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:54",
+          "code": "!_signalRBroadcaster.IsConnected",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NotSupportedException (src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52",
+    "code": "protected void BroadcastResourceChange(ModelAction action, int id)",
+    "point": "Sonarr.Http|M:Sonarr.Http.REST.RestControllerWithSignalR`2.BroadcastResourceChange(NzbDrone.Core.Datastore.Events.ModelAction,System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked for the flows that run it on ProviderControllerBase (D310)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "961bba7a4acb"
+    },
+    {
+      "n": 2,
+      "ref": "b4518e25323f"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "33f8c5ecf741"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "0fccdd798d76"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "8ca0c833110e"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "e4b065f83df5"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "29f5f867cfce"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "2b3710841c98"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "e5f95fd04d45"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "565ae6060f53"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "708e07646a58",
+      "sameAs": 9
+    },
+    {
+      "from": 6,
+      "n": 12,
+      "ref": "955367675b22"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "7bfdf6b01afc",
+      "sameAs": 9
+    },
+    {
+      "from": 6,
+      "n": 14,
+      "ref": "12b210f6d80a"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "672ed906fdc7",
+      "sameAs": 9
+    },
+    {
+      "from": 6,
+      "n": 16,
+      "ref": "77676fd62da8"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "840cfc0c831c",
+      "sameAs": 9
+    },
+    {
+      "from": 2,
+      "n": 18,
+      "ref": "30fc4f015925"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "3d6e22df2162"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "3f7814f16b70"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "b1a2bd843d42"
+    },
+    {
+      "from": 19,
+      "n": 22,
+      "ref": "8d5e434fe2c7"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "a74f26d49f60"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "9d908038f951"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "dc9527f2d65a"
+    },
+    {
+      "from": 23,
+      "n": 26,
+      "ref": "922c07d108aa"
+    },
+    {
+      "from": 23,
+      "n": 27,
+      "ref": "956db732549c"
+    },
+    {
+      "from": 23,
+      "n": 28,
+      "ref": "67740991ec5d"
+    },
+    {
+      "from": 23,
+      "n": 29,
+      "ref": "dc5488433cd9"
+    },
+    {
+      "from": 23,
+      "n": 30,
+      "ref": "777552aa0bc3"
+    },
+    {
+      "from": 23,
+      "n": 31,
+      "ref": "1af7270674cd"
+    },
+    {
+      "from": 23,
+      "n": 32,
+      "ref": "8b07ac826303",
+      "sameAs": 29
+    },
+    {
+      "from": 23,
+      "n": 33,
+      "ref": "883842bb3333"
+    },
+    {
+      "from": 23,
+      "n": 34,
+      "ref": "26fa530723d1"
+    },
+    {
+      "from": 23,
+      "n": 35,
+      "ref": "cce20f811f8b",
+      "sameAs": 29
+    },
+    {
+      "from": 23,
+      "n": 36,
+      "ref": "f5321c230df2"
+    },
+    {
+      "from": 23,
+      "n": 37,
+      "ref": "12f558b5f3d3"
+    },
+    {
+      "from": 23,
+      "n": 38,
+      "ref": "e22ad8dc9032"
+    },
+    {
+      "from": 23,
+      "n": 39,
+      "ref": "d95b08f795d8"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "7d07c6edd893"
+    },
+    {
+      "from": 39,
+      "n": 41,
+      "ref": "bd6ade250d7f"
+    },
+    {
+      "from": 39,
+      "n": 42,
+      "ref": "250915cf4703",
+      "sameAs": 29
+    },
+    {
+      "from": 39,
+      "n": 43,
+      "ref": "0f043be02fe4"
+    },
+    {
+      "from": 39,
+      "n": 44,
+      "ref": "30c154b82781"
+    },
+    {
+      "from": 39,
+      "n": 45,
+      "ref": "0427ec703d5c"
+    },
+    {
+      "from": 39,
+      "n": 46,
+      "ref": "889bf7ccb8c1"
+    },
+    {
+      "from": 23,
+      "n": 47,
+      "ref": "6428bb9a4f69",
+      "sameAs": 37
+    },
+    {
+      "from": 23,
+      "n": 48,
+      "ref": "a5b3136686fa"
+    },
+    {
+      "from": 48,
+      "n": 49,
+      "ref": "32b99b529155"
+    },
+    {
+      "from": 48,
+      "n": 50,
+      "ref": "47490ff616ac"
+    },
+    {
+      "from": 48,
+      "n": 51,
+      "ref": "3f092019bd14"
+    },
+    {
+      "from": 48,
+      "n": 52,
+      "ref": "bbe78ba9da48",
+      "sameAs": 49
+    },
+    {
+      "from": 48,
+      "n": 53,
+      "ref": "5aea09066dff",
+      "sameAs": 50
+    },
+    {
+      "from": 48,
+      "n": 54,
+      "ref": "77ede401ff75",
+      "sameAs": 51
+    },
+    {
+      "from": 48,
+      "n": 55,
+      "ref": "c4a32b2cfbed"
+    },
+    {
+      "from": 23,
+      "n": 56,
+      "ref": "85a821def8dc",
+      "sameAs": 36
+    },
+    {
+      "backTo": 23,
+      "from": 23,
+      "n": 57,
+      "ref": "a6109dfbacd0"
+    },
+    {
+      "from": 19,
+      "n": 58,
+      "ref": "3d0384f52087"
+    },
+    {
+      "from": 2,
+      "n": 59,
+      "ref": "207a47e69e11"
+    },
+    {
+      "from": 59,
+      "n": 60,
+      "ref": "c993b3e46995",
+      "sameAs": 18
+    },
+    {
+      "from": 2,
+      "n": 61,
+      "ref": "46aa509d0525"
+    },
+    {
+      "from": 61,
+      "n": 62,
+      "ref": "003d37719f84",
+      "sameAs": 18
+    },
+    {
+      "from": 2,
+      "n": 63,
+      "ref": "0eaa725039e7"
+    },
+    {
+      "from": 63,
+      "n": 64,
+      "ref": "e2f5b69f5586",
+      "sameAs": 18
+    },
+    {
+      "from": 2,
+      "n": 65,
+      "ref": "83d07a8f15ff"
+    },
+    {
+      "from": 65,
+      "n": 66,
+      "ref": "f84c161e67b7",
+      "sameAs": 18
+    },
+    {
+      "from": 2,
+      "n": 67,
+      "ref": "1b2ff94ab2ba"
+    },
+    {
+      "from": 67,
+      "n": 68,
+      "ref": "fb43f65468bc",
+      "sameAs": 18
+    },
+    {
+      "n": 69,
+      "ref": "de413903e9dc"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

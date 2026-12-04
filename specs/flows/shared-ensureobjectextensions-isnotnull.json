@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e033ba4bd1bc"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/EnsureThat",
+  "id": "shared-ensureobjectextensions-isnotnull",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EnsureObjectExtensions.IsNotNull",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/EnsureThat/EnsureObjectExtensions.cs:12",
+          "code": "param.Value == null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentNullException (src/NzbDrone.Common/EnsureThat/EnsureObjectExtensions.cs:14)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/EnsureThat/EnsureObjectExtensions.cs:9",
+    "code": "public static Param<T> IsNotNull<T>(this Param<T> param)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.EnsureThat.EnsureObjectExtensions.IsNotNull``1(NzbDrone.Common.EnsureThat.Param{``0})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f61c4e45149f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

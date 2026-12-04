@@ -1,0 +1,70 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore/Extensions",
+  "id": "shared-sqlbuilderextensions-groupby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "21574f614e6f",
+      "step": 1
+    },
+    {
+      "ref": "feb2fd042775",
+      "step": 4
+    }
+  ],
+  "name": "SqlBuilderExtensions.GroupBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:88",
+    "code": "public static SqlBuilder GroupBy<TModel>(this SqlBuilder builder, Expression<Func<TModel, object>> property)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.SqlBuilderExtensions.GroupBy``1(NzbDrone.Core.Datastore.SqlBuilder,System.Linq.Expressions.Expression{System.Func{``0,System.Object}})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e18cd91e72d5"
+    },
+    {
+      "n": 2,
+      "ref": "502e0a66a690"
+    },
+    {
+      "n": 3,
+      "ref": "82dcb0271286"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "38f3f1b01f98"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Extensions",
+  "id": "shared-xmlextensions-getstringvalue",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "XmlExtensions.GetStringValue",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:8",
+    "code": "public static string GetStringValue(this XElement element)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Extensions.XmlExtensions.GetStringValue(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "791782b327d1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,270 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Update/InstallUpdateService.cs:23",
+    "code": "public class InstallUpdateService : IExecute<ApplicationUpdateCommand>, IExecute<ApplicationUpdateCheckCommand>, IHandle<ApplicationStartingEvent>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "6a72f6207e13",
+      "step": 25
+    },
+    {
+      "ref": "65d54ef7e8d5",
+      "step": 25
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Update",
+  "id": "job-installupdateservice-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [
+    {
+      "ref": "739663eaca5c",
+      "step": 2
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 5
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 6
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 7
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 8
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 9
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 10
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 11
+    },
+    {
+      "ref": "609e18da3020",
+      "step": 12
+    },
+    {
+      "ref": "0324992ca633",
+      "step": 13
+    },
+    {
+      "ref": "8a4f463973ca",
+      "step": 14
+    },
+    {
+      "ref": "1a1e29f09715",
+      "step": 15
+    },
+    {
+      "ref": "d8249beb84e7",
+      "step": 16
+    },
+    {
+      "ref": "7d64d885537b",
+      "step": 17
+    },
+    {
+      "ref": "0ebdf18dd375",
+      "step": 19
+    },
+    {
+      "ref": "f01cee827d65",
+      "step": 20
+    },
+    {
+      "ref": "e9ffc2c33969",
+      "step": 21
+    },
+    {
+      "ref": "daf25a4f1cbc",
+      "step": 22
+    },
+    {
+      "ref": "40fe309501e0",
+      "step": 23
+    },
+    {
+      "ref": "8ca214b5180a",
+      "step": 24
+    },
+    {
+      "ref": "15429b455904",
+      "step": 25
+    }
+  ],
+  "name": "NzbDrone.Core.Update.Commands.ApplicationUpdateCheckCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Update/InstallUpdateService.cs:23",
+    "code": "public class InstallUpdateService : IExecute<ApplicationUpdateCommand>, IExecute<ApplicationUpdateCheckCommand>, IHandle<ApplicationStartingEvent>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Update.InstallUpdateService.Execute(NzbDrone.Core.Update.Commands.ApplicationUpdateCheckCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Update/InstallUpdateService.cs:23)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "576df9f86a53"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "01328e214a27"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "8fc1676e565e"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "e139851ec19c"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 10,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 11,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "804e9a572103"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "c045e2bc490a"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "f5115f614193"
+    },
+    {
+      "from": 4,
+      "n": 15,
+      "ref": "b652b24a5275"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "56d24ffa3a0d"
+    },
+    {
+      "from": 4,
+      "n": 17,
+      "ref": "2c641b227280"
+    },
+    {
+      "from": 4,
+      "n": 18,
+      "ref": "17e2bcdf8c87"
+    },
+    {
+      "from": 1,
+      "n": 19,
+      "ref": "8bd371a1a424"
+    },
+    {
+      "from": 1,
+      "n": 20,
+      "ref": "a1f70cc82fcd"
+    },
+    {
+      "from": 1,
+      "n": 21,
+      "ref": "65880e3c7db1"
+    },
+    {
+      "from": 1,
+      "n": 22,
+      "ref": "68631316bcdb"
+    },
+    {
+      "from": 1,
+      "n": 23,
+      "ref": "4ae03a3309ac"
+    },
+    {
+      "from": 1,
+      "n": 24,
+      "ref": "153b22545296"
+    },
+    {
+      "n": 25,
+      "ref": "f2d2f722bf9b"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b0f147052244",
+      "step": 18
+    }
+  ],
+  "version": 8
+}

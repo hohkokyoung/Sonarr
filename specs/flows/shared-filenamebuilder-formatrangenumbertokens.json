@@ -1,0 +1,64 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-formatrangenumbertokens",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "FileNameBuilder.FormatRangeNumberTokens",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:957",
+    "code": "private string FormatRangeNumberTokens(string seasonEpisodePattern, string formatPattern, List<Episode> episodes)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.FormatRangeNumberTokens(System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Tv.Episode})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "27e00af83e87"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "02ebe53f9ff3"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "68264fa91224"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "252aa38972f0",
+      "sameAs": 2
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

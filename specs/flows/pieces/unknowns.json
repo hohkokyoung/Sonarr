@@ -1,0 +1,727 @@
+{
+  "contract": "flow-pieces",
+  "kind": "unknowns",
+  "pieces": {
+    "00e06bd61d79": {
+      "at": "frontend/src/System/Backup/useBackups.ts:79",
+      "code": "const response = await fetch(",
+      "point": "",
+      "why": "HTTP POST to a URL built at runtime"
+    },
+    "0509b66b2656": {
+      "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:50",
+      "code": "httpResponse = _httpClient.Execute(request.HttpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRss.TorrentRssSettingsDetector.Detect(NzbDrone.Core.Indexers.TorrentRss.TorrentRssIndexerSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "06fe450e3fd9": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:488",
+      "code": "response = _httpClient.Execute(authLoginRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "0717c58a8571": {
+      "at": "src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Slack.SlackProxy.SendPayload(NzbDrone.Core.Notifications.Slack.Payloads.SlackPayload,NzbDrone.Core.Notifications.Slack.SlackSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "0859d373813e": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:35",
+      "code": "var response = _httpClient.Execute(request.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.IsApiSupported(NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "0d69a09ef8b7": {
+      "at": "frontend/src/Utilities/requestAction.js:37",
+      "code": "return createAjaxRequest(ajaxOptions).request;",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "0ee009c7d6f9": {
+      "at": "frontend/src/Settings/useProviderSettings.ts:78",
+      "code": "const result = useApiQuery<T[]>(options);",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "107133cb4040": {
+      "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabCapabilitiesProvider.cs:58",
+      "code": "response = _httpClient.Get(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Newznab.NewznabCapabilitiesProvider.FetchCapabilities(NzbDrone.Core.Indexers.Newznab.NewznabSettings)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "111a55e8fb73": {
+      "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:267",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.ExecuteRequest``1(NzbDrone.Common.Http.JsonRpcRequestBuilder,System.String,System.Object[])",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "12bee1afd775": {
+      "at": "src/NzbDrone.Core/Notifications/Notifiarr/NotifiarrProxy.cs:45",
+      "code": "_httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Notifiarr.NotifiarrProxy.ProcessNotification(NzbDrone.Core.Notifications.Webhook.WebhookPayload,NzbDrone.Core.Notifications.Notifiarr.NotifiarrSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "149fdbdca67c": {
+      "at": "src/NzbDrone.Core/Notifications/Discord/DiscordProxy.cs:37",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Discord.DiscordProxy.SendPayload(NzbDrone.Core.Notifications.Discord.Payloads.DiscordPayload,NzbDrone.Core.Notifications.Discord.DiscordSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "1fd38ec66826": {
+      "at": "src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Aria2.Aria2Proxy.ExecuteRequest(NzbDrone.Core.Download.Clients.Aria2.Aria2Settings,System.String,System.Object[])",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "1fd525a745fe": {
+      "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RTorrent.RTorrentProxy.ExecuteRequest(NzbDrone.Core.Download.Clients.RTorrent.RTorrentSettings,System.String,System.Object[])",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "218fc09802fc": {
+      "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Transmission.TransmissionProxy.ProcessRequest(System.String,System.Object,NzbDrone.Core.Download.Clients.Transmission.TransmissionSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "23d7a2f1afe8": {
+      "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:108",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Join.JoinProxy.SendNotification(System.String,System.String,System.Net.Http.HttpMethod,NzbDrone.Core.Notifications.Join.JoinSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "2d5a2ad66aa0": {
+      "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:108",
+      "code": "var response = _httpClient.Get<SimklSyncActivityResource>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Simkl.SimklImportBase`1.GetLastActivity",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "2e167645e5a3": {
+      "at": "frontend/src/Activity/History/useSeriesHistory.ts:10",
+      "code": "const { data, ...result } = useApiQuery<History[]>({",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "2e21d890ad6d": {
+      "at": "src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:54",
+      "code": "await _httpClient.DownloadFileAsync(url, nzbFile);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Pneumatic.Pneumatic.Download(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.Indexers.IIndexer)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "2fe452a9c732": {
+      "at": "src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:77",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.TmdbImportBase`1.StartOAuth(System.Collections.Generic.IDictionary{System.String,System.String})",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "307f0ae170d2": {
+      "at": "src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202",
+      "code": "return new ImportListResponse(request, _httpClient.Execute(request.HttpRequest));",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.HttpImportListBase`1.FetchImportListResponse(NzbDrone.Core.ImportLists.ImportListRequest)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "31c3074f7f7b": {
+      "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59",
+      "code": "var response = _httpClient.Execute(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Tribler.TriblerDownloadClientProxy.ProcessRequest``1(NzbDrone.Common.Http.HttpRequest)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "320946fe7ac7": {
+      "at": "src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150",
+      "code": "var response = _httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Emby.MediaBrowserProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequest)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "33ad49b2109f": {
+      "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:67",
+      "code": "var response = _httpClient.Get<XemResult<List<XemSceneTvdbMapping>>>(request).Resource;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Xem.XemProxy.GetSceneTvdbMappings(System.Int32)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "37237b6321ad": {
+      "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:225",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "37d538eb9cb7": {
+      "at": "src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79",
+      "code": "_httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Pushover.PushoverProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Pushover.PushoverSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "384938776cf7": {
+      "at": "src/NzbDrone.Core/Notifications/Prowl/ProwlProxy.cs:46",
+      "code": "_httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Prowl.ProwlProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Prowl.ProwlSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "385651382884": {
+      "at": "src/NzbDrone.Core/ImportLists/AniList/AniListImportBase.cs:90",
+      "code": "var response = _httpClient.Get<RefreshRequestResponse>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.AniList.AniListImportBase`1.CheckToken",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "3a663c58521e": {
+      "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:63",
+      "code": "var response = _httpClient.Get(request.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.GetVersion(NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "3f950db276ac": {
+      "at": "frontend/src/Utilities/Fetch/fetchJson.ts:56",
+      "code": "const response = await fetch(path, {",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "448090937980": {
+      "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146",
+      "code": "response = _httpClient.Execute(requestBuilder.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexProxy.ProcessRequest``1(NzbDrone.Common.Http.HttpRequestBuilder,System.Boolean,NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "48ebfa431f8f": {
+      "at": "src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27",
+      "code": "var response = _httpClient.Get(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Emby.MediaBrowserProxy.TestConnection(NzbDrone.Core.Notifications.Emby.MediaBrowserSettings)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "4b70e6cbfc9f": {
+      "at": "src/NzbDrone.Core/Update/InstallUpdateService.cs:126",
+      "code": "_httpClient.DownloadFile(updatePackage.Url, packageDestination);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Update.InstallUpdateService.InstallUpdate(NzbDrone.Core.Update.UpdatePackage)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "4bd9209a468f": {
+      "at": "src/NzbDrone.Core/Authentication/OidcDiscoveryService.cs:43",
+      "code": "var response = _httpClient.Get<OidcDiscoveryDocument>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Authentication.OidcDiscoveryService.IsDiscoverable(System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "4c1d45535979": {
+      "at": "src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60",
+      "code": "var response = _client.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.ProxyCheck.Check",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "4ca4103d9f07": {
+      "at": "src/NzbDrone.Core/Download/UsenetClientBase.cs:54",
+      "code": ".ExecuteAsync(static async (state, token) => await state._httpClient.GetAsync(state.request, token), (_httpClient, request))",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.UsenetClientBase`1.Download(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.Indexers.IIndexer)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "5209f60e15bb": {
+      "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151",
+      "code": "_httpClient.Post(itemRequest.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.RemoveTorrent(System.String,System.Boolean,NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "5741f8e41e57": {
+      "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Transmission.TransmissionProxy.ProcessRequest(System.String,System.Object,NzbDrone.Core.Download.Clients.Transmission.TransmissionSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "5f9f1bcb2178": {
+      "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276",
+      "code": "var response = _httpClient.Execute(authLoginRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Transmission.TransmissionProxy.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.Transmission.TransmissionSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "64a175eb5c36": {
+      "at": "frontend/src/App/appStore.ts:130",
+      "code": "await fetchJson({",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "659fde527c70": {
+      "at": "src/NzbDrone.Core/Notifications/Webhook/WebhookProxy.cs:51",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Webhook.WebhookProxy.SendWebhook(NzbDrone.Core.Notifications.Webhook.WebhookPayload,NzbDrone.Core.Notifications.Webhook.WebhookSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "664e4ee4fd0a": {
+      "at": "frontend/src/InteractiveSearch/useReleases.ts:501",
+      "code": "return queryClient.getQueryData(['/release', payload]) !== undefined;",
+      "point": "",
+      "why": "generated client call QueryClient.getQueryData() matched no backend endpoint by nswag naming"
+    },
+    "6658822023ce": {
+      "at": "src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107",
+      "code": "return _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Twitter.TwitterProxy.ExecuteRequest(NzbDrone.Common.Http.HttpRequest)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "6b00287be4da": {
+      "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:182",
+      "code": "var httpResponse = _httpClient.Post(itemRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.AddTorrentFromFile(System.String,System.Byte[],NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "6c306c64bcf5": {
+      "at": "src/NzbDrone.Core/MediaCover/MediaCoverService.cs:206",
+      "code": "_httpClient.DownloadFile(cover.RemoteUrl, fileName);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.MediaCover.MediaCoverService.DownloadCover(NzbDrone.Core.Tv.Series,NzbDrone.Core.MediaCover.MediaCover)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "6cb5c7c1f2ab": {
+      "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:262",
+      "code": "response = _httpClient.Execute(authLoginRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "6d1a97fdee23": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:432",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "6f73c0b78226": {
+      "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158",
+      "code": "var httpResponse = _httpClient.Post(itemRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.AddTorrentFromUrl(System.String,NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "73bacbea92c0": {
+      "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107",
+      "code": "var response = _httpClient.Get(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Sonarr.SonarrV3Proxy.Execute``1(System.String,NzbDrone.Core.ImportLists.Sonarr.SonarrSettings)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "75f4410648fc": {
+      "at": "src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72",
+      "code": "return assembly.GetExportedTypes().SingleOrDefault(c => c.Name.Equals(name, StringComparison.InvariantCultureIgnoreCase));",
+      "point": "",
+      "why": "reflection: Assembly.GetExportedTypes"
+    },
+    "77597651f51e": {
+      "at": "frontend/src/OAuth/useOAuth.ts:120",
+      "code": "return createAjaxRequest(ajaxOptions).request.then(",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "7993cdbf9421": {
+      "at": "src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:153",
+      "code": "var httpResponse = _httpClient.Get<List<ShowResource>>(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.MetadataSource.SkyHook.SkyHookProxy.SearchForNewSeries(System.String,NzbDrone.Core.Languages.Language)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "7b33d0131a33": {
+      "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.FreeboxDownload.FreeboxDownloadProxy.ProcessRequest``1(NzbDrone.Common.Http.HttpRequest,NzbDrone.Core.Download.Clients.FreeboxDownload.FreeboxDownloadSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "7c24d9ea6b65": {
+      "at": "src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Trakt.TraktProxy.MakeRequest(NzbDrone.Common.Http.HttpRequest)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "7e44d8483381": {
+      "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingProxy.cs:29",
+      "code": "return _httpClient.Get<List<SceneMapping>>(request).Resource;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Scene.SceneMappingProxy.Fetch",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "7eea75733cb4": {
+      "at": "src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListImport.cs:100",
+      "code": "var httpResp = _httpClient.Get<MyAnimeListAuthToken>(httpReq);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.MyAnimeList.MyAnimeListImport.RefreshToken",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "8146dc983a53": {
+      "at": "src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69",
+      "code": "_httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Telegram.TelegramProxy.SendNotification(System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Notifications.NotificationMetadataLink},NzbDrone.Core.Notifications.Telegram.TelegramSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "8283765a340e": {
+      "at": "src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Pushcut.PushcutProxy.SendNotification(System.String,System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Notifications.NotificationMetadataLink},NzbDrone.Core.Notifications.Pushcut.PushcutSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "837fa05f3342": {
+      "at": "src/NzbDrone.Core/Notifications/Email/Email.cs:159",
+      "code": "client.Connect(settings.Server, settings.Port, serverOption);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Email.Email.Send(MimeKit.MimeMessage,NzbDrone.Core.Notifications.Email.EmailSettings)",
+      "why": "outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime"
+    },
+    "8571461fe636": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:310",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "8611b62d1b43": {
+      "at": "src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.SendGrid.SendGridProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.SendGrid.SendGridSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "8965038c9cc8": {
+      "at": "src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:477",
+      "code": "_httpClient.DownloadFile(image.Url, fullPath);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Metadata.MetadataService.DownloadImage(NzbDrone.Core.Tv.Series,NzbDrone.Core.Extras.Metadata.Files.ImageFileResult)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "8e515ee027fc": {
+      "at": "src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:138",
+      "code": "var response = _httpClient.Get<RefreshRequestResponse>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Trakt.TraktImportBase`1.RefreshToken",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "8e5da38c6e2c": {
+      "at": "frontend/src/Settings/useProviderSettings.ts:111",
+      "code": "return fetchJson<T, T>({",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "8f6080b92ad6": {
+      "at": "src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Ntfy.NtfyProxy.SendNotification(System.String,System.String,NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Notifications.Ntfy.NtfySettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "92656e0c9c16": {
+      "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DiskStationProxyBase.ProcessRequest``1(NzbDrone.Common.Http.HttpRequestBuilder,System.String,NzbDrone.Core.Download.Clients.DownloadStation.DiskStationApi,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "92b571b85ec4": {
+      "at": "frontend/src/Helpers/Hooks/useApiMutation.ts:59",
+      "code": "return fetchJson<T, TData>({",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "94ce322e0bb6": {
+      "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:317",
+      "code": "var response = _httpClient.Execute(authLoginRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.AuthenticateClient(NzbDrone.Common.Http.JsonRpcRequestBuilder,NzbDrone.Core.Download.Clients.Deluge.DelugeSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "960e4fe37d4a": {
+      "at": "src/Sonarr.Api.V5/Commands/CommandController.cs:73",
+      "code": "var trackedCommand = _commandQueueManager.Push(command, commandResource.Priority, CommandTrigger.Manual);",
+      "point": "",
+      "why": "queues work through IManageCommandQueue.Push whose type is known only at runtime: command"
+    },
+    "9e3db2ddc852": {
+      "at": "frontend/src/Settings/useSettings.ts:29",
+      "code": "const { mutate, isPending, error } = useApiMutation<T, T>({",
+      "point": "",
+      "why": "HTTP PUT to a URL built at runtime"
+    },
+    "9e47a8673e70": {
+      "at": "src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360",
+      "code": "var response = await _httpClient.ExecuteAsync(request.HttpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.HttpIndexerBase`1.FetchIndexerResponse(NzbDrone.Core.Indexers.IndexerRequest)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "a7707d7d4c77": {
+      "at": "src/NzbDrone.Core/MetadataSource/SkyHook/SkyHookProxy.cs:54",
+      "code": "var httpResponse = _httpClient.Get<ShowResource>(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.MetadataSource.SkyHook.SkyHookProxy.GetSeriesInfo(System.Int32,NzbDrone.Core.Languages.Language,System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "ab89695d659a": {
+      "at": "src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:205",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.PushBullet.PushBulletProxy.SendNotification(System.String,System.String,NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Notifications.PushBullet.PushBulletSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "ac198205d147": {
+      "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85",
+      "code": "response = _httpClient.Execute(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Hadouken.HadoukenProxy.ProcessRequest``1(NzbDrone.Core.Download.Clients.Hadouken.HadoukenSettings,System.String,System.Object[])",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "acd48a7fb551": {
+      "at": "src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:110",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.PushBullet.PushBulletProxy.GetDevices(NzbDrone.Core.Notifications.PushBullet.PushBulletSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "ae818babc222": {
+      "at": "src/NzbDrone.Core/Download/TorrentClientBase.cs:151",
+      "code": ".ExecuteAsync(static async (state, token) => await state._httpClient.GetAsync(state.request, token), (_httpClient, request))",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.TorrentClientBase`1.DownloadFromWebUrl(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.Indexers.IIndexer,System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "afd5d37000f1": {
+      "at": "src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:140",
+      "code": "var response = _httpClient.Get<T>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Emby.MediaBrowserProxy.ProcessGetRequest``1(NzbDrone.Common.Http.HttpRequest)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "b0f147052244": {
+      "at": "src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54",
+      "code": "var update = _httpClient.Get<UpdatePackageAvailable>(request.Build()).Resource;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Update.UpdatePackageProvider.GetLatestUpdate(System.String,System.Version)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "b0f802ea3dd8": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:320",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "b42d651dca95": {
+      "at": "src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Mailgun.MailgunProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Mailgun.MailgunSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "b451e94bc910": {
+      "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67",
+      "code": "return _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Flood.FloodProxy.HandleRequest(NzbDrone.Common.Http.HttpRequest,NzbDrone.Core.Download.Clients.Flood.FloodSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "b57f12103475": {
+      "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202",
+      "code": "var authResponse = _httpClient.Execute(authRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexProxy.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "b9216e6f0f88": {
+      "at": "src/NzbDrone.Core/Notifications/Simplepush/SimplepushProxy.cs:41",
+      "code": "_httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Simplepush.SimplepushProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Simplepush.SimplepushSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "b933e71531bc": {
+      "at": "src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63",
+      "code": "_httpClient.Post(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Signal.SignalProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Signal.SignalSettings)",
+      "why": "outside HTTP POST through IHttpClient: URL built at runtime"
+    },
+    "b9f86ac14869": {
+      "at": "src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60",
+      "code": "var response = _httpClient.Get<TraktUserSettingsResource>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Trakt.TraktProxy.GetUserName(System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "bd2a0bb877f3": {
+      "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:174",
+      "code": "var response = _httpClient.Get<RefreshRequestResponse>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Simkl.SimklImportBase`1.RefreshToken",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "bee7778b5aca": {
+      "at": "src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82",
+      "code": "return _httpClient.Get<TraktAuthRefreshResource>(request)?.Resource ?? null;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Trakt.TraktProxy.RefreshAuthToken(System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "c26c82725ccf": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:359",
+      "code": "response = _httpClient.Execute(authLoginRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "c347130ea358": {
+      "at": "src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:105",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.TmdbImportBase`1.GetOAuthToken(System.Collections.Generic.IDictionary{System.String,System.String})",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "c6032b2ae9b9": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:442",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "c7f574aec768": {
+      "at": "src/NzbDrone.Core/Update/UpdatePackageProvider.cs:86",
+      "code": "var updates = _httpClient.Get<List<UpdatePackage>>(request.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Update.UpdatePackageProvider.GetRecentUpdates(System.String,System.Version,System.Version)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "c8b523cb62e9": {
+      "at": "src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Gotify.GotifyProxy.SendNotification(NzbDrone.Core.Notifications.Gotify.GotifyMessage,NzbDrone.Core.Notifications.Gotify.GotifySettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "c9ad05a8d70b": {
+      "at": "src/NzbDrone.Core/MediaCover/CoverAlreadyExistsSpecification.cs:29",
+      "code": "var headers = _httpClient.Head(new HttpRequest(url)).Headers;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.MediaCover.CoverAlreadyExistsSpecification.AlreadyExists(System.String,System.String)",
+      "why": "outside HTTP HEAD through IHttpClient: URL built at runtime"
+    },
+    "ca21c21821b8": {
+      "at": "src/NzbDrone.Core/Notifications/Email/Email.cs:165",
+      "code": "client.Authenticate(settings.Username, settings.Password);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Email.Email.Send(MimeKit.MimeMessage,NzbDrone.Core.Notifications.Email.EmailSettings)",
+      "why": "outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime"
+    },
+    "ce4dcc756e2a": {
+      "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:82",
+      "code": "var response = _httpClient.Get(request.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.GetTorrents(NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "cee6a721ef48": {
+      "at": "src/NzbDrone.Core/Notifications/Email/Email.cs:170",
+      "code": "client.Send(email);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Email.Email.Send(MimeKit.MimeMessage,NzbDrone.Core.Notifications.Email.EmailSettings)",
+      "why": "outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime"
+    },
+    "d0b7be2bbae5": {
+      "at": "src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:147",
+      "code": "var response = _httpClient.Get<UserSettingsResponse>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Simkl.SimklImportBase`1.GetUserId(System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "d0e1e4be0d49": {
+      "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137",
+      "code": "response = _httpClient.Execute(requestBuilder.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexProxy.ProcessRequest``1(NzbDrone.Common.Http.HttpRequestBuilder,System.Boolean,NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "d4c5f9e61b4d": {
+      "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:47",
+      "code": "var response = _httpClient.Get<XemResult<List<string>>>(request).Resource;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Xem.XemProxy.GetXemSeriesIds",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "d74404670657": {
+      "at": "frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:121",
+      "code": "return fetchJson<DelayProfile[], void>({",
+      "point": "",
+      "why": "HTTP PUT to a URL built at runtime"
+    },
+    "daa284fed463": {
+      "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118",
+      "code": "response = _httpClient.Execute(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Plex.PlexTv.PlexTvProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "db1c52e94ab4": {
+      "at": "src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:81",
+      "code": "_httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Apprise.AppriseProxy.SendNotification(System.String,System.String,System.String,NzbDrone.Core.Notifications.Apprise.AppriseSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "dce6c94f668e": {
+      "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227",
+      "code": "response = _httpClient.Execute(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdProxy.ExecuteRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.Sabnzbd.SabnzbdSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "dec251d4c7b4": {
+      "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:81",
+      "code": "var response = _httpClient.Get<XemResult<Dictionary<int, List<JObject>>>>(request).Resource;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Xem.XemProxy.GetSceneTvdbNames",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "e0e36cac1327": {
+      "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58",
+      "code": "var target = Activator.CreateInstance(targetType);",
+      "point": "",
+      "why": "reflection: Activator.CreateInstance"
+    },
+    "e5e1a29216ab": {
+      "at": "src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127",
+      "code": "response = _httpClient.Execute(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Plex.Server.PlexServerProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "e8168c63e6a5": {
+      "at": "frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78",
+      "code": "} = useApiMutation<ImportListExclusion, ImportListExclusion>({",
+      "point": "",
+      "why": "HTTP POST to a URL built at runtime"
+    },
+    "e9050992bf90": {
+      "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:213",
+      "code": "response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "e9ed46f2cbb2": {
+      "at": "frontend/src/Helpers/Hooks/useApiQuery.ts:44",
+      "code": "fetchJson<Readonly<T>, unknown>({ ...requestOptions, signal }),",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "ec19d9402038": {
+      "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188",
+      "code": "var nonceResponse = _httpClient.Execute(nonceRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexProxy.AuthenticateClient(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexSettings,System.Boolean)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "ed850ab88b26": {
+      "at": "frontend/src/Settings/useSettings.ts:12",
+      "code": "const result = useApiQuery<T>({",
+      "point": "",
+      "why": "HTTP GET to a URL built at runtime"
+    },
+    "f0fc7c36e22a": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:36",
+      "code": "var response = _httpClient.Execute(request.Build());",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.IsApiSupported(NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "f3bf294d5ed5": {
+      "at": "src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:113",
+      "code": "var response = _httpClient.Get<UserSettingsResponse>(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Trakt.TraktImportBase`1.GetUserName(System.String)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "f4e5e0e6b74a": {
+      "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:405",
+      "code": "return _httpClient.Execute(requestWithApiKey).Content;",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.ProcessRequest(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "f50750a0b9f0": {
+      "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239",
+      "code": "response = _httpClient.Execute(httpRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Nzbget.NzbgetProxy.ProcessRequest``1(NzbDrone.Core.Download.Clients.Nzbget.NzbgetSettings,System.String,System.Object[])",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "f7873076f913": {
+      "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90",
+      "code": "var response = _httpClient.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Xbmc.XbmcJsonApiProxy.ProcessRequest(NzbDrone.Core.Notifications.Xbmc.XbmcSettings,System.String,System.Object[])",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "f9f162bc3bf6": {
+      "at": "src/NzbDrone.Core/DataAugmentation/DailySeries/DailySeriesDataProxy.cs:36",
+      "code": "var response = _httpClient.Get<List<DailySeries>>(dailySeriesRequest);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.DailySeries.DailySeriesDataProxy.GetDailySeriesIds",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    },
+    "fcbafea290c6": {
+      "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107",
+      "code": "using var responseMessage = await httpClient.SendAsync(requestMessage, HttpCompletionOption.ResponseHeadersRead, cts.Token);",
+      "point": "Sonarr.Common|M:NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.GetResponseAsync(NzbDrone.Common.Http.HttpRequest,System.Net.CookieContainer,System.Threading.CancellationToken)",
+      "why": "outside HTTP call through HttpClient.SendAsync: method and path not followed"
+    },
+    "fcbd8d63439a": {
+      "at": "src/NzbDrone.Core/HealthCheck/Checks/SystemTimeCheck.cs:32",
+      "code": "var response = _client.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.SystemTimeCheck.Check",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "fd19460dafc0": {
+      "at": "src/NzbDrone.Core/HealthCheck/ServerSideNotificationService.cs:45",
+      "code": "var response = _client.Execute(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.ServerSideNotificationService.Check",
+      "why": "outside HTTP ANY through IHttpClient: URL built at runtime"
+    },
+    "fd3424d966a1": {
+      "at": "src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76",
+      "code": "var response = _httpClient.Get(request);",
+      "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Custom.CustomImportProxy.Execute``1(NzbDrone.Core.ImportLists.Custom.CustomSettings)",
+      "why": "outside HTTP GET through IHttpClient: URL built at runtime"
+    }
+  },
+  "version": 8
+}

@@ -1,0 +1,286 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "9bc3ab205a1b",
+      "step": 1
+    },
+    {
+      "ref": "42288273fbec",
+      "step": 13
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DataAugmentation/Scene",
+  "id": "shared-scenemappingservice-findtvdbid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "089cc50717c6",
+      "step": 2
+    },
+    {
+      "ref": "ca44e00027a7",
+      "step": 16
+    },
+    {
+      "ref": "28e0435222ef",
+      "step": 18
+    },
+    {
+      "ref": "b653cd8d0c54",
+      "step": 19
+    },
+    {
+      "ref": "ac1fda9c0835",
+      "step": 22
+    },
+    {
+      "ref": "fb3bd197b636",
+      "step": 23
+    }
+  ],
+  "name": "SceneMappingService.FindTvdbId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:118",
+          "code": "distinctMappings.Count == 1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:113",
+          "code": "distinctMappings.Count == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:104",
+          "code": "mappings == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:97",
+          "code": "seriesTitle.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidSceneMappingException (src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:37",
+          "code": "IsExpired(ttl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:29",
+          "code": "_ttl.HasValue && _fetchFunc != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:97",
+          "code": "seriesTitle.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:73",
+    "code": "public int? FindTvdbId(string seriesTitle, string releaseTitle, int sceneSeasonNumber)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Scene.SceneMappingService.FindTvdbId(System.String,System.String,System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b00f24e585bf"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "e963f3fddcc7"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b9218149db1e"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "e819e21b4b9b"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "4c1ea596a24b"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "40567cc4cff2"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "e1d0cb3bf390",
+      "sameAs": 6
+    },
+    {
+      "from": 3,
+      "n": 9,
+      "ref": "29b612186e57"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "bd4f4e6bb8f8"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "bea49a7cce29"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "6bd719a80242"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "8c28e99286cf"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "ac929751dcb2",
+      "sameAs": 6
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "17cd12937c4a",
+      "sameAs": 7
+    },
+    {
+      "from": 3,
+      "n": 16,
+      "ref": "bc7de7a2d66d"
+    },
+    {
+      "from": 3,
+      "n": 17,
+      "ref": "c91f7ffba547"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "46634e4d5cc1"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "d655f7c04bde"
+    },
+    {
+      "from": 17,
+      "n": 20,
+      "ref": "9a3acf851e53"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "a09d46ca62b2"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "29dcc22a050b"
+    },
+    {
+      "from": 20,
+      "n": 23,
+      "ref": "444c2b5c5d1b"
+    },
+    {
+      "from": 20,
+      "n": 24,
+      "ref": "9b7a4f6d6883"
+    },
+    {
+      "from": 20,
+      "n": 25,
+      "ref": "cf0e6a4f1dbe",
+      "sameAs": 24
+    },
+    {
+      "from": 20,
+      "n": 26,
+      "ref": "e6360fcd6b14",
+      "sameAs": 24
+    },
+    {
+      "from": 3,
+      "n": 27,
+      "ref": "8c541bfc237e"
+    },
+    {
+      "from": 1,
+      "n": 28,
+      "ref": "08d0a0a2c690"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

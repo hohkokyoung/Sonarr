@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-indexerfactory-getpresetdefinitions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "IndexerFactory.GetPresetDefinitions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/IndexerFactory.cs:50",
+    "code": "public override IEnumerable<IndexerDefinition> GetPresetDefinitions(IndexerDefinition providerDefinition)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.IndexerFactory.GetPresetDefinitions(NzbDrone.Core.Indexers.IndexerDefinition)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "11d466c09e9f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "1fd7a9d75731"
+    },
+    {
+      "ref": "242197e2383e"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "5abfb8628976"
+    },
+    {
+      "ref": "e7161f342e61"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Plex",
+  "id": "shared-plexparser-preprocess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "PlexParser.PreProcess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:57",
+          "code": "importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:62",
+          "code": "importListResponse.HttpResponse.Headers.ContentType != null && importListResponse.HttpResponse.Headers.ContentType.Contains(\"text/json\") &&\n                importListResponse.HttpRequest.Headers.Accept != null && !importListResponse.HttpRequest.Headers.Accept.Contains(\"text/json\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:57",
+          "code": "importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:65)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Plex/PlexParser.cs:55",
+    "code": "protected virtual bool PreProcess(ImportListResponse importListResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Plex.PlexParser.PreProcess(NzbDrone.Core.ImportLists.ImportListResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,379 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "4ec5677f1a9d"
+    },
+    {
+      "ref": "9ef2de678817"
+    },
+    {
+      "ref": "dc8e1bdbf077"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "daa80c5ddf40"
+    },
+    {
+      "ref": "225c6f71873b",
+      "step": 1
+    },
+    {
+      "ref": "a631c2d401dd",
+      "step": 1
+    },
+    {
+      "ref": "1efcff373a68",
+      "step": 1
+    },
+    {
+      "ref": "4bf3b00b5b3b",
+      "step": 1
+    },
+    {
+      "ref": "7791501af679",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Join",
+  "id": "shared-joinproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ab8cf5304ac1",
+      "step": 2
+    },
+    {
+      "ref": "a293ffab4912",
+      "step": 3
+    },
+    {
+      "ref": "cacdac749be2",
+      "step": 4
+    },
+    {
+      "ref": "8a4d5fdf5173",
+      "step": 5
+    },
+    {
+      "ref": "ac988a50f4d4",
+      "step": 6
+    },
+    {
+      "ref": "24598b67d2f8",
+      "step": 7
+    },
+    {
+      "ref": "24598b67d2f8",
+      "step": 8
+    },
+    {
+      "ref": "24598b67d2f8",
+      "step": 9
+    },
+    {
+      "ref": "24598b67d2f8",
+      "step": 10
+    },
+    {
+      "ref": "24598b67d2f8",
+      "step": 11
+    },
+    {
+      "ref": "24598b67d2f8",
+      "step": 12
+    },
+    {
+      "ref": "ae305bd7a764",
+      "step": 13
+    },
+    {
+      "ref": "6c52fa37b650",
+      "step": 14
+    },
+    {
+      "ref": "13b8e1e9344b",
+      "step": 16
+    }
+  ],
+  "name": "JoinProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:42",
+          "code": "(JoinException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:45)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:116",
+          "code": "res.userAuthError",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:111",
+          "code": "res.success",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws JoinAuthException (src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:118)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:125",
+          "code": "res.errorMessage.Equals(\"No devices to send to\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:121",
+          "code": "res.errorMessage != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:116",
+          "code": "res.userAuthError",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:111",
+          "code": "res.success",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws JoinInvalidDeviceException (src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:127)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:134",
+          "code": "res.errorMessage.Equals(\"No device to send message to\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:125",
+          "code": "res.errorMessage.Equals(\"No devices to send to\")",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:121",
+          "code": "res.errorMessage != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:116",
+          "code": "res.userAuthError",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:111",
+          "code": "res.success",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws JoinAuthException (src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:136)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:134",
+          "code": "res.errorMessage.Equals(\"No device to send message to\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:125",
+          "code": "res.errorMessage.Equals(\"No devices to send to\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:121",
+          "code": "res.errorMessage != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:116",
+          "code": "res.userAuthError",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:111",
+          "code": "res.success",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws JoinException (src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:139)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:121",
+          "code": "res.errorMessage != null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:116",
+          "code": "res.userAuthError",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:111",
+          "code": "res.success",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws JoinException (src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:142)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Join/JoinProxy.cs:34",
+    "code": "public void SendNotification(string title, string message, JoinSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Join.JoinProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Join.JoinSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f2cf8cc083fb"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "bbc02b5aa145"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "61b73359c54d"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "ef7354204ae3"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "097e3fd8e1c4"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "f45e9dc9d7b3"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "b5d44d2c8239"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "b5d44d2c8239"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "b5d44d2c8239"
+    },
+    {
+      "from": 1,
+      "n": 10,
+      "ref": "b5d44d2c8239"
+    },
+    {
+      "from": 1,
+      "n": 11,
+      "ref": "b5d44d2c8239"
+    },
+    {
+      "from": 1,
+      "n": 12,
+      "ref": "b5d44d2c8239"
+    },
+    {
+      "from": 1,
+      "n": 13,
+      "ref": "78c58903a4e8"
+    },
+    {
+      "from": 1,
+      "n": 14,
+      "ref": "5e7c1274284b"
+    },
+    {
+      "from": 1,
+      "n": 15,
+      "ref": "a8fbd8921680"
+    },
+    {
+      "from": 1,
+      "n": 16,
+      "ref": "cddb50841a55"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "23d7a2f1afe8",
+      "step": 15
+    }
+  ],
+  "version": 8
+}

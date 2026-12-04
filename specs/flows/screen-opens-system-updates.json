@@ -1,0 +1,935 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [
+    "Alert",
+    "Button",
+    "ConfirmModal",
+    "ErrorBoundary",
+    "Icon",
+    "IconButton",
+    "InlineMarkdown",
+    "Label",
+    "Link",
+    "LoadingIndicator",
+    "Modal",
+    "ModalBody",
+    "ModalContent",
+    "ModalFooter",
+    "ModalHeader",
+    "PageContent",
+    "PageContentBody",
+    "PageHeading",
+    "Scroller",
+    "SpinnerButton",
+    "UpdateChanges"
+  ],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 19
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 19
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 25
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "a67c0671b29c",
+      "step": 65
+    },
+    {
+      "ref": "114b5f5b9910",
+      "step": 67
+    },
+    {
+      "ref": "41a6f8f36e6c",
+      "step": 75
+    },
+    {
+      "ref": "4ff9b2c0b844",
+      "step": 77
+    },
+    {
+      "ref": "fd04446a0f8f",
+      "step": 79
+    },
+    {
+      "ref": "4b592ef8e75f",
+      "step": 81
+    },
+    {
+      "ref": "7e33fb7b5659",
+      "step": 83
+    },
+    {
+      "ref": "abec87699689",
+      "step": 85
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/App",
+  "id": "screen-opens-system-updates",
+  "inputs": [],
+  "kind": "screen-opens",
+  "links": [
+    {
+      "ref": "9a6f6bc229a1",
+      "step": 9
+    },
+    {
+      "ref": "29da92462fe2",
+      "step": 11
+    },
+    {
+      "ref": "17e8e4658e06",
+      "step": 41
+    },
+    {
+      "ref": "17e8e4658e06",
+      "step": 42
+    },
+    {
+      "ref": "17e8e4658e06",
+      "step": 43
+    },
+    {
+      "ref": "17e8e4658e06",
+      "step": 44
+    },
+    {
+      "ref": "17e8e4658e06",
+      "step": 45
+    },
+    {
+      "ref": "adb5e38fa3ac",
+      "step": 46
+    },
+    {
+      "ref": "b08a59f9ac0a",
+      "step": 47
+    },
+    {
+      "ref": "b83b5c2e2da9",
+      "step": 48
+    },
+    {
+      "ref": "a00db27be085",
+      "step": 49
+    },
+    {
+      "ref": "2296679b0ea7",
+      "step": 50
+    },
+    {
+      "ref": "f80f357399ec",
+      "step": 51
+    },
+    {
+      "ref": "c6b3fc190e7d",
+      "step": 52
+    },
+    {
+      "ref": "0b1a8a9134a5",
+      "step": 71
+    },
+    {
+      "ref": "816b77f608df",
+      "step": 72
+    },
+    {
+      "ref": "706c72989b0f",
+      "step": 73
+    },
+    {
+      "ref": "7a199cf6dcd7",
+      "step": 74
+    },
+    {
+      "ref": "550e2ac35e75",
+      "step": 90
+    },
+    {
+      "ref": "366b2daaee2e",
+      "step": 91
+    },
+    {
+      "ref": "780be1f8a8ed",
+      "step": 92
+    },
+    {
+      "ref": "5c02d1b092c3",
+      "step": 93
+    },
+    {
+      "ref": "ea9ac3b44809",
+      "step": 95
+    },
+    {
+      "ref": "20b189818a15",
+      "step": 96
+    },
+    {
+      "ref": "096a3d7092d3",
+      "step": 97
+    },
+    {
+      "ref": "096a3d7092d3",
+      "step": 98
+    },
+    {
+      "ref": "c14ef584020c",
+      "step": 99
+    },
+    {
+      "ref": "59cb3a5215c6",
+      "step": 100
+    },
+    {
+      "ref": "d4aadd82b7a1",
+      "step": 101
+    },
+    {
+      "ref": "68c9cd87646b",
+      "step": 102
+    },
+    {
+      "ref": "8df41d4a7eae",
+      "step": 104
+    },
+    {
+      "ref": "c9c503ba893a",
+      "step": 105
+    },
+    {
+      "ref": "914d6c4169df",
+      "step": 106
+    },
+    {
+      "ref": "55ccae022170",
+      "step": 107
+    },
+    {
+      "ref": "df4e77528fab",
+      "step": 108
+    },
+    {
+      "ref": "920ef98919c7",
+      "step": 109
+    },
+    {
+      "ref": "f2821995b1d6",
+      "step": 110
+    },
+    {
+      "ref": "da5b4bf7f9a3",
+      "step": 111
+    },
+    {
+      "ref": "fa28e9e45629",
+      "step": 112
+    },
+    {
+      "ref": "9e4a994c15dc",
+      "step": 113
+    },
+    {
+      "ref": "50cd837c0220",
+      "step": 114
+    },
+    {
+      "ref": "8bd5d7223af1",
+      "step": 115
+    },
+    {
+      "ref": "d861096561e5",
+      "step": 116
+    }
+  ],
+  "name": "Updates (/system/updates)",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/App/AppRoutes.tsx:154",
+    "code": "<Route path=\"/system/updates\" element={<Updates />} />",
+    "point": "page:tsconfig.json|/system/updates",
+    "triggers": [
+      "/system/updates"
+    ],
+    "what": "the screen opens"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "63c353b9429c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "68a1b1eeaded"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "27c030b27d7b"
+    },
+    {
+      "n": 4,
+      "ref": "261a6f43d48e"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "62f4441ee96f"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "b7ee7e4354a2"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "2cc975af5560"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "b0703b8c248c"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "8eb4a2e31ace"
+    },
+    {
+      "n": 10,
+      "ref": "14352e436ddf"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "bf2ac107c3dc"
+    },
+    {
+      "n": 12,
+      "ref": "6635b2562e2d"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "0474d1213558"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "0c7e8e83ffef"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "7ad6abd2cbd4"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "c72718c97366"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 19,
+      "n": 22,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 19,
+      "n": 23,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 19,
+      "n": 24,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 17,
+      "n": 25,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 17,
+      "n": 26,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 17,
+      "n": 27,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 16,
+      "n": 28,
+      "ref": "bf123b69303d"
+    },
+    {
+      "from": 16,
+      "n": 29,
+      "ref": "b01fb3c0897b"
+    },
+    {
+      "from": 16,
+      "n": 30,
+      "ref": "b938705c3a35"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "0f1de75a2c48"
+    },
+    {
+      "n": 32,
+      "ref": "c270aa88d091"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "f9cd03171992"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "2b78ce78c87d"
+    },
+    {
+      "from": 34,
+      "n": 35,
+      "ref": "ae043518a9a0"
+    },
+    {
+      "from": 34,
+      "n": 36,
+      "ref": "2da12a8778c4"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "acc8289e9786"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "4dd6bc3da8d9"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "2a2ff575d198"
+    },
+    {
+      "from": 36,
+      "n": 40,
+      "ref": "0f32bed74888"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "ad9910fbee6c"
+    },
+    {
+      "from": 40,
+      "n": 42,
+      "ref": "ad9910fbee6c"
+    },
+    {
+      "from": 40,
+      "n": 43,
+      "ref": "ad9910fbee6c"
+    },
+    {
+      "from": 40,
+      "n": 44,
+      "ref": "ad9910fbee6c"
+    },
+    {
+      "from": 40,
+      "n": 45,
+      "ref": "ad9910fbee6c"
+    },
+    {
+      "from": 40,
+      "n": 46,
+      "ref": "86f420114d3f"
+    },
+    {
+      "from": 40,
+      "n": 47,
+      "ref": "b13583bb2413"
+    },
+    {
+      "from": 40,
+      "n": 48,
+      "ref": "572bdfe953c7"
+    },
+    {
+      "from": 40,
+      "n": 49,
+      "ref": "c948c2256b2d"
+    },
+    {
+      "from": 40,
+      "n": 50,
+      "ref": "b3440b23e03b"
+    },
+    {
+      "from": 40,
+      "n": 51,
+      "ref": "0756620cc83c"
+    },
+    {
+      "from": 40,
+      "n": 52,
+      "ref": "a9fe6127f545"
+    },
+    {
+      "from": 40,
+      "n": 53,
+      "ref": "4aad1f1c9573"
+    },
+    {
+      "from": 34,
+      "n": 54,
+      "ref": "1260c5ea8acd"
+    },
+    {
+      "from": 34,
+      "n": 55,
+      "ref": "fad6aa8c58f2"
+    },
+    {
+      "from": 55,
+      "n": 56,
+      "ref": "c0172cf32dea"
+    },
+    {
+      "from": 56,
+      "n": 57,
+      "ref": "a0853977c449"
+    },
+    {
+      "from": 34,
+      "n": 58,
+      "ref": "f7e869b12ae4"
+    },
+    {
+      "n": 59,
+      "ref": "65bdfb616c48"
+    },
+    {
+      "from": 59,
+      "n": 60,
+      "ref": "abd15e94f2c8"
+    },
+    {
+      "from": 60,
+      "n": 61,
+      "ref": "acad72dcc157"
+    },
+    {
+      "from": 61,
+      "n": 62,
+      "ref": "dbd609a284ac",
+      "sameAs": 17
+    },
+    {
+      "from": 61,
+      "n": 63,
+      "ref": "30ca34c5e507"
+    },
+    {
+      "from": 61,
+      "n": 64,
+      "ref": "b1d29aed28d9"
+    },
+    {
+      "from": 64,
+      "n": 65,
+      "ref": "331df3e6ac9f"
+    },
+    {
+      "from": 65,
+      "n": 66,
+      "ref": "b1b401bb92f9"
+    },
+    {
+      "from": 64,
+      "n": 67,
+      "ref": "018a49bc92d2"
+    },
+    {
+      "from": 67,
+      "n": 68,
+      "ref": "866e196c86fd"
+    },
+    {
+      "from": 67,
+      "n": 69,
+      "ref": "f7c4bcd2bbba"
+    },
+    {
+      "from": 69,
+      "n": 70,
+      "ref": "d0a9493d80c7"
+    },
+    {
+      "from": 67,
+      "n": 71,
+      "ref": "76c452d0c5fc"
+    },
+    {
+      "from": 67,
+      "n": 72,
+      "ref": "cdebf38a629a"
+    },
+    {
+      "from": 67,
+      "n": 73,
+      "ref": "464a1dc47fe6"
+    },
+    {
+      "from": 67,
+      "n": 74,
+      "ref": "956c74855463"
+    },
+    {
+      "from": 64,
+      "n": 75,
+      "ref": "e876c5cf41e8"
+    },
+    {
+      "from": 75,
+      "n": 76,
+      "ref": "92b52e69ad2c"
+    },
+    {
+      "from": 64,
+      "n": 77,
+      "ref": "a8b50026abf9"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "f631ac97556f"
+    },
+    {
+      "from": 64,
+      "n": 79,
+      "ref": "be146bc9ebbd"
+    },
+    {
+      "from": 79,
+      "n": 80,
+      "ref": "0596331d682b"
+    },
+    {
+      "from": 64,
+      "n": 81,
+      "ref": "75c644646e81"
+    },
+    {
+      "from": 81,
+      "n": 82,
+      "ref": "15659af19229"
+    },
+    {
+      "from": 64,
+      "n": 83,
+      "ref": "ea4fae231182"
+    },
+    {
+      "from": 83,
+      "n": 84,
+      "ref": "5bf26574c27e"
+    },
+    {
+      "from": 64,
+      "n": 85,
+      "ref": "b330c3b54343"
+    },
+    {
+      "from": 85,
+      "n": 86,
+      "ref": "d2468b6e20bb"
+    },
+    {
+      "n": 87,
+      "ref": "e79b07049b48"
+    },
+    {
+      "from": 87,
+      "n": 88,
+      "ref": "4fce8a68d63f"
+    },
+    {
+      "from": 87,
+      "n": 89,
+      "ref": "e02b0ec2a6b3"
+    },
+    {
+      "n": 90,
+      "ref": "9d5a9604d158"
+    },
+    {
+      "n": 91,
+      "ref": "9cb897a0dff6"
+    },
+    {
+      "n": 92,
+      "ref": "e7229139c730"
+    },
+    {
+      "n": 93,
+      "ref": "d558cc9ebd33"
+    },
+    {
+      "n": 94,
+      "ref": "f5f5a0844c5e"
+    },
+    {
+      "from": 94,
+      "n": 95,
+      "ref": "fab9d3fe4dc8"
+    },
+    {
+      "n": 96,
+      "ref": "82e1d9d06916"
+    },
+    {
+      "n": 97,
+      "ref": "c4d761f6741e"
+    },
+    {
+      "n": 98,
+      "ref": "c4d761f6741e"
+    },
+    {
+      "n": 99,
+      "ref": "db101647705d"
+    },
+    {
+      "n": 100,
+      "ref": "31e78ab5565a"
+    },
+    {
+      "n": 101,
+      "ref": "b706098eb44a"
+    },
+    {
+      "n": 102,
+      "ref": "2379a0715f71"
+    },
+    {
+      "n": 103,
+      "ref": "b8582ca2e108"
+    },
+    {
+      "n": 104,
+      "ref": "191ebb1f7179"
+    },
+    {
+      "n": 105,
+      "ref": "0504d743a043"
+    },
+    {
+      "n": 106,
+      "ref": "79aa98712576"
+    },
+    {
+      "n": 107,
+      "ref": "349d8da84a9b"
+    },
+    {
+      "n": 108,
+      "ref": "0cd5b7ff648d"
+    },
+    {
+      "n": 109,
+      "ref": "b0e0dba1c480"
+    },
+    {
+      "n": 110,
+      "ref": "c180670aa8a9"
+    },
+    {
+      "n": 111,
+      "ref": "e13224710eb3"
+    },
+    {
+      "n": 112,
+      "ref": "8c6222e17fc5"
+    },
+    {
+      "n": 113,
+      "ref": "268323035cdf"
+    },
+    {
+      "n": 114,
+      "ref": "a8a5aa70c523"
+    },
+    {
+      "n": 115,
+      "ref": "0f5878e40646"
+    },
+    {
+      "n": 116,
+      "ref": "cbad2e924ca4"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "c7f574aec768",
+      "step": 53
+    }
+  ],
+  "version": 8
+}

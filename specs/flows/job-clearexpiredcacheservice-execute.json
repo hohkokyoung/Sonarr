@@ -1,0 +1,91 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Caching/ClearExpiredCacheService.cs:6",
+    "code": "public class ClearExpiredCacheService : IExecute<ClearExpiredCacheCommand>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "e793ee2e8a7e",
+      "step": 2
+    },
+    {
+      "ref": "1f74dfb2cfcf",
+      "step": 5
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Caching",
+  "id": "job-clearexpiredcacheservice-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [
+    {
+      "ref": "ff8212073c80",
+      "step": 4
+    }
+  ],
+  "name": "NzbDrone.Core.Caching.ClearExpiredCacheCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Caching/ClearExpiredCacheService.cs:6",
+    "code": "public class ClearExpiredCacheService : IExecute<ClearExpiredCacheCommand>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Caching.ClearExpiredCacheService.Execute(NzbDrone.Core.Caching.ClearExpiredCacheCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Caching/ClearExpiredCacheService.cs:6)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "607eb6066cc6"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "b7ca2cf06761"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "7b31ea0f4466"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "a2ccc6200fe5"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "612151c4a8b9"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "ae604bf786a0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

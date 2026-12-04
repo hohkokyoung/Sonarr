@@ -1,0 +1,335 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [
+    {
+      "ref": "26fb967de330",
+      "step": 16
+    },
+    {
+      "ref": "14dc3e840524",
+      "step": 16
+    }
+  ],
+  "home": "src/NzbDrone.Core/ImportLists/Plex",
+  "id": "shared-plexlistrequestgenerator-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "de158cf15e20",
+      "step": 1
+    },
+    {
+      "ref": "08abb9921f75",
+      "step": 5
+    },
+    {
+      "ref": "59e714444a91",
+      "step": 8
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 9
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 10
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 11
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 12
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 13
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 14
+    },
+    {
+      "ref": "15e71fbd32c1",
+      "step": 15
+    },
+    {
+      "ref": "a0f5d6983582",
+      "step": 17
+    },
+    {
+      "ref": "5e37f6770607",
+      "step": 18
+    },
+    {
+      "ref": "627d52165234",
+      "step": 20
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 21
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 22
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 23
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 24
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 25
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 26
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 27
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 28
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 29
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 30
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 31
+    },
+    {
+      "ref": "2b7e0ae63c6b",
+      "step": 32
+    },
+    {
+      "ref": "040728ba81d2",
+      "step": 33
+    },
+    {
+      "ref": "bc1bf99f9ed4",
+      "step": 34
+    }
+  ],
+  "name": "PlexListRequestGenerator.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Plex/PlexListRequestGenerator.cs:21",
+    "code": "public virtual ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Plex.PlexListRequestGenerator.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1cfa93f39b91"
+    },
+    {
+      "n": 2,
+      "ref": "9bebe7c8e655"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "cce089960bbb"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "d57c059d1441"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "2112c50bb542"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "30a573625267"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "1bdd8a3f0237"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "cada3841f5bd"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 7,
+      "n": 13,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 7,
+      "n": 14,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 6,
+      "n": 15,
+      "ref": "4e23cb321a16"
+    },
+    {
+      "from": 6,
+      "n": 16,
+      "ref": "821050f0cdba"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "de453e792137"
+    },
+    {
+      "from": 16,
+      "n": 18,
+      "ref": "3f981192363c"
+    },
+    {
+      "from": 16,
+      "n": 19,
+      "ref": "e99450168832"
+    },
+    {
+      "from": 3,
+      "n": 20,
+      "ref": "50231f343cbf"
+    },
+    {
+      "from": 3,
+      "n": 21,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 22,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 23,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 24,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 25,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 26,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 27,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 28,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 29,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 30,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 31,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 32,
+      "ref": "ca463953669b"
+    },
+    {
+      "from": 3,
+      "n": 33,
+      "ref": "5d3f793e8280"
+    },
+    {
+      "from": 3,
+      "n": 34,
+      "ref": "31bb891d3115"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "daa284fed463",
+      "step": 19
+    }
+  ],
+  "version": 8
+}

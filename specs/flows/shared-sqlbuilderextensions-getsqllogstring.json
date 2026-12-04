@@ -1,0 +1,87 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore/Extensions",
+  "id": "shared-sqlbuilderextensions-getsqllogstring",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "44f94c6316bf",
+      "step": 8
+    }
+  ],
+  "name": "SqlBuilderExtensions.GetSqlLogString",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:128",
+    "code": "public static string GetSqlLogString(string sql, object paramsObject)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.SqlBuilderExtensions.GetSqlLogString(System.String,System.Object)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "39bbd2093fc5"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "7ee9781e93ea"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "d3de68f61e09"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "de232ba0cdba"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "f33bb84fc8f1"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "eb3c061fd8cc"
+    },
+    {
+      "n": 8,
+      "ref": "289b90a0765d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

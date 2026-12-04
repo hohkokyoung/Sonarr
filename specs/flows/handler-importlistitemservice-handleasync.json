@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:74",
+    "code": "public void HandleAsync(ProviderDeletedEvent<IImportList> message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/ImportListItems",
+  "id": "handler-importlistitemservice-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "ImportListItemService.HandleAsync on NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:74",
+    "code": "public void HandleAsync(ProviderDeletedEvent<IImportList> message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.ImportListItems.ImportListItemService.HandleAsync(NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent{NzbDrone.Core.ImportLists.IImportList})",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "240a0c28f9df"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "8bf7d7f0fa3c"
+    },
+    {
+      "n": 3,
+      "ref": "2eb6703e2b8b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

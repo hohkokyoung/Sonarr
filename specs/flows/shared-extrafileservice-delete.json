@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Extras/Files",
+  "id": "shared-extrafileservice-delete",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2db0dcdc159f",
+      "step": 1
+    }
+  ],
+  "name": "ExtraFileService.Delete",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:88",
+    "code": "public void Delete(int id)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Files.ExtraFileService`1.Delete(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "27170d661e5c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

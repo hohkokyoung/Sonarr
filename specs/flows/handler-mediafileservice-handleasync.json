@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileService.cs:117",
+    "code": "public void HandleAsync(SeriesDeletedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesDeletedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "handler-mediafileservice-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "MediaFileService.HandleAsync on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileService.cs:117",
+    "code": "public void HandleAsync(SeriesDeletedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaFileService.HandleAsync(NzbDrone.Core.Tv.Events.SeriesDeletedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesDeletedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesDeletedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d4a86bcee31c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "ed90b8b31945"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

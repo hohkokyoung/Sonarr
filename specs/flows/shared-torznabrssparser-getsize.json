@@ -1,0 +1,95 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getsize",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "fdaedfdb4692",
+      "step": 2
+    },
+    {
+      "ref": "8dc2eb360e29",
+      "step": 8
+    }
+  ],
+  "name": "TorznabRssParser.GetSize",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:127",
+    "code": "protected override long GetSize(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetSize(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "97db882f9f2b"
+    },
+    {
+      "n": 2,
+      "ref": "c79fd8138ad7"
+    },
+    {
+      "n": 3,
+      "ref": "b4d2271843dc"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "56d37dcad454"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "aedee88b6b2b"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "f7a27e8d270a"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "9c47e0cdc1b1"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "00ce5517b251"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "90345bde113e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

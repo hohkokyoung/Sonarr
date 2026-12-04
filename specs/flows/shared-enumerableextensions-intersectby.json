@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-enumerableextensions-intersectby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EnumerableExtensions.IntersectBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/IEnumerableExtensions.cs:9",
+    "code": "public static IEnumerable<TFirst> IntersectBy<TFirst, TSecond, TKey>(this IEnumerable<TFirst> first,",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.EnumerableExtensions.IntersectBy``3(System.Collections.Generic.IEnumerable{``0},System.Func{``0,``2},System.Collections.Generic.IEnumerable{``1},System.Func{``1,``2},System.Collections.Generic.IEqualityComparer{``2})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

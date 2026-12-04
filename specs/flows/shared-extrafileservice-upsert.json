@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Extras/Files",
+  "id": "shared-extrafileservice-upsert",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ec27140cbbfc",
+      "step": 1
+    },
+    {
+      "ref": "9a179d11307b",
+      "step": 2
+    }
+  ],
+  "name": "ExtraFileService.Upsert",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:72",
+    "code": "public void Upsert(List<TExtraFile> extraFiles)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Files.ExtraFileService`1.Upsert(System.Collections.Generic.List{`0})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "950ab7bd0278"
+    },
+    {
+      "n": 2,
+      "ref": "029d749698cb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-releasecomparer-sametorrent",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "dd8f5a3812e6",
+      "step": 1
+    },
+    {
+      "ref": "2445ba2d77cb",
+      "step": 3
+    }
+  ],
+  "name": "ReleaseComparer.SameTorrent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ReleaseComparer.cs:19",
+    "code": "public static bool SameTorrent(ReleaseComparerModel item, TorrentInfo release)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ReleaseComparer.SameTorrent(NzbDrone.Core.Parser.Model.ReleaseComparerModel,NzbDrone.Core.Parser.Model.TorrentInfo)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2997c20291fc"
+    },
+    {
+      "n": 2,
+      "ref": "bec2c2023e72"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "446cffeb7a05"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

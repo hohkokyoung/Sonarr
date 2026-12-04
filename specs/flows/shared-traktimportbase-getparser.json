@@ -1,0 +1,70 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "395c52e924c5",
+      "step": 1
+    },
+    {
+      "ref": "228ca4eb7398",
+      "step": 2
+    },
+    {
+      "ref": "367be0c9e221",
+      "step": 3
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Trakt",
+  "id": "shared-traktimportbase-getparser",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "TraktImportBase.GetParser",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:56",
+    "code": "public override IParseImportListResponse GetParser()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Trakt.TraktImportBase`1.GetParser",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "8c2008e817e5"
+    },
+    {
+      "n": 2,
+      "ref": "7d06576e5854"
+    },
+    {
+      "n": 3,
+      "ref": "faad51b29383"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

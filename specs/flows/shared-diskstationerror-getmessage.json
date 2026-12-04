@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Responses",
+  "id": "shared-diskstationerror-getmessage",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DiskStationError.GetMessage",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Responses/DiskStationError.cs:87",
+    "code": "public string GetMessage(DiskStationApi api)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Responses.DiskStationError.GetMessage(NzbDrone.Core.Download.Clients.DownloadStation.DiskStationApi)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

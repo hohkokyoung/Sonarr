@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "shared-episodeservice-getepisodesbyseason",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "EpisodeService.GetEpisodesBySeason",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeService.cs:111",
+    "code": "public List<Episode> GetEpisodesBySeason(int seriesId, int seasonNumber)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeService.GetEpisodesBySeason(System.Int32,System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1210a7dbc616"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "9b9eee9771ea"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

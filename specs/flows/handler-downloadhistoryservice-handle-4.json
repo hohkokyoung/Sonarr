@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:95",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.EpisodeGrabbedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/History",
+  "id": "handler-downloadhistoryservice-handle-4",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "958c71fae13c",
+      "step": 1
+    }
+  ],
+  "name": "DownloadHistoryService.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:95",
+    "code": "public void Handle(EpisodeGrabbedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.History.DownloadHistoryService.Handle(NzbDrone.Core.Download.EpisodeGrabbedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.EpisodeGrabbedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.EpisodeGrabbedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b4d909069385"
+    },
+    {
+      "n": 2,
+      "ref": "30b7437a2bb9"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

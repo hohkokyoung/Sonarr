@@ -1,0 +1,109 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-scenemappingspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "4fe84a182c10",
+      "step": 1
+    },
+    {
+      "ref": "cb4e49deee3e",
+      "step": 2
+    },
+    {
+      "ref": "e148f50d7776",
+      "step": 3
+    },
+    {
+      "ref": "04ae508db36d",
+      "step": 4
+    },
+    {
+      "ref": "dc9a2fbf48c1",
+      "step": 5
+    },
+    {
+      "ref": "81c629ed95f0",
+      "step": 6
+    },
+    {
+      "ref": "94565f93a780",
+      "step": 7
+    },
+    {
+      "ref": "10a0c1475f30",
+      "step": 8
+    }
+  ],
+  "name": "SceneMappingSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/SceneMappingSpecification.cs:19",
+    "code": "public DownloadSpecDecision IsSatisfiedBy(RemoteEpisode remoteEpisode, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.SceneMappingSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5a4bff0ba705"
+    },
+    {
+      "n": 2,
+      "ref": "45dca371b30a"
+    },
+    {
+      "n": 3,
+      "ref": "06b6affa5555"
+    },
+    {
+      "n": 4,
+      "ref": "8358568ced09"
+    },
+    {
+      "n": 5,
+      "ref": "3cd5aacff359"
+    },
+    {
+      "n": 6,
+      "ref": "6b5cfc00a1c3"
+    },
+    {
+      "n": 7,
+      "ref": "17d480de88bf"
+    },
+    {
+      "n": 8,
+      "ref": "24773d82592c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

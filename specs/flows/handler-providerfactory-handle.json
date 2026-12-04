@@ -1,0 +1,125 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:170",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "da068fd4349f",
+      "step": 6
+    },
+    {
+      "ref": "fd72032006ef",
+      "step": 7
+    },
+    {
+      "ref": "e69381c97a64",
+      "step": 8
+    },
+    {
+      "ref": "141f0b74eaa8",
+      "step": 10
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider",
+  "id": "handler-providerfactory-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "53213dde4e30",
+      "step": 2
+    },
+    {
+      "ref": "755320709492",
+      "step": 5
+    },
+    {
+      "ref": "5021daa16f23",
+      "step": 9
+    }
+  ],
+  "name": "ProviderFactory.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:170",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.ProviderFactory`2.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fbf70faef707"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5b96d712865f"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "457407ea1f6a"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "50c6ba4caeef"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "bc6fd6c46130"
+    },
+    {
+      "n": 6,
+      "ref": "259dc2cf3bdf"
+    },
+    {
+      "n": 7,
+      "ref": "9e88c04a1b4c"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "6b320a0c8cff"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "23e74fa106f6"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "ed931fac010c"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

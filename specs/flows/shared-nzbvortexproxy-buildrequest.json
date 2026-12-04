@@ -1,0 +1,75 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/NzbVortex",
+  "id": "shared-nzbvortexproxy-buildrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8006711e05a3",
+      "step": 1
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 3
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 4
+    }
+  ],
+  "name": "NzbVortexProxy.BuildRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:116",
+    "code": "private HttpRequestBuilder BuildRequest(NzbVortexSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexProxy.BuildRequest(NzbDrone.Core.Download.Clients.NzbVortex.NzbVortexSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8aa0239e4325"
+    },
+    {
+      "n": 2,
+      "ref": "054457e2c5db"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "47974d1dad41"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

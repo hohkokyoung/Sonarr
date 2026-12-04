@@ -1,0 +1,120 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "9b90dcb1aafd"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "5530644b682f",
+      "step": 1
+    },
+    {
+      "ref": "edf1115cf654",
+      "step": 4
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getpublishdate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "39e1c7a104f4",
+      "step": 2
+    },
+    {
+      "ref": "f2925da7d3bf",
+      "step": 3
+    }
+  ],
+  "name": "TorznabRssParser.GetPublishDate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:198",
+          "code": "dateString.IsNullOrWhiteSpace()",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws UnsupportedFeedException (src/NzbDrone.Core/Indexers/RssParser.cs:200)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/XElementExtensions.cs:50",
+          "code": "(FormatException e)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:198",
+          "code": "dateString.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/XElementExtensions.cs:53)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:140",
+    "code": "protected override DateTime GetPublishDate(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetPublishDate(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "572c65ef84ef"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "56e0e60a3801"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "ba225ba78f6f"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "d86f12f4c267"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

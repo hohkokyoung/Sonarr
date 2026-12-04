@@ -1,0 +1,515 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "f2b36c44b0f8"
+    },
+    {
+      "ref": "0a7549b76316"
+    },
+    {
+      "ref": "27c4f35d3884"
+    },
+    {
+      "ref": "e855fb3e516e"
+    },
+    {
+      "ref": "9500f1f3ec6f"
+    },
+    {
+      "ref": "ff46108fe348"
+    },
+    {
+      "ref": "35bc7df35524"
+    },
+    {
+      "ref": "97a6b1bda9f5"
+    },
+    {
+      "ref": "0bd13bba4e90"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b29b06d458aa",
+      "step": 2
+    },
+    {
+      "ref": "0b4cf029afcf",
+      "step": 4
+    },
+    {
+      "ref": "75ed4f3cc053",
+      "step": 22
+    },
+    {
+      "ref": "dbbd5144f226",
+      "step": 22
+    },
+    {
+      "ref": "4da13225aaa5",
+      "step": 22
+    },
+    {
+      "ref": "5463137ba267",
+      "step": 22
+    },
+    {
+      "ref": "f05ad94cbbfe",
+      "step": 23
+    },
+    {
+      "ref": "a710e24a6345",
+      "step": 23
+    },
+    {
+      "ref": "f1d8f778d087",
+      "step": 23
+    },
+    {
+      "ref": "be324ba6fbdf",
+      "step": 23
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "2fe33186e5b4",
+      "step": 1
+    },
+    {
+      "ref": "bf9760ecbb09",
+      "step": 2
+    },
+    {
+      "ref": "97ba6a346237",
+      "step": 19
+    },
+    {
+      "ref": "02dffa5a85d0",
+      "step": 23
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-preprocess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ea520a8e2506",
+      "step": 9
+    },
+    {
+      "ref": "c54540177240",
+      "step": 10
+    },
+    {
+      "ref": "170efe07063e",
+      "step": 18
+    }
+  ],
+  "name": "RssParser.PreProcess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26",
+          "code": "items.Count == 1 && GetTitle(items.First()).Equals(\"No items exist - Try again later\")",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws IndexerException (src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:106",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/RssParser.cs:113)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:45",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws RequestLimitReachedException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:45",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws NewznabException (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 7,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:46",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && errorMessage == \"Missing parameter\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 8,
+      "name": "throws ApiKeyException (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:51",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:46",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && errorMessage == \"Missing parameter\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 9,
+      "name": "throws RequestLimitReachedException (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:51",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:46",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && errorMessage == \"Missing parameter\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 10,
+      "name": "throws TorznabException (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:122",
+    "code": "protected virtual bool PreProcess(IndexerResponse indexerResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.PreProcess(NzbDrone.Core.Indexers.IndexerResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "86f80b1aed27"
+    },
+    {
+      "n": 2,
+      "ref": "fd6c2bb57e2e"
+    },
+    {
+      "backTo": 0,
+      "from": 2,
+      "n": 3,
+      "ref": "167b3b445bac"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "1e9919643cff"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "868735aa259b"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "2c619770bc23"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "10fc7443163e"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "6328a6359c0a"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "0c609c047f4c"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "8556be2dbb8e"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "026742ef000f",
+      "sameAs": 8
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "8f13f3039098",
+      "sameAs": 8
+    },
+    {
+      "from": 7,
+      "n": 13,
+      "ref": "3be709156ba4",
+      "sameAs": 8
+    },
+    {
+      "from": 7,
+      "n": 14,
+      "ref": "c4ec6c721eae",
+      "sameAs": 8
+    },
+    {
+      "from": 7,
+      "n": 15,
+      "ref": "689ad4912286",
+      "sameAs": 8
+    },
+    {
+      "from": 2,
+      "n": 16,
+      "ref": "6e3c3b2aa091"
+    },
+    {
+      "from": 2,
+      "n": 17,
+      "ref": "c462e3407f0e"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "63d785d8deca"
+    },
+    {
+      "n": 19,
+      "ref": "e56474625858"
+    },
+    {
+      "backTo": 0,
+      "from": 19,
+      "n": 20,
+      "ref": "7a11be1cece7"
+    },
+    {
+      "from": 19,
+      "n": 21,
+      "ref": "956f11716055",
+      "sameAs": 4
+    },
+    {
+      "from": 19,
+      "n": 22,
+      "ref": "25d10d00babd"
+    },
+    {
+      "n": 23,
+      "ref": "ff7b2cccdade"
+    },
+    {
+      "backTo": 0,
+      "from": 23,
+      "n": 24,
+      "ref": "74da631f0ac4"
+    },
+    {
+      "from": 23,
+      "n": 25,
+      "ref": "f8344ea12b6a",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

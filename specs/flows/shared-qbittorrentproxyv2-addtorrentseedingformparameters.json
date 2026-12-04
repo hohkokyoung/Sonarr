@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-addtorrentseedingformparameters",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b9f405ccab5d",
+      "step": 1
+    },
+    {
+      "ref": "c51b9c376adf",
+      "step": 2
+    },
+    {
+      "ref": "af21060f3e81",
+      "step": 5
+    },
+    {
+      "ref": "360eacdb073b",
+      "step": 6
+    },
+    {
+      "ref": "42ed84baa714",
+      "step": 7
+    }
+  ],
+  "name": "QBittorrentProxyV2.AddTorrentSeedingFormParameters",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:227",
+    "code": "private void AddTorrentSeedingFormParameters(HttpRequestBuilder request, TorrentSeedConfiguration seedConfiguration, QBittorrentSettings settings, bool always = false)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.AddTorrentSeedingFormParameters(NzbDrone.Common.Http.HttpRequestBuilder,NzbDrone.Core.Download.Clients.TorrentSeedConfiguration,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "98c749916a07"
+    },
+    {
+      "n": 2,
+      "ref": "af0b2d565896"
+    },
+    {
+      "n": 3,
+      "ref": "ae8a5d09bf5a"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "cc741ce2e097"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "b78d9c17b613"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "d8da21aae05d"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "cb8699ae5593"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

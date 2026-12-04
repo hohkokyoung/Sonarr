@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation",
+  "id": "shared-torrentdownloadstation-getdefaultdir",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3b36d35d68fa",
+      "step": 2
+    },
+    {
+      "ref": "5288df22bdd0",
+      "step": 3
+    }
+  ],
+  "name": "TorrentDownloadStation.GetDefaultDir",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:440",
+    "code": "protected string GetDefaultDir()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.TorrentDownloadStation.GetDefaultDir",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a1a2c218ad91"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "c2f4c9ee23a4"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "20eaf122a04f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

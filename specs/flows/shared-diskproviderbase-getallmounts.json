@@ -1,0 +1,87 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "53f1e9bd373f",
+      "step": 1
+    },
+    {
+      "ref": "fa7dec8cd6cc",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-getallmounts",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c83095e7473a",
+      "step": 6
+    }
+  ],
+  "name": "DiskProviderBase.GetAllMounts",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:480",
+    "code": "protected virtual List<IMount> GetAllMounts()",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.GetAllMounts",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "b15fb060a4ab"
+    },
+    {
+      "n": 2,
+      "ref": "067ddcb82041"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "f207dee02f8a"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "3259d3beea07"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,6878 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "690d742d8507"
+    },
+    {
+      "ref": "4abbc50e0f84"
+    },
+    {
+      "ref": "ddf7bba9c359"
+    },
+    {
+      "ref": "59de506a23a2"
+    },
+    {
+      "ref": "b5fc93f02700"
+    },
+    {
+      "ref": "d73bf69e3b9e"
+    },
+    {
+      "ref": "dbf76b5d1ebd"
+    },
+    {
+      "ref": "13d16d1ec742"
+    },
+    {
+      "ref": "de871d397303"
+    },
+    {
+      "ref": "956bb72ac686"
+    },
+    {
+      "ref": "342186d0f62a"
+    },
+    {
+      "ref": "10bb572298d9"
+    },
+    {
+      "ref": "e330b43826af"
+    },
+    {
+      "ref": "529e8a0e7ded"
+    },
+    {
+      "ref": "81962670f984"
+    },
+    {
+      "ref": "219824ef5f2d"
+    },
+    {
+      "ref": "8762aef1e2df"
+    },
+    {
+      "ref": "e7911b60d29f"
+    },
+    {
+      "ref": "85ac565b3095"
+    },
+    {
+      "ref": "37927f5a8494"
+    },
+    {
+      "ref": "77af2a724075"
+    },
+    {
+      "ref": "dd0ffb219c2c"
+    },
+    {
+      "ref": "694cf3ded2d0"
+    },
+    {
+      "ref": "b9639dd5962f"
+    },
+    {
+      "ref": "f78d3d0dc3d2"
+    },
+    {
+      "ref": "0a3012a42165"
+    },
+    {
+      "ref": "dd74854caeed"
+    },
+    {
+      "ref": "a6d8cbf3730c"
+    },
+    {
+      "ref": "cb0f27b3efdd"
+    },
+    {
+      "ref": "81309ad4a044"
+    },
+    {
+      "ref": "97242462e499"
+    },
+    {
+      "ref": "08b553651c4d"
+    },
+    {
+      "ref": "f4b009e5ebd0"
+    },
+    {
+      "ref": "1c52502f62c4"
+    },
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ae880eba2e52",
+      "step": 4
+    },
+    {
+      "ref": "e5288b6372a4",
+      "step": 7
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 7
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 13
+    },
+    {
+      "ref": "a57190c0a744",
+      "step": 16
+    },
+    {
+      "ref": "8ff77372a4a6",
+      "step": 16
+    },
+    {
+      "ref": "cd15573cb0be",
+      "step": 57
+    },
+    {
+      "ref": "70ca50aaf490",
+      "step": 57
+    },
+    {
+      "ref": "83af1c5e93eb",
+      "step": 61
+    },
+    {
+      "ref": "a4dbe8e37da2",
+      "step": 61
+    },
+    {
+      "ref": "0d4b55c50743",
+      "step": 61
+    },
+    {
+      "ref": "cd350694dcf9",
+      "step": 68
+    },
+    {
+      "ref": "1b04bb3cfcf3",
+      "step": 92
+    },
+    {
+      "ref": "0a14753ab452",
+      "step": 94
+    },
+    {
+      "ref": "6d76c8ef4ef6",
+      "step": 140
+    },
+    {
+      "ref": "797ce6c5d8e2",
+      "step": 140
+    },
+    {
+      "ref": "9caf6e717130",
+      "step": 140
+    },
+    {
+      "ref": "bbb561b58764",
+      "step": 165
+    },
+    {
+      "ref": "a56ad42719ce",
+      "step": 165
+    },
+    {
+      "ref": "84e4081cc521",
+      "step": 165
+    },
+    {
+      "ref": "f368ae7a135e",
+      "step": 165
+    },
+    {
+      "ref": "d712315c0fb4",
+      "step": 165
+    },
+    {
+      "ref": "e0df5c3df1b4",
+      "step": 165
+    },
+    {
+      "ref": "952079bf70f0",
+      "step": 185
+    },
+    {
+      "ref": "73812c66ac19",
+      "step": 185
+    },
+    {
+      "ref": "2d074fa895ce",
+      "step": 185
+    },
+    {
+      "ref": "db11e3be4d94",
+      "step": 185
+    },
+    {
+      "ref": "6b8db9bc412a",
+      "step": 201
+    },
+    {
+      "ref": "f35e0401fd5f",
+      "step": 201
+    },
+    {
+      "ref": "55524df72556",
+      "step": 201
+    },
+    {
+      "ref": "b582acdcd46e",
+      "step": 201
+    },
+    {
+      "ref": "955bc7c82e89",
+      "step": 201
+    },
+    {
+      "ref": "d18fd9cb6126",
+      "step": 202
+    },
+    {
+      "ref": "fa519bba0457",
+      "step": 246
+    },
+    {
+      "ref": "f3c233a430d8",
+      "step": 246
+    },
+    {
+      "ref": "656d734e5e1d",
+      "step": 246
+    },
+    {
+      "ref": "289c02aeeae1",
+      "step": 246
+    },
+    {
+      "ref": "91af2af3089a",
+      "step": 260
+    },
+    {
+      "ref": "4ea63db426d9",
+      "step": 284
+    },
+    {
+      "ref": "d3b82c258ccd",
+      "step": 285
+    },
+    {
+      "ref": "0656cc9248f0",
+      "step": 312
+    },
+    {
+      "ref": "4eef43421e20",
+      "step": 312
+    },
+    {
+      "ref": "50f9d087e0ca",
+      "step": 313
+    },
+    {
+      "ref": "a28a52625fc4",
+      "step": 313
+    },
+    {
+      "ref": "af8b2978e909",
+      "step": 313
+    },
+    {
+      "ref": "b98604d8be23",
+      "step": 313
+    },
+    {
+      "ref": "1c9057b9e83c",
+      "step": 317
+    },
+    {
+      "ref": "d02d39afd814",
+      "step": 339
+    },
+    {
+      "ref": "9ab4248debed",
+      "step": 339
+    },
+    {
+      "ref": "b93b7267fa07",
+      "step": 339
+    },
+    {
+      "ref": "edae1f3e8b13",
+      "step": 339
+    },
+    {
+      "ref": "d98660850892",
+      "step": 339
+    },
+    {
+      "ref": "e66d0b4b0c63",
+      "step": 339
+    },
+    {
+      "ref": "c75ab3e7080d",
+      "step": 345
+    },
+    {
+      "ref": "e1578d583107",
+      "step": 345
+    },
+    {
+      "ref": "388b96e034b7",
+      "step": 345
+    },
+    {
+      "ref": "c677ba7f10ca",
+      "step": 345
+    },
+    {
+      "ref": "b30dc10aa903",
+      "step": 352
+    },
+    {
+      "ref": "4c78b96bd149",
+      "step": 382
+    },
+    {
+      "ref": "17178dd34087",
+      "step": 382
+    },
+    {
+      "ref": "cad6bc7ef32a",
+      "step": 393
+    },
+    {
+      "ref": "fcd883e2d03c",
+      "step": 442
+    },
+    {
+      "ref": "ee11b28098df",
+      "step": 470
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "dc0c69e83aab",
+      "step": 1
+    },
+    {
+      "ref": "3a7ae3acabc9",
+      "step": 3
+    },
+    {
+      "ref": "1ccb8476fe94",
+      "step": 64
+    },
+    {
+      "ref": "4342c04cfcaa",
+      "step": 92
+    },
+    {
+      "ref": "c412db81f68e",
+      "step": 94
+    },
+    {
+      "ref": "ce4c0f26b9df",
+      "step": 96
+    },
+    {
+      "ref": "7910406e530d",
+      "step": 99
+    },
+    {
+      "ref": "9799b25d9b54",
+      "step": 101
+    },
+    {
+      "ref": "fdea8b67a476",
+      "step": 106
+    },
+    {
+      "ref": "f70903304bf8",
+      "step": 112
+    },
+    {
+      "ref": "9799b25d9b54",
+      "step": 114
+    },
+    {
+      "ref": "fdea8b67a476",
+      "step": 115
+    },
+    {
+      "ref": "ea3df6666f6a",
+      "step": 117
+    },
+    {
+      "ref": "5f014d351247",
+      "step": 152
+    },
+    {
+      "ref": "81113eed6281",
+      "step": 183
+    },
+    {
+      "ref": "a292177d2570",
+      "step": 195
+    },
+    {
+      "ref": "925a7b8e1d1e",
+      "step": 242
+    },
+    {
+      "ref": "d9df8a40b31d",
+      "step": 260
+    },
+    {
+      "ref": "a53305ea3478",
+      "step": 261
+    },
+    {
+      "ref": "237d448d7a48",
+      "step": 262
+    },
+    {
+      "ref": "952de7726991",
+      "step": 268
+    },
+    {
+      "ref": "fbd5c67e2207",
+      "step": 275
+    },
+    {
+      "ref": "7f44cc77a83f",
+      "step": 282
+    },
+    {
+      "ref": "22b519921c46",
+      "step": 294
+    },
+    {
+      "ref": "cb9b17f6828c",
+      "step": 337
+    },
+    {
+      "ref": "1c6a3ddd511e",
+      "step": 371
+    },
+    {
+      "ref": "68a9be4ae436",
+      "step": 373
+    },
+    {
+      "ref": "247ac962048d",
+      "step": 386
+    },
+    {
+      "ref": "df0204a40591",
+      "step": 393
+    },
+    {
+      "ref": "5f74a590715f",
+      "step": 394
+    },
+    {
+      "ref": "8803d3b9fe62",
+      "step": 398
+    },
+    {
+      "ref": "fa9243b506bd",
+      "step": 412
+    },
+    {
+      "ref": "61534f0feaee",
+      "step": 414
+    },
+    {
+      "ref": "98c9619a9300",
+      "step": 427
+    },
+    {
+      "ref": "ef2f722e95b9",
+      "step": 434
+    },
+    {
+      "ref": "4a586a7f6e8e",
+      "step": 442
+    },
+    {
+      "ref": "dca8c0f7cccd",
+      "step": 451
+    },
+    {
+      "ref": "33ef579ab7e3",
+      "step": 477
+    },
+    {
+      "ref": "cf280eb4d0d6",
+      "step": 477
+    },
+    {
+      "ref": "b2c233cab758",
+      "step": 477
+    },
+    {
+      "ref": "98b55a498824",
+      "step": 477
+    },
+    {
+      "ref": "058f72909ce4",
+      "step": 477
+    },
+    {
+      "ref": "6c4caeab37cc",
+      "step": 481
+    },
+    {
+      "ref": "cd8f52c4a137",
+      "step": 481
+    },
+    {
+      "ref": "fdd95eaa79e4",
+      "step": 486
+    }
+  ],
+  "handled": [
+    {
+      "ref": "f837e2c76f59",
+      "step": 436
+    },
+    {
+      "ref": "37d1ee3212f5",
+      "step": 439
+    }
+  ],
+  "home": "frontend/src/Activity/Queue",
+  "id": "click-queuerow-handleremovequeueitemmodalconfirmed",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "b372ce3e700f",
+      "step": 20
+    },
+    {
+      "ref": "df781a8fb135",
+      "step": 21
+    },
+    {
+      "ref": "c578b837ada9",
+      "step": 25
+    },
+    {
+      "ref": "9b39a67df8d4",
+      "step": 29
+    },
+    {
+      "ref": "a9a4f0b1f9db",
+      "step": 30
+    },
+    {
+      "ref": "402ab5e8f0bd",
+      "step": 37
+    },
+    {
+      "ref": "29fb5dd0c924",
+      "step": 38
+    },
+    {
+      "ref": "40d3b5cf38bb",
+      "step": 41
+    },
+    {
+      "ref": "277a4e990e2d",
+      "step": 55
+    },
+    {
+      "ref": "6c906d933418",
+      "step": 60
+    },
+    {
+      "ref": "6e9d27ba391a",
+      "step": 63
+    },
+    {
+      "ref": "2ca389339cf8",
+      "step": 69
+    },
+    {
+      "ref": "526dcb10e37e",
+      "step": 72
+    },
+    {
+      "ref": "48a6cbf5f085",
+      "step": 73
+    },
+    {
+      "ref": "e0cc148027f6",
+      "step": 88
+    },
+    {
+      "ref": "4f1b195051a7",
+      "step": 89
+    },
+    {
+      "ref": "d85da6e2170a",
+      "step": 90
+    },
+    {
+      "ref": "5bcbccfc93be",
+      "step": 91
+    },
+    {
+      "ref": "8cca40f28063",
+      "step": 98
+    },
+    {
+      "ref": "42bd480486d6",
+      "step": 102
+    },
+    {
+      "ref": "7fcb4ccea1da",
+      "step": 103
+    },
+    {
+      "ref": "5aa18082fbf4",
+      "step": 104
+    },
+    {
+      "ref": "33880f3380e4",
+      "step": 105
+    },
+    {
+      "ref": "68295757b432",
+      "step": 107
+    },
+    {
+      "ref": "50eb624d03e8",
+      "step": 108
+    },
+    {
+      "ref": "b7641ae4f76b",
+      "step": 109
+    },
+    {
+      "ref": "3deb19b7233c",
+      "step": 110
+    },
+    {
+      "ref": "0238fb144964",
+      "step": 119
+    },
+    {
+      "ref": "226a8a729681",
+      "step": 120
+    },
+    {
+      "ref": "0240eed1257f",
+      "step": 121
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 124
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 125
+    },
+    {
+      "ref": "e94984849c70",
+      "step": 129
+    },
+    {
+      "ref": "f462a44f8afd",
+      "step": 132
+    },
+    {
+      "ref": "1469dd85389c",
+      "step": 135
+    },
+    {
+      "ref": "620e923d9024",
+      "step": 136
+    },
+    {
+      "ref": "440816d23681",
+      "step": 137
+    },
+    {
+      "ref": "dadfa0b5f455",
+      "step": 138
+    },
+    {
+      "ref": "db6482fb38c0",
+      "step": 139
+    },
+    {
+      "ref": "a53be8d147e9",
+      "step": 141
+    },
+    {
+      "ref": "24d8d79fac4c",
+      "step": 143
+    },
+    {
+      "ref": "334d54d2b4f0",
+      "step": 147
+    },
+    {
+      "ref": "091fa922441c",
+      "step": 149
+    },
+    {
+      "ref": "6eb68ffee05e",
+      "step": 150
+    },
+    {
+      "ref": "3aaab9cb5d20",
+      "step": 154
+    },
+    {
+      "ref": "9e003b80f687",
+      "step": 155
+    },
+    {
+      "ref": "67434d33e49c",
+      "step": 157
+    },
+    {
+      "ref": "5a73023345ea",
+      "step": 159
+    },
+    {
+      "ref": "ba07a458bbbc",
+      "step": 161
+    },
+    {
+      "ref": "2bcdc643fff9",
+      "step": 163
+    },
+    {
+      "ref": "000565fc9a3e",
+      "step": 164
+    },
+    {
+      "ref": "e81e1aff118a",
+      "step": 166
+    },
+    {
+      "ref": "c37c38ecdbbc",
+      "step": 168
+    },
+    {
+      "ref": "d1586c64b9ab",
+      "step": 170
+    },
+    {
+      "ref": "a091ebaac395",
+      "step": 172
+    },
+    {
+      "ref": "3c3b398b8afd",
+      "step": 174
+    },
+    {
+      "ref": "efa24cd64156",
+      "step": 175
+    },
+    {
+      "ref": "583cac6027c8",
+      "step": 176
+    },
+    {
+      "ref": "97b2cf31f5ec",
+      "step": 177
+    },
+    {
+      "ref": "f5261e333780",
+      "step": 178
+    },
+    {
+      "ref": "8199f082b51e",
+      "step": 180
+    },
+    {
+      "ref": "e3f540dddda0",
+      "step": 186
+    },
+    {
+      "ref": "bf624e8d53e6",
+      "step": 188
+    },
+    {
+      "ref": "a519eb2b7d89",
+      "step": 189
+    },
+    {
+      "ref": "b45c2bbad0f9",
+      "step": 191
+    },
+    {
+      "ref": "ad47d09f27d5",
+      "step": 197
+    },
+    {
+      "ref": "8006711e05a3",
+      "step": 199
+    },
+    {
+      "ref": "e9374a3827e5",
+      "step": 203
+    },
+    {
+      "ref": "a4708ae8ff25",
+      "step": 204
+    },
+    {
+      "ref": "0b34dda84378",
+      "step": 205
+    },
+    {
+      "ref": "fd377fc5ccf8",
+      "step": 206
+    },
+    {
+      "ref": "5c042a4075d7",
+      "step": 208
+    },
+    {
+      "ref": "85312d8d0d7a",
+      "step": 210
+    },
+    {
+      "ref": "72678254e755",
+      "step": 214
+    },
+    {
+      "ref": "72678254e755",
+      "step": 215
+    },
+    {
+      "ref": "72678254e755",
+      "step": 216
+    },
+    {
+      "ref": "a2a8baed9b60",
+      "step": 217
+    },
+    {
+      "ref": "d0bb8a4c5cb6",
+      "step": 218
+    },
+    {
+      "ref": "1f651c383bed",
+      "step": 220
+    },
+    {
+      "ref": "68815d7eb0b6",
+      "step": 222
+    },
+    {
+      "ref": "4eda9ed217aa",
+      "step": 223
+    },
+    {
+      "ref": "d52805af4cb4",
+      "step": 224
+    },
+    {
+      "ref": "c555488bde91",
+      "step": 225
+    },
+    {
+      "ref": "a282f25c22ca",
+      "step": 226
+    },
+    {
+      "ref": "2589f2e62748",
+      "step": 228
+    },
+    {
+      "ref": "7e94623d9934",
+      "step": 230
+    },
+    {
+      "ref": "9869ed6d18fb",
+      "step": 231
+    },
+    {
+      "ref": "756284b37f26",
+      "step": 233
+    },
+    {
+      "ref": "0e028e00c385",
+      "step": 235
+    },
+    {
+      "ref": "79337d141da8",
+      "step": 237
+    },
+    {
+      "ref": "528fb35888c6",
+      "step": 238
+    },
+    {
+      "ref": "60926efa37b0",
+      "step": 239
+    },
+    {
+      "ref": "8d0674257542",
+      "step": 248
+    },
+    {
+      "ref": "f05b98dfbc75",
+      "step": 250
+    },
+    {
+      "ref": "126887e2db3f",
+      "step": 251
+    },
+    {
+      "ref": "204a48d1a307",
+      "step": 253
+    },
+    {
+      "ref": "46dd8126fce6",
+      "step": 263
+    },
+    {
+      "ref": "ff1b73b596a2",
+      "step": 264
+    },
+    {
+      "ref": "e72f75d4bc13",
+      "step": 265
+    },
+    {
+      "ref": "1b01c708fbb7",
+      "step": 266
+    },
+    {
+      "ref": "35ae9bc2deb5",
+      "step": 267
+    },
+    {
+      "ref": "9619f4cb3ae4",
+      "step": 269
+    },
+    {
+      "ref": "8e8a4e9da602",
+      "step": 270
+    },
+    {
+      "ref": "d5a17d355388",
+      "step": 271
+    },
+    {
+      "ref": "e52784bf5990",
+      "step": 272
+    },
+    {
+      "ref": "dd1d93170778",
+      "step": 273
+    },
+    {
+      "ref": "6a81aa05fc35",
+      "step": 274
+    },
+    {
+      "ref": "4bef191abb84",
+      "step": 277
+    },
+    {
+      "ref": "7e09ee9df167",
+      "step": 279
+    },
+    {
+      "ref": "a32ad6a210ac",
+      "step": 280
+    },
+    {
+      "ref": "2055f6be0f8f",
+      "step": 286
+    },
+    {
+      "ref": "b888e23fe537",
+      "step": 287
+    },
+    {
+      "ref": "25bb312a63f3",
+      "step": 289
+    },
+    {
+      "ref": "e67c407ae0ab",
+      "step": 299
+    },
+    {
+      "ref": "c85a6e2fba82",
+      "step": 301
+    },
+    {
+      "ref": "ded4abb3b52f",
+      "step": 302
+    },
+    {
+      "ref": "bfbc8ed9ec2d",
+      "step": 303
+    },
+    {
+      "ref": "add20e9ffa2a",
+      "step": 308
+    },
+    {
+      "ref": "16f7ba7b851f",
+      "step": 309
+    },
+    {
+      "ref": "90a4352784ec",
+      "step": 310
+    },
+    {
+      "ref": "cf009299d1be",
+      "step": 311
+    },
+    {
+      "ref": "7b63454fc016",
+      "step": 314
+    },
+    {
+      "ref": "0fbb48af88a8",
+      "step": 315
+    },
+    {
+      "ref": "f0d707e63e0f",
+      "step": 319
+    },
+    {
+      "ref": "2a1595c50758",
+      "step": 320
+    },
+    {
+      "ref": "fc6efb7f7f78",
+      "step": 324
+    },
+    {
+      "ref": "35572b9a4a56",
+      "step": 325
+    },
+    {
+      "ref": "69cfb3702e96",
+      "step": 326
+    },
+    {
+      "ref": "3ae2d973b5f6",
+      "step": 327
+    },
+    {
+      "ref": "6abf8a7c7be3",
+      "step": 333
+    },
+    {
+      "ref": "9fd64c2c5f6d",
+      "step": 334
+    },
+    {
+      "ref": "970eadba0af6",
+      "step": 335
+    },
+    {
+      "ref": "e29dff2ac496",
+      "step": 341
+    },
+    {
+      "ref": "ace0822ca223",
+      "step": 342
+    },
+    {
+      "ref": "f7cc17bf89b8",
+      "step": 344
+    },
+    {
+      "ref": "1ca78404e02e",
+      "step": 346
+    },
+    {
+      "ref": "ad22602dbbd2",
+      "step": 347
+    },
+    {
+      "ref": "877b8a7445ee",
+      "step": 348
+    },
+    {
+      "ref": "e14db110e015",
+      "step": 350
+    },
+    {
+      "ref": "c6a130e4a610",
+      "step": 353
+    },
+    {
+      "ref": "33ef6e7a11c9",
+      "step": 355
+    },
+    {
+      "ref": "155fd2798cd0",
+      "step": 356
+    },
+    {
+      "ref": "6107f680acd4",
+      "step": 357
+    },
+    {
+      "ref": "af19cd93fba1",
+      "step": 358
+    },
+    {
+      "ref": "9c52dd6ee8ab",
+      "step": 359
+    },
+    {
+      "ref": "9c025f8861cc",
+      "step": 360
+    },
+    {
+      "ref": "ec90b109bcec",
+      "step": 361
+    },
+    {
+      "ref": "686675c38d3f",
+      "step": 364
+    },
+    {
+      "ref": "2e4b4a942827",
+      "step": 365
+    },
+    {
+      "ref": "7d07123e0257",
+      "step": 366
+    },
+    {
+      "ref": "4e2502d7d614",
+      "step": 367
+    },
+    {
+      "ref": "1016a5e89bd6",
+      "step": 368
+    },
+    {
+      "ref": "be4d377432a0",
+      "step": 370
+    },
+    {
+      "ref": "78796304ae8d",
+      "step": 376
+    },
+    {
+      "ref": "c4281f979f1a",
+      "step": 378
+    },
+    {
+      "ref": "452438457feb",
+      "step": 379
+    },
+    {
+      "ref": "342a60f49658",
+      "step": 380
+    },
+    {
+      "ref": "94f490000290",
+      "step": 381
+    },
+    {
+      "ref": "206fa006722b",
+      "step": 383
+    },
+    {
+      "ref": "0471047c8190",
+      "step": 385
+    },
+    {
+      "ref": "ee95d9c76050",
+      "step": 388
+    },
+    {
+      "ref": "ee95d9c76050",
+      "step": 389
+    },
+    {
+      "ref": "a24c488ff45b",
+      "step": 390
+    },
+    {
+      "ref": "68912ae934f5",
+      "step": 391
+    },
+    {
+      "ref": "5f20295275ea",
+      "step": 395
+    },
+    {
+      "ref": "d4fc69fe33a8",
+      "step": 397
+    },
+    {
+      "ref": "e866f7a59db0",
+      "step": 400
+    },
+    {
+      "ref": "fb3d08e16b76",
+      "step": 401
+    },
+    {
+      "ref": "722e51e68827",
+      "step": 403
+    },
+    {
+      "ref": "a93c0d7d004f",
+      "step": 406
+    },
+    {
+      "ref": "4dd2b0a53da4",
+      "step": 407
+    },
+    {
+      "ref": "6e5f96b64e8f",
+      "step": 409
+    },
+    {
+      "ref": "7300a2e3b871",
+      "step": 410
+    },
+    {
+      "ref": "0aef95bd7edd",
+      "step": 413
+    },
+    {
+      "ref": "c3eb77c170ea",
+      "step": 415
+    },
+    {
+      "ref": "c3eb77c170ea",
+      "step": 416
+    },
+    {
+      "ref": "08ecbd7375c6",
+      "step": 417
+    },
+    {
+      "ref": "11018540d1b5",
+      "step": 418
+    },
+    {
+      "ref": "e669d4e4a862",
+      "step": 419
+    },
+    {
+      "ref": "4fda460f7262",
+      "step": 420
+    },
+    {
+      "ref": "2f245b2dcd79",
+      "step": 421
+    },
+    {
+      "ref": "2f245b2dcd79",
+      "step": 422
+    },
+    {
+      "ref": "321a1a022d77",
+      "step": 423
+    },
+    {
+      "ref": "49475b339b48",
+      "step": 424
+    },
+    {
+      "ref": "1579579b542f",
+      "step": 425
+    },
+    {
+      "ref": "47a9234d1e9c",
+      "step": 426
+    },
+    {
+      "ref": "788560b361d6",
+      "step": 428
+    },
+    {
+      "ref": "788560b361d6",
+      "step": 429
+    },
+    {
+      "ref": "d061eb25e871",
+      "step": 430
+    },
+    {
+      "ref": "9c3eee2632af",
+      "step": 431
+    },
+    {
+      "ref": "68a17a1956cb",
+      "step": 432
+    },
+    {
+      "ref": "33cc7ec41521",
+      "step": 433
+    },
+    {
+      "ref": "3835ebd5cac0",
+      "step": 435
+    },
+    {
+      "ref": "3a0d11a068db",
+      "step": 443
+    },
+    {
+      "ref": "4c2e2102da75",
+      "step": 448
+    },
+    {
+      "ref": "890d232236ba",
+      "step": 452
+    },
+    {
+      "ref": "3172916ad21d",
+      "step": 454
+    },
+    {
+      "ref": "3172916ad21d",
+      "step": 455
+    },
+    {
+      "ref": "9c26c50b7a18",
+      "step": 456
+    },
+    {
+      "ref": "d35cdbb991a4",
+      "step": 457
+    },
+    {
+      "ref": "d35cdbb991a4",
+      "step": 458
+    },
+    {
+      "ref": "34f06572ba19",
+      "step": 459
+    },
+    {
+      "ref": "5579481da866",
+      "step": 460
+    },
+    {
+      "ref": "508094c93275",
+      "step": 462
+    },
+    {
+      "ref": "508094c93275",
+      "step": 463
+    },
+    {
+      "ref": "f4f6d4c1b78a",
+      "step": 464
+    },
+    {
+      "ref": "f8447afcaa7f",
+      "step": 465
+    },
+    {
+      "ref": "f8447afcaa7f",
+      "step": 466
+    },
+    {
+      "ref": "f8447afcaa7f",
+      "step": 467
+    },
+    {
+      "ref": "f8447afcaa7f",
+      "step": 468
+    },
+    {
+      "ref": "a69bde61fd29",
+      "step": 469
+    },
+    {
+      "ref": "8b15b39d8f95",
+      "step": 477
+    },
+    {
+      "ref": "55be2319336e",
+      "step": 477
+    },
+    {
+      "ref": "f896a63b2065",
+      "step": 477
+    },
+    {
+      "ref": "d474e1d6ae31",
+      "step": 477
+    },
+    {
+      "ref": "5b307d1320da",
+      "step": 477
+    },
+    {
+      "ref": "bd579512b4bc",
+      "step": 478
+    },
+    {
+      "ref": "69b785e344ea",
+      "step": 481
+    },
+    {
+      "ref": "914ba43f2173",
+      "step": 481
+    },
+    {
+      "ref": "ddcacd85e886",
+      "step": 482
+    },
+    {
+      "ref": "163c0738420f",
+      "step": 484
+    },
+    {
+      "ref": "2cec13f18644",
+      "step": 485
+    },
+    {
+      "ref": "32064769d664",
+      "step": 486
+    },
+    {
+      "ref": "0d7ee0610706",
+      "step": 487
+    }
+  ],
+  "name": "handleRemoveQueueItemModalConfirmed",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotFoundException (src/Sonarr.Api.V5/Queue/QueueController.cs:88)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 4,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:330",
+          "code": "!removalMethod.HasValue",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 5,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/Queue/QueueController.cs:332)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:335",
+          "code": "!blocklistMethod.HasValue",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:330",
+          "code": "!removalMethod.HasValue",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 6,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/Queue/QueueController.cs:337)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:403",
+          "code": "queueItem == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 7,
+      "name": "throws NotFoundException (src/Sonarr.Api.V5/Queue/QueueController.cs:405)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:410",
+          "code": "trackedDownload == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:403",
+          "code": "queueItem == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 8,
+      "name": "throws NotFoundException (src/Sonarr.Api.V5/Queue/QueueController.cs:412)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 9,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/Queue/QueueController.cs:361)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:370",
+          "code": "downloadClient == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:366",
+          "code": "removalMethod == QueueRemovalMethod.ChangeCategory",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 10,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/Queue/QueueController.cs:372)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:375",
+          "code": "!trackedDownload.DownloadItem.DownloadClientInfo.HasPostImportCategory",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:370",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:366",
+          "code": "removalMethod == QueueRemovalMethod.ChangeCategory",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 11,
+      "name": "throws BadRequestException (src/Sonarr.Api.V5/Queue/QueueController.cs:377)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:169",
+          "code": "faultElement != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 12,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:116",
+          "code": "!deleteData",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 13,
+      "name": "throws NotSupportedException (src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:118)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:86",
+          "code": "!deleteData",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 14,
+      "name": "throws NotSupportedException (src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:88)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 15,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:71",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Forbidden ||\n                    ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:69",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 16,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:80",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:90",
+          "code": "cachedCookies == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 17,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:233",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 18,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 19,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 20,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:252",
+          "code": "response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 21,
+      "name": "throws FreeboxDownloadException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:260",
+          "code": "responseContent.Success",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:256",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:252",
+          "code": "response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 22,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:256",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:252",
+          "code": "response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 23,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:87",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:108",
+          "code": "deleteData",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 24,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:93",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:91",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:108",
+          "code": "deleteData",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 25,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:93",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:91",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:108",
+          "code": "deleteData",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 26,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:103",
+          "code": "result.Error != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:108",
+          "code": "deleteData",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 27,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:150",
+          "code": "result.Result == NzbVortexResultType.NotLoggedIn",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:141",
+          "code": "result.Result == NzbVortexResultType.NotLoggedIn",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:118",
+          "code": "int.TryParse(item.DownloadId, out var id)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 28,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:158",
+          "code": "(JsonException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:118",
+          "code": "int.TryParse(item.DownloadId, out var id)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 29,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:162",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:118",
+          "code": "int.TryParse(item.DownloadId, out var id)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 30,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:168",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:166",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:118",
+          "code": "int.TryParse(item.DownloadId, out var id)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 31,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:168",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:166",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:118",
+          "code": "int.TryParse(item.DownloadId, out var id)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 32,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:205",
+          "code": "authResult.LoginResult == NzbVortexLoginResultType.Failed",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:183",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:129",
+          "code": "requiresAuthentication",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:118",
+          "code": "int.TryParse(item.DownloadId, out var id)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 33,
+      "name": "throws NzbVortexAuthenticationException (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:243",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:241",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 34,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:243",
+          "code": "ex.Response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:241",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 35,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:250",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 36,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:257",
+          "code": "result.Error != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 37,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 38,
+      "name": "throws NotSupportedException (src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:105)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:138",
+          "code": "response.GetIntResponse() != 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 39,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:140)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:208",
+          "code": "faultElement != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 40,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:203",
+          "code": "(JsonException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 41,
+      "name": "throws an exception (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:209",
+          "code": "result.Failed",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 42,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:229",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 43,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:233",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 44,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:239",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 45,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:239",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 46,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:270",
+          "code": "result.Failed",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:203",
+          "code": "(JsonException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 47,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:343",
+          "code": "response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:332",
+          "code": "response.StatusCode == HttpStatusCode.Conflict",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 48,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:350",
+          "code": "transmissionResponse == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:343",
+          "code": "response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 49,
+      "name": "throws TransmissionException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:354",
+          "code": "transmissionResponse.Result != \"success\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:350",
+          "code": "transmissionResponse == null",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:343",
+          "code": "response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 50,
+      "name": "throws TransmissionException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:361",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 51,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:367",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:365",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 52,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:367",
+          "code": "ex.Status == WebExceptionStatus.TrustFailure",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:365",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 53,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:280",
+          "case": "HttpStatusCode.MovedPermanently",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 54,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:284",
+          "case": "HttpStatusCode.Forbidden",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 55,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:289",
+          "code": "sessionId == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:286",
+          "case": "HttpStatusCode.Conflict",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 56,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:295",
+          "case": "default",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 57,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:57",
+          "code": "values.Length > 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:52",
+          "code": "values == null || values.Length == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:280",
+          "case": "HttpStatusCode.MovedPermanently",
+          "code": "response.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:269",
+          "code": "sessionId == null || reauthenticate",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 58,
+      "name": "throws ApplicationException (src/NzbDrone.Common/Http/HttpHeader.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:64",
+          "code": "ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:62",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 59,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:64",
+          "code": "ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:62",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:359",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 60,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:375",
+          "code": "!trackedDownload.DownloadItem.DownloadClientInfo.HasPostImportCategory",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:370",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:366",
+          "code": "removalMethod == QueueRemovalMethod.ChangeCategory",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 61,
+      "name": "throws NotSupportedException (src/NzbDrone.Core/Download/DownloadClientBase.cs:196)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:38",
+          "code": "!SupportsLabels",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:375",
+          "code": "!trackedDownload.DownloadItem.DownloadClientInfo.HasPostImportCategory",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:370",
+          "code": "downloadClient == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:366",
+          "code": "removalMethod == QueueRemovalMethod.ChangeCategory",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:355",
+          "code": "removalMethod == QueueRemovalMethod.RemoveFromClient",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 62,
+      "name": "throws NotSupportedException (src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:40)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/FailedDownloadService.cs:77",
+          "code": "history.Any()",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:383",
+          "code": "blocklist",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:86",
+          "code": "trackedDownload == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueController.cs:77",
+          "code": "pendingRelease != null",
+          "kind": "unless"
+        },
+        {
+          "at": "frontend/src/Activity/Queue/useQueue.ts:126",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 63,
+      "name": "throws InvalidOperationException (src/NzbDrone.Core/Download/FailedDownloadService.cs:83)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Activity/Queue/QueueRow.tsx:453",
+    "code": "onRemovePress={handleRemoveQueueItemModalConfirmed}",
+    "point": "ts|frontend/src/Activity/Queue/QueueRow.tsx#QueueRow.handleRemoveQueueItemModalConfirmed",
+    "triggers": [
+      "RemoveQueueItemModal onRemovePress (frontend/src/Activity/Queue/QueueRow.tsx:453)"
+    ],
+    "what": "RemoveQueueItemModal onRemovePress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4ed5b304ec33"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "0a66fe4ea485"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b365460ca4be"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "6c651a00bcff"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 5,
+      "n": 15,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "db1561452ea8"
+    },
+    {
+      "from": 4,
+      "n": 17,
+      "ref": "1f4a8613c300"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "11408c977a8b"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "23aec3ad7079"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "10279b48e9be"
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "f2619db1f963"
+    },
+    {
+      "from": 18,
+      "n": 22,
+      "ref": "1a27b3a3b419"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "a3366761b64d"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "10dcaea9c508"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "4b5a4c379b83"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "29f334efbe7f"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "d605dcf5b777"
+    },
+    {
+      "from": 23,
+      "n": 28,
+      "ref": "b5026e3c2c61"
+    },
+    {
+      "from": 22,
+      "n": 29,
+      "ref": "2afc1f55c4bf"
+    },
+    {
+      "from": 22,
+      "n": 30,
+      "ref": "a219d093bce9"
+    },
+    {
+      "from": 22,
+      "n": 31,
+      "ref": "f13f1a4c3727"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "04511e858ebc"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "3502b81d78c1"
+    },
+    {
+      "from": 18,
+      "n": 34,
+      "ref": "2d0a143266f3",
+      "sameAs": 22
+    },
+    {
+      "from": 18,
+      "n": 35,
+      "ref": "07b794e1dbe8"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "4773297d57b2"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "cecbf8c2064a"
+    },
+    {
+      "from": 36,
+      "n": 38,
+      "ref": "82c4ed590c10"
+    },
+    {
+      "from": 36,
+      "n": 39,
+      "ref": "cf6ccd0da3be"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "ce30f7080b49"
+    },
+    {
+      "from": 39,
+      "n": 41,
+      "ref": "cca7bccf89a2"
+    },
+    {
+      "from": 4,
+      "n": 42,
+      "ref": "de702d8c35c8"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "1d2705df38c6"
+    },
+    {
+      "from": 43,
+      "n": 44,
+      "ref": "940864e75b79"
+    },
+    {
+      "from": 42,
+      "n": 45,
+      "ref": "a90f6cf0635a"
+    },
+    {
+      "from": 45,
+      "n": 46,
+      "ref": "2fa336dcf5a5"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "2a75783c49ef"
+    },
+    {
+      "from": 42,
+      "n": 48,
+      "ref": "0c199b1a7113"
+    },
+    {
+      "from": 48,
+      "n": 49,
+      "ref": "b08035bf098c"
+    },
+    {
+      "from": 49,
+      "n": 50,
+      "ref": "c6cc58c7d9a1"
+    },
+    {
+      "from": 49,
+      "n": 51,
+      "ref": "82e83027cf0a",
+      "sameAs": 31
+    },
+    {
+      "from": 48,
+      "n": 52,
+      "ref": "138e1fd85ec1"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "891ecd2b3974"
+    },
+    {
+      "from": 48,
+      "n": 54,
+      "ref": "a15261bd8d52"
+    },
+    {
+      "from": 48,
+      "n": 55,
+      "ref": "cf473a2497c0"
+    },
+    {
+      "from": 4,
+      "n": 56,
+      "ref": "609daff48fde"
+    },
+    {
+      "from": 4,
+      "n": 57,
+      "ref": "6216d3bc7a5c"
+    },
+    {
+      "from": 57,
+      "n": 58,
+      "ref": "6d70c8e30787"
+    },
+    {
+      "from": 57,
+      "n": 59,
+      "ref": "9787f3c2610d"
+    },
+    {
+      "from": 59,
+      "n": 60,
+      "ref": "34b05b64885f"
+    },
+    {
+      "from": 4,
+      "n": 61,
+      "ref": "60f6bd7531d8"
+    },
+    {
+      "from": 61,
+      "n": 62,
+      "ref": "c2ae0026818e"
+    },
+    {
+      "from": 62,
+      "n": 63,
+      "ref": "bc4c7d13fe7e"
+    },
+    {
+      "from": 61,
+      "n": 64,
+      "ref": "3c824e5cafc9"
+    },
+    {
+      "from": 64,
+      "n": 65,
+      "ref": "fde7e2949a14"
+    },
+    {
+      "from": 65,
+      "n": 66,
+      "ref": "b71934f6532b"
+    },
+    {
+      "from": 66,
+      "n": 67,
+      "ref": "a2b6c0578adf"
+    },
+    {
+      "from": 66,
+      "n": 68,
+      "ref": "489aa80a8583"
+    },
+    {
+      "from": 68,
+      "n": 69,
+      "ref": "c3ab62b51864"
+    },
+    {
+      "from": 68,
+      "n": 70,
+      "ref": "459ca4a2d972"
+    },
+    {
+      "from": 70,
+      "n": 71,
+      "ref": "5c56abbd63db"
+    },
+    {
+      "from": 71,
+      "n": 72,
+      "ref": "0ea4ee953a42"
+    },
+    {
+      "from": 68,
+      "n": 73,
+      "ref": "b3d760fdeded"
+    },
+    {
+      "from": 68,
+      "n": 74,
+      "ref": "195716d35b5c"
+    },
+    {
+      "from": 65,
+      "n": 75,
+      "ref": "b7cca2ed60c0",
+      "sameAs": 66
+    },
+    {
+      "from": 65,
+      "n": 76,
+      "ref": "c40a57462efd",
+      "sameAs": 66
+    },
+    {
+      "from": 64,
+      "n": 77,
+      "ref": "9dc1f07c5b21"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "888cc6bc3e48",
+      "sameAs": 68
+    },
+    {
+      "from": 77,
+      "n": 79,
+      "ref": "b4452268cdfa",
+      "sameAs": 67
+    },
+    {
+      "from": 77,
+      "n": 80,
+      "ref": "200256ef4faf"
+    },
+    {
+      "from": 80,
+      "n": 81,
+      "ref": "ac97ae17090c"
+    },
+    {
+      "from": 81,
+      "n": 82,
+      "ref": "791782b327d1"
+    },
+    {
+      "from": 64,
+      "n": 83,
+      "ref": "c3e5833e7480"
+    },
+    {
+      "from": 83,
+      "n": 84,
+      "ref": "fb96c958b178",
+      "sameAs": 68
+    },
+    {
+      "from": 83,
+      "n": 85,
+      "ref": "0fddd690299b",
+      "sameAs": 67
+    },
+    {
+      "from": 83,
+      "n": 86,
+      "ref": "1ccdf49f0e79",
+      "sameAs": 80
+    },
+    {
+      "from": 64,
+      "n": 87,
+      "ref": "0a5cee2b93b3"
+    },
+    {
+      "from": 87,
+      "n": 88,
+      "ref": "cd3388148bf7"
+    },
+    {
+      "from": 87,
+      "n": 89,
+      "ref": "143114f51672"
+    },
+    {
+      "from": 87,
+      "n": 90,
+      "ref": "7dc6663450ee"
+    },
+    {
+      "from": 87,
+      "n": 91,
+      "ref": "f203c9dc81d5"
+    },
+    {
+      "from": 61,
+      "n": 92,
+      "ref": "5a16bec94c45"
+    },
+    {
+      "from": 92,
+      "n": 93,
+      "ref": "0cbbfde875b9",
+      "sameAs": 87
+    },
+    {
+      "from": 61,
+      "n": 94,
+      "ref": "9cf4b437e379"
+    },
+    {
+      "from": 94,
+      "n": 95,
+      "ref": "db519c984c32",
+      "sameAs": 87
+    },
+    {
+      "from": 61,
+      "n": 96,
+      "ref": "3f4e5e140f69"
+    },
+    {
+      "from": 96,
+      "n": 97,
+      "ref": "11fb5ce6dc14"
+    },
+    {
+      "from": 97,
+      "n": 98,
+      "ref": "dbd0b700ec26"
+    },
+    {
+      "from": 61,
+      "n": 99,
+      "ref": "e641dc82d8f3"
+    },
+    {
+      "from": 99,
+      "n": 100,
+      "ref": "c5528d7e5f39",
+      "sameAs": 87
+    },
+    {
+      "from": 99,
+      "n": 101,
+      "ref": "abae127f56c9"
+    },
+    {
+      "from": 101,
+      "n": 102,
+      "ref": "edd121020222"
+    },
+    {
+      "from": 101,
+      "n": 103,
+      "ref": "aacb63f9e0fb"
+    },
+    {
+      "from": 101,
+      "n": 104,
+      "ref": "8c2c81c04057"
+    },
+    {
+      "from": 101,
+      "n": 105,
+      "ref": "3b3d98a9ebde"
+    },
+    {
+      "from": 99,
+      "n": 106,
+      "ref": "1b2babb61599"
+    },
+    {
+      "from": 106,
+      "n": 107,
+      "ref": "5448149077a5"
+    },
+    {
+      "from": 106,
+      "n": 108,
+      "ref": "77792e8cf2dc"
+    },
+    {
+      "from": 106,
+      "n": 109,
+      "ref": "628b5a9aae4a"
+    },
+    {
+      "from": 106,
+      "n": 110,
+      "ref": "1e87f6c15b75"
+    },
+    {
+      "from": 99,
+      "n": 111,
+      "ref": "3033e2a17663"
+    },
+    {
+      "from": 61,
+      "n": 112,
+      "ref": "448efa1016bf"
+    },
+    {
+      "from": 112,
+      "n": 113,
+      "ref": "bc612b9ee89e",
+      "sameAs": 87
+    },
+    {
+      "from": 112,
+      "n": 114,
+      "ref": "e355b9025569",
+      "sameAs": 101
+    },
+    {
+      "from": 112,
+      "n": 115,
+      "ref": "0a6d37546e82",
+      "sameAs": 106
+    },
+    {
+      "from": 112,
+      "n": 116,
+      "ref": "97e7b46e0ac9"
+    },
+    {
+      "from": 61,
+      "n": 117,
+      "ref": "892298f2f62d"
+    },
+    {
+      "from": 117,
+      "n": 118,
+      "ref": "4600fcdd254d"
+    },
+    {
+      "from": 118,
+      "n": 119,
+      "ref": "3144033c9da1"
+    },
+    {
+      "from": 118,
+      "n": 120,
+      "ref": "ba2b3dbdb412"
+    },
+    {
+      "from": 118,
+      "n": 121,
+      "ref": "d3d75a933327"
+    },
+    {
+      "from": 118,
+      "n": 122,
+      "ref": "bdd4a4cffac3"
+    },
+    {
+      "from": 122,
+      "n": 123,
+      "ref": "7f9a773fec0c"
+    },
+    {
+      "from": 123,
+      "n": 124,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 123,
+      "n": 125,
+      "ref": "47974d1dad41"
+    },
+    {
+      "from": 122,
+      "n": 126,
+      "ref": "0a8b7b1e1889"
+    },
+    {
+      "from": 126,
+      "n": 127,
+      "ref": "8f177bacdad0"
+    },
+    {
+      "from": 127,
+      "n": 128,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "from": 127,
+      "n": 129,
+      "ref": "0e9025e3e143"
+    },
+    {
+      "from": 122,
+      "n": 130,
+      "ref": "ef6db94cbc33"
+    },
+    {
+      "from": 122,
+      "n": 131,
+      "ref": "20583c29c573"
+    },
+    {
+      "from": 131,
+      "n": 132,
+      "ref": "5899a2b00154"
+    },
+    {
+      "from": 131,
+      "n": 133,
+      "ref": "867961d38410"
+    },
+    {
+      "from": 133,
+      "n": 134,
+      "ref": "8567fb0ec2ef",
+      "sameAs": 126
+    },
+    {
+      "from": 131,
+      "n": 135,
+      "ref": "7fe012d8e253"
+    },
+    {
+      "from": 131,
+      "n": 136,
+      "ref": "49c17561fe17"
+    },
+    {
+      "from": 131,
+      "n": 137,
+      "ref": "04fc8dd63df7"
+    },
+    {
+      "from": 131,
+      "n": 138,
+      "ref": "0e2e78322a97"
+    },
+    {
+      "from": 131,
+      "n": 139,
+      "ref": "88deec282fd7"
+    },
+    {
+      "from": 131,
+      "n": 140,
+      "ref": "7a9352fa98e6"
+    },
+    {
+      "from": 140,
+      "n": 141,
+      "ref": "6d3d278059be"
+    },
+    {
+      "from": 140,
+      "n": 142,
+      "ref": "542e1010e9b6"
+    },
+    {
+      "from": 140,
+      "n": 143,
+      "ref": "ee08af56c7b4"
+    },
+    {
+      "from": 140,
+      "n": 144,
+      "ref": "bb9b3620926a",
+      "sameAs": 133
+    },
+    {
+      "from": 131,
+      "n": 145,
+      "ref": "d1efd4f67312"
+    },
+    {
+      "from": 145,
+      "n": 146,
+      "ref": "0e175301ee7a"
+    },
+    {
+      "from": 131,
+      "n": 147,
+      "ref": "3c99d0bd9157"
+    },
+    {
+      "from": 131,
+      "n": 148,
+      "ref": "6fde3fefd27a",
+      "sameAs": 133
+    },
+    {
+      "from": 118,
+      "n": 149,
+      "ref": "7c0cb92de11a"
+    },
+    {
+      "from": 118,
+      "n": 150,
+      "ref": "086c91d84d3e"
+    },
+    {
+      "from": 118,
+      "n": 151,
+      "ref": "6c963d6cb593",
+      "sameAs": 140
+    },
+    {
+      "from": 61,
+      "n": 152,
+      "ref": "4e04e105c331"
+    },
+    {
+      "from": 152,
+      "n": 153,
+      "ref": "1922885f6f40"
+    },
+    {
+      "from": 153,
+      "n": 154,
+      "ref": "7858a87f1962"
+    },
+    {
+      "from": 153,
+      "n": 155,
+      "ref": "24ec91a62521"
+    },
+    {
+      "from": 153,
+      "n": 156,
+      "ref": "f09bf3911fa3"
+    },
+    {
+      "from": 156,
+      "n": 157,
+      "ref": "82785f6f3983"
+    },
+    {
+      "from": 156,
+      "n": 158,
+      "ref": "f3dc3f8b0a0a"
+    },
+    {
+      "from": 158,
+      "n": 159,
+      "ref": "b7e2ff05eca0"
+    },
+    {
+      "from": 158,
+      "n": 160,
+      "ref": "0f05ff292c91"
+    },
+    {
+      "from": 158,
+      "n": 161,
+      "ref": "d9f1d48a1975"
+    },
+    {
+      "from": 158,
+      "n": 162,
+      "ref": "d3a7a25a879e",
+      "sameAs": 160
+    },
+    {
+      "from": 158,
+      "n": 163,
+      "ref": "3cd7990f690e"
+    },
+    {
+      "from": 158,
+      "n": 164,
+      "ref": "d5d7add3305e"
+    },
+    {
+      "from": 158,
+      "n": 165,
+      "ref": "12db28d57b04"
+    },
+    {
+      "from": 165,
+      "n": 166,
+      "ref": "696f91d0add1"
+    },
+    {
+      "from": 165,
+      "n": 167,
+      "ref": "b2f43853034b"
+    },
+    {
+      "from": 165,
+      "n": 168,
+      "ref": "95c9042cc0c2"
+    },
+    {
+      "from": 165,
+      "n": 169,
+      "ref": "76fc1417faaa",
+      "sameAs": 160
+    },
+    {
+      "from": 165,
+      "n": 170,
+      "ref": "4c8e1fb9ca93"
+    },
+    {
+      "from": 165,
+      "n": 171,
+      "ref": "484ce760902b"
+    },
+    {
+      "from": 165,
+      "n": 172,
+      "ref": "cca368c471ca"
+    },
+    {
+      "from": 165,
+      "n": 173,
+      "ref": "5f5c91900d72",
+      "sameAs": 171
+    },
+    {
+      "from": 158,
+      "n": 174,
+      "ref": "fb38a2bbdfb8"
+    },
+    {
+      "from": 158,
+      "n": 175,
+      "ref": "d2520ffd6fd4"
+    },
+    {
+      "from": 158,
+      "n": 176,
+      "ref": "10835cfecf5e"
+    },
+    {
+      "from": 158,
+      "n": 177,
+      "ref": "98306a394fba"
+    },
+    {
+      "from": 158,
+      "n": 178,
+      "ref": "2cb081a4358f"
+    },
+    {
+      "from": 158,
+      "n": 179,
+      "ref": "359f32283772",
+      "sameAs": 165
+    },
+    {
+      "from": 158,
+      "n": 180,
+      "ref": "560d6f073f0f"
+    },
+    {
+      "from": 158,
+      "n": 181,
+      "ref": "6cf92bf3df37",
+      "sameAs": 160
+    },
+    {
+      "from": 153,
+      "n": 182,
+      "ref": "f8ad6aa6bffd",
+      "sameAs": 165
+    },
+    {
+      "from": 61,
+      "n": 183,
+      "ref": "2b0bde2017ea"
+    },
+    {
+      "from": 183,
+      "n": 184,
+      "ref": "7a2ef0c6150f"
+    },
+    {
+      "from": 184,
+      "n": 185,
+      "ref": "d9286bef605f"
+    },
+    {
+      "from": 185,
+      "n": 186,
+      "ref": "4f49ba3c56da"
+    },
+    {
+      "from": 185,
+      "n": 187,
+      "ref": "dd73c90f525b",
+      "sameAs": 123
+    },
+    {
+      "from": 185,
+      "n": 188,
+      "ref": "2a361bcb5493"
+    },
+    {
+      "from": 185,
+      "n": 189,
+      "ref": "740213f84192"
+    },
+    {
+      "from": 185,
+      "n": 190,
+      "ref": "bfae65ba120d"
+    },
+    {
+      "from": 185,
+      "n": 191,
+      "ref": "7d98f0d85c0c"
+    },
+    {
+      "from": 185,
+      "n": 192,
+      "ref": "208a2786a9aa"
+    },
+    {
+      "from": 183,
+      "n": 193,
+      "ref": "1137b43cb99a"
+    },
+    {
+      "from": 193,
+      "n": 194,
+      "ref": "79643b5c14c2",
+      "sameAs": 185
+    },
+    {
+      "from": 61,
+      "n": 195,
+      "ref": "82566a086f44"
+    },
+    {
+      "from": 195,
+      "n": 196,
+      "ref": "8c2b8baee4d0"
+    },
+    {
+      "from": 196,
+      "n": 197,
+      "ref": "a1c6b3ee4240"
+    },
+    {
+      "from": 196,
+      "n": 198,
+      "ref": "6ffe3f5d6063"
+    },
+    {
+      "from": 198,
+      "n": 199,
+      "ref": "8aa0239e4325"
+    },
+    {
+      "from": 198,
+      "n": 200,
+      "ref": "054457e2c5db",
+      "sameAs": 123
+    },
+    {
+      "from": 196,
+      "n": 201,
+      "ref": "66504984d785"
+    },
+    {
+      "from": 201,
+      "n": 202,
+      "ref": "bc5dd2f6e132"
+    },
+    {
+      "from": 202,
+      "n": 203,
+      "ref": "dba52d76f752"
+    },
+    {
+      "from": 202,
+      "n": 204,
+      "ref": "fe113d856534"
+    },
+    {
+      "from": 202,
+      "n": 205,
+      "ref": "f77a238f0a4e"
+    },
+    {
+      "from": 202,
+      "n": 206,
+      "ref": "edc75916c261"
+    },
+    {
+      "from": 202,
+      "n": 207,
+      "ref": "347518aa5621",
+      "sameAs": 198
+    },
+    {
+      "from": 202,
+      "n": 208,
+      "ref": "ba75c7ca3804"
+    },
+    {
+      "from": 202,
+      "n": 209,
+      "ref": "17f4b438e69a"
+    },
+    {
+      "from": 202,
+      "n": 210,
+      "ref": "67e79977eed9"
+    },
+    {
+      "from": 202,
+      "n": 211,
+      "ref": "7ab07431e037"
+    },
+    {
+      "from": 202,
+      "n": 212,
+      "ref": "1f21c1ae40c0"
+    },
+    {
+      "from": 212,
+      "n": 213,
+      "ref": "9cdbb67f6dec"
+    },
+    {
+      "from": 202,
+      "n": 214,
+      "ref": "e8c1a5724b60"
+    },
+    {
+      "from": 202,
+      "n": 215,
+      "ref": "e8c1a5724b60"
+    },
+    {
+      "from": 202,
+      "n": 216,
+      "ref": "e8c1a5724b60"
+    },
+    {
+      "from": 202,
+      "n": 217,
+      "ref": "488339b45f37"
+    },
+    {
+      "from": 202,
+      "n": 218,
+      "ref": "b11ff49a9597"
+    },
+    {
+      "from": 202,
+      "n": 219,
+      "ref": "81cc0d8a5c85",
+      "sameAs": 198
+    },
+    {
+      "from": 202,
+      "n": 220,
+      "ref": "eddffd3d7d59"
+    },
+    {
+      "from": 202,
+      "n": 221,
+      "ref": "52693a224ee0"
+    },
+    {
+      "from": 202,
+      "n": 222,
+      "ref": "68d459ae4569"
+    },
+    {
+      "from": 202,
+      "n": 223,
+      "ref": "a0504dbe5e8b"
+    },
+    {
+      "from": 202,
+      "n": 224,
+      "ref": "649e37343b13"
+    },
+    {
+      "from": 201,
+      "n": 225,
+      "ref": "a616c2189b14"
+    },
+    {
+      "from": 201,
+      "n": 226,
+      "ref": "893fa2b1317d"
+    },
+    {
+      "from": 201,
+      "n": 227,
+      "ref": "77e05696ec78"
+    },
+    {
+      "from": 201,
+      "n": 228,
+      "ref": "9a505bcedfc4"
+    },
+    {
+      "from": 201,
+      "n": 229,
+      "ref": "e1163668e82b",
+      "sameAs": 202
+    },
+    {
+      "from": 201,
+      "n": 230,
+      "ref": "aade6a8795db"
+    },
+    {
+      "from": 201,
+      "n": 231,
+      "ref": "33f9b186fa1b"
+    },
+    {
+      "from": 201,
+      "n": 232,
+      "ref": "9436f3a81441"
+    },
+    {
+      "from": 201,
+      "n": 233,
+      "ref": "895d5298a5f2"
+    },
+    {
+      "from": 195,
+      "n": 234,
+      "ref": "ed88c5a5ae34"
+    },
+    {
+      "from": 234,
+      "n": 235,
+      "ref": "f58e818f2c89"
+    },
+    {
+      "from": 234,
+      "n": 236,
+      "ref": "16d339ff8003",
+      "sameAs": 198
+    },
+    {
+      "from": 234,
+      "n": 237,
+      "ref": "0e6c2319749b"
+    },
+    {
+      "from": 234,
+      "n": 238,
+      "ref": "4687bf59d364"
+    },
+    {
+      "from": 234,
+      "n": 239,
+      "ref": "ef5a0a3a092d"
+    },
+    {
+      "from": 234,
+      "n": 240,
+      "ref": "8e6c4695f0b2",
+      "sameAs": 201
+    },
+    {
+      "from": 195,
+      "n": 241,
+      "ref": "4f52f8d48bc1",
+      "sameAs": 196
+    },
+    {
+      "from": 61,
+      "n": 242,
+      "ref": "75f1c55e3cda"
+    },
+    {
+      "from": 242,
+      "n": 243,
+      "ref": "09b7695a6398",
+      "sameAs": 87
+    },
+    {
+      "from": 242,
+      "n": 244,
+      "ref": "46d9780aa2b2"
+    },
+    {
+      "from": 244,
+      "n": 245,
+      "ref": "916568eea4bf"
+    },
+    {
+      "from": 245,
+      "n": 246,
+      "ref": "3f558993af53"
+    },
+    {
+      "from": 246,
+      "n": 247,
+      "ref": "25415bc070d4"
+    },
+    {
+      "from": 247,
+      "n": 248,
+      "ref": "831a61a2e3ce"
+    },
+    {
+      "from": 247,
+      "n": 249,
+      "ref": "d3d1380c312a",
+      "sameAs": 123
+    },
+    {
+      "from": 246,
+      "n": 250,
+      "ref": "63afef74f207"
+    },
+    {
+      "from": 246,
+      "n": 251,
+      "ref": "e04f9588280d"
+    },
+    {
+      "from": 246,
+      "n": 252,
+      "ref": "8a02c8450715"
+    },
+    {
+      "from": 246,
+      "n": 253,
+      "ref": "e8863654f655"
+    },
+    {
+      "from": 246,
+      "n": 254,
+      "ref": "829983ab5c2d"
+    },
+    {
+      "from": 244,
+      "n": 255,
+      "ref": "49fd69abae60"
+    },
+    {
+      "from": 255,
+      "n": 256,
+      "ref": "da275e794767",
+      "sameAs": 246
+    },
+    {
+      "from": 244,
+      "n": 257,
+      "ref": "1ce0031a8acb"
+    },
+    {
+      "from": 257,
+      "n": 258,
+      "ref": "c32199b5b414",
+      "sameAs": 246
+    },
+    {
+      "from": 244,
+      "n": 259,
+      "ref": "b1aaab369c79",
+      "sameAs": 257
+    },
+    {
+      "from": 61,
+      "n": 260,
+      "ref": "80fe2de0cb50"
+    },
+    {
+      "from": 61,
+      "n": 261,
+      "ref": "be8ff119ccfc"
+    },
+    {
+      "from": 261,
+      "n": 262,
+      "ref": "8a8f5ff29ab3"
+    },
+    {
+      "from": 262,
+      "n": 263,
+      "ref": "0f5b97f245c0"
+    },
+    {
+      "from": 262,
+      "n": 264,
+      "ref": "987048b01f5e"
+    },
+    {
+      "from": 262,
+      "n": 265,
+      "ref": "de961f6351b1"
+    },
+    {
+      "from": 262,
+      "n": 266,
+      "ref": "710d1383636d"
+    },
+    {
+      "from": 262,
+      "n": 267,
+      "ref": "71a0c7c33f8b"
+    },
+    {
+      "from": 261,
+      "n": 268,
+      "ref": "a7fcfea1212f"
+    },
+    {
+      "from": 268,
+      "n": 269,
+      "ref": "3bed1aec0f32"
+    },
+    {
+      "from": 268,
+      "n": 270,
+      "ref": "f0421fbda763"
+    },
+    {
+      "from": 268,
+      "n": 271,
+      "ref": "2f658aba5e31"
+    },
+    {
+      "from": 268,
+      "n": 272,
+      "ref": "3b37744c0b1b"
+    },
+    {
+      "from": 268,
+      "n": 273,
+      "ref": "f5460b065df8"
+    },
+    {
+      "from": 268,
+      "n": 274,
+      "ref": "9c5bd67693b8"
+    },
+    {
+      "from": 61,
+      "n": 275,
+      "ref": "321c488bc2b3"
+    },
+    {
+      "from": 275,
+      "n": 276,
+      "ref": "09080a4932a2"
+    },
+    {
+      "from": 276,
+      "n": 277,
+      "ref": "160efe79147e"
+    },
+    {
+      "from": 276,
+      "n": 278,
+      "ref": "323a7049cdc2"
+    },
+    {
+      "from": 276,
+      "n": 279,
+      "ref": "d3408bada441"
+    },
+    {
+      "from": 276,
+      "n": 280,
+      "ref": "c7cd65de8a75"
+    },
+    {
+      "from": 276,
+      "n": 281,
+      "ref": "6b3e3e0183c9"
+    },
+    {
+      "from": 61,
+      "n": 282,
+      "ref": "289781a2003f"
+    },
+    {
+      "from": 282,
+      "n": 283,
+      "ref": "a835bc248796",
+      "sameAs": 87
+    },
+    {
+      "from": 282,
+      "n": 284,
+      "ref": "d924f9640e03"
+    },
+    {
+      "from": 284,
+      "n": 285,
+      "ref": "4be3a6669998"
+    },
+    {
+      "from": 285,
+      "n": 286,
+      "ref": "d71432baf60c"
+    },
+    {
+      "from": 285,
+      "n": 287,
+      "ref": "cc6b7eb3d5e9"
+    },
+    {
+      "from": 285,
+      "n": 288,
+      "ref": "1115b09a2ea2",
+      "sameAs": 70
+    },
+    {
+      "from": 285,
+      "n": 289,
+      "ref": "4bfcf1e96ee9"
+    },
+    {
+      "from": 285,
+      "n": 290,
+      "ref": "9d4ab4e5e733"
+    },
+    {
+      "from": 284,
+      "n": 291,
+      "ref": "83c49e81ce3d"
+    },
+    {
+      "from": 291,
+      "n": 292,
+      "ref": "d26c42910051"
+    },
+    {
+      "from": 292,
+      "n": 293,
+      "ref": "77bb70a44e57"
+    },
+    {
+      "from": 61,
+      "n": 294,
+      "ref": "791771b534a3"
+    },
+    {
+      "from": 294,
+      "n": 295,
+      "ref": "bb3b424da9ec"
+    },
+    {
+      "from": 295,
+      "n": 296,
+      "ref": "59c0415c69f2"
+    },
+    {
+      "from": 296,
+      "n": 297,
+      "ref": "89e7bc006843"
+    },
+    {
+      "from": 297,
+      "n": 298,
+      "ref": "9ccb952f716b"
+    },
+    {
+      "from": 298,
+      "n": 299,
+      "ref": "aef93bc15de0"
+    },
+    {
+      "from": 298,
+      "n": 300,
+      "ref": "1c5e5f420bd8",
+      "sameAs": 123
+    },
+    {
+      "from": 297,
+      "n": 301,
+      "ref": "3ec30341feb9"
+    },
+    {
+      "from": 297,
+      "n": 302,
+      "ref": "289b2de62c67"
+    },
+    {
+      "from": 297,
+      "n": 303,
+      "ref": "85f1fc757779"
+    },
+    {
+      "from": 297,
+      "n": 304,
+      "ref": "5edeb9c494f2"
+    },
+    {
+      "from": 297,
+      "n": 305,
+      "ref": "79c6ee16999d",
+      "sameAs": 304
+    },
+    {
+      "from": 297,
+      "n": 306,
+      "ref": "7acc77516457",
+      "sameAs": 304
+    },
+    {
+      "from": 297,
+      "n": 307,
+      "ref": "ad0e2808c23d",
+      "sameAs": 304
+    },
+    {
+      "from": 296,
+      "n": 308,
+      "ref": "cb01933dff3c"
+    },
+    {
+      "from": 296,
+      "n": 309,
+      "ref": "0ba04a071125"
+    },
+    {
+      "from": 296,
+      "n": 310,
+      "ref": "d067d20188c9"
+    },
+    {
+      "from": 296,
+      "n": 311,
+      "ref": "b5f11574661d"
+    },
+    {
+      "from": 296,
+      "n": 312,
+      "ref": "5966c6b50475"
+    },
+    {
+      "from": 312,
+      "n": 313,
+      "ref": "0d81e1210687"
+    },
+    {
+      "from": 313,
+      "n": 314,
+      "ref": "875a32048a0f"
+    },
+    {
+      "from": 313,
+      "n": 315,
+      "ref": "f9e6822766ca"
+    },
+    {
+      "from": 313,
+      "n": 316,
+      "ref": "51e77025701e"
+    },
+    {
+      "from": 312,
+      "n": 317,
+      "ref": "3371b5ec3c5d"
+    },
+    {
+      "from": 317,
+      "n": 318,
+      "ref": "02b258268223"
+    },
+    {
+      "from": 318,
+      "n": 319,
+      "ref": "5d3120b96a1c"
+    },
+    {
+      "from": 295,
+      "n": 320,
+      "ref": "9430a0185c50"
+    },
+    {
+      "from": 294,
+      "n": 321,
+      "ref": "da63bfa4800f",
+      "sameAs": 87
+    },
+    {
+      "from": 294,
+      "n": 322,
+      "ref": "b7cb988fc3bc"
+    },
+    {
+      "from": 322,
+      "n": 323,
+      "ref": "77d05425a955",
+      "sameAs": 297
+    },
+    {
+      "from": 322,
+      "n": 324,
+      "ref": "0847edd956e4"
+    },
+    {
+      "from": 322,
+      "n": 325,
+      "ref": "be44d9183188"
+    },
+    {
+      "from": 322,
+      "n": 326,
+      "ref": "d7f5f7c5ee27"
+    },
+    {
+      "from": 322,
+      "n": 327,
+      "ref": "4da0b265d1f3"
+    },
+    {
+      "from": 322,
+      "n": 328,
+      "ref": "5d8277f96842"
+    },
+    {
+      "from": 328,
+      "n": 329,
+      "ref": "6f1685248d79",
+      "sameAs": 313
+    },
+    {
+      "from": 328,
+      "n": 330,
+      "ref": "f66ed6c42ba0",
+      "sameAs": 317
+    },
+    {
+      "from": 294,
+      "n": 331,
+      "ref": "d42ec8df9615"
+    },
+    {
+      "from": 331,
+      "n": 332,
+      "ref": "cea386c4226f",
+      "sameAs": 297
+    },
+    {
+      "from": 331,
+      "n": 333,
+      "ref": "cc62c6f9c14e"
+    },
+    {
+      "from": 331,
+      "n": 334,
+      "ref": "59fdada9f286"
+    },
+    {
+      "from": 331,
+      "n": 335,
+      "ref": "4ed4852406ed"
+    },
+    {
+      "from": 331,
+      "n": 336,
+      "ref": "794a9def4626",
+      "sameAs": 328
+    },
+    {
+      "from": 61,
+      "n": 337,
+      "ref": "ae343f1bbb5e"
+    },
+    {
+      "from": 337,
+      "n": 338,
+      "ref": "1d5bb17a84e1"
+    },
+    {
+      "from": 338,
+      "n": 339,
+      "ref": "7be0fb05209f"
+    },
+    {
+      "from": 339,
+      "n": 340,
+      "ref": "e63ca3f87e2f"
+    },
+    {
+      "from": 340,
+      "n": 341,
+      "ref": "b46718c11eb7"
+    },
+    {
+      "from": 340,
+      "n": 342,
+      "ref": "c5ac51069423"
+    },
+    {
+      "from": 340,
+      "n": 343,
+      "ref": "16f4a80f2f8c"
+    },
+    {
+      "from": 343,
+      "n": 344,
+      "ref": "c72246c08a85"
+    },
+    {
+      "from": 339,
+      "n": 345,
+      "ref": "32110daa892d"
+    },
+    {
+      "from": 345,
+      "n": 346,
+      "ref": "3f9a4a9e6711"
+    },
+    {
+      "from": 345,
+      "n": 347,
+      "ref": "c2af6c308b26"
+    },
+    {
+      "from": 345,
+      "n": 348,
+      "ref": "4632ec947394"
+    },
+    {
+      "from": 345,
+      "n": 349,
+      "ref": "8fe35f49f486",
+      "sameAs": 340
+    },
+    {
+      "from": 345,
+      "n": 350,
+      "ref": "13b84205c6bc"
+    },
+    {
+      "from": 345,
+      "n": 351,
+      "ref": "9713cc46f778"
+    },
+    {
+      "from": 345,
+      "n": 352,
+      "ref": "42ce1a2aed60"
+    },
+    {
+      "from": 352,
+      "n": 353,
+      "ref": "58bf0931b9b8"
+    },
+    {
+      "from": 345,
+      "n": 354,
+      "ref": "336ddd543807",
+      "sameAs": 352
+    },
+    {
+      "from": 345,
+      "n": 355,
+      "ref": "cae1c4c6207b"
+    },
+    {
+      "from": 345,
+      "n": 356,
+      "ref": "4bfd712c9073"
+    },
+    {
+      "from": 339,
+      "n": 357,
+      "ref": "fffda94378b5"
+    },
+    {
+      "from": 339,
+      "n": 358,
+      "ref": "41a9af20e9c6"
+    },
+    {
+      "from": 339,
+      "n": 359,
+      "ref": "05706ea7fc2a"
+    },
+    {
+      "from": 339,
+      "n": 360,
+      "ref": "f4fea26cbc3e"
+    },
+    {
+      "from": 339,
+      "n": 361,
+      "ref": "e3f07b1b3515"
+    },
+    {
+      "from": 339,
+      "n": 362,
+      "ref": "9d4b7ce7ed4a"
+    },
+    {
+      "from": 339,
+      "n": 363,
+      "ref": "2042d59d9081",
+      "sameAs": 345
+    },
+    {
+      "from": 339,
+      "n": 364,
+      "ref": "f57312178516"
+    },
+    {
+      "from": 339,
+      "n": 365,
+      "ref": "d68bf3193721"
+    },
+    {
+      "from": 339,
+      "n": 366,
+      "ref": "6e8b7e69d595"
+    },
+    {
+      "from": 339,
+      "n": 367,
+      "ref": "6937945a1552"
+    },
+    {
+      "from": 339,
+      "n": 368,
+      "ref": "b043bfab774c"
+    },
+    {
+      "from": 339,
+      "n": 369,
+      "ref": "32b23b01aa64"
+    },
+    {
+      "from": 339,
+      "n": 370,
+      "ref": "a3a29cfb4437"
+    },
+    {
+      "from": 61,
+      "n": 371,
+      "ref": "be312119546a"
+    },
+    {
+      "from": 371,
+      "n": 372,
+      "ref": "a660c4cfa69d",
+      "sameAs": 338
+    },
+    {
+      "from": 61,
+      "n": 373,
+      "ref": "933b6da4ae85"
+    },
+    {
+      "from": 373,
+      "n": 374,
+      "ref": "ded516fc34d4"
+    },
+    {
+      "from": 374,
+      "n": 375,
+      "ref": "81a8d4fb6599"
+    },
+    {
+      "from": 375,
+      "n": 376,
+      "ref": "50a6822738b9"
+    },
+    {
+      "from": 375,
+      "n": 377,
+      "ref": "a8cf78f520dd",
+      "sameAs": 123
+    },
+    {
+      "from": 375,
+      "n": 378,
+      "ref": "f43307c3377c"
+    },
+    {
+      "from": 374,
+      "n": 379,
+      "ref": "e27a6fc210c6"
+    },
+    {
+      "from": 374,
+      "n": 380,
+      "ref": "ca0f39e44890"
+    },
+    {
+      "from": 374,
+      "n": 381,
+      "ref": "26803d49b36c"
+    },
+    {
+      "from": 374,
+      "n": 382,
+      "ref": "e6577130b01c"
+    },
+    {
+      "from": 382,
+      "n": 383,
+      "ref": "cb83a50d1327"
+    },
+    {
+      "from": 382,
+      "n": 384,
+      "ref": "7036c769d77a"
+    },
+    {
+      "from": 382,
+      "n": 385,
+      "ref": "107aee982555"
+    },
+    {
+      "from": 61,
+      "n": 386,
+      "ref": "7206c8165249"
+    },
+    {
+      "from": 386,
+      "n": 387,
+      "ref": "e0d9c5c7f3f7"
+    },
+    {
+      "from": 387,
+      "n": 388,
+      "ref": "943ff56847cb"
+    },
+    {
+      "from": 387,
+      "n": 389,
+      "ref": "943ff56847cb"
+    },
+    {
+      "from": 387,
+      "n": 390,
+      "ref": "8c85e2d72814"
+    },
+    {
+      "from": 387,
+      "n": 391,
+      "ref": "49997f6ded91"
+    },
+    {
+      "from": 61,
+      "n": 392,
+      "ref": "691504ac1bfb",
+      "sameAs": 62
+    },
+    {
+      "from": 61,
+      "n": 393,
+      "ref": "abfbd966dd2d"
+    },
+    {
+      "from": 61,
+      "n": 394,
+      "ref": "16d94ed1781e"
+    },
+    {
+      "from": 394,
+      "n": 395,
+      "ref": "e7f023f38d2e"
+    },
+    {
+      "from": 394,
+      "n": 396,
+      "ref": "ac3ae00f5119"
+    },
+    {
+      "from": 396,
+      "n": 397,
+      "ref": "8269ddbd9cd6"
+    },
+    {
+      "from": 61,
+      "n": 398,
+      "ref": "c72148fb83f4"
+    },
+    {
+      "from": 398,
+      "n": 399,
+      "ref": "c6ac1cd56dc8"
+    },
+    {
+      "from": 399,
+      "n": 400,
+      "ref": "b7a4fae42169"
+    },
+    {
+      "from": 399,
+      "n": 401,
+      "ref": "17e7be3fd21c"
+    },
+    {
+      "from": 399,
+      "n": 402,
+      "ref": "e12ddc01a85f",
+      "sameAs": 122
+    },
+    {
+      "from": 399,
+      "n": 403,
+      "ref": "2b62893cf375"
+    },
+    {
+      "from": 399,
+      "n": 404,
+      "ref": "1de3c4601fb1",
+      "sameAs": 140
+    },
+    {
+      "from": 398,
+      "n": 405,
+      "ref": "a69e3c928a93"
+    },
+    {
+      "from": 405,
+      "n": 406,
+      "ref": "27928d6d9447"
+    },
+    {
+      "from": 405,
+      "n": 407,
+      "ref": "2241e4dc2630"
+    },
+    {
+      "from": 405,
+      "n": 408,
+      "ref": "1d1a935ff7ad",
+      "sameAs": 122
+    },
+    {
+      "from": 405,
+      "n": 409,
+      "ref": "5c08ca48c299"
+    },
+    {
+      "from": 405,
+      "n": 410,
+      "ref": "947d30112de4"
+    },
+    {
+      "from": 405,
+      "n": 411,
+      "ref": "8060c73205e7",
+      "sameAs": 140
+    },
+    {
+      "from": 61,
+      "n": 412,
+      "ref": "d27f03c95fef"
+    },
+    {
+      "from": 412,
+      "n": 413,
+      "ref": "b9c679fa0eb4"
+    },
+    {
+      "from": 412,
+      "n": 414,
+      "ref": "c7cc96ced2c4"
+    },
+    {
+      "from": 414,
+      "n": 415,
+      "ref": "579b50e1ea9d"
+    },
+    {
+      "from": 414,
+      "n": 416,
+      "ref": "579b50e1ea9d"
+    },
+    {
+      "from": 414,
+      "n": 417,
+      "ref": "0e1759b87029"
+    },
+    {
+      "from": 414,
+      "n": 418,
+      "ref": "35a465a5025c"
+    },
+    {
+      "from": 414,
+      "n": 419,
+      "ref": "09429dd56978"
+    },
+    {
+      "from": 414,
+      "n": 420,
+      "ref": "415320586c1d"
+    },
+    {
+      "from": 414,
+      "n": 421,
+      "ref": "2cd9d4d9c300"
+    },
+    {
+      "from": 414,
+      "n": 422,
+      "ref": "2cd9d4d9c300"
+    },
+    {
+      "from": 414,
+      "n": 423,
+      "ref": "0053731d86f3"
+    },
+    {
+      "from": 414,
+      "n": 424,
+      "ref": "82d67908e4fe"
+    },
+    {
+      "from": 414,
+      "n": 425,
+      "ref": "d0ff9597e1e5"
+    },
+    {
+      "from": 414,
+      "n": 426,
+      "ref": "1f4c7113e08c"
+    },
+    {
+      "from": 412,
+      "n": 427,
+      "ref": "28772f74186a"
+    },
+    {
+      "from": 427,
+      "n": 428,
+      "ref": "edaffed3e788"
+    },
+    {
+      "from": 427,
+      "n": 429,
+      "ref": "edaffed3e788"
+    },
+    {
+      "from": 427,
+      "n": 430,
+      "ref": "9c4558439cf7"
+    },
+    {
+      "from": 427,
+      "n": 431,
+      "ref": "6e22c53194cf"
+    },
+    {
+      "from": 427,
+      "n": 432,
+      "ref": "a0319c573800"
+    },
+    {
+      "from": 427,
+      "n": 433,
+      "ref": "84535e844a06"
+    },
+    {
+      "from": 61,
+      "n": 434,
+      "ref": "92b87a647e91"
+    },
+    {
+      "from": 434,
+      "n": 435,
+      "ref": "5c7b5bcc0e24"
+    },
+    {
+      "from": 434,
+      "n": 436,
+      "ref": "e63e100d7cdd"
+    },
+    {
+      "from": 436,
+      "n": 437,
+      "ref": "96c3a01c79f8",
+      "sameAs": 285
+    },
+    {
+      "from": 436,
+      "n": 438,
+      "ref": "ddf018191466",
+      "sameAs": 80
+    },
+    {
+      "from": 434,
+      "n": 439,
+      "ref": "39a8affb59d1"
+    },
+    {
+      "from": 439,
+      "n": 440,
+      "ref": "dd819bbed58d",
+      "sameAs": 285
+    },
+    {
+      "from": 439,
+      "n": 441,
+      "ref": "9f2baf3709fa",
+      "sameAs": 291
+    },
+    {
+      "from": 61,
+      "n": 442,
+      "ref": "f1fdf3dcee8f"
+    },
+    {
+      "from": 442,
+      "n": 443,
+      "ref": "fadc34fbab45"
+    },
+    {
+      "from": 442,
+      "n": 444,
+      "ref": "6323ebdf3832"
+    },
+    {
+      "from": 444,
+      "n": 445,
+      "ref": "ecaff7fce074"
+    },
+    {
+      "from": 445,
+      "n": 446,
+      "ref": "708c35df1244",
+      "sameAs": 339
+    },
+    {
+      "from": 444,
+      "n": 447,
+      "ref": "044204d76109"
+    },
+    {
+      "from": 442,
+      "n": 448,
+      "ref": "3584185d7262"
+    },
+    {
+      "from": 442,
+      "n": 449,
+      "ref": "fcbc3a10cc51"
+    },
+    {
+      "from": 449,
+      "n": 450,
+      "ref": "5a9e63c99238",
+      "sameAs": 339
+    },
+    {
+      "from": 61,
+      "n": 451,
+      "ref": "7af26230add3"
+    },
+    {
+      "from": 451,
+      "n": 452,
+      "ref": "cfe653072b82"
+    },
+    {
+      "from": 451,
+      "n": 453,
+      "ref": "e6fbb0d03178"
+    },
+    {
+      "from": 453,
+      "n": 454,
+      "ref": "7cbb3faa149e"
+    },
+    {
+      "from": 453,
+      "n": 455,
+      "ref": "7cbb3faa149e"
+    },
+    {
+      "from": 453,
+      "n": 456,
+      "ref": "310b219a4745"
+    },
+    {
+      "from": 453,
+      "n": 457,
+      "ref": "e54a0e9d7d95"
+    },
+    {
+      "from": 453,
+      "n": 458,
+      "ref": "e54a0e9d7d95"
+    },
+    {
+      "from": 453,
+      "n": 459,
+      "ref": "8ae92f7039ee"
+    },
+    {
+      "from": 451,
+      "n": 460,
+      "ref": "6ba4f7c7eb62"
+    },
+    {
+      "from": 451,
+      "n": 461,
+      "ref": "e321a204bbe5"
+    },
+    {
+      "from": 461,
+      "n": 462,
+      "ref": "4525ebd95698"
+    },
+    {
+      "from": 461,
+      "n": 463,
+      "ref": "4525ebd95698"
+    },
+    {
+      "from": 461,
+      "n": 464,
+      "ref": "3d71f294396c"
+    },
+    {
+      "from": 461,
+      "n": 465,
+      "ref": "bb00e00369db"
+    },
+    {
+      "from": 461,
+      "n": 466,
+      "ref": "bb00e00369db"
+    },
+    {
+      "from": 461,
+      "n": 467,
+      "ref": "bb00e00369db"
+    },
+    {
+      "from": 461,
+      "n": 468,
+      "ref": "bb00e00369db"
+    },
+    {
+      "from": 461,
+      "n": 469,
+      "ref": "349ce32c3a9f"
+    },
+    {
+      "from": 61,
+      "n": 470,
+      "ref": "7f188fb8d7c9"
+    },
+    {
+      "from": 470,
+      "n": 471,
+      "ref": "6ba23a4a175e"
+    },
+    {
+      "from": 471,
+      "n": 472,
+      "ref": "8cb319e26f93"
+    },
+    {
+      "from": 472,
+      "n": 473,
+      "ref": "b582b6c81911"
+    },
+    {
+      "from": 473,
+      "n": 474,
+      "ref": "0e997493abef"
+    },
+    {
+      "from": 470,
+      "n": 475,
+      "ref": "0f59c73ab324"
+    },
+    {
+      "from": 470,
+      "n": 476,
+      "ref": "bfec21515949"
+    },
+    {
+      "from": 476,
+      "n": 477,
+      "ref": "e883b77bc53c"
+    },
+    {
+      "from": 476,
+      "n": 478,
+      "ref": "87c2cf2809a2"
+    },
+    {
+      "from": 61,
+      "n": 479,
+      "ref": "2098345bb038",
+      "sameAs": 45
+    },
+    {
+      "from": 61,
+      "n": 480,
+      "ref": "7bd3d31b735c"
+    },
+    {
+      "from": 480,
+      "n": 481,
+      "ref": "0c2e894fb9da"
+    },
+    {
+      "from": 480,
+      "n": 482,
+      "ref": "ded1d375e932"
+    },
+    {
+      "from": 4,
+      "n": 483,
+      "ref": "1c1bd004d518"
+    },
+    {
+      "from": 483,
+      "n": 484,
+      "ref": "6d5d4d8dc2f3"
+    },
+    {
+      "from": 483,
+      "n": 485,
+      "ref": "ce3c2cab8ad8"
+    },
+    {
+      "from": 483,
+      "n": 486,
+      "ref": "fe71db50ebb0"
+    },
+    {
+      "from": 483,
+      "n": 487,
+      "ref": "ae3877bcf23d"
+    },
+    {
+      "from": 4,
+      "n": 488,
+      "ref": "f87eedad2e5c"
+    },
+    {
+      "from": 1,
+      "n": 489,
+      "ref": "f0b8038987ea"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "1fd38ec66826",
+      "step": 74
+    },
+    {
+      "ref": "b451e94bc910",
+      "step": 142
+    },
+    {
+      "ref": "7b33d0131a33",
+      "step": 167
+    },
+    {
+      "ref": "ac198205d147",
+      "step": 190
+    },
+    {
+      "ref": "ec19d9402038",
+      "step": 209
+    },
+    {
+      "ref": "b57f12103475",
+      "step": 221
+    },
+    {
+      "ref": "d0e1e4be0d49",
+      "step": 227
+    },
+    {
+      "ref": "448090937980",
+      "step": 232
+    },
+    {
+      "ref": "f50750a0b9f0",
+      "step": 252
+    },
+    {
+      "ref": "5209f60e15bb",
+      "step": 281
+    },
+    {
+      "ref": "1fd525a745fe",
+      "step": 290
+    },
+    {
+      "ref": "dce6c94f668e",
+      "step": 316
+    },
+    {
+      "ref": "5f9f1bcb2178",
+      "step": 351
+    },
+    {
+      "ref": "5741f8e41e57",
+      "step": 362
+    },
+    {
+      "ref": "218fc09802fc",
+      "step": 369
+    },
+    {
+      "ref": "31c3074f7f7b",
+      "step": 384
+    }
+  ],
+  "version": 8
+}

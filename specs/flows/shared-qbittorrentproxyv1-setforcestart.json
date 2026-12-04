@@ -1,0 +1,93 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv1-setforcestart",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "283182ca1a1e",
+      "step": 1
+    },
+    {
+      "ref": "283182ca1a1e",
+      "step": 2
+    },
+    {
+      "ref": "489a189fd959",
+      "step": 3
+    },
+    {
+      "ref": "9e484bc19270",
+      "step": 4
+    },
+    {
+      "ref": "e69b89c40167",
+      "step": 5
+    },
+    {
+      "ref": "9ca8f105abeb",
+      "step": 6
+    }
+  ],
+  "name": "QBittorrentProxyV1.SetForceStart",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:267",
+    "code": "public void SetForceStart(string hash, bool enabled, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.SetForceStart(System.String,System.Boolean,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c3ccf4bdc6e5"
+    },
+    {
+      "n": 2,
+      "ref": "c3ccf4bdc6e5"
+    },
+    {
+      "n": 3,
+      "ref": "e7668d088b76"
+    },
+    {
+      "n": 4,
+      "ref": "092aa47a938f"
+    },
+    {
+      "n": 5,
+      "ref": "36bdf01feeb1"
+    },
+    {
+      "n": 6,
+      "ref": "0b83d29ef8d5"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

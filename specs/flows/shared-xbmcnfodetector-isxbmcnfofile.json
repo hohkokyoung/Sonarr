@@ -1,0 +1,65 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc",
+  "id": "shared-xbmcnfodetector-isxbmcnfofile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "bb13de47f389",
+      "step": 1
+    },
+    {
+      "ref": "7a246bb8ff6e",
+      "step": 3
+    }
+  ],
+  "name": "XbmcNfoDetector.IsXbmcNfoFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcNfoDetector.cs:23",
+    "code": "public bool IsXbmcNfoFile(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Extras.Metadata.Consumers.Xbmc.XbmcNfoDetector.IsXbmcNfoFile(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f92f4ecc1cb8"
+    },
+    {
+      "n": 2,
+      "ref": "8b4a0b4e2a93"
+    },
+    {
+      "n": 3,
+      "ref": "f561d29c776f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

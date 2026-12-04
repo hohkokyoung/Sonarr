@@ -1,0 +1,221 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "4643a534cb56",
+      "step": 1
+    },
+    {
+      "ref": "dc467ce47aac",
+      "step": 2
+    },
+    {
+      "ref": "8486cf33c31f",
+      "step": 12
+    },
+    {
+      "ref": "6123ca071185",
+      "step": 24
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-getsize",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "25c2515a8ff8",
+      "step": 4
+    },
+    {
+      "ref": "8dc2eb360e29",
+      "step": 10
+    },
+    {
+      "ref": "7e19f77e6e95",
+      "step": 14
+    },
+    {
+      "ref": "a1536296833f",
+      "step": 17
+    },
+    {
+      "ref": "fdaedfdb4692",
+      "step": 26
+    }
+  ],
+  "name": "RssParser.GetSize",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:237",
+    "code": "protected virtual long GetSize(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.GetSize(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "8dc683e8d78c"
+    },
+    {
+      "n": 2,
+      "ref": "c2fbd96a83f1"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4712ea8607e6"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "e29570b78e16"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "816f8f35ad36"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "56d37dcad454"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "aedee88b6b2b"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "f7a27e8d270a"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "9c47e0cdc1b1"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "00ce5517b251"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "90345bde113e"
+    },
+    {
+      "n": 12,
+      "ref": "d8ee6a27f0d6"
+    },
+    {
+      "backTo": 0,
+      "from": 12,
+      "n": 13,
+      "ref": "59b495b355a2"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "28c337f4c04c"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "0a5ec57434cb"
+    },
+    {
+      "from": 12,
+      "n": 16,
+      "ref": "f72a5ea757bf"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "631a5cd3af41"
+    },
+    {
+      "from": 16,
+      "n": 18,
+      "ref": "0c49dde0e217"
+    },
+    {
+      "from": 16,
+      "n": 19,
+      "ref": "3defd06e0b96",
+      "sameAs": 18
+    },
+    {
+      "from": 16,
+      "n": 20,
+      "ref": "34cf46b1ad05",
+      "sameAs": 18
+    },
+    {
+      "from": 16,
+      "n": 21,
+      "ref": "237d415e0ced",
+      "sameAs": 18
+    },
+    {
+      "from": 16,
+      "n": 22,
+      "ref": "bd68453d139c",
+      "sameAs": 18
+    },
+    {
+      "from": 16,
+      "n": 23,
+      "ref": "c3dca21574d3",
+      "sameAs": 18
+    },
+    {
+      "n": 24,
+      "ref": "dee608074808"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "97db882f9f2b"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "c79fd8138ad7"
+    },
+    {
+      "from": 24,
+      "n": 27,
+      "ref": "b4d2271843dc",
+      "sameAs": 5
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

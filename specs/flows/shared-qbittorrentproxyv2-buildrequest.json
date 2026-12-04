@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-buildrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ad8f0ca41c3b",
+      "step": 1
+    },
+    {
+      "ref": "2a390ac88d7d",
+      "step": 2
+    },
+    {
+      "ref": "2a390ac88d7d",
+      "step": 3
+    }
+  ],
+  "name": "QBittorrentProxyV2.BuildRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:368",
+    "code": "private static HttpRequestBuilder BuildRequest(QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.BuildRequest(NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a25cec2740b7"
+    },
+    {
+      "n": 2,
+      "ref": "26e2abfa797b"
+    },
+    {
+      "n": 3,
+      "ref": "26e2abfa797b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

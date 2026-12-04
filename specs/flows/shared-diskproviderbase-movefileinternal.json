@@ -1,0 +1,250 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "3ac1ca8d3325"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "0308681cdb52",
+      "step": 2
+    },
+    {
+      "ref": "a175279fbbb0",
+      "step": 12
+    },
+    {
+      "ref": "d71ba67f9f1f",
+      "step": 12
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "0bf636720ff1",
+      "step": 1
+    },
+    {
+      "ref": "f671b03e8c5b",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-movefileinternal",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DiskProviderBase.MoveFileInternal",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:307",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:311)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:382",
+          "code": "srcData[i] != dstData[i]",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:380",
+          "code": "for (var i = 0; i < checkLength; i++)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:363",
+          "code": "checkLength > 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:386)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:356",
+          "code": "exists && dstInfo.Length == srcInfo.Length",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:350",
+          "code": "(UnauthorizedAccessException)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:283",
+          "code": "sourceInfo.IsSymbolicLink",
+          "kind": "else"
+        }
+      ],
+      "exit": 3,
+      "name": "throws an exception (src/NzbDrone.Mono/Disk/DiskProvider.cs:396)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:291",
+    "code": "protected virtual void MoveFileInternal(string source, string destination)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.MoveFileInternal(System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "5c41d8ea6b77"
+    },
+    {
+      "n": 2,
+      "ref": "936ad2cb8a3e"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "ced2c1fdcd1d"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "70371996f351"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "70371996f351"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "f65add9d9a71"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "3f30f3f62c83"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "01fd4b208b88"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "af5d6888a27c"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "9c4a27d0e4ab"
+    },
+    {
+      "from": 2,
+      "n": 11,
+      "ref": "7b215804c9a0"
+    },
+    {
+      "from": 2,
+      "n": 12,
+      "ref": "7e24bd970bce"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "a7ff6de91b82"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "732f032674cb"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "6d60ae52f26d"
+    },
+    {
+      "backTo": 0,
+      "from": 12,
+      "n": 16,
+      "ref": "e13b5a2412bb"
+    },
+    {
+      "from": 12,
+      "n": 17,
+      "ref": "97fde6509a46"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "2b45179f7b33"
+    },
+    {
+      "from": 12,
+      "n": 19,
+      "ref": "de97bcf276f0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

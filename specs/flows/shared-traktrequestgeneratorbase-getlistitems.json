@@ -1,0 +1,420 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "a317ced090b6",
+      "step": 8
+    },
+    {
+      "ref": "09a4f7e25ab5",
+      "step": 15
+    },
+    {
+      "ref": "b8bc602bc044",
+      "step": 17
+    },
+    {
+      "ref": "a5557688f05a",
+      "step": 20
+    },
+    {
+      "ref": "2b47bcf1a3cf",
+      "step": 29
+    },
+    {
+      "ref": "0bb6b9422118",
+      "step": 36
+    },
+    {
+      "ref": "da4d16b8e07a",
+      "step": 38
+    },
+    {
+      "ref": "eec9eb9f84aa",
+      "step": 40
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Trakt",
+  "id": "shared-traktrequestgeneratorbase-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8a8e0a9c4558",
+      "step": 1
+    },
+    {
+      "ref": "4ae50f7659e3",
+      "step": 3
+    },
+    {
+      "ref": "9b80b00c48e5",
+      "step": 4
+    },
+    {
+      "ref": "9b80b00c48e5",
+      "step": 5
+    },
+    {
+      "ref": "f0149c1748cc",
+      "step": 6
+    },
+    {
+      "ref": "86d169b76365",
+      "step": 7
+    },
+    {
+      "ref": "6a938c4100e5",
+      "step": 9
+    },
+    {
+      "ref": "4b7073d1b04f",
+      "step": 10
+    },
+    {
+      "ref": "4b7073d1b04f",
+      "step": 11
+    },
+    {
+      "ref": "6f2d792d3540",
+      "step": 16
+    },
+    {
+      "ref": "a870fb19713f",
+      "step": 18
+    },
+    {
+      "ref": "a3d2d50f93fd",
+      "step": 19
+    },
+    {
+      "ref": "03af32f8f908",
+      "step": 21
+    },
+    {
+      "ref": "14a9a7d1d1a3",
+      "step": 22
+    },
+    {
+      "ref": "ccb2dd7b51e6",
+      "step": 23
+    },
+    {
+      "ref": "ccb2dd7b51e6",
+      "step": 24
+    },
+    {
+      "ref": "91bfb6f6e990",
+      "step": 25
+    },
+    {
+      "ref": "b1ded5f044a2",
+      "step": 26
+    },
+    {
+      "ref": "0f6fd807ed45",
+      "step": 27
+    },
+    {
+      "ref": "cb57f4a60c11",
+      "step": 28
+    },
+    {
+      "ref": "e5a4eb37355c",
+      "step": 31
+    },
+    {
+      "ref": "6052ae1824a7",
+      "step": 32
+    },
+    {
+      "ref": "5519e26ab4c0",
+      "step": 33
+    },
+    {
+      "ref": "e1e92e07aed9",
+      "step": 34
+    },
+    {
+      "ref": "997ce2793327",
+      "step": 35
+    },
+    {
+      "ref": "a33fae81be83",
+      "step": 42
+    },
+    {
+      "ref": "4f3ed5b9a905",
+      "step": 43
+    },
+    {
+      "ref": "bf04a74339a6",
+      "step": 44
+    },
+    {
+      "ref": "967f9b32c146",
+      "step": 45
+    }
+  ],
+  "name": "TraktRequestGeneratorBase.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:26",
+    "code": "public virtual ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Trakt.TraktRequestGeneratorBase`1.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9b875125935d"
+    },
+    {
+      "n": 2,
+      "ref": "8c30aa3cebd4"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "589c168c05f3"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "0793ec72b37c"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "0793ec72b37c"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "49a411ab70dd"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "6c11b17143e6"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "db4ffc4ea7d7"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "b228ae5b923c"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "891b1d650d40"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "891b1d650d40"
+    },
+    {
+      "from": 8,
+      "n": 12,
+      "ref": "94b8b362c04d"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "838e0408370c"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "31c48d68ff1b"
+    },
+    {
+      "from": 2,
+      "n": 15,
+      "ref": "c407c49d3f14"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "97039b7174c4"
+    },
+    {
+      "from": 2,
+      "n": 17,
+      "ref": "0f684d7170a6"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "f04f0d7c2f96"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "4d814184643a"
+    },
+    {
+      "from": 2,
+      "n": 20,
+      "ref": "0625205126d7"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "33b03af18242"
+    },
+    {
+      "from": 20,
+      "n": 22,
+      "ref": "3eb96caf6cb8"
+    },
+    {
+      "from": 20,
+      "n": 23,
+      "ref": "766ac93f36ce"
+    },
+    {
+      "from": 20,
+      "n": 24,
+      "ref": "766ac93f36ce"
+    },
+    {
+      "from": 20,
+      "n": 25,
+      "ref": "29bfda1d69b8"
+    },
+    {
+      "from": 20,
+      "n": 26,
+      "ref": "6c1d10042a1c"
+    },
+    {
+      "from": 20,
+      "n": 27,
+      "ref": "da3d4324fafe"
+    },
+    {
+      "from": 20,
+      "n": 28,
+      "ref": "0754fa2d5063"
+    },
+    {
+      "from": 2,
+      "n": 29,
+      "ref": "32a4c912eacf"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "ad1a3857a35b"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "d59415e49968"
+    },
+    {
+      "from": 30,
+      "n": 32,
+      "ref": "fa78233efad5"
+    },
+    {
+      "from": 30,
+      "n": 33,
+      "ref": "1c42add646ae"
+    },
+    {
+      "from": 30,
+      "n": 34,
+      "ref": "86f6fcb1320c"
+    },
+    {
+      "from": 30,
+      "n": 35,
+      "ref": "2663a563ae65"
+    },
+    {
+      "from": 2,
+      "n": 36,
+      "ref": "e11bf7ead477"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "a7852807431f",
+      "sameAs": 30
+    },
+    {
+      "from": 2,
+      "n": 38,
+      "ref": "eee6cc4ff2dd"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "bf6964401bcd",
+      "sameAs": 30
+    },
+    {
+      "from": 2,
+      "n": 40,
+      "ref": "2bc21e14b6b5"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "a971f847bc85",
+      "sameAs": 30
+    },
+    {
+      "from": 2,
+      "n": 42,
+      "ref": "b486ed57a359"
+    },
+    {
+      "from": 2,
+      "n": 43,
+      "ref": "00f13bd9ab42"
+    },
+    {
+      "from": 2,
+      "n": 44,
+      "ref": "979e4f92efcb"
+    },
+    {
+      "from": 2,
+      "n": 45,
+      "ref": "a710f166a58d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

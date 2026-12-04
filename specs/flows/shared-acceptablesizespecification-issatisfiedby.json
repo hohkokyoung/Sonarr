@@ -1,0 +1,164 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-acceptablesizespecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "1fae2633c44b",
+      "step": 1
+    },
+    {
+      "ref": "cf905a8968dd",
+      "step": 2
+    },
+    {
+      "ref": "2e374d3d3392",
+      "step": 6
+    },
+    {
+      "ref": "66aa9e0823ea",
+      "step": 7
+    },
+    {
+      "ref": "1ba2bb087a93",
+      "step": 15
+    },
+    {
+      "ref": "63e7e33ab6ba",
+      "step": 19
+    },
+    {
+      "ref": "47c8e1eb74c6",
+      "step": 20
+    }
+  ],
+  "name": "AcceptableSizeSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/AcceptableSizeSpecification.cs:23",
+    "code": "public DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.AcceptableSizeSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4fbb9b641de7"
+    },
+    {
+      "n": 2,
+      "ref": "640acb19e9f1"
+    },
+    {
+      "n": 3,
+      "ref": "0c8d802f3ac4"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "1210a7dbc616"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "9b9eee9771ea"
+    },
+    {
+      "n": 6,
+      "ref": "bc30f41be8b0"
+    },
+    {
+      "n": 7,
+      "ref": "e1716abaf4c0"
+    },
+    {
+      "n": 8,
+      "ref": "fca11a4112b0"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "878040b1dfa5"
+    },
+    {
+      "n": 10,
+      "ref": "4f4addebfb56"
+    },
+    {
+      "n": 11,
+      "ref": "c12a9e6ebb2a"
+    },
+    {
+      "backTo": 11,
+      "from": 11,
+      "n": 12,
+      "ref": "6931ba9cb34c"
+    },
+    {
+      "backTo": 11,
+      "from": 11,
+      "n": 13,
+      "ref": "d2cf57af4d4f"
+    },
+    {
+      "n": 14,
+      "ref": "c12a9e6ebb2a",
+      "sameAs": 11
+    },
+    {
+      "n": 15,
+      "ref": "3957d234efad"
+    },
+    {
+      "n": 16,
+      "ref": "aeabd952c757",
+      "sameAs": 10
+    },
+    {
+      "n": 17,
+      "ref": "cec6def7896e",
+      "sameAs": 11
+    },
+    {
+      "n": 18,
+      "ref": "cec6def7896e",
+      "sameAs": 11
+    },
+    {
+      "n": 19,
+      "ref": "3a3f63dd7f87"
+    },
+    {
+      "n": 20,
+      "ref": "54d321be71b4"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

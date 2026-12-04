@@ -1,0 +1,108 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "afeba0508f71",
+      "step": 1
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 3
+    },
+    {
+      "ref": "be7749dd7402",
+      "step": 8
+    },
+    {
+      "ref": "cb842e7bdf99",
+      "step": 9
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-getmounts",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c83095e7473a",
+      "step": 7
+    }
+  ],
+  "name": "DiskProviderBase.GetMounts",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:475",
+    "code": "public List<IMount> GetMounts()",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.GetMounts",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "27652541e04c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "786f3995b845"
+    },
+    {
+      "n": 3,
+      "ref": "03b942724633"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "f207dee02f8a",
+      "sameAs": 2
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "3259d3beea07"
+    },
+    {
+      "n": 8,
+      "ref": "30a88a565a95"
+    },
+    {
+      "n": 9,
+      "ref": "adde885bcb4f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

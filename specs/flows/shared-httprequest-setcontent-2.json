@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httprequest-setcontent-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "73b6182dfcee",
+      "step": 2
+    },
+    {
+      "ref": "a28c8a34fb2d",
+      "step": 3
+    }
+  ],
+  "name": "HttpRequest.SetContent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpRequest.cs:87",
+    "code": "public void SetContent(string data)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpRequest.SetContent(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f83d61243ed0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "26e0c252fdec"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "707e1d5c05a5"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

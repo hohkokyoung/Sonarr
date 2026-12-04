@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider",
+  "id": "shared-providerfactory-get",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "16234018c903",
+      "step": 1
+    }
+  ],
+  "name": "ProviderFactory.Get",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:99",
+    "code": "public TProviderDefinition Get(int id)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.ProviderFactory`2.Get(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0fccdd798d76"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

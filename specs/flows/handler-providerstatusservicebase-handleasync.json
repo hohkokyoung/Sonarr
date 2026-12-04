@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:152",
+    "code": "public virtual void HandleAsync(ProviderDeletedEvent<TProvider> message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider/Status",
+  "id": "handler-providerstatusservicebase-handleasync",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "bbd1bd62a3a3",
+      "step": 2
+    }
+  ],
+  "name": "ProviderStatusServiceBase.HandleAsync on NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:152",
+    "code": "public virtual void HandleAsync(ProviderDeletedEvent<TProvider> message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.Status.ProviderStatusServiceBase`2.HandleAsync(NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent{`0})",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bf23baf0fedd"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "c74b0c93307d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

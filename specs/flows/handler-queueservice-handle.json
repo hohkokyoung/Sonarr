@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Queue/QueueService.cs:95",
+    "code": "public void Handle(TrackedDownloadRefreshedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "72382d2e3c7c",
+      "step": 2
+    },
+    {
+      "ref": "4a3dbcf1a48b",
+      "step": 2
+    },
+    {
+      "ref": "cbe1cf9b2635",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Queue",
+  "id": "handler-queueservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "27851f1697f0",
+      "step": 1
+    },
+    {
+      "ref": "7bcb650a2719",
+      "step": 2
+    },
+    {
+      "ref": "aee8615a7573",
+      "step": 2
+    },
+    {
+      "ref": "991b486e3840",
+      "step": 2
+    }
+  ],
+  "name": "QueueService.Handle on NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Queue/QueueService.cs:95",
+    "code": "public void Handle(TrackedDownloadRefreshedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Queue.QueueService.Handle(NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3f43948afe7e"
+    },
+    {
+      "n": 2,
+      "ref": "3cdec5a8f32d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

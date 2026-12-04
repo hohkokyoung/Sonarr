@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "shared-seriesservice-findbytvdbid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SeriesService.FindByTvdbId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/SeriesService.cs:106",
+    "code": "public Series FindByTvdbId(int tvRageId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.SeriesService.FindByTvdbId(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "34195ab785e0"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "3e6f0ab780d5"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

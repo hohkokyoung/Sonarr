@@ -1,0 +1,495 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [
+    "Alert",
+    "Button",
+    "CheckInput",
+    "ConfirmModal",
+    "ErrorBoundary",
+    "FieldSet",
+    "Form",
+    "FormInput",
+    "FormInputGroupProvider",
+    "FormInputHelpText",
+    "FormLabel",
+    "FormRow",
+    "FormRowProvider",
+    "Icon",
+    "IconButton",
+    "Link",
+    "LoadingIndicator",
+    "Menu",
+    "MenuContent",
+    "MenuItem",
+    "Modal",
+    "ModalBody",
+    "ModalContent",
+    "ModalFooter",
+    "ModalHeader",
+    "PageContent",
+    "PageContentBody",
+    "PageHeading",
+    "QueuedTaskRow",
+    "QueuedTaskRowNameCell",
+    "QueuedTasks",
+    "Scroller",
+    "SectionHeading",
+    "SortableHandle",
+    "SortableHandleButton",
+    "SpinnerButton",
+    "SpinnerIconButton",
+    "Table",
+    "TableBody",
+    "TableHeader",
+    "TableHeaderCell",
+    "TableOptionsButton",
+    "TableOptionsColumn",
+    "TableOptionsModal",
+    "TableOptionsModalWrapper",
+    "TableRow",
+    "TableRowCell",
+    "TableSelectAllHeaderCell"
+  ],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 10
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 10
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 16
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/App",
+  "id": "screen-opens-system-tasks",
+  "inputs": [],
+  "kind": "screen-opens",
+  "links": [
+    {
+      "ref": "8b88cfbafd0e",
+      "step": 1
+    },
+    {
+      "ref": "8a8573be19e1",
+      "step": 2
+    },
+    {
+      "ref": "8a8573be19e1",
+      "step": 3
+    },
+    {
+      "ref": "8fbfec9138a0",
+      "step": 21
+    },
+    {
+      "ref": "6f828e078d3e",
+      "step": 22
+    },
+    {
+      "ref": "29da92462fe2",
+      "step": 28
+    },
+    {
+      "ref": "2db69c8d46cb",
+      "step": 38
+    },
+    {
+      "ref": "21c03bbc3bc2",
+      "step": 43
+    },
+    {
+      "ref": "dae3291846e3",
+      "step": 45
+    },
+    {
+      "ref": "277e2ac1ff78",
+      "step": 46
+    },
+    {
+      "ref": "56f6dc97ab75",
+      "step": 47
+    },
+    {
+      "ref": "6c342fc851f5",
+      "step": 49
+    }
+  ],
+  "name": "Tasks (/system/tasks)",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/App/AppRoutes.tsx:150",
+    "code": "<Route path=\"/system/tasks\" element={<Tasks />} />",
+    "point": "page:tsconfig.json|/system/tasks",
+    "triggers": [
+      "/system/tasks"
+    ],
+    "what": "the screen opens"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "cf181d61dc9d"
+    },
+    {
+      "n": 2,
+      "ref": "a4ba73ad0b95"
+    },
+    {
+      "n": 3,
+      "ref": "a4ba73ad0b95"
+    },
+    {
+      "n": 4,
+      "ref": "722bee23b4ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "0f5611927754"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "cb2120fa0170"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "fb5b57bd4760"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 10,
+      "n": 12,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 10,
+      "n": 15,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 8,
+      "n": 16,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 8,
+      "n": 17,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 8,
+      "n": 18,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 7,
+      "n": 19,
+      "ref": "1cab12f303ff"
+    },
+    {
+      "from": 7,
+      "n": 20,
+      "ref": "f16560d9d580"
+    },
+    {
+      "from": 4,
+      "n": 21,
+      "ref": "936a0ea6dcbc"
+    },
+    {
+      "from": 4,
+      "n": 22,
+      "ref": "2719580caa83"
+    },
+    {
+      "from": 4,
+      "n": 23,
+      "ref": "72f749a3660e"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "ca742a709896"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "4fce8a68d63f"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "e02b0ec2a6b3"
+    },
+    {
+      "from": 23,
+      "n": 27,
+      "ref": "5d6269378ea0"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "bf2ac107c3dc"
+    },
+    {
+      "from": 23,
+      "n": 29,
+      "ref": "eaf6b5088877"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "0c7e8e83ffef"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "7ad6abd2cbd4"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "c72718c97366"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "dbd609a284ac",
+      "sameAs": 8
+    },
+    {
+      "from": 32,
+      "n": 34,
+      "ref": "bf123b69303d"
+    },
+    {
+      "from": 32,
+      "n": 35,
+      "ref": "b01fb3c0897b"
+    },
+    {
+      "from": 32,
+      "n": 36,
+      "ref": "b938705c3a35"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "0f1de75a2c48"
+    },
+    {
+      "from": 23,
+      "n": 38,
+      "ref": "2833ec3b34e3"
+    },
+    {
+      "from": 23,
+      "n": 39,
+      "ref": "322a12c12068"
+    },
+    {
+      "from": 23,
+      "n": 40,
+      "ref": "3eab38a54d28"
+    },
+    {
+      "from": 23,
+      "n": 41,
+      "ref": "861a4d280ef6",
+      "sameAs": 40
+    },
+    {
+      "from": 23,
+      "n": 42,
+      "ref": "d8bf7ee0d041"
+    },
+    {
+      "from": 23,
+      "n": 43,
+      "ref": "a6a9ba4c4efb"
+    },
+    {
+      "from": 23,
+      "n": 44,
+      "ref": "adb6f77aaf2a"
+    },
+    {
+      "from": 44,
+      "n": 45,
+      "ref": "5ab14d7aca30"
+    },
+    {
+      "from": 44,
+      "n": 46,
+      "ref": "72b13e5423a4"
+    },
+    {
+      "from": 44,
+      "n": 47,
+      "ref": "9329608745e5"
+    },
+    {
+      "from": 44,
+      "n": 48,
+      "ref": "2abc8276f4c0"
+    },
+    {
+      "from": 23,
+      "n": 49,
+      "ref": "a8d43f5898f3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

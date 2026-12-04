@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-rssparser-parseurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a0c458aaf4d5",
+      "step": 1
+    }
+  ],
+  "name": "RssParser.ParseUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/RssParser.cs:345",
+    "code": "protected virtual string ParseUrl(string value)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.RssParser.ParseUrl(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5e2f990cb7bf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

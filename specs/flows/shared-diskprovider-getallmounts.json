@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Mono/Disk",
+  "id": "shared-diskprovider-getallmounts",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c83095e7473a",
+      "step": 4
+    }
+  ],
+  "name": "DiskProvider.GetAllMounts",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:173",
+    "code": "protected override List<IMount> GetAllMounts()",
+    "point": "Sonarr.Mono|M:NzbDrone.Mono.Disk.DiskProvider.GetAllMounts",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "n": 2,
+      "ref": "f207dee02f8a"
+    },
+    {
+      "n": 3,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "3259d3beea07"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

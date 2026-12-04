@@ -1,0 +1,65 @@
+{
+  "actor": {
+    "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:37",
+    "code": "public void Handle(ModelEvent<TModel> message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Datastore.Events.ModelEvent<TModel> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Http/REST",
+  "id": "handler-restcontrollerwithsignalr-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "de447efca008",
+      "step": 1
+    },
+    {
+      "ref": "c5ee2a477bfe",
+      "step": 2
+    }
+  ],
+  "name": "RestControllerWithSignalR.Handle on NzbDrone.Core.Datastore.Events.ModelEvent<TModel>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/REST/RestControllerWithSignalR.cs:37",
+    "code": "public void Handle(ModelEvent<TModel> message)",
+    "point": "Sonarr.Http|M:Sonarr.Http.REST.RestControllerWithSignalR`2.Handle(NzbDrone.Core.Datastore.Events.ModelEvent{`1})",
+    "triggers": [
+      "NzbDrone.Core.Datastore.Events.ModelEvent<TModel>"
+    ],
+    "what": "handles NzbDrone.Core.Datastore.Events.ModelEvent<TModel>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0323df8444d7"
+    },
+    {
+      "n": 2,
+      "ref": "f6a1cb7bcc9d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

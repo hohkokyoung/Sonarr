@@ -1,0 +1,144 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:264",
+    "code": "public void Handle(SeriesRefreshStartingEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "fb6f55b1c683"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [
+    {
+      "ref": "5621af6d76e4",
+      "step": 9
+    }
+  ],
+  "home": "src/NzbDrone.Core/DataAugmentation/Xem",
+  "id": "handler-xemservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "ac3baebc8479",
+      "step": 4
+    },
+    {
+      "ref": "d1ff7737e23a",
+      "step": 5
+    },
+    {
+      "ref": "b5c42b423e75",
+      "step": 6
+    },
+    {
+      "ref": "8faeebe6687e",
+      "step": 7
+    }
+  ],
+  "name": "XemService.Handle on NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DataAugmentation/Xem/XemService.cs:264",
+    "code": "public void Handle(SeriesRefreshStartingEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DataAugmentation.Xem.XemService.Handle(NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "01013bf35e72"
+    },
+    {
+      "n": 2,
+      "ref": "433a0f30e647"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "b8478ea1c97f"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "f14e525b3649"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "184a15cc1a1e"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "9c17efe87da2"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "e082b8f4823f"
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "12e105115c22"
+    },
+    {
+      "from": 3,
+      "n": 9,
+      "ref": "7215e6d042f0"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "8e28dcef0120"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 2,
+      "n": 12,
+      "ref": "05143a27866a",
+      "sameAs": 11
+    },
+    {
+      "from": 2,
+      "n": 13,
+      "ref": "671eb36b69a3",
+      "sameAs": 11
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "d4c5f9e61b4d",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

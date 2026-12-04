@@ -1,0 +1,118 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "c388d1b070c5"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "15fef0fda89e"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httprequestbuilder-setsegment",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3c930324e2b5",
+      "step": 6
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 7
+    },
+    {
+      "ref": "c5768018d28c",
+      "step": 8
+    }
+  ],
+  "name": "HttpRequestBuilder.SetSegment",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:336",
+          "code": "!dontCheck && !CreateUri().ToString().Contains(key)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:338)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:332",
+    "code": "public virtual HttpRequestBuilder SetSegment(string segment, string value, bool dontCheck = false)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpRequestBuilder.SetSegment(System.String,System.String,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "25c035a38cb3"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "9091220380ce"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "5c9d9022bcfd"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "373d1afe718e"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "a48834d2e272"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "47974d1dad41"
+    },
+    {
+      "n": 8,
+      "ref": "a6439c44d15b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

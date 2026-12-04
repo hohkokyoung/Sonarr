@@ -1,0 +1,352 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 7
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 7
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 13
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "97c68eb0eed9",
+      "step": 2
+    },
+    {
+      "ref": "080a91247f87",
+      "step": 3
+    },
+    {
+      "ref": "8f77d353efde",
+      "step": 21
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Components/Filter/Builder",
+  "id": "click-filterbuildermodalcontent-handlesavefilterpress",
+  "inputs": [
+    "CustomFilterResource.Filters",
+    "CustomFilterResource.Label",
+    "CustomFilterResource.Type"
+  ],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "84914d9e503a",
+      "step": 1
+    },
+    {
+      "ref": "0f9943999b28",
+      "step": 20
+    },
+    {
+      "ref": "1dfcd16751ae",
+      "step": 27
+    }
+  ],
+  "name": "Save",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Filters/useCustomFilters.ts:37",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:109",
+          "code": "!label",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Filters/useCustomFilters.ts:37",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:109",
+          "code": "!label",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Filters/useCustomFilters.ts:37",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:109",
+          "code": "!label",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:197",
+    "code": "onPress={handleSaveFilterPress}",
+    "point": "ts|frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx#FilterBuilderModalContent.handleSaveFilterPress",
+    "triggers": [
+      "SpinnerErrorButton onPress (frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:197)"
+    ],
+    "what": "SpinnerErrorButton onPress"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "215ecf250c05"
+    },
+    {
+      "n": 2,
+      "ref": "6baa20ccae0d"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "29215b56af93"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "e04d773a3564"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 7,
+      "n": 10,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 7,
+      "n": 11,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 7,
+      "n": 12,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 5,
+      "n": 14,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 5,
+      "n": 15,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "9aee3d45fb85"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "fd7b5015d572"
+    },
+    {
+      "from": 4,
+      "n": 18,
+      "ref": "da3a38e97d66"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "01c498b5649e"
+    },
+    {
+      "from": 4,
+      "n": 20,
+      "ref": "81391608d53a"
+    },
+    {
+      "from": 2,
+      "n": 21,
+      "ref": "0081e1c2f2b4"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "a20248ecd3ef"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "dbd609a284ac",
+      "sameAs": 5
+    },
+    {
+      "from": 22,
+      "n": 24,
+      "ref": "87d590382725",
+      "sameAs": 16
+    },
+    {
+      "from": 22,
+      "n": 25,
+      "ref": "cadd462a3f72"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "14b1ad8b0883"
+    },
+    {
+      "from": 22,
+      "n": 27,
+      "ref": "c6b37d91c2d2"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

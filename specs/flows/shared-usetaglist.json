@@ -1,0 +1,239 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 6
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 6
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 12
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Tags",
+  "id": "shared-usetaglist",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "useTagList",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Tags/useTags.ts:35",
+    "code": "export const useTagList = () => {",
+    "point": "ts|frontend/src/Tags/useTags.ts#useTagList",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "df2119ed8e98"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f5feb9ec44f6"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "dbfe4bc37367"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "007bd9995bd6"
+    },
+    {
+      "from": 3,
+      "n": 16,
+      "ref": "ed523c86d371"
+    },
+    {
+      "from": 3,
+      "n": 17,
+      "ref": "8abcbd7f89b8"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "45d383744787"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

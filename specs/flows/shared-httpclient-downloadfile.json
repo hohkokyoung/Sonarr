@@ -1,0 +1,704 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0610fcf6b8fe"
+    },
+    {
+      "ref": "97e2aa482d7c"
+    },
+    {
+      "ref": "a80ddb73230f"
+    },
+    {
+      "ref": "690d742d8507"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "788f1c009d7f",
+      "step": 1
+    },
+    {
+      "ref": "f0e264bcbb8f",
+      "step": 3
+    },
+    {
+      "ref": "452cf983f4cc",
+      "step": 3
+    },
+    {
+      "ref": "25880d3aa4d6",
+      "step": 3
+    },
+    {
+      "ref": "d13be1c4dfee",
+      "step": 13
+    },
+    {
+      "ref": "0e208e0ee6a4",
+      "step": 13
+    },
+    {
+      "ref": "76b331bd4206",
+      "step": 18
+    },
+    {
+      "ref": "5329d5a7ac1a",
+      "step": 18
+    },
+    {
+      "ref": "e6c861481ca4",
+      "step": 46
+    },
+    {
+      "ref": "b30dc10aa903",
+      "step": 50
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "64f82cf03e81",
+      "step": 7
+    },
+    {
+      "ref": "461cf7a3c112",
+      "step": 8
+    },
+    {
+      "ref": "e793ee2e8a7e",
+      "step": 34
+    },
+    {
+      "ref": "1f74dfb2cfcf",
+      "step": 35
+    },
+    {
+      "ref": "e16162c07025",
+      "step": 46
+    },
+    {
+      "ref": "2828ebdd49d2",
+      "step": 48
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http",
+  "id": "shared-httpclient-downloadfile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d2199cc2afe7",
+      "step": 5
+    },
+    {
+      "ref": "6dda32b93ecd",
+      "step": 12
+    },
+    {
+      "ref": "616d27cc5dcc",
+      "step": 15
+    },
+    {
+      "ref": "4de47ef3f43a",
+      "step": 17
+    },
+    {
+      "ref": "60865d21a3ab",
+      "step": 27
+    },
+    {
+      "ref": "0a2830ad33db",
+      "step": 28
+    },
+    {
+      "ref": "17b64370d482",
+      "step": 32
+    },
+    {
+      "ref": "6961fb0364ad",
+      "step": 33
+    },
+    {
+      "ref": "83b339870998",
+      "step": 34
+    },
+    {
+      "ref": "4cbba875c71f",
+      "step": 35
+    },
+    {
+      "ref": "22896cb4635b",
+      "step": 38
+    },
+    {
+      "ref": "08800ce2364d",
+      "step": 42
+    },
+    {
+      "ref": "6a5d4113b4c2",
+      "step": 44
+    },
+    {
+      "ref": "b600548e5e8e",
+      "step": 49
+    },
+    {
+      "ref": "c6a130e4a610",
+      "step": 51
+    },
+    {
+      "ref": "ecb65d9ee002",
+      "step": 52
+    },
+    {
+      "ref": "9ab585a26070",
+      "step": 53
+    }
+  ],
+  "name": "HttpClient.DownloadFile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:288",
+          "code": "response.Headers.ContentType != null && response.Headers.ContentType.Contains(\"text/html\")",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws HttpException (src/NzbDrone.Common/Http/HttpClient.cs:290)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:83",
+          "code": "autoRedirectChain.Count > MaxRedirects",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:76",
+          "code": "do … while (response.HasHttpRedirect)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:72",
+          "code": "request.AllowAutoRedirect && response.HasHttpRedirect",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws WebException (src/NzbDrone.Common/Http/HttpClient.cs:85)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:113",
+          "code": "(int)response.StatusCode == 429",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:106",
+          "code": "!request.SuppressHttpError && response.HasHttpError && (request.SuppressHttpErrorStatusCodes == null || !request.SuppressHttpErrorStatusCodes.Contains(response.StatusCode))",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws TooManyRequestsException (src/NzbDrone.Common/Http/HttpClient.cs:115)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:113",
+          "code": "(int)response.StatusCode == 429",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:106",
+          "code": "!request.SuppressHttpError && response.HasHttpError && (request.SuppressHttpErrorStatusCodes == null || !request.SuppressHttpErrorStatusCodes.Contains(response.StatusCode))",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws HttpException (src/NzbDrone.Common/Http/HttpClient.cs:119)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:122",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 5,
+      "name": "throws WebException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:133",
+          "code": "(OperationCanceledException ex) when (cts.IsCancellationRequested)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 6,
+      "name": "throws WebException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:213",
+          "case": "\"Range\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:98",
+          "code": "request.Headers != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 7,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:224",
+          "case": "\"Proxy-Connection\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:98",
+          "code": "request.Headers != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 8,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:28",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:165",
+          "code": "foreach (var interceptor in _requestInterceptors)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 9,
+      "name": "throws CloudFlareCaptchaException (src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:57",
+          "code": "values.Length > 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:52",
+          "code": "values == null || values.Length == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:76",
+          "code": "do … while (response.HasHttpRedirect)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:72",
+          "code": "request.AllowAutoRedirect && response.HasHttpRedirect",
+          "kind": "if"
+        }
+      ],
+      "exit": 10,
+      "name": "throws ApplicationException (src/NzbDrone.Common/Http/HttpHeader.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/HttpClient.cs:313",
+    "code": "public void DownloadFile(string url, string fileName)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.HttpClient.DownloadFile(System.String,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "db4a60606449"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "a68d554d6201"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "754b520a0615"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "e430de0fe43a"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "c42a7c78e2f6"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "64288454ec9d"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "65a7804d52f6"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "1a9235eaff09"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "fe88719fe136"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "1ee59e019e33"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "b6e4ac001065"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "746839c073f1"
+    },
+    {
+      "from": 6,
+      "n": 13,
+      "ref": "a74109d7998c"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "5b7fa70c5513"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "9a6a2d8d8909"
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "7a5ce8e90832"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "5e56f33bb9c9"
+    },
+    {
+      "from": 13,
+      "n": 18,
+      "ref": "8e0f488be221"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "1a241bb90a49"
+    },
+    {
+      "from": 18,
+      "n": 20,
+      "ref": "efb632c4bc39",
+      "sameAs": 19
+    },
+    {
+      "from": 18,
+      "n": 21,
+      "ref": "947ae424b122"
+    },
+    {
+      "from": 18,
+      "n": 22,
+      "ref": "c7034c2c3a30",
+      "sameAs": 21
+    },
+    {
+      "from": 13,
+      "n": 23,
+      "ref": "fb1a6c1014a3"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "9697993ee17f"
+    },
+    {
+      "from": 24,
+      "n": 25,
+      "ref": "cb4ac88f1c72"
+    },
+    {
+      "from": 24,
+      "n": 26,
+      "ref": "2564d5dc4488"
+    },
+    {
+      "from": 26,
+      "n": 27,
+      "ref": "5e724a8dc27c"
+    },
+    {
+      "from": 23,
+      "n": 28,
+      "ref": "ca3aaa81519f"
+    },
+    {
+      "from": 23,
+      "n": 29,
+      "ref": "0682c7e7b90d"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "dc8503726e5e",
+      "sameAs": 16
+    },
+    {
+      "from": 29,
+      "n": 31,
+      "ref": "501bdb2de7b8"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "ba7b5897c7d6"
+    },
+    {
+      "from": 31,
+      "n": 33,
+      "ref": "9263a5760fd1"
+    },
+    {
+      "from": 31,
+      "n": 34,
+      "ref": "559cffbcfdfa"
+    },
+    {
+      "from": 31,
+      "n": 35,
+      "ref": "d63da8e54c96"
+    },
+    {
+      "from": 13,
+      "n": 36,
+      "ref": "7533ba253ba6"
+    },
+    {
+      "from": 13,
+      "n": 37,
+      "ref": "06e973e50c2a"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "22635e0f35e4"
+    },
+    {
+      "from": 13,
+      "n": 39,
+      "ref": "428e20e38734",
+      "sameAs": 37
+    },
+    {
+      "from": 6,
+      "n": 40,
+      "ref": "87ad789dde91"
+    },
+    {
+      "from": 40,
+      "n": 41,
+      "ref": "e5b1473516fd"
+    },
+    {
+      "from": 40,
+      "n": 42,
+      "ref": "e6927f548a9f"
+    },
+    {
+      "from": 40,
+      "n": 43,
+      "ref": "608654362f63"
+    },
+    {
+      "from": 40,
+      "n": 44,
+      "ref": "7690f4530960"
+    },
+    {
+      "from": 40,
+      "n": 45,
+      "ref": "3b69eb8ac546",
+      "sameAs": 43
+    },
+    {
+      "from": 6,
+      "n": 46,
+      "ref": "74a9a740f511"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "614bf3701bd7"
+    },
+    {
+      "from": 6,
+      "n": 48,
+      "ref": "3975e4c9b8c3"
+    },
+    {
+      "from": 3,
+      "n": 49,
+      "ref": "31ebf0eba6bd"
+    },
+    {
+      "from": 3,
+      "n": 50,
+      "ref": "28655a8a9e5a"
+    },
+    {
+      "from": 50,
+      "n": 51,
+      "ref": "58bf0931b9b8"
+    },
+    {
+      "from": 3,
+      "n": 52,
+      "ref": "8767d73a5b1f"
+    },
+    {
+      "from": 3,
+      "n": 53,
+      "ref": "54ab59509ec6"
+    },
+    {
+      "from": 3,
+      "n": 54,
+      "ref": "5cd19e7756d1"
+    },
+    {
+      "from": 3,
+      "n": 55,
+      "ref": "5694f864bf3f",
+      "sameAs": 6
+    },
+    {
+      "from": 1,
+      "n": 56,
+      "ref": "97df16b9e122"
+    },
+    {
+      "from": 1,
+      "n": 57,
+      "ref": "72e18850249b"
+    },
+    {
+      "from": 1,
+      "n": 58,
+      "ref": "a91bcf915c9a"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "fcbafea290c6",
+      "step": 36
+    }
+  ],
+  "version": 8
+}

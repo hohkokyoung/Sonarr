@@ -1,0 +1,93 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-addtags",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a3439a65f635",
+      "step": 1
+    },
+    {
+      "ref": "a3439a65f635",
+      "step": 2
+    },
+    {
+      "ref": "5410e8e1239f",
+      "step": 3
+    },
+    {
+      "ref": "73c565d839e6",
+      "step": 4
+    },
+    {
+      "ref": "56004a1afd13",
+      "step": 5
+    },
+    {
+      "ref": "500c522dfec7",
+      "step": 6
+    }
+  ],
+  "name": "QBittorrentProxyV2.AddTags",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:359",
+    "code": "public void AddTags(string hash, IEnumerable<string> tags, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.AddTags(System.String,System.Collections.Generic.IEnumerable{System.String},NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "05c3427dc4ad"
+    },
+    {
+      "n": 2,
+      "ref": "05c3427dc4ad"
+    },
+    {
+      "n": 3,
+      "ref": "0824b487d0ed"
+    },
+    {
+      "n": 4,
+      "ref": "587d457417d4"
+    },
+    {
+      "n": 5,
+      "ref": "21251472e6cc"
+    },
+    {
+      "n": 6,
+      "ref": "99f548d013cf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

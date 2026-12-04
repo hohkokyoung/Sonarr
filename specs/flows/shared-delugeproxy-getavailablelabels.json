@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Deluge",
+  "id": "shared-delugeproxy-getavailablelabels",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "60eff9083b65",
+      "step": 1
+    }
+  ],
+  "name": "DelugeProxy.GetAvailableLabels",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:158",
+    "code": "public string[] GetAvailableLabels(DelugeSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.GetAvailableLabels(NzbDrone.Core.Download.Clients.Deluge.DelugeSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "51d28387cb12"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

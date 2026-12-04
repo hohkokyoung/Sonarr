@@ -1,0 +1,93 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/uTorrent",
+  "id": "shared-utorrentproxy-settorrentlabel",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3172916ad21d",
+      "step": 1
+    },
+    {
+      "ref": "3172916ad21d",
+      "step": 2
+    },
+    {
+      "ref": "9c26c50b7a18",
+      "step": 3
+    },
+    {
+      "ref": "d35cdbb991a4",
+      "step": 4
+    },
+    {
+      "ref": "d35cdbb991a4",
+      "step": 5
+    },
+    {
+      "ref": "34f06572ba19",
+      "step": 6
+    }
+  ],
+  "name": "UTorrentProxy.SetTorrentLabel",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:146",
+    "code": "public void SetTorrentLabel(string hash, string label, UTorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.UTorrent.UTorrentProxy.SetTorrentLabel(System.String,System.String,NzbDrone.Core.Download.Clients.UTorrent.UTorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7cbb3faa149e"
+    },
+    {
+      "n": 2,
+      "ref": "7cbb3faa149e"
+    },
+    {
+      "n": 3,
+      "ref": "310b219a4745"
+    },
+    {
+      "n": 4,
+      "ref": "e54a0e9d7d95"
+    },
+    {
+      "n": 5,
+      "ref": "e54a0e9d7d95"
+    },
+    {
+      "n": 6,
+      "ref": "8ae92f7039ee"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,189 @@
+{
+  "actor": {
+    "label": "guessed",
+    "who": "unknown",
+    "why": "the flow calls no endpoint and its screen has no guard"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e9fc460f545d",
+      "step": 3
+    },
+    {
+      "ref": "0c2476f1040b",
+      "step": 3
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "66e0e034a45a"
+    },
+    {
+      "ref": "c025a8a576fd",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings/Profiles/Delay",
+  "id": "click-delayprofiles-handledragend",
+  "inputs": [],
+  "kind": "click",
+  "links": [],
+  "name": "handleDragEnd",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:77",
+          "code": "",
+          "kind": "catch"
+        },
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:71",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:121",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:62",
+          "code": "id != null && index !== -1",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:57",
+          "code": "current && !event.canceled",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ApiError (frontend/src/Utilities/Fetch/fetchJson.ts:78)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "frontend/src/Utilities/Fetch/fetchJson.ts:71",
+          "code": "!response.ok",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:121",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        },
+        {
+          "at": "frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:62",
+          "code": "id != null && index !== -1",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:57",
+          "code": "current && !event.canceled",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ApiError (frontend/src/Utilities/Fetch/fetchJson.ts:81)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:116",
+    "code": "onDragEnd={handleDragEnd}",
+    "point": "ts|frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx#DelayProfiles.handleDragEnd",
+    "triggers": [
+      "DragDropProvider onDragEnd (frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:116)"
+    ],
+    "what": "DragDropProvider onDragEnd"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4eb5bac90f39"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "8949d242c79c"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "74212795d7b3"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "6b61934b691b"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "fa365d38ab61"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "c11fe1d42f58"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "807dd3495b34",
+      "sameAs": 6
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "7beaf88b25dc"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "3f592293d0d0"
+    },
+    {
+      "from": 2,
+      "n": 10,
+      "ref": "acd488133231"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "3f950db276ac",
+      "step": 4
+    },
+    {
+      "ref": "d74404670657",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

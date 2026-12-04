@@ -1,0 +1,74 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:28",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-indexerdownloadclientcheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "56697e0bea20",
+      "step": 1
+    },
+    {
+      "ref": "72c2ddf5d7ae",
+      "step": 2
+    },
+    {
+      "ref": "452f28013119",
+      "step": 3
+    }
+  ],
+  "name": "IndexerDownloadClientCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerDownloadClientCheck.cs:28",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.IndexerDownloadClientCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d532591d3a50"
+    },
+    {
+      "n": 2,
+      "ref": "2cbe985a8a0f"
+    },
+    {
+      "n": 3,
+      "ref": "938df054ad65"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

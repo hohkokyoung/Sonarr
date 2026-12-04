@@ -1,0 +1,168 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "2f9276fdcfde"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-settorrentseedingconfiguration",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "1fbf82fe38c1",
+      "step": 1
+    },
+    {
+      "ref": "1482043ea35c",
+      "step": 2
+    },
+    {
+      "ref": "98837fdde3a3",
+      "step": 3
+    },
+    {
+      "ref": "2a7a4d3fe181",
+      "step": 4
+    },
+    {
+      "ref": "b9f405ccab5d",
+      "step": 6
+    },
+    {
+      "ref": "c51b9c376adf",
+      "step": 7
+    },
+    {
+      "ref": "af21060f3e81",
+      "step": 10
+    },
+    {
+      "ref": "360eacdb073b",
+      "step": 11
+    },
+    {
+      "ref": "42ed84baa714",
+      "step": 12
+    },
+    {
+      "ref": "5f32c04a6002",
+      "step": 13
+    }
+  ],
+  "name": "QBittorrentProxyV2.SetTorrentSeedingConfiguration",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:319",
+          "code": "ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:316",
+          "code": "(DownloadClientException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:324)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:304",
+    "code": "public void SetTorrentSeedingConfiguration(string hash, TorrentSeedConfiguration seedConfiguration, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.SetTorrentSeedingConfiguration(System.String,NzbDrone.Core.Download.Clients.TorrentSeedConfiguration,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9ef2fc923aaf"
+    },
+    {
+      "n": 2,
+      "ref": "4e41e839f333"
+    },
+    {
+      "n": 3,
+      "ref": "6bcbf70215d2"
+    },
+    {
+      "n": 4,
+      "ref": "6f25c5015f84"
+    },
+    {
+      "n": 5,
+      "ref": "a817c985d09a"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "98c749916a07"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "af0b2d565896"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "ae8a5d09bf5a"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "cc741ce2e097"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "b78d9c17b613"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "d8da21aae05d"
+    },
+    {
+      "from": 9,
+      "n": 12,
+      "ref": "cb8699ae5593"
+    },
+    {
+      "n": 13,
+      "ref": "5cbce6756301"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

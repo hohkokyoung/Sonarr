@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/History",
+  "id": "shared-historyrepository-mostrecentforepisode",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "HistoryRepository.MostRecentForEpisode",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/History/HistoryRepository.cs:33",
+    "code": "public EpisodeHistory MostRecentForEpisode(int episodeId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.History.HistoryRepository.MostRecentForEpisode(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "dc4ef4de5c49"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,47 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/UnknownCommandExecutor.cs:5",
+    "code": "public class UnknownCommandExecutor : IExecute<UnknownCommand>",
+    "label": "certain",
+    "who": "system",
+    "why": "a system job (command): runs when queued or scheduled"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Messaging/Commands",
+  "id": "job-unknowncommandexecutor-execute",
+  "inputs": [],
+  "kind": "job",
+  "links": [],
+  "name": "NzbDrone.Core.Messaging.Commands.UnknownCommand",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Messaging/Commands/UnknownCommandExecutor.cs:5",
+    "code": "public class UnknownCommandExecutor : IExecute<UnknownCommand>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Messaging.Commands.UnknownCommandExecutor.Execute(NzbDrone.Core.Messaging.Commands.UnknownCommand)",
+    "triggers": [
+      "command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Messaging/Commands/UnknownCommandExecutor.cs:5)"
+    ],
+    "what": "a system job (command)"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

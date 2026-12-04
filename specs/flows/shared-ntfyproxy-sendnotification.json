@@ -1,0 +1,254 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "5ea4ff74810a"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ca577a9cf770"
+    },
+    {
+      "ref": "474054aa2536",
+      "step": 4
+    }
+  ],
+  "guesses": [],
+  "handled": [
+    {
+      "ref": "1d85fbfa3950",
+      "step": 4
+    }
+  ],
+  "home": "src/NzbDrone.Core/Notifications/Ntfy",
+  "id": "shared-ntfyproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "cf6072355ce8",
+      "step": 1
+    },
+    {
+      "ref": "0fffa298e82c",
+      "step": 3
+    },
+    {
+      "ref": "7b2717caf137",
+      "step": 5
+    },
+    {
+      "ref": "a089a70ee8cc",
+      "step": 6
+    },
+    {
+      "ref": "7581df660920",
+      "step": 7
+    },
+    {
+      "ref": "fb5a15a0689c",
+      "step": 8
+    },
+    {
+      "ref": "5cb1d68ae212",
+      "step": 9
+    },
+    {
+      "ref": "e2159b2b54e7",
+      "step": 10
+    },
+    {
+      "ref": "982efcba9481",
+      "step": 11
+    },
+    {
+      "ref": "ad027262c79e",
+      "step": 12
+    },
+    {
+      "ref": "a01c64c8c82e",
+      "step": 13
+    },
+    {
+      "ref": "3cd7533187c6",
+      "step": 14
+    },
+    {
+      "ref": "3cd7533187c6",
+      "step": 15
+    },
+    {
+      "ref": "b523d0c2c25d",
+      "step": 16
+    },
+    {
+      "ref": "6d5a6b944584",
+      "step": 17
+    }
+  ],
+  "name": "NtfyProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:56",
+          "code": "error",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NtfyException (src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:58)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:152",
+          "code": "ex.Response.StatusCode is HttpStatusCode.Unauthorized or HttpStatusCode.Forbidden",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:150",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:41",
+          "code": "foreach (var topic in settings.Topics)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 2,
+      "name": "throws an exception (src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:155)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:35",
+    "code": "public void SendNotification(string title, string message, NtfySettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Ntfy.NtfyProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Ntfy.NtfySettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e7d837398ad1"
+    },
+    {
+      "n": 2,
+      "ref": "8aa0bdaebb07"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "96459a8a3e4b"
+    },
+    {
+      "n": 4,
+      "ref": "068e0d684a7c"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "fa7db95f390d"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "25698b98da83"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "7c1170471837"
+    },
+    {
+      "from": 4,
+      "n": 8,
+      "ref": "fdf5cb0479fa"
+    },
+    {
+      "from": 4,
+      "n": 9,
+      "ref": "e67299e9c33f"
+    },
+    {
+      "from": 4,
+      "n": 10,
+      "ref": "567813dc55d4"
+    },
+    {
+      "from": 4,
+      "n": 11,
+      "ref": "ac3de2cc5e6b"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "c2bdbb021140"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "b68129f5fb3b"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "c7481bc19e90"
+    },
+    {
+      "from": 4,
+      "n": 15,
+      "ref": "c7481bc19e90"
+    },
+    {
+      "from": 4,
+      "n": 16,
+      "ref": "49d7ae3b8e77"
+    },
+    {
+      "from": 4,
+      "n": 17,
+      "ref": "dafcb1d62fbf"
+    },
+    {
+      "from": 4,
+      "n": 18,
+      "ref": "fa48d1091032"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "8f6080b92ad6",
+      "step": 18
+    }
+  ],
+  "version": 8
+}

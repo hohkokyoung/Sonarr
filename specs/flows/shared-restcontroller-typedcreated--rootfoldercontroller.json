@@ -1,0 +1,681 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "08b26c00d122"
+    },
+    {
+      "ref": "2086b6002f72"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "fcb4426b9f79",
+      "step": 42
+    },
+    {
+      "ref": "6f901b22ea66",
+      "step": 61
+    },
+    {
+      "ref": "d79e0c7df9b1",
+      "step": 70
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "e6dacf097eed",
+      "step": 17
+    },
+    {
+      "ref": "afeba0508f71",
+      "step": 33
+    },
+    {
+      "ref": "ac6cd5c3f093",
+      "step": 35
+    },
+    {
+      "ref": "e6dacf097eed",
+      "step": 42
+    },
+    {
+      "ref": "accd74e467c5",
+      "step": 57
+    },
+    {
+      "ref": "accd74e467c5",
+      "step": 61
+    }
+  ],
+  "handled": [],
+  "home": "src/Sonarr.Http/REST",
+  "id": "shared-restcontroller-typedcreated--rootfoldercontroller",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b0af0d6b522f",
+      "step": 9
+    },
+    {
+      "ref": "09805f95c208",
+      "step": 12
+    },
+    {
+      "ref": "9c198d97de54",
+      "step": 14
+    },
+    {
+      "ref": "8523cf486bac",
+      "step": 15
+    },
+    {
+      "ref": "8381efccf465",
+      "step": 16
+    },
+    {
+      "ref": "ea03ee7a3cc1",
+      "step": 18
+    },
+    {
+      "ref": "9ab5cd171aed",
+      "step": 19
+    },
+    {
+      "ref": "c83095e7473a",
+      "step": 39
+    },
+    {
+      "ref": "1debad5e1a1f",
+      "step": 40
+    },
+    {
+      "ref": "d612331a5639",
+      "step": 41
+    },
+    {
+      "ref": "95d799678209",
+      "step": 43
+    },
+    {
+      "ref": "b920cd9e9c43",
+      "step": 44
+    },
+    {
+      "ref": "3b7661078f93",
+      "step": 46
+    },
+    {
+      "ref": "e896eaa4db7d",
+      "step": 47
+    },
+    {
+      "ref": "551275caf16c",
+      "step": 50
+    },
+    {
+      "ref": "a6de64164b4a",
+      "step": 51
+    },
+    {
+      "ref": "c76245f6a684",
+      "step": 52
+    },
+    {
+      "ref": "85e57583f50e",
+      "step": 54
+    },
+    {
+      "ref": "02e75c9d65fc",
+      "step": 55
+    },
+    {
+      "ref": "de47286c0095",
+      "step": 58
+    },
+    {
+      "ref": "590f1d592c23",
+      "step": 59
+    },
+    {
+      "ref": "cbfb56aeb033",
+      "step": 62
+    },
+    {
+      "ref": "7b2a468a448d",
+      "step": 63
+    },
+    {
+      "ref": "06bdb0242df7",
+      "step": 65
+    },
+    {
+      "ref": "51bd6903c889",
+      "step": 67
+    },
+    {
+      "ref": "f6825e244551",
+      "step": 68
+    },
+    {
+      "ref": "04088e842819",
+      "step": 71
+    },
+    {
+      "ref": "fe35e3a6b36d",
+      "step": 78
+    },
+    {
+      "ref": "7d1df5fc7ce6",
+      "step": 79
+    },
+    {
+      "ref": "efa5478d5f29",
+      "step": 80
+    }
+  ],
+  "name": "RestController.TypedCreated on RootFolderController",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Windows/Disk/DiskProvider.cs:52",
+          "code": "!FolderExists(root)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/RootFolders/RootFolderService.cs:204",
+          "code": "_diskProvider.FolderExists(rootFolder.Path)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DirectoryNotFoundException (src/NzbDrone.Windows/Disk/DiskProvider.cs:54)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Windows/Disk/DiskProvider.cs:140",
+          "code": "!FolderExists(root)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/RootFolders/RootFolderService.cs:204",
+          "code": "_diskProvider.FolderExists(rootFolder.Path)",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DirectoryNotFoundException (src/NzbDrone.Windows/Disk/DiskProvider.cs:142)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/RootFolders/RootFolderService.cs:141",
+          "code": "string.IsNullOrEmpty(path)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/RootFolders/RootFolderService.cs:204",
+          "code": "_diskProvider.FolderExists(rootFolder.Path)",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws ArgumentException (src/NzbDrone.Core/RootFolders/RootFolderService.cs:143)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Http/REST/RestController.cs:168",
+    "code": "protected Results<Created<TResource>, NotFound> TypedCreated(int id)",
+    "point": "Sonarr.Http|M:Sonarr.Http.REST.RestController`1.TypedCreated(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked for the flows that run it on RootFolderController (D310)"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3ba6f20c2e5c"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "8f3c4ed88329"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "587ddd837c18"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "6581ed6b9954"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "19aa167ed771"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "e934ad118000"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "3bd04756c130"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "dac02745c828"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "db865afafe9b"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "5572c1c1881d"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "b1520d8a35e4"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "8548f471b2e5"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "617aae3eeef2"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "c52c61e12760"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "f3690ca24de5"
+    },
+    {
+      "from": 13,
+      "n": 16,
+      "ref": "3ff0bb2dea16"
+    },
+    {
+      "from": 11,
+      "n": 17,
+      "ref": "2a278e2647c1"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "1e5a830bbdd0"
+    },
+    {
+      "from": 17,
+      "n": 19,
+      "ref": "a711a8bd254c"
+    },
+    {
+      "from": 17,
+      "n": 20,
+      "ref": "a97407999ef5"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "bacbfb2dea9d"
+    },
+    {
+      "from": 21,
+      "n": 22,
+      "ref": "62fce33a648e"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "bdfd4dfbb054"
+    },
+    {
+      "from": 22,
+      "n": 24,
+      "ref": "9314c6a3f94c"
+    },
+    {
+      "from": 22,
+      "n": 25,
+      "ref": "441e3fbc9016"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "130e95d1a541"
+    },
+    {
+      "from": 25,
+      "n": 27,
+      "ref": "b61b3618961b"
+    },
+    {
+      "from": 25,
+      "n": 28,
+      "ref": "053d3f65b493"
+    },
+    {
+      "from": 25,
+      "n": 29,
+      "ref": "977869e8247d"
+    },
+    {
+      "from": 25,
+      "n": 30,
+      "ref": "d2ee772f38ee"
+    },
+    {
+      "from": 25,
+      "n": 31,
+      "ref": "481147ec029d"
+    },
+    {
+      "from": 20,
+      "n": 32,
+      "ref": "bde8effc4f13"
+    },
+    {
+      "from": 32,
+      "n": 33,
+      "ref": "8a355ab5fb1e"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "786f3995b845"
+    },
+    {
+      "from": 32,
+      "n": 35,
+      "ref": "e431c4640d76"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "8cbe07de94cb"
+    },
+    {
+      "from": 35,
+      "n": 37,
+      "ref": "f207dee02f8a",
+      "sameAs": 34
+    },
+    {
+      "from": 35,
+      "n": 38,
+      "ref": "19e90f30d516"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "3259d3beea07"
+    },
+    {
+      "from": 32,
+      "n": 40,
+      "ref": "17dd3cc95706"
+    },
+    {
+      "from": 32,
+      "n": 41,
+      "ref": "55146ac54ba1"
+    },
+    {
+      "from": 11,
+      "n": 42,
+      "ref": "93d256419816"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "50b922ecebaa"
+    },
+    {
+      "from": 42,
+      "n": 44,
+      "ref": "6b0cd5398b89"
+    },
+    {
+      "from": 42,
+      "n": 45,
+      "ref": "ec8b6e0d6556"
+    },
+    {
+      "from": 45,
+      "n": 46,
+      "ref": "1da69e8b212c"
+    },
+    {
+      "from": 45,
+      "n": 47,
+      "ref": "fa541ede97a8"
+    },
+    {
+      "from": 45,
+      "n": 48,
+      "ref": "614223cdce9a"
+    },
+    {
+      "from": 45,
+      "n": 49,
+      "ref": "cd3b60fc2436"
+    },
+    {
+      "from": 49,
+      "n": 50,
+      "ref": "0cfdf8d7fc22"
+    },
+    {
+      "from": 49,
+      "n": 51,
+      "ref": "f3632bfaf969"
+    },
+    {
+      "from": 42,
+      "n": 52,
+      "ref": "c5622885ebe7"
+    },
+    {
+      "from": 42,
+      "n": 53,
+      "ref": "89682b14c96a"
+    },
+    {
+      "from": 53,
+      "n": 54,
+      "ref": "55189465e83f"
+    },
+    {
+      "from": 53,
+      "n": 55,
+      "ref": "3ad141dd8495"
+    },
+    {
+      "from": 53,
+      "n": 56,
+      "ref": "6853b451c0e4"
+    },
+    {
+      "from": 11,
+      "n": 57,
+      "ref": "f33ca65b6891"
+    },
+    {
+      "from": 57,
+      "n": 58,
+      "ref": "d3a85952375b"
+    },
+    {
+      "from": 57,
+      "n": 59,
+      "ref": "9a536a9a5fd1"
+    },
+    {
+      "from": 57,
+      "n": 60,
+      "ref": "ae01c46acd66",
+      "sameAs": 20
+    },
+    {
+      "from": 11,
+      "n": 61,
+      "ref": "a1fa4905e6fb"
+    },
+    {
+      "from": 61,
+      "n": 62,
+      "ref": "51446d7cf12b"
+    },
+    {
+      "from": 61,
+      "n": 63,
+      "ref": "2bbf0d9991d7"
+    },
+    {
+      "from": 61,
+      "n": 64,
+      "ref": "94a12d8c913b",
+      "sameAs": 45
+    },
+    {
+      "from": 61,
+      "n": 65,
+      "ref": "63860cf676f4"
+    },
+    {
+      "from": 61,
+      "n": 66,
+      "ref": "e019b7311f13"
+    },
+    {
+      "from": 66,
+      "n": 67,
+      "ref": "d0dd21c6a7c1"
+    },
+    {
+      "from": 66,
+      "n": 68,
+      "ref": "cebcf6aa03da"
+    },
+    {
+      "from": 66,
+      "n": 69,
+      "ref": "6d93629e2fb8",
+      "sameAs": 56
+    },
+    {
+      "from": 11,
+      "n": 70,
+      "ref": "10b5961293d5"
+    },
+    {
+      "from": 70,
+      "n": 71,
+      "ref": "7c2ac25f0749"
+    },
+    {
+      "from": 70,
+      "n": 72,
+      "ref": "4bbd444ba916"
+    },
+    {
+      "from": 72,
+      "n": 73,
+      "ref": "0dc43ff268c7"
+    },
+    {
+      "from": 72,
+      "n": 74,
+      "ref": "88c3eae7229c"
+    },
+    {
+      "from": 72,
+      "n": 75,
+      "ref": "a7058e09fe34"
+    },
+    {
+      "from": 72,
+      "n": 76,
+      "ref": "19d24ae5fd15"
+    },
+    {
+      "from": 70,
+      "n": 77,
+      "ref": "d7d7f100326e"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "1ade7632bd28"
+    },
+    {
+      "from": 77,
+      "n": 79,
+      "ref": "65e90e2cc5d5"
+    },
+    {
+      "from": 70,
+      "n": 80,
+      "ref": "cc7e505b8b84"
+    },
+    {
+      "n": 81,
+      "ref": "1e152cfd5a24"
+    },
+    {
+      "n": 82,
+      "ref": "53e49ce069f0"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

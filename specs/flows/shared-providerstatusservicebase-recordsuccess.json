@@ -1,0 +1,170 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "5c8557ffa10f",
+      "step": 8
+    },
+    {
+      "ref": "eafd0c8bb316",
+      "step": 8
+    },
+    {
+      "ref": "417377b6e5a4",
+      "step": 8
+    },
+    {
+      "ref": "64befdeff190",
+      "step": 8
+    },
+    {
+      "ref": "31bb0430ab2e",
+      "step": 8
+    },
+    {
+      "ref": "bb44ebc9a60c",
+      "step": 8
+    },
+    {
+      "ref": "b08db3cfa3ba",
+      "step": 8
+    },
+    {
+      "ref": "e3eb4f0086ca",
+      "step": 8
+    },
+    {
+      "ref": "4e3825a4792b",
+      "step": 8
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ThingiProvider/Status",
+  "id": "shared-providerstatusservicebase-recordsuccess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5a3049ac50b6",
+      "step": 3
+    },
+    {
+      "ref": "d9a1a4665e8f",
+      "step": 5
+    },
+    {
+      "ref": "09fc382e7101",
+      "step": 6
+    },
+    {
+      "ref": "bf9b4e567972",
+      "step": 7
+    },
+    {
+      "ref": "ffad46a47f2c",
+      "step": 8
+    },
+    {
+      "ref": "2b2451b5701d",
+      "step": 8
+    },
+    {
+      "ref": "95fec29bba02",
+      "step": 8
+    },
+    {
+      "ref": "f774be6000ed",
+      "step": 8
+    },
+    {
+      "ref": "a537add96761",
+      "step": 8
+    },
+    {
+      "ref": "3213d979b909",
+      "step": 8
+    },
+    {
+      "ref": "a267da9ac4d3",
+      "step": 8
+    },
+    {
+      "ref": "d68094ac9409",
+      "step": 8
+    },
+    {
+      "ref": "13f3af1a3573",
+      "step": 8
+    }
+  ],
+  "name": "ProviderStatusServiceBase.RecordSuccess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:60",
+    "code": "public virtual void RecordSuccess(int providerId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ThingiProvider.Status.ProviderStatusServiceBase`2.RecordSuccess(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f10535526a14"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "794c53e2fad9"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "32030ef13c82"
+    },
+    {
+      "n": 4,
+      "ref": "302381c1cbce"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "5d1c3a0d6a0e"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "45b0181a4b68"
+    },
+    {
+      "n": 7,
+      "ref": "0884de9447b2"
+    },
+    {
+      "n": 8,
+      "ref": "a1ae5d545bbf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

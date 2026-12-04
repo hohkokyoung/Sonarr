@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Blocklisting",
+  "id": "shared-blocklistrepository-blocklistedbytorrentinfohash",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "BlocklistRepository.BlocklistedByTorrentInfoHash",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:29",
+    "code": "public List<Blocklist> BlocklistedByTorrentInfoHash(int seriesId, string torrentInfoHash)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Blocklisting.BlocklistRepository.BlocklistedByTorrentInfoHash(System.Int32,System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "41da26503231"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

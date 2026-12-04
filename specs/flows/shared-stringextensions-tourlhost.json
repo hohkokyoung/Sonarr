@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-stringextensions-tourlhost",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e94984849c70",
+      "step": 2
+    }
+  ],
+  "name": "StringExtensions.ToUrlHost",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/StringExtensions.cs:255",
+    "code": "public static string ToUrlHost(this string input)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.StringExtensions.ToUrlHost(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "976271f0cbfa"
+    },
+    {
+      "n": 2,
+      "ref": "0e9025e3e143"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

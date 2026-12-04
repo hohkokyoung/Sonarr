@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/RQBit",
+  "id": "shared-rqbitproxy-buildrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "RQbitProxy.BuildRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:229",
+    "code": "private HttpRequestBuilder BuildRequest(RQbitSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.BuildRequest(NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

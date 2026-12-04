@@ -1,0 +1,196 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "513af0551d3c",
+      "step": 11
+    },
+    {
+      "ref": "a15fadce3914",
+      "step": 11
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Plex/PlexTv",
+  "id": "shared-plextvproxy-getauthtoken",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "59e714444a91",
+      "step": 2
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 3
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 4
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 5
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 6
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 7
+    },
+    {
+      "ref": "c60dd81d5fda",
+      "step": 8
+    },
+    {
+      "ref": "f0d707e63e0f",
+      "step": 10
+    },
+    {
+      "ref": "a0f5d6983582",
+      "step": 12
+    },
+    {
+      "ref": "5e37f6770607",
+      "step": 13
+    }
+  ],
+  "name": "PlexTvProxy.GetAuthToken",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:120",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:124",
+          "code": "(WebException)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NzbDroneClientException (src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:30",
+    "code": "public string GetAuthToken(string clientIdentifier, int pinId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Plex.PlexTv.PlexTvProxy.GetAuthToken(System.String,System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "a1be87498df4"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "cada3841f5bd"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "bbeafe92bc75"
+    },
+    {
+      "n": 9,
+      "ref": "e33624505ff0"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "5d3120b96a1c"
+    },
+    {
+      "n": 11,
+      "ref": "403765371c44"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "de453e792137"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "3f981192363c"
+    },
+    {
+      "from": 11,
+      "n": 14,
+      "ref": "e99450168832"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "daa284fed463",
+      "step": 14
+    }
+  ],
+  "version": 8
+}

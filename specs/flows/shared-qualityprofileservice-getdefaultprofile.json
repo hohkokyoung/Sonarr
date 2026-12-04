@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Profiles/Qualities",
+  "id": "shared-qualityprofileservice-getdefaultprofile",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8b0c8c735965",
+      "step": 1
+    }
+  ],
+  "name": "QualityProfileService.GetDefaultProfile",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:204",
+    "code": "public QualityProfile GetDefaultProfile(string name, Quality cutoff = null, params Quality[] allowed)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Profiles.Qualities.QualityProfileService.GetDefaultProfile(System.String,NzbDrone.Core.Qualities.Quality,NzbDrone.Core.Qualities.Quality[])",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "45c985b5b56f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

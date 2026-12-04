@@ -1,0 +1,281 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:38",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-updatecheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "3e60f3b7c5f8",
+      "step": 2
+    },
+    {
+      "ref": "a58d0f2fda2a",
+      "step": 4
+    },
+    {
+      "ref": "44b7b95156b2",
+      "step": 5
+    },
+    {
+      "ref": "1981d29e320c",
+      "step": 7
+    },
+    {
+      "ref": "9bd9de2860b4",
+      "step": 8
+    },
+    {
+      "ref": "4724d0022f46",
+      "step": 11
+    },
+    {
+      "ref": "fc4fcb1d5ccf",
+      "step": 13
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 16
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 17
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 18
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 19
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 20
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 21
+    },
+    {
+      "ref": "77a15019ad34",
+      "step": 22
+    },
+    {
+      "ref": "609e18da3020",
+      "step": 23
+    },
+    {
+      "ref": "0324992ca633",
+      "step": 24
+    },
+    {
+      "ref": "8a4f463973ca",
+      "step": 25
+    },
+    {
+      "ref": "1a1e29f09715",
+      "step": 26
+    },
+    {
+      "ref": "d8249beb84e7",
+      "step": 27
+    },
+    {
+      "ref": "7d64d885537b",
+      "step": 28
+    },
+    {
+      "ref": "03a8f827de25",
+      "step": 30
+    }
+  ],
+  "name": "UpdateCheck.Check on NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:38",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.UpdateCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "121ce93ac70d"
+    },
+    {
+      "n": 2,
+      "ref": "23576a1c0fc4"
+    },
+    {
+      "n": 3,
+      "ref": "a4226938c7ff"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "df581a18a8fa"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "d01db6a7e4c5"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "4a7618200ee8"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "12a351a6a1bf"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "d82b706e83ae"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "68dfa04fb9fc"
+    },
+    {
+      "from": 3,
+      "n": 10,
+      "ref": "f4c335dd7d3b"
+    },
+    {
+      "n": 11,
+      "ref": "a3c406927cf0"
+    },
+    {
+      "n": 12,
+      "ref": "98a69ef7acbb",
+      "sameAs": 3
+    },
+    {
+      "n": 13,
+      "ref": "8ecf2781e596"
+    },
+    {
+      "n": 14,
+      "ref": "49e0ad26121e"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "e139851ec19c"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 17,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 18,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 19,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 20,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 21,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 22,
+      "ref": "e86dabdcead6"
+    },
+    {
+      "from": 15,
+      "n": 23,
+      "ref": "804e9a572103"
+    },
+    {
+      "from": 15,
+      "n": 24,
+      "ref": "c045e2bc490a"
+    },
+    {
+      "from": 15,
+      "n": 25,
+      "ref": "f5115f614193"
+    },
+    {
+      "from": 15,
+      "n": 26,
+      "ref": "b652b24a5275"
+    },
+    {
+      "from": 15,
+      "n": 27,
+      "ref": "56d24ffa3a0d"
+    },
+    {
+      "from": 15,
+      "n": 28,
+      "ref": "2c641b227280"
+    },
+    {
+      "from": 15,
+      "n": 29,
+      "ref": "17e2bcdf8c87"
+    },
+    {
+      "n": 30,
+      "ref": "06228ad8ccc8"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b0f147052244",
+      "step": 29
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,76 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-fullseasonspecification-allowedwithoutallepisodesaired",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f8f40ed28d20",
+      "step": 4
+    },
+    {
+      "ref": "3864f05ffdac",
+      "step": 5
+    }
+  ],
+  "name": "FullSeasonSpecification.AllowedWithoutAllEpisodesAired",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:40",
+    "code": "private bool AllowedWithoutAllEpisodesAired(RemoteEpisode subject)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.FullSeasonSpecification.AllowedWithoutAllEpisodesAired(NzbDrone.Core.Parser.Model.RemoteEpisode)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bd5eace6a7a5"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "f88b38d04b59"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "baea5bdf001b"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "25dde06f1d49"
+    },
+    {
+      "n": 5,
+      "ref": "8e3f8d5eccb3"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

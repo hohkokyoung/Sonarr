@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/History",
+  "id": "shared-historyrepository-findbyepisodeid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "HistoryRepository.FindByEpisodeId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/History/HistoryRepository.cs:38",
+    "code": "public List<EpisodeHistory> FindByEpisodeId(int episodeId)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.History.HistoryRepository.FindByEpisodeId(System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "60ce9471f573"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

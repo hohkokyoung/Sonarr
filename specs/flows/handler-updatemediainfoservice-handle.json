@@ -1,0 +1,303 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:40",
+    "code": "public void Handle(SeriesScannedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent"
+  },
+  "checks": [
+    {
+      "ref": "ec5677105b8f"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "544cadfda2c7",
+      "step": 5
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/MediaInfo",
+  "id": "handler-updatemediainfoservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "4000dd447bee",
+      "step": 1
+    },
+    {
+      "ref": "f7bbab706c91",
+      "step": 3
+    },
+    {
+      "ref": "d238875ab4e0",
+      "step": 4
+    },
+    {
+      "ref": "5b8413c5072c",
+      "step": 6
+    },
+    {
+      "ref": "60f62d9a88f3",
+      "step": 9
+    },
+    {
+      "ref": "c966ab7f5dbd",
+      "step": 12
+    },
+    {
+      "ref": "a3667e0d30ec",
+      "step": 14
+    },
+    {
+      "ref": "3ac0de754955",
+      "step": 17
+    },
+    {
+      "ref": "5fce5129a47f",
+      "step": 19
+    },
+    {
+      "ref": "a50fc9adb3b7",
+      "step": 20
+    },
+    {
+      "ref": "86ca8a9c03dc",
+      "step": 21
+    },
+    {
+      "ref": "bade64daefdd",
+      "step": 22
+    },
+    {
+      "ref": "a5f712dc3817",
+      "step": 23
+    }
+  ],
+  "name": "UpdateMediaInfoService.Handle on NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:43",
+          "code": "!_diskProvider.FileExists(filename)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:74",
+          "code": "!_diskProvider.FileExists(path)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:53",
+          "code": "foreach (var mediaFile in filteredMediaFiles)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:42",
+          "code": "!_configService.EnableMediaInfo",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws FileNotFoundException (src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:40",
+    "code": "public void Handle(SeriesScannedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaInfo.UpdateMediaInfoService.Handle(NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent)",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6c8e40385c57"
+    },
+    {
+      "n": 2,
+      "ref": "8076a6b1c9b6"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "c0c6354bffd7"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "002d507e4f99"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "bd4ac2b373f4"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "2af6bc58aeab"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "43b359180996"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "e5598178fb82"
+    },
+    {
+      "from": 5,
+      "n": 9,
+      "ref": "e1080a05b0c8"
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "fba44ef81fd4"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "484e0096ada7"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "f5a96d3d9249"
+    },
+    {
+      "from": 5,
+      "n": 13,
+      "ref": "e6d0f48e04eb"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "b0c0aff1229c"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "c80d7211a928"
+    },
+    {
+      "from": 5,
+      "n": 16,
+      "ref": "da83d5edcb3d"
+    },
+    {
+      "from": 5,
+      "n": 17,
+      "ref": "402870e6315d"
+    },
+    {
+      "from": 5,
+      "n": 18,
+      "ref": "c1b3f6c6bdec",
+      "sameAs": 11
+    },
+    {
+      "from": 5,
+      "n": 19,
+      "ref": "1490a2925933"
+    },
+    {
+      "from": 5,
+      "n": 20,
+      "ref": "db0c337a06d4"
+    },
+    {
+      "from": 5,
+      "n": 21,
+      "ref": "7e9fd448ef16"
+    },
+    {
+      "from": 5,
+      "n": 22,
+      "ref": "415b2ecb5df6"
+    },
+    {
+      "from": 5,
+      "n": 23,
+      "ref": "adf3971d9326"
+    },
+    {
+      "from": 5,
+      "n": 24,
+      "ref": "37eac942edb6"
+    },
+    {
+      "from": 5,
+      "n": 25,
+      "ref": "5fc83ca17e1a"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "7917830c1481"
+    },
+    {
+      "from": 25,
+      "n": 27,
+      "ref": "14fb8901c03a",
+      "sameAs": 26
+    },
+    {
+      "from": 25,
+      "n": 28,
+      "ref": "580140388f3a",
+      "sameAs": 26
+    },
+    {
+      "from": 25,
+      "n": 29,
+      "ref": "27c1b9d5d9f2",
+      "sameAs": 26
+    },
+    {
+      "from": 25,
+      "n": 30,
+      "ref": "a36c8e22368a",
+      "sameAs": 26
+    },
+    {
+      "from": 2,
+      "n": 31,
+      "ref": "fd854b37eb24"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "8ea04db7d211"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

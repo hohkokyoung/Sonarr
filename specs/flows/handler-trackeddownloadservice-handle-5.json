@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:380",
+    "code": "public void Handle(SeriesDeletedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.SeriesDeletedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "d1bb3f9cc835",
+      "step": 1
+    },
+    {
+      "ref": "64fe126e4ddb",
+      "step": 1
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/TrackedDownloads",
+  "id": "handler-trackeddownloadservice-handle-5",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "5a46a0df15ce",
+      "step": 1
+    },
+    {
+      "ref": "2e386b4d6f74",
+      "step": 1
+    },
+    {
+      "ref": "2f01bcb18bd2",
+      "step": 2
+    },
+    {
+      "ref": "33c3240ef033",
+      "step": 3
+    }
+  ],
+  "name": "TrackedDownloadService.Handle on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:380",
+    "code": "public void Handle(SeriesDeletedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadService.Handle(NzbDrone.Core.Tv.Events.SeriesDeletedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.SeriesDeletedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.SeriesDeletedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "217317fbb148"
+    },
+    {
+      "n": 2,
+      "ref": "39e8788d752d"
+    },
+    {
+      "n": 3,
+      "ref": "f65a40ba9953"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

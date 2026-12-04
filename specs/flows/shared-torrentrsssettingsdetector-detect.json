@@ -1,0 +1,2939 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "7731662f2dcc"
+    },
+    {
+      "ref": "9e12db09fd70"
+    },
+    {
+      "ref": "cdc0662f741f"
+    },
+    {
+      "ref": "0554c7c0bdf5"
+    },
+    {
+      "ref": "7736b9037d1d"
+    },
+    {
+      "ref": "f2b36c44b0f8"
+    },
+    {
+      "ref": "217d8a1fd9b8"
+    },
+    {
+      "ref": "ad3bf6816d1f"
+    },
+    {
+      "ref": "3752462049c8"
+    },
+    {
+      "ref": "cf8b75552b5e"
+    },
+    {
+      "ref": "a9cd4e672cce"
+    },
+    {
+      "ref": "0a7549b76316"
+    },
+    {
+      "ref": "27c4f35d3884"
+    },
+    {
+      "ref": "e855fb3e516e"
+    },
+    {
+      "ref": "9500f1f3ec6f"
+    },
+    {
+      "ref": "ff46108fe348"
+    },
+    {
+      "ref": "9b90dcb1aafd"
+    },
+    {
+      "ref": "106cffd1d34e"
+    },
+    {
+      "ref": "7b56c8b1b166"
+    },
+    {
+      "ref": "4ac81b2d2494"
+    },
+    {
+      "ref": "e1426282bd45"
+    },
+    {
+      "ref": "0e2678d63930"
+    },
+    {
+      "ref": "a36caa2fe6f4"
+    },
+    {
+      "ref": "2c81e9189f90"
+    },
+    {
+      "ref": "b13eb1ce4695"
+    },
+    {
+      "ref": "35bc7df35524"
+    },
+    {
+      "ref": "97a6b1bda9f5"
+    },
+    {
+      "ref": "0bd13bba4e90"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b3314250ce5a"
+    },
+    {
+      "ref": "9e034ac5872c",
+      "step": 11
+    },
+    {
+      "ref": "58dc2bffb737",
+      "step": 14
+    },
+    {
+      "ref": "0d5cd5d993cb",
+      "step": 15
+    },
+    {
+      "ref": "090d4d7bda57",
+      "step": 15
+    },
+    {
+      "ref": "3c08e9c84407",
+      "step": 15
+    },
+    {
+      "ref": "24a3a1544e8b",
+      "step": 15
+    },
+    {
+      "ref": "d28c2f45d02b",
+      "step": 15
+    },
+    {
+      "ref": "37e212c34e78",
+      "step": 15
+    },
+    {
+      "ref": "a03644482363",
+      "step": 15
+    },
+    {
+      "ref": "342929fc681f",
+      "step": 15
+    },
+    {
+      "ref": "e535286ce5bf",
+      "step": 20
+    },
+    {
+      "ref": "48d1cae84ec9",
+      "step": 20
+    },
+    {
+      "ref": "fb3ece01744a",
+      "step": 35
+    },
+    {
+      "ref": "6194167a0555",
+      "step": 35
+    },
+    {
+      "ref": "9cfdb3297366",
+      "step": 35
+    },
+    {
+      "ref": "b8358edcb0e6",
+      "step": 46
+    },
+    {
+      "ref": "bd54b4bbdf66",
+      "step": 47
+    },
+    {
+      "ref": "f4afc74239c2",
+      "step": 47
+    },
+    {
+      "ref": "bdcbe1d81aa3",
+      "step": 48
+    },
+    {
+      "ref": "ede8326c563b",
+      "step": 50
+    },
+    {
+      "ref": "cfbfb6aede15",
+      "step": 68
+    },
+    {
+      "ref": "b1e78c53df8f",
+      "step": 68
+    },
+    {
+      "ref": "41f3dc4925e7",
+      "step": 68
+    },
+    {
+      "ref": "125d8492c37a",
+      "step": 68
+    },
+    {
+      "ref": "a85e6159cc35",
+      "step": 69
+    },
+    {
+      "ref": "05f04ff5d870",
+      "step": 69
+    },
+    {
+      "ref": "a78896080721",
+      "step": 69
+    },
+    {
+      "ref": "4972e6370d6c",
+      "step": 69
+    },
+    {
+      "ref": "1123fef5f9a1",
+      "step": 81
+    },
+    {
+      "ref": "fc62ccafaf20",
+      "step": 255
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "6945742825e2",
+      "step": 15
+    },
+    {
+      "ref": "ae99e663c765",
+      "step": 20
+    },
+    {
+      "ref": "54d6ab8ce63e",
+      "step": 35
+    },
+    {
+      "ref": "b6fd70f1ab55",
+      "step": 46
+    },
+    {
+      "ref": "efb6c8a7de0a",
+      "step": 47
+    },
+    {
+      "ref": "654b54213350",
+      "step": 48
+    },
+    {
+      "ref": "1096a9dd8961",
+      "step": 65
+    },
+    {
+      "ref": "0310362e7cda",
+      "step": 69
+    },
+    {
+      "ref": "5e7e318a69f0",
+      "step": 75
+    },
+    {
+      "ref": "699d93bc1793",
+      "step": 76
+    },
+    {
+      "ref": "74ccfdffcff1",
+      "step": 77
+    },
+    {
+      "ref": "ef2dd9d66197",
+      "step": 81
+    },
+    {
+      "ref": "4e9615f63ed2",
+      "step": 85
+    },
+    {
+      "ref": "36e5f3eea5a9",
+      "step": 90
+    },
+    {
+      "ref": "d36e0e9f444f",
+      "step": 92
+    },
+    {
+      "ref": "2605acdaa3d5",
+      "step": 99
+    },
+    {
+      "ref": "38816c8109bd",
+      "step": 102
+    },
+    {
+      "ref": "15a67ffae2a5",
+      "step": 104
+    },
+    {
+      "ref": "e09de6a35630",
+      "step": 108
+    },
+    {
+      "ref": "a42498a46544",
+      "step": 112
+    },
+    {
+      "ref": "ef9bc802ea63",
+      "step": 114
+    },
+    {
+      "ref": "b5b1ea5d4698",
+      "step": 117
+    },
+    {
+      "ref": "a73d5294a9b1",
+      "step": 120
+    },
+    {
+      "ref": "73d8d71085cc",
+      "step": 121
+    },
+    {
+      "ref": "c4ed0a807abd",
+      "step": 124
+    },
+    {
+      "ref": "1f5e0d50a1bc",
+      "step": 127
+    },
+    {
+      "ref": "74abd1045c7d",
+      "step": 138
+    },
+    {
+      "ref": "961d2fa29aea",
+      "step": 142
+    },
+    {
+      "ref": "ca979fd0076d",
+      "step": 147
+    },
+    {
+      "ref": "a98c0a717701",
+      "step": 151
+    },
+    {
+      "ref": "fb5ad91868b7",
+      "step": 168
+    },
+    {
+      "ref": "5c869d73e219",
+      "step": 170
+    },
+    {
+      "ref": "6c1c72a93aee",
+      "step": 173
+    },
+    {
+      "ref": "d36e0e9f444f",
+      "step": 177
+    },
+    {
+      "ref": "2605acdaa3d5",
+      "step": 178
+    },
+    {
+      "ref": "4077d61c68a7",
+      "step": 180
+    },
+    {
+      "ref": "0bea46a3c696",
+      "step": 185
+    },
+    {
+      "ref": "6c1c72a93aee",
+      "step": 187
+    },
+    {
+      "ref": "4077d61c68a7",
+      "step": 188
+    },
+    {
+      "ref": "3066174bf567",
+      "step": 189
+    },
+    {
+      "ref": "bbeda0f75d65",
+      "step": 191
+    },
+    {
+      "ref": "4055927eee1d",
+      "step": 195
+    },
+    {
+      "ref": "663397a542f5",
+      "step": 198
+    },
+    {
+      "ref": "4055927eee1d",
+      "step": 206
+    },
+    {
+      "ref": "663397a542f5",
+      "step": 207
+    },
+    {
+      "ref": "04bf35c27118",
+      "step": 208
+    },
+    {
+      "ref": "07af7f2d69f6",
+      "step": 238
+    },
+    {
+      "ref": "d5d441d48a4c",
+      "step": 239
+    },
+    {
+      "ref": "0235846571a1",
+      "step": 241
+    }
+  ],
+  "handled": [
+    {
+      "ref": "e013a54c7e3d",
+      "step": 77
+    },
+    {
+      "ref": "075c49a0bcef",
+      "step": 84
+    },
+    {
+      "ref": "8ca349875e9c",
+      "step": 243
+    },
+    {
+      "ref": "d14f2e0d7e8e",
+      "step": 243
+    },
+    {
+      "ref": "af89fcac0ec2",
+      "step": 243
+    },
+    {
+      "ref": "f0522fee6ad0",
+      "step": 243
+    },
+    {
+      "ref": "a8f50515afe8",
+      "step": 251
+    },
+    {
+      "ref": "c023c1a1400a",
+      "step": 251
+    }
+  ],
+  "home": "src/NzbDrone.Core/Indexers/TorrentRss",
+  "id": "shared-torrentrsssettingsdetector-detect",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2bea225c2bf9",
+      "step": 3
+    },
+    {
+      "ref": "7233e5515c4c",
+      "step": 5
+    },
+    {
+      "ref": "9251fc45e1e1",
+      "step": 7
+    },
+    {
+      "ref": "6df035557991",
+      "step": 16
+    },
+    {
+      "ref": "98cdaf036f10",
+      "step": 19
+    },
+    {
+      "ref": "59752158b727",
+      "step": 24
+    },
+    {
+      "ref": "3c930324e2b5",
+      "step": 29
+    },
+    {
+      "ref": "dbc5117ab049",
+      "step": 30
+    },
+    {
+      "ref": "ea520a8e2506",
+      "step": 55
+    },
+    {
+      "ref": "c54540177240",
+      "step": 56
+    },
+    {
+      "ref": "170efe07063e",
+      "step": 64
+    },
+    {
+      "ref": "4dfd99aa40c2",
+      "step": 79
+    },
+    {
+      "ref": "39e1c7a104f4",
+      "step": 82
+    },
+    {
+      "ref": "f2925da7d3bf",
+      "step": 83
+    },
+    {
+      "ref": "c2e763289c59",
+      "step": 87
+    },
+    {
+      "ref": "c17c3d8db648",
+      "step": 94
+    },
+    {
+      "ref": "6745bdc6965e",
+      "step": 95
+    },
+    {
+      "ref": "a0c458aaf4d5",
+      "step": 97
+    },
+    {
+      "ref": "cab809115ef8",
+      "step": 107
+    },
+    {
+      "ref": "ebad44543f9c",
+      "step": 111
+    },
+    {
+      "ref": "7e6dfc8e9936",
+      "step": 116
+    },
+    {
+      "ref": "f1d776289ed9",
+      "step": 119
+    },
+    {
+      "ref": "a1536296833f",
+      "step": 131
+    },
+    {
+      "ref": "3f1b31b7f924",
+      "step": 132
+    },
+    {
+      "ref": "2100523a8002",
+      "step": 133
+    },
+    {
+      "ref": "6ab5eca33fa0",
+      "step": 134
+    },
+    {
+      "ref": "49aebf89826f",
+      "step": 135
+    },
+    {
+      "ref": "173cba2d1183",
+      "step": 136
+    },
+    {
+      "ref": "476c631f6998",
+      "step": 137
+    },
+    {
+      "ref": "25c2515a8ff8",
+      "step": 140
+    },
+    {
+      "ref": "7e19f77e6e95",
+      "step": 144
+    },
+    {
+      "ref": "fdaedfdb4692",
+      "step": 149
+    },
+    {
+      "ref": "b809ebadd6bd",
+      "step": 155
+    },
+    {
+      "ref": "aac23a8fef8c",
+      "step": 158
+    },
+    {
+      "ref": "f9a05eafc0aa",
+      "step": 161
+    },
+    {
+      "ref": "c9704f9f5f01",
+      "step": 166
+    },
+    {
+      "ref": "329ae41f201d",
+      "step": 171
+    },
+    {
+      "ref": "5fed59d47309",
+      "step": 174
+    },
+    {
+      "ref": "668e3007383b",
+      "step": 176
+    },
+    {
+      "ref": "c7b031344b52",
+      "step": 179
+    },
+    {
+      "ref": "00c1c0948378",
+      "step": 182
+    },
+    {
+      "ref": "7e8da1e715a8",
+      "step": 193
+    },
+    {
+      "ref": "b474111c377c",
+      "step": 196
+    },
+    {
+      "ref": "b2987dc5167d",
+      "step": 200
+    },
+    {
+      "ref": "8fa70e37fb5b",
+      "step": 203
+    },
+    {
+      "ref": "8fa70e37fb5b",
+      "step": 204
+    },
+    {
+      "ref": "c6d98846162b",
+      "step": 212
+    },
+    {
+      "ref": "5e3cbda2eafc",
+      "step": 215
+    },
+    {
+      "ref": "2a814b839b82",
+      "step": 218
+    },
+    {
+      "ref": "29888a485ae1",
+      "step": 224
+    },
+    {
+      "ref": "c1b3ef484103",
+      "step": 225
+    },
+    {
+      "ref": "217ce257a2d8",
+      "step": 227
+    },
+    {
+      "ref": "65a8ecf82b15",
+      "step": 230
+    },
+    {
+      "ref": "8dc2eb360e29",
+      "step": 234
+    },
+    {
+      "ref": "77dcab0eb856",
+      "step": 240
+    },
+    {
+      "ref": "593f3cf1769d",
+      "step": 242
+    },
+    {
+      "ref": "1f4c5d4798ea",
+      "step": 244
+    },
+    {
+      "ref": "8db8066180ee",
+      "step": 248
+    },
+    {
+      "ref": "96e6b52b2898",
+      "step": 250
+    }
+  ],
+  "name": "TorrentRssSettingsDetector.Detect",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:61",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:64)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:211",
+          "code": "document.Root == null",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws InvalidDataException (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:213)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws UnsupportedFeedException (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:251)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:23",
+          "case": "HttpStatusCode.Unauthorized",
+          "code": "indexerHttpResponse.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:25",
+          "case": "HttpStatusCode.NotFound",
+          "code": "indexerHttpResponse.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:27",
+          "case": "HttpStatusCode.ServiceUnavailable",
+          "code": "indexerHttpResponse.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:30",
+          "code": "indexerHttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:29",
+          "case": "default",
+          "code": "indexerHttpResponse.StatusCode",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 7,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:38",
+          "code": "indexerHttpResponse.Headers.ContentType != null && indexerHttpResponse.Headers.ContentType.Contains(\"text/html\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 8,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:43",
+          "code": "indexerResponse.Content.ContainsIgnoreCase(\"Call Limit Exceeded\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:38",
+          "code": "indexerHttpResponse.Headers.ContentType != null && indexerHttpResponse.Headers.ContentType.Contains(\"text/html\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 9,
+      "name": "throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:48",
+          "code": "indexerResponse.Content == \"Query execution was interrupted\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:43",
+          "code": "indexerResponse.Content.ContainsIgnoreCase(\"Call Limit Exceeded\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:38",
+          "code": "indexerHttpResponse.Headers.ContentType != null && indexerHttpResponse.Headers.ContentType.Contains(\"text/html\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 10,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:55",
+          "code": "jsonResponse.Error != null || jsonResponse.Result == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:48",
+          "code": "indexerResponse.Content == \"Query execution was interrupted\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:43",
+          "code": "indexerResponse.Content.ContainsIgnoreCase(\"Call Limit Exceeded\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:38",
+          "code": "indexerHttpResponse.Headers.ContentType != null && indexerHttpResponse.Headers.ContentType.Contains(\"text/html\")",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 11,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:21",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 12,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:28",
+          "code": "!indexerResponse.HttpResponse.Headers.ContentType.Contains(HttpAccept.Json.Value)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:21",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 13,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:24",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 14,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:33",
+          "code": "jsonResponse.Status != StatusCode.Success",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:24",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 15,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:41",
+          "code": "jsonResponse.Data is not JArray responseData",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:33",
+          "code": "jsonResponse.Status != StatusCode.Success",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:24",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 16,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:72",
+          "code": "(UnsupportedFeedException itemEx)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:64",
+          "code": "foreach (var item in items)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:56",
+          "code": "!PreProcess(indexerResponse)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 17,
+      "name": "throws an exception, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/RssParser.cs:76)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:125",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 18,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/RssParser.cs:127)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:130",
+          "code": "indexerResponse.HttpResponse.Headers.ContentType != null && indexerResponse.HttpResponse.Headers.ContentType.Contains(\"text/html\") &&\n                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains(\"text/html\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:125",
+          "code": "indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 19,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/RssParser.cs:133)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:26",
+          "code": "items.Count == 1 && GetTitle(items.First()).Equals(\"No items exist - Try again later\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 20,
+      "name": "throws IndexerException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:106",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 21,
+      "name": "throws an exception, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/RssParser.cs:113)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 22,
+      "name": "throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 23,
+      "name": "throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:45",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 24,
+      "name": "throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:45",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:40",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && (errorMessage == \"Missing parameter\" || errorMessage.Contains(\"apikey\"))",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:35",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:27",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 25,
+      "name": "throws NewznabException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 26,
+      "name": "throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:46",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && errorMessage == \"Missing parameter\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 27,
+      "name": "throws ApiKeyException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:51",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:46",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && errorMessage == \"Missing parameter\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 28,
+      "name": "throws RequestLimitReachedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:51",
+          "code": "errorMessage == \"Request limit reached\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:46",
+          "code": "!indexerResponse.Request.Url.FullUri.Contains(\"apikey=\") && errorMessage == \"Missing parameter\"",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:41",
+          "code": "code >= 100 && code <= 199",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:33",
+          "code": "error == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 29,
+      "name": "throws TorznabException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:198",
+          "code": "dateString.IsNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:64",
+          "code": "foreach (var item in items)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/RssParser.cs:56",
+          "code": "!PreProcess(indexerResponse)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:87",
+          "code": "!IsEZTVFeed(response)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 30,
+      "name": "throws UnsupportedFeedException, turned into UnsupportedFeedException at src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:248 (src/NzbDrone.Core/Indexers/RssParser.cs:200)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:125",
+          "code": "item == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:71",
+          "code": "settings != null",
+          "kind": "unless"
+        }
+      ],
+      "exit": 31,
+      "name": "throws UnsupportedFeedException (src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:127)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssSettingsDetector.cs:38",
+    "code": "public TorrentRssIndexerParserSettings Detect(TorrentRssIndexerSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRss.TorrentRssSettingsDetector.Detect(NzbDrone.Core.Indexers.TorrentRss.TorrentRssIndexerSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "26687c2602fe"
+    },
+    {
+      "n": 2,
+      "ref": "89c6eecf16e6"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "61eac6119dd3"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "11ab074651ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "6c7b6c2269b5"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "f711a8f34b2e"
+    },
+    {
+      "n": 7,
+      "ref": "908777dcb55e"
+    },
+    {
+      "n": 8,
+      "ref": "c708d65dadb5"
+    },
+    {
+      "n": 9,
+      "ref": "33a1daa8e8a6"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "f78d77c4ae91"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "d51b0f04735e"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "76b51a64f353"
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "31162d27fa78"
+    },
+    {
+      "from": 10,
+      "n": 14,
+      "ref": "d05cfe747621"
+    },
+    {
+      "from": 14,
+      "n": 15,
+      "ref": "45849e1b5fe0"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "104d61549beb"
+    },
+    {
+      "from": 15,
+      "n": 17,
+      "ref": "2bafe016f6e6"
+    },
+    {
+      "from": 15,
+      "n": 18,
+      "ref": "1385f76c8bc5"
+    },
+    {
+      "from": 15,
+      "n": 19,
+      "ref": "11b0d01be823"
+    },
+    {
+      "from": 14,
+      "n": 20,
+      "ref": "e55b8d1fcd3c"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "3a6eb8a0ba72"
+    },
+    {
+      "from": 20,
+      "n": 22,
+      "ref": "b14f0c50c426"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "c11d902e450d"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "3e0b7083e948"
+    },
+    {
+      "from": 23,
+      "n": 25,
+      "ref": "123e6975fb3b"
+    },
+    {
+      "from": 22,
+      "n": 26,
+      "ref": "c11d902e450d",
+      "sameAs": 23
+    },
+    {
+      "from": 22,
+      "n": 27,
+      "ref": "07e16b1d48a8"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "a48834d2e272"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "4a09d615dfac"
+    },
+    {
+      "from": 28,
+      "n": 30,
+      "ref": "47974d1dad41"
+    },
+    {
+      "from": 20,
+      "n": 31,
+      "ref": "940e169ecdca"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "b3a4c4b1a56e",
+      "sameAs": 23
+    },
+    {
+      "from": 31,
+      "n": 33,
+      "ref": "9df99c2152d6",
+      "sameAs": 27
+    },
+    {
+      "from": 20,
+      "n": 34,
+      "ref": "c1d2b502d484"
+    },
+    {
+      "from": 14,
+      "n": 35,
+      "ref": "1bec8357ae87"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "0d13e5ae1815"
+    },
+    {
+      "from": 35,
+      "n": 37,
+      "ref": "80409e4632e1"
+    },
+    {
+      "from": 35,
+      "n": 38,
+      "ref": "f6a3f88e5602"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "ea2236383ac8",
+      "sameAs": 23
+    },
+    {
+      "from": 38,
+      "n": 40,
+      "ref": "ea2236383ac8",
+      "sameAs": 23
+    },
+    {
+      "from": 38,
+      "n": 41,
+      "ref": "baaee536f8d9",
+      "sameAs": 27
+    },
+    {
+      "from": 35,
+      "n": 42,
+      "ref": "33d4ee052f01"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "f4a34a755556",
+      "sameAs": 23
+    },
+    {
+      "from": 42,
+      "n": 44,
+      "ref": "962121b32dac",
+      "sameAs": 27
+    },
+    {
+      "from": 35,
+      "n": 45,
+      "ref": "4bc8711e02a5"
+    },
+    {
+      "from": 14,
+      "n": 46,
+      "ref": "80324c86b076"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "f07935a5ce2d"
+    },
+    {
+      "from": 46,
+      "n": 48,
+      "ref": "cdd095dccb66"
+    },
+    {
+      "from": 48,
+      "n": 49,
+      "ref": "167b3b445bac",
+      "sameAs": 47
+    },
+    {
+      "from": 48,
+      "n": 50,
+      "ref": "1e9919643cff"
+    },
+    {
+      "from": 50,
+      "n": 51,
+      "ref": "868735aa259b",
+      "sameAs": 12
+    },
+    {
+      "from": 50,
+      "n": 52,
+      "ref": "2c619770bc23",
+      "sameAs": 13
+    },
+    {
+      "from": 50,
+      "n": 53,
+      "ref": "10fc7443163e"
+    },
+    {
+      "from": 53,
+      "n": 54,
+      "ref": "6328a6359c0a"
+    },
+    {
+      "from": 54,
+      "n": 55,
+      "ref": "0c609c047f4c"
+    },
+    {
+      "from": 53,
+      "n": 56,
+      "ref": "8556be2dbb8e"
+    },
+    {
+      "from": 53,
+      "n": 57,
+      "ref": "026742ef000f",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 58,
+      "ref": "8f13f3039098",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 59,
+      "ref": "3be709156ba4",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 60,
+      "ref": "c4ec6c721eae",
+      "sameAs": 54
+    },
+    {
+      "from": 53,
+      "n": 61,
+      "ref": "689ad4912286",
+      "sameAs": 54
+    },
+    {
+      "from": 48,
+      "n": 62,
+      "ref": "6e3c3b2aa091"
+    },
+    {
+      "from": 48,
+      "n": 63,
+      "ref": "c462e3407f0e"
+    },
+    {
+      "from": 63,
+      "n": 64,
+      "ref": "63d785d8deca"
+    },
+    {
+      "from": 46,
+      "n": 65,
+      "ref": "46a2291a620b"
+    },
+    {
+      "from": 65,
+      "n": 66,
+      "ref": "7a11be1cece7",
+      "sameAs": 47
+    },
+    {
+      "from": 65,
+      "n": 67,
+      "ref": "956f11716055",
+      "sameAs": 50
+    },
+    {
+      "from": 65,
+      "n": 68,
+      "ref": "25d10d00babd"
+    },
+    {
+      "from": 46,
+      "n": 69,
+      "ref": "b0c80b8f5469"
+    },
+    {
+      "from": 69,
+      "n": 70,
+      "ref": "74da631f0ac4",
+      "sameAs": 47
+    },
+    {
+      "from": 69,
+      "n": 71,
+      "ref": "f8344ea12b6a",
+      "sameAs": 50
+    },
+    {
+      "from": 46,
+      "n": 72,
+      "ref": "2e0e5af8bcfe",
+      "sameAs": 50
+    },
+    {
+      "from": 46,
+      "n": 73,
+      "ref": "cfbde9e04619",
+      "sameAs": 62
+    },
+    {
+      "from": 46,
+      "n": 74,
+      "ref": "647c5abb3bb0"
+    },
+    {
+      "from": 74,
+      "n": 75,
+      "ref": "ceb117644516"
+    },
+    {
+      "from": 74,
+      "n": 76,
+      "ref": "6aa99d4fa94e"
+    },
+    {
+      "from": 74,
+      "n": 77,
+      "ref": "0f4a20739518"
+    },
+    {
+      "from": 77,
+      "n": 78,
+      "ref": "61fd55e869d1"
+    },
+    {
+      "from": 78,
+      "n": 79,
+      "ref": "13ddfa5e49d3"
+    },
+    {
+      "from": 77,
+      "n": 80,
+      "ref": "4058fbaedce9",
+      "sameAs": 63
+    },
+    {
+      "from": 77,
+      "n": 81,
+      "ref": "8380da313a14"
+    },
+    {
+      "from": 81,
+      "n": 82,
+      "ref": "56e0e60a3801"
+    },
+    {
+      "from": 81,
+      "n": 83,
+      "ref": "ba225ba78f6f"
+    },
+    {
+      "from": 81,
+      "n": 84,
+      "ref": "d86f12f4c267"
+    },
+    {
+      "from": 77,
+      "n": 85,
+      "ref": "e31727668ee2"
+    },
+    {
+      "from": 85,
+      "n": 86,
+      "ref": "09ecf8a1bb99"
+    },
+    {
+      "from": 85,
+      "n": 87,
+      "ref": "dd8c3e1f573d"
+    },
+    {
+      "from": 85,
+      "n": 88,
+      "ref": "bc514fa18bdf",
+      "sameAs": 84
+    },
+    {
+      "from": 85,
+      "n": 89,
+      "ref": "1c4a043dbdce",
+      "sameAs": 81
+    },
+    {
+      "from": 77,
+      "n": 90,
+      "ref": "05037481ec84"
+    },
+    {
+      "from": 90,
+      "n": 91,
+      "ref": "572c65ef84ef",
+      "sameAs": 81
+    },
+    {
+      "from": 77,
+      "n": 92,
+      "ref": "5e252b3f05f2"
+    },
+    {
+      "from": 92,
+      "n": 93,
+      "ref": "7f20554536ce"
+    },
+    {
+      "from": 93,
+      "n": 94,
+      "ref": "7755b661d5fc"
+    },
+    {
+      "from": 93,
+      "n": 95,
+      "ref": "4301a7f6ea9e"
+    },
+    {
+      "from": 92,
+      "n": 96,
+      "ref": "acaa72dad210"
+    },
+    {
+      "from": 96,
+      "n": 97,
+      "ref": "5e2f990cb7bf"
+    },
+    {
+      "from": 92,
+      "n": 98,
+      "ref": "b3f72d334e5e",
+      "sameAs": 96
+    },
+    {
+      "from": 77,
+      "n": 99,
+      "ref": "f70be3a7e54c"
+    },
+    {
+      "from": 99,
+      "n": 100,
+      "ref": "b532e3f43ace",
+      "sameAs": 92
+    },
+    {
+      "from": 99,
+      "n": 101,
+      "ref": "1f1ddf2e478b",
+      "sameAs": 96
+    },
+    {
+      "from": 77,
+      "n": 102,
+      "ref": "a542e4fcc79d"
+    },
+    {
+      "from": 102,
+      "n": 103,
+      "ref": "de9dd6bfec5e",
+      "sameAs": 96
+    },
+    {
+      "from": 77,
+      "n": 104,
+      "ref": "7bb64c0c57ea"
+    },
+    {
+      "from": 104,
+      "n": 105,
+      "ref": "2942a0e1c7a0"
+    },
+    {
+      "from": 104,
+      "n": 106,
+      "ref": "3b5dfbb13167",
+      "sameAs": 96
+    },
+    {
+      "from": 104,
+      "n": 107,
+      "ref": "37db7b06ebd3"
+    },
+    {
+      "from": 77,
+      "n": 108,
+      "ref": "293095433ff9"
+    },
+    {
+      "from": 108,
+      "n": 109,
+      "ref": "b9e64181343d",
+      "sameAs": 105
+    },
+    {
+      "from": 108,
+      "n": 110,
+      "ref": "ca95614ca49c",
+      "sameAs": 96
+    },
+    {
+      "from": 108,
+      "n": 111,
+      "ref": "53751261086c"
+    },
+    {
+      "from": 77,
+      "n": 112,
+      "ref": "c37967a3dade"
+    },
+    {
+      "from": 112,
+      "n": 113,
+      "ref": "786d72266f56",
+      "sameAs": 96
+    },
+    {
+      "from": 77,
+      "n": 114,
+      "ref": "1e7392ba295e"
+    },
+    {
+      "from": 114,
+      "n": 115,
+      "ref": "3b7e284a951c",
+      "sameAs": 96
+    },
+    {
+      "from": 114,
+      "n": 116,
+      "ref": "9318c1b5f6fb"
+    },
+    {
+      "from": 77,
+      "n": 117,
+      "ref": "eb4810b044bb"
+    },
+    {
+      "from": 117,
+      "n": 118,
+      "ref": "d461c0ac6494",
+      "sameAs": 96
+    },
+    {
+      "from": 117,
+      "n": 119,
+      "ref": "e5843c67105b"
+    },
+    {
+      "from": 77,
+      "n": 120,
+      "ref": "7695bf2f9142"
+    },
+    {
+      "from": 77,
+      "n": 121,
+      "ref": "9cfb82444ba6"
+    },
+    {
+      "from": 121,
+      "n": 122,
+      "ref": "521062dc8902"
+    },
+    {
+      "from": 121,
+      "n": 123,
+      "ref": "04b3d1c4b2e0"
+    },
+    {
+      "from": 77,
+      "n": 124,
+      "ref": "2b4bf09b03eb"
+    },
+    {
+      "from": 124,
+      "n": 125,
+      "ref": "d6a091af067a"
+    },
+    {
+      "from": 124,
+      "n": 126,
+      "ref": "265a625af48a",
+      "sameAs": 123
+    },
+    {
+      "from": 77,
+      "n": 127,
+      "ref": "60323316fb08"
+    },
+    {
+      "from": 127,
+      "n": 128,
+      "ref": "babb7a6a2cfa"
+    },
+    {
+      "from": 128,
+      "n": 129,
+      "ref": "56d37dcad454",
+      "sameAs": 93
+    },
+    {
+      "from": 127,
+      "n": 130,
+      "ref": "a227f4b70a2d"
+    },
+    {
+      "from": 130,
+      "n": 131,
+      "ref": "631a5cd3af41"
+    },
+    {
+      "from": 130,
+      "n": 132,
+      "ref": "3ee428ff8dc0"
+    },
+    {
+      "from": 130,
+      "n": 133,
+      "ref": "d2e87bed4919"
+    },
+    {
+      "from": 130,
+      "n": 134,
+      "ref": "e00b57068d9a"
+    },
+    {
+      "from": 130,
+      "n": 135,
+      "ref": "9995c54b54f2"
+    },
+    {
+      "from": 130,
+      "n": 136,
+      "ref": "b9ba0134ec2b"
+    },
+    {
+      "from": 130,
+      "n": 137,
+      "ref": "c0549b5a9b0b"
+    },
+    {
+      "from": 77,
+      "n": 138,
+      "ref": "ab972d0ca53d"
+    },
+    {
+      "from": 138,
+      "n": 139,
+      "ref": "4712ea8607e6",
+      "sameAs": 86
+    },
+    {
+      "from": 138,
+      "n": 140,
+      "ref": "e29570b78e16"
+    },
+    {
+      "from": 138,
+      "n": 141,
+      "ref": "816f8f35ad36",
+      "sameAs": 128
+    },
+    {
+      "from": 77,
+      "n": 142,
+      "ref": "2c6e82bcaf2e"
+    },
+    {
+      "from": 142,
+      "n": 143,
+      "ref": "59b495b355a2",
+      "sameAs": 127
+    },
+    {
+      "from": 142,
+      "n": 144,
+      "ref": "28c337f4c04c"
+    },
+    {
+      "from": 142,
+      "n": 145,
+      "ref": "0a5ec57434cb"
+    },
+    {
+      "from": 142,
+      "n": 146,
+      "ref": "f72a5ea757bf",
+      "sameAs": 130
+    },
+    {
+      "from": 77,
+      "n": 147,
+      "ref": "ee688a603d3d"
+    },
+    {
+      "from": 147,
+      "n": 148,
+      "ref": "97db882f9f2b"
+    },
+    {
+      "from": 147,
+      "n": 149,
+      "ref": "c79fd8138ad7"
+    },
+    {
+      "from": 147,
+      "n": 150,
+      "ref": "b4d2271843dc",
+      "sameAs": 128
+    },
+    {
+      "from": 74,
+      "n": 151,
+      "ref": "680f26162b76"
+    },
+    {
+      "from": 151,
+      "n": 152,
+      "ref": "87fd4068797e",
+      "sameAs": 77
+    },
+    {
+      "from": 151,
+      "n": 153,
+      "ref": "f42d60c76384"
+    },
+    {
+      "from": 153,
+      "n": 154,
+      "ref": "901bf4b728ae",
+      "sameAs": 86
+    },
+    {
+      "from": 153,
+      "n": 155,
+      "ref": "b287a8bcca15"
+    },
+    {
+      "from": 151,
+      "n": 156,
+      "ref": "2216fae49b7d"
+    },
+    {
+      "from": 156,
+      "n": 157,
+      "ref": "2ab0939c6bd5",
+      "sameAs": 86
+    },
+    {
+      "from": 156,
+      "n": 158,
+      "ref": "e6b917649bf0"
+    },
+    {
+      "from": 151,
+      "n": 159,
+      "ref": "6a0c91855bdc"
+    },
+    {
+      "from": 159,
+      "n": 160,
+      "ref": "626c0ee4e193",
+      "sameAs": 86
+    },
+    {
+      "from": 159,
+      "n": 161,
+      "ref": "827edfd7d632"
+    },
+    {
+      "from": 151,
+      "n": 162,
+      "ref": "2796a5e4a1a1"
+    },
+    {
+      "from": 162,
+      "n": 163,
+      "ref": "e6f757f1e7a6",
+      "sameAs": 86
+    },
+    {
+      "from": 162,
+      "n": 164,
+      "ref": "e6f757f1e7a6",
+      "sameAs": 86
+    },
+    {
+      "from": 162,
+      "n": 165,
+      "ref": "77877569fef6",
+      "sameAs": 86
+    },
+    {
+      "from": 162,
+      "n": 166,
+      "ref": "0bd9eaebee35"
+    },
+    {
+      "from": 162,
+      "n": 167,
+      "ref": "ce6ed610302d",
+      "sameAs": 86
+    },
+    {
+      "from": 74,
+      "n": 168,
+      "ref": "acfe27c693f5"
+    },
+    {
+      "from": 168,
+      "n": 169,
+      "ref": "3378332c9972",
+      "sameAs": 77
+    },
+    {
+      "from": 168,
+      "n": 170,
+      "ref": "b0e9a8c7d240"
+    },
+    {
+      "from": 170,
+      "n": 171,
+      "ref": "12eeced01b16"
+    },
+    {
+      "from": 170,
+      "n": 172,
+      "ref": "f155ed1641a9",
+      "sameAs": 145
+    },
+    {
+      "from": 170,
+      "n": 173,
+      "ref": "1b93e4ce6f71"
+    },
+    {
+      "from": 173,
+      "n": 174,
+      "ref": "b5dbb9e309f8"
+    },
+    {
+      "from": 173,
+      "n": 175,
+      "ref": "1b4c189f4e9e",
+      "sameAs": 145
+    },
+    {
+      "from": 173,
+      "n": 176,
+      "ref": "77188849a4c4"
+    },
+    {
+      "from": 173,
+      "n": 177,
+      "ref": "fe3aaec2c7ce",
+      "sameAs": 92
+    },
+    {
+      "from": 173,
+      "n": 178,
+      "ref": "36d1512f9cca",
+      "sameAs": 99
+    },
+    {
+      "from": 173,
+      "n": 179,
+      "ref": "d9e5f16ee67b"
+    },
+    {
+      "from": 170,
+      "n": 180,
+      "ref": "ddd68b62cd05"
+    },
+    {
+      "from": 180,
+      "n": 181,
+      "ref": "9b4e310fa043",
+      "sameAs": 148
+    },
+    {
+      "from": 170,
+      "n": 182,
+      "ref": "2a4b2ff8d402"
+    },
+    {
+      "from": 170,
+      "n": 183,
+      "ref": "f8c3f957302b"
+    },
+    {
+      "from": 170,
+      "n": 184,
+      "ref": "004b89817792"
+    },
+    {
+      "from": 168,
+      "n": 185,
+      "ref": "6bd9a7c9e388"
+    },
+    {
+      "from": 185,
+      "n": 186,
+      "ref": "b2542d8dc576",
+      "sameAs": 148
+    },
+    {
+      "from": 168,
+      "n": 187,
+      "ref": "1b57f26f134a",
+      "sameAs": 173
+    },
+    {
+      "from": 168,
+      "n": 188,
+      "ref": "13808c7311fc",
+      "sameAs": 180
+    },
+    {
+      "from": 168,
+      "n": 189,
+      "ref": "f1552352f81a"
+    },
+    {
+      "from": 189,
+      "n": 190,
+      "ref": "1cad829722cf",
+      "sameAs": 145
+    },
+    {
+      "from": 168,
+      "n": 191,
+      "ref": "a2c4f2662a2a"
+    },
+    {
+      "from": 191,
+      "n": 192,
+      "ref": "f2037f0ce847",
+      "sameAs": 148
+    },
+    {
+      "from": 191,
+      "n": 193,
+      "ref": "036fddcc4ac6"
+    },
+    {
+      "from": 191,
+      "n": 194,
+      "ref": "2a06a492885c",
+      "sameAs": 189
+    },
+    {
+      "from": 168,
+      "n": 195,
+      "ref": "973db43c48a0"
+    },
+    {
+      "from": 195,
+      "n": 196,
+      "ref": "086752bffd18"
+    },
+    {
+      "from": 195,
+      "n": 197,
+      "ref": "99e38879d275",
+      "sameAs": 145
+    },
+    {
+      "from": 168,
+      "n": 198,
+      "ref": "3cbdc890c9e3"
+    },
+    {
+      "from": 198,
+      "n": 199,
+      "ref": "4c763f3debd7",
+      "sameAs": 148
+    },
+    {
+      "from": 198,
+      "n": 200,
+      "ref": "a4bace83b81b"
+    },
+    {
+      "from": 198,
+      "n": 201,
+      "ref": "54de300c1cf5",
+      "sameAs": 148
+    },
+    {
+      "from": 198,
+      "n": 202,
+      "ref": "6daa89463b94",
+      "sameAs": 148
+    },
+    {
+      "from": 198,
+      "n": 203,
+      "ref": "e8575c6baec8"
+    },
+    {
+      "from": 198,
+      "n": 204,
+      "ref": "e8575c6baec8"
+    },
+    {
+      "from": 198,
+      "n": 205,
+      "ref": "69309665fe83",
+      "sameAs": 195
+    },
+    {
+      "from": 168,
+      "n": 206,
+      "ref": "4a8e318d6782",
+      "sameAs": 195
+    },
+    {
+      "from": 168,
+      "n": 207,
+      "ref": "3b730fe4e65f",
+      "sameAs": 198
+    },
+    {
+      "from": 74,
+      "n": 208,
+      "ref": "ce00fbb2913c"
+    },
+    {
+      "from": 208,
+      "n": 209,
+      "ref": "668f496f2bd1",
+      "sameAs": 168
+    },
+    {
+      "from": 208,
+      "n": 210,
+      "ref": "670084a68f74"
+    },
+    {
+      "from": 210,
+      "n": 211,
+      "ref": "d99ee2ac6878",
+      "sameAs": 148
+    },
+    {
+      "from": 210,
+      "n": 212,
+      "ref": "6172e41d5bcb"
+    },
+    {
+      "from": 208,
+      "n": 213,
+      "ref": "ac8b8041d3c1"
+    },
+    {
+      "from": 213,
+      "n": 214,
+      "ref": "7723e1e750f2",
+      "sameAs": 148
+    },
+    {
+      "from": 213,
+      "n": 215,
+      "ref": "3bbc593bf160"
+    },
+    {
+      "from": 208,
+      "n": 216,
+      "ref": "a11f36ddde09"
+    },
+    {
+      "from": 216,
+      "n": 217,
+      "ref": "326dad913c68",
+      "sameAs": 148
+    },
+    {
+      "from": 216,
+      "n": 218,
+      "ref": "ce13549ac39b"
+    },
+    {
+      "from": 208,
+      "n": 219,
+      "ref": "87e23d4579f9"
+    },
+    {
+      "from": 219,
+      "n": 220,
+      "ref": "75f5af6e62d0"
+    },
+    {
+      "from": 220,
+      "n": 221,
+      "ref": "690b5f0cf834",
+      "sameAs": 148
+    },
+    {
+      "from": 219,
+      "n": 222,
+      "ref": "8df0ce3169fd",
+      "sameAs": 220
+    },
+    {
+      "from": 219,
+      "n": 223,
+      "ref": "79f952cd1a7b",
+      "sameAs": 125
+    },
+    {
+      "from": 219,
+      "n": 224,
+      "ref": "e482fbfacfa9"
+    },
+    {
+      "from": 219,
+      "n": 225,
+      "ref": "c28198981ea3"
+    },
+    {
+      "from": 74,
+      "n": 226,
+      "ref": "b44381a1dce6"
+    },
+    {
+      "from": 46,
+      "n": 227,
+      "ref": "0e69f89992d1"
+    },
+    {
+      "from": 46,
+      "n": 228,
+      "ref": "127a98b50cdd"
+    },
+    {
+      "from": 228,
+      "n": 229,
+      "ref": "6452b31ff45c",
+      "sameAs": 54
+    },
+    {
+      "from": 228,
+      "n": 230,
+      "ref": "9186cfe9d404"
+    },
+    {
+      "from": 46,
+      "n": 231,
+      "ref": "04b8fb2aca64"
+    },
+    {
+      "from": 231,
+      "n": 232,
+      "ref": "9af4243c16ef",
+      "sameAs": 54
+    },
+    {
+      "from": 46,
+      "n": 233,
+      "ref": "0a941245a161"
+    },
+    {
+      "from": 233,
+      "n": 234,
+      "ref": "00ce5517b251"
+    },
+    {
+      "from": 46,
+      "n": 235,
+      "ref": "a46ab010cb6b",
+      "sameAs": 228
+    },
+    {
+      "from": 46,
+      "n": 236,
+      "ref": "2594eacabbf0",
+      "sameAs": 231
+    },
+    {
+      "from": 46,
+      "n": 237,
+      "ref": "5fec70fa854e",
+      "sameAs": 233
+    },
+    {
+      "from": 46,
+      "n": 238,
+      "ref": "cd8ec59cf4a0"
+    },
+    {
+      "from": 46,
+      "n": 239,
+      "ref": "7d2b3b3d969e"
+    },
+    {
+      "from": 239,
+      "n": 240,
+      "ref": "71ce832212d6"
+    },
+    {
+      "from": 46,
+      "n": 241,
+      "ref": "4d6fa1ee2ae3"
+    },
+    {
+      "from": 241,
+      "n": 242,
+      "ref": "daebd1ba08a7"
+    },
+    {
+      "from": 10,
+      "n": 243,
+      "ref": "7f9c689399cb"
+    },
+    {
+      "from": 243,
+      "n": 244,
+      "ref": "0d8f79568c0e"
+    },
+    {
+      "from": 243,
+      "n": 245,
+      "ref": "49c1789b2f36"
+    },
+    {
+      "from": 245,
+      "n": 246,
+      "ref": "22913db111d3"
+    },
+    {
+      "from": 246,
+      "n": 247,
+      "ref": "25a160038ba3"
+    },
+    {
+      "from": 243,
+      "n": 248,
+      "ref": "a14dc4ed0fd7"
+    },
+    {
+      "from": 243,
+      "n": 249,
+      "ref": "80d1bbc2ba63"
+    },
+    {
+      "from": 249,
+      "n": 250,
+      "ref": "aa5b923d39cb"
+    },
+    {
+      "from": 10,
+      "n": 251,
+      "ref": "d45d586d51ee"
+    },
+    {
+      "from": 251,
+      "n": 252,
+      "ref": "83acf735cb5d"
+    },
+    {
+      "backTo": 252,
+      "from": 252,
+      "n": 253,
+      "ref": "6931ba9cb34c"
+    },
+    {
+      "backTo": 252,
+      "from": 252,
+      "n": 254,
+      "ref": "d2cf57af4d4f"
+    },
+    {
+      "from": 9,
+      "n": 255,
+      "ref": "269afcdeb0fa"
+    },
+    {
+      "from": 255,
+      "n": 256,
+      "ref": "2fb8487701fe"
+    },
+    {
+      "from": 256,
+      "n": 257,
+      "ref": "9794a9dad109",
+      "sameAs": 50
+    },
+    {
+      "from": 256,
+      "n": 258,
+      "ref": "42642c0e2b77",
+      "sameAs": 62
+    },
+    {
+      "from": 255,
+      "n": 259,
+      "ref": "c823b5702fa6",
+      "sameAs": 14
+    },
+    {
+      "from": 255,
+      "n": 260,
+      "ref": "0daee6448dc9",
+      "sameAs": 243
+    },
+    {
+      "from": 255,
+      "n": 261,
+      "ref": "679783e9c74d",
+      "sameAs": 14
+    },
+    {
+      "from": 255,
+      "n": 262,
+      "ref": "165887e1a7f0",
+      "sameAs": 243
+    },
+    {
+      "from": 255,
+      "n": 263,
+      "ref": "d66813a24a3f",
+      "sameAs": 14
+    },
+    {
+      "from": 255,
+      "n": 264,
+      "ref": "c25a843eaf79",
+      "sameAs": 243
+    },
+    {
+      "from": 255,
+      "n": 265,
+      "ref": "27b13c16402e",
+      "sameAs": 14
+    },
+    {
+      "from": 255,
+      "n": 266,
+      "ref": "2232cdf61a40",
+      "sameAs": 243
+    },
+    {
+      "from": 255,
+      "n": 267,
+      "ref": "7096d6b81b2e",
+      "sameAs": 251
+    },
+    {
+      "n": 268,
+      "ref": "2b9b830e9b9a",
+      "sameAs": 231
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "0509b66b2656",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

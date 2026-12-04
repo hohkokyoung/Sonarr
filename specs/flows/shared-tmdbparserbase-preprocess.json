@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "08c2ec9fde97"
+    },
+    {
+      "ref": "30157ff0d586"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "6dd53054c1f9"
+    },
+    {
+      "ref": "61dcf2f0f5df"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Tmdb",
+  "id": "shared-tmdbparserbase-preprocess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "TmdbParserBase.PreProcess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:52",
+          "code": "importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:54)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:58",
+          "code": "importListResponse.HttpResponse.Headers.ContentType != null && !importListResponse.HttpResponse.Headers.ContentType.Contains(\"application/json\", StringComparison.OrdinalIgnoreCase) &&\n            importListResponse.HttpRequest.Headers.Accept != null && importListResponse.HttpRequest.Headers.Accept.Contains(\"application/json\", StringComparison.OrdinalIgnoreCase)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:52",
+          "code": "importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:61)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Tmdb/TmdbParserBase.cs:50",
+    "code": "private static bool PreProcess(ImportListResponse importListResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.TmdbParserBase`1.PreProcess(NzbDrone.Core.ImportLists.ImportListResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,135 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "a62a15dcc9bc"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "42288273fbec",
+      "step": 5
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-blockedindexerspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "7a87e49e85a8",
+      "step": 9
+    },
+    {
+      "ref": "593d1c5a6caa",
+      "step": 10
+    }
+  ],
+  "name": "BlockedIndexerSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:45",
+          "code": "_fetchFunc == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:37",
+          "code": "IsExpired(ttl)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Cache/CachedDictionary.cs:29",
+          "code": "_ttl.HasValue && _fetchFunc != null",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws InvalidOperationException (src/NzbDrone.Common/Cache/CachedDictionary.cs:47)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:29",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.BlockedIndexerSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5e719a302366"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "bd4f4e6bb8f8"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "bea49a7cce29"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "6bd719a80242"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "8c28e99286cf"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "ac929751dcb2"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "a62b863a3dbc"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "17cd12937c4a",
+      "sameAs": 7
+    },
+    {
+      "n": 9,
+      "ref": "450d649b28cd"
+    },
+    {
+      "n": 10,
+      "ref": "a0dbcdd8bedb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

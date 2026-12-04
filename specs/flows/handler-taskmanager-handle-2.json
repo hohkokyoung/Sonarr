@@ -1,0 +1,70 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Jobs/TaskManager.cs:209",
+    "code": "public void Handle(CommandExecutedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Messaging.Events.CommandExecutedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Jobs",
+  "id": "handler-taskmanager-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "6ac8dae4dd0d",
+      "step": 4
+    }
+  ],
+  "name": "TaskManager.Handle on NzbDrone.Core.Messaging.Events.CommandExecutedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Jobs/TaskManager.cs:209",
+    "code": "public void Handle(CommandExecutedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Jobs.TaskManager.Handle(NzbDrone.Core.Messaging.Events.CommandExecutedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Messaging.Events.CommandExecutedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Messaging.Events.CommandExecutedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d388298d3c12"
+    },
+    {
+      "n": 2,
+      "ref": "2973674757f0"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "414f0509b7e0"
+    },
+    {
+      "n": 4,
+      "ref": "e88c68a35439"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

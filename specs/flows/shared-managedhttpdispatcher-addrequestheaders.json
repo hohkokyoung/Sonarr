@@ -1,0 +1,111 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "76b331bd4206"
+    },
+    {
+      "ref": "5329d5a7ac1a"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Http/Dispatchers",
+  "id": "shared-managedhttpdispatcher-addrequestheaders",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "ManagedHttpDispatcher.AddRequestHeaders",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:213",
+          "case": "\"Range\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:224",
+          "case": "\"Proxy-Connection\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 2,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:181",
+    "code": "protected virtual void AddRequestHeaders(HttpRequestMessage webRequest, HttpHeader headers)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Http.Dispatchers.ManagedHttpDispatcher.AddRequestHeaders(System.Net.Http.HttpRequestMessage,NzbDrone.Common.Http.HttpHeader)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1a241bb90a49"
+    },
+    {
+      "n": 2,
+      "ref": "efb632c4bc39",
+      "sameAs": 1
+    },
+    {
+      "n": 3,
+      "ref": "947ae424b122"
+    },
+    {
+      "n": 4,
+      "ref": "c7034c2c3a30",
+      "sameAs": 3
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,69 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Deluge",
+  "id": "shared-delugeproxy-addtorrentfrommagnet",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "963625e1c5ab",
+      "step": 1
+    },
+    {
+      "ref": "275834634bb9",
+      "step": 2
+    },
+    {
+      "ref": "3b3e74a461d6",
+      "step": 3
+    }
+  ],
+  "name": "DelugeProxy.AddTorrentFromMagnet",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:100",
+    "code": "public string AddTorrentFromMagnet(string magnetLink, DelugeSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Deluge.DelugeProxy.AddTorrentFromMagnet(System.String,NzbDrone.Core.Download.Clients.Deluge.DelugeSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "d587dc4c2322"
+    },
+    {
+      "n": 2,
+      "ref": "1e53b84cfb4a"
+    },
+    {
+      "n": 3,
+      "ref": "c9dea12f5c94"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

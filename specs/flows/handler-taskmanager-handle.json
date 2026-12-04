@@ -1,0 +1,77 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Jobs/TaskManager.cs:66",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Lifecycle.ApplicationStartedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Jobs",
+  "id": "handler-taskmanager-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "dd03be155c98",
+      "step": 5
+    }
+  ],
+  "name": "TaskManager.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Jobs/TaskManager.cs:66",
+    "code": "public void Handle(ApplicationStartedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Jobs.TaskManager.Handle(NzbDrone.Core.Lifecycle.ApplicationStartedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Lifecycle.ApplicationStartedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4a0e642d9432"
+    },
+    {
+      "n": 2,
+      "ref": "e0e852cfbc9d"
+    },
+    {
+      "n": 3,
+      "ref": "a650d67e0847"
+    },
+    {
+      "n": 4,
+      "ref": "b6970d637189"
+    },
+    {
+      "n": 5,
+      "ref": "eb9daaff9547"
+    },
+    {
+      "n": 6,
+      "ref": "829dd3f658b1"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

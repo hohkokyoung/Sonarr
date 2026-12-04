@@ -1,0 +1,118 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-animeversionupgradespecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "8b80f53c75df",
+      "step": 1
+    },
+    {
+      "ref": "b0552994ce2d",
+      "step": 2
+    },
+    {
+      "ref": "ea1b7eea0e9e",
+      "step": 5
+    },
+    {
+      "ref": "6c319a6ef2b3",
+      "step": 6
+    },
+    {
+      "ref": "3de0c81e2c63",
+      "step": 7
+    },
+    {
+      "ref": "feb83f11ead0",
+      "step": 8
+    },
+    {
+      "ref": "0e7cf5661834",
+      "step": 9
+    },
+    {
+      "ref": "86d87f2f0495",
+      "step": 10
+    }
+  ],
+  "name": "AnimeVersionUpgradeSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/AnimeVersionUpgradeSpecification.cs:27",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.AnimeVersionUpgradeSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "105c1bf77e39"
+    },
+    {
+      "n": 2,
+      "ref": "a3ff0a5a676a"
+    },
+    {
+      "n": 3,
+      "ref": "9068cdc8ec5a"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "7192cb6035f9"
+    },
+    {
+      "n": 5,
+      "ref": "0d49bf69d9ad"
+    },
+    {
+      "n": 6,
+      "ref": "5b6c3588d268"
+    },
+    {
+      "n": 7,
+      "ref": "b34e775d110e"
+    },
+    {
+      "n": 8,
+      "ref": "873e7075b7a0"
+    },
+    {
+      "n": 9,
+      "ref": "938cb2daefc1"
+    },
+    {
+      "n": 10,
+      "ref": "e97056bcad0d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

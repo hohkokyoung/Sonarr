@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getseeders",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "7e8da1e715a8",
+      "step": 2
+    }
+  ],
+  "name": "TorznabRssParser.GetSeeders",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:203",
+    "code": "protected override int? GetSeeders(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetSeeders(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f2037f0ce847"
+    },
+    {
+      "n": 2,
+      "ref": "036fddcc4ac6"
+    },
+    {
+      "n": 3,
+      "ref": "2a06a492885c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "1cad829722cf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

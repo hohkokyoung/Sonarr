@@ -1,0 +1,109 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "ca22e9012907",
+      "step": 1
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Extensions",
+  "id": "shared-pathextensions-ispathvalid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "dc7db3cd47c5",
+      "step": 2
+    },
+    {
+      "ref": "35aa6ccce5f6",
+      "step": 4
+    }
+  ],
+  "name": "PathExtensions.IsPathValid",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:210",
+          "code": "text.IsNullOrWhiteSpace()",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ArgumentNullException (src/NzbDrone.Common/Extensions/PathExtensions.cs:212)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Extensions/PathExtensions.cs:147",
+    "code": "public static bool IsPathValid(this string path, PathValidationType validationType)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Extensions.PathExtensions.IsPathValid(System.String,NzbDrone.Common.Disk.PathValidationType)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ad6e6bbab581"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "36a094507785"
+    },
+    {
+      "n": 3,
+      "ref": "0d0a1192043a"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "8aa22ce15fab"
+    },
+    {
+      "n": 5,
+      "ref": "e68705f2fd70"
+    },
+    {
+      "n": 6,
+      "ref": "c58462abd102"
+    },
+    {
+      "n": 7,
+      "ref": "9eb3f3971e1b",
+      "sameAs": 5
+    },
+    {
+      "n": 8,
+      "ref": "62fa927ea501",
+      "sameAs": 6
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

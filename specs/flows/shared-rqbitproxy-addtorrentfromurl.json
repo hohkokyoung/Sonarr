@@ -1,0 +1,102 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/RQBit",
+  "id": "shared-rqbitproxy-addtorrentfromurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b09b227f2e28",
+      "step": 1
+    },
+    {
+      "ref": "c8e825e50935",
+      "step": 2
+    },
+    {
+      "ref": "0e12a6f795d7",
+      "step": 3
+    },
+    {
+      "ref": "67d359cbd382",
+      "step": 5
+    },
+    {
+      "ref": "275b4ca649bc",
+      "step": 6
+    }
+  ],
+  "name": "RQbitProxy.AddTorrentFromUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:154",
+    "code": "public string AddTorrentFromUrl(string torrentUrl, RQbitSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.RQBit.RQbitProxy.AddTorrentFromUrl(System.String,NzbDrone.Core.Download.Clients.RQBit.RQbitSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "e4808a50a123"
+    },
+    {
+      "n": 2,
+      "ref": "3440ea6f8b0e"
+    },
+    {
+      "n": 3,
+      "ref": "126f26086e5f"
+    },
+    {
+      "n": 4,
+      "ref": "8b1824fb5ebd"
+    },
+    {
+      "n": 5,
+      "ref": "8e5738a55f0f"
+    },
+    {
+      "n": 6,
+      "ref": "d37f6f86f992"
+    },
+    {
+      "n": 7,
+      "ref": "ea28c8ea9404"
+    },
+    {
+      "n": 8,
+      "ref": "5b4518f5a49b"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "6f73c0b78226",
+      "step": 7
+    }
+  ],
+  "version": 8
+}

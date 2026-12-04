@@ -1,0 +1,115 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-addabsolutenumberingtokens",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5e4e4d86598d",
+      "step": 2
+    },
+    {
+      "ref": "bb957ad924d1",
+      "step": 3
+    },
+    {
+      "ref": "1863a440a528",
+      "step": 8
+    }
+  ],
+  "name": "FileNameBuilder.AddAbsoluteNumberingTokens",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:540",
+    "code": "private string AddAbsoluteNumberingTokens(string pattern, Dictionary<string, Func<TokenMatch, string>> tokenHandlers, Series series, List<Episode> episodes, NamingConfig namingConfig)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.AddAbsoluteNumberingTokens(System.String,System.Collections.Generic.Dictionary{System.String,System.Func{NzbDrone.Core.Organizer.TokenMatch,System.String}},NzbDrone.Core.Tv.Series,System.Collections.Generic.List{NzbDrone.Core.Tv.Episode},NzbDrone.Core.Organizer.NamingConfig)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5d452116269b"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "a698fb30054d"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "3ab929237dc5"
+    },
+    {
+      "n": 4,
+      "ref": "c557ed3b7588"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "73de62028a86"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "e8e4fc48e830"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "252aa38972f0",
+      "sameAs": 5
+    },
+    {
+      "n": 8,
+      "ref": "aba117b3a833"
+    },
+    {
+      "n": 9,
+      "ref": "5e966b2f82ef",
+      "sameAs": 4
+    },
+    {
+      "n": 10,
+      "ref": "ce5f8b5e84b5",
+      "sameAs": 4
+    },
+    {
+      "n": 11,
+      "ref": "8384d462683f",
+      "sameAs": 4
+    },
+    {
+      "n": 12,
+      "ref": "d24b941f85fe",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

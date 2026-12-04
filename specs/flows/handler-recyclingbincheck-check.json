@@ -1,0 +1,121 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:24",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-recyclingbincheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "acec0f8a36e5",
+      "step": 1
+    },
+    {
+      "ref": "a58d0f2fda2a",
+      "step": 3
+    },
+    {
+      "ref": "44b7b95156b2",
+      "step": 4
+    },
+    {
+      "ref": "1981d29e320c",
+      "step": 6
+    },
+    {
+      "ref": "9bd9de2860b4",
+      "step": 7
+    },
+    {
+      "ref": "29e56b8462ac",
+      "step": 10
+    }
+  ],
+  "name": "RecyclingBinCheck.Check on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/RecyclingBinCheck.cs:24",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.RecyclingBinCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
+      "NzbDrone.Core.MediaFiles.Events.EpisodeImportFailedEvent"
+    ],
+    "what": "handles NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "cb62762d44a2"
+    },
+    {
+      "n": 2,
+      "ref": "e96ee85f621e"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "df581a18a8fa"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "d01db6a7e4c5"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "4a7618200ee8"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "12a351a6a1bf"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "d82b706e83ae"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "68dfa04fb9fc"
+    },
+    {
+      "from": 2,
+      "n": 9,
+      "ref": "f4c335dd7d3b"
+    },
+    {
+      "n": 10,
+      "ref": "9b6190cc6a0d"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

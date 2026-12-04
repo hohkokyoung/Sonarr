@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-addqualitytokens",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "FileNameBuilder.AddQualityTokens",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:646",
+    "code": "private void AddQualityTokens(Dictionary<string, Func<TokenMatch, string>> tokenHandlers, Series series, EpisodeFile episodeFile)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.AddQualityTokens(System.Collections.Generic.Dictionary{System.String,System.Func{NzbDrone.Core.Organizer.TokenMatch,System.String}},NzbDrone.Core.Tv.Series,NzbDrone.Core.MediaFiles.EpisodeFile)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "2ea17aca5d82"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1f51390ab7bc"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "24ec2d787912"
+    },
+    {
+      "n": 4,
+      "ref": "5e3e5e189e9e"
+    },
+    {
+      "n": 5,
+      "ref": "e242f9875893"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

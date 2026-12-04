@@ -1,0 +1,57 @@
+{
+  "actor": {
+    "at": "src/Sonarr.Api.V3/Tags/TagController.cs:69",
+    "code": "public void Handle(TagsUpdatedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tags.TagsUpdatedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Api.V3/Tags",
+  "id": "handler-tagcontroller-handle-2",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "0bdf3ed504e9",
+      "step": 1
+    }
+  ],
+  "name": "TagController.Handle on NzbDrone.Core.Tags.TagsUpdatedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V3/Tags/TagController.cs:69",
+    "code": "public void Handle(TagsUpdatedEvent message)",
+    "point": "Sonarr.Api.V3|M:Sonarr.Api.V3.Tags.TagController.Handle(NzbDrone.Core.Tags.TagsUpdatedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tags.TagsUpdatedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tags.TagsUpdatedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "12b9105dfb1a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

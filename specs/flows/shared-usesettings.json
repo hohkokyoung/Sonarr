@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "frontend/src/Settings",
+  "id": "shared-usesettings",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5bd036467ce7",
+      "step": 1
+    }
+  ],
+  "name": "useSettings",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/useSettings.ts:8",
+    "code": "export const useSettings = <T extends object>(",
+    "point": "ts|frontend/src/Settings/useSettings.ts#useSettings",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "518516b0f96f"
+    },
+    {
+      "n": 2,
+      "ref": "db0248750bd8"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "ed850ab88b26",
+      "step": 2
+    }
+  ],
+  "version": 8
+}

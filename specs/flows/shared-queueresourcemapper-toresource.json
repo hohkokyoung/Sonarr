@@ -1,0 +1,458 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "0862fe585b2e",
+      "step": 28
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "f547ee4f5685",
+      "step": 32
+    },
+    {
+      "ref": "a96248efa3dd",
+      "step": 33
+    },
+    {
+      "ref": "f47a29c2b9d0",
+      "step": 34
+    },
+    {
+      "ref": "3844cddcdcf9",
+      "step": 35
+    }
+  ],
+  "handled": [],
+  "home": "src/Sonarr.Api.V5/Queue",
+  "id": "shared-queueresourcemapper-toresource",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "7cc6f874ad47",
+      "step": 2
+    },
+    {
+      "ref": "cfc133a62e17",
+      "step": 3
+    },
+    {
+      "ref": "adfb3acb7a23",
+      "step": 9
+    },
+    {
+      "ref": "bc8b3a87226b",
+      "step": 10
+    },
+    {
+      "ref": "c2faf53446ae",
+      "step": 14
+    },
+    {
+      "ref": "537bc98970fd",
+      "step": 16
+    },
+    {
+      "ref": "7790f569332b",
+      "step": 17
+    },
+    {
+      "ref": "c79a922f7c01",
+      "step": 19
+    },
+    {
+      "ref": "2fc63ed257e1",
+      "step": 20
+    },
+    {
+      "ref": "03e3a419fcda",
+      "step": 22
+    },
+    {
+      "ref": "350da7c2eda5",
+      "step": 23
+    },
+    {
+      "ref": "af4b8d2f73be",
+      "step": 27
+    },
+    {
+      "ref": "f4386bc08826",
+      "step": 29
+    },
+    {
+      "ref": "a090a1d88d11",
+      "step": 30
+    },
+    {
+      "ref": "7601c20b5bbd",
+      "step": 33
+    },
+    {
+      "ref": "f723833418f1",
+      "step": 34
+    },
+    {
+      "ref": "a2f104004e50",
+      "step": 35
+    },
+    {
+      "ref": "978519082b37",
+      "step": 38
+    },
+    {
+      "ref": "a07bd55fe3cf",
+      "step": 39
+    },
+    {
+      "ref": "705cf4381882",
+      "step": 40
+    },
+    {
+      "ref": "865809d23517",
+      "step": 41
+    },
+    {
+      "ref": "f981cd2d0a65",
+      "step": 42
+    },
+    {
+      "ref": "362e5407b513",
+      "step": 43
+    },
+    {
+      "ref": "db6ec415dbee",
+      "step": 44
+    }
+  ],
+  "name": "QueueResourceMapper.ToResource",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:256",
+          "code": "typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:218",
+          "code": "selectOptions.IsEnum",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:150",
+          "code": "fieldAttribute.SelectOptionsProviderAction.IsNotNullOrWhiteSpace()",
+          "kind": "else"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:148",
+          "code": "fieldAttribute.Type is FieldType.Select or FieldType.TagSelect",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:115",
+          "code": "propertyInfo.PropertyType.IsSimpleType()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:112",
+          "code": "foreach (var property in GetProperties(type))",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:92",
+          "code": "!_mappings.TryGetValue(type, out var result)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/CustomFormats/CustomFormatResource.cs:27",
+          "code": "includeDetails",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Api.V5/Queue/QueueResource.cs:71",
+          "code": "customFormats",
+          "kind": "set"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V5/Queue/QueueResource.cs:95",
+    "code": "public static List<QueueResource> ToResource(this IEnumerable<NzbDrone.Core.Queue.Queue> models, bool includeSeries, bool includeEpisode)",
+    "point": "Sonarr.Api.V5|M:Sonarr.Api.V5.Queue.QueueResourceMapper.ToResource(System.Collections.Generic.IEnumerable{NzbDrone.Core.Queue.Queue},System.Boolean,System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ac804fc16c96"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "a3c1a93fa875"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b4317703c576"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "750bf27f406f"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "89d30df90b44"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d9969b942306"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "cb8863263ca7"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "6a8d6ed13712"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "3f7814f16b70"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "b1a2bd843d42"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "8d5e434fe2c7"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "a74f26d49f60"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "9d908038f951"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "ce5be8a87a77"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "922c07d108aa"
+    },
+    {
+      "from": 12,
+      "n": 16,
+      "ref": "956db732549c"
+    },
+    {
+      "from": 12,
+      "n": 17,
+      "ref": "67740991ec5d"
+    },
+    {
+      "from": 12,
+      "n": 18,
+      "ref": "dc5488433cd9"
+    },
+    {
+      "from": 12,
+      "n": 19,
+      "ref": "777552aa0bc3"
+    },
+    {
+      "from": 12,
+      "n": 20,
+      "ref": "1af7270674cd"
+    },
+    {
+      "from": 12,
+      "n": 21,
+      "ref": "8b07ac826303",
+      "sameAs": 18
+    },
+    {
+      "from": 12,
+      "n": 22,
+      "ref": "883842bb3333"
+    },
+    {
+      "from": 12,
+      "n": 23,
+      "ref": "26fa530723d1"
+    },
+    {
+      "from": 12,
+      "n": 24,
+      "ref": "cce20f811f8b",
+      "sameAs": 18
+    },
+    {
+      "from": 12,
+      "n": 25,
+      "ref": "f5321c230df2"
+    },
+    {
+      "from": 12,
+      "n": 26,
+      "ref": "12f558b5f3d3"
+    },
+    {
+      "from": 12,
+      "n": 27,
+      "ref": "e22ad8dc9032"
+    },
+    {
+      "from": 12,
+      "n": 28,
+      "ref": "d95b08f795d8"
+    },
+    {
+      "from": 28,
+      "n": 29,
+      "ref": "7d07c6edd893"
+    },
+    {
+      "from": 28,
+      "n": 30,
+      "ref": "bd6ade250d7f"
+    },
+    {
+      "from": 28,
+      "n": 31,
+      "ref": "250915cf4703",
+      "sameAs": 18
+    },
+    {
+      "from": 28,
+      "n": 32,
+      "ref": "0f043be02fe4"
+    },
+    {
+      "from": 28,
+      "n": 33,
+      "ref": "e0f84da30958"
+    },
+    {
+      "from": 28,
+      "n": 34,
+      "ref": "d5be4d42e33c"
+    },
+    {
+      "from": 28,
+      "n": 35,
+      "ref": "f4ae471ad379"
+    },
+    {
+      "from": 12,
+      "n": 36,
+      "ref": "6428bb9a4f69",
+      "sameAs": 26
+    },
+    {
+      "from": 12,
+      "n": 37,
+      "ref": "a5b3136686fa"
+    },
+    {
+      "from": 37,
+      "n": 38,
+      "ref": "f0a714812d1e"
+    },
+    {
+      "from": 37,
+      "n": 39,
+      "ref": "c377201333a8"
+    },
+    {
+      "from": 37,
+      "n": 40,
+      "ref": "f5e53e574393"
+    },
+    {
+      "from": 37,
+      "n": 41,
+      "ref": "791aa3d39e09"
+    },
+    {
+      "from": 37,
+      "n": 42,
+      "ref": "1338df7364ce"
+    },
+    {
+      "from": 37,
+      "n": 43,
+      "ref": "ed2f4079c7cb"
+    },
+    {
+      "from": 37,
+      "n": 44,
+      "ref": "baeeb6ad81c1"
+    },
+    {
+      "from": 12,
+      "n": 45,
+      "ref": "85a821def8dc",
+      "sameAs": 25
+    },
+    {
+      "backTo": 12,
+      "from": 12,
+      "n": 46,
+      "ref": "a6109dfbacd0"
+    },
+    {
+      "from": 8,
+      "n": 47,
+      "ref": "3d0384f52087"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

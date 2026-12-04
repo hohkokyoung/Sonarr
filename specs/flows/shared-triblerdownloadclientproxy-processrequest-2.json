@@ -1,0 +1,138 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "dd0ffb219c2c"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "4c78b96bd149",
+      "step": 2
+    },
+    {
+      "ref": "17178dd34087",
+      "step": 2
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Tribler",
+  "id": "shared-triblerdownloadclientproxy-processrequest-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "4f7d668833ed",
+      "step": 1
+    },
+    {
+      "ref": "206fa006722b",
+      "step": 3
+    },
+    {
+      "ref": "0471047c8190",
+      "step": 5
+    }
+  ],
+  "name": "TriblerDownloadClientProxy.ProcessRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:64",
+          "code": "ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:62",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:64",
+          "code": "ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:62",
+          "code": "(HttpException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:44",
+    "code": "private T ProcessRequest<T>(HttpRequestBuilder requestBuilder)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Tribler.TriblerDownloadClientProxy.ProcessRequest``1(NzbDrone.Common.Http.HttpRequestBuilder)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "5b3c3e7ec707"
+    },
+    {
+      "n": 2,
+      "ref": "a2c0e861ca0a"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "cb83a50d1327"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "7036c769d77a"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "107aee982555"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "31c3074f7f7b",
+      "step": 4
+    }
+  ],
+  "version": 8
+}

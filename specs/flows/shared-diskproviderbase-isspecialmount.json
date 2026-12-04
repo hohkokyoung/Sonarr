@@ -1,0 +1,62 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "a9ace814e46f",
+      "step": 1
+    },
+    {
+      "ref": "3cdc1329e551",
+      "step": 2
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Common/Disk",
+  "id": "shared-diskproviderbase-isspecialmount",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "DiskProviderBase.IsSpecialMount",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/Disk/DiskProviderBase.cs:488",
+    "code": "protected virtual bool IsSpecialMount(IMount mount)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.Disk.DiskProviderBase.IsSpecialMount(NzbDrone.Common.Disk.IMount)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "backTo": 0,
+      "n": 1,
+      "ref": "6484c4fe97bc"
+    },
+    {
+      "n": 2,
+      "ref": "768c7fa1fa69"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

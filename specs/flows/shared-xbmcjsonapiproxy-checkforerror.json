@@ -1,0 +1,102 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "be05f7664d22"
+    },
+    {
+      "ref": "24a68feeea2a"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b13e257d0550"
+    },
+    {
+      "ref": "b2e6c4c8c1c4"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Xbmc",
+  "id": "shared-xbmcjsonapiproxy-checkforerror",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "32987d6f7276",
+      "step": 1
+    }
+  ],
+  "name": "XbmcJsonApiProxy.CheckForError",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:100",
+          "code": "string.IsNullOrWhiteSpace(response.Content)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws XbmcJsonException (src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:102)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:107",
+          "code": "response.Content.StartsWith(\"{\\\"error\\\"\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:100",
+          "code": "string.IsNullOrWhiteSpace(response.Content)",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws XbmcJsonException (src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:114)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:98",
+    "code": "private void CheckForError(HttpResponse response)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Xbmc.XbmcJsonApiProxy.CheckForError(NzbDrone.Common.Http.HttpResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6cb6b4a7e2bf"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

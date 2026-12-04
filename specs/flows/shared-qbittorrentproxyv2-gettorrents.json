@@ -1,0 +1,99 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv2-gettorrents",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "243b61f7ac59",
+      "step": 1
+    },
+    {
+      "ref": "bf9b59990f23",
+      "step": 2
+    },
+    {
+      "ref": "5fe6fcff79f6",
+      "step": 3
+    },
+    {
+      "ref": "64342dca802d",
+      "step": 4
+    },
+    {
+      "ref": "11fafbabdf79",
+      "step": 6
+    },
+    {
+      "ref": "df67b3f32be2",
+      "step": 7
+    }
+  ],
+  "name": "QBittorrentProxyV2.GetTorrents",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:97",
+    "code": "public List<QBittorrentTorrent> GetTorrents(QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV2.GetTorrents(NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bc5ed0a66666"
+    },
+    {
+      "n": 2,
+      "ref": "f392c4bb1e41"
+    },
+    {
+      "n": 3,
+      "ref": "61c18470ab4d"
+    },
+    {
+      "n": 4,
+      "ref": "6bcf1708d080"
+    },
+    {
+      "n": 5,
+      "ref": "f522e7586dd6"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "790674a44448"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "067540d87d8e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

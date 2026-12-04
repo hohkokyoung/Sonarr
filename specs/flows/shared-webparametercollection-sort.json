@@ -1,0 +1,43 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Common/OAuth",
+  "id": "shared-webparametercollection-sort",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "WebParameterCollection.Sort",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Common/OAuth/WebParameterCollection.cs:114",
+    "code": "public virtual void Sort(Comparison<WebParameter> comparison)",
+    "point": "Sonarr.Common|M:NzbDrone.Common.OAuth.WebParameterCollection.Sort(System.Comparison{NzbDrone.Common.OAuth.WebParameter})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

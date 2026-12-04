@@ -1,0 +1,66 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-indexerfactory-rssenabled",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "6e3c2936d5ef",
+      "step": 1
+    },
+    {
+      "ref": "8c7c3d84e98a",
+      "step": 3
+    }
+  ],
+  "name": "IndexerFactory.RssEnabled",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/IndexerFactory.cs:64",
+    "code": "public List<IIndexer> RssEnabled(bool filterBlockedIndexers = true)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.IndexerFactory.RssEnabled(System.Boolean)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "37fe28aa2707"
+    },
+    {
+      "n": 2,
+      "ref": "df1f1f9a3cbd"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "dc5ec7be0be7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

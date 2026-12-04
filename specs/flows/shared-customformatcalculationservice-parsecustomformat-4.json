@@ -1,0 +1,219 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [
+    {
+      "ref": "8aed78d125fb",
+      "step": 6
+    },
+    {
+      "ref": "55f4a9be8e0a",
+      "step": 7
+    },
+    {
+      "ref": "05398e2d0a55",
+      "step": 8
+    },
+    {
+      "ref": "79a996636dba",
+      "step": 9
+    },
+    {
+      "ref": "208d10932ca5",
+      "step": 11
+    },
+    {
+      "ref": "667aec6f9ae1",
+      "step": 14
+    },
+    {
+      "ref": "bc70a2260176",
+      "step": 15
+    },
+    {
+      "ref": "3d7a26529fbf",
+      "step": 16
+    },
+    {
+      "ref": "80c74775d363",
+      "step": 19
+    },
+    {
+      "ref": "e010ff4546cd",
+      "step": 20
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/CustomFormats",
+  "id": "shared-customformatcalculationservice-parsecustomformat-4",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "1667a54299db",
+      "step": 2
+    },
+    {
+      "ref": "8d7d072b071a",
+      "step": 3
+    },
+    {
+      "ref": "1bee2486d478",
+      "step": 4
+    },
+    {
+      "ref": "c53478ddda45",
+      "step": 23
+    }
+  ],
+  "name": "CustomFormatCalculationService.ParseCustomFormat",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:51",
+    "code": "public List<CustomFormat> ParseCustomFormat(EpisodeFile episodeFile, Series series)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.CustomFormats.CustomFormatCalculationService.ParseCustomFormat(NzbDrone.Core.MediaFiles.EpisodeFile,NzbDrone.Core.Tv.Series)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "17745e187465"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "448824d38d75"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "bbed1b0d8657"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "32458fc82478"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "1481247af2e6"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d2902dc18fe3"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "cb77c652860f"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "6e6764ee5374"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "9f3061dd16d8"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "6fe539ac4975"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "bc3bdb880c8b"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "efa02540db5c",
+      "sameAs": 10
+    },
+    {
+      "from": 11,
+      "n": 13,
+      "ref": "efa02540db5c",
+      "sameAs": 10
+    },
+    {
+      "from": 6,
+      "n": 14,
+      "ref": "00d6f5edc695"
+    },
+    {
+      "from": 6,
+      "n": 15,
+      "ref": "0bf18de36f83"
+    },
+    {
+      "from": 6,
+      "n": 16,
+      "ref": "cb7fe84658ef"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "ebf64d5f7eb1"
+    },
+    {
+      "from": 16,
+      "n": 18,
+      "ref": "ebf64d5f7eb1",
+      "sameAs": 17
+    },
+    {
+      "from": 6,
+      "n": 19,
+      "ref": "951892d2b2d2"
+    },
+    {
+      "from": 5,
+      "n": 20,
+      "ref": "c380557212c5"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "99a88d82d3dc"
+    },
+    {
+      "from": 20,
+      "n": 22,
+      "ref": "c191c25f2838",
+      "sameAs": 8
+    },
+    {
+      "n": 23,
+      "ref": "44104a5c5e94"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

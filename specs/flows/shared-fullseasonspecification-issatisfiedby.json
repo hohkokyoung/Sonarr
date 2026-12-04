@@ -1,0 +1,102 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-fullseasonspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f8f40ed28d20",
+      "step": 5
+    },
+    {
+      "ref": "3864f05ffdac",
+      "step": 6
+    },
+    {
+      "ref": "424661e9ce06",
+      "step": 8
+    },
+    {
+      "ref": "3177e09fca2a",
+      "step": 9
+    }
+  ],
+  "name": "FullSeasonSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:24",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.FullSeasonSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f256632d212d"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "bd5eace6a7a5"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "f88b38d04b59"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "baea5bdf001b"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "25dde06f1d49"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "8e3f8d5eccb3"
+    },
+    {
+      "n": 7,
+      "ref": "1516430bd4b1"
+    },
+    {
+      "n": 8,
+      "ref": "04a5a77a05df"
+    },
+    {
+      "n": 9,
+      "ref": "a5e152a25128"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,490 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "b5fc93f02700"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "bbb561b58764",
+      "step": 12
+    },
+    {
+      "ref": "a56ad42719ce",
+      "step": 12
+    },
+    {
+      "ref": "84e4081cc521",
+      "step": 12
+    },
+    {
+      "ref": "f368ae7a135e",
+      "step": 12
+    },
+    {
+      "ref": "d712315c0fb4",
+      "step": 12
+    },
+    {
+      "ref": "e0df5c3df1b4",
+      "step": 12
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/FreeboxDownload",
+  "id": "shared-freeboxdownloadproxy-settorrentsettings",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "c1f5c27727cc",
+      "step": 1
+    },
+    {
+      "ref": "e731175fd176",
+      "step": 2
+    },
+    {
+      "ref": "67434d33e49c",
+      "step": 4
+    },
+    {
+      "ref": "5a73023345ea",
+      "step": 6
+    },
+    {
+      "ref": "ba07a458bbbc",
+      "step": 8
+    },
+    {
+      "ref": "2bcdc643fff9",
+      "step": 10
+    },
+    {
+      "ref": "000565fc9a3e",
+      "step": 11
+    },
+    {
+      "ref": "e81e1aff118a",
+      "step": 13
+    },
+    {
+      "ref": "c37c38ecdbbc",
+      "step": 15
+    },
+    {
+      "ref": "d1586c64b9ab",
+      "step": 17
+    },
+    {
+      "ref": "a091ebaac395",
+      "step": 19
+    },
+    {
+      "ref": "3c3b398b8afd",
+      "step": 21
+    },
+    {
+      "ref": "efa24cd64156",
+      "step": 22
+    },
+    {
+      "ref": "583cac6027c8",
+      "step": 23
+    },
+    {
+      "ref": "97b2cf31f5ec",
+      "step": 24
+    },
+    {
+      "ref": "f5261e333780",
+      "step": 25
+    },
+    {
+      "ref": "8199f082b51e",
+      "step": 27
+    },
+    {
+      "ref": "5ef70a3d02c6",
+      "step": 29
+    },
+    {
+      "ref": "2aa45cea4ebb",
+      "step": 30
+    }
+  ],
+  "name": "FreeboxDownloadProxy.SetTorrentSettings",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:233",
+          "code": "(HttpRequestException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:237",
+          "code": "(WebException ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        }
+      ],
+      "exit": 2,
+      "name": "throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        }
+      ],
+      "exit": 3,
+      "name": "throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:252",
+          "code": "response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        }
+      ],
+      "exit": 4,
+      "name": "throws FreeboxDownloadException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:260",
+          "code": "responseContent.Success",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:256",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:252",
+          "code": "response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        }
+      ],
+      "exit": 5,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:256",
+          "code": "response.StatusCode == HttpStatusCode.OK",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:252",
+          "code": "response.StatusCode == HttpStatusCode.NotFound",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:242",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:159",
+          "code": "sessionToken == null || force",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:214",
+          "code": "authentication == true",
+          "kind": "if"
+        }
+      ],
+      "exit": 6,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:121",
+    "code": "private void SetTorrentSettings(string id, bool addPaused, bool addFirst, double? seedRatio, FreeboxDownloadSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.FreeboxDownload.FreeboxDownloadProxy.SetTorrentSettings(System.String,System.Boolean,System.Boolean,System.Nullable{System.Double},NzbDrone.Core.Download.Clients.FreeboxDownload.FreeboxDownloadSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "f34791cce59f"
+    },
+    {
+      "n": 2,
+      "ref": "09545dfe80bf"
+    },
+    {
+      "n": 3,
+      "ref": "0373dd4fa41f"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "82785f6f3983"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "f3dc3f8b0a0a"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "b7e2ff05eca0"
+    },
+    {
+      "from": 5,
+      "n": 7,
+      "ref": "0f05ff292c91"
+    },
+    {
+      "from": 5,
+      "n": 8,
+      "ref": "d9f1d48a1975"
+    },
+    {
+      "from": 5,
+      "n": 9,
+      "ref": "d3a7a25a879e",
+      "sameAs": 7
+    },
+    {
+      "from": 5,
+      "n": 10,
+      "ref": "3cd7990f690e"
+    },
+    {
+      "from": 5,
+      "n": 11,
+      "ref": "d5d7add3305e"
+    },
+    {
+      "from": 5,
+      "n": 12,
+      "ref": "12db28d57b04"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "696f91d0add1"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "b2f43853034b"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "95c9042cc0c2"
+    },
+    {
+      "from": 12,
+      "n": 16,
+      "ref": "76fc1417faaa",
+      "sameAs": 7
+    },
+    {
+      "from": 12,
+      "n": 17,
+      "ref": "4c8e1fb9ca93"
+    },
+    {
+      "from": 12,
+      "n": 18,
+      "ref": "484ce760902b"
+    },
+    {
+      "from": 12,
+      "n": 19,
+      "ref": "cca368c471ca"
+    },
+    {
+      "from": 12,
+      "n": 20,
+      "ref": "5f5c91900d72",
+      "sameAs": 18
+    },
+    {
+      "from": 5,
+      "n": 21,
+      "ref": "fb38a2bbdfb8"
+    },
+    {
+      "from": 5,
+      "n": 22,
+      "ref": "d2520ffd6fd4"
+    },
+    {
+      "from": 5,
+      "n": 23,
+      "ref": "10835cfecf5e"
+    },
+    {
+      "from": 5,
+      "n": 24,
+      "ref": "98306a394fba"
+    },
+    {
+      "from": 5,
+      "n": 25,
+      "ref": "2cb081a4358f"
+    },
+    {
+      "from": 5,
+      "n": 26,
+      "ref": "359f32283772",
+      "sameAs": 12
+    },
+    {
+      "from": 5,
+      "n": 27,
+      "ref": "560d6f073f0f"
+    },
+    {
+      "from": 5,
+      "n": 28,
+      "ref": "6cf92bf3df37",
+      "sameAs": 7
+    },
+    {
+      "n": 29,
+      "ref": "4b5b6a0f465e"
+    },
+    {
+      "n": 30,
+      "ref": "147f672786bb"
+    },
+    {
+      "n": 31,
+      "ref": "a35e2e8d7fde",
+      "sameAs": 12
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "7b33d0131a33",
+      "step": 14
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,105 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "299ad5fe1fb0"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "36024c530b04",
+      "step": 4
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies",
+  "id": "shared-downloadstationtaskproxyv1-addtaskfromdata",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "9ee5b874b978",
+      "step": 1
+    },
+    {
+      "ref": "dfc17c45d2d2",
+      "step": 2
+    },
+    {
+      "ref": "ef762b15cac0",
+      "step": 3
+    },
+    {
+      "ref": "89f9a4f6ecc5",
+      "step": 5
+    }
+  ],
+  "name": "DownloadStationTaskProxyV1.AddTaskFromData",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpRequestBuilder.cs:381",
+          "code": "Method != HttpMethod.Post",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws NotSupportedException (src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:24",
+    "code": "public void AddTaskFromData(byte[] data, string filename, string downloadDirectory, DownloadStationSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.DownloadStation.Proxies.DownloadStationTaskProxyV1.AddTaskFromData(System.Byte[],System.String,System.String,NzbDrone.Core.Download.Clients.DownloadStation.DownloadStationSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "03c51a1deff5"
+    },
+    {
+      "n": 2,
+      "ref": "89e96c5aa05a"
+    },
+    {
+      "n": 3,
+      "ref": "6113de81046e"
+    },
+    {
+      "n": 4,
+      "ref": "62c633b84ac9"
+    },
+    {
+      "n": 5,
+      "ref": "a456b653b06b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

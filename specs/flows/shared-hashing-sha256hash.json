@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core",
+  "id": "shared-hashing-sha256hash",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "Hashing.SHA256Hash",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Hashing.cs:9",
+    "code": "public static string SHA256Hash(this string input)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Hashing.SHA256Hash(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9cdbb67f6dec"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

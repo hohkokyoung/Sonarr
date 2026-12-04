@@ -1,0 +1,112 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-languageparser-parsesubtitlelanguageinformation",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3fdf6e0e7d96",
+      "step": 3
+    },
+    {
+      "ref": "7dbb01324d23",
+      "step": 6
+    },
+    {
+      "ref": "05f4c7102282",
+      "step": 9
+    },
+    {
+      "ref": "173202df426b",
+      "step": 10
+    }
+  ],
+  "name": "LanguageParser.ParseSubtitleLanguageInformation",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/LanguageParser.cs:274",
+    "code": "public static SubtitleTitleInfo ParseSubtitleLanguageInformation(string fileName)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.LanguageParser.ParseSubtitleLanguageInformation(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "c1efcb183311"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "ca03a8088c7b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "6bfc175c94d4"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "ea7ecddd4c2c"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "03e998d4b549"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "eaa4a0a5b370"
+    },
+    {
+      "from": 4,
+      "n": 7,
+      "ref": "cce2e5855b38"
+    },
+    {
+      "n": 8,
+      "ref": "b4dba1226f8f",
+      "sameAs": 5
+    },
+    {
+      "n": 9,
+      "ref": "f94535be6426"
+    },
+    {
+      "n": 10,
+      "ref": "0fe5d2252f14"
+    },
+    {
+      "n": 11,
+      "ref": "bb251ab8c39a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

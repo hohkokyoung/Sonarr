@@ -1,0 +1,76 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:26",
+    "code": "public override HealthCheck Check()",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider> is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/HealthCheck/Checks",
+  "id": "handler-indexerjackettallcheck-check",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "965b8b4c05f8",
+      "step": 1
+    },
+    {
+      "ref": "af1e0aa8ed38",
+      "step": 2
+    },
+    {
+      "ref": "90bef18617d5",
+      "step": 3
+    }
+  ],
+  "name": "IndexerJackettAllCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/HealthCheck/Checks/IndexerJackettAllCheck.cs:26",
+    "code": "public override HealthCheck Check()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.HealthCheck.Checks.IndexerJackettAllCheck.Check",
+    "triggers": [
+      "NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
+      "NzbDrone.Core.ThingiProvider.Events.ProviderStatusChangedEvent<TProvider>"
+    ],
+    "what": "handles NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "bae26530daa0"
+    },
+    {
+      "n": 2,
+      "ref": "b52f9ccd0ae2"
+    },
+    {
+      "n": 3,
+      "ref": "7fdbd0107758"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

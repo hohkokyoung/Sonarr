@@ -1,0 +1,99 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Organizer",
+  "id": "shared-filenamebuilder-addepisodetitletokens",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a39db015d19b",
+      "step": 8
+    }
+  ],
+  "name": "FileNameBuilder.AddEpisodeTitleTokens",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:632",
+    "code": "private void AddEpisodeTitleTokens(Dictionary<string, Func<TokenMatch, string>> tokenHandlers, List<Episode> episodes, int maxLength)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Organizer.FileNameBuilder.AddEpisodeTitleTokens(System.Collections.Generic.Dictionary{System.String,System.Func{NzbDrone.Core.Organizer.TokenMatch,System.String}},System.Collections.Generic.List{NzbDrone.Core.Tv.Episode},System.Int32)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "22d81fce594b"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "09ff4c36e8eb"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "8b58beff1e51"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "dcd1c38f1cfe",
+      "sameAs": 3
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "fb1cc53aeb4e",
+      "sameAs": 3
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "97eed231737f"
+    },
+    {
+      "n": 7,
+      "ref": "dfbf06fcf3c5"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "92a34f95e9ae"
+    },
+    {
+      "n": 9,
+      "ref": "f75e1752749f",
+      "sameAs": 1
+    },
+    {
+      "n": 10,
+      "ref": "fdbaedf09048",
+      "sameAs": 7
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

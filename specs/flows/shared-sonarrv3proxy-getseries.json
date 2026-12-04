@@ -1,0 +1,771 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "0610fcf6b8fe"
+    },
+    {
+      "ref": "97e2aa482d7c"
+    },
+    {
+      "ref": "690d742d8507"
+    },
+    {
+      "ref": "95496a41338a"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "d41b8fa26fd5",
+      "step": 1
+    },
+    {
+      "ref": "f0e264bcbb8f",
+      "step": 10
+    },
+    {
+      "ref": "452cf983f4cc",
+      "step": 10
+    },
+    {
+      "ref": "25880d3aa4d6",
+      "step": 10
+    },
+    {
+      "ref": "d13be1c4dfee",
+      "step": 20
+    },
+    {
+      "ref": "0e208e0ee6a4",
+      "step": 20
+    },
+    {
+      "ref": "76b331bd4206",
+      "step": 25
+    },
+    {
+      "ref": "5329d5a7ac1a",
+      "step": 25
+    },
+    {
+      "ref": "e6c861481ca4",
+      "step": 48
+    },
+    {
+      "ref": "b30dc10aa903",
+      "step": 52
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "64f82cf03e81",
+      "step": 14
+    },
+    {
+      "ref": "461cf7a3c112",
+      "step": 15
+    },
+    {
+      "ref": "e16162c07025",
+      "step": 48
+    },
+    {
+      "ref": "2828ebdd49d2",
+      "step": 50
+    }
+  ],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Sonarr",
+  "id": "shared-sonarrv3proxy-getseries",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b5d2adf6c7c7",
+      "step": 2
+    },
+    {
+      "ref": "b5d2adf6c7c7",
+      "step": 3
+    },
+    {
+      "ref": "ede5b6126266",
+      "step": 4
+    },
+    {
+      "ref": "5978328c4660",
+      "step": 5
+    },
+    {
+      "ref": "552bc254323b",
+      "step": 6
+    },
+    {
+      "ref": "7c04c66f8616",
+      "step": 7
+    },
+    {
+      "ref": "d2199cc2afe7",
+      "step": 12
+    },
+    {
+      "ref": "6dda32b93ecd",
+      "step": 19
+    },
+    {
+      "ref": "616d27cc5dcc",
+      "step": 22
+    },
+    {
+      "ref": "4de47ef3f43a",
+      "step": 24
+    },
+    {
+      "ref": "6d3f27025315",
+      "step": 32
+    },
+    {
+      "ref": "c74f787bbc5d",
+      "step": 33
+    },
+    {
+      "ref": "0a2830ad33db",
+      "step": 34
+    },
+    {
+      "ref": "ed78503a204a",
+      "step": 37
+    },
+    {
+      "ref": "22896cb4635b",
+      "step": 40
+    },
+    {
+      "ref": "08800ce2364d",
+      "step": 44
+    },
+    {
+      "ref": "6a5d4113b4c2",
+      "step": 46
+    },
+    {
+      "ref": "b600548e5e8e",
+      "step": 51
+    },
+    {
+      "ref": "c6a130e4a610",
+      "step": 53
+    },
+    {
+      "ref": "ecb65d9ee002",
+      "step": 54
+    },
+    {
+      "ref": "9ab585a26070",
+      "step": 55
+    }
+  ],
+  "name": "SonarrV3Proxy.GetSeries",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:109",
+          "code": "(int)response.StatusCode >= 300",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 1,
+      "name": "throws HttpException (src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:83",
+          "code": "autoRedirectChain.Count > MaxRedirects",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:76",
+          "code": "do … while (response.HasHttpRedirect)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:72",
+          "code": "request.AllowAutoRedirect && response.HasHttpRedirect",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws WebException (src/NzbDrone.Common/Http/HttpClient.cs:85)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:113",
+          "code": "(int)response.StatusCode == 429",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:106",
+          "code": "!request.SuppressHttpError && response.HasHttpError && (request.SuppressHttpErrorStatusCodes == null || !request.SuppressHttpErrorStatusCodes.Contains(response.StatusCode))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 3,
+      "name": "throws TooManyRequestsException (src/NzbDrone.Common/Http/HttpClient.cs:115)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:113",
+          "code": "(int)response.StatusCode == 429",
+          "kind": "else"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:106",
+          "code": "!request.SuppressHttpError && response.HasHttpError && (request.SuppressHttpErrorStatusCodes == null || !request.SuppressHttpErrorStatusCodes.Contains(response.StatusCode))",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 4,
+      "name": "throws HttpException (src/NzbDrone.Common/Http/HttpClient.cs:119)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:122",
+          "code": "(Exception ex)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 5,
+      "name": "throws WebException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:133",
+          "code": "(OperationCanceledException ex) when (cts.IsCancellationRequested)",
+          "kind": "catch"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 6,
+      "name": "throws WebException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:213",
+          "case": "\"Range\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:98",
+          "code": "request.Headers != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 7,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:224",
+          "case": "\"Proxy-Connection\"",
+          "code": "header.Key",
+          "kind": "case"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:183",
+          "code": "foreach (var header in headers)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:98",
+          "code": "request.Headers != null",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 8,
+      "name": "throws NotImplementedException (src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:28",
+          "code": "response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:165",
+          "code": "foreach (var interceptor in _requestInterceptors)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 9,
+      "name": "throws CloudFlareCaptchaException (src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:57",
+          "code": "values.Length > 1",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpHeader.cs:52",
+          "code": "values == null || values.Length == 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:76",
+          "code": "do … while (response.HasHttpRedirect)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/NzbDrone.Common/Http/HttpClient.cs:72",
+          "code": "request.AllowAutoRedirect && response.HasHttpRedirect",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95",
+          "code": "settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()",
+          "kind": "unless"
+        }
+      ],
+      "exit": 10,
+      "name": "throws ApplicationException (src/NzbDrone.Common/Http/HttpHeader.cs:59)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:36",
+    "code": "public List<SonarrSeries> GetSeries(SonarrSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Sonarr.SonarrV3Proxy.GetSeries(NzbDrone.Core.ImportLists.Sonarr.SonarrSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "14e000081f55"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1960a04f3566"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "1960a04f3566"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "ac6a89acddbe"
+    },
+    {
+      "from": 1,
+      "n": 5,
+      "ref": "b2d44fb3740c"
+    },
+    {
+      "from": 1,
+      "n": 6,
+      "ref": "28cf19b80615"
+    },
+    {
+      "from": 1,
+      "n": 7,
+      "ref": "a43995d065ac"
+    },
+    {
+      "from": 1,
+      "n": 8,
+      "ref": "1c6400a5600e"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "1a5ff87617d9"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "754b520a0615"
+    },
+    {
+      "from": 10,
+      "n": 11,
+      "ref": "e430de0fe43a"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "c42a7c78e2f6"
+    },
+    {
+      "from": 10,
+      "n": 13,
+      "ref": "64288454ec9d"
+    },
+    {
+      "from": 13,
+      "n": 14,
+      "ref": "65a7804d52f6"
+    },
+    {
+      "from": 13,
+      "n": 15,
+      "ref": "1a9235eaff09"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "fe88719fe136"
+    },
+    {
+      "from": 13,
+      "n": 17,
+      "ref": "1ee59e019e33"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "b6e4ac001065"
+    },
+    {
+      "from": 18,
+      "n": 19,
+      "ref": "746839c073f1"
+    },
+    {
+      "from": 13,
+      "n": 20,
+      "ref": "a74109d7998c"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "5b7fa70c5513"
+    },
+    {
+      "from": 20,
+      "n": 22,
+      "ref": "9a6a2d8d8909"
+    },
+    {
+      "from": 20,
+      "n": 23,
+      "ref": "7a5ce8e90832"
+    },
+    {
+      "from": 23,
+      "n": 24,
+      "ref": "5e56f33bb9c9"
+    },
+    {
+      "from": 20,
+      "n": 25,
+      "ref": "8e0f488be221"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "1a241bb90a49"
+    },
+    {
+      "from": 25,
+      "n": 27,
+      "ref": "efb632c4bc39",
+      "sameAs": 26
+    },
+    {
+      "from": 25,
+      "n": 28,
+      "ref": "947ae424b122"
+    },
+    {
+      "from": 25,
+      "n": 29,
+      "ref": "c7034c2c3a30",
+      "sameAs": 28
+    },
+    {
+      "from": 20,
+      "n": 30,
+      "ref": "fb1a6c1014a3"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "9697993ee17f"
+    },
+    {
+      "from": 31,
+      "n": 32,
+      "ref": "772c73aa5707"
+    },
+    {
+      "from": 31,
+      "n": 33,
+      "ref": "fcc14028c594"
+    },
+    {
+      "from": 30,
+      "n": 34,
+      "ref": "ca3aaa81519f"
+    },
+    {
+      "from": 30,
+      "n": 35,
+      "ref": "0682c7e7b90d"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "dc8503726e5e",
+      "sameAs": 23
+    },
+    {
+      "from": 35,
+      "n": 37,
+      "ref": "076c08913d6c"
+    },
+    {
+      "from": 20,
+      "n": 38,
+      "ref": "7533ba253ba6"
+    },
+    {
+      "from": 20,
+      "n": 39,
+      "ref": "06e973e50c2a"
+    },
+    {
+      "from": 39,
+      "n": 40,
+      "ref": "22635e0f35e4"
+    },
+    {
+      "from": 20,
+      "n": 41,
+      "ref": "428e20e38734",
+      "sameAs": 39
+    },
+    {
+      "from": 13,
+      "n": 42,
+      "ref": "87ad789dde91"
+    },
+    {
+      "from": 42,
+      "n": 43,
+      "ref": "e5b1473516fd"
+    },
+    {
+      "from": 42,
+      "n": 44,
+      "ref": "e6927f548a9f"
+    },
+    {
+      "from": 42,
+      "n": 45,
+      "ref": "608654362f63"
+    },
+    {
+      "from": 42,
+      "n": 46,
+      "ref": "7690f4530960"
+    },
+    {
+      "from": 42,
+      "n": 47,
+      "ref": "3b69eb8ac546",
+      "sameAs": 45
+    },
+    {
+      "from": 13,
+      "n": 48,
+      "ref": "74a9a740f511"
+    },
+    {
+      "from": 48,
+      "n": 49,
+      "ref": "614bf3701bd7"
+    },
+    {
+      "from": 13,
+      "n": 50,
+      "ref": "3975e4c9b8c3"
+    },
+    {
+      "from": 10,
+      "n": 51,
+      "ref": "31ebf0eba6bd"
+    },
+    {
+      "from": 10,
+      "n": 52,
+      "ref": "28655a8a9e5a"
+    },
+    {
+      "from": 52,
+      "n": 53,
+      "ref": "58bf0931b9b8"
+    },
+    {
+      "from": 10,
+      "n": 54,
+      "ref": "8767d73a5b1f"
+    },
+    {
+      "from": 10,
+      "n": 55,
+      "ref": "54ab59509ec6"
+    },
+    {
+      "from": 10,
+      "n": 56,
+      "ref": "5cd19e7756d1"
+    },
+    {
+      "from": 10,
+      "n": 57,
+      "ref": "5694f864bf3f",
+      "sameAs": 13
+    },
+    {
+      "from": 1,
+      "n": 58,
+      "ref": "50d6c3416bf1"
+    },
+    {
+      "from": 1,
+      "n": 59,
+      "ref": "fd5c2447b422"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "fcbafea290c6",
+      "step": 38
+    },
+    {
+      "ref": "73bacbea92c0",
+      "step": 58
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,93 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Tmdb/Person",
+  "id": "shared-tmdbpersonrequestgenerator-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "6c580174dc45",
+      "step": 1
+    },
+    {
+      "ref": "4321c629ff96",
+      "step": 3
+    },
+    {
+      "ref": "62fb87dc69f0",
+      "step": 4
+    },
+    {
+      "ref": "2b20a898b96b",
+      "step": 5
+    },
+    {
+      "ref": "4d0fa89cbd93",
+      "step": 6
+    }
+  ],
+  "name": "TmdbPersonRequestGenerator.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Tmdb/Person/TmdbPersonRequestGenerator.cs:8",
+    "code": "public ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.Person.TmdbPersonRequestGenerator.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "3ada351a45b0"
+    },
+    {
+      "n": 2,
+      "ref": "b9b6dd420881"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "0feba6fb4c4e"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "c33268076f27"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "8597d9ecf759"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "c706e6edc0ca"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

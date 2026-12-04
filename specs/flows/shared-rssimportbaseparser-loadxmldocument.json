@@ -1,0 +1,129 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "b6a25feda350"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Rss",
+  "id": "shared-rssimportbaseparser-loadxmldocument",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ea520a8e2506",
+      "step": 5
+    },
+    {
+      "ref": "c54540177240",
+      "step": 6
+    }
+  ],
+  "name": "RssImportBaseParser.LoadXmlDocument",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:90",
+          "code": "(XmlException ex)",
+          "kind": "catch"
+        }
+      ],
+      "exit": 1,
+      "name": "throws an exception (src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:97)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:79",
+    "code": "protected virtual XDocument LoadXmlDocument(ImportListResponse importListResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Rss.RssImportBaseParser.LoadXmlDocument(NzbDrone.Core.ImportLists.ImportListResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "457c57917b11"
+    },
+    {
+      "n": 2,
+      "ref": "cf47b9aadac5"
+    },
+    {
+      "n": 3,
+      "ref": "ded9c272c41c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "6328a6359c0a"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "0c609c047f4c"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "8556be2dbb8e"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "026742ef000f",
+      "sameAs": 4
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "8f13f3039098",
+      "sameAs": 4
+    },
+    {
+      "from": 3,
+      "n": 9,
+      "ref": "3be709156ba4",
+      "sameAs": 4
+    },
+    {
+      "from": 3,
+      "n": 10,
+      "ref": "c4ec6c721eae",
+      "sameAs": 4
+    },
+    {
+      "from": 3,
+      "n": 11,
+      "ref": "689ad4912286",
+      "sameAs": 4
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

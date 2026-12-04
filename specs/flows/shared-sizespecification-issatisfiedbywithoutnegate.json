@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/CustomFormats/Specifications",
+  "id": "shared-sizespecification-issatisfiedbywithoutnegate",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "SizeSpecification.IsSatisfiedByWithoutNegate",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/CustomFormats/Specifications/SizeSpecification.cs:31",
+    "code": "protected override bool IsSatisfiedByWithoutNegate(CustomFormatInput input)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.CustomFormats.SizeSpecification.IsSatisfiedByWithoutNegate(NzbDrone.Core.CustomFormats.CustomFormatInput)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ebf64d5f7eb1"
+    },
+    {
+      "n": 2,
+      "ref": "ebf64d5f7eb1",
+      "sameAs": 1
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

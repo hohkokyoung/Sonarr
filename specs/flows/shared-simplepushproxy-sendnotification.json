@@ -1,0 +1,110 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Simplepush",
+  "id": "shared-simplepushproxy-sendnotification",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "d6dff3ed0af7",
+      "step": 1
+    },
+    {
+      "ref": "24bc2e46a4d6",
+      "step": 2
+    },
+    {
+      "ref": "24bc2e46a4d6",
+      "step": 3
+    },
+    {
+      "ref": "24bc2e46a4d6",
+      "step": 4
+    },
+    {
+      "ref": "24bc2e46a4d6",
+      "step": 5
+    },
+    {
+      "ref": "bc9e53eec280",
+      "step": 6
+    },
+    {
+      "ref": "42b9b46c1b8b",
+      "step": 7
+    }
+  ],
+  "name": "SimplepushProxy.SendNotification",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Simplepush/SimplepushProxy.cs:30",
+    "code": "public void SendNotification(string title, string message, SimplepushSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Simplepush.SimplepushProxy.SendNotification(System.String,System.String,NzbDrone.Core.Notifications.Simplepush.SimplepushSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "7665a1f166f6"
+    },
+    {
+      "n": 2,
+      "ref": "e20251ce996b"
+    },
+    {
+      "n": 3,
+      "ref": "e20251ce996b"
+    },
+    {
+      "n": 4,
+      "ref": "e20251ce996b"
+    },
+    {
+      "n": 5,
+      "ref": "e20251ce996b"
+    },
+    {
+      "n": 6,
+      "ref": "af14d6725076"
+    },
+    {
+      "n": 7,
+      "ref": "881b81a0aea7"
+    },
+    {
+      "n": 8,
+      "ref": "85e5acefa34e"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "b9216e6f0f88",
+      "step": 8
+    }
+  ],
+  "version": 8
+}

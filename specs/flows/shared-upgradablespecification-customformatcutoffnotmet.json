@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-upgradablespecification-customformatcutoffnotmet",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b8bd91c81a06",
+      "step": 1
+    }
+  ],
+  "name": "UpgradableSpecification.CustomFormatCutoffNotMet",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:142",
+    "code": "private bool CustomFormatCutoffNotMet(QualityProfile profile, List<CustomFormat> currentFormats)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.UpgradableSpecification.CustomFormatCutoffNotMet(NzbDrone.Core.Profiles.Qualities.QualityProfile,System.Collections.Generic.List{NzbDrone.Core.CustomFormats.CustomFormat})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "ee7dea5b2963"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,86 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parsingservice-findseriesbyimdbid",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ecb9d6ebd97a",
+      "step": 2
+    },
+    {
+      "ref": "67e8e1db5d55",
+      "step": 3
+    }
+  ],
+  "name": "ParsingService.FindSeriesByImdbId",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/ParsingService.cs:687",
+    "code": "private Series FindSeriesByImdbId(string imdbId, string seriesTitle, List<Series> ambiguousSeries = null)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.ParsingService.FindSeriesByImdbId(System.String,System.String,System.Collections.Generic.List{NzbDrone.Core.Tv.Series})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "8fbd167f78a6"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "067503d0ad83"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "b69a6e7f15a7"
+    },
+    {
+      "from": 1,
+      "n": 4,
+      "ref": "f22935c5c01d"
+    },
+    {
+      "n": 5,
+      "ref": "7569afecf135"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "f3bc4686eee2"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "f7fe2c5e01ad"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

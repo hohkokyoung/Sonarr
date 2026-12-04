@@ -1,0 +1,101 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers/Torznab",
+  "id": "shared-torznabrssparser-getpeers",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "b2987dc5167d",
+      "step": 2
+    },
+    {
+      "ref": "8fa70e37fb5b",
+      "step": 5
+    },
+    {
+      "ref": "8fa70e37fb5b",
+      "step": 6
+    },
+    {
+      "ref": "b474111c377c",
+      "step": 8
+    }
+  ],
+  "name": "TorznabRssParser.GetPeers",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:215",
+    "code": "protected override int? GetPeers(XElement item)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.Torznab.TorznabRssParser.GetPeers(System.Xml.Linq.XElement)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4c763f3debd7"
+    },
+    {
+      "n": 2,
+      "ref": "a4bace83b81b"
+    },
+    {
+      "n": 3,
+      "ref": "54de300c1cf5",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "6daa89463b94",
+      "sameAs": 1
+    },
+    {
+      "n": 5,
+      "ref": "e8575c6baec8"
+    },
+    {
+      "n": 6,
+      "ref": "e8575c6baec8"
+    },
+    {
+      "n": 7,
+      "ref": "69309665fe83"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "086752bffd18"
+    },
+    {
+      "from": 7,
+      "n": 9,
+      "ref": "99e38879d275"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

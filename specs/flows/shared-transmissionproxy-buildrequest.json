@@ -1,0 +1,74 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/Transmission",
+  "id": "shared-transmissionproxy-buildrequest",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "e29dff2ac496",
+      "step": 1
+    },
+    {
+      "ref": "ace0822ca223",
+      "step": 2
+    },
+    {
+      "ref": "f7cc17bf89b8",
+      "step": 4
+    }
+  ],
+  "name": "TransmissionProxy.BuildRequest",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:250",
+    "code": "private HttpRequestBuilder BuildRequest(TransmissionSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Transmission.TransmissionProxy.BuildRequest(NzbDrone.Core.Download.Clients.Transmission.TransmissionSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b46718c11eb7"
+    },
+    {
+      "n": 2,
+      "ref": "c5ac51069423"
+    },
+    {
+      "n": 3,
+      "ref": "16f4a80f2f8c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "c72246c08a85"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

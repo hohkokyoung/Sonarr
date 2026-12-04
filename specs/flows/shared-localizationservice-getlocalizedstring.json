@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Localization",
+  "id": "shared-localizationservice-getlocalizedstring",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "da432fc9fc5f",
+      "step": 1
+    }
+  ],
+  "name": "LocalizationService.GetLocalizedString",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Localization/LocalizationService.cs:58",
+    "code": "public string GetLocalizedString(string phrase)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Localization.LocalizationService.GetLocalizedString(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fd1ffc10a177"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

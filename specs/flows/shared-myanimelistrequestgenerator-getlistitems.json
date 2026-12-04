@@ -1,0 +1,111 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/MyAnimeList",
+  "id": "shared-myanimelistrequestgenerator-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "6844cac89f42",
+      "step": 1
+    },
+    {
+      "ref": "7d605993948c",
+      "step": 3
+    },
+    {
+      "ref": "06ab64a11ca7",
+      "step": 4
+    },
+    {
+      "ref": "f500453bfa82",
+      "step": 5
+    },
+    {
+      "ref": "fe76c028545f",
+      "step": 6
+    },
+    {
+      "ref": "fc2638b429a5",
+      "step": 7
+    },
+    {
+      "ref": "38a2142706fe",
+      "step": 8
+    }
+  ],
+  "name": "MyAnimeListRequestGenerator.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/MyAnimeList/MyAnimeListRequestGenerator.cs:19",
+    "code": "public virtual ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.MyAnimeList.MyAnimeListRequestGenerator.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "4f3c63c3dacb"
+    },
+    {
+      "n": 2,
+      "ref": "facddd2a04df"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "ed325519af66"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "55c666c6fce9"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "1705a5707397"
+    },
+    {
+      "from": 2,
+      "n": 6,
+      "ref": "450ef03e7924"
+    },
+    {
+      "from": 2,
+      "n": 7,
+      "ref": "2585c55108d0"
+    },
+    {
+      "from": 2,
+      "n": 8,
+      "ref": "935ef18b04c7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

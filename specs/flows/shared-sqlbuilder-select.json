@@ -1,0 +1,53 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-sqlbuilder-select",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "33ee8ef67e9f",
+      "step": 1
+    }
+  ],
+  "name": "SqlBuilder.Select",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/SqlBuilder.cs:46",
+    "code": "public SqlBuilder Select(string sql, dynamic parameters = null) =>",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.SqlBuilder.Select(System.String,System.Object)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "eb1d83ad115f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,138 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "a5a9bf96b5e9",
+      "step": 3
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Parser",
+  "id": "shared-parser-parsepath",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "be6735ddcce6",
+      "step": 2
+    },
+    {
+      "ref": "a1cf45f64a14",
+      "step": 6
+    },
+    {
+      "ref": "9cb8a06bae16",
+      "step": 7
+    },
+    {
+      "ref": "ab5cef268b00",
+      "step": 8
+    },
+    {
+      "ref": "82be70102748",
+      "step": 9
+    }
+  ],
+  "name": "Parser.ParsePath",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:1349",
+          "code": "number != -1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:1342",
+          "code": "int.TryParse(normalized, out var number)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:613",
+          "code": "seasonMatch.Success && seasonMatch.Groups[\"season\"].Success",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:609",
+          "code": "episodeNumberMatch.Success && fileInfo.Directory?.Name != null && (result == null || result.IsMiniSeries || result.AbsoluteEpisodeNumbers.Any())",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws FormatException (src/NzbDrone.Core/Parser/Parser.cs:1354)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Parser/Parser.cs:590",
+    "code": "public static ParsedEpisodeInfo ParsePath(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Parser.Parser.ParsePath(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b5b01613b0b4"
+    },
+    {
+      "n": 2,
+      "ref": "4ee45d02fee0"
+    },
+    {
+      "n": 3,
+      "ref": "556fc763c23d"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "02f8ea44fc4f"
+    },
+    {
+      "n": 5,
+      "ref": "795c5d1eba89",
+      "sameAs": 3
+    },
+    {
+      "n": 6,
+      "ref": "ce0bf3b013fa"
+    },
+    {
+      "n": 7,
+      "ref": "7401e93e5ffc"
+    },
+    {
+      "n": 8,
+      "ref": "449d726c3de6"
+    },
+    {
+      "n": 9,
+      "ref": "c0babfaec863"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

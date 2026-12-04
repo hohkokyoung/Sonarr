@@ -1,0 +1,61 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Tmdb/Account",
+  "id": "shared-tmdbaccountrequestgenerator-createseriesrequestsbuilder",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "f525573184bd",
+      "step": 1
+    },
+    {
+      "ref": "1bf56b013975",
+      "step": 2
+    }
+  ],
+  "name": "TmdbAccountRequestGenerator.CreateSeriesRequestsBuilder",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:27",
+    "code": "private HttpRequestBuilder CreateSeriesRequestsBuilder()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Tmdb.Account.TmdbAccountRequestGenerator.CreateSeriesRequestsBuilder",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "55ddb3dd8afc"
+    },
+    {
+      "n": 2,
+      "ref": "fab254942e7a"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

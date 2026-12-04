@@ -1,0 +1,92 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "f32e02574e2f"
+    },
+    {
+      "ref": "f18467c71d14"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "1bce069fa6c0"
+    },
+    {
+      "ref": "2a2b79bfcd5b"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/Rss",
+  "id": "shared-rssimportbaseparser-preprocess",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "RssImportBaseParser.PreProcess",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:65",
+          "code": "importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:67)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:70",
+          "code": "importListResponse.HttpResponse.Headers.ContentType != null && importListResponse.HttpResponse.Headers.ContentType.Contains(\"text/xml\") &&\n                importListResponse.HttpRequest.Headers.Accept != null && !importListResponse.HttpRequest.Headers.Accept.Contains(\"text/xml\")",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:65",
+          "code": "importListResponse.HttpResponse.StatusCode != HttpStatusCode.OK",
+          "kind": "unless"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ImportListException (src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:73)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:63",
+    "code": "protected virtual bool PreProcess(ImportListResponse importListResponse)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Rss.RssImportBaseParser.PreProcess(NzbDrone.Core.ImportLists.ImportListResponse)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,48 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Indexers",
+  "id": "shared-indexerfactory-setprovidercharacteristics",
+  "inputs": [],
+  "kind": "shared",
+  "links": [],
+  "name": "IndexerFactory.SetProviderCharacteristics",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Indexers/IndexerFactory.cs:55",
+    "code": "public override void SetProviderCharacteristics(IIndexer provider, IndexerDefinition definition)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.IndexerFactory.SetProviderCharacteristics(NzbDrone.Core.Indexers.IIndexer,NzbDrone.Core.Indexers.IndexerDefinition)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "672ed906fdc7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

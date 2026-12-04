@@ -1,0 +1,129 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "590e496ce4e2"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "33ddedf89486",
+      "step": 5
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/ImportLists/AniList/List",
+  "id": "shared-anilistrequestgenerator-getlistitems",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "a592bfbaa1c7",
+      "step": 4
+    },
+    {
+      "ref": "375acde89565",
+      "step": 6
+    },
+    {
+      "ref": "1dac54c7c7e6",
+      "step": 8
+    },
+    {
+      "ref": "62341f376567",
+      "step": 9
+    }
+  ],
+  "name": "AniListRequestGenerator.GetListItems",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:62",
+          "code": "string.IsNullOrEmpty(querySource)",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws Exception (src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:13",
+    "code": "public ImportListPageableRequestChain GetListItems()",
+    "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.AniList.List.AniListRequestGenerator.GetListItems",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "b79e9749dd08"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "132ea4f02685"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "241d2e27197f"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "b0a02806e6aa"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "40ff64c09c9b"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "9e8166182018"
+    },
+    {
+      "from": 3,
+      "n": 7,
+      "ref": "351a052fa99b"
+    },
+    {
+      "from": 3,
+      "n": 8,
+      "ref": "a069c4f846e6"
+    },
+    {
+      "from": 1,
+      "n": 9,
+      "ref": "65c04713e4bb"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

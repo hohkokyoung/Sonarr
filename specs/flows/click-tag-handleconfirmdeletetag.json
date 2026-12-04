@@ -1,0 +1,437 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Host/Startup.cs:236",
+    "code": "options.FallbackPolicy = new AuthorizationPolicyBuilder(\"API\")",
+    "label": "certain",
+    "who": "signed-in user",
+    "why": "no access rule on the action; the app's fallback policy requires a signed-in user"
+  },
+  "checks": [
+    {
+      "ref": "fad17dffe1eb"
+    },
+    {
+      "ref": "31c161b2e929"
+    },
+    {
+      "ref": "347d2f752d10"
+    },
+    {
+      "ref": "58ca914caec3"
+    },
+    {
+      "ref": "8158260ed7b9"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "e5288b6372a4",
+      "step": 6
+    },
+    {
+      "ref": "339938e47a1f",
+      "step": 6
+    },
+    {
+      "ref": "12dd6a24f370",
+      "step": 12
+    },
+    {
+      "ref": "373b835a7ef6",
+      "step": 15
+    }
+  ],
+  "guesses": [
+    {
+      "ref": "fa6e142a5518",
+      "step": 1
+    },
+    {
+      "ref": "6c6f8d053e1d",
+      "step": 40
+    },
+    {
+      "ref": "6c6f8d053e1d",
+      "step": 40
+    }
+  ],
+  "handled": [],
+  "home": "frontend/src/Settings/Tags",
+  "id": "click-tag-handleconfirmdeletetag",
+  "inputs": [],
+  "kind": "click",
+  "links": [
+    {
+      "ref": "80d294c9c2b3",
+      "step": 23
+    },
+    {
+      "ref": "da6bb4307f63",
+      "step": 39
+    },
+    {
+      "ref": "062b12a00125",
+      "step": 40
+    },
+    {
+      "ref": "402e55092b5f",
+      "step": 40
+    }
+  ],
+  "name": "Delete Tag",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:84",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 1,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:131)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:155",
+          "code": "errors.Any()",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:129",
+          "code": "resource == null",
+          "kind": "unless"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:97",
+          "code": "foreach (var resource in resourceArgs)",
+          "kind": "loop"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:87",
+          "code": "Request.Method is \"POST\" or \"PUT\"",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:84",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 2,
+      "name": "throws ValidationException (src/Sonarr.Http/REST/RestController.cs:157)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:35",
+          "code": "id <= 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:111",
+          "code": "context.ActionArguments.TryGetValue(\"id\", out var idObj)",
+          "kind": "if"
+        },
+        {
+          "at": "src/Sonarr.Http/REST/RestController.cs:109",
+          "code": "validateId && !skipValidate",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:84",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 3,
+      "name": "throws BadRequestException (src/Sonarr.Http/REST/RestController.cs:37)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Tags/TagService.cs:188",
+          "code": "details.InUse",
+          "kind": "if"
+        },
+        {
+          "at": "frontend/src/Tags/useTags.ts:84",
+          "case": "useMutation",
+          "code": "mutate(…)",
+          "kind": "mutation"
+        }
+      ],
+      "exit": 4,
+      "name": "throws ModelConflictException (src/NzbDrone.Core/Tags/TagService.cs:190)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "frontend/src/Settings/Tags/Tag.tsx:147",
+    "code": "onConfirm={handleConfirmDeleteTag}",
+    "point": "ts|frontend/src/Settings/Tags/Tag.tsx#Tag.handleConfirmDeleteTag",
+    "triggers": [
+      "ConfirmModal onConfirm (frontend/src/Settings/Tags/Tag.tsx:147)"
+    ],
+    "what": "ConfirmModal onConfirm"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0f3c0ef6ae62"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5a90fa01d27d"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "7368c7ba929c"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "dbd609a284ac"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "d9b21982eea1"
+    },
+    {
+      "from": 4,
+      "n": 6,
+      "ref": "3c146beb5ab0"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "7345f2cfa2df"
+    },
+    {
+      "from": 6,
+      "n": 8,
+      "ref": "d1293b6f1ebb"
+    },
+    {
+      "from": 6,
+      "n": 9,
+      "ref": "223e475cc3f6"
+    },
+    {
+      "from": 6,
+      "n": 10,
+      "ref": "dcb83b0f4e23"
+    },
+    {
+      "from": 6,
+      "n": 11,
+      "ref": "28539640a7fe"
+    },
+    {
+      "from": 4,
+      "n": 12,
+      "ref": "67b0b465fd40"
+    },
+    {
+      "from": 4,
+      "n": 13,
+      "ref": "f6bb1145571e"
+    },
+    {
+      "from": 4,
+      "n": 14,
+      "ref": "8aec2330d84b"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "c8e7c3b0a00c"
+    },
+    {
+      "from": 15,
+      "n": 16,
+      "ref": "df5e0be0a239"
+    },
+    {
+      "from": 16,
+      "n": 17,
+      "ref": "af8830344746"
+    },
+    {
+      "from": 17,
+      "n": 18,
+      "ref": "8100d6f86589"
+    },
+    {
+      "from": 16,
+      "n": 19,
+      "ref": "626b10ed9670"
+    },
+    {
+      "from": 19,
+      "n": 20,
+      "ref": "18b80ce9a1b3"
+    },
+    {
+      "from": 20,
+      "n": 21,
+      "ref": "d605dcf5b777"
+    },
+    {
+      "from": 16,
+      "n": 22,
+      "ref": "a892456a2064"
+    },
+    {
+      "from": 22,
+      "n": 23,
+      "ref": "0a42f6cf4872"
+    },
+    {
+      "from": 16,
+      "n": 24,
+      "ref": "e7a174fe0dda",
+      "sameAs": 22
+    },
+    {
+      "from": 16,
+      "n": 25,
+      "ref": "0db76bc04592"
+    },
+    {
+      "from": 25,
+      "n": 26,
+      "ref": "8c4c8e465eef"
+    },
+    {
+      "from": 16,
+      "n": 27,
+      "ref": "70f2af7a719f"
+    },
+    {
+      "from": 27,
+      "n": 28,
+      "ref": "e28d6a31e340"
+    },
+    {
+      "from": 16,
+      "n": 29,
+      "ref": "d58a82a888b2"
+    },
+    {
+      "from": 29,
+      "n": 30,
+      "ref": "5004e3d088c6"
+    },
+    {
+      "from": 30,
+      "n": 31,
+      "ref": "183fc63692d8"
+    },
+    {
+      "from": 16,
+      "n": 32,
+      "ref": "4d2b5ce82eab",
+      "sameAs": 22
+    },
+    {
+      "from": 16,
+      "n": 33,
+      "ref": "f2d3c0e2db1b"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "0ce8bda2216c"
+    },
+    {
+      "from": 34,
+      "n": 35,
+      "ref": "ffe28d1a6e06"
+    },
+    {
+      "from": 35,
+      "n": 36,
+      "ref": "7fde8dffe241"
+    },
+    {
+      "from": 16,
+      "n": 37,
+      "ref": "377520bf714b",
+      "sameAs": 22
+    },
+    {
+      "from": 15,
+      "n": 38,
+      "ref": "167a92379c45"
+    },
+    {
+      "from": 15,
+      "n": 39,
+      "ref": "9cad3c6fbd1c"
+    },
+    {
+      "from": 15,
+      "n": 40,
+      "ref": "5a44b443bf69"
+    },
+    {
+      "from": 3,
+      "n": 41,
+      "ref": "13ebdcce58a5"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

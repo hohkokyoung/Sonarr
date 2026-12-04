@@ -1,0 +1,132 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "a5a9bf96b5e9",
+      "step": 4
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications",
+  "id": "shared-multiseasonpackspecification-getfolderseason",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "ff67cf838770",
+      "step": 1
+    },
+    {
+      "ref": "0dfb6c08b623",
+      "step": 2
+    },
+    {
+      "ref": "844fc79247bc",
+      "step": 6
+    },
+    {
+      "ref": "1752da9cc418",
+      "step": 7
+    }
+  ],
+  "name": "MultiSeasonPackSpecification.GetFolderSeason",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:1349",
+          "code": "number != -1",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:1342",
+          "code": "int.TryParse(normalized, out var number)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/Parser/Parser.cs:706",
+          "code": "seasonMatch.Success && seasonMatch.Groups[\"season\"].Success",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:88",
+          "code": "folderName.IsNotNullOrWhiteSpace()",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:84",
+          "code": "for (var depth = 0; depth < MaxFolderDepth && folder.IsNotNullOrWhiteSpace(); depth++)",
+          "kind": "loop"
+        }
+      ],
+      "exit": 1,
+      "name": "throws FormatException (src/NzbDrone.Core/Parser/Parser.cs:1354)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/MultiSeasonPackSpecification.cs:80",
+    "code": "private static int? GetFolderSeason(string path)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.EpisodeImport.Specifications.MultiSeasonPackSpecification.GetFolderSeason(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "fc72e88e128b"
+    },
+    {
+      "n": 2,
+      "ref": "33c1dd2ec696"
+    },
+    {
+      "n": 3,
+      "ref": "5fc4820e116a"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "02fd1af59b85"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "02f8ea44fc4f"
+    },
+    {
+      "from": 3,
+      "n": 6,
+      "ref": "b6d561e02f8e"
+    },
+    {
+      "n": 7,
+      "ref": "59676decd4f7"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

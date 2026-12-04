@@ -1,0 +1,82 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:55",
+    "code": "public void Handle(EpisodeInfoRefreshedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Tv",
+  "id": "handler-episoderefreshedservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [
+    {
+      "ref": "6a89d0efeb72",
+      "step": 2
+    },
+    {
+      "ref": "a47b2963cf8e",
+      "step": 4
+    },
+    {
+      "ref": "90085d95a0bd",
+      "step": 5
+    }
+  ],
+  "name": "EpisodeRefreshedService.Handle on NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:55",
+    "code": "public void Handle(EpisodeInfoRefreshedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Tv.EpisodeRefreshedService.Handle(NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "91ae73a0504d"
+    },
+    {
+      "n": 2,
+      "ref": "6903c06e045a"
+    },
+    {
+      "n": 3,
+      "ref": "7887ad5e44b8",
+      "sameAs": 1
+    },
+    {
+      "n": 4,
+      "ref": "cba3d53077e9"
+    },
+    {
+      "n": 5,
+      "ref": "ea6b96f70412"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

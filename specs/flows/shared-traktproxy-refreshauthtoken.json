@@ -1,0 +1,82 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Notifications/Trakt",
+  "id": "shared-traktproxy-refreshauthtoken",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "100d187a7073",
+      "step": 1
+    },
+    {
+      "ref": "3491cddf68aa",
+      "step": 2
+    },
+    {
+      "ref": "bb0e64cfc6fd",
+      "step": 4
+    }
+  ],
+  "name": "TraktProxy.RefreshAuthToken",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:75",
+    "code": "public TraktAuthRefreshResource RefreshAuthToken(string refreshToken)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Notifications.Trakt.TraktProxy.RefreshAuthToken(System.String)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "0bcd91d48fa8"
+    },
+    {
+      "n": 2,
+      "ref": "ba39313f5d23"
+    },
+    {
+      "n": 3,
+      "ref": "fc8e79d2c7f8"
+    },
+    {
+      "n": 4,
+      "ref": "faa1caecf115"
+    },
+    {
+      "n": 5,
+      "ref": "0667cc614592"
+    }
+  ],
+  "unknowns": [
+    {
+      "ref": "bee7778b5aca",
+      "step": 5
+    }
+  ],
+  "version": 8
+}

@@ -1,0 +1,52 @@
+{
+  "actor": {
+    "at": "src/NzbDrone.Core/Blocklisting/BlocklistService.cs:126",
+    "code": "public void Handle(DownloadFailedEvent message)",
+    "label": "certain",
+    "who": "system",
+    "why": "runs when NzbDrone.Core.Download.DownloadFailedEvent is sent"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Blocklisting",
+  "id": "handler-blocklistservice-handle",
+  "inputs": [],
+  "kind": "handler",
+  "links": [],
+  "name": "BlocklistService.Handle on NzbDrone.Core.Download.DownloadFailedEvent",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Blocklisting/BlocklistService.cs:126",
+    "code": "public void Handle(DownloadFailedEvent message)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Blocklisting.BlocklistService.Handle(NzbDrone.Core.Download.DownloadFailedEvent)",
+    "triggers": [
+      "NzbDrone.Core.Download.DownloadFailedEvent"
+    ],
+    "what": "handles NzbDrone.Core.Download.DownloadFailedEvent"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "db41c892b49b"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

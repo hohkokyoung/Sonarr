@@ -1,0 +1,140 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [
+    {
+      "ref": "e199768b226c"
+    }
+  ],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [
+    {
+      "ref": "89b46d0e40a0"
+    }
+  ],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Download/Clients/QBittorrent",
+  "id": "shared-qbittorrentproxyv1-addtorrentfromurl",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "6e9c61d9e64f",
+      "step": 1
+    },
+    {
+      "ref": "d3ec8baa86b7",
+      "step": 2
+    },
+    {
+      "ref": "ea601e9a6655",
+      "step": 3
+    },
+    {
+      "ref": "6e8615e81c7f",
+      "step": 4
+    },
+    {
+      "ref": "7c08cd1b2ee7",
+      "step": 5
+    },
+    {
+      "ref": "8491ce2fc815",
+      "step": 6
+    },
+    {
+      "ref": "85206d217c90",
+      "step": 7
+    },
+    {
+      "ref": "225d890d1d28",
+      "step": 8
+    },
+    {
+      "ref": "7517372508b2",
+      "step": 9
+    }
+  ],
+  "name": "QBittorrentProxyV1.AddTorrentFromUrl",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    },
+    {
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:158",
+          "code": "result == \"Fails.\"",
+          "kind": "if"
+        }
+      ],
+      "exit": 1,
+      "name": "throws DownloadClientException (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:160)",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:134",
+    "code": "public void AddTorrentFromUrl(string torrentUrl, TorrentSeedConfiguration seedConfiguration, QBittorrentSettings settings)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentProxyV1.AddTorrentFromUrl(System.String,NzbDrone.Core.Download.Clients.TorrentSeedConfiguration,NzbDrone.Core.Download.Clients.QBittorrent.QBittorrentSettings)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6ade01b8d1e2"
+    },
+    {
+      "n": 2,
+      "ref": "e895f6659f54"
+    },
+    {
+      "n": 3,
+      "ref": "763ab48a276a"
+    },
+    {
+      "n": 4,
+      "ref": "421ed9cfcc2e"
+    },
+    {
+      "n": 5,
+      "ref": "03e26fb3b53e"
+    },
+    {
+      "n": 6,
+      "ref": "04a107f8a0bf"
+    },
+    {
+      "n": 7,
+      "ref": "dbeb9cec6191"
+    },
+    {
+      "n": 8,
+      "ref": "51e9129e027f"
+    },
+    {
+      "n": 9,
+      "ref": "b699eca502ed"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

@@ -1,0 +1,85 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/DecisionEngine/Specifications",
+  "id": "shared-sameepisodesgrabspecification-issatisfiedby",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "3f52c9317c39",
+      "step": 6
+    },
+    {
+      "ref": "7ac6d1c87276",
+      "step": 7
+    }
+  ],
+  "name": "SameEpisodesGrabSpecification.IsSatisfiedBy",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:20",
+    "code": "public virtual DownloadSpecDecision IsSatisfiedBy(RemoteEpisode subject, ReleaseDecisionInformation information)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.Specifications.SameEpisodesGrabSpecification.IsSatisfiedBy(NzbDrone.Core.Parser.Model.RemoteEpisode,NzbDrone.Core.DecisionEngine.ReleaseDecisionInformation)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "6bfdae0cedae"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "1cdfecfa8de0"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "58b7340b7283"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "4125d6821237"
+    },
+    {
+      "from": 4,
+      "n": 5,
+      "ref": "fb53006c6b08"
+    },
+    {
+      "n": 6,
+      "ref": "7d189bdfcb1f"
+    },
+    {
+      "n": 7,
+      "ref": "118695893787"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

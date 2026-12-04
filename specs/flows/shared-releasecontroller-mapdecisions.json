@@ -1,0 +1,397 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/Sonarr.Api.V5/Release",
+  "id": "shared-releasecontroller-mapdecisions",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "adfb3acb7a23",
+      "step": 9
+    },
+    {
+      "ref": "bc8b3a87226b",
+      "step": 10
+    },
+    {
+      "ref": "edde429422fb",
+      "step": 13
+    },
+    {
+      "ref": "03774ef535e2",
+      "step": 14
+    },
+    {
+      "ref": "537bc98970fd",
+      "step": 15
+    },
+    {
+      "ref": "7790f569332b",
+      "step": 16
+    },
+    {
+      "ref": "abb13684bfb6",
+      "step": 17
+    },
+    {
+      "ref": "c79a922f7c01",
+      "step": 18
+    },
+    {
+      "ref": "2fc63ed257e1",
+      "step": 19
+    },
+    {
+      "ref": "c46dcb74903a",
+      "step": 20
+    },
+    {
+      "ref": "03e3a419fcda",
+      "step": 21
+    },
+    {
+      "ref": "350da7c2eda5",
+      "step": 22
+    },
+    {
+      "ref": "afba5ee3efbf",
+      "step": 23
+    },
+    {
+      "ref": "5a8121451545",
+      "step": 24
+    },
+    {
+      "ref": "d203e84b3d15",
+      "step": 25
+    },
+    {
+      "ref": "af4b8d2f73be",
+      "step": 26
+    },
+    {
+      "ref": "87a09aedfd38",
+      "step": 27
+    },
+    {
+      "ref": "04f0ba1a4988",
+      "step": 28
+    },
+    {
+      "ref": "59cbbdc48191",
+      "step": 29
+    },
+    {
+      "ref": "36f18ed3e89b",
+      "step": 30
+    },
+    {
+      "ref": "82db2499c16e",
+      "step": 34
+    },
+    {
+      "ref": "1a34739d3c83",
+      "step": 35
+    },
+    {
+      "ref": "ad2df7bc7b78",
+      "step": 39
+    },
+    {
+      "ref": "8ab742fb0c73",
+      "step": 40
+    },
+    {
+      "ref": "dd8f5a3812e6",
+      "step": 42
+    },
+    {
+      "ref": "2445ba2d77cb",
+      "step": 44
+    },
+    {
+      "ref": "f43f1773a10c",
+      "step": 49
+    }
+  ],
+  "name": "ReleaseController.MapDecisions",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/Sonarr.Api.V5/Release/ReleaseController.cs:273",
+    "code": "private List<ReleaseResource> MapDecisions(IEnumerable<DownloadDecision> decisions, List<EpisodeHistory> history)",
+    "point": "Sonarr.Api.V5|M:Sonarr.Api.V5.Release.ReleaseController.MapDecisions(System.Collections.Generic.IEnumerable{NzbDrone.Core.DecisionEngine.DownloadDecision},System.Collections.Generic.List{NzbDrone.Core.History.EpisodeHistory})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "1ea6d077df62"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "5e594c348937"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "4dd1779c57eb"
+    },
+    {
+      "from": 2,
+      "n": 4,
+      "ref": "fdd8bc91fb5a"
+    },
+    {
+      "from": 2,
+      "n": 5,
+      "ref": "e295a5b7e00e"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "d9969b942306"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "cb8863263ca7"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "6a8d6ed13712"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "3f7814f16b70"
+    },
+    {
+      "from": 8,
+      "n": 10,
+      "ref": "b1a2bd843d42"
+    },
+    {
+      "from": 8,
+      "n": 11,
+      "ref": "8d5e434fe2c7"
+    },
+    {
+      "from": 11,
+      "n": 12,
+      "ref": "a74f26d49f60"
+    },
+    {
+      "from": 12,
+      "n": 13,
+      "ref": "57340c5c9c3d"
+    },
+    {
+      "from": 12,
+      "n": 14,
+      "ref": "2cec8926c101"
+    },
+    {
+      "from": 12,
+      "n": 15,
+      "ref": "956db732549c"
+    },
+    {
+      "from": 12,
+      "n": 16,
+      "ref": "67740991ec5d"
+    },
+    {
+      "from": 12,
+      "n": 17,
+      "ref": "6740b7de2802"
+    },
+    {
+      "from": 12,
+      "n": 18,
+      "ref": "777552aa0bc3"
+    },
+    {
+      "from": 12,
+      "n": 19,
+      "ref": "1af7270674cd"
+    },
+    {
+      "from": 12,
+      "n": 20,
+      "ref": "a12b371da5b1"
+    },
+    {
+      "from": 12,
+      "n": 21,
+      "ref": "883842bb3333"
+    },
+    {
+      "from": 12,
+      "n": 22,
+      "ref": "26fa530723d1"
+    },
+    {
+      "from": 12,
+      "n": 23,
+      "ref": "d62bb2f48760"
+    },
+    {
+      "from": 12,
+      "n": 24,
+      "ref": "fb12b05938c1"
+    },
+    {
+      "from": 12,
+      "n": 25,
+      "ref": "f3a3f499ab3f"
+    },
+    {
+      "from": 12,
+      "n": 26,
+      "ref": "e22ad8dc9032"
+    },
+    {
+      "from": 12,
+      "n": 27,
+      "ref": "8bd536b8a516"
+    },
+    {
+      "from": 12,
+      "n": 28,
+      "ref": "7120fbd80163"
+    },
+    {
+      "from": 12,
+      "n": 29,
+      "ref": "29284a57fb03"
+    },
+    {
+      "from": 12,
+      "n": 30,
+      "ref": "7b30613fea67"
+    },
+    {
+      "backTo": 12,
+      "from": 12,
+      "n": 31,
+      "ref": "a6109dfbacd0"
+    },
+    {
+      "from": 8,
+      "n": 32,
+      "ref": "3d0384f52087"
+    },
+    {
+      "from": 2,
+      "n": 33,
+      "ref": "cba3207e7f36"
+    },
+    {
+      "from": 33,
+      "n": 34,
+      "ref": "6f0b50154a56"
+    },
+    {
+      "from": 33,
+      "n": 35,
+      "ref": "94915c31ce15"
+    },
+    {
+      "from": 1,
+      "n": 36,
+      "ref": "01c0d12d0d03"
+    },
+    {
+      "from": 36,
+      "n": 37,
+      "ref": "878040b1dfa5"
+    },
+    {
+      "n": 38,
+      "ref": "5ee8bfabce9c"
+    },
+    {
+      "from": 38,
+      "n": 39,
+      "ref": "31fb7cd297f6"
+    },
+    {
+      "from": 38,
+      "n": 40,
+      "ref": "2925ea5a6ec2"
+    },
+    {
+      "from": 38,
+      "n": 41,
+      "ref": "0900a684e642"
+    },
+    {
+      "from": 41,
+      "n": 42,
+      "ref": "2997c20291fc"
+    },
+    {
+      "from": 41,
+      "n": 43,
+      "ref": "bec2c2023e72"
+    },
+    {
+      "from": 43,
+      "n": 44,
+      "ref": "446cffeb7a05"
+    },
+    {
+      "from": 38,
+      "n": 45,
+      "ref": "67773c042c48",
+      "sameAs": 41
+    },
+    {
+      "from": 38,
+      "n": 46,
+      "ref": "d8764fcbbfb2"
+    },
+    {
+      "from": 46,
+      "n": 47,
+      "ref": "9d87617ce429",
+      "sameAs": 43
+    },
+    {
+      "n": 48,
+      "ref": "71391e9d9bde"
+    },
+    {
+      "n": 49,
+      "ref": "119f21cc9f74"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

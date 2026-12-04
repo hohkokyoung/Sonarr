@@ -1,0 +1,67 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/MediaFiles",
+  "id": "shared-mediafileattributeservice-setfolderlastwritetime",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "5bcf034c658d",
+      "step": 2
+    },
+    {
+      "ref": "462fba93b31e",
+      "step": 3
+    }
+  ],
+  "name": "MediaFileAttributeService.SetFolderLastWriteTime",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:69",
+    "code": "public void SetFolderLastWriteTime(string path, DateTime time)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.MediaFiles.MediaFileAttributeService.SetFolderLastWriteTime(System.String,System.DateTime)",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "9adf2103e430"
+    },
+    {
+      "from": 1,
+      "n": 2,
+      "ref": "935ca7ce1de3"
+    },
+    {
+      "from": 1,
+      "n": 3,
+      "ref": "576e5ec4453e"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}

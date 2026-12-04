@@ -1,0 +1,148 @@
+{
+  "actor": {
+    "label": "certain",
+    "who": "the flow that continues here",
+    "why": "shared code: it runs as part of each flow that links to it"
+  },
+  "checks": [],
+  "contract": "flows",
+  "displayOnly": [],
+  "exits": [],
+  "guesses": [],
+  "handled": [],
+  "home": "src/NzbDrone.Core/Datastore",
+  "id": "shared-basicrepository-delete-2",
+  "inputs": [],
+  "kind": "shared",
+  "links": [
+    {
+      "ref": "2ecd66c707f9",
+      "step": 1
+    },
+    {
+      "ref": "44f94c6316bf",
+      "step": 14
+    },
+    {
+      "ref": "493366589311",
+      "step": 16
+    },
+    {
+      "ref": "588c5f8c9bc2",
+      "step": 18
+    }
+  ],
+  "name": "BasicRepository.Delete",
+  "scenarios": [
+    {
+      "conditions": [],
+      "name": "main path: no early exit taken",
+      "testedBy": {
+        "measured": false,
+        "why": "no coverage run yet (`stangent tests coverage`)"
+      }
+    }
+  ],
+  "settings": {
+    "depth": 8,
+    "hubCallers": 10
+  },
+  "start": {
+    "at": "src/NzbDrone.Core/Datastore/BasicRepository.cs:276",
+    "code": "protected void Delete(Expression<Func<TModel, bool>> where)",
+    "point": "Sonarr.Core|M:NzbDrone.Core.Datastore.BasicRepository`1.Delete(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}})",
+    "triggers": [],
+    "what": "shared code, walked once for the flows that continue into it"
+  },
+  "steps": [
+    {
+      "n": 1,
+      "ref": "aab9dfeb4942"
+    },
+    {
+      "n": 2,
+      "ref": "c725873e444b"
+    },
+    {
+      "from": 2,
+      "n": 3,
+      "ref": "8fac9698e0c2"
+    },
+    {
+      "from": 3,
+      "n": 4,
+      "ref": "f339a5a29b49"
+    },
+    {
+      "from": 3,
+      "n": 5,
+      "ref": "77e02a67d2e7"
+    },
+    {
+      "from": 5,
+      "n": 6,
+      "ref": "face7910d540"
+    },
+    {
+      "from": 6,
+      "n": 7,
+      "ref": "39bbd2093fc5"
+    },
+    {
+      "from": 7,
+      "n": 8,
+      "ref": "7ee9781e93ea"
+    },
+    {
+      "from": 8,
+      "n": 9,
+      "ref": "d3de68f61e09"
+    },
+    {
+      "from": 9,
+      "n": 10,
+      "ref": "de232ba0cdba"
+    },
+    {
+      "from": 9,
+      "n": 11,
+      "ref": "f33bb84fc8f1"
+    },
+    {
+      "from": 9,
+      "n": 12,
+      "ref": "d4bb1a94d458"
+    },
+    {
+      "from": 9,
+      "n": 13,
+      "ref": "eb3c061fd8cc"
+    },
+    {
+      "from": 6,
+      "n": 14,
+      "ref": "289b90a0765d"
+    },
+    {
+      "from": 3,
+      "n": 15,
+      "ref": "4489483fd031"
+    },
+    {
+      "from": 2,
+      "n": 16,
+      "ref": "bb1758817e6c"
+    },
+    {
+      "from": 2,
+      "n": 17,
+      "ref": "5b972f4246b4"
+    },
+    {
+      "n": 18,
+      "ref": "982ee01a1e4f"
+    }
+  ],
+  "unknowns": [],
+  "version": 8
+}
