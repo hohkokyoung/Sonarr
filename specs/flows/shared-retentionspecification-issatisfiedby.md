@@ -10,9 +10,10 @@
 ## Steps
 
 - `0e558eae` calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:26`)
-- `c30e5d5b` calls DownloadSpecDecision.Reject, only if `subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35`)
-- `e5d212da` calls DownloadSpecDecision.Reject, only if `retention > 0 && age > retention` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:42`)
-- `54b1fe06` calls DownloadSpecDecision.Accept, only if `retention > 0 && age > retention` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45`)
+- `54b1fe06` calls DownloadSpecDecision.Accept, only if `age < 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35`)
+- `c30e5d5b` calls DownloadSpecDecision.Reject, only if `subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:41`)
+- `e5d212da` calls DownloadSpecDecision.Reject, only if `retention > 0 && age > retention` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:48`)
+- `e13e1ee7` calls DownloadSpecDecision.Accept, only if `retention > 0 && age > retention` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:51`)
 
 ## Scenarios
 
@@ -21,6 +22,7 @@
 ## Links
 
 - Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:26) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
-- Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
-- Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:42) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
-- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
+- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
+- Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:41) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
+- Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:48) → [`shared-downloadspecdecision-reject`](shared-downloadspecdecision-reject.md)
+- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:51) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
