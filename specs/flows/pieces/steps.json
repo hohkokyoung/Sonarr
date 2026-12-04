@@ -29123,6 +29123,40 @@
       "point": "ts|frontend/src/Utilities/String/translate.ts#translate",
       "what": "calls translate"
     },
+    "1d0e3af3b82f": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:51",
+      "code": "return DownloadSpecDecision.Accept();",
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45",
+          "code": "retention > 0 && age > retention",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:38",
+          "code": "subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
+          "code": "age < 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
+          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
+          "kind": "unless"
+        }
+      ],
+      "end": {
+        "detail": "DownloadSpecDecision.Accept: shared code used by 40 places",
+        "kind": "hub"
+      },
+      "kind": "call",
+      "label": "certain",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Accept",
+      "what": "calls DownloadSpecDecision.Accept"
+    },
     "1d118b011b86": {
       "at": "src/NzbDrone.Common/Http/HttpClient.cs:230",
       "code": "var cookieHeaders = response.GetCookieHeaders();",
@@ -78059,35 +78093,6 @@
       "point": "ts|frontend/src/Utilities/String/translate.ts#translate",
       "what": "calls translate"
     },
-    "50b95f6c94f4": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45",
-      "code": "return DownloadSpecDecision.Accept();",
-      "conditions": [
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:39",
-          "code": "retention > 0 && age > retention",
-          "kind": "unless"
-        },
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
-          "code": "subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)",
-          "kind": "unless"
-        },
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
-          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
-          "kind": "unless"
-        }
-      ],
-      "end": {
-        "detail": "DownloadSpecDecision.Accept: shared code used by 40 places",
-        "kind": "hub"
-      },
-      "kind": "call",
-      "label": "certain",
-      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Accept",
-      "what": "calls DownloadSpecDecision.Accept"
-    },
     "50bbc6e31729": {
       "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:81",
       "code": "var filesRequest = GetRequestBuilder(settings, \"api/downloads/\" + downloadItem.Infohash + \"/files\");",
@@ -87318,35 +87323,6 @@
       "point": "Sonarr.Core|M:NzbDrone.Core.Download.Clients.Hadouken.Hadouken.AddFromTorrentFile(NzbDrone.Core.Parser.Model.RemoteEpisode,System.String,System.String,System.Byte[])",
       "reason": "one of 13: Aria2.AddFromTorrentFile, TorrentBlackhole.AddFromTorrentFile, Deluge.AddFromTorrentFile, TorrentDownloadStation.AddFromTorrentFile, Flood.AddFromTorrentFile, TorrentFreeboxDownload.AddFromTorrentFile, Hadouken.AddFromTorrentFile, QBittorrent.AddFromTorrentFile, RQBit.AddFromTorrentFile, RTorrent.AddFromTorrentFile, TransmissionBase.AddFromTorrentFile, TriblerDownloadClient.AddFromTorrentFile, UTorrent.AddFromTorrentFile; which one runs depends on the TorrentClientBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here",
       "what": "calls Hadouken.AddFromTorrentFile"
-    },
-    "5abc1cd8ca0b": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:42",
-      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Older than the retention you set\");",
-      "conditions": [
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:39",
-          "code": "retention > 0 && age > retention",
-          "kind": "if"
-        },
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
-          "code": "subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)",
-          "kind": "unless"
-        },
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
-          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
-          "kind": "unless"
-        }
-      ],
-      "end": {
-        "detail": "DownloadSpecDecision.Reject: shared code used by 33 places",
-        "kind": "hub"
-      },
-      "kind": "call",
-      "label": "certain",
-      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Reject(NzbDrone.Core.DecisionEngine.DownloadRejectionReason,System.String)",
-      "what": "calls DownloadSpecDecision.Reject"
     },
     "5abebcecd26d": {
       "at": "src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:216",
@@ -144688,6 +144664,30 @@
       "point": "Sonarr.Api.V5|M:Sonarr.Api.V5.Queue.QueueResourceMapper.ToResource(System.Collections.Generic.IEnumerable{NzbDrone.Core.Queue.Queue},System.Boolean,System.Boolean)",
       "what": "calls QueueResourceMapper.ToResource"
     },
+    "97fc600c38ac": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35",
+      "code": "return DownloadSpecDecision.Accept();",
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
+          "code": "age < 0",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
+          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
+          "kind": "unless"
+        }
+      ],
+      "end": {
+        "detail": "DownloadSpecDecision.Accept: shared code used by 40 places",
+        "kind": "hub"
+      },
+      "kind": "call",
+      "label": "certain",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Accept",
+      "what": "calls DownloadSpecDecision.Accept"
+    },
     "97fde6509a46": {
       "at": "src/NzbDrone.Mono/Disk/DiskProvider.cs:347",
       "code": "base.CopyFileInternal(source, destination);",
@@ -162729,6 +162729,40 @@
       "label": "certain",
       "point": "Sonarr.Core|M:NzbDrone.Core.Indexers.TorrentRss.TorrentRssParserFactory.DetectParserSettings(NzbDrone.Core.Indexers.TorrentRss.TorrentRssIndexerSettings)",
       "what": "calls TorrentRssParserFactory.DetectParserSettings"
+    },
+    "abb3404b0f40": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:48",
+      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Older than the retention you set\");",
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45",
+          "code": "retention > 0 && age > retention",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:38",
+          "code": "subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
+          "code": "age < 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
+          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
+          "kind": "unless"
+        }
+      ],
+      "end": {
+        "detail": "DownloadSpecDecision.Reject: shared code used by 33 places",
+        "kind": "hub"
+      },
+      "kind": "call",
+      "label": "certain",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Reject(NzbDrone.Core.DecisionEngine.DownloadRejectionReason,System.String)",
+      "what": "calls DownloadSpecDecision.Reject"
     },
     "abb35ec2f34c": {
       "at": "frontend/src/Series/Details/SeriesDetails.tsx:382",
@@ -216878,30 +216912,6 @@
       "point": "Sonarr.Core|M:NzbDrone.Core.ImportLists.Sonarr.SonarrV3Proxy.Execute``1(System.String,NzbDrone.Core.ImportLists.Sonarr.SonarrSettings)",
       "what": "calls SonarrV3Proxy.Execute"
     },
-    "e33159fe79a4": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35",
-      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Published in the future\");",
-      "conditions": [
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
-          "code": "subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)",
-          "kind": "if"
-        },
-        {
-          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
-          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
-          "kind": "unless"
-        }
-      ],
-      "end": {
-        "detail": "DownloadSpecDecision.Reject: shared code used by 33 places",
-        "kind": "hub"
-      },
-      "kind": "call",
-      "label": "certain",
-      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Reject(NzbDrone.Core.DecisionEngine.DownloadRejectionReason,System.String)",
-      "what": "calls DownloadSpecDecision.Reject"
-    },
     "e331749cc318": {
       "at": "src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:39",
       "code": "Notify(Settings, header, message.Message);",
@@ -218297,6 +218307,35 @@
       "kind": "database",
       "label": "certain",
       "what": "reads QualityDefinitions"
+    },
+    "e4cfb8ea3c3b": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:41",
+      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Published in the future\");",
+      "conditions": [
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:38",
+          "code": "subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1)",
+          "kind": "if"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:32",
+          "code": "age < 0",
+          "kind": "unless"
+        },
+        {
+          "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:23",
+          "code": "subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet",
+          "kind": "unless"
+        }
+      ],
+      "end": {
+        "detail": "DownloadSpecDecision.Reject: shared code used by 33 places",
+        "kind": "hub"
+      },
+      "kind": "call",
+      "label": "certain",
+      "point": "Sonarr.Core|M:NzbDrone.Core.DecisionEngine.DownloadSpecDecision.Reject(NzbDrone.Core.DecisionEngine.DownloadRejectionReason,System.String)",
+      "what": "calls DownloadSpecDecision.Reject"
     },
     "e4d35d1e57b0": {
       "at": "src/NzbDrone.Core/Organizer/FileNameBuilder.cs:214",
