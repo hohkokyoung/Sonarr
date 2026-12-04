@@ -33,7 +33,7 @@ namespace NzbDrone.Core.DecisionEngine.Specifications
             if (retention > 0 && age > retention)
             {
                 _logger.Debug("Report age: {0} rejected by user's retention limit", age);
-                return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, "Older than configured retention");
+                return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, "Older than the retention you set");
             }
 
             return DownloadSpecDecision.Accept();
