@@ -29,6 +29,12 @@ namespace NzbDrone.Core.DecisionEngine.Specifications
             var age = subject.Release.Age;
             var retention = _configService.Retention;
 
+            if (subject.Release.PublishDate > System.DateTime.UtcNow.AddDays(1))
+            {
+                _logger.Debug("Report publish date is in the future: {0}", subject.Release.PublishDate);
+                return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, "Published in the future");
+            }
+
             _logger.Debug("Checking if report meets retention requirements. {0}", age);
             if (retention > 0 && age > retention)
             {
