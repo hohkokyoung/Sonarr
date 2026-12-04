@@ -17,27 +17,27 @@
   "links": [
     {
       "ref": "402ab5e8f0bd",
-      "step": 2
+      "step": "a4e02991"
     },
     {
       "ref": "29fb5dd0c924",
-      "step": 3
+      "step": "ccc8444e"
     },
     {
       "ref": "40d3b5cf38bb",
-      "step": 6
+      "step": "2701bbf8"
     },
     {
       "ref": "39a656ff6a89",
-      "step": 7
+      "step": "eae6e3b3"
     },
     {
       "ref": "72722ba087ca",
-      "step": 8
+      "step": "f1704970"
     },
     {
       "ref": "d420848cdb8a",
-      "step": 9
+      "step": "96988f86"
     }
   ],
   "name": "ProtocolSpecification.IsSatisfiedBy",
@@ -64,47 +64,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c4647434",
       "ref": "cf36a2c7b688"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "c4647434",
+      "id": "a4e02991",
       "ref": "cecbf8c2064a"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "c4647434",
+      "id": "ccc8444e",
       "ref": "82c4ed590c10"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "c4647434",
+      "id": "bb5347f2",
       "ref": "cf6ccd0da3be"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "bb5347f2",
+      "id": "82fff1c7",
       "ref": "ce30f7080b49"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "bb5347f2",
+      "id": "2701bbf8",
       "ref": "cca7bccf89a2"
     },
     {
-      "n": 7,
+      "id": "eae6e3b3",
       "ref": "b6862609595a"
     },
     {
-      "n": 8,
+      "id": "f1704970",
       "ref": "584a0ac5cd16"
     },
     {
-      "n": 9,
+      "id": "96988f86",
       "ref": "a3cc89a1d522"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

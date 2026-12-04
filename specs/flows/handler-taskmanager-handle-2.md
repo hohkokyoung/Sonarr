@@ -10,10 +10,10 @@
 
 ## Steps
 
-- 1. reads ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:211`)
-- 2. calls ScheduledTaskRepository.SetLastExecutionTime, only if `scheduledTask != null && message.Command.Body.UpdateScheduledTask` (`src/NzbDrone.Core/Jobs/TaskManager.cs:220`)
-  - 3. saves ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/ScheduledTaskRepository.cs:35`)
-- 4. calls ICached.Find, only if `scheduledTask != null && message.Command.Body.UpdateScheduledTask` — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:222`)
+- `414ee3ec` reads ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:211`)
+- `b5f2a35a` calls ScheduledTaskRepository.SetLastExecutionTime, only if `scheduledTask != null && message.Command.Body.UpdateScheduledTask` (`src/NzbDrone.Core/Jobs/TaskManager.cs:220`)
+  - `13e94d13` saves ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/ScheduledTaskRepository.cs:35`)
+- `cb295f44` calls ICached.Find, only if `scheduledTask != null && message.Command.Body.UpdateScheduledTask` — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:222`)
 
 ## Scenarios
 

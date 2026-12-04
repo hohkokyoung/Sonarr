@@ -9,18 +9,18 @@
 
 ## Can't be followed
 
-- ❓ step 7: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
+- ❓ step `b2ab70bd`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
-- 2. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
-- 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
-- 4. calls RQbitProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
-- 5. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:157`)
-- 6. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
-- 7. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
-- 8. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `httpResponse.StatusCode != HttpStatusCode.OK` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:165`)
+- `1596a361` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
+- `425a1375` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
+- `7586eed7` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
+- `ea7a384f` calls RQbitProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:156`)
+- `1f099f47` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:157`)
+- `36c0bbae` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
+- `b2ab70bd` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
+- `1131ad7e` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `httpResponse.StatusCode != HttpStatusCode.OK` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:165`)
 
 ## Scenarios
 

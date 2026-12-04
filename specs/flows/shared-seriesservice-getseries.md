@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:77`)
+- `365bd5fd` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:77`)
 
 ## Scenarios
 

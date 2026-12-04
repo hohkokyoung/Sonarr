@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "456e2e264eca",
-      "step": 1
+      "step": "af3badd5"
     },
     {
       "ref": "e5f54ae2c745",
-      "step": 2
+      "step": "37c5800e"
     },
     {
       "ref": "49339224279b",
-      "step": 5
+      "step": "ac34b33a"
     },
     {
       "ref": "83199c916a20",
-      "step": 6
+      "step": "af062b0b"
     },
     {
       "ref": "45a9fe5d959a",
-      "step": 7
+      "step": "68ca7145"
     }
   ],
   "name": "ProperSpecification.IsSatisfiedBy",
@@ -60,35 +60,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "af3badd5",
       "ref": "e0de83e54b57"
     },
     {
-      "n": 2,
+      "id": "37c5800e",
       "ref": "e428ae122a37"
     },
     {
-      "n": 3,
+      "id": "a1d43245",
       "ref": "8bc3488aa0a7"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "a1d43245",
+      "id": "bcaf5103",
       "ref": "7192cb6035f9"
     },
     {
-      "n": 5,
+      "id": "ac34b33a",
       "ref": "e8907c89aac6"
     },
     {
-      "n": 6,
+      "id": "af062b0b",
       "ref": "20f7fe0b2ae6"
     },
     {
-      "n": 7,
+      "id": "68ca7145",
       "ref": "9e2a3ec87cbb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

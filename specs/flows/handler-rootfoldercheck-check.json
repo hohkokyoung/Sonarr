@@ -19,47 +19,47 @@
   "links": [
     {
       "ref": "b0af0d6b522f",
-      "step": 3
+      "step": "29ab03bc"
     },
     {
       "ref": "a4c25d1e2815",
-      "step": 5
+      "step": "90f2dc0d"
     },
     {
       "ref": "5e5c220a6824",
-      "step": 6
+      "step": "9b9015de"
     },
     {
       "ref": "6b57aca561b2",
-      "step": 7
+      "step": "6a3fdb55"
     },
     {
       "ref": "eab408fe553e",
-      "step": 8
+      "step": "ab800c71"
     },
     {
       "ref": "6ff944bb2f4d",
-      "step": 9
+      "step": "2e8dfc2d"
     },
     {
       "ref": "9c198d97de54",
-      "step": 11
+      "step": "b752eae3"
     },
     {
       "ref": "8523cf486bac",
-      "step": 12
+      "step": "0bab8de3"
     },
     {
       "ref": "8381efccf465",
-      "step": 13
+      "step": "73d5132a"
     },
     {
       "ref": "d9f0accd462f",
-      "step": 14
+      "step": "763f6725"
     },
     {
       "ref": "3959fff1b8eb",
-      "step": 15
+      "step": "f4e78900"
     }
   ],
   "name": "RootFolderCheck.Check on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
@@ -91,72 +91,72 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "35b863fe",
       "ref": "3d4a402ee2ed"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "35b863fe",
+      "id": "dd8821f8",
       "ref": "de6c748d3d95"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "dd8821f8",
+      "id": "29ab03bc",
       "ref": "db865afafe9b"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "dd8821f8",
+      "id": "35b121f7",
       "ref": "5572c1c1881d"
     },
     {
-      "n": 5,
+      "id": "90f2dc0d",
       "ref": "276799dadd0b"
     },
     {
-      "n": 6,
+      "id": "9b9015de",
       "ref": "72bc481658d5"
     },
     {
-      "n": 7,
+      "id": "6a3fdb55",
       "ref": "6a58db46abe8"
     },
     {
-      "n": 8,
+      "id": "ab800c71",
       "ref": "9ead64c2eafc"
     },
     {
-      "n": 9,
+      "id": "2e8dfc2d",
       "ref": "f6bb427e3ae3"
     },
     {
-      "n": 10,
+      "id": "60934677",
       "ref": "f33cb414e191"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "60934677",
+      "id": "b752eae3",
       "ref": "c52c61e12760"
     },
     {
-      "from": 10,
-      "n": 12,
+      "from": "60934677",
+      "id": "0bab8de3",
       "ref": "f3690ca24de5"
     },
     {
-      "from": 10,
-      "n": 13,
+      "from": "60934677",
+      "id": "73d5132a",
       "ref": "3ff0bb2dea16"
     },
     {
-      "n": 14,
+      "id": "763f6725",
       "ref": "916a35637326"
     },
     {
-      "n": 15,
+      "id": "f4e78900",
       "ref": "8ac49197d174"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

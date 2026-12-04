@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:235`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 16–22 in [`part-9c131238f550`](pieces/part-9c131238f550.md); each part lists their guesses and links too
+- **Shared steps:** under `66b6f2f7` in [`part-8bf5bf20`](pieces/part-8bf5bf20.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 18: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
+- ❓ step `d4f6b599`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
 
 ## Checks
 
@@ -19,53 +19,53 @@
 
 ## Steps
 
-- 1. calls DiskStationProxyBase.GenerateInfoCacheKey, only if `api == DiskStationApi.Info` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:242`)
-- 2. calls ICached.Find, only if `api == DiskStationApi.Info` is false (an earlier guard) — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:243`)
-- 3. calls DiskStationProxyBase.UpdateApiInfo, only if `info == null` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:247`)
-  - 4. calls DiskStationProxyBase.BuildRequest (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:217`)
-    - 5. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:159`)
-    - 6. calls ICached.Get, only if `_apiType == DiskStationApi.DownloadStation2Task` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
-    - 7. calls HttpRequestBuilder.AddQueryParam, only if `_apiType == DiskStationApi.DownloadStation2Task` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
-    - 8. calls DiskStationProxyBase.AuthenticateClient, only if `_sessionCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
-      - 9. calls DiskStationProxyBase.GetApiInfo — goes back to the start (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:133`)
-      - 10. calls DiskStationProxyBase.BuildRequest — goes back to step 4 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:135`)
-      - 11. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:136`)
-      - 12. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:137`)
-      - 13. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:138`)
-      - 14. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:139`)
-      - 15. calls DiskStationProxyBase.ProcessRequest (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:141`)
-        - steps 16–22: the same in other flows, written once in [`part-9c131238f550`](pieces/part-9c131238f550.md), where step 1 is step 16 here
-    - 23. calls DiskStationProxyBase.GenerateSessionCacheKey, only if `_apiType == DiskStationApi.DownloadStation2Task` — as in step 22 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
-    - 24. calls ICached.Get, only if `_apiType == DiskStationApi.DownloadStation2Task` is false — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
-    - 25. calls HttpRequestBuilder.AddFormParameter, only if `_apiType == DiskStationApi.DownloadStation2Task` is false — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
-    - 26. calls DiskStationProxyBase.AuthenticateClient, only if `_sessionCache.Get` finds nothing stored for the key — as in step 8 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
-    - 27. calls DiskStationProxyBase.GenerateSessionCacheKey, only if `_apiType == DiskStationApi.DownloadStation2Task` is false — as in step 22 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
-    - 28. calls HttpRequestBuilder.AddFormParameter, only if `httpVerb == HttpMethod.Post` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:185`)
-    - 29. calls HttpRequestBuilder.AddFormParameter, only if `httpVerb == HttpMethod.Post` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:186`)
-    - 30. calls HttpRequestBuilder.AddFormParameter, only if `httpVerb == HttpMethod.Post` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:187`)
-    - 31. calls ICached.Get, only if `apiInfo.NeedsAuthentication` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
-    - 32. calls HttpRequestBuilder.AddQueryParam, only if `apiInfo.NeedsAuthentication` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
-    - 33. calls DiskStationProxyBase.AuthenticateClient, only if `_sessionCache.Get` finds nothing stored for the key — as in step 8 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
-    - 34. calls DiskStationProxyBase.GenerateSessionCacheKey, only if `apiInfo.NeedsAuthentication` — as in step 22 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
-    - 35. calls HttpRequestBuilder.AddQueryParam, only if `httpVerb == HttpMethod.Post` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:196`)
-    - 36. calls HttpRequestBuilder.AddQueryParam, only if `httpVerb == HttpMethod.Post` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:197`)
-    - 37. calls HttpRequestBuilder.AddQueryParam, only if `httpVerb == HttpMethod.Post` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:198`)
-  - 38. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:218`)
-  - 39. calls DiskStationProxyBase.ProcessRequest — as in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:220`)
-  - 40. calls ICached.Set, only if `apis.ContainsKey(data.Key)` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:230`)
-  - 41. calls DiskStationProxyBase.GenerateInfoCacheKey, only if `apis.ContainsKey(data.Key)` — as in step 1 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:230`)
-- 42. calls ICached.Find, only if `info == null` — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:248`)
+- `bb45a739` calls DiskStationProxyBase.GenerateInfoCacheKey, only if `api == DiskStationApi.Info` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:242`)
+- `d145b918` calls ICached.Find, only if `api == DiskStationApi.Info` is false (an earlier guard) — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:243`)
+- `b7193ad7` calls DiskStationProxyBase.UpdateApiInfo, only if `info == null` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:247`)
+  - `68bd46eb` calls DiskStationProxyBase.BuildRequest (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:217`)
+    - `0c940ec8` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:159`)
+    - `d3c7dbe4` calls ICached.Get, only if `_apiType == DiskStationApi.DownloadStation2Task` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
+    - `3080ea59` calls HttpRequestBuilder.AddQueryParam, only if `_apiType == DiskStationApi.DownloadStation2Task` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
+    - `072d1ff0` calls DiskStationProxyBase.AuthenticateClient, only if `_sessionCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
+      - `760736fa` calls DiskStationProxyBase.GetApiInfo — goes back to the start (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:133`)
+      - `4fe5564e` calls DiskStationProxyBase.BuildRequest — goes back to step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:135`)
+      - `972a7da8` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:136`)
+      - `18e6b72c` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:137`)
+      - `422cbe49` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:138`)
+      - `f09132d0` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:139`)
+      - `66b6f2f7` calls DiskStationProxyBase.ProcessRequest (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:141`)
+        - the steps under `66b6f2f7` are the same in other flows, written once in [`part-8bf5bf20`](pieces/part-8bf5bf20.md)
+    - `412eef22` calls DiskStationProxyBase.GenerateSessionCacheKey, only if `_apiType == DiskStationApi.DownloadStation2Task` — as in step `d43acf30` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:177`)
+    - `9134cf19` calls ICached.Get, only if `_apiType == DiskStationApi.DownloadStation2Task` is false — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
+    - `2b15f05c` calls HttpRequestBuilder.AddFormParameter, only if `_apiType == DiskStationApi.DownloadStation2Task` is false — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
+    - `d94b93cc` calls DiskStationProxyBase.AuthenticateClient, only if `_sessionCache.Get` finds nothing stored for the key — as in step `072d1ff0` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
+    - `ce2fd8ff` calls DiskStationProxyBase.GenerateSessionCacheKey, only if `_apiType == DiskStationApi.DownloadStation2Task` is false — as in step `d43acf30` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:181`)
+    - `a0f94ea2` calls HttpRequestBuilder.AddFormParameter, only if `httpVerb == HttpMethod.Post` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:185`)
+    - `579574bb` calls HttpRequestBuilder.AddFormParameter, only if `httpVerb == HttpMethod.Post` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:186`)
+    - `d7918662` calls HttpRequestBuilder.AddFormParameter, only if `httpVerb == HttpMethod.Post` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:187`)
+    - `9f2ac9ff` calls ICached.Get, only if `apiInfo.NeedsAuthentication` — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
+    - `5ad54259` calls HttpRequestBuilder.AddQueryParam, only if `apiInfo.NeedsAuthentication` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
+    - `4b5ffb80` calls DiskStationProxyBase.AuthenticateClient, only if `_sessionCache.Get` finds nothing stored for the key — as in step `072d1ff0` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
+    - `4ae2240c` calls DiskStationProxyBase.GenerateSessionCacheKey, only if `apiInfo.NeedsAuthentication` — as in step `d43acf30` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:193`)
+    - `dcf8c9fe` calls HttpRequestBuilder.AddQueryParam, only if `httpVerb == HttpMethod.Post` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:196`)
+    - `13d6f88b` calls HttpRequestBuilder.AddQueryParam, only if `httpVerb == HttpMethod.Post` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:197`)
+    - `b1db81cf` calls HttpRequestBuilder.AddQueryParam, only if `httpVerb == HttpMethod.Post` is false — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:198`)
+  - `1dd97d15` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:218`)
+  - `e1323523` calls DiskStationProxyBase.ProcessRequest — as in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:220`)
+  - `b965c347` calls ICached.Set, only if `apis.ContainsKey(data.Key)` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:230`)
+  - `cd17ef70` calls DiskStationProxyBase.GenerateInfoCacheKey, only if `apis.ContainsKey(data.Key)` — as in step `bb45a739` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:230`)
+- `415eff14` calls ICached.Find, only if `info == null` — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:248`)
 
 ## Early exits
 
 - throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
-- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step 4 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
-- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
-- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step 15 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
+- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
+- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
+- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
 
 ## Scenarios
 

@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "c48646154718",
-      "step": 1
+      "step": "560088ee"
     },
     {
       "ref": "1601d554463b",
-      "step": 2
+      "step": "fda99412"
     }
   ],
   "handled": [],
@@ -48,21 +48,21 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "560088ee",
       "ref": "5e1005416168"
     },
     {
-      "n": 2,
+      "id": "fda99412",
       "ref": "3eeaa92fe50f"
     },
     {
-      "backTo": 0,
-      "from": 2,
-      "n": 3,
+      "backTo": "start",
+      "from": "fda99412",
+      "id": "75559e75",
       "ref": "9f601aa18f1c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

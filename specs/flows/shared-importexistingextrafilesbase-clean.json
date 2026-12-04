@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "86c3a7501d3f",
-      "step": 5
+      "step": "cfa524f0"
     }
   ],
   "name": "ImportExistingExtraFilesBase.Clean",
@@ -44,33 +44,33 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "11a060f2",
       "ref": "e1a8a6bdfb63"
     },
     {
-      "n": 2,
+      "id": "80854d79",
       "ref": "20154594c529"
     },
     {
-      "n": 3,
+      "id": "daf682da",
       "ref": "1cc48d0aba42"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "daf682da",
+      "id": "01e260c3",
       "ref": "d38ccc6787fb"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "01e260c3",
+      "id": "cfa524f0",
       "ref": "62ff4b049799"
     },
     {
-      "n": 6,
+      "id": "173154d1",
       "ref": "a14ee195b23b",
-      "sameAs": 3
+      "sameAs": "daf682da"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

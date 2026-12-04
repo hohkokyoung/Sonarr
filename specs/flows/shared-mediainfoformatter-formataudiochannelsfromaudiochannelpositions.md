@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
+- `eed4daae` calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
 
 ## Scenarios
 

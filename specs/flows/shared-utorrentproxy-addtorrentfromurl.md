@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:90`)
-- 2. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:90`)
-- 3. calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:90`)
-- 4. calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:94`)
+- `c29dfa24` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:90`)
+- `7f11af02` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:90`)
+- `8a0080f6` calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:90`)
+- `5b72cdfb` calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:94`)
 
 ## Scenarios
 

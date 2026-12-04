@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:616`)
+- `f551a3b9` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:616`)
 
 ## Scenarios
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:77`)
-- 2. calls DelugeProxy.GetTorrents (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:79`)
+- `ed362da8` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:77`)
+- `1aef9a2b` calls DelugeProxy.GetTorrents (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:79`)
 
 ## Scenarios
 

@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "33ddedf89486",
-      "step": 5
+      "step": "9212b3a0"
     }
   ],
   "guesses": [],
@@ -26,19 +26,19 @@
   "links": [
     {
       "ref": "a592bfbaa1c7",
-      "step": 4
+      "step": "cbeaf703"
     },
     {
       "ref": "375acde89565",
-      "step": 6
+      "step": "e30236da"
     },
     {
       "ref": "1dac54c7c7e6",
-      "step": 8
+      "step": "f7bdd919"
     },
     {
       "ref": "62341f376567",
-      "step": 9
+      "step": "e6754fb4"
     }
   ],
   "name": "AniListRequestGenerator.GetListItems",
@@ -80,50 +80,50 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6d9aa348",
       "ref": "b79e9749dd08"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "6d9aa348",
+      "id": "10b26598",
       "ref": "132ea4f02685"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "10b26598",
+      "id": "0b4bc4f8",
       "ref": "241d2e27197f"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "0b4bc4f8",
+      "id": "cbeaf703",
       "ref": "b0a02806e6aa"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "0b4bc4f8",
+      "id": "9212b3a0",
       "ref": "40ff64c09c9b"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "9212b3a0",
+      "id": "e30236da",
       "ref": "9e8166182018"
     },
     {
-      "from": 3,
-      "n": 7,
+      "from": "0b4bc4f8",
+      "id": "602822f2",
       "ref": "351a052fa99b"
     },
     {
-      "from": 3,
-      "n": 8,
+      "from": "0b4bc4f8",
+      "id": "f7bdd919",
       "ref": "a069c4f846e6"
     },
     {
-      "from": 1,
-      "n": 9,
+      "from": "6d9aa348",
+      "id": "e6754fb4",
       "ref": "65c04713e4bb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

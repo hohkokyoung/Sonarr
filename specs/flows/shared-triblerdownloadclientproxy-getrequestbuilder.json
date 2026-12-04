@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "78796304ae8d",
-      "step": 1
+      "step": "f71a740e"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 3
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 4
+      "step": "df5e773a"
     },
     {
       "ref": "c4281f979f1a",
-      "step": 5
+      "step": "839e0eff"
     }
   ],
   "name": "TriblerDownloadClientProxy.GetRequestBuilder",
@@ -56,28 +56,28 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f71a740e",
       "ref": "50a6822738b9"
     },
     {
-      "n": 2,
+      "id": "be0e71f3",
       "ref": "a8cf78f520dd"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "be0e71f3",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "be0e71f3",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "n": 5,
+      "id": "839e0eff",
       "ref": "f43307c3377c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

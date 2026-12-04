@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:108`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-5a45ff005817`](pieces/part-5a45ff005817.md), 11–13 in [`part-eda990c0f49f`](pieces/part-eda990c0f49f.md); each part lists their guesses and links too
+- **Shared steps:** under `4b75545c` in [`part-79977069-d806af`](pieces/part-79977069-d806af.md), under `719e7e02` in [`part-27998818`](pieces/part-27998818.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 12: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -18,18 +18,18 @@
 
 ## Steps
 
-- 1. calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:110`)
-  - steps 2–6: the same in other flows, written once in [`part-5a45ff005817`](pieces/part-5a45ff005817.md), where step 1 is step 2 here
-- 7. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:113`)
-- 8. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
-- 9. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
-- 10. calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:116`)
-  - steps 11–13: the same in other flows, written once in [`part-eda990c0f49f`](pieces/part-eda990c0f49f.md), where step 1 is step 11 here
+- `4b75545c` calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:110`)
+  - the steps under `4b75545c` are the same in other flows, written once in [`part-79977069-d806af`](pieces/part-79977069-d806af.md)
+- `9a02948d` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:113`)
+- `64e11573` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
+- `3dde887a` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:114`)
+- `719e7e02` calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:116`)
+  - the steps under `719e7e02` are the same in other flows, written once in [`part-27998818`](pieces/part-27998818.md)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 10 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
-- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 10 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `719e7e02` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
+- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `719e7e02` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
 
 ## Scenarios
 

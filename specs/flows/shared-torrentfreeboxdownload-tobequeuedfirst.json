@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "9a7fb030cd45",
-      "step": 1
+      "step": "5f26ea76"
     },
     {
       "ref": "c60aad3b07cb",
-      "step": 2
+      "step": "24d5d3d3"
     }
   ],
   "name": "TorrentFreeboxDownload.ToBeQueuedFirst",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5f26ea76",
       "ref": "3ddf5e8407af"
     },
     {
-      "n": 2,
+      "id": "24d5d3d3",
       "ref": "135abfaea9cd"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

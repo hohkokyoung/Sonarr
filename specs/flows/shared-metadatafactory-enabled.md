@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Extras/Metadata/MetadataFactory.cs:52`)
+- `1fca5870` calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Extras/Metadata/MetadataFactory.cs:52`)
 
 ## Scenarios
 

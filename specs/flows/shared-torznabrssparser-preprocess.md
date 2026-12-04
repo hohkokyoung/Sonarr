@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:22`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–13 in [`part-297e3698bd79`](pieces/part-297e3698bd79.md); each part lists their guesses and links too
+- **Shared steps:** under `fe10d8a7` in [`part-731c8092`](pieces/part-731c8092.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -19,10 +19,10 @@
 
 ## Steps
 
-- 1. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+- `f5ee475a` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
                 (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:27`)
-- 2. calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
-  - steps 3–13: the same in other flows, written once in [`part-297e3698bd79`](pieces/part-297e3698bd79.md), where step 1 is step 3 here
+- `fe10d8a7` calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:30`)
+  - the steps under `fe10d8a7` are the same in other flows, written once in [`part-731c8092`](pieces/part-731c8092.md)
 
 ## Early exits
 
@@ -30,10 +30,10 @@
 - throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && errorMessage == "Missing parameter"` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`)
 - throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`)
 - throws TorznabException, only if `errorMessage == "Request limit reached"` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`)
-- throws IndexerException, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
+- throws IndexerException, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step `f5ee475a` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
 - throws IndexerException, only if `indexerResponse.HttpResponse.Headers.ContentType != null && indexerResponse.HttpResponse.Headers.ContentType.Contains("text/html") &&
-                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
-- throws an exception, only if `(XmlException ex)`, in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
+                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step `f5ee475a` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
+- throws an exception, only if `(XmlException ex)`, in step `fe10d8a7` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
 
 ## Scenarios
 

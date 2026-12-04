@@ -10,13 +10,13 @@
 
 ## Steps
 
-- 1. calls SeriesService.GetSeriesByStatus (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:25`)
-  - 2. calls SeriesRepository.FindByStatus (`src/NzbDrone.Core/Tv/SeriesService.cs:202`)
-    - 3. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:98`)
-- 4. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:27`)
-- 5. calls StringExtensions.Join, only if `deletedSeries.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:32`)
-- 6. calls ILocalizationService.GetLocalizedString, only if `deletedSeries.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:39`)
-- 7. calls ILocalizationService.GetLocalizedString, only if `deletedSeries.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:49`)
+- `150cdce0` calls SeriesService.GetSeriesByStatus (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:25`)
+  - `5dfd6f20` calls SeriesRepository.FindByStatus (`src/NzbDrone.Core/Tv/SeriesService.cs:202`)
+    - `43464bc7` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:98`)
+- `fde37e01` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:27`)
+- `ae2db7a7` calls StringExtensions.Join, only if `deletedSeries.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:32`)
+- `aad283ed` calls ILocalizationService.GetLocalizedString, only if `deletedSeries.Count == 1` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:39`)
+- `37cb4b42` calls ILocalizationService.GetLocalizedString, only if `deletedSeries.Count == 1` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/RemovedSeriesCheck.cs:49`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
+- `659a45f2` calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
 
 ## Scenarios
 

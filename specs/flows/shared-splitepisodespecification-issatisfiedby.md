@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:23`)
-- 2. calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:26`)
+- `15df469a` calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:23`)
+- `96419c61` calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsSplitEpisode` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SplitEpisodeSpecification.cs:26`)
 
 ## Scenarios
 

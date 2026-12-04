@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerIconButton onPress (frontend/src/Components/Filter/CustomFilters/CustomFilter.tsx:74)
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `cdcabcfa` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteCustomFilter: calls a value taken from useDeleteCustomFilter's result; what it runs isn't known, so useDeleteCustomFilter stands for it
+- 🟡 step `cef41a6a`: calls useDeleteCustomFilter: calls a value taken from useDeleteCustomFilter's result; what it runs isn't known, so useDeleteCustomFilter stands for it
 
 ## Checks
 
@@ -22,20 +22,20 @@
 
 ## Steps
 
-- 1. calls useDeleteCustomFilter 🟡 (`frontend/src/Components/Filter/CustomFilters/CustomFilter.tsx:37`)
-  - 2. calls DELETE {base}/api/v5/customFilter/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Filters/useCustomFilters.ts:61`)
-    - 3. runs CustomFilterController.DeleteCustomResource (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:51`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls CustomFilterService.Delete (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:53`)
-        - 16. saves CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:36`)
-      - 17. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:55`)
+- `cef41a6a` calls useDeleteCustomFilter 🟡 (`frontend/src/Components/Filter/CustomFilters/CustomFilter.tsx:37`)
+  - `940fa4e2` calls DELETE {base}/api/v5/customFilter/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Filters/useCustomFilters.ts:61`)
+    - `46a2554a` runs CustomFilterController.DeleteCustomResource (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:51`)
+      - `cdcabcfa` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `cdcabcfa` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `b97cd63a` calls CustomFilterService.Delete (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:53`)
+        - `dd6dc185` saves CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:36`)
+      - `fa645059` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:55`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

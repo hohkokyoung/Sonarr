@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "39e903c460c9",
-      "step": 2
+      "step": "9189af4a"
     },
     {
       "ref": "986e07832f45",
-      "step": 3
+      "step": "61a67ec2"
     }
   ],
   "name": "ReconfigureLogging.HandleAsync on NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent",
@@ -52,83 +52,83 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "105e0ac9",
       "ref": "f1de0cc0b3f3"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "105e0ac9",
+      "id": "9189af4a",
       "ref": "9a04ee8648b1"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "105e0ac9",
+      "id": "61a67ec2",
       "ref": "c00a6b1e1fb1"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "105e0ac9",
+      "id": "a2ce06cd",
       "ref": "5e0eb1e9820e"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "105e0ac9",
+      "id": "5ad655be",
       "ref": "c45d0fb52192"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "5ad655be",
+      "id": "6aa2c791",
       "ref": "1a376f92b903"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "105e0ac9",
+      "id": "936716a4",
       "ref": "473237941749"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "936716a4",
+      "id": "c7ba96fa",
       "ref": "e42d1ef71e1a"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "c7ba96fa",
+      "id": "cb9874b2",
       "ref": "3d4881717da6"
     },
     {
-      "from": 1,
-      "n": 10,
+      "from": "105e0ac9",
+      "id": "a0179e8a",
       "ref": "2293871ce7e2",
-      "sameAs": 7
+      "sameAs": "936716a4"
     },
     {
-      "from": 1,
-      "n": 11,
+      "from": "105e0ac9",
+      "id": "f63b1e1e",
       "ref": "02299221a036",
-      "sameAs": 7
+      "sameAs": "936716a4"
     },
     {
-      "from": 1,
-      "n": 12,
+      "from": "105e0ac9",
+      "id": "20f0a887",
       "ref": "430bdd27ceb3",
-      "sameAs": 7
+      "sameAs": "936716a4"
     },
     {
-      "from": 1,
-      "n": 13,
+      "from": "105e0ac9",
+      "id": "4738eef5",
       "ref": "1b9406bbf0da"
     },
     {
-      "from": 13,
-      "n": 14,
+      "from": "4738eef5",
+      "id": "5c8507f3",
       "ref": "b52ca270eeb0"
     },
     {
-      "from": 1,
-      "n": 15,
+      "from": "105e0ac9",
+      "id": "3c219cd5",
       "ref": "7291d4ccef2b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

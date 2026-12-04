@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "08ccc46cca16",
-      "step": 1
+      "step": "310ca33f"
     }
   ],
   "name": "Parser.CleanSeriesTitle",
@@ -44,23 +44,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "310ca33f",
       "ref": "2366312b71fc"
     },
     {
-      "n": 2,
+      "id": "3c53b9a7",
       "ref": "212d54915512"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "3c53b9a7",
+      "id": "a7dcd766",
       "ref": "31c48d68ff1b"
     },
     {
-      "n": 4,
+      "id": "526e88f1",
       "ref": "1590bb5476ff"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

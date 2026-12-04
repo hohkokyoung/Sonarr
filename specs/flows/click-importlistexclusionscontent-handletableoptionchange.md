@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Table onTableOptionChange (frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:174)
-- **Shared steps:** 2–20 in [`part-107fb89ff390`](pieces/part-107fb89ff390.md); each part lists their guesses and links too
+- **Shared steps:** under `88b738fb` in [`part-ca0a04c5`](pieces/part-ca0a04c5.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useImportListExclusions: calls a value taken from useImportListExclusions's result; what it runs isn't known, so useImportListExclusions stands for it
+- 🟡 step `88b738fb`: calls useImportListExclusions: calls a value taken from useImportListExclusions's result; what it runs isn't known, so useImportListExclusions stands for it
 
 ## Checks
 
@@ -22,14 +22,14 @@
 
 ## Steps
 
-- 1. calls useImportListExclusions 🟡, only if `payload.pageSize` (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:125`)
-  - steps 2–20: the same in other flows, written once in [`part-107fb89ff390`](pieces/part-107fb89ff390.md), where step 1 is step 2 here
+- `88b738fb` calls useImportListExclusions 🟡, only if `payload.pageSize` (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:125`)
+  - the steps under `88b738fb` are the same in other flows, written once in [`part-ca0a04c5`](pieces/part-ca0a04c5.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 9 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 9 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 15 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
-- 2. calls HttpRequestBuilder.KeepAlive (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
-- 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
-- 4. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
+- `13c30d87` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
+- `1fc6a012` calls HttpRequestBuilder.KeepAlive (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
+- `4b801a2f` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
+- `660d5895` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:192`)
 
 ## Scenarios
 

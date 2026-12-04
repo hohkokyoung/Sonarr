@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "afca0219d56d",
-      "step": 1
+      "step": "25eb5654"
     }
   ],
   "name": "DownloadMonitoringService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "25eb5654",
       "ref": "6cec0de8fa1d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

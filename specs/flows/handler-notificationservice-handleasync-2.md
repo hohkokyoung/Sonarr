@@ -7,14 +7,14 @@
 - **Who:** system (runs when NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:552`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.HealthCheck.HealthCheckCompleteEvent
-- **Shared steps:** 2–110 in [`part-b8e5aab45735`](pieces/part-b8e5aab45735.md); each part lists their guesses and links too
+- **Shared steps:** under `c78ce51e` in [`part-7228e2c3`](pieces/part-7228e2c3.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 20: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:140`)
-- ❓ step 31: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
-- ❓ step 55: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
-- ❓ step 94: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90`)
+- ❓ step `6d13d00e`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:140`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `cad0bdf6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
+- ❓ step `8c2b8c42`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90`)
 
 ## Checks
 
@@ -27,21 +27,21 @@
 
 ## Steps
 
-- 1. calls NotificationService.ProcessQueue (`src/NzbDrone.Core/Notifications/NotificationService.cs:554`)
-  - steps 2–110: the same in other flows, written once in [`part-b8e5aab45735`](pieces/part-b8e5aab45735.md), where step 1 is step 2 here
+- `c78ce51e` calls NotificationService.ProcessQueue (`src/NzbDrone.Core/Notifications/NotificationService.cs:554`)
+  - the steps under `c78ce51e` are the same in other flows, written once in [`part-7228e2c3`](pieces/part-7228e2c3.md)
 
 ## Handled errors
 
-- throws an exception, in step 5 (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:89`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws an exception, in step 35 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:69`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws PlexAuthenticationException, in step 52 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws PlexException, in step 52 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws PlexException, in step 52 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws PlexException, in step 52 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws PlexException, in step 56 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws PlexVersionException, in step 63 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:84`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws XbmcJsonException, in step 95 (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:102`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
-- throws XbmcJsonException, in step 95 (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:114`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws an exception, in step `a66c8aa2` (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:89`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws an exception, in step `c687ba8f` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:69`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws PlexAuthenticationException, in step `0a3d18f7` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws PlexException, in step `0a3d18f7` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws PlexException, in step `0a3d18f7` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws PlexException, in step `0a3d18f7` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws PlexException, in step `c2bf00f2` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws PlexVersionException, in step `17695309` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:84`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws XbmcJsonException, in step `1c4bf370` (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:102`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
+- throws XbmcJsonException, in step `1c4bf370` (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:114`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:565`
 
 ## Scenarios
 

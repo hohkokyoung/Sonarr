@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "9f67eb3411c2",
-      "step": 1
+      "step": "bfc58cc2"
     },
     {
       "ref": "d1e5a257ceae",
-      "step": 2
+      "step": "5255e55c"
     },
     {
       "ref": "f23d10e15757",
-      "step": 4
+      "step": "25dfd7b1"
     },
     {
       "ref": "e77341235898",
-      "step": 5
+      "step": "2e0025b2"
     },
     {
       "ref": "8ab08d46b184",
-      "step": 6
+      "step": "1e4c66da"
     }
   ],
   "name": "DeletedEpisodeFileSpecification.IsSatisfiedBy",
@@ -60,31 +60,31 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bfc58cc2",
       "ref": "8aef98856f25"
     },
     {
-      "n": 2,
+      "id": "5255e55c",
       "ref": "6c102b59cb3a"
     },
     {
-      "n": 3,
+      "id": "8798bb22",
       "ref": "fc956faeb704"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "8798bb22",
+      "id": "25dfd7b1",
       "ref": "7e10eeb33887"
     },
     {
-      "n": 5,
+      "id": "2e0025b2",
       "ref": "1ceeb070bbd5"
     },
     {
-      "n": 6,
+      "id": "1e4c66da",
       "ref": "7a57f1357ab3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

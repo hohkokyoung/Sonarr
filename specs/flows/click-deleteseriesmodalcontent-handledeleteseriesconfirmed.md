@@ -7,12 +7,12 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Button onPress (frontend/src/Series/Delete/DeleteSeriesModalContent.tsx:143)
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 16–19 in [`part-fe12b0b5fffc`](pieces/part-fe12b0b5fffc.md); each part lists their guesses and links too
+- **Shared steps:** under `88192ce2` in [`part-a13d6456`](pieces/part-a13d6456.md), under `612d1825` in [`part-c480043a`](pieces/part-c480043a.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteSeries: calls a value taken from useDeleteSeries's result; what it runs isn't known, so useDeleteSeries stands for it
-- 🟡 step 2: calls DELETE {base}/api/v5/series/{*}: 2 endpoints fit (DELETE /api/v5/Series/{id:int} and DELETE /api/v5/series/editor)
+- 🟡 step `718fc944`: calls useDeleteSeries: calls a value taken from useDeleteSeries's result; what it runs isn't known, so useDeleteSeries stands for it
+- 🟡 step `d8c5af4c`: calls DELETE {base}/api/v5/series/{*}: 2 endpoints fit (DELETE /api/v5/Series/{id:int} and DELETE /api/v5/series/editor)
 
 ## Checks
 
@@ -23,20 +23,20 @@
 
 ## Steps
 
-- 1. calls useDeleteSeries 🟡 (`frontend/src/Series/Delete/DeleteSeriesModalContent.tsx:57`)
-  - 2. calls DELETE {base}/api/v5/series/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Series/useSeries.ts:833`)
-    - 3. runs SeriesController.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:245`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls SeriesService.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:247`)
-        - steps 16–19: the same in other flows, written once in [`part-fe12b0b5fffc`](pieces/part-fe12b0b5fffc.md), where step 1 is step 16 here
-      - 20. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Series/SeriesController.cs:249`)
+- `718fc944` calls useDeleteSeries 🟡 (`frontend/src/Series/Delete/DeleteSeriesModalContent.tsx:57`)
+  - `d8c5af4c` calls DELETE {base}/api/v5/series/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Series/useSeries.ts:833`)
+    - `8c718c05` runs SeriesController.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:245`)
+      - `88192ce2` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `88192ce2` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `612d1825` calls SeriesService.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesController.cs:247`)
+        - the steps under `612d1825` are the same in other flows, written once in [`part-c480043a`](pieces/part-c480043a.md)
+      - `9ceffc6c` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Series/SeriesController.cs:249`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

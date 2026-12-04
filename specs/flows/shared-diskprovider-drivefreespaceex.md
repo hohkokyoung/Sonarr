@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:150`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:150`)
-- 3. calls DiskProvider.GetDiskFreeSpaceEx (`src/NzbDrone.Windows/Disk/DiskProvider.cs:157`)
+- `1b383e55` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:150`)
+- `4e64ef99` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:150`)
+- `971f98ae` calls DiskProvider.GetDiskFreeSpaceEx (`src/NzbDrone.Windows/Disk/DiskProvider.cs:157`)
 
 ## Scenarios
 

@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/HttpClient.cs:338`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–55 in [`part-a4706aadd863`](pieces/part-a4706aadd863.md); each part lists their guesses and links too
+- **Shared steps:** under `6224de53` in [`part-6bd8348b-e4bc10`](pieces/part-6bd8348b-e4bc10.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 36: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
 
 ## Checks
 
@@ -21,23 +21,23 @@
 
 ## Steps
 
-- 1. calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:341`)
-  - 2. calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:333`)
-    - steps 3–55: the same in other flows, written once in [`part-a4706aadd863`](pieces/part-a4706aadd863.md), where step 1 is step 3 here
-  - 56. calls HttpClient.CheckResponseContentType (`src/NzbDrone.Common/Http/HttpClient.cs:334`)
+- `06ea4fb5` calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:341`)
+  - `6224de53` calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:333`)
+    - the steps under `6224de53` are the same in other flows, written once in [`part-6bd8348b-e4bc10`](pieces/part-6bd8348b-e4bc10.md)
+  - `6dc67397` calls HttpClient.CheckResponseContentType (`src/NzbDrone.Common/Http/HttpClient.cs:334`)
 
 ## Early exits
 
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws WebException, only if `(Exception ex)`, in step 13 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
-- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step 13 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 18 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 18 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
-- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step 46 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-- throws ApplicationException, only if `values.Length > 1`, in step 50 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-- throws UnexpectedHtmlContentException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step 56 (`src/NzbDrone.Common/Http/HttpClient.cs:384`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws WebException, only if `(Exception ex)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
+- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws UnexpectedHtmlContentException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step `6dc67397` (`src/NzbDrone.Common/Http/HttpClient.cs:384`)
 
 ## Scenarios
 

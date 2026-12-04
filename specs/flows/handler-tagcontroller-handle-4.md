@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Api.V5/Tags/TagController.cs:74`)
+- `4d2f3cde` calls RestControllerWithSignalR.BroadcastResourceChange — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Api.V5/Tags/TagController.cs:74`)
 
 ## Scenarios
 

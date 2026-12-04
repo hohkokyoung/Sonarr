@@ -7,99 +7,99 @@
 - **Who:** system (runs when NzbDrone.Core.Update.History.Events.UpdateInstalledEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:322`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Update.History.Events.UpdateInstalledEvent
-- **Shared steps:** 19–29 in [`part-980a538dbbad`](pieces/part-980a538dbbad.md); each part lists their guesses and links too
+- **Shared steps:** under `01fb2fef` in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 23 guesses, each because: one of 23: NotificationBase.OnApplicationUpdate, Apprise.OnApplicationUpdate, CustomScript.OnApplicationUpdate, Discord.OnApplicationUpdate, Email.OnApplicationUpdate, MediaBrowser.OnApplicationUpdate, Gotify.OnApplicationUpdate, Join.OnApplicationUpdate, MailGun.OnApplicationUpdate, Notifiarr.OnApplicationUpdate, Ntfy.OnApplicationUpdate, Prowl.OnApplicationUpdate, PushBullet.OnApplicationUpdate, Pushcut.OnApplicationUpdate, Pushover.OnApplicationUpdate, SendGrid.OnApplicationUpdate, Signal.OnApplicationUpdate, Simplepush.OnApplicationUpdate, Slack.OnApplicationUpdate, Telegram.OnApplicationUpdate, Twitter.OnApplicationUpdate, Webhook.OnApplicationUpdate, Xbmc.OnApplicationUpdate; which one runs depends on the INotification the call is made on at run time
-  - step 5: calls NotificationBase.OnApplicationUpdate
-  - step 6: calls Apprise.OnApplicationUpdate
-  - step 8: calls CustomScript.OnApplicationUpdate
-  - step 11: calls Discord.OnApplicationUpdate
-  - step 15: calls Email.OnApplicationUpdate
-  - step 17: calls MediaBrowser.OnApplicationUpdate
-  - step 30: calls Gotify.OnApplicationUpdate
-  - step 32: calls Join.OnApplicationUpdate
-  - step 34: calls MailGun.OnApplicationUpdate
-  - step 36: calls Notifiarr.OnApplicationUpdate
-  - step 39: calls Ntfy.OnApplicationUpdate
-  - step 41: calls Prowl.OnApplicationUpdate
-  - step 43: calls PushBullet.OnApplicationUpdate
-  - step 45: calls Pushcut.OnApplicationUpdate
-  - step 47: calls Pushover.OnApplicationUpdate
-  - step 49: calls SendGrid.OnApplicationUpdate
-  - step 51: calls Signal.OnApplicationUpdate
-  - step 53: calls Simplepush.OnApplicationUpdate
-  - step 55: calls Slack.OnApplicationUpdate
-  - step 58: calls Telegram.OnApplicationUpdate
-  - step 60: calls Twitter.OnApplicationUpdate
-  - step 62: calls Webhook.OnApplicationUpdate
-  - step 65: calls Xbmc.OnApplicationUpdate
+  - step `8bf3634b`: calls NotificationBase.OnApplicationUpdate
+  - step `14899927`: calls Apprise.OnApplicationUpdate
+  - step `cc8b4765`: calls CustomScript.OnApplicationUpdate
+  - step `48df526c`: calls Discord.OnApplicationUpdate
+  - step `e81cd9f0`: calls Email.OnApplicationUpdate
+  - step `73c3e433`: calls MediaBrowser.OnApplicationUpdate
+  - step `35770509`: calls Gotify.OnApplicationUpdate
+  - step `304d9508`: calls Join.OnApplicationUpdate
+  - step `d65ecbe0`: calls MailGun.OnApplicationUpdate
+  - step `744eadda`: calls Notifiarr.OnApplicationUpdate
+  - step `b5683b7d`: calls Ntfy.OnApplicationUpdate
+  - step `03def9fc`: calls Prowl.OnApplicationUpdate
+  - step `747ef43d`: calls PushBullet.OnApplicationUpdate
+  - step `3c77fc68`: calls Pushcut.OnApplicationUpdate
+  - step `35d62c3f`: calls Pushover.OnApplicationUpdate
+  - step `463b9511`: calls SendGrid.OnApplicationUpdate
+  - step `41da5a72`: calls Signal.OnApplicationUpdate
+  - step `469b2bd0`: calls Simplepush.OnApplicationUpdate
+  - step `75d977c4`: calls Slack.OnApplicationUpdate
+  - step `4402afa9`: calls Telegram.OnApplicationUpdate
+  - step `aef96139`: calls Twitter.OnApplicationUpdate
+  - step `fd57e54c`: calls Webhook.OnApplicationUpdate
+  - step `bcbac373`: calls Xbmc.OnApplicationUpdate
 
 ## Can't be followed
 
-- ❓ step 28: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
 
 ## Steps
 
-- 1. calls NotificationFactory.OnApplicationUpdateEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:329`)
-  - 2. calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:159`)
-  - 3. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:159`)
-  - 4. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:162`)
-- 5. calls NotificationBase.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-- 6. calls Apprise.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 7. calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:65`)
-- 8. calls CustomScript.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 9. calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:298`)
-  - 10. calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:304`)
-- 11. calls Discord.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 12. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:511`)
-  - 13. calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:532`)
-  - 14. calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:534`)
-- 15. calls Email.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 16. calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:88`)
-- 17. calls MediaBrowser.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 18. calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:115`)
-    - steps 19–29: the same in other flows, written once in [`part-980a538dbbad`](pieces/part-980a538dbbad.md), where step 1 is step 19 here
-- 30. calls Gotify.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 31. calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:74`)
-- 32. calls Join.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 33. calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:62`)
-- 34. calls MailGun.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 35. calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:73`)
-- 36. calls Notifiarr.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 37. calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:75`)
-  - 38. calls WebhookBase.BuildApplicationUpdatePayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:75`)
-- 39. calls Ntfy.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 40. calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:63`)
-- 41. calls Prowl.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 42. calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:61`)
-- 43. calls PushBullet.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 44. calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:64`)
-- 45. calls Pushcut.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 46. calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:74`)
-- 47. calls Pushover.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 48. calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:61`)
-- 49. calls SendGrid.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 50. calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:67`)
-- 51. calls Signal.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 52. calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:61`)
-- 53. calls Simplepush.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 54. calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:61`)
-- 55. calls Slack.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 56. calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:187`)
-  - 57. calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:189`)
-- 58. calls Telegram.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 59. calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:100`)
-- 60. calls Twitter.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 61. calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:63`)
-- 62. calls Webhook.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 63. calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:73`)
-  - 64. calls WebhookBase.BuildApplicationUpdatePayload — as in step 38 (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:73`)
-- 65. calls Xbmc.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
-  - 66. calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:95`)
-- 67. calls IProviderStatusServiceBase.RecordSuccess, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:334`)
-- 68. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:338`)
+- `768d5d63` calls NotificationFactory.OnApplicationUpdateEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:329`)
+  - `4c6430b3` calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:159`)
+  - `1cfaaca8` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:159`)
+  - `016324a9` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:162`)
+- `8bf3634b` calls NotificationBase.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+- `14899927` calls Apprise.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `11339a9e` calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:65`)
+- `cc8b4765` calls CustomScript.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `606ace60` calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:298`)
+  - `28af5cd4` calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:304`)
+- `48df526c` calls Discord.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `070c6a43` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:511`)
+  - `cf19d150` calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:532`)
+  - `02017cfa` calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:534`)
+- `e81cd9f0` calls Email.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `111d66f2` calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:88`)
+- `73c3e433` calls MediaBrowser.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `01fb2fef` calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:115`)
+    - the steps under `01fb2fef` are the same in other flows, written once in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md)
+- `35770509` calls Gotify.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `5c0d8e31` calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:74`)
+- `304d9508` calls Join.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `14964a48` calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:62`)
+- `d65ecbe0` calls MailGun.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `2e47897a` calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:73`)
+- `744eadda` calls Notifiarr.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `aec33cd1` calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:75`)
+  - `5a74cdd2` calls WebhookBase.BuildApplicationUpdatePayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:75`)
+- `b5683b7d` calls Ntfy.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `5ae2b20d` calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:63`)
+- `03def9fc` calls Prowl.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `b0926880` calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:61`)
+- `747ef43d` calls PushBullet.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `8afdd58c` calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:64`)
+- `3c77fc68` calls Pushcut.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `59f8a698` calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:74`)
+- `35d62c3f` calls Pushover.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `f067f692` calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:61`)
+- `463b9511` calls SendGrid.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `b04e4164` calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:67`)
+- `41da5a72` calls Signal.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `48ccf736` calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:61`)
+- `469b2bd0` calls Simplepush.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `92b1d591` calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:61`)
+- `75d977c4` calls Slack.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `c3950bc9` calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:187`)
+  - `e26a4e2f` calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:189`)
+- `4402afa9` calls Telegram.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `67e22e86` calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:100`)
+- `aef96139` calls Twitter.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `523f40ba` calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:63`)
+- `fd57e54c` calls Webhook.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `9e7ab850` calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:73`)
+  - `f847f85f` calls WebhookBase.BuildApplicationUpdatePayload — as in step `5a74cdd2` (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:73`)
+- `bcbac373` calls Xbmc.OnApplicationUpdate 🟡, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:333`)
+  - `2b25cd6b` calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:95`)
+- `d768284b` calls IProviderStatusServiceBase.RecordSuccess, only if `foreach (var notification in _notificationFactory.OnApplicationUpdateEnabled())` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:334`)
+- `b627883e` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:338`)
 
 ## Scenarios
 

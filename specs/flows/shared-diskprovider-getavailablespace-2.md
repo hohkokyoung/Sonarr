@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Windows/Disk/DiskProvider.cs:46`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 12–14 in [`part-6e52e32fda3b`](pieces/part-6e52e32fda3b.md); each part lists their guesses and links too
+- **Shared steps:** under `698b3dfd` in [`part-52ffc8e8`](pieces/part-52ffc8e8.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,18 +14,18 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
-- 3. calls DiskProvider.GetPathRoot (`src/NzbDrone.Windows/Disk/DiskProvider.cs:50`)
-  - 4. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
-  - 5. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
-  - 6. calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:41`)
-  - 7. calls DiskProviderBase.GetPathRoot (`src/NzbDrone.Windows/Disk/DiskProvider.cs:43`)
-    - 8. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
-    - 9. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
-- 10. calls DiskProviderBase.FolderExists — ends: hub, DiskProviderBase.FolderExists: shared code used by 55 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:52`)
-- 11. calls DiskProvider.DriveFreeSpaceEx, only if `!FolderExists(root)` is false (an earlier guard) (`src/NzbDrone.Windows/Disk/DiskProvider.cs:57`)
-  - steps 12–14: the same in other flows, written once in [`part-6e52e32fda3b`](pieces/part-6e52e32fda3b.md), where step 1 is step 12 here
+- `03bc3a83` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
+- `276ccc34` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
+- `12950177` calls DiskProvider.GetPathRoot (`src/NzbDrone.Windows/Disk/DiskProvider.cs:50`)
+  - `7b265ac4` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
+  - `2553af51` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
+  - `b0fe65c6` calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:41`)
+  - `9fe975b7` calls DiskProviderBase.GetPathRoot (`src/NzbDrone.Windows/Disk/DiskProvider.cs:43`)
+    - `7cb411f0` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
+    - `c73a2d74` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
+- `7e200446` calls DiskProviderBase.FolderExists — ends: hub, DiskProviderBase.FolderExists: shared code used by 55 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:52`)
+- `698b3dfd` calls DiskProvider.DriveFreeSpaceEx, only if `!FolderExists(root)` is false (an earlier guard) (`src/NzbDrone.Windows/Disk/DiskProvider.cs:57`)
+  - the steps under `698b3dfd` are the same in other flows, written once in [`part-52ffc8e8`](pieces/part-52ffc8e8.md)
 
 ## Early exits
 

@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "64d368fae8d1",
-      "step": 3
+      "step": "373fcb14"
     }
   ],
   "name": "PendingReleaseService.Handle on NzbDrone.Core.Tv.Events.SeriesDeletedEvent",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d1775774",
       "ref": "c0a211225280"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "d1775774",
+      "id": "24a26a6b",
       "ref": "27476c10e87f"
     },
     {
-      "n": 3,
+      "id": "373fcb14",
       "ref": "6083fd32e936"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:753`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–29 in [`part-5a97167856fc`](pieces/part-5a97167856fc.md); each part lists their guesses and links too
+- **Shared steps:** under `c892482c` in [`part-5abbfbf2-933642`](pieces/part-5abbfbf2-933642.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,37 +14,37 @@
 
 ## Steps
 
-- 1. calls SceneMappingService.GetSceneSeasonNumber (`src/NzbDrone.Core/Parser/ParsingService.cs:757`)
-  - 2. calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:159`)
-    - steps 3–29: the same in other flows, written once in [`part-5a97167856fc`](pieces/part-5a97167856fc.md), where step 1 is step 3 here
-- 30. calls EpisodeService.FindEpisode, only if `parsedEpisodeInfo.Special` (`src/NzbDrone.Core/Parser/ParsingService.cs:765`)
-  - 31. calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:78`)
-    - 32. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:57`)
-- 33. calls EnumerableExtensions.AddIfNotNull, only if `parsedEpisodeInfo.Special` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:766`)
-- 34. calls EpisodeService.FindEpisodesBySceneNumbering, only if `sceneSeasonNumber.HasValue` (`src/NzbDrone.Core/Parser/ParsingService.cs:775`)
-  - 35. calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
-    - 36. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:144`)
-- 37. calls EnumerableExtensions.Empty, only if `sceneSeasonNumber.HasValue` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:777`)
-- 38. calls EpisodeService.FindEpisode, only if `episodes.Empty()` — as in step 30 (`src/NzbDrone.Core/Parser/ParsingService.cs:779`)
-- 39. calls EnumerableExtensions.AddIfNotNull, only if `episodes.Empty()` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:780`)
-- 40. calls EnumerableExtensions.Empty, only if `sceneSeasonNumber.HasValue` is false — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:783`)
-- 41. calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo.SeasonNumbers.FirstOrDefault() > 1 && parsedEpisodeInfo.EpisodeNumbers.Empty()` — as in step 34 (`src/NzbDrone.Core/Parser/ParsingService.cs:785`)
-- 42. calls EnumerableExtensions.Empty, only if `parsedEpisodeInfo.SeasonNumbers.FirstOrDefault() > 1 && parsedEpisodeInfo.EpisodeNumbers.Empty()` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:787`)
-- 43. calls EpisodeService.FindEpisode, only if `episodes.Empty()` — as in step 30 (`src/NzbDrone.Core/Parser/ParsingService.cs:789`)
-- 44. calls EnumerableExtensions.AddIfNotNull, only if `episodes.Empty()` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:790`)
-- 45. calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo.SeasonNumbers.FirstOrDefault() > 1 && parsedEpisodeInfo.EpisodeNumbers.Empty()` is false (`src/NzbDrone.Core/Parser/ParsingService.cs:795`)
-  - 46. calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:93`)
-    - 47. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:149`)
-- 48. calls EnumerableExtensions.Empty, only if `foreach (var absoluteEpisodeNumber in parsedEpisodeInfo.AbsoluteEpisodeNumbers)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:805`)
-- 49. calls EpisodeService.FindEpisode, only if `episodes.Empty()` (`src/NzbDrone.Core/Parser/ParsingService.cs:807`)
-  - 50. calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:83`)
-    - 51. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:63`)
-- 52. calls EnumerableExtensions.AddIfNotNull, only if `episodes.Empty()` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:808`)
+- `f576d511` calls SceneMappingService.GetSceneSeasonNumber (`src/NzbDrone.Core/Parser/ParsingService.cs:757`)
+  - `c892482c` calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:159`)
+    - the steps under `c892482c` are the same in other flows, written once in [`part-5abbfbf2-933642`](pieces/part-5abbfbf2-933642.md)
+- `991364e3` calls EpisodeService.FindEpisode, only if `parsedEpisodeInfo.Special` (`src/NzbDrone.Core/Parser/ParsingService.cs:765`)
+  - `688a71ac` calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:78`)
+    - `102689a8` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:57`)
+- `c5f6c30c` calls EnumerableExtensions.AddIfNotNull, only if `parsedEpisodeInfo.Special` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:766`)
+- `61edcac1` calls EpisodeService.FindEpisodesBySceneNumbering, only if `sceneSeasonNumber.HasValue` (`src/NzbDrone.Core/Parser/ParsingService.cs:775`)
+  - `8fc4b256` calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
+    - `d3d2edc1` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:144`)
+- `43e6a59b` calls EnumerableExtensions.Empty, only if `sceneSeasonNumber.HasValue` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:777`)
+- `6801d65e` calls EpisodeService.FindEpisode, only if `episodes.Empty()` — as in step `991364e3` (`src/NzbDrone.Core/Parser/ParsingService.cs:779`)
+- `ffec0a60` calls EnumerableExtensions.AddIfNotNull, only if `episodes.Empty()` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:780`)
+- `5210fe83` calls EnumerableExtensions.Empty, only if `sceneSeasonNumber.HasValue` is false — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:783`)
+- `d3ecd68d` calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo.SeasonNumbers.FirstOrDefault() > 1 && parsedEpisodeInfo.EpisodeNumbers.Empty()` — as in step `61edcac1` (`src/NzbDrone.Core/Parser/ParsingService.cs:785`)
+- `9bf20c36` calls EnumerableExtensions.Empty, only if `parsedEpisodeInfo.SeasonNumbers.FirstOrDefault() > 1 && parsedEpisodeInfo.EpisodeNumbers.Empty()` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:787`)
+- `dcffc80b` calls EpisodeService.FindEpisode, only if `episodes.Empty()` — as in step `991364e3` (`src/NzbDrone.Core/Parser/ParsingService.cs:789`)
+- `4f32533f` calls EnumerableExtensions.AddIfNotNull, only if `episodes.Empty()` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:790`)
+- `647748b1` calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo.SeasonNumbers.FirstOrDefault() > 1 && parsedEpisodeInfo.EpisodeNumbers.Empty()` is false (`src/NzbDrone.Core/Parser/ParsingService.cs:795`)
+  - `abb9a0ce` calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:93`)
+    - `5033bcff` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:149`)
+- `52ee1428` calls EnumerableExtensions.Empty, only if `foreach (var absoluteEpisodeNumber in parsedEpisodeInfo.AbsoluteEpisodeNumbers)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:805`)
+- `d3d875aa` calls EpisodeService.FindEpisode, only if `episodes.Empty()` (`src/NzbDrone.Core/Parser/ParsingService.cs:807`)
+  - `75661b08` calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:83`)
+    - `2720be1b` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:63`)
+- `5c4253a3` calls EnumerableExtensions.AddIfNotNull, only if `episodes.Empty()` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Parser/ParsingService.cs:808`)
 
 ## Early exits
 
-- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step 2 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 14 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step `c892482c` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

@@ -7,13 +7,13 @@
 - **Who:** system (runs when NzbDrone.Core.Lifecycle.ApplicationStartingEvent is sent, `src/NzbDrone.Core/Update/InstallUpdateService.cs:316`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Lifecycle.ApplicationStartingEvent
-- **Shared steps:** 3–17 in [`part-78c4e438b70a`](pieces/part-78c4e438b70a.md), 21–404 in [`part-ec9e6386e7cb`](pieces/part-ec9e6386e7cb.md); each part lists their guesses and links too
+- **Shared steps:** under `f81ddcfe` in [`part-8b585af2`](pieces/part-8b585af2.md), under `84a61e62` in [`part-eeb452cd`](pieces/part-eeb452cd.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 17: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
-- ❓ step 106: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-- ❓ step 129: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/InstallUpdateService.cs:126`)
+- ❓ step `4429818a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `b348bd41`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/InstallUpdateService.cs:126`)
 
 ## Checks
 
@@ -50,65 +50,65 @@
 
 ## Steps
 
-- 1. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:323`)
-- 2. calls CheckUpdateService.AvailableUpdate, only if `!_configFileProvider.UpdateAutomatically ||
+- `bd39e846` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:323`)
+- `f81ddcfe` calls CheckUpdateService.AvailableUpdate, only if `!_configFileProvider.UpdateAutomatically ||
                     _configFileProvider.UpdateMechanism != UpdateMechanism.BuiltIn ||
                     _deploymentInfoProvider.IsExternalUpdateMechanism` is false (an earlier guard) (`src/NzbDrone.Core/Update/InstallUpdateService.cs:339`)
-  - steps 3–17: the same in other flows, written once in [`part-78c4e438b70a`](pieces/part-78c4e438b70a.md), where step 1 is step 3 here
-- 18. calls IDiskProvider.DeleteFile, only if `latestAvailable == null` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:343`)
-- 19. calls IDiskProvider.DeleteFile, only if `latestAvailable == null` is false (an earlier guard) — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:348`)
-- 20. calls InstallUpdateService.InstallUpdate, only if `latestAvailable == null` is false (an earlier guard) (`src/NzbDrone.Core/Update/InstallUpdateService.cs:350`)
-  - steps 21–404: the same in other flows, written once in [`part-ec9e6386e7cb`](pieces/part-ec9e6386e7cb.md), where step 1 is step 21 here
+  - the steps under `f81ddcfe` are the same in other flows, written once in [`part-8b585af2`](pieces/part-8b585af2.md)
+- `111a0e8b` calls IDiskProvider.DeleteFile, only if `latestAvailable == null` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:343`)
+- `945a8bbb` calls IDiskProvider.DeleteFile, only if `latestAvailable == null` is false (an earlier guard) — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:348`)
+- `84a61e62` calls InstallUpdateService.InstallUpdate, only if `latestAvailable == null` is false (an earlier guard) (`src/NzbDrone.Core/Update/InstallUpdateService.cs:350`)
+  - the steps under `84a61e62` are the same in other flows, written once in [`part-eeb452cd`](pieces/part-eeb452cd.md)
 
 ## Handled errors
 
-- throws UpdateFolderNotWritableException, in step 20 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:93`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws UpdateFolderNotWritableException, in step 20 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:98`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws UpdateVerificationFailedException, in step 20 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:133`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws UpdateFailedException, in step 21 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:230`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws DirectoryNotFoundException, in step 60 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws HttpException, in step 80 (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws WebException, in step 82 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws TooManyRequestsException, in step 82 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws HttpException, in step 82 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws WebException, in step 92 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws WebException, in step 92 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws NotImplementedException, in step 97 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws NotImplementedException, in step 97 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws CloudFlareCaptchaException, in step 116 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws ApplicationException, in step 120 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws FileNotFoundException, in step 132 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 138 (`src/NzbDrone.Common/ArchiveService.cs:69`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 138 (`src/NzbDrone.Common/ArchiveService.cs:95`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws InvalidConfigFileException, in step 154 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws InvalidConfigFileException, in step 154 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws InvalidConfigFileException, in step 154 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws InvalidConfigFileException, in step 154 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws UnauthorizedAccessException, in step 164 (`src/NzbDrone.Core/Backup/BackupService.cs:79`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 196 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 196 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 196 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 196 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 196 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 213 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws FileAlreadyExistsException, in step 222 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 224 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 234 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 234 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws DestinationAlreadyExistsException, in step 242 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 251 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 253 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 276 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 277 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws UpdateFailedException, in step 321 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:202`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws UpdateFailedException, in step 321 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:207`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws an exception, in step 332 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 340 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:56`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws IOException, in step 340 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:130`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws LinuxPermissionsException, in step 392 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws LinuxPermissionsException, in step 392 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws LinuxPermissionsException, in step 392 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
-- throws LinuxPermissionsException, in step 397 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws UpdateFolderNotWritableException, in step `84a61e62` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:93`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws UpdateFolderNotWritableException, in step `84a61e62` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:98`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws UpdateVerificationFailedException, in step `84a61e62` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:133`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws UpdateFailedException, in step `eeb452cd` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:230`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws DirectoryNotFoundException, in step `8d5518b7` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws HttpException, in step `d5e88e1f` (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws WebException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws TooManyRequestsException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws HttpException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws WebException, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws WebException, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws NotImplementedException, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws NotImplementedException, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws CloudFlareCaptchaException, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws ApplicationException, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws FileNotFoundException, in step `c28315c0` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `00a1c641` (`src/NzbDrone.Common/ArchiveService.cs:69`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `00a1c641` (`src/NzbDrone.Common/ArchiveService.cs:95`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws UnauthorizedAccessException, in step `a928675d` (`src/NzbDrone.Core/Backup/BackupService.cs:79`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws FileAlreadyExistsException, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws DestinationAlreadyExistsException, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws UpdateFailedException, in step `21d99fb5` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:202`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws UpdateFailedException, in step `21d99fb5` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:207`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws an exception, in step `ac956c5e` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `b4dfc351` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:56`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws IOException, in step `b4dfc351` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:130`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws LinuxPermissionsException, in step `81899a6d` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws LinuxPermissionsException, in step `81899a6d` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws LinuxPermissionsException, in step `81899a6d` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
+- throws LinuxPermissionsException, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:370`
 
 ## Scenarios
 

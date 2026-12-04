@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:226`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-6b37e015a28a`](pieces/part-6b37e015a28a.md); each part lists their guesses and links too
+- **Shared steps:** under `4da1fe4f` in [`part-45d2bd21`](pieces/part-45d2bd21.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `0a1f1947`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
 
 ## Checks
 
@@ -19,13 +19,13 @@
 
 ## Steps
 
-- 1. calls NzbgetProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:228`)
-  - steps 2–5: the same in other flows, written once in [`part-6b37e015a28a`](pieces/part-6b37e015a28a.md), where step 1 is step 2 here
-- 6. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:234`)
-- 7. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- 8. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- 9. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:255`)
-- 10. calls JToken.ToString in the package Newtonsoft.Json, only if `result.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
+- `4da1fe4f` calls NzbgetProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:228`)
+  - the steps under `4da1fe4f` are the same in other flows, written once in [`part-45d2bd21`](pieces/part-45d2bd21.md)
+- `07aa397a` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:234`)
+- `98575cc9` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- `0a1f1947` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- `c613fa01` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:255`)
+- `4955000f` calls JToken.ToString in the package Newtonsoft.Json, only if `result.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
 
 ## Early exits
 

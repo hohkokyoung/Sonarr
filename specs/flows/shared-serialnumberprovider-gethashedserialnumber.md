@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:44`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–45 in [`part-ffb0a0e41da1`](pieces/part-ffb0a0e41da1.md); each part lists their guesses and links too
+- **Shared steps:** under `4d83c4e0` in [`part-ecb0771f`](pieces/part-ecb0771f.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 21: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
+- ❓ step `d4f6b599`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
 
 ## Checks
 
@@ -19,24 +19,24 @@
 
 ## Steps
 
-- 1. calls DSMInfoProxy.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:46`)
-  - 2. calls DiskStationProxyBase.GetApiInfo (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DSMInfoProxy.cs:22`)
-    - steps 3–45: the same in other flows, written once in [`part-ffb0a0e41da1`](pieces/part-ffb0a0e41da1.md), where step 1 is step 3 here
-  - 46. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DSMInfoProxy.cs:24`)
-  - 47. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DSMInfoProxy.cs:26`)
-- 48. calls HashConverter.GetHash (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:47`)
-- 49. calls StringExtensions.ToHexString (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:47`)
+- `b80c7e94` calls DSMInfoProxy.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:46`)
+  - `4d83c4e0` calls DiskStationProxyBase.GetApiInfo (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DSMInfoProxy.cs:22`)
+    - the steps under `4d83c4e0` are the same in other flows, written once in [`part-ecb0771f`](pieces/part-ecb0771f.md)
+  - `a47f84ac` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DSMInfoProxy.cs:24`)
+  - `5a54f0d6` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DSMInfoProxy.cs:26`)
+- `a1d7a013` calls HashConverter.GetHash (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:47`)
+- `875cac18` calls StringExtensions.ToHexString (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:47`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step 3 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
-- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step 7 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 18 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 18 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 18 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
-- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step 18 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 18 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
-- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step 18 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
+- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step `ecb0771f` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
+- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
+- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
+- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step `66b6f2f7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
 
 ## Scenarios
 

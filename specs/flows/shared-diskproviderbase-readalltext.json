@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "ca45e52cdacf",
-      "step": 1
+      "step": "85149099"
     },
     {
       "ref": "c7661c77b7dd",
-      "step": 2
+      "step": "01004ddc"
     }
   ],
   "name": "DiskProviderBase.ReadAllText",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "85149099",
       "ref": "ec383b65054c"
     },
     {
-      "n": 2,
+      "id": "01004ddc",
       "ref": "581f403f22fa"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

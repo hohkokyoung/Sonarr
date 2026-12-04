@@ -39,20 +39,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8e8efcf0",
       "ref": "a8db1b74d97d"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8e8efcf0",
+      "id": "a7dcd766",
       "ref": "31c48d68ff1b"
     },
     {
-      "n": 3,
+      "id": "a7f99229",
       "ref": "2175a9cff563",
-      "sameAs": 1
+      "sameAs": "8e8efcf0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequest.cs:73`)
+- `0cddc45d` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequest.cs:73`)
 
 ## Scenarios
 

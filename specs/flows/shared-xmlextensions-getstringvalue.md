@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+- `b342997f` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
 
 ## Scenarios
 

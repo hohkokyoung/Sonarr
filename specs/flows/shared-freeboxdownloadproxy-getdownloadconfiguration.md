@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:102`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–28 in [`part-fa58684ce59f`](pieces/part-fa58684ce59f.md); each part lists their guesses and links too
+- **Shared steps:** under `343887aa` in [`part-726285a3`](pieces/part-726285a3.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
 
 ## Checks
 
@@ -18,20 +18,20 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:104`)
-- 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:104`)
-- 3. calls FreeboxDownloadProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:104`)
-  - steps 4–28: the same in other flows, written once in [`part-fa58684ce59f`](pieces/part-fa58684ce59f.md), where step 1 is step 4 here
-- 29. calls FreeboxDownloadProxy.ProcessRequest — as in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:106`)
+- `5cb19acc` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:104`)
+- `70152f24` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:104`)
+- `343887aa` calls FreeboxDownloadProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:104`)
+  - the steps under `343887aa` are the same in other flows, written once in [`part-726285a3`](pieces/part-726285a3.md)
+- `80395eb9` calls FreeboxDownloadProxy.ProcessRequest — as in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:106`)
 
 ## Early exits
 
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized`, in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`)
-- throws FreeboxDownloadException, only if `response.StatusCode == HttpStatusCode.NotFound`, in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`)
-- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.OK`, in step 12 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`)
+- throws FreeboxDownloadException, only if `response.StatusCode == HttpStatusCode.NotFound`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`)
+- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.OK`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`)
 
 ## Scenarios
 

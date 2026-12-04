@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:93`)
-  - 2. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:149`)
+- `1280c892` calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:93`)
+  - `5033bcff` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:149`)
 
 ## Scenarios
 

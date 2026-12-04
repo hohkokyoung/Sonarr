@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
+- `4b889788` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
 
 ## Scenarios
 

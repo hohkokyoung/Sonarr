@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:73`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–28 in [`part-5a97167856fc`](pieces/part-5a97167856fc.md); each part lists their guesses and links too
+- **Shared steps:** under `556c09b3` in [`part-5abbfbf2-933642`](pieces/part-5abbfbf2-933642.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,13 +14,13 @@
 
 ## Steps
 
-- 1. calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:75`)
-  - steps 2–28: the same in other flows, written once in [`part-5a97167856fc`](pieces/part-5a97167856fc.md), where step 1 is step 2 here
+- `556c09b3` calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:75`)
+  - the steps under `556c09b3` are the same in other flows, written once in [`part-5abbfbf2-933642`](pieces/part-5abbfbf2-933642.md)
 
 ## Early exits
 
-- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step 1 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 13 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step `556c09b3` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

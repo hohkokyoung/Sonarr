@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "a870fb19713f",
-      "step": 1
+      "step": "12f64c03"
     },
     {
       "ref": "a3d2d50f93fd",
-      "step": 2
+      "step": "de97f3ea"
     }
   ],
   "name": "TraktSmartListRequestGenerator.SetResource",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "12f64c03",
       "ref": "f04f0d7c2f96"
     },
     {
-      "n": 2,
+      "id": "de97f3ea",
       "ref": "4d814184643a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

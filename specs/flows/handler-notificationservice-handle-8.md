@@ -7,44 +7,44 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:175`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent
-- **Shared steps:** 2–7 in [`part-73b80e44e670`](pieces/part-73b80e44e670.md), 22–26 in [`part-8533df24ba75`](pieces/part-8533df24ba75.md), 31–35 in [`part-dc413985b623`](pieces/part-dc413985b623.md), 42–44 in [`part-db83292fd034`](pieces/part-db83292fd034.md), 72–82 in [`part-980a538dbbad`](pieces/part-980a538dbbad.md), 97–116 in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), 125–139 in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), 164–168 in [`part-6d7fffce6592`](pieces/part-6d7fffce6592.md), 178–190 in [`part-9b35e7b4542a`](pieces/part-9b35e7b4542a.md), 201–209 in [`part-a73202fa26bb`](pieces/part-a73202fa26bb.md); each part lists their guesses and links too
+- **Shared steps:** under `ef8ab768` in [`part-72fd4ec8`](pieces/part-72fd4ec8.md), under `3deecc9c` in [`part-f4bccbcf`](pieces/part-f4bccbcf.md), under `6fbb2d4d` in [`part-313b9097`](pieces/part-313b9097.md), under `cf63d058` in [`part-0b8ede34`](pieces/part-0b8ede34.md), under `8e2a631d` in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md), under `52d6d21e` in [`part-80df6d1b`](pieces/part-80df6d1b.md), under `a0a3a1d8` in [`part-f4d25e17`](pieces/part-f4d25e17.md), under `f18c69b9` in [`part-ea75d9fb`](pieces/part-ea75d9fb.md), under `77e452cc` in [`part-b9497fa6`](pieces/part-b9497fa6.md), under `a2df19df` in [`part-f1c3706f`](pieces/part-f1c3706f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 26 guesses, each because: one of 26: NotificationBase.OnDownload, Apprise.OnDownload, CustomScript.OnDownload, Discord.OnDownload, Email.OnDownload, MediaBrowser.OnDownload, Gotify.OnDownload, Join.OnDownload, MailGun.OnDownload, Notifiarr.OnDownload, Ntfy.OnDownload, PlexServer.OnDownload, Prowl.OnDownload, PushBullet.OnDownload, Pushcut.OnDownload, Pushover.OnDownload, SendGrid.OnDownload, Signal.OnDownload, Simplepush.OnDownload, Slack.OnDownload, SynologyIndexer.OnDownload, Telegram.OnDownload, Trakt.OnDownload, Twitter.OnDownload, Webhook.OnDownload, Xbmc.OnDownload; which one runs depends on the INotification the call is made on at run time
-  - step 15: calls NotificationBase.OnDownload
-  - step 16: calls Apprise.OnDownload
-  - step 19: calls CustomScript.OnDownload
-  - step 50: calls Discord.OnDownload
-  - step 68: calls Email.OnDownload
-  - step 70: calls MediaBrowser.OnDownload
-  - step 86: calls Gotify.OnDownload
-  - step 88: calls Join.OnDownload
-  - step 90: calls MailGun.OnDownload
-  - step 92: calls Notifiarr.OnDownload
-  - step 120: calls Ntfy.OnDownload
-  - step 122: calls PlexServer.OnDownload
-  - step 141: calls Prowl.OnDownload
-  - step 143: calls PushBullet.OnDownload
-  - step 145: calls Pushcut.OnDownload
-  - step 151: calls Pushover.OnDownload
-  - step 153: calls SendGrid.OnDownload
-  - step 155: calls Signal.OnDownload
-  - step 157: calls Simplepush.OnDownload
-  - step 159: calls Slack.OnDownload
-  - step 162: calls SynologyIndexer.OnDownload
-  - step 172: calls Telegram.OnDownload
-  - step 176: calls Trakt.OnDownload
-  - step 210: calls Twitter.OnDownload
-  - step 212: calls Webhook.OnDownload
-  - step 215: calls Xbmc.OnDownload
+  - step `91e0bbac`: calls NotificationBase.OnDownload
+  - step `611e578b`: calls Apprise.OnDownload
+  - step `9e1753ea`: calls CustomScript.OnDownload
+  - step `fd399edc`: calls Discord.OnDownload
+  - step `4eddba32`: calls Email.OnDownload
+  - step `228af50d`: calls MediaBrowser.OnDownload
+  - step `63ec8412`: calls Gotify.OnDownload
+  - step `d4e070e9`: calls Join.OnDownload
+  - step `94d4b28e`: calls MailGun.OnDownload
+  - step `a0d7bbce`: calls Notifiarr.OnDownload
+  - step `6751f24e`: calls Ntfy.OnDownload
+  - step `7438be31`: calls PlexServer.OnDownload
+  - step `d77485f4`: calls Prowl.OnDownload
+  - step `8703c0db`: calls PushBullet.OnDownload
+  - step `0f0d56a2`: calls Pushcut.OnDownload
+  - step `7fafb21f`: calls Pushover.OnDownload
+  - step `3cb05390`: calls SendGrid.OnDownload
+  - step `d5ef6d46`: calls Signal.OnDownload
+  - step `4860d9ad`: calls Simplepush.OnDownload
+  - step `09019394`: calls Slack.OnDownload
+  - step `b1a3318c`: calls SynologyIndexer.OnDownload
+  - step `723353a6`: calls Telegram.OnDownload
+  - step `0ba9551f`: calls Trakt.OnDownload
+  - step `33525c12`: calls Twitter.OnDownload
+  - step `424f6d9e`: calls Webhook.OnDownload
+  - step `9e74f738`: calls Xbmc.OnDownload
 
 ## Can't be followed
 
-- ❓ step 81: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
-- ❓ step 139: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
-- ❓ step 188: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
-- ❓ step 209: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `8d2db6da`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- ❓ step `dbed9f9a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108`)
 
 ## Checks
 
@@ -56,161 +56,142 @@
 
 ## Steps
 
-- 1. calls NotificationService.GetMessage, only if `!message.NewDownload` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/NotificationService.cs:184`)
-  - steps 2–7: the same in other flows, written once in [`part-73b80e44e670`](pieces/part-73b80e44e670.md), where step 1 is step 2 here
-- 8. calls NotificationFactory.OnDownloadEnabled, only if `!message.NewDownload` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/NotificationService.cs:195`)
-  - 9. calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:59`)
-  - 10. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:59`)
-  - 11. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:62`)
-- 12. calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnDownloadEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:199`)
-  - 13. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
-- 14. calls EnumerableExtensions.Empty, only if `ShouldHandleSeries(notification.Definition, message.EpisodeInfo.Series)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:201`)
-- 15. calls NotificationBase.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-- 16. calls Apprise.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 17. calls Apprise.GetPosterUrl (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:30`)
-  - 18. calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:30`)
-- 19. calls CustomScript.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 20. calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:100`)
-  - 21. calls CustomScript.AddSeriesVariables (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:101`)
-    - steps 22–26: the same in other flows, written once in [`part-8533df24ba75`](pieces/part-8533df24ba75.md), where step 1 is step 22 here
-  - 27. calls MediaInfoFormatter.FormatAudioChannels (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:125`)
-    - 28. calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
-      - 29. calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
-  - 30. calls MediaInfoFormatter.FormatAudioCodec (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:126`)
-    - steps 31–35: the same in other flows, written once in [`part-dc413985b623`](pieces/part-dc413985b623.md), where step 1 is step 31 here
-  - 36. calls EnumerableExtensions.ConcatToString, only if `episodeFile.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:127`)
-  - 37. calls EnumerableExtensions.ConcatToString, only if `episodeFile.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:128`)
-  - 38. calls EnumerableExtensions.ConcatToString, only if `episodeFile.MediaInfo.SubtitleStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:131`)
-  - 39. calls MediaInfoFormatter.FormatVideoCodec (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:132`)
-    - 40. calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
-    - 41. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
-      - steps 42–44: the same in other flows, written once in [`part-db83292fd034`](pieces/part-db83292fd034.md), where step 1 is step 42 here
-    - 45. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step 41 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
-    - 46. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step 41 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
-    - 47. calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
-                videoFormat == "rpza" ||
-                videoFormat == "rv10" ||
-                videoFormat == "rv20" ||
-                videoFormat == "rv30" ||
-                videoFormat == "rv40" ||
-                videoFormat == "cinepak" ||
-                videoFormat == "rawvideo" ||
-                videoFormat == "msvideo1"` is false (an earlier guard) — as in step 32 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:271`)
-  - 48. calls MediaInfoFormatter.FormatVideoDynamicRangeType (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:133`)
-  - 49. calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:149`)
-- 50. calls Discord.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 51. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:147`)
-  - 52. calls Discord.GetTitle (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:152`)
-    - 53. calls EnumerableExtensions.Empty, only if `series == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:719`)
-    - 54. calls SeasonNumbersFormatter.Format, only if `seasonNumbers.Count > 1` — as in step 7 (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:735`)
-  - 55. calls StringExtensions.Join, only if `(DiscordImportFieldType)field` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:191`)
-  - 56. calls MediaInfoFormatter.FormatVideoCodec, only if `(DiscordImportFieldType)field` — as in step 39 (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:202`)
-  - 57. calls MediaInfoFormatter.FormatAudioCodec, only if `(DiscordImportFieldType)field` — as in step 30 (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:203`)
-  - 58. calls MediaInfoFormatter.FormatAudioChannels, only if `(DiscordImportFieldType)field` — as in step 27 (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:204`)
-  - 59. calls Discord.BytesToString, only if `(DiscordImportFieldType)field` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:212`)
-  - 60. calls EnumerableExtensions.ConcatToString, only if `message.EpisodeFile.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:217`)
-  - 61. calls EnumerableExtensions.ConcatToString, only if `message.EpisodeFile.MediaInfo.SubtitleStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:221`)
-  - 62. calls Discord.GetLinksString, only if `(DiscordImportFieldType)field` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:229`)
-    - 63. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:704`)
-  - 64. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var field in Settings.ImportFields)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:241`)
-  - 65. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var field in Settings.ImportFields)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:241`)
-  - 66. calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:247`)
-  - 67. calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:249`)
-- 68. calls Email.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 69. calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:43`)
-- 70. calls MediaBrowser.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 71. calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:44`)
-    - steps 72–82: the same in other flows, written once in [`part-980a538dbbad`](pieces/part-980a538dbbad.md), where step 1 is step 72 here
-  - 83. calls MediaBrowser.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:47`)
-    - 84. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:143`)
-      - 85. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28`)
-- 86. calls Gotify.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 87. calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:39`)
-- 88. calls Join.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 89. calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:27`)
-- 90. calls MailGun.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 91. calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:32`)
-- 92. calls Notifiarr.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 93. calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:35`)
-  - 94. calls WebhookBase.BuildOnDownloadPayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:35`)
-    - 95. calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:61`)
-      - 96. calls MediaCoverService.ConvertToLocalUrls, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:255`)
-        - steps 97–116: the same in other flows, written once in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), where step 1 is step 97 here
-      - 117. calls WebhookBase.GetTagLabels, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:257`)
-        - 118. calls TagRepository.GetTags, only if `series == null` is false (an earlier guard) — as in step 24 (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:267`)
-        - 119. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269`)
-- 120. calls Ntfy.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 121. calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:28`)
-- 122. calls PlexServer.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 123. calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:37`)
-    - 124. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:70`)
-      - steps 125–139: the same in other flows, written once in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), where step 1 is step 125 here
-    - 140. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` — as in step 84 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:75`)
-- 141. calls Prowl.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 142. calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:26`)
-- 143. calls PushBullet.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 144. calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:29`)
-- 145. calls Pushcut.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 146. calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:39`)
-  - 147. calls Pushcut.GetLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:39`)
-    - 148. calls NotificationMetadataLinkGenerator.GenerateLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:89`)
-      - 149. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var link in metadataLinks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/NotificationMetadataLinkGenerator.cs:22`)
-  - 150. calls Pushcut.GetPosterUrl (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:39`)
-- 151. calls Pushover.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 152. calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:26`)
-- 153. calls SendGrid.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 154. calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:32`)
-- 155. calls Signal.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 156. calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:26`)
-- 157. calls Simplepush.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 158. calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:26`)
-- 159. calls Slack.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 160. calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:58`)
-  - 161. calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:60`)
-- 162. calls SynologyIndexer.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 163. calls SynologyIndexerProxy.DeleteFile, only if `foreach (var oldFile in message.OldFiles)` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:34`)
-    - steps 164–168: the same in other flows, written once in [`part-6d7fffce6592`](pieces/part-6d7fffce6592.md), where step 1 is step 164 here
-  - 169. calls SynologyIndexerProxy.AddFile, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:40`)
-    - 170. calls SynologyIndexerProxy.Escape — as in step 164 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:47`)
-    - 171. calls SynologyIndexerProxy.ExecuteCommand — as in step 165 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:47`)
-- 172. calls Telegram.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 173. calls Telegram.GetLinks (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:38`)
-    - 174. calls NotificationMetadataLinkGenerator.GenerateLinks — as in step 148 (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:123`)
-  - 175. calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:40`)
-- 176. calls Trakt.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 177. calls Trakt.RefreshTokenIfNecessary (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:39`)
-    - steps 178–190: the same in other flows, written once in [`part-9b35e7b4542a`](pieces/part-9b35e7b4542a.md), where step 1 is step 178 here
-  - 191. calls Trakt.AddEpisodeToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:40`)
-    - 192. calls Trakt.MapResolution (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:173`)
-      - 193. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:317`)
-    - 194. calls Trakt.MapHdr (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:174`)
-    - 195. calls Trakt.MapMediaType (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:175`)
-    - 196. calls Trakt.MapAudio (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:176`)
-      - 197. calls MediaInfoFormatter.FormatAudioCodec, only if `episodeFile.MediaInfo is { PrimaryAudioStream: not null }` — as in step 30 (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:348`)
-    - 198. calls Trakt.MapAudioChannels (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:177`)
-      - 199. calls MediaInfoFormatter.FormatAudioChannels, only if `episodeFile.MediaInfo is not { PrimaryAudioStream: not null }` is false (an earlier guard) — as in step 27 (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:383`)
-    - 200. calls TraktProxy.AddToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:214`)
-      - steps 201–209: the same in other flows, written once in [`part-a73202fa26bb`](pieces/part-a73202fa26bb.md), where step 1 is step 201 here
-- 210. calls Twitter.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 211. calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:28`)
-- 212. calls Webhook.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 213. calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:33`)
-  - 214. calls WebhookBase.BuildOnDownloadPayload — as in step 94 (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:33`)
-- 215. calls Xbmc.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
-  - 216. calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:39`)
-  - 217. calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:40`)
-    - 218. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step 84 (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
-- 219. calls IProviderStatusServiceBase.RecordSuccess, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:204`)
-- 220. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:210`)
+- `ef8ab768` calls NotificationService.GetMessage, only if `!message.NewDownload` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/NotificationService.cs:184`)
+  - the steps under `ef8ab768` are the same in other flows, written once in [`part-72fd4ec8`](pieces/part-72fd4ec8.md)
+- `7117def4` calls NotificationFactory.OnDownloadEnabled, only if `!message.NewDownload` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/NotificationService.cs:195`)
+  - `5c88c8c2` calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:59`)
+  - `59f38bcf` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:59`)
+  - `4b313ddd` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:62`)
+- `27d31732` calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnDownloadEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:199`)
+  - `c8a560c6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
+- `b37db791` calls EnumerableExtensions.Empty, only if `ShouldHandleSeries(notification.Definition, message.EpisodeInfo.Series)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:201`)
+- `91e0bbac` calls NotificationBase.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+- `611e578b` calls Apprise.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `f86284e2` calls Apprise.GetPosterUrl (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:30`)
+  - `01973f89` calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:30`)
+- `9e1753ea` calls CustomScript.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `a7df1fba` calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:100`)
+  - `3deecc9c` calls CustomScript.AddSeriesVariables (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:101`)
+    - the steps under `3deecc9c` are the same in other flows, written once in [`part-f4bccbcf`](pieces/part-f4bccbcf.md)
+  - `70df4f3c` calls MediaInfoFormatter.FormatAudioChannels (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:125`)
+    - `6a896fbc` calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
+      - `5f746132` calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
+  - `6fbb2d4d` calls MediaInfoFormatter.FormatAudioCodec (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:126`)
+    - the steps under `6fbb2d4d` are the same in other flows, written once in [`part-313b9097`](pieces/part-313b9097.md)
+  - `1eebf23a` calls EnumerableExtensions.ConcatToString, only if `episodeFile.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:127`)
+  - `ce3e7ec1` calls EnumerableExtensions.ConcatToString, only if `episodeFile.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:128`)
+  - `6775c264` calls EnumerableExtensions.ConcatToString, only if `episodeFile.MediaInfo.SubtitleStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:131`)
+  - `cf63d058` calls MediaInfoFormatter.FormatVideoCodec (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:132`)
+    - the steps under `cf63d058` are the same in other flows, written once in [`part-0b8ede34`](pieces/part-0b8ede34.md)
+  - `84892a65` calls MediaInfoFormatter.FormatVideoDynamicRangeType (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:133`)
+  - `28df51e3` calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:149`)
+- `fd399edc` calls Discord.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `7eec9595` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:147`)
+  - `036076a2` calls Discord.GetTitle (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:152`)
+    - `9472e93b` calls EnumerableExtensions.Empty, only if `series == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:719`)
+    - `cf6b598d` calls SeasonNumbersFormatter.Format, only if `seasonNumbers.Count > 1` — as in step `a318a8ae` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:735`)
+  - `d1dd1b15` calls StringExtensions.Join, only if `(DiscordImportFieldType)field` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:191`)
+  - `26f9b76a` calls MediaInfoFormatter.FormatVideoCodec, only if `(DiscordImportFieldType)field` — as in step `cf63d058` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:202`)
+  - `2a88c444` calls MediaInfoFormatter.FormatAudioCodec, only if `(DiscordImportFieldType)field` — as in step `6fbb2d4d` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:203`)
+  - `93685a23` calls MediaInfoFormatter.FormatAudioChannels, only if `(DiscordImportFieldType)field` — as in step `70df4f3c` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:204`)
+  - `e1beb065` calls Discord.BytesToString, only if `(DiscordImportFieldType)field` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:212`)
+  - `fba656d9` calls EnumerableExtensions.ConcatToString, only if `message.EpisodeFile.MediaInfo.AudioStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:217`)
+  - `4dc3bed5` calls EnumerableExtensions.ConcatToString, only if `message.EpisodeFile.MediaInfo.SubtitleStreams` is set — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:221`)
+  - `0e44f5e2` calls Discord.GetLinksString, only if `(DiscordImportFieldType)field` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:229`)
+    - `320de395` calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:704`)
+  - `01d4c3e7` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var field in Settings.ImportFields)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:241`)
+  - `03d7758d` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var field in Settings.ImportFields)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:241`)
+  - `ed3c7839` calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:247`)
+  - `9d4c29dc` calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:249`)
+- `4eddba32` calls Email.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `139cfacd` calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:43`)
+- `228af50d` calls MediaBrowser.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `8e2a631d` calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:44`)
+    - the steps under `8e2a631d` are the same in other flows, written once in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md)
+  - `79c66bbb` calls MediaBrowser.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:47`)
+    - `2a77c923` calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:143`)
+      - `e34bd7d8` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28`)
+- `63ec8412` calls Gotify.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `e4268593` calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:39`)
+- `d4e070e9` calls Join.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `d0d2e6f5` calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:27`)
+- `94d4b28e` calls MailGun.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `7ca92e98` calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:32`)
+- `a0d7bbce` calls Notifiarr.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `1c991f8d` calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:35`)
+  - `42977907` calls WebhookBase.BuildOnDownloadPayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:35`)
+    - `52d6d21e` calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:61`)
+      - the steps under `52d6d21e` are the same in other flows, written once in [`part-80df6d1b`](pieces/part-80df6d1b.md)
+- `6751f24e` calls Ntfy.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `1f5cfb09` calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:28`)
+- `7438be31` calls PlexServer.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `a0a3a1d8` calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:37`)
+    - the steps under `a0a3a1d8` are the same in other flows, written once in [`part-f4d25e17`](pieces/part-f4d25e17.md)
+- `d77485f4` calls Prowl.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `546e538b` calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:26`)
+- `8703c0db` calls PushBullet.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `bb09c0cf` calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:29`)
+- `0f0d56a2` calls Pushcut.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `6b86a88e` calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:39`)
+  - `43727cc4` calls Pushcut.GetLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:39`)
+    - `bb3857d2` calls NotificationMetadataLinkGenerator.GenerateLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:89`)
+      - `bf91500a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var link in metadataLinks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/NotificationMetadataLinkGenerator.cs:22`)
+  - `c13d0811` calls Pushcut.GetPosterUrl (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:39`)
+- `7fafb21f` calls Pushover.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `1b7a539a` calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:26`)
+- `3cb05390` calls SendGrid.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `1e76bfa8` calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:32`)
+- `d5ef6d46` calls Signal.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `9ae49661` calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:26`)
+- `4860d9ad` calls Simplepush.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `577a7d1a` calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:26`)
+- `09019394` calls Slack.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `215e535d` calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:58`)
+  - `062dbe14` calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:60`)
+- `b1a3318c` calls SynologyIndexer.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `f18c69b9` calls SynologyIndexerProxy.DeleteFile, only if `foreach (var oldFile in message.OldFiles)` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:34`)
+    - the steps under `f18c69b9` are the same in other flows, written once in [`part-ea75d9fb`](pieces/part-ea75d9fb.md)
+  - `e907061f` calls SynologyIndexerProxy.AddFile, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:40`)
+    - `8eedad03` calls SynologyIndexerProxy.Escape — as in step `ea75d9fb` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:47`)
+    - `2a487318` calls SynologyIndexerProxy.ExecuteCommand — as in step `be162d64` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:47`)
+- `723353a6` calls Telegram.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `d4c833a5` calls Telegram.GetLinks (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:38`)
+    - `1dff9693` calls NotificationMetadataLinkGenerator.GenerateLinks — as in step `bb3857d2` (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:123`)
+  - `dd3427ee` calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:40`)
+- `0ba9551f` calls Trakt.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `77e452cc` calls Trakt.RefreshTokenIfNecessary (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:39`)
+    - the steps under `77e452cc` are the same in other flows, written once in [`part-b9497fa6`](pieces/part-b9497fa6.md)
+  - `a0d15440` calls Trakt.AddEpisodeToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:40`)
+    - `84ccb5f0` calls Trakt.MapResolution (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:173`)
+      - `8ac283df` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:317`)
+    - `d68bf5c8` calls Trakt.MapHdr (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:174`)
+    - `80406f45` calls Trakt.MapMediaType (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:175`)
+    - `02699352` calls Trakt.MapAudio (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:176`)
+      - `79c005f2` calls MediaInfoFormatter.FormatAudioCodec, only if `episodeFile.MediaInfo is { PrimaryAudioStream: not null }` — as in step `6fbb2d4d` (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:348`)
+    - `8df1b7d9` calls Trakt.MapAudioChannels (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:177`)
+      - `0e3c875c` calls MediaInfoFormatter.FormatAudioChannels, only if `episodeFile.MediaInfo is not { PrimaryAudioStream: not null }` is false (an earlier guard) — as in step `70df4f3c` (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:383`)
+    - `a2df19df` calls TraktProxy.AddToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:214`)
+      - the steps under `a2df19df` are the same in other flows, written once in [`part-f1c3706f`](pieces/part-f1c3706f.md)
+- `33525c12` calls Twitter.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `0e818737` calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:28`)
+- `424f6d9e` calls Webhook.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `24533710` calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:33`)
+  - `a15276c1` calls WebhookBase.BuildOnDownloadPayload — as in step `42977907` (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:33`)
+- `9e74f738` calls Xbmc.OnDownload 🟡, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` (`src/NzbDrone.Core/Notifications/NotificationService.cs:203`)
+  - `27ff8d65` calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:39`)
+  - `4947d80e` calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:40`)
+    - `f9fbcb9b` calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step `2a77c923` (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
+- `e4e86328` calls IProviderStatusServiceBase.RecordSuccess, only if `downloadMessage.OldFiles.Empty() || ((NotificationDefinition)notification.Definition).OnUpgrade` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:204`)
+- `982fb65c` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:210`)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 136 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 136 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws SynologyException, in step 165 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
-- throws SynologyException, in step 165 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
-- throws an exception, in step 167 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
-- throws TraktException, in step 207 (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:112`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws SynologyException, in step `be162d64` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
+- throws SynologyException, in step `be162d64` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
+- throws an exception, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
+- throws TraktException, in step `e3d5f075` (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:112`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:208`
 
 ## Scenarios
 
@@ -228,7 +209,6 @@
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:127) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:128) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
 - Stops here: shared code used by 13 places; EnumerableExtensions.ConcatToString's own walk continues it (src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:131) → [`shared-enumerableextensions-concattostring`](shared-enumerableextensions-concattostring.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 12 places; CustomScript.ExecuteScript's own walk continues it (src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:149) → [`shared-customscript-executescript`](shared-customscript-executescript.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:147) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:719) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
@@ -246,7 +226,6 @@
 - Stops here: shared code used by 10 places; IJoinProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Join/Join.cs:27) → [`shared-joinproxy-sendnotification`](shared-joinproxy-sendnotification.md)
 - Stops here: shared code used by 11 places; IMailgunProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:32) → [`shared-mailgunproxy-sendnotification`](shared-mailgunproxy-sendnotification.md)
 - Stops here: shared code used by 12 places; INotifiarrProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:35) → [`shared-notifiarrproxy-sendnotification`](shared-notifiarrproxy-sendnotification.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 10 places; INtfyProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:28) → [`shared-ntfyproxy-sendnotification`](shared-ntfyproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; IProwlProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:26) → [`shared-prowlproxy-sendnotification`](shared-prowlproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; IPushBulletProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:29) → [`shared-pushbulletproxy-sendnotification`](shared-pushbulletproxy-sendnotification.md)

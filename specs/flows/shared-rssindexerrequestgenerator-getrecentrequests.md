@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/RssIndexerRequestGenerator.cs:19`)
+- `17f1b5d0` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/RssIndexerRequestGenerator.cs:19`)
 
 ## Scenarios
 

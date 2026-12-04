@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls IBasicRepository.All — ends: hub, IBasicRepository.All: shared code used by 38 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:39`)
+- `c30ad6c5` calls IBasicRepository.All — ends: hub, IBasicRepository.All: shared code used by 38 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:39`)
 
 ## Scenarios
 

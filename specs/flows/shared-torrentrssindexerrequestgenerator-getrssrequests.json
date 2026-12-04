@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "7233e5515c4c",
-      "step": 1
+      "step": "c15b99b1"
     }
   ],
   "name": "TorrentRssIndexerRequestGenerator.GetRssRequests",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c15b99b1",
       "ref": "6c7b6c2269b5"
     },
     {
-      "n": 2,
+      "id": "2186144e",
       "ref": "f711a8f34b2e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

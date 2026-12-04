@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "94b6b7e343dd",
-      "step": 1
+      "step": "5ca9f2b2"
     }
   ],
   "name": "FileNameBuilder.Truncate",
@@ -44,32 +44,32 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5ca9f2b2",
       "ref": "39715d7427d8"
     },
     {
-      "n": 2,
+      "id": "1233a970",
       "ref": "5343302177fc"
     },
     {
-      "n": 3,
+      "id": "1d11ec3d",
       "ref": "6f949f2ca59c"
     },
     {
-      "n": 4,
+      "id": "cad1905f",
       "ref": "6f949f2ca59c",
-      "sameAs": 3
+      "sameAs": "1d11ec3d"
     },
     {
-      "n": 5,
+      "id": "c74542fe",
       "ref": "7656256f6620"
     },
     {
-      "n": 6,
+      "id": "22c9497f",
       "ref": "9cc5dbadc0e1",
-      "sameAs": 5
+      "sameAs": "c74542fe"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

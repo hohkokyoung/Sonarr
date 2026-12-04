@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "6e3c2936d5ef",
-      "step": 2
+      "step": "b1dba5fe"
     },
     {
       "ref": "8c7c3d84e98a",
-      "step": 4
+      "step": "1eda9493"
     }
   ],
   "name": "FetchAndParseRssService.Fetch",
@@ -48,25 +48,25 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d40632aa",
       "ref": "fa7da3783f4e"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "d40632aa",
+      "id": "b1dba5fe",
       "ref": "37fe28aa2707"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "d40632aa",
+      "id": "dae745d0",
       "ref": "df1f1f9a3cbd"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "dae745d0",
+      "id": "1eda9493",
       "ref": "dc5ec7be0be7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

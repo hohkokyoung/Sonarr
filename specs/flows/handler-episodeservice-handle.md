@@ -7,15 +7,15 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent is sent, `src/NzbDrone.Core/Tv/EpisodeService.cs:304`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.EpisodeFileAddedEvent
-- **Shared steps:** 4–6 in [`part-91a79b8b80be`](pieces/part-91a79b8b80be.md); each part lists their guesses and links too
+- **Shared steps:** under `f60a278a` in [`part-a891bfe1`](pieces/part-a891bfe1.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls EpisodeRepository.SetFileId, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` (`src/NzbDrone.Core/Tv/EpisodeService.cs:308`)
-  - 2. saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:275`)
-  - 3. calls BasicRepository.ModelUpdated (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:277`)
-    - steps 4–6: the same in other flows, written once in [`part-91a79b8b80be`](pieces/part-91a79b8b80be.md), where step 1 is step 4 here
-- 7. calls ICached.Find, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:312`)
+- `a9027067` calls EpisodeRepository.SetFileId, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` (`src/NzbDrone.Core/Tv/EpisodeService.cs:308`)
+  - `3cc99ca7` saves Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:275`)
+  - `f60a278a` calls BasicRepository.ModelUpdated (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:277`)
+    - the steps under `f60a278a` are the same in other flows, written once in [`part-a891bfe1`](pieces/part-a891bfe1.md)
+- `f1d86c2c` calls ICached.Find, only if `foreach (var episode in message.EpisodeFile.Episodes.Value)` — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Tv/EpisodeService.cs:312`)
 
 ## Scenarios
 

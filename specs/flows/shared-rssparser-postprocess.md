@@ -10,17 +10,17 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: RssParser.PostProcess, NewznabRssParser.PostProcess, TorznabRssParser.PostProcess; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.PostProcess
-  - step 2: runs NewznabRssParser.PostProcess
-  - step 4: runs TorznabRssParser.PostProcess
+  - step `991df131`: runs RssParser.PostProcess
+  - step `2d686b2d`: runs NewznabRssParser.PostProcess
+  - step `d6b45e87`: runs TorznabRssParser.PostProcess
 
 ## Steps
 
-- 1. runs RssParser.PostProcess 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:139`)
-- 2. runs NewznabRssParser.PostProcess 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:68`)
-  - 3. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:72`)
-- 4. runs TorznabRssParser.PostProcess 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:59`)
-  - 5. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
+- `991df131` runs RssParser.PostProcess 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:139`)
+- `2d686b2d` runs NewznabRssParser.PostProcess 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:68`)
+  - `ad38aedd` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:72`)
+- `d6b45e87` runs TorznabRssParser.PostProcess 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:59`)
+  - `c0bd1db6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
 
 ## Scenarios
 

@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:157`)
+- `cbad20bf` saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:157`)
 
 ## Scenarios
 

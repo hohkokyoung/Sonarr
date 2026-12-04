@@ -19,15 +19,15 @@
   "links": [
     {
       "ref": "c014b913b906",
-      "step": 3
+      "step": "31b1b4b6"
     },
     {
       "ref": "872e842f246b",
-      "step": 4
+      "step": "8adacd2e"
     },
     {
       "ref": "8963b8d3cfbf",
-      "step": 8
+      "step": "2df2ee86"
     }
   ],
   "name": "SeriesService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -56,50 +56,50 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ce4baca0",
       "ref": "1a2c865d57b1"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "ce4baca0",
+      "id": "e7dc1f30",
       "ref": "3121f2ca20cd"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "ce4baca0",
+      "id": "31b1b4b6",
       "ref": "fa7d7b9c5f80"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "ce4baca0",
+      "id": "8adacd2e",
       "ref": "92bd78780af8"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "ce4baca0",
+      "id": "de101a15",
       "ref": "39580f7c05ac"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "de101a15",
+      "id": "4e997ad1",
       "ref": "416f82e883bd"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "4e997ad1",
+      "id": "01b361f4",
       "ref": "0f1de75a2c48"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "ce4baca0",
+      "id": "2df2ee86",
       "ref": "6c1d07ecfff2"
     },
     {
-      "from": 1,
-      "n": 9,
+      "from": "ce4baca0",
+      "id": "6f5838b3",
       "ref": "05257eb9ba79"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

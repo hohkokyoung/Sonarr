@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:109`)
+- `7e0457d2` reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:109`)
 
 ## Scenarios
 

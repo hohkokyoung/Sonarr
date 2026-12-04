@@ -19,59 +19,59 @@
   "links": [
     {
       "ref": "1a2ef35f7bb5",
-      "step": 2
+      "step": "24fb96e8"
     },
     {
       "ref": "768395e44706",
-      "step": 3
+      "step": "16c8e5c7"
     },
     {
       "ref": "99c1b13aa5f9",
-      "step": 4
+      "step": "38ec10aa"
     },
     {
       "ref": "a7658bb4f901",
-      "step": 5
+      "step": "495f9827"
     },
     {
       "ref": "ef0460a4993c",
-      "step": 7
+      "step": "6c6526b7"
     },
     {
       "ref": "e6e3defe5216",
-      "step": 9
+      "step": "3a4adc3f"
     },
     {
       "ref": "48f7abe1cade",
-      "step": 10
+      "step": "af509dfb"
     },
     {
       "ref": "efa267ea3403",
-      "step": 12
+      "step": "209b029d"
     },
     {
       "ref": "b21d0509301d",
-      "step": 13
+      "step": "9df35de8"
     },
     {
       "ref": "be4a6384254c",
-      "step": 14
+      "step": "43b3dd4f"
     },
     {
       "ref": "360fb6d2513e",
-      "step": 15
+      "step": "eb209ba6"
     },
     {
       "ref": "38e0278dbd24",
-      "step": 17
+      "step": "35f6da6d"
     },
     {
       "ref": "38e0278dbd24",
-      "step": 18
+      "step": "13b73d9a"
     },
     {
       "ref": "8fc57c06810e",
-      "step": 19
+      "step": "91829f7a"
     }
   ],
   "name": "OidcConfigurationCheck.Check on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -101,100 +101,100 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2597bde4",
       "ref": "2df7803c107f"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "2597bde4",
+      "id": "24fb96e8",
       "ref": "fd7cf4003372"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "2597bde4",
+      "id": "16c8e5c7",
       "ref": "5b472e24f28d"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "2597bde4",
+      "id": "38ec10aa",
       "ref": "1bcbbd3d145e"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "2597bde4",
+      "id": "495f9827",
       "ref": "42153df3ccab"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "2597bde4",
+      "id": "cb433952",
       "ref": "21ed6a0e5f8d"
     },
     {
-      "n": 7,
+      "id": "6c6526b7",
       "ref": "2e0301a2b29e"
     },
     {
-      "n": 8,
+      "id": "26829762",
       "ref": "8e7778901728"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "26829762",
+      "id": "3a4adc3f",
       "ref": "d4abc4276883"
     },
     {
-      "n": 10,
+      "id": "af509dfb",
       "ref": "60ecc2af3f70"
     },
     {
-      "n": 11,
+      "id": "2fc133cf",
       "ref": "fbad2ff5c064"
     },
     {
-      "from": 11,
-      "n": 12,
+      "from": "2fc133cf",
+      "id": "209b029d",
       "ref": "1377955ce06b"
     },
     {
-      "from": 11,
-      "n": 13,
+      "from": "2fc133cf",
+      "id": "9df35de8",
       "ref": "de46ff7549fd"
     },
     {
-      "from": 11,
-      "n": 14,
+      "from": "2fc133cf",
+      "id": "43b3dd4f",
       "ref": "ef6b32b93cd9"
     },
     {
-      "from": 11,
-      "n": 15,
+      "from": "2fc133cf",
+      "id": "eb209ba6",
       "ref": "6e1307f49345"
     },
     {
-      "from": 11,
-      "n": 16,
+      "from": "2fc133cf",
+      "id": "2c364a46",
       "ref": "81aab22d8433"
     },
     {
-      "from": 11,
-      "n": 17,
+      "from": "2fc133cf",
+      "id": "35f6da6d",
       "ref": "5885d1c7554d"
     },
     {
-      "from": 11,
-      "n": 18,
+      "from": "2fc133cf",
+      "id": "13b73d9a",
       "ref": "5885d1c7554d"
     },
     {
-      "n": 19,
+      "id": "91829f7a",
       "ref": "a5568c790cad"
     }
   ],
   "unknowns": [
     {
       "ref": "4bd9209a468f",
-      "step": 16
+      "step": "2c364a46"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -10,11 +10,11 @@
 
 ## Steps
 
-- 1. calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:27`)
-- 2. calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:28`)
-- 3. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:34`)
-- 4. calls ILocalizationService.GetLocalizedString, only if `backOffProviders.Count == enabledProviders.Count` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:44`)
-- 5. calls ILocalizationService.GetLocalizedString, only if `backOffProviders.Count == enabledProviders.Count` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:51`)
+- `c31f876a` calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:27`)
+- `57e70084` calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:28`)
+- `f5c39689` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:34`)
+- `5666e847` calls ILocalizationService.GetLocalizedString, only if `backOffProviders.Count == enabledProviders.Count` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:44`)
+- `4fd2e99f` calls ILocalizationService.GetLocalizedString, only if `backOffProviders.Count == enabledProviders.Count` is false (an earlier guard) — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/DownloadClientStatusCheck.cs:51`)
 
 ## Scenarios
 

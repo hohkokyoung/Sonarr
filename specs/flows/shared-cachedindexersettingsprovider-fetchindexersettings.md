@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls IProviderFactory.Find — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Indexers/CachedIndexerSettingsProvider.cs:42`)
+- `0ddd63dd` calls IProviderFactory.Find — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Indexers/CachedIndexerSettingsProvider.cs:42`)
 
 ## Scenarios
 

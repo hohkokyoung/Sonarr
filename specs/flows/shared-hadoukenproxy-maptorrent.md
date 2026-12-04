@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls HadoukenProxy.ParseState (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:142`)
+- `c78a7190` calls HadoukenProxy.ParseState (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:142`)
 
 ## Scenarios
 

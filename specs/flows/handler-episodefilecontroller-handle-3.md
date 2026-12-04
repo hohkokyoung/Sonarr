@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:197`)
+- `a5657fcd` calls RestControllerWithSignalR.BroadcastResourceChange — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:197`)
 
 ## Scenarios
 

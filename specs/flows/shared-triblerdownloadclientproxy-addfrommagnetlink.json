@@ -14,11 +14,11 @@
   "exits": [
     {
       "ref": "4c78b96bd149",
-      "step": 10
+      "step": "719e7e02"
     },
     {
       "ref": "17178dd34087",
-      "step": 10
+      "step": "719e7e02"
     }
   ],
   "guesses": [],
@@ -30,39 +30,39 @@
   "links": [
     {
       "ref": "78796304ae8d",
-      "step": 2
+      "step": "79977069"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 4
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 5
+      "step": "df5e773a"
     },
     {
       "ref": "c4281f979f1a",
-      "step": 6
+      "step": "b0065f7c"
     },
     {
       "ref": "d64e1979284d",
-      "step": 7
+      "step": "9a02948d"
     },
     {
       "ref": "c6edec468601",
-      "step": 8
+      "step": "64e11573"
     },
     {
       "ref": "231f0749a1ae",
-      "step": 9
+      "step": "3dde887a"
     },
     {
       "ref": "206fa006722b",
-      "step": 11
+      "step": "27998818"
     },
     {
       "ref": "0471047c8190",
-      "step": 13
+      "step": "24f5a36a"
     }
   ],
   "name": "TriblerDownloadClientProxy.AddFromMagnetLink",
@@ -129,71 +129,71 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4b75545c",
       "ref": "44575f2d4fd7"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "4b75545c",
+      "id": "79977069",
       "ref": "50a6822738b9"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "4b75545c",
+      "id": "67d8eccf",
       "ref": "a8cf78f520dd"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "67d8eccf",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "67d8eccf",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "4b75545c",
+      "id": "b0065f7c",
       "ref": "f43307c3377c"
     },
     {
-      "n": 7,
+      "id": "9a02948d",
       "ref": "4e4ce75836c2"
     },
     {
-      "n": 8,
+      "id": "64e11573",
       "ref": "e974f281de95"
     },
     {
-      "n": 9,
+      "id": "3dde887a",
       "ref": "3cd6c361039f"
     },
     {
-      "n": 10,
+      "id": "719e7e02",
       "ref": "d4a3517624fd"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "719e7e02",
+      "id": "27998818",
       "ref": "cb83a50d1327"
     },
     {
-      "from": 10,
-      "n": 12,
+      "from": "719e7e02",
+      "id": "5f62cff6",
       "ref": "7036c769d77a"
     },
     {
-      "from": 10,
-      "n": 13,
+      "from": "719e7e02",
+      "id": "24f5a36a",
       "ref": "107aee982555"
     }
   ],
   "unknowns": [
     {
       "ref": "31c3074f7f7b",
-      "step": 12
+      "step": "5f62cff6"
     }
   ],
-  "version": 8
+  "version": 9
 }

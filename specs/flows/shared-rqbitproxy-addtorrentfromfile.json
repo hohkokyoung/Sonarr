@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "5ef70c446886",
-      "step": 1
+      "step": "d16cb50e"
     },
     {
       "ref": "4958d50a6515",
-      "step": 2
+      "step": "a9226ef1"
     },
     {
       "ref": "4e3b54bf882e",
-      "step": 3
+      "step": "a1fe61da"
     },
     {
       "ref": "a881f04b3897",
-      "step": 6
+      "step": "5f1386fc"
     }
   ],
   "name": "RQbitProxy.AddTorrentFromFile",
@@ -56,43 +56,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d16cb50e",
       "ref": "51d939cac8cf"
     },
     {
-      "n": 2,
+      "id": "a9226ef1",
       "ref": "32385861740b"
     },
     {
-      "n": 3,
+      "id": "a1fe61da",
       "ref": "7766a67142eb"
     },
     {
-      "n": 4,
+      "id": "a068c20f",
       "ref": "b4bfbd98f077"
     },
     {
-      "n": 5,
+      "id": "405dc347",
       "ref": "e27fbae005cd"
     },
     {
-      "n": 6,
+      "id": "5f1386fc",
       "ref": "8c04418ab33b"
     },
     {
-      "n": 7,
+      "id": "af5e479d",
       "ref": "fe4933235aa1"
     },
     {
-      "n": 8,
+      "id": "dab9945c",
       "ref": "465e1774b6d0"
     }
   ],
   "unknowns": [
     {
       "ref": "6b00287be4da",
-      "step": 7
+      "step": "af5e479d"
     }
   ],
-  "version": 8
+  "version": 9
 }

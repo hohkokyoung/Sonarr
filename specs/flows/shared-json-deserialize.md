@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:47`)
-- 2. calls Json.DetailedJsonReaderException, only if `(JsonReaderException ex)` (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:51`)
+- `c2f0abf5` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:47`)
+- `f943ee4b` calls Json.DetailedJsonReaderException, only if `(JsonReaderException ex)` (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:51`)
 
 ## Early exits
 

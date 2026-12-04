@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Reject — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/DownloadSpecDecision.cs:21`)
+- `8b332228` calls DownloadSpecDecision.Reject — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/DownloadSpecDecision.cs:21`)
 
 ## Scenarios
 

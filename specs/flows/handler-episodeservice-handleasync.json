@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "5247a28e4c88",
-      "step": 1
+      "step": "ecd1df53"
     },
     {
       "ref": "b0c61f150629",
-      "step": 4
+      "step": "4f0c7b76"
     }
   ],
   "name": "EpisodeService.HandleAsync on NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent",
@@ -52,23 +52,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ecd1df53",
       "ref": "9017a57ac7be"
     },
     {
-      "n": 2,
+      "id": "19a9e3eb",
       "ref": "82d9058ed038"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "19a9e3eb",
+      "id": "cb63f368",
       "ref": "0abdf72d83c8"
     },
     {
-      "n": 4,
+      "id": "4f0c7b76",
       "ref": "4ce55660c815"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

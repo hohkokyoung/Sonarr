@@ -17,47 +17,47 @@
   "links": [
     {
       "ref": "8c6f558a4b72",
-      "step": 1
+      "step": "7c8c57a5"
     },
     {
       "ref": "6a985b7528b0",
-      "step": 2
+      "step": "e0b72eb8"
     },
     {
       "ref": "af21060f3e81",
-      "step": 4
+      "step": "579b31c8"
     },
     {
       "ref": "360eacdb073b",
-      "step": 5
+      "step": "991ea812"
     },
     {
       "ref": "42ed84baa714",
-      "step": 6
+      "step": "e4717e5f"
     },
     {
       "ref": "833ee77fdff7",
-      "step": 7
+      "step": "b8186b7b"
     },
     {
       "ref": "c5b80118fc5e",
-      "step": 8
+      "step": "49737d60"
     },
     {
       "ref": "7210511b0fc6",
-      "step": 9
+      "step": "84399e5c"
     },
     {
       "ref": "26e6217508ab",
-      "step": 10
+      "step": "d8abd725"
     },
     {
       "ref": "37d0d49f35fb",
-      "step": 11
+      "step": "069c2e08"
     },
     {
       "ref": "624bb4bc3bd1",
-      "step": 12
+      "step": "a59aa2cf"
     }
   ],
   "name": "QBittorrentProxyV2.AddTorrentDownloadFormParameters",
@@ -84,57 +84,57 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7c8c57a5",
       "ref": "738a9463e80b"
     },
     {
-      "n": 2,
+      "id": "e0b72eb8",
       "ref": "27104e5931a5"
     },
     {
-      "n": 3,
+      "id": "4da952fc",
       "ref": "32f7137339c7"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "4da952fc",
+      "id": "579b31c8",
       "ref": "b78d9c17b613"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "4da952fc",
+      "id": "991ea812",
       "ref": "d8da21aae05d"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "4da952fc",
+      "id": "e4717e5f",
       "ref": "cb8699ae5593"
     },
     {
-      "n": 7,
+      "id": "b8186b7b",
       "ref": "1464ec4e3b3e"
     },
     {
-      "n": 8,
+      "id": "49737d60",
       "ref": "002f2f4eaee0"
     },
     {
-      "n": 9,
+      "id": "84399e5c",
       "ref": "371befcf96a7"
     },
     {
-      "n": 10,
+      "id": "d8abd725",
       "ref": "2e0f7cbf06d6"
     },
     {
-      "n": 11,
+      "id": "069c2e08",
       "ref": "baf1c277bac6"
     },
     {
-      "n": 12,
+      "id": "a59aa2cf",
       "ref": "ddea7f69fcb1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

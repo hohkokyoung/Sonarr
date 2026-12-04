@@ -8,32 +8,32 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/InteractiveSearch/InteractiveSearchResult.tsx:126)
 - **Inputs:** ReleaseGrabResource.Guid, ReleaseGrabResource.IndexerId, ReleaseGrabResource.Override, ReleaseGrabResource.SearchInfo
-- **Shared steps:** 2–973 in [`part-bb1d6882c152`](pieces/part-bb1d6882c152.md); each part lists their guesses and links too
+- **Shared steps:** under `1efe1543` in [`part-9ac7a0fc`](pieces/part-9ac7a0fc.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useGrabRelease: calls a value taken from useGrabRelease's result; what it runs isn't known, so useGrabRelease stands for it
+- 🟡 step `1efe1543`: calls useGrabRelease: calls a value taken from useGrabRelease's result; what it runs isn't known, so useGrabRelease stands for it
 
 ## Can't be followed
 
-- ❓ step 297: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:54`)
-- ❓ step 314: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/TorrentClientBase.cs:151`)
-- ❓ step 497: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
-- ❓ step 594: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- ❓ step 648: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- ❓ step 664: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-- ❓ step 690: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-- ❓ step 743: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:182`)
-- ❓ step 756: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
-- ❓ step 773: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 780: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
-- ❓ step 815: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/UsenetClientBase.cs:54`)
-- ❓ step 869: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- ❓ step 880: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-- ❓ step 886: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-- ❓ step 891: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-- ❓ step 909: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- ❓ step 947: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `b7e8ecba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:54`)
+- ❓ step `32e8b4fd`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/TorrentClientBase.cs:151`)
+- ❓ step `d7a8b0ba`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:158`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `d76e5fde`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:182`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `5bcad93a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/UsenetClientBase.cs:54`)
+- ❓ step `d8952e3d`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- ❓ step `8fd52310`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- ❓ step `c7a805cf`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+- ❓ step `7a3bdc79`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
 
 ## Checks
 
@@ -101,136 +101,136 @@
 
 ## Steps
 
-- 1. calls useGrabRelease 🟡 (`frontend/src/InteractiveSearch/InteractiveSearchResult.tsx:78`)
-  - steps 2–973: the same in other flows, written once in [`part-bb1d6882c152`](pieces/part-bb1d6882c152.md), where step 1 is step 2 here
+- `1efe1543` calls useGrabRelease 🟡 (`frontend/src/InteractiveSearch/InteractiveSearchResult.tsx:78`)
+  - the steps under `1efe1543` are the same in other flows, written once in [`part-9ac7a0fc`](pieces/part-9ac7a0fc.md)
 
 ## Early exits
 
-- throws NzbDroneClientException, only if `remoteEpisode == null`, in step 3 (`src/Sonarr.Api.V5/Release/ReleaseController.cs:96`)
-- throws NzbDroneClientException, only if `episodes.Empty()`, in step 3 (`src/Sonarr.Api.V5/Release/ReleaseController.cs:149`)
-- throws NzbDroneClientException, only if `release.SearchInfo?.SeriesId.HasValue == true`, in step 3 (`src/Sonarr.Api.V5/Release/ReleaseController.cs:157`)
-- throws NzbDroneClientException, only if `remoteEpisode.Episodes.Empty()`, in step 3 (`src/Sonarr.Api.V5/Release/ReleaseController.cs:176`)
-- throws NzbDroneClientException, only if `(ReleaseDownloadException ex)`, in step 3 (`src/Sonarr.Api.V5/Release/ReleaseController.cs:184`)
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ArgumentNullException, only if `param.Value == null || !param.Value.HasValue`, in step 18 (`src/NzbDrone.Common/EnsureThat/EnsureNullableValueTypeExtensions.cs:14`)
-- throws ArgumentException, only if `param.Value == null || param.Value.Count < 1`, in step 23 (`src/NzbDrone.Common/EnsureThat/EnsureCollectionExtensions.cs:62`)
-- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step 40 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `part.HasValue && part.Value <= regularEpisodes.Count`, in step 148 (`src/NzbDrone.Core/Tv/EpisodeService.cs:274`)
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 216 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
-- throws DownloadClientUnavailableException, only if `!availableClients.Any()`, in step 239 (`src/NzbDrone.Core/Download/DownloadService.cs:77`)
-- throws an exception ❓, only if `ex is ReleaseDownloadException`, in step 239 (`src/NzbDrone.Core/Download/DownloadService.cs:110`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
-- throws DownloadClientUnavailableException, only if `!availableClients.Any()`, in step 239 (`src/NzbDrone.Core/Download/DownloadService.cs:118`)
-- throws DownloadClientUnavailableException, only if `downloadClient == null`, in step 242 (`src/NzbDrone.Core/Download/DownloadService.cs:130`)
-- throws an exception ❓, only if `(ReleaseUnavailableException)`, in step 242 (`src/NzbDrone.Core/Download/DownloadService.cs:160`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
-- throws an exception ❓, only if `(ReleaseBlockedException)`, in step 242 (`src/NzbDrone.Core/Download/DownloadService.cs:165`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
-- throws an exception ❓, only if `(DownloadClientRejectedReleaseException)`, in step 242 (`src/NzbDrone.Core/Download/DownloadService.cs:170`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
-- throws an exception ❓, only if `(ReleaseDownloadException ex)`, in step 242 (`src/NzbDrone.Core/Download/DownloadService.cs:183`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
-- throws NotSupportedException, only if `remoteEpisode.ParsedEpisodeInfo.FullSeason`, in step 272 (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:45`)
-- throws HttpException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step 274 (`src/NzbDrone.Common/Http/HttpClient.cs:290`)
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 276 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 276 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 276 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws ApplicationException, only if `values.Length > 1`, in step 288 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-- throws DownloadClientException, only if `Settings.StrmFolder.IsNullOrWhiteSpace()`, in step 298 (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:128`)
-- throws an exception ❓, only if `(ReleaseBlockedException)`, in step 306 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:86`); can't tell whether the catch at `src/NzbDrone.Core/Download/DownloadService.cs:157` takes it: the error's type isn't known
-- throws an exception ❓, only if `!magnetUrl.IsNullOrWhiteSpace()`, in step 306 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:92`); can't tell whether the catch at `src/NzbDrone.Core/Download/DownloadService.cs:157` takes it: the error's type isn't known
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(NotSupportedException ex)`, in step 306 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:107`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `torrentUrl.IsNullOrWhiteSpace()`, in step 306 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:123`)
-- throws WebException, turned into ReleaseDownloadException at src/NzbDrone.Core/Download/TorrentClientBase.cs:200, then turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `locationHeader != null`, in step 310 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:174`)
-- throws ReleaseUnavailableException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step 310 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:186`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step 310 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:198`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(WebException ex)`, in step 310 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:204`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(FormatException ex)`, in step 316 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:237`)
+- throws NzbDroneClientException, only if `remoteEpisode == null`, in step `88c2e773` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:96`)
+- throws NzbDroneClientException, only if `episodes.Empty()`, in step `88c2e773` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:149`)
+- throws NzbDroneClientException, only if `release.SearchInfo?.SeriesId.HasValue == true`, in step `88c2e773` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:157`)
+- throws NzbDroneClientException, only if `remoteEpisode.Episodes.Empty()`, in step `88c2e773` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:176`)
+- throws NzbDroneClientException, only if `(ReleaseDownloadException ex)`, in step `88c2e773` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:184`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ArgumentNullException, only if `param.Value == null || !param.Value.HasValue`, in step `2b93a68e` (`src/NzbDrone.Common/EnsureThat/EnsureNullableValueTypeExtensions.cs:14`)
+- throws ArgumentException, only if `param.Value == null || param.Value.Count < 1`, in step `a6b55173` (`src/NzbDrone.Common/EnsureThat/EnsureCollectionExtensions.cs:62`)
+- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step `eba73a7c` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
+- throws InvalidOperationException, only if `part.HasValue && part.Value <= regularEpisodes.Count`, in step `834e6e27` (`src/NzbDrone.Core/Tv/EpisodeService.cs:274`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws DownloadClientUnavailableException, only if `!availableClients.Any()`, in step `de710644` (`src/NzbDrone.Core/Download/DownloadService.cs:77`)
+- throws an exception ❓, only if `ex is ReleaseDownloadException`, in step `de710644` (`src/NzbDrone.Core/Download/DownloadService.cs:110`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
+- throws DownloadClientUnavailableException, only if `!availableClients.Any()`, in step `de710644` (`src/NzbDrone.Core/Download/DownloadService.cs:118`)
+- throws DownloadClientUnavailableException, only if `downloadClient == null`, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:130`)
+- throws an exception ❓, only if `(ReleaseUnavailableException)`, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:160`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
+- throws an exception ❓, only if `(ReleaseBlockedException)`, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:165`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
+- throws an exception ❓, only if `(DownloadClientRejectedReleaseException)`, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:170`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
+- throws an exception ❓, only if `(ReleaseDownloadException ex)`, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:183`); can't tell whether the catch at `src/Sonarr.Api.V5/Release/ReleaseController.cs:181` takes it: the error's type isn't known
+- throws NotSupportedException, only if `remoteEpisode.ParsedEpisodeInfo.FullSeason`, in step `a2642adc` (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:45`)
+- throws HttpException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step `51521864` (`src/NzbDrone.Common/Http/HttpClient.cs:290`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws DownloadClientException, only if `Settings.StrmFolder.IsNullOrWhiteSpace()`, in step `b26eb18d` (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:128`)
+- throws an exception ❓, only if `(ReleaseBlockedException)`, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:86`); can't tell whether the catch at `src/NzbDrone.Core/Download/DownloadService.cs:157` takes it: the error's type isn't known
+- throws an exception ❓, only if `!magnetUrl.IsNullOrWhiteSpace()`, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:92`); can't tell whether the catch at `src/NzbDrone.Core/Download/DownloadService.cs:157` takes it: the error's type isn't known
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(NotSupportedException ex)`, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:107`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `torrentUrl.IsNullOrWhiteSpace()`, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:123`)
+- throws WebException, turned into ReleaseDownloadException at src/NzbDrone.Core/Download/TorrentClientBase.cs:200, then turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `locationHeader != null`, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:174`)
+- throws ReleaseUnavailableException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:186`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:198`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(WebException ex)`, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:204`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(FormatException ex)`, in step `ea0adee3` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:237`)
 - throws ReleaseBlockedException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `remoteEpisode.ReleaseSource != ReleaseSourceType.InteractiveSearch &&
                     indexerSettings?.RejectBlocklistedTorrentHashesWhileGrabbing == true &&
-                    _blocklistService.BlocklistedTorrentHash(remoteEpisode.Series.Id, hash)`, in step 319 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:376`)
-- throws NotSupportedException, only if `!Settings.SaveMagnetFiles`, in step 331 (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:48`)
-- throws DownloadClientException, only if `actualHash.IsNullOrWhiteSpace()`, in step 334 (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:64`)
-- throws DownloadClientException, only if `item != null`, in step 348 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:182`)
-- throws an exception ❓, only if `(Exception ex)`, in step 349 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`); can't tell whether the catch at `src/NzbDrone.Core/Download/TorrentClientBase.cs:181` takes it: the error's type isn't known
-- throws DownloadClientException, only if `additionalTag`, in step 376 (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:79`)
-- throws NotSupportedException, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")`, in step 414 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:80`)
-- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(DownloadClientException ex) when (ex.InnerException is HttpException httpException && httpException.Response.StatusCode is HttpStatusCode.Conflict)`, in step 414 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:95`)
-- throws DownloadClientException, only if `result == "Fails."`, in step 424 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:160`)
-- throws DownloadClientException, only if `result == "Fails."`, in step 434 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:164`)
-- throws DownloadClientException, only if `response.GetIntResponse() != 0`, in step 501 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:88`)
-- throws an exception ❓, only if ``, in step 573 (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:33`); can't tell whether the catch at `src/NzbDrone.Core/Download/TorrentClientBase.cs:84` takes it: the error's type isn't known
-- throws ReleaseBlockedException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `rejections.Count == 0`, in step 580 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:353`)
-- throws DownloadClientException, only if `faultElement != null`, in step 590 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
-- throws DownloadClientException, only if `actualHash.IsNullOrWhiteSpace()`, in step 602 (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:91`)
-- throws DownloadClientException, only if `item != null`, in step 613 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:203`)
-- throws NotSupportedException, only if `Method != HttpMethod.Post`, in step 619 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383`)
+                    _blocklistService.BlocklistedTorrentHash(remoteEpisode.Series.Id, hash)`, in step `4a799b86` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:376`)
+- throws NotSupportedException, only if `!Settings.SaveMagnetFiles`, in step `c2711f58` (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:48`)
+- throws DownloadClientException, only if `actualHash.IsNullOrWhiteSpace()`, in step `57538d08` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:64`)
+- throws DownloadClientException, only if `item != null`, in step `9fa33c1d` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:182`)
+- throws an exception ❓, only if `(Exception ex)`, in step `80d80ff3` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`); can't tell whether the catch at `src/NzbDrone.Core/Download/TorrentClientBase.cs:181` takes it: the error's type isn't known
+- throws DownloadClientException, only if `additionalTag`, in step `dbecfc62` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:79`)
+- throws NotSupportedException, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")`, in step `04c90cc0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:80`)
+- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(DownloadClientException ex) when (ex.InnerException is HttpException httpException && httpException.Response.StatusCode is HttpStatusCode.Conflict)`, in step `04c90cc0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:95`)
+- throws DownloadClientException, only if `result == "Fails."`, in step `69c614fe` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:160`)
+- throws DownloadClientException, only if `result == "Fails."`, in step `a695d449` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:164`)
+- throws DownloadClientException, only if `response.GetIntResponse() != 0`, in step `042719e9` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:88`)
+- throws an exception ❓, only if ``, in step `2e009a3e` (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:33`); can't tell whether the catch at `src/NzbDrone.Core/Download/TorrentClientBase.cs:84` takes it: the error's type isn't known
+- throws ReleaseBlockedException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `rejections.Count == 0`, in step `0fdbc025` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:353`)
+- throws DownloadClientException, only if `faultElement != null`, in step `178181c6` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
+- throws DownloadClientException, only if `actualHash.IsNullOrWhiteSpace()`, in step `e94dcf95` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:91`)
+- throws DownloadClientException, only if `item != null`, in step `fb669590` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:203`)
+- throws NotSupportedException, only if `Method != HttpMethod.Post`, in step `8643c6f7` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383`)
 - throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 646 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `5e407ad6` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
 - throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 646 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
-- throws DownloadClientException, only if ``, in step 646 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 662 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step 662 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized`, in step 662 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`)
-- throws FreeboxDownloadException, only if `response.StatusCode == HttpStatusCode.NotFound`, in step 662 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 662 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`)
-- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.OK`, in step 662 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 685 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 685 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 685 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`)
-- throws DownloadClientException, only if `result.Error != null`, in step 685 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
-- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(DownloadClientException ex) when (ex.InnerException is HttpException httpException && httpException.Response.StatusCode is HttpStatusCode.Conflict)`, in step 693 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:171`)
-- throws DownloadClientException, only if `result == "Fails."`, in step 695 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:190`)
-- throws DownloadClientException, only if `result == "Fails."`, in step 705 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:186`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `!WaitForTorrent(hash, tries, retryDelay)`, in step 745 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:114`)
-- throws DownloadClientException, only if `response.GetIntResponse() != 0`, in step 747 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:110`)
-- throws DownloadClientException, only if `faultElement != null`, in step 751 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step 765 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
-- throws TransmissionException, only if `transmissionResponse == null`, in step 765 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
-- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step 765 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 765 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 765 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 765 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
-- throws NotSupportedException, in step 786 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:237`)
-- throws ReleaseUnavailableException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step 810 (`src/NzbDrone.Core/Download/UsenetClientBase.cs:66`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step 810 (`src/NzbDrone.Core/Download/UsenetClientBase.cs:78`)
-- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(WebException ex)`, in step 810 (`src/NzbDrone.Core/Download/UsenetClientBase.cs:84`)
-- throws InvalidNzbException, only if `nzb == null`, in step 816 (`src/NzbDrone.Core/Download/NzbValidationService.cs:31`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `5e407ad6` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
+- throws DownloadClientException, only if ``, in step `5e407ad6` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `5682c970` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step `5682c970` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized`, in step `5682c970` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`)
+- throws FreeboxDownloadException, only if `response.StatusCode == HttpStatusCode.NotFound`, in step `5682c970` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `5682c970` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`)
+- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.OK`, in step `5682c970` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `506c41f6` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `506c41f6` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `506c41f6` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`)
+- throws DownloadClientException, only if `result.Error != null`, in step `506c41f6` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
+- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(DownloadClientException ex) when (ex.InnerException is HttpException httpException && httpException.Response.StatusCode is HttpStatusCode.Conflict)`, in step `e2e2bad1` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:171`)
+- throws DownloadClientException, only if `result == "Fails."`, in step `468d6717` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:190`)
+- throws DownloadClientException, only if `result == "Fails."`, in step `a66e001c` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:186`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `!WaitForTorrent(hash, tries, retryDelay)`, in step `df31a05e` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:114`)
+- throws DownloadClientException, only if `response.GetIntResponse() != 0`, in step `5320aefe` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:110`)
+- throws DownloadClientException, only if `faultElement != null`, in step `208f40d8` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step `0688e09f` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
+- throws TransmissionException, only if `transmissionResponse == null`, in step `0688e09f` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
+- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step `0688e09f` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `0688e09f` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `0688e09f` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `0688e09f` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
+- throws NotSupportedException, in step `c0d4bf19` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:237`)
+- throws ReleaseUnavailableException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step `01d21eb8` (`src/NzbDrone.Core/Download/UsenetClientBase.cs:66`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `ex.Response.StatusCode is HttpStatusCode.NotFound or HttpStatusCode.Gone`, in step `01d21eb8` (`src/NzbDrone.Core/Download/UsenetClientBase.cs:78`)
+- throws ReleaseDownloadException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `(WebException ex)`, in step `01d21eb8` (`src/NzbDrone.Core/Download/UsenetClientBase.cs:84`)
+- throws InvalidNzbException, only if `nzb == null`, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:31`)
 - throws InvalidNzbException, only if `nzb.Name.LocalName.Equals("error") &&
                         nzb.TryGetAttributeValue("code", out var code) &&
-                        nzb.TryGetAttributeValue("description", out var description)`, in step 816 (`src/NzbDrone.Core/Download/NzbValidationService.cs:39`)
-- throws InvalidNzbException, only if `!nzb.Name.LocalName.Equals("nzb")`, in step 816 (`src/NzbDrone.Core/Download/NzbValidationService.cs:44`)
-- throws InvalidNzbException, only if `files.Empty()`, in step 816 (`src/NzbDrone.Core/Download/NzbValidationService.cs:53`)
-- throws an exception ❓, only if `(InvalidNzbException)`, in step 816 (`src/NzbDrone.Core/Download/NzbValidationService.cs:60`); can't tell whether the catch at `src/NzbDrone.Core/Download/DownloadService.cs:157` takes it: the error's type isn't known
-- throws InvalidNzbException, only if `(Exception ex)`, in step 816 (`src/NzbDrone.Core/Download/NzbValidationService.cs:64`)
-- throws DownloadClientException, only if `item != null`, in step 823 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:195`)
-- throws DownloadClientException, only if `response == null`, in step 847 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:43`)
-- throws DownloadClientException, only if `result.Result == NzbVortexResultType.NotLoggedIn`, in step 861 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`)
-- throws DownloadClientException, only if `(JsonException ex)`, in step 861 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 861 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 861 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 861 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`)
-- throws NzbVortexAuthenticationException, only if `authResult.LoginResult == NzbVortexLoginResultType.Failed`, in step 862 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`)
-- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `response == null`, in step 893 (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:48`)
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 905 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`)
-- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 905 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 905 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`)
-- throws DownloadClientException, only if `result.Error != null`, in step 905 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
-- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `response == null || response.Ids.Empty()`, in step 923 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:49`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 944 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 944 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 944 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 944 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
-- throws DownloadClientException, only if `result.Failed`, in step 948 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
-- throws DownloadClientUnavailableException, only if `availableProviders.Empty()`, in step 960 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:198`)
-- throws DownloadClientUnavailableException, only if `client == null`, in step 960 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:211`)
-- throws DownloadClientUnavailableException, only if `filterBlockedClients && blockedProviders.Contains(client.Definition.Id)`, in step 960 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:216`)
-- throws DownloadClientUnavailableException, only if `filterBlockedClients`, in step 960 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:233`)
+                        nzb.TryGetAttributeValue("description", out var description)`, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:39`)
+- throws InvalidNzbException, only if `!nzb.Name.LocalName.Equals("nzb")`, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:44`)
+- throws InvalidNzbException, only if `files.Empty()`, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:53`)
+- throws an exception ❓, only if `(InvalidNzbException)`, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:60`); can't tell whether the catch at `src/NzbDrone.Core/Download/DownloadService.cs:157` takes it: the error's type isn't known
+- throws InvalidNzbException, only if `(Exception ex)`, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:64`)
+- throws DownloadClientException, only if `item != null`, in step `353e797d` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:195`)
+- throws DownloadClientException, only if `response == null`, in step `c9f3b798` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:43`)
+- throws DownloadClientException, only if `result.Result == NzbVortexResultType.NotLoggedIn`, in step `098633b8` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`)
+- throws DownloadClientException, only if `(JsonException ex)`, in step `098633b8` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `098633b8` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `098633b8` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `098633b8` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`)
+- throws NzbVortexAuthenticationException, only if `authResult.LoginResult == NzbVortexLoginResultType.Failed`, in step `3ee2d8fd` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`)
+- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `response == null`, in step `8af32202` (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:48`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `31b16463` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`)
+- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `31b16463` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `31b16463` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`)
+- throws DownloadClientException, only if `result.Error != null`, in step `31b16463` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
+- throws DownloadClientRejectedReleaseException, turned into NzbDroneClientException at src/Sonarr.Api.V5/Release/ReleaseController.cs:181, only if `response == null || response.Ids.Empty()`, in step `e22e6364` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:49`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
+- throws DownloadClientException, only if `result.Failed`, in step `3596bdd1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
+- throws DownloadClientUnavailableException, only if `availableProviders.Empty()`, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:198`)
+- throws DownloadClientUnavailableException, only if `client == null`, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:211`)
+- throws DownloadClientUnavailableException, only if `filterBlockedClients && blockedProviders.Contains(client.Definition.Id)`, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:216`)
+- throws DownloadClientUnavailableException, only if `filterBlockedClients`, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:233`)
 
 ## Handled errors
 
-- throws an exception, in step 446 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:324`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:111`
-- throws an exception, in step 453 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:263`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
-- throws an exception, in step 459 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:346`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
-- throws an exception, in step 578 (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:46`), caught by `src/NzbDrone.Core/Download/TorrentClientBase.cs:282`
+- throws an exception, in step `b1fd2d18` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:324`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:111`
+- throws an exception, in step `85ae66f3` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:263`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
+- throws an exception, in step `f2877543` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:346`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
+- throws an exception, in step `4f2c443d` (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:46`), caught by `src/NzbDrone.Core/Download/TorrentClientBase.cs:282`
 
 ## Scenarios
 

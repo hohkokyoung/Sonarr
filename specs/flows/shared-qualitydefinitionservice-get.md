@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls QualityDefinitionService.GetAll (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:65`)
-  - 2. reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
+- `59c9bcf6` calls QualityDefinitionService.GetAll (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:65`)
+  - `e296a7bf` reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
 
 ## Scenarios
 

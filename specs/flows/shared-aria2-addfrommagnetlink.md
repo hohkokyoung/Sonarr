@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:40`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–9 in [`part-3b09f019b370`](pieces/part-3b09f019b370.md); each part lists their guesses and links too
+- **Shared steps:** under `6ddab67b` in [`part-62a7bb84`](pieces/part-62a7bb84.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
 
 ## Checks
 
@@ -18,22 +18,22 @@
 
 ## Steps
 
-- 1. calls Aria2Proxy.AddMagnet (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:42`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:103`)
-  - 3. calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:108`)
-    - steps 4–9: the same in other flows, written once in [`part-3b09f019b370`](pieces/part-3b09f019b370.md), where step 1 is step 4 here
-  - 10. calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:108`)
-  - 11. calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:109`)
-    - 12. calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
-      - 13. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
-- 14. calls Aria2.WaitForTorrent (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:48`)
-  - 15. calls Aria2Proxy.GetFromGID, only if `for (var i = 0; i < tries; i++)` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:206`)
-    - 16. calls Aria2Proxy.ExecuteRequest — as in step 3 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:45`)
-    - 17. calls Aria2Proxy.GetToken — as in step 10 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:45`)
+- `1407e101` calls Aria2Proxy.AddMagnet (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:42`)
+  - `fb52318e` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:103`)
+  - `6ddab67b` calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:108`)
+    - the steps under `6ddab67b` are the same in other flows, written once in [`part-62a7bb84`](pieces/part-62a7bb84.md)
+  - `5e865ee6` calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:108`)
+  - `f14a82f2` calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:109`)
+    - `16683e41` calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
+      - `be965642` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+- `af619b2d` calls Aria2.WaitForTorrent (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:48`)
+  - `16158fbd` calls Aria2Proxy.GetFromGID, only if `for (var i = 0; i < tries; i++)` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:206`)
+    - `2aab3f42` calls Aria2Proxy.ExecuteRequest — as in step `6ddab67b` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:45`)
+    - `b44eb8e6` calls Aria2Proxy.GetToken — as in step `5e865ee6` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:45`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `faultElement != null`, in step 3 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
+- throws DownloadClientException, only if `faultElement != null`, in step `6ddab67b` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
 
 ## Scenarios
 

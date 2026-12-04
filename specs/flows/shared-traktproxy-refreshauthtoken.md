@@ -9,15 +9,15 @@
 
 ## Can't be followed
 
-- ❓ step 5: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- ❓ step `a1aa9c47`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:77`)
-- 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:77`)
-- 3. calls HttpRequestBuilder.WithRateLimit (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:77`)
-- 4. calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
-- 5. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- `c4de6c73` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:77`)
+- `56361291` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:77`)
+- `0736fa40` calls HttpRequestBuilder.WithRateLimit (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:77`)
+- `e4a1d884` calls IHttpClient.Get — ends: hub, IHttpClient.Get: shared code used by 20 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- `a1aa9c47` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
 
 ## Scenarios
 

@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:114`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–8 in [`part-3b09f019b370`](pieces/part-3b09f019b370.md); each part lists their guesses and links too
+- **Shared steps:** under `e6027002` in [`part-62a7bb84`](pieces/part-62a7bb84.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
 
 ## Checks
 
@@ -18,17 +18,17 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:120`)
-- 2. calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:125`)
-  - steps 3–8: the same in other flows, written once in [`part-3b09f019b370`](pieces/part-3b09f019b370.md), where step 1 is step 3 here
-- 9. calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:125`)
-- 10. calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:126`)
-  - 11. calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
-    - 12. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+- `87ccdb0c` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:120`)
+- `e6027002` calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:125`)
+  - the steps under `e6027002` are the same in other flows, written once in [`part-62a7bb84`](pieces/part-62a7bb84.md)
+- `73da9c46` calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:125`)
+- `a664e228` calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:126`)
+  - `16683e41` calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
+    - `be965642` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `faultElement != null`, in step 2 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
+- throws DownloadClientException, only if `faultElement != null`, in step `e6027002` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
 
 ## Scenarios
 

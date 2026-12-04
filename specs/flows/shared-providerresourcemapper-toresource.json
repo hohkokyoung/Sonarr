@@ -11,27 +11,27 @@
   "guesses": [
     {
       "ref": "8168fadf69bf",
-      "step": 1
+      "step": "166f6e15"
     },
     {
       "ref": "0c199e472430",
-      "step": 2
+      "step": "1f441555"
     },
     {
       "ref": "4396cd1be7c8",
-      "step": 4
+      "step": "6d1c515f"
     },
     {
       "ref": "94c268fe23eb",
-      "step": 6
+      "step": "5e31c782"
     },
     {
       "ref": "3b3c51672145",
-      "step": 8
+      "step": "5f9b2a85"
     },
     {
       "ref": "f1ba07ce3122",
-      "step": 10
+      "step": "0544dd11"
     }
   ],
   "handled": [],
@@ -64,61 +64,61 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "166f6e15",
       "ref": "e8bc0de54d99"
     },
     {
-      "n": 2,
+      "id": "1f441555",
       "ref": "a1ea78f1c80b"
     },
     {
-      "backTo": 0,
-      "from": 2,
-      "n": 3,
+      "backTo": "start",
+      "from": "1f441555",
+      "id": "48372211",
       "ref": "dfb4bb525990"
     },
     {
-      "n": 4,
+      "id": "6d1c515f",
       "ref": "5676cc6907ce"
     },
     {
-      "backTo": 0,
-      "from": 4,
-      "n": 5,
+      "backTo": "start",
+      "from": "6d1c515f",
+      "id": "3e6e072d",
       "ref": "cccfba68dfe2"
     },
     {
-      "n": 6,
+      "id": "5e31c782",
       "ref": "2a23a4c8ec00"
     },
     {
-      "backTo": 0,
-      "from": 6,
-      "n": 7,
+      "backTo": "start",
+      "from": "5e31c782",
+      "id": "1bd34e65",
       "ref": "561c7e6c0877"
     },
     {
-      "n": 8,
+      "id": "5f9b2a85",
       "ref": "9a320d57ad83"
     },
     {
-      "backTo": 0,
-      "from": 8,
-      "n": 9,
+      "backTo": "start",
+      "from": "5f9b2a85",
+      "id": "f7b2be6f",
       "ref": "eb12c11b089b"
     },
     {
-      "n": 10,
+      "id": "0544dd11",
       "ref": "9adf9c6eb8b0"
     },
     {
-      "backTo": 0,
-      "from": 10,
-      "n": 11,
+      "backTo": "start",
+      "from": "0544dd11",
+      "id": "5806a0b4",
       "ref": "51965c83e790"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

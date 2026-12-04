@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "bec7dcca2b6e",
-      "step": 1
+      "step": "50af43d0"
     },
     {
       "ref": "f75964e1be8f",
-      "step": 3
+      "step": "925e56ac"
     }
   ],
   "name": "RootFolderService.GetBestRootFolderPath",
@@ -48,45 +48,45 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "50af43d0",
       "ref": "d47623765f92"
     },
     {
-      "n": 2,
+      "id": "32253127",
       "ref": "ddaf46fa3626"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "32253127",
+      "id": "925e56ac",
       "ref": "d858dd92f009"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "32253127",
+      "id": "13814322",
       "ref": "06951b4a62f5"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "13814322",
+      "id": "f57715e7",
       "ref": "251b8717f18a"
     },
     {
-      "from": 2,
-      "n": 6,
+      "from": "32253127",
+      "id": "a27aed5b",
       "ref": "34cac2451c8f"
     },
     {
-      "from": 2,
-      "n": 7,
+      "from": "32253127",
+      "id": "c43f8e0d",
       "ref": "126e8071f79a"
     },
     {
-      "from": 2,
-      "n": 8,
+      "from": "32253127",
+      "id": "1fe43cce",
       "ref": "610bbfa50ac9",
-      "sameAs": 7
+      "sameAs": "c43f8e0d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

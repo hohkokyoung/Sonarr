@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Find (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:111`)
-  - 2. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:117`)
+- `2cce90f9` calls BasicRepository.Find (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:111`)
+  - `46ac5036` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:117`)
 
 ## Scenarios
 

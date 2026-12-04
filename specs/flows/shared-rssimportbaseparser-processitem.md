@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:120`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–9 in [`part-4a476b862d98`](pieces/part-4a476b862d98.md); each part lists their guesses and links too
+- **Shared steps:** under `124b77c4` in [`part-e621c549`](pieces/part-e621c549.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: RssImportBaseParser.ProcessItem, PlexRssImportParser.ProcessItem; which one runs depends on the RssImportBaseParser the call is made on at run time
-  - step 1: runs RssImportBaseParser.ProcessItem
-  - step 2: runs PlexRssImportParser.ProcessItem
+  - step `6f90e379`: runs RssImportBaseParser.ProcessItem
+  - step `124b77c4`: runs PlexRssImportParser.ProcessItem
 
 ## Checks
 
@@ -20,9 +20,9 @@
 
 ## Steps
 
-- 1. runs RssImportBaseParser.ProcessItem 🟡 — goes back to the start (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:120`)
-- 2. runs PlexRssImportParser.ProcessItem 🟡 (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:21`)
-  - steps 3–9: the same in other flows, written once in [`part-4a476b862d98`](pieces/part-4a476b862d98.md), where step 1 is step 3 here
+- `6f90e379` runs RssImportBaseParser.ProcessItem 🟡 — goes back to the start (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:120`)
+- `124b77c4` runs PlexRssImportParser.ProcessItem 🟡 (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:21`)
+  - the steps under `124b77c4` are the same in other flows, written once in [`part-e621c549`](pieces/part-e621c549.md)
 
 ## Scenarios
 

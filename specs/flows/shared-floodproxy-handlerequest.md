@@ -6,21 +6,21 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:63`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–8 in [`part-abfd59e45991`](pieces/part-abfd59e45991.md); each part lists their guesses and links too
+- **Shared steps:** under `43bad22a` in [`part-99e44782`](pieces/part-99e44782.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 2: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `f6116970`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
 
 ## Steps
 
-- 1. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- 2. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- 3. calls ICached.Remove, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
+- `6c9ca3af` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- `f6116970` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- `1cbd5f48` calls ICached.Remove, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
                     ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:74`)
-- 4. calls FloodProxy.BuildCachedCookieKey, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
+- `43bad22a` calls FloodProxy.BuildCachedCookieKey, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
                     ex.Response.StatusCode == HttpStatusCode.Unauthorized` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:74`)
-  - steps 5–8: the same in other flows, written once in [`part-abfd59e45991`](pieces/part-abfd59e45991.md), where step 1 is step 5 here
+  - the steps under `43bad22a` are the same in other flows, written once in [`part-99e44782`](pieces/part-99e44782.md)
 
 ## Early exits
 

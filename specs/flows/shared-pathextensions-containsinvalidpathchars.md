@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
+- `bec02fbb` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
 
 ## Early exits
 

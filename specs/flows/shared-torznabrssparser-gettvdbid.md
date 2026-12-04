@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:159`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:161`)
+- `3d7582bf` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:159`)
+- `931276a3` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:161`)
 
 ## Scenarios
 

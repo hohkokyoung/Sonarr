@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.SelectList (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:19`)
-- 2. calls EpisodeService.GetEpisodesByFileId, only if `foreach (var episodeFileId in episodeFileIds)` (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:24`)
-  - 3. calls EpisodeRepository.GetEpisodeByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:171`)
-    - 4. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:94`)
+- `0aa04d07` calls EnumerableExtensions.SelectList (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:19`)
+- `1b7cd2bb` calls EpisodeService.GetEpisodesByFileId, only if `foreach (var episodeFileId in episodeFileIds)` (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:24`)
+  - `77f1e957` calls EpisodeRepository.GetEpisodeByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:171`)
+    - `e97a2d63` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:94`)
 
 ## Scenarios
 

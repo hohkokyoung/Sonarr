@@ -7,7 +7,7 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent, `src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:40`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent
-- **Shared steps:** 3–32 in [`part-54c66dda2de1`](pieces/part-54c66dda2de1.md); each part lists their guesses and links too
+- **Shared steps:** under `59138d62` in [`part-5b0c3efe`](pieces/part-5b0c3efe.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -15,13 +15,13 @@
 
 ## Steps
 
-- 1. calls IMediaFileService.GetFilesBySeries, only if `!_configService.EnableMediaInfo` is false (an earlier guard) — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:48`)
-- 2. calls UpdateMediaInfoService.UpdateMediaInfo, only if `foreach (var mediaFile in filteredMediaFiles)` (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:55`)
-  - steps 3–32: the same in other flows, written once in [`part-54c66dda2de1`](pieces/part-54c66dda2de1.md), where step 1 is step 3 here
+- `82f37dfb` calls IMediaFileService.GetFilesBySeries, only if `!_configService.EnableMediaInfo` is false (an earlier guard) — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:48`)
+- `59138d62` calls UpdateMediaInfoService.UpdateMediaInfo, only if `foreach (var mediaFile in filteredMediaFiles)` (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:55`)
+  - the steps under `59138d62` are the same in other flows, written once in [`part-5b0c3efe`](pieces/part-5b0c3efe.md)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 5 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `85c10ffc` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 

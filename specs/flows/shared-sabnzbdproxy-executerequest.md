@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 3: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `30fd1cc4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
 
 ## Checks
 
@@ -17,9 +17,9 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:219`)
-- 2. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
-- 3. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- `0ef567f2` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:219`)
+- `d23f974d` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- `30fd1cc4` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
 
 ## Early exits
 

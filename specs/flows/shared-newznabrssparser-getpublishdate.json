@@ -14,11 +14,11 @@
   "exits": [
     {
       "ref": "edf1115cf654",
-      "step": 3
+      "step": "58f8c363"
     },
     {
       "ref": "5530644b682f",
-      "step": 4
+      "step": "79d545a2"
     }
   ],
   "guesses": [],
@@ -30,15 +30,15 @@
   "links": [
     {
       "ref": "c2e763289c59",
-      "step": 2
+      "step": "4e975b50"
     },
     {
       "ref": "39e1c7a104f4",
-      "step": 5
+      "step": "eeebc027"
     },
     {
       "ref": "f2925da7d3bf",
-      "step": 6
+      "step": "155aa426"
     }
   ],
   "name": "NewznabRssParser.GetPublishDate",
@@ -105,38 +105,38 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "fa0e7a47",
       "ref": "09ecf8a1bb99"
     },
     {
-      "n": 2,
+      "id": "4e975b50",
       "ref": "dd8c3e1f573d"
     },
     {
-      "n": 3,
+      "id": "58f8c363",
       "ref": "bc514fa18bdf"
     },
     {
-      "n": 4,
+      "id": "79d545a2",
       "ref": "1c4a043dbdce"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "79d545a2",
+      "id": "eeebc027",
       "ref": "56e0e60a3801"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "79d545a2",
+      "id": "155aa426",
       "ref": "ba225ba78f6f"
     },
     {
-      "from": 4,
-      "n": 7,
+      "from": "79d545a2",
+      "id": "34d9e2c0",
       "ref": "d86f12f4c267",
-      "sameAs": 3
+      "sameAs": "58f8c363"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

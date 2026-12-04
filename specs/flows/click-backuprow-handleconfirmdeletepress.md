@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/System/Backup/BackupRow.tsx:130)
-- **Shared steps:** 5–16 in [`part-cc342fd49d32`](pieces/part-cc342fd49d32.md); each part lists their guesses and links too
+- **Shared steps:** under `4acb17bc` in [`part-305ff9df`](pieces/part-305ff9df.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteBackup: calls a value taken from useDeleteBackup's result; what it runs isn't known, so useDeleteBackup stands for it
+- 🟡 step `10957284`: calls useDeleteBackup: calls a value taken from useDeleteBackup's result; what it runs isn't known, so useDeleteBackup stands for it
 
 ## Checks
 
@@ -20,21 +20,21 @@
 
 ## Steps
 
-- 1. calls useDeleteBackup 🟡 (`frontend/src/System/Backup/BackupRow.tsx:73`)
-  - 2. calls DELETE {base}/api/v5/system/backup/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/Backup/useBackups.ts:26`)
-    - 3. runs BackupController.Delete (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:54`)
-      - 4. calls BackupController.GetBackupById (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:56`)
-        - steps 5–16: the same in other flows, written once in [`part-cc342fd49d32`](pieces/part-cc342fd49d32.md), where step 1 is step 5 here
-      - 17. calls BackupController.GetBackupPath, only if `backup == null` is false (an earlier guard) (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:63`)
-        - 18. calls BackupService.GetBackupFolder — as in step 9 (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:138`)
-      - 19. calls IDiskProvider.FileExists, only if `backup == null` is false (an earlier guard) — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:65`)
-      - 20. calls IDiskProvider.DeleteFile, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:70`)
-      - 21. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:72`)
+- `10957284` calls useDeleteBackup 🟡 (`frontend/src/System/Backup/BackupRow.tsx:73`)
+  - `28433c42` calls DELETE {base}/api/v5/system/backup/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/Backup/useBackups.ts:26`)
+    - `f29995da` runs BackupController.Delete (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:54`)
+      - `4acb17bc` calls BackupController.GetBackupById (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:56`)
+        - the steps under `4acb17bc` are the same in other flows, written once in [`part-305ff9df`](pieces/part-305ff9df.md)
+      - `a8dcbf5a` calls BackupController.GetBackupPath, only if `backup == null` is false (an earlier guard) (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:63`)
+        - `82639ba9` calls BackupService.GetBackupFolder — as in step `5cf40d21` (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:138`)
+      - `cd44a45d` calls IDiskProvider.FileExists, only if `backup == null` is false (an earlier guard) — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:65`)
+      - `22162bf5` calls IDiskProvider.DeleteFile, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:70`)
+      - `85326f75` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:72`)
 
 ## Early exits
 
-- throws NotFoundException, only if `backup == null`, in step 3 (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:60`)
-- throws NotFoundException, only if `!_diskProvider.FileExists(path)`, in step 3 (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:67`)
+- throws NotFoundException, only if `backup == null`, in step `f29995da` (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:60`)
+- throws NotFoundException, only if `!_diskProvider.FileExists(path)`, in step `f29995da` (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:67`)
 
 ## Scenarios
 

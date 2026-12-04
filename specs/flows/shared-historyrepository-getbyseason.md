@@ -6,34 +6,29 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/History/HistoryRepository.cs:69`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 10–18 in [`part-391703b772e9`](pieces/part-391703b772e9.md), 21–23 in [`part-bb950a069926`](pieces/part-bb950a069926.md), 26–28 in [`part-c210cae94bce`](pieces/part-c210cae94bce.md); each part lists their guesses and links too
+- **Shared steps:** under `7f3ca1b9` in [`part-898aa208`](pieces/part-898aa208.md), under `02cdaa02` in [`part-4a876068`](pieces/part-4a876068.md), under `6cb97d47` in [`part-f3d8e2d6`](pieces/part-f3d8e2d6.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
-- 2. calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
-- 3. calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
-- 4. calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
-- 5. calls SqlBuilderExtensions.Where, only if `eventType.HasValue` — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:78`)
-- 6. calls SqlMapperExtensions.QueryJoined (`src/NzbDrone.Core/History/HistoryRepository.cs:81`)
-  - 7. calls SqlBuilderExtensions.AddSelectTemplate (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:154`)
-    - 8. calls SqlBuilder.AddTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:97`)
-    - 9. calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:97`)
-      - steps 10–18: the same in other flows, written once in [`part-391703b772e9`](pieces/part-391703b772e9.md), where step 1 is step 10 here
-    - 19. calls TableMapper.SelectTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:97`)
-  - 20. calls SqlBuilderExtensions.Select (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:154`)
-    - steps 21–23: the same in other flows, written once in [`part-bb950a069926`](pieces/part-bb950a069926.md), where step 1 is step 21 here
-  - 24. calls SqlMapperExtensions.Query (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:156`)
-    - 25. calls SqlMapperExtensions.ApplyLazyLoad (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:41`)
-      - steps 26–28: the same in other flows, written once in [`part-c210cae94bce`](pieces/part-c210cae94bce.md), where step 1 is step 26 here
-    - 29. calls SqlMapperExtensions.ApplyLazyLoad — as in step 25 (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:42`)
-    - 30. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:46`)
-    - 31. calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:50`)
-    - 32. calls SqlBuilderExtensions.GetSqlLogString, only if `(Exception e)` — as in step 10 (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:54`)
+- `a1321aa4` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
+- `f8b684a7` calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
+- `0b11dafd` calls SqlBuilderExtensions.Join — ends: hub, SqlBuilderExtensions.Join: shared code used by 17 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
+- `7f290d23` calls SqlBuilderExtensions.Where — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:71`)
+- `8254205d` calls SqlBuilderExtensions.Where, only if `eventType.HasValue` — ends: hub, SqlBuilderExtensions.Where: shared code used by 15 places (`src/NzbDrone.Core/History/HistoryRepository.cs:78`)
+- `038239d6` calls SqlMapperExtensions.QueryJoined (`src/NzbDrone.Core/History/HistoryRepository.cs:81`)
+  - `75e38678` calls SqlBuilderExtensions.AddSelectTemplate (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:154`)
+    - `62d8ca2a` calls SqlBuilder.AddTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:97`)
+    - `7f3ca1b9` calls SqlBuilderExtensions.LogQuery (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:97`)
+      - the steps under `7f3ca1b9` are the same in other flows, written once in [`part-898aa208`](pieces/part-898aa208.md)
+    - `104328fb` calls TableMapper.SelectTemplate (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:97`)
+  - `02cdaa02` calls SqlBuilderExtensions.Select (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:154`)
+    - the steps under `02cdaa02` are the same in other flows, written once in [`part-4a876068`](pieces/part-4a876068.md)
+  - `6cb97d47` calls SqlMapperExtensions.Query (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:156`)
+    - the steps under `6cb97d47` are the same in other flows, written once in [`part-f3d8e2d6`](pieces/part-f3d8e2d6.md)
 
 ## Early exits
 
-- throws an exception, only if `(Exception e)`, in step 24 (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:55`)
+- throws an exception, only if `(Exception e)`, in step `6cb97d47` (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:55`)
 
 ## Scenarios
 
@@ -47,4 +42,3 @@
 - Stops here: shared code used by 17 places; SqlBuilderExtensions.Join's own walk continues it (src/NzbDrone.Core/History/HistoryRepository.cs:71) → [`shared-sqlbuilderextensions-join`](shared-sqlbuilderextensions-join.md)
 - Stops here: shared code used by 15 places; SqlBuilderExtensions.Where's own walk continues it (src/NzbDrone.Core/History/HistoryRepository.cs:71) → [`shared-sqlbuilderextensions-where`](shared-sqlbuilderextensions-where.md)
 - Stops here: shared code used by 15 places; SqlBuilderExtensions.Where's own walk continues it (src/NzbDrone.Core/History/HistoryRepository.cs:78) → [`shared-sqlbuilderextensions-where`](shared-sqlbuilderextensions-where.md)
-- Stops here: shared code used by 58 places; IDatabase.OpenConnection's own walk continues it (src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:46) → [`shared-idatabase-openconnection`](shared-idatabase-openconnection.md)

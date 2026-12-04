@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:89`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–149 in [`part-04ab2e4fbcef`](pieces/part-04ab2e4fbcef.md); each part lists their guesses and links too
+- **Shared steps:** under `c0b9ffca` in [`part-7db33365`](pieces/part-7db33365.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 5 guesses, each because: one of 5: ProviderFactory.Active, DownloadClientFactory.Active, ImportListFactory.Active, IndexerFactory.Active, NotificationFactory.Active; which one runs depends on the ProviderFactory the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 1: calls ProviderFactory.Active
-  - step 150: calls DownloadClientFactory.Active
-  - step 152: calls ImportListFactory.Active
-  - step 154: calls IndexerFactory.Active
-  - step 156: calls NotificationFactory.Active
+  - step `c0b9ffca`: calls ProviderFactory.Active
+  - step `7cf3caf1`: calls DownloadClientFactory.Active
+  - step `700aacfa`: calls ImportListFactory.Active
+  - step `02a456fd`: calls IndexerFactory.Active
+  - step `5ae7452c`: calls NotificationFactory.Active
 
 ## Checks
 
@@ -349,16 +349,16 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
-  - steps 2–149: the same in other flows, written once in [`part-04ab2e4fbcef`](pieces/part-04ab2e4fbcef.md), where step 1 is step 2 here
-- 150. calls DownloadClientFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
-  - 151. calls ProviderFactory.Active — as in step 1 (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:37`)
-- 152. calls ImportListFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
-  - 153. calls ProviderFactory.Active — as in step 1 (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:35`)
-- 154. calls IndexerFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
-  - 155. calls ProviderFactory.Active — as in step 1 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:42`)
-- 156. calls NotificationFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
-  - 157. calls ProviderFactory.Active — as in step 1 (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:42`)
+- `c0b9ffca` calls ProviderFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
+  - the steps under `c0b9ffca` are the same in other flows, written once in [`part-7db33365`](pieces/part-7db33365.md)
+- `7cf3caf1` calls DownloadClientFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
+  - `f1848f07` calls ProviderFactory.Active — as in step `c0b9ffca` (`src/NzbDrone.Core/Download/DownloadClientFactory.cs:37`)
+- `700aacfa` calls ImportListFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
+  - `ca2252ad` calls ProviderFactory.Active — as in step `c0b9ffca` (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:35`)
+- `02a456fd` calls IndexerFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
+  - `52da68f6` calls ProviderFactory.Active — as in step `c0b9ffca` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:42`)
+- `5ae7452c` calls NotificationFactory.Active 🟡 (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
+  - `49a5e678` calls ProviderFactory.Active — as in step `c0b9ffca` (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:42`)
 
 ## Scenarios
 

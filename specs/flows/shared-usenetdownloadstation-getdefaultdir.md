@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:422`)
-  - 2. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
-  - 3. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
+- `a3568904` calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:422`)
+  - `b2e561ff` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
+  - `594bbaf5` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
 
 ## Scenarios
 

@@ -7,17 +7,17 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerButton onPress (frontend/src/System/Backup/RestoreBackupModalContent.tsx:199)
-- **Shared steps:** 5–16 in [`part-cc342fd49d32`](pieces/part-cc342fd49d32.md), 43–70 in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md); each part lists their guesses and links too
+- **Shared steps:** under `66a9aa49` in [`part-305ff9df`](pieces/part-305ff9df.md), under `b12d989e` in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useRestoreBackup: calls a value taken from useRestoreBackup's result; what it runs isn't known, so useRestoreBackup stands for it
-- 🟡 step 2: calls POST {base}/api/v5/system/backup/restore/{*}: 2 endpoints fit (POST /api/v5/system/backup/restore/upload and POST /api/v5/system/backup/restore/{id:int})
-- 🟡 step 81: calls useRestoreBackupUpload: calls a value taken from useRestoreBackupUpload's result; what it runs isn't known, so useRestoreBackupUpload stands for it
+- 🟡 step `fccc5270`: calls useRestoreBackup: calls a value taken from useRestoreBackup's result; what it runs isn't known, so useRestoreBackup stands for it
+- 🟡 step `d3c68925`: calls POST {base}/api/v5/system/backup/restore/{*}: 2 endpoints fit (POST /api/v5/system/backup/restore/upload and POST /api/v5/system/backup/restore/{id:int})
+- 🟡 step `fdf952b9`: calls useRestoreBackupUpload: calls a value taken from useRestoreBackupUpload's result; what it runs isn't known, so useRestoreBackupUpload stands for it
 
 ## Can't be followed
 
-- ❓ step 82: HTTP POST to a URL built at runtime (`frontend/src/System/Backup/useBackups.ts:79`)
+- ❓ step `d6a90e66`: HTTP POST to a URL built at runtime (`frontend/src/System/Backup/useBackups.ts:79`)
 
 ## Checks
 
@@ -33,67 +33,67 @@
 
 ## Steps
 
-- 1. calls useRestoreBackup 🟡, only if `id` (`frontend/src/System/Backup/RestoreBackupModalContent.tsx:114`)
-  - 2. calls POST {base}/api/v5/system/backup/restore/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/Backup/useBackups.ts:50`)
-    - 3. runs BackupController.Restore (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:77`)
-      - 4. calls BackupController.GetBackupById (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:79`)
-        - steps 5–16: the same in other flows, written once in [`part-cc342fd49d32`](pieces/part-cc342fd49d32.md), where step 1 is step 5 here
-      - 17. calls TypedResults.NotFound in the package Microsoft.AspNetCore.Http.Results, only if `backup == null` — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:83`)
-      - 18. calls BackupController.GetBackupPath, only if `backup == null` is false (an earlier guard) (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:86`)
-        - 19. calls BackupService.GetBackupFolder — as in step 9 (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:138`)
-      - 20. calls BackupService.Restore, only if `backup == null` is false (an earlier guard) (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:87`)
-        - 21. calls BackupService.DeleteRestoreFolder, only if `backupFileName.EndsWith(".zip")` (`src/NzbDrone.Core/Backup/BackupService.cs:138`)
-          - 22. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Backup/BackupService.cs:236`)
-          - 23. calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(path)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/Backup/BackupService.cs:238`)
-        - 24. calls ArchiveService.Extract, only if `backupFileName.EndsWith(".zip")` (`src/NzbDrone.Core/Backup/BackupService.cs:142`)
-          - 25. calls ArchiveService.ExtractZip, only if `compressedFile.EndsWith(".zip", StringComparison.InvariantCultureIgnoreCase)` (`src/NzbDrone.Common/ArchiveService.cs:33`)
-            - 26. calls ZipFile.TestArchive in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:67`)
-            - 27. calls ZipFile.GetInputStream in the package ICSharpCode.SharpZipLib, only if `!zipEntry.IsFile` is false (an earlier guard) — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:86`)
-            - 28. writes a file through Directory.CreateDirectory, only if `directoryName.Length > 0` — ends: file, writes a file (Directory.CreateDirectory) (`src/NzbDrone.Common/ArchiveService.cs:100`)
-            - 29. writes a file through File.Create, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)` is false (an earlier guard) — ends: file, writes a file (File.Create) (`src/NzbDrone.Common/ArchiveService.cs:106`)
-            - 30. calls StreamUtils.Copy in the package ICSharpCode.SharpZipLib, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)` is false (an earlier guard) — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:108`)
-          - 31. calls ArchiveService.ExtractTgz, only if `compressedFile.EndsWith(".zip", StringComparison.InvariantCultureIgnoreCase)` is false (`src/NzbDrone.Common/ArchiveService.cs:37`)
-            - 32. calls TarArchive.CreateInputTarArchive in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:119`)
-            - 33. calls TarArchive.ExtractContents in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:120`)
-            - 34. calls TarArchive.Close in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:121`)
-        - 35. calls IDiskProvider.GetFiles, only if `backupFileName.EndsWith(".zip")` — ends: hub, IDiskProvider.GetFiles: shared code used by 22 places (`src/NzbDrone.Core/Backup/BackupService.cs:144`)
-        - 36. calls BackupService.DeleteRestoreFolder, only if `backupFileName.EndsWith(".zip")` — as in step 21 (`src/NzbDrone.Core/Backup/BackupService.cs:161`)
-        - 37. calls BackupService.ValidateConfigFile, only if `backupFileName.EndsWith(".xml")` (`src/NzbDrone.Core/Backup/BackupService.cs:169`)
-          - 38. calls BackupService.IsValidConfigFile (`src/NzbDrone.Core/Backup/BackupService.cs:265`)
-            - 39. calls DiskProviderBase.OpenReadStream (`src/NzbDrone.Core/Backup/BackupService.cs:275`)
-              - 40. calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:462`)
-        - 41. calls BackupService.RestoreConfigFile, only if `backupFileName.EndsWith(".xml")` (`src/NzbDrone.Core/Backup/BackupService.cs:170`)
-          - 42. calls DiskProviderBase.MoveFile (`src/NzbDrone.Core/Backup/BackupService.cs:226`)
-            - steps 43–70: the same in other flows, written once in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md), where step 1 is step 43 here
-          - 71. calls PathExtensions.GetConfigPath (`src/NzbDrone.Core/Backup/BackupService.cs:226`)
-            - 72. calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:354`)
-        - 73. calls BackupService.ValidateDatabase, only if `backupFileName.EndsWith(".xml")` is false (an earlier guard) (`src/NzbDrone.Core/Backup/BackupService.cs:175`)
-          - 74. calls BackupService.IsSqliteDatabase (`src/NzbDrone.Core/Backup/BackupService.cs:257`)
-            - 75. calls DiskProviderBase.OpenReadStream — as in step 39 (`src/NzbDrone.Core/Backup/BackupService.cs:290`)
-        - 76. calls BackupService.RestoreDatabase, only if `backupFileName.EndsWith(".xml")` is false (an earlier guard) (`src/NzbDrone.Core/Backup/BackupService.cs:176`)
-          - 77. calls DiskProviderBase.MoveFile — as in step 42 (`src/NzbDrone.Core/Backup/BackupService.cs:231`)
-          - 78. calls PathExtensions.GetDatabaseRestore (`src/NzbDrone.Core/Backup/BackupService.cs:231`)
-            - 79. calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:421`)
-      - 80. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results, only if `backup == null` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:89`)
-- 81. calls useRestoreBackupUpload 🟡, only if `file` (`frontend/src/System/Backup/RestoreBackupModalContent.tsx:118`)
-  - 82. can't be followed: HTTP POST to a URL built at runtime — ends: unknown, HTTP POST to a URL built at runtime (`frontend/src/System/Backup/useBackups.ts:79`)
-  - 83. calls getQueryPath, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/Backup/useBackups.ts:80`)
+- `fccc5270` calls useRestoreBackup 🟡, only if `id` (`frontend/src/System/Backup/RestoreBackupModalContent.tsx:114`)
+  - `d3c68925` calls POST {base}/api/v5/system/backup/restore/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/Backup/useBackups.ts:50`)
+    - `38410a16` runs BackupController.Restore (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:77`)
+      - `66a9aa49` calls BackupController.GetBackupById (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:79`)
+        - the steps under `66a9aa49` are the same in other flows, written once in [`part-305ff9df`](pieces/part-305ff9df.md)
+      - `0da79be7` calls TypedResults.NotFound in the package Microsoft.AspNetCore.Http.Results, only if `backup == null` — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:83`)
+      - `64a86551` calls BackupController.GetBackupPath, only if `backup == null` is false (an earlier guard) (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:86`)
+        - `82639ba9` calls BackupService.GetBackupFolder — as in step `5cf40d21` (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:138`)
+      - `6c391c0e` calls BackupService.Restore, only if `backup == null` is false (an earlier guard) (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:87`)
+        - `ff54d11c` calls BackupService.DeleteRestoreFolder, only if `backupFileName.EndsWith(".zip")` (`src/NzbDrone.Core/Backup/BackupService.cs:138`)
+          - `104e0028` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Backup/BackupService.cs:236`)
+          - `d95f4af6` calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(path)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/Backup/BackupService.cs:238`)
+        - `02b79d22` calls ArchiveService.Extract, only if `backupFileName.EndsWith(".zip")` (`src/NzbDrone.Core/Backup/BackupService.cs:142`)
+          - `00a1c641` calls ArchiveService.ExtractZip, only if `compressedFile.EndsWith(".zip", StringComparison.InvariantCultureIgnoreCase)` (`src/NzbDrone.Common/ArchiveService.cs:33`)
+            - `0c1f4d0a` calls ZipFile.TestArchive in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:67`)
+            - `e1004c43` calls ZipFile.GetInputStream in the package ICSharpCode.SharpZipLib, only if `!zipEntry.IsFile` is false (an earlier guard) — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:86`)
+            - `de110c54` writes a file through Directory.CreateDirectory, only if `directoryName.Length > 0` — ends: file, writes a file (Directory.CreateDirectory) (`src/NzbDrone.Common/ArchiveService.cs:100`)
+            - `6f2358ce` writes a file through File.Create, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)` is false (an earlier guard) — ends: file, writes a file (File.Create) (`src/NzbDrone.Common/ArchiveService.cs:106`)
+            - `e534fc66` calls StreamUtils.Copy in the package ICSharpCode.SharpZipLib, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)` is false (an earlier guard) — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:108`)
+          - `b728b32f` calls ArchiveService.ExtractTgz, only if `compressedFile.EndsWith(".zip", StringComparison.InvariantCultureIgnoreCase)` is false (`src/NzbDrone.Common/ArchiveService.cs:37`)
+            - `8cbff404` calls TarArchive.CreateInputTarArchive in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:119`)
+            - `c4eeefe4` calls TarArchive.ExtractContents in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:120`)
+            - `8ebddf03` calls TarArchive.Close in the package ICSharpCode.SharpZipLib — ends: unknown, a package's code (ICSharpCode.SharpZipLib), not walked (`src/NzbDrone.Common/ArchiveService.cs:121`)
+        - `764d3726` calls IDiskProvider.GetFiles, only if `backupFileName.EndsWith(".zip")` — ends: hub, IDiskProvider.GetFiles: shared code used by 22 places (`src/NzbDrone.Core/Backup/BackupService.cs:144`)
+        - `ff287872` calls BackupService.DeleteRestoreFolder, only if `backupFileName.EndsWith(".zip")` — as in step `ff54d11c` (`src/NzbDrone.Core/Backup/BackupService.cs:161`)
+        - `1576a273` calls BackupService.ValidateConfigFile, only if `backupFileName.EndsWith(".xml")` (`src/NzbDrone.Core/Backup/BackupService.cs:169`)
+          - `807b84c5` calls BackupService.IsValidConfigFile (`src/NzbDrone.Core/Backup/BackupService.cs:265`)
+            - `084ccdd8` calls DiskProviderBase.OpenReadStream (`src/NzbDrone.Core/Backup/BackupService.cs:275`)
+              - `e5db97e8` calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:462`)
+        - `1f88097d` calls BackupService.RestoreConfigFile, only if `backupFileName.EndsWith(".xml")` (`src/NzbDrone.Core/Backup/BackupService.cs:170`)
+          - `b12d989e` calls DiskProviderBase.MoveFile (`src/NzbDrone.Core/Backup/BackupService.cs:226`)
+            - the steps under `b12d989e` are the same in other flows, written once in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md)
+          - `d866bd57` calls PathExtensions.GetConfigPath (`src/NzbDrone.Core/Backup/BackupService.cs:226`)
+            - `41c263ff` calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:354`)
+        - `9945c5a9` calls BackupService.ValidateDatabase, only if `backupFileName.EndsWith(".xml")` is false (an earlier guard) (`src/NzbDrone.Core/Backup/BackupService.cs:175`)
+          - `d96f970b` calls BackupService.IsSqliteDatabase (`src/NzbDrone.Core/Backup/BackupService.cs:257`)
+            - `46b3e3fe` calls DiskProviderBase.OpenReadStream — as in step `084ccdd8` (`src/NzbDrone.Core/Backup/BackupService.cs:290`)
+        - `7bdf6c58` calls BackupService.RestoreDatabase, only if `backupFileName.EndsWith(".xml")` is false (an earlier guard) (`src/NzbDrone.Core/Backup/BackupService.cs:176`)
+          - `e0f1487a` calls DiskProviderBase.MoveFile — as in step `b12d989e` (`src/NzbDrone.Core/Backup/BackupService.cs:231`)
+          - `095ae58b` calls PathExtensions.GetDatabaseRestore (`src/NzbDrone.Core/Backup/BackupService.cs:231`)
+            - `f41e7064` calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:421`)
+      - `8c32ce35` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results, only if `backup == null` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:89`)
+- `fdf952b9` calls useRestoreBackupUpload 🟡, only if `file` (`frontend/src/System/Backup/RestoreBackupModalContent.tsx:118`)
+  - `d6a90e66` can't be followed: HTTP POST to a URL built at runtime — ends: unknown, HTTP POST to a URL built at runtime (`frontend/src/System/Backup/useBackups.ts:79`)
+  - `3db6d825` calls getQueryPath, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/Backup/useBackups.ts:80`)
 
 ## Early exits
 
-- answers NotFound, only if `backup == null`, in step 3 (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:83`)
-- throws RestoreBackupFailedException, only if `configFiles.Count == 0 && databaseFiles.Count == 0`, in step 20 (`src/NzbDrone.Core/Backup/BackupService.cs:150`)
-- throws IOException, only if `!zipFile.TestArchive(true, TestStrategy.FindFirstError, OnZipError)`, in step 25 (`src/NzbDrone.Common/ArchiveService.cs:69`)
-- throws IOException, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)`, in step 25 (`src/NzbDrone.Common/ArchiveService.cs:95`)
-- throws RestoreBackupFailedException, only if `!IsValidConfigFile(file)`, in step 37 (`src/NzbDrone.Core/Backup/BackupService.cs:267`)
-- throws FileNotFoundException, only if `!FileExists(path)`, in step 39 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`)
-- throws IOException, only if `source.PathEquals(destination)`, in step 42 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 51 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception, only if ``, in step 53 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
-- throws an exception, only if `srcData[i] != dstData[i]`, in step 63 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
-- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step 63 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
-- throws RestoreBackupFailedException, only if `!IsSqliteDatabase(file)`, in step 73 (`src/NzbDrone.Core/Backup/BackupService.cs:259`)
-- throws Error, only if `!response.ok`, in step 81 (`frontend/src/System/Backup/useBackups.ts:93`)
+- answers NotFound, only if `backup == null`, in step `38410a16` (`src/Sonarr.Api.V5/System/Backup/BackupController.cs:83`)
+- throws RestoreBackupFailedException, only if `configFiles.Count == 0 && databaseFiles.Count == 0`, in step `6c391c0e` (`src/NzbDrone.Core/Backup/BackupService.cs:150`)
+- throws IOException, only if `!zipFile.TestArchive(true, TestStrategy.FindFirstError, OnZipError)`, in step `00a1c641` (`src/NzbDrone.Common/ArchiveService.cs:69`)
+- throws IOException, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)`, in step `00a1c641` (`src/NzbDrone.Common/ArchiveService.cs:95`)
+- throws RestoreBackupFailedException, only if `!IsValidConfigFile(file)`, in step `1576a273` (`src/NzbDrone.Core/Backup/BackupService.cs:267`)
+- throws FileNotFoundException, only if `!FileExists(path)`, in step `084ccdd8` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`)
+- throws IOException, only if `source.PathEquals(destination)`, in step `b12d989e` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
+- throws an exception, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
+- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
+- throws RestoreBackupFailedException, only if `!IsSqliteDatabase(file)`, in step `9945c5a9` (`src/NzbDrone.Core/Backup/BackupService.cs:259`)
+- throws Error, only if `!response.ok`, in step `fdf952b9` (`frontend/src/System/Backup/useBackups.ts:93`)
 
 ## Scenarios
 

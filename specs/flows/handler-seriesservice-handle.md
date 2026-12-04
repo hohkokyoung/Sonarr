@@ -10,15 +10,15 @@
 
 ## Steps
 
-- 1. calls SeriesService.ClearStalePendingPaths (`src/NzbDrone.Core/Tv/SeriesService.cs:401`)
-  - 2. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:406`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Tv/SeriesService.cs:407`)
-  - 4. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/SeriesService.cs:410`)
-  - 5. calls SeriesService.GetSeriesIdsWithPendingMove, only if `seriesWithPendingPath.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/Tv/SeriesService.cs:415`)
-    - 6. calls CommandQueueManager.All (`src/NzbDrone.Core/Tv/SeriesService.cs:375`)
-      - 7. calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
-  - 8. calls EnumerableExtensions.Empty, only if `seriesWithPendingPath.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/SeriesService.cs:418`)
-  - 9. saves Series, only if `staleSeries.Empty()` is false (an earlier guard) — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:429`)
+- `ce4baca0` calls SeriesService.ClearStalePendingPaths (`src/NzbDrone.Core/Tv/SeriesService.cs:401`)
+  - `e7dc1f30` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:406`)
+  - `31b1b4b6` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Tv/SeriesService.cs:407`)
+  - `8adacd2e` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/SeriesService.cs:410`)
+  - `de101a15` calls SeriesService.GetSeriesIdsWithPendingMove, only if `seriesWithPendingPath.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/Tv/SeriesService.cs:415`)
+    - `4e997ad1` calls CommandQueueManager.All (`src/NzbDrone.Core/Tv/SeriesService.cs:375`)
+      - `01b361f4` calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
+  - `2df2ee86` calls EnumerableExtensions.Empty, only if `seriesWithPendingPath.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/SeriesService.cs:418`)
+  - `6f5838b3` saves Series, only if `staleSeries.Empty()` is false (an earlier guard) — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:429`)
 
 ## Scenarios
 

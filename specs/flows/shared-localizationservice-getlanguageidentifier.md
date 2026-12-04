@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls IsoLanguages.Get — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:89`)
-- 2. calls IsoLanguages.Get — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:89`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `isoLanguage.Language == Language.Norwegian` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:98`)
+- `b0cf2926` calls IsoLanguages.Get — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:89`)
+- `d8e7b637` calls IsoLanguages.Get — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:89`)
+- `651673fb` calls StringExtensions.IsNotNullOrWhiteSpace, only if `isoLanguage.Language == Language.Norwegian` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Localization/LocalizationService.cs:98`)
 
 ## Scenarios
 

@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "33ddedf89486",
-      "step": 3
+      "step": "9212b3a0"
     }
   ],
   "guesses": [],
@@ -26,15 +26,15 @@
   "links": [
     {
       "ref": "a592bfbaa1c7",
-      "step": 2
+      "step": "cbeaf703"
     },
     {
       "ref": "375acde89565",
-      "step": 4
+      "step": "e30236da"
     },
     {
       "ref": "1dac54c7c7e6",
-      "step": 6
+      "step": "f7bdd919"
     }
   ],
   "name": "AniListRequestGenerator.GetRequestList",
@@ -76,35 +76,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a07c39f1",
       "ref": "241d2e27197f"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "a07c39f1",
+      "id": "cbeaf703",
       "ref": "b0a02806e6aa"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "a07c39f1",
+      "id": "9212b3a0",
       "ref": "40ff64c09c9b"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "9212b3a0",
+      "id": "e30236da",
       "ref": "9e8166182018"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "a07c39f1",
+      "id": "602822f2",
       "ref": "351a052fa99b"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "a07c39f1",
+      "id": "f7bdd919",
       "ref": "a069c4f846e6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

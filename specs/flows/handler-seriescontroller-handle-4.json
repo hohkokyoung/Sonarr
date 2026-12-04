@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "42444efc4ddb",
-      "step": 1
+      "step": "9faf3df1"
     }
   ],
   "name": "SeriesController.Handle on NzbDrone.Core.MediaFiles.Events.SeriesRenamedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "9faf3df1",
       "ref": "d7e96cc5c3ef"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

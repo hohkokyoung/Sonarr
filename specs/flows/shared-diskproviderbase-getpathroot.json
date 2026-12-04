@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "32d01ab36563",
-      "step": 1
+      "step": "e4434303"
     },
     {
       "ref": "83533bc4b7d9",
-      "step": 2
+      "step": "9ab7fe7c"
     }
   ],
   "handled": [],
@@ -26,11 +26,11 @@
   "links": [
     {
       "ref": "3b7661078f93",
-      "step": 3
+      "step": "7b265ac4"
     },
     {
       "ref": "e896eaa4db7d",
-      "step": 4
+      "step": "2553af51"
     }
   ],
   "name": "DiskProviderBase.GetPathRoot",
@@ -57,36 +57,36 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "e4434303",
       "ref": "b7cf5cb015c1"
     },
     {
-      "n": 2,
+      "id": "9ab7fe7c",
       "ref": "7be44b44dc9a"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "9ab7fe7c",
+      "id": "7b265ac4",
       "ref": "1da69e8b212c"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "9ab7fe7c",
+      "id": "2553af51",
       "ref": "fa541ede97a8"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "9ab7fe7c",
+      "id": "b0fe65c6",
       "ref": "614223cdce9a"
     },
     {
-      "backTo": 0,
-      "from": 2,
-      "n": 6,
+      "backTo": "start",
+      "from": "9ab7fe7c",
+      "id": "9fe975b7",
       "ref": "cd3b60fc2436"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

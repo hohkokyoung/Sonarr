@@ -7,16 +7,7 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /add/import
-- **Shared steps:** 2–92 in [`part-844dfb99b76f`](pieces/part-844dfb99b76f.md), 119–123 in [`part-5edb6b56b8b3`](pieces/part-5edb6b56b8b3.md), 148–150 in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md); each part lists their guesses and links too
-
-## Guesses
-
-- 🟡 2 guesses, each because: one of 2: DiskProviderBase.GetAllMounts, DiskProvider.GetAllMounts; which one runs depends on the DiskProviderBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 132: calls DiskProviderBase.GetAllMounts
-  - step 133: calls DiskProvider.GetAllMounts
-- 🟡 2 guesses, each because: one of 2: DiskProviderBase.IsSpecialMount, DiskProvider.IsSpecialMount; which one runs depends on the DiskProviderBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 134: calls DiskProviderBase.IsSpecialMount
-  - step 135: calls DiskProvider.IsSpecialMount
+- **Shared steps:** under `a4d2fce5` in [`part-5b34d212`](pieces/part-5b34d212.md), under `a3290a1c` in [`part-82db6b3d`](pieces/part-82db6b3d.md), under `70839095` in [`part-746a5c0d`](pieces/part-746a5c0d.md), under `71b168cc` in [`part-03dc137c`](pieces/part-03dc137c.md), under `ef3ff6ff` in [`part-80ede53a`](pieces/part-80ede53a.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -29,92 +20,83 @@
 
 ## Steps
 
-- 1. runs on open: useRootFolders (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:23`)
-  - steps 2–92: the same in other flows, written once in [`part-844dfb99b76f`](pieces/part-844dfb99b76f.md), where step 1 is step 2 here
-- 93. runs on open: useAddRootFolder (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:25`)
-  - 94. declares POST {base}/api/v5/rootFolder, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/RootFolder/useRootFolders.ts:81`)
-  - 95. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/RootFolder/useRootFolders.ts:92`)
-- 96. runs on open: useIsWindows (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:28`)
-  - 97. calls useSystemStatusData — ends: hub, useSystemStatusData: shared code used by 10 places (`frontend/src/System/Status/useSystemStatus.ts:27`)
-- 98. runs on open: usePrevious (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:33`)
-  - 99. runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
-- 100. runs on open: useEffect (first render, then again when a dependency changes; again when isAdding, wasAdding, addError, newRootFolder, navigate changes) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:56`)
-  - 101. goes to `/add/import/${newRootFolder.id}` (navigate), only if `!isAdding && wasAdding && !addError && newRootFolder` — ends: screen, `/add/import/${newRootFolder.id}` (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:58`)
-- 102. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:63`)
-- 103. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:66`)
-- 104. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:67`)
-- 105. calls translate, only if `!isFetching && error` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:73`)
-- 106. calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:79`)
-- 107. calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:80`)
-- 108. calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:90`)
-- 109. calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:96`)
-- 110. calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:103`)
-- 111. calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:109`)
-- 112. calls translate, only if `!isAdding && addError` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:117`)
-- 113. calls translate, only if `hasRootFolders` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:138`)
-- 114. calls translate, only if `hasRootFolders` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:139`)
-- 115. shows FileBrowserModal (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:143`)
-  - 116. shows FileBrowserModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Components/FileBrowser/FileBrowserModal.tsx:18`)
-    - 117. runs on open: usePrevious (first render, then every render) — as in step 98 (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:55`)
-    - 118. runs on open: useSystemStatusData (first render, then every render) (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:56`)
-      - steps 119–123: the same in other flows, written once in [`part-5edb6b56b8b3`](pieces/part-5edb6b56b8b3.md), where step 1 is step 119 here
-    - 124. runs on open: usePaths (first render, then every render) (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:58`)
-      - 125. calls GET {base}/api/v5/filesystem (`frontend/src/Path/usePaths.ts:46`)
-        - 126. runs FileSystemController.GetContents (`src/Sonarr.Api.V5/FileSystem/FileSystemController.cs:29`)
-          - 127. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/FileSystem/FileSystemController.cs:31`)
-          - 128. calls FileSystemLookupService.LookupContents (`src/Sonarr.Api.V5/FileSystem/FileSystemController.cs:31`)
-            - 129. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:28`)
-            - 130. calls FileSystemLookupService.GetDrives, only if `OsInfo.IsWindows` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:33`)
-              - 131. calls DiskProviderBase.GetMounts (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:62`)
-                - 132. calls DiskProviderBase.GetAllMounts 🟡 — as in step 45 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-                - 133. calls DiskProvider.GetAllMounts 🟡 — as in step 47 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-                - 134. calls DiskProviderBase.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-                - 135. calls DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-              - 136. calls FileSystemLookupService.GetVolumeName (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:76`)
-                - 137. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:153`)
-            - 138. calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:43`)
-            - 139. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:44`)
-            - 140. calls FileSystemLookupService.GetResult, only if `allowFoldersWithoutTrailingSlashes &&
+- `a4d2fce5` runs on open: useRootFolders (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:23`)
+  - the steps under `a4d2fce5` are the same in other flows, written once in [`part-5b34d212`](pieces/part-5b34d212.md)
+- `cb28fd7d` runs on open: useAddRootFolder (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:25`)
+  - `86d9b181` declares POST {base}/api/v5/rootFolder, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/RootFolder/useRootFolders.ts:81`)
+  - `6db638ea` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/RootFolder/useRootFolders.ts:92`)
+- `ddfa25d4` runs on open: useIsWindows (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:28`)
+  - `75d23e71` calls useSystemStatusData — ends: hub, useSystemStatusData: shared code used by 10 places (`frontend/src/System/Status/useSystemStatus.ts:27`)
+- `05641af0` runs on open: usePrevious (first render, then every render) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:33`)
+  - `47cd4c9e` runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
+- `53811f95` runs on open: useEffect (first render, then again when a dependency changes; again when isAdding, wasAdding, addError, newRootFolder, navigate changes) (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:56`)
+  - `9f5e301b` goes to `/add/import/${newRootFolder.id}` (navigate), only if `!isAdding && wasAdding && !addError && newRootFolder` — ends: screen, `/add/import/${newRootFolder.id}` (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:58`)
+- `728d6fb2` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:63`)
+- `85914215` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:66`)
+- `44281ae1` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:67`)
+- `408dbdc0` calls translate, only if `!isFetching && error` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:73`)
+- `af3d9bbb` calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:79`)
+- `f48a3b7a` calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:80`)
+- `1bdd628f` calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:90`)
+- `d0fe59a8` calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:96`)
+- `8f06b698` calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:103`)
+- `a9355b5b` calls translate, only if `!error && isFetched` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:109`)
+- `3efe800d` calls translate, only if `!isAdding && addError` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:117`)
+- `78bc17be` calls translate, only if `hasRootFolders` — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:138`)
+- `350ed0f6` calls translate, only if `hasRootFolders` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:139`)
+- `2fb4bb06` shows FileBrowserModal (`frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:143`)
+  - `87f804c2` shows FileBrowserModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Components/FileBrowser/FileBrowserModal.tsx:18`)
+    - `9f5f15c8` runs on open: usePrevious (first render, then every render) — as in step `05641af0` (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:55`)
+    - `a3290a1c` runs on open: useSystemStatusData (first render, then every render) (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:56`)
+      - the steps under `a3290a1c` are the same in other flows, written once in [`part-82db6b3d`](pieces/part-82db6b3d.md)
+    - `7776b7ab` runs on open: usePaths (first render, then every render) (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:58`)
+      - `0400fd3c` calls GET {base}/api/v5/filesystem (`frontend/src/Path/usePaths.ts:46`)
+        - `34c5a55f` runs FileSystemController.GetContents (`src/Sonarr.Api.V5/FileSystem/FileSystemController.cs:29`)
+          - `9a6bb3b4` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/FileSystem/FileSystemController.cs:31`)
+          - `30c92839` calls FileSystemLookupService.LookupContents (`src/Sonarr.Api.V5/FileSystem/FileSystemController.cs:31`)
+            - `8fb722ce` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:28`)
+            - `70839095` calls FileSystemLookupService.GetDrives, only if `OsInfo.IsWindows` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:33`)
+              - the steps under `70839095` are the same in other flows, written once in [`part-746a5c0d`](pieces/part-746a5c0d.md)
+            - `69c3eaa1` calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:43`)
+            - `b4f95643` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:44`)
+            - `c28f3771` calls FileSystemLookupService.GetResult, only if `allowFoldersWithoutTrailingSlashes &&
                 query.IsPathValid(PathValidationType.CurrentOs) &&
                 _diskProvider.FolderExists(query)` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:46`)
-              - 141. calls FileSystemLookupService.GetParent (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:89`)
-              - 142. calls FileSystemLookupService.GetDirectories (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:90`)
-                - 143. calls DiskProviderBase.GetDirectoryInfos (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:119`)
-                  - 144. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:519`)
-                  - 145. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:519`)
-                - 146. calls FileSystemLookupService.GetDirectoryPath (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:124`)
-                - 147. calls PathExtensions.GetActualCasing (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:124`)
-                  - steps 148–150: the same in other flows, written once in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md), where step 1 is step 148 here
-                - 151. calls SpecialFolders.IsSpecialFolder (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:130`)
-              - 152. calls FileSystemLookupService.GetFiles, only if `includeFiles` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:94`)
-                - 153. calls DiskProviderBase.GetFileInfos (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:137`)
-                  - 154. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:528`)
-                  - 155. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:528`)
-                - 156. calls PathExtensions.GetActualCasing — as in step 147 (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:142`)
-              - 157. calls FileSystemLookupService.GetParent, only if `(DirectoryNotFoundException)` — as in step 141 (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:99`)
-              - 158. calls FileSystemLookupService.GetParent, only if `(IOException)` — as in step 141 (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:107`)
-              - 159. calls FileSystemLookupService.GetParent, only if `(UnauthorizedAccessException)` — as in step 141 (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:111`)
-            - 160. calls FileSystemLookupService.GetResult, only if `lastSeparatorIndex != -1` — as in step 140 (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:54`)
-    - 161. runs on open: useEffect (first render, then again when a dependency changes; again when value, previousValue, currentPath, setCurrentPath changes) (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:93`)
-    - 162. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:101`)
-    - 163. calls translate, only if `isWindowsService` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:110`)
-    - 164. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:119`)
-    - 165. calls translate, only if `error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:137`)
-    - 166. calls translate, only if `emptyParent` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:147`)
-    - 167. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:196`)
-    - 168. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:198`)
+              - `b851ad49` calls FileSystemLookupService.GetParent (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:89`)
+              - `3119d3a0` calls FileSystemLookupService.GetDirectories (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:90`)
+                - `b83065a6` calls DiskProviderBase.GetDirectoryInfos (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:119`)
+                  - `959fa876` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:519`)
+                  - `4b55dab8` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:519`)
+                - `75ff4f11` calls FileSystemLookupService.GetDirectoryPath (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:124`)
+                - `71b168cc` calls PathExtensions.GetActualCasing (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:124`)
+                  - the steps under `71b168cc` are the same in other flows, written once in [`part-03dc137c`](pieces/part-03dc137c.md)
+                - `94ff99eb` calls SpecialFolders.IsSpecialFolder (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:130`)
+              - `ef3ff6ff` calls FileSystemLookupService.GetFiles, only if `includeFiles` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:94`)
+                - the steps under `ef3ff6ff` are the same in other flows, written once in [`part-80ede53a`](pieces/part-80ede53a.md)
+              - `6a3d6046` calls FileSystemLookupService.GetParent, only if `(DirectoryNotFoundException)` — as in step `b851ad49` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:99`)
+              - `4a366c65` calls FileSystemLookupService.GetParent, only if `(IOException)` — as in step `b851ad49` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:107`)
+              - `88892970` calls FileSystemLookupService.GetParent, only if `(UnauthorizedAccessException)` — as in step `b851ad49` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:111`)
+            - `b748949e` calls FileSystemLookupService.GetResult, only if `lastSeparatorIndex != -1` — as in step `c28f3771` (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:54`)
+    - `2269647a` runs on open: useEffect (first render, then again when a dependency changes; again when value, previousValue, currentPath, setCurrentPath changes) (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:93`)
+    - `50fac2b4` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:101`)
+    - `78d938e1` calls translate, only if `isWindowsService` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:110`)
+    - `b5212528` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:119`)
+    - `ea13ac01` calls translate, only if `error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:137`)
+    - `6fe54488` calls translate, only if `emptyParent` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:147`)
+    - `7fec9051` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:196`)
+    - `a4d8846d` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:198`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Handled errors
 
-- throws DirectoryNotFoundException, in step 54 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/RootFolders/RootFolderService.cs:88`
-- throws DirectoryNotFoundException, in step 73 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`), caught by `src/NzbDrone.Core/RootFolders/RootFolderService.cs:88`
-- throws ArgumentException, in step 82 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:143`), caught by `src/NzbDrone.Core/RootFolders/RootFolderService.cs:88`
+- throws DirectoryNotFoundException, in step `00de88d5` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/RootFolders/RootFolderService.cs:88`
+- throws DirectoryNotFoundException, in step `30bb75e3` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`), caught by `src/NzbDrone.Core/RootFolders/RootFolderService.cs:88`
+- throws ArgumentException, in step `fbda42c1` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:143`), caught by `src/NzbDrone.Core/RootFolders/RootFolderService.cs:88`
 
 ## Scenarios
 
@@ -141,13 +123,10 @@
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:138) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/AddSeries/ImportSeries/SelectFolder/ImportSeriesSelectFolder.tsx:139) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Common/Disk/FileSystemLookupService.cs:28) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Common/Disk/FileSystemLookupService.cs:153) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 15 places; PathExtensions.IsPathValid's own walk continues it (src/NzbDrone.Common/Disk/FileSystemLookupService.cs:43) → [`shared-pathextensions-ispathvalid`](shared-pathextensions-ispathvalid.md)
 - Stops here: shared code used by 51 places; IDiskProvider.FolderExists's own walk continues it (src/NzbDrone.Common/Disk/FileSystemLookupService.cs:44) → [`shared-diskproviderbase-folderexists`](shared-diskproviderbase-folderexists.md)
 - Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:519) → [`shared-ensure-that`](shared-ensure-that.md)
 - Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:519) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
-- Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:528) → [`shared-ensure-that`](shared-ensure-that.md)
-- Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:528) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:101) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:110) → [`shared-translate`](shared-translate.md)
 - Stops here: shared code used by 477 places; translate's own walk continues it (frontend/src/Components/FileBrowser/FileBrowserModalContent.tsx:119) → [`shared-translate`](shared-translate.md)

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `name == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:244`)
+- `e747b2a0` calls StringExtensions.IsNullOrWhiteSpace, only if `name == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:244`)
 
 ## Scenarios
 

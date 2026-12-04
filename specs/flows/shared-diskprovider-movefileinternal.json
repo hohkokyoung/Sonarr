@@ -17,15 +17,15 @@
     },
     {
       "ref": "a175279fbbb0",
-      "step": 10
+      "step": "c92cdd96"
     },
     {
       "ref": "d71ba67f9f1f",
-      "step": 10
+      "step": "c92cdd96"
     },
     {
       "ref": "666f9055ef1a",
-      "step": 14
+      "step": "3174e6a8"
     }
   ],
   "guesses": [],
@@ -169,86 +169,86 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "848be2d9",
       "ref": "ced2c1fdcd1d"
     },
     {
-      "n": 2,
+      "id": "f2d4b93a",
       "ref": "70371996f351"
     },
     {
-      "n": 3,
+      "id": "cc2d8b4e",
       "ref": "70371996f351"
     },
     {
-      "n": 4,
+      "id": "ba8de945",
       "ref": "f65add9d9a71"
     },
     {
-      "n": 5,
+      "id": "9ca84ff7",
       "ref": "3f30f3f62c83"
     },
     {
-      "n": 6,
+      "id": "7dd969b1",
       "ref": "01fd4b208b88"
     },
     {
-      "n": 7,
+      "id": "7792f90a",
       "ref": "af5d6888a27c"
     },
     {
-      "n": 8,
+      "id": "a0098be1",
       "ref": "9c4a27d0e4ab"
     },
     {
-      "n": 9,
+      "id": "0821a29d",
       "ref": "7b215804c9a0"
     },
     {
-      "n": 10,
+      "id": "c92cdd96",
       "ref": "7e24bd970bce"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "c92cdd96",
+      "id": "87b0600f",
       "ref": "a7ff6de91b82"
     },
     {
-      "from": 10,
-      "n": 12,
+      "from": "c92cdd96",
+      "id": "37f32fd4",
       "ref": "732f032674cb"
     },
     {
-      "from": 10,
-      "n": 13,
+      "from": "c92cdd96",
+      "id": "e5b136ea",
       "ref": "6d60ae52f26d"
     },
     {
-      "from": 10,
-      "n": 14,
+      "from": "c92cdd96",
+      "id": "3174e6a8",
       "ref": "e13b5a2412bb"
     },
     {
-      "from": 14,
-      "n": 15,
+      "from": "3174e6a8",
+      "id": "c78a3f8f",
       "ref": "afe58be354ca"
     },
     {
-      "from": 10,
-      "n": 16,
+      "from": "c92cdd96",
+      "id": "d0f5051b",
       "ref": "97fde6509a46"
     },
     {
-      "from": 16,
-      "n": 17,
+      "from": "d0f5051b",
+      "id": "d02ed411",
       "ref": "2b45179f7b33"
     },
     {
-      "from": 10,
-      "n": 18,
+      "from": "c92cdd96",
+      "id": "56a1e80a",
       "ref": "de97bcf276f0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

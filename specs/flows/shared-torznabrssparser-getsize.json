@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "fdaedfdb4692",
-      "step": 2
+      "step": "cec5cca3"
     },
     {
       "ref": "8dc2eb360e29",
-      "step": 8
+      "step": "dcfe9d8b"
     }
   ],
   "name": "TorznabRssParser.GetSize",
@@ -48,48 +48,48 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "fd208ec0",
       "ref": "97db882f9f2b"
     },
     {
-      "n": 2,
+      "id": "cec5cca3",
       "ref": "c79fd8138ad7"
     },
     {
-      "n": 3,
+      "id": "52165d99",
       "ref": "b4d2271843dc"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "52165d99",
+      "id": "37dacdd7",
       "ref": "56d37dcad454"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "37dacdd7",
+      "id": "61d5b56a",
       "ref": "aedee88b6b2b"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "61d5b56a",
+      "id": "d5974983",
       "ref": "f7a27e8d270a"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "61d5b56a",
+      "id": "52e6a882",
       "ref": "9c47e0cdc1b1"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "52e6a882",
+      "id": "dcfe9d8b",
       "ref": "00ce5517b251"
     },
     {
-      "from": 4,
-      "n": 9,
+      "from": "37dacdd7",
+      "id": "17994286",
       "ref": "90345bde113e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

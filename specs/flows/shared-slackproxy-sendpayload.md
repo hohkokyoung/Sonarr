@@ -9,16 +9,16 @@
 
 ## Can't be followed
 
-- ❓ step 6: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37`)
+- ❓ step `449ab35c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:29`)
-- 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:29`)
-- 3. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:35`)
-- 4. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:35`)
-- 5. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37`)
-- 6. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37`)
+- `47e68851` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:29`)
+- `d03d3f67` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:29`)
+- `4950c97b` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:35`)
+- `4b2d2b7a` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:35`)
+- `82d3a8f0` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37`)
+- `449ab35c` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Slack/SlackProxy.cs:37`)
 
 ## Early exits
 

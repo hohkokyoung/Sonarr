@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "b8bd91c81a06",
-      "step": 10
+      "step": "85d5d415"
     },
     {
       "ref": "e2001cb6aeac",
-      "step": 11
+      "step": "b184c4bb"
     },
     {
       "ref": "982b5b0cb0c6",
-      "step": 12
+      "step": "4ff8ea43"
     }
   ],
   "name": "UpgradableSpecification.CutoffNotMet",
@@ -52,63 +52,63 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1001b81b",
       "ref": "d6fd71dc8a2e"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "1001b81b",
+      "id": "fea013c2",
       "ref": "0a25e8ac2a03"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "1001b81b",
+      "id": "a85968a5",
       "ref": "b54442f80529"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "a85968a5",
+      "id": "7754c4d9",
       "ref": "831b918a3a21"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "a85968a5",
+      "id": "c2453e4f",
       "ref": "9fdb0d7ccaf0",
-      "sameAs": 4
+      "sameAs": "7754c4d9"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "a85968a5",
+      "id": "3e664969",
       "ref": "2693f21aa059"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "1001b81b",
+      "id": "2dc06fae",
       "ref": "1295dca73efe"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "2dc06fae",
+      "id": "bcaf5103",
       "ref": "7192cb6035f9"
     },
     {
-      "n": 9,
+      "id": "b510cd3b",
       "ref": "388605decd27"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "b510cd3b",
+      "id": "85d5d415",
       "ref": "ee7dea5b2963"
     },
     {
-      "n": 11,
+      "id": "b184c4bb",
       "ref": "3d3f0df7eeda"
     },
     {
-      "n": 12,
+      "id": "4ff8ea43",
       "ref": "122abde960c7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

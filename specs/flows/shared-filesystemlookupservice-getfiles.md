@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/FileSystemLookupService.cs:135`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–7 in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md); each part lists their guesses and links too
+- **Shared steps:** under `66eb340b` in [`part-03dc137c`](pieces/part-03dc137c.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DiskProviderBase.GetFileInfos (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:137`)
-  - 2. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:528`)
-  - 3. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:528`)
-- 4. calls PathExtensions.GetActualCasing (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:142`)
-  - steps 5–7: the same in other flows, written once in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md), where step 1 is step 5 here
+- `9950da92` calls DiskProviderBase.GetFileInfos (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:137`)
+  - `d5801a53` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:528`)
+  - `79210ded` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:528`)
+- `66eb340b` calls PathExtensions.GetActualCasing (`src/NzbDrone.Common/Disk/FileSystemLookupService.cs:142`)
+  - the steps under `66eb340b` are the same in other flows, written once in [`part-03dc137c`](pieces/part-03dc137c.md)
 
 ## Scenarios
 

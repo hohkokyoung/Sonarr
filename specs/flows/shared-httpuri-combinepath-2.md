@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
+- `233d930f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
+- `70f66bcf` calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
 
 ## Scenarios
 

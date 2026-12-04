@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/HttpRequestBuilder.cs:332`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–7 in [`part-1d7c383e0fc6`](pieces/part-1d7c383e0fc6.md); each part lists their guesses and links too
+- **Shared steps:** under `cf08426a` in [`part-d920f6ce`](pieces/part-d920f6ce.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,9 +14,9 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.CreateUri (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:336`)
-  - steps 2–7: the same in other flows, written once in [`part-1d7c383e0fc6`](pieces/part-1d7c383e0fc6.md), where step 1 is step 2 here
-- 8. calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:336`)
+- `cf08426a` calls HttpRequestBuilder.CreateUri (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:336`)
+  - the steps under `cf08426a` are the same in other flows, written once in [`part-d920f6ce`](pieces/part-d920f6ce.md)
+- `b7eca6e4` calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:336`)
 
 ## Early exits
 

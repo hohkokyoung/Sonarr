@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "d2569e37aeb7",
-      "step": 1
+      "step": "e0b6206a"
     },
     {
       "ref": "7edbc66ca559",
-      "step": 2
+      "step": "e7cd2648"
     },
     {
       "ref": "89d4fa9ed7d2",
-      "step": 3
+      "step": "44aa2798"
     },
     {
       "ref": "f54f6cd42492",
-      "step": 4
+      "step": "0ab887be"
     }
   ],
   "name": "CustomFormatAllowedbyProfileSpecification.IsSatisfiedBy",
@@ -56,22 +56,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e0b6206a",
       "ref": "11654c12a0aa"
     },
     {
-      "n": 2,
+      "id": "e7cd2648",
       "ref": "edd76ef2b8f5"
     },
     {
-      "n": 3,
+      "id": "44aa2798",
       "ref": "ad02ea7eaff6"
     },
     {
-      "n": 4,
+      "id": "0ab887be",
       "ref": "8dfc827a11cf"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

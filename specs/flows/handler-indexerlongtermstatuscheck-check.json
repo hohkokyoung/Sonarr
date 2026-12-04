@@ -19,27 +19,27 @@
   "links": [
     {
       "ref": "e34f60c92ed3",
-      "step": 1
+      "step": "bb1e1aa8"
     },
     {
       "ref": "469292a2570c",
-      "step": 2
+      "step": "cee237d3"
     },
     {
       "ref": "c0b3f28fa32b",
-      "step": 3
+      "step": "fe95411e"
     },
     {
       "ref": "bfb9effb3ee8",
-      "step": 4
+      "step": "7dac4d45"
     },
     {
       "ref": "63e169002e1f",
-      "step": 5
+      "step": "48aaa89a"
     },
     {
       "ref": "fd1173a0074d",
-      "step": 6
+      "step": "bc708af0"
     }
   ],
   "name": "IndexerLongTermStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -70,30 +70,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bb1e1aa8",
       "ref": "c6765d35e1fd"
     },
     {
-      "n": 2,
+      "id": "cee237d3",
       "ref": "248ac29ebbf8"
     },
     {
-      "n": 3,
+      "id": "fe95411e",
       "ref": "4bcd41461005"
     },
     {
-      "n": 4,
+      "id": "7dac4d45",
       "ref": "ea1c14aa83ad"
     },
     {
-      "n": 5,
+      "id": "48aaa89a",
       "ref": "10455184e8dc"
     },
     {
-      "n": 6,
+      "id": "bc708af0",
       "ref": "f48ec5adddee"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

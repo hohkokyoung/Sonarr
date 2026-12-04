@@ -9,15 +9,15 @@
 
 ## Steps
 
-- 1. calls AggregateReleaseGroup.GetReleaseGroup (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:14`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:16`)
-- 3. calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step 1 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:18`)
-- 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:21`)
-- 5. calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step 1 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:23`)
-- 6. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:26`)
-- 7. calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step 1 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:28`)
-- 8. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:31`)
-- 9. calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step 1 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:33`)
+- `f7f039ae` calls AggregateReleaseGroup.GetReleaseGroup (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:14`)
+- `eb6aeb56` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:16`)
+- `a879e330` calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step `f7f039ae` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:18`)
+- `f06b0afe` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:21`)
+- `6a408b27` calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step `f7f039ae` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:23`)
+- `24cfba52` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:26`)
+- `3ae85ae3` calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step `f7f039ae` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:28`)
+- `688dfa7c` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:31`)
+- `4f696315` calls AggregateReleaseGroup.GetReleaseGroup, only if `releaseGroup.IsNullOrWhiteSpace()` — as in step `f7f039ae` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseGroup.cs:33`)
 
 ## Scenarios
 

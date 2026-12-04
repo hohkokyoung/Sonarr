@@ -21,11 +21,11 @@
   "links": [
     {
       "ref": "3d08032c4d0d",
-      "step": 1
+      "step": "d08abe2d"
     },
     {
       "ref": "50caa23fb3a7",
-      "step": 2
+      "step": "79e3c0cb"
     }
   ],
   "name": "DiskTransferService.ClearTargetPath",
@@ -72,14 +72,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d08abe2d",
       "ref": "2f6fb22894f9"
     },
     {
-      "n": 2,
+      "id": "79e3c0cb",
       "ref": "e1c44e0bd8d8"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

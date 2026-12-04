@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:1089)
 - **Inputs:** EpisodeFileListResource.EpisodeFileIds
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 19–182 in [`part-f254a6112e21`](pieces/part-f254a6112e21.md); each part lists their guesses and links too
+- **Shared steps:** under `ef4dc577` in [`part-a13d6456`](pieces/part-a13d6456.md), under `58929a30` in [`part-67c0919a`](pieces/part-67c0919a.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteEpisodeFiles: calls a value taken from useDeleteEpisodeFiles's result; what it runs isn't known, so useDeleteEpisodeFiles stands for it
+- 🟡 step `67adb7fc`: calls useDeleteEpisodeFiles: calls a value taken from useDeleteEpisodeFiles's result; what it runs isn't known, so useDeleteEpisodeFiles stands for it
 
 ## Checks
 
@@ -29,43 +29,43 @@
 
 ## Steps
 
-- 1. calls useDeleteEpisodeFiles 🟡 (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:483`)
-  - 2. calls DELETE {base}/api/v5/episodeFile/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/EpisodeFile/useEpisodeFiles.ts:68`)
-    - 3. runs EpisodeFileController.DeleteEpisodeFiles (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:132`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls MediaFileService.GetFiles (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:134`)
-        - 16. reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:87`)
-      - 17. reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:135`)
-      - 18. calls MediaFileDeletionService.DeleteEpisodeFile, only if `foreach (var episodeFile in episodeFiles)` (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:139`)
-        - steps 19–182: the same in other flows, written once in [`part-f254a6112e21`](pieces/part-f254a6112e21.md), where step 1 is step 19 here
-      - 183. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:142`)
+- `67adb7fc` calls useDeleteEpisodeFiles 🟡 (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:483`)
+  - `fae32f6d` calls DELETE {base}/api/v5/episodeFile/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/EpisodeFile/useEpisodeFiles.ts:68`)
+    - `c74cfb9d` runs EpisodeFileController.DeleteEpisodeFiles (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:132`)
+      - `ef4dc577` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `ef4dc577` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `947f8eba` calls MediaFileService.GetFiles (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:134`)
+        - `cfb6e852` reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:87`)
+      - `b0522645` reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:135`)
+      - `58929a30` calls MediaFileDeletionService.DeleteEpisodeFile, only if `foreach (var episodeFile in episodeFiles)` (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:139`)
+        - the steps under `58929a30` are the same in other flows, written once in [`part-67c0919a`](pieces/part-67c0919a.md)
+      - `5ac7446c` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:142`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws NzbDroneClientException, only if `!_diskProvider.FolderExists(rootFolder)`, in step 18 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:70`)
-- throws NzbDroneClientException, only if `_diskProvider.GetDirectories(rootFolder).Empty()`, in step 18 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:76`)
-- throws NzbDroneClientException, only if `(Exception e)`, in step 18 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:92`)
-- throws RecycleBinException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `(IOException e)`, in step 32 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`)
-- throws RecycleBinException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `(IOException e)`, in step 32 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `sourcePath == targetPath`, in step 41 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step 41 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
-- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if ``, in step 41 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `sourcePath.IsParentPath(targetPath)`, in step 41 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `mode.HasFlag(TransferMode.Copy)`, in step 41 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `source.PathEquals(destination)`, in step 58 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `File.Exists(destination)`, in step 67 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if ``, in step 69 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if `srcData[i] != dstData[i]`, in step 79 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step 79 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `overwrite`, in step 87 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
-- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if `(Exception ex)`, in step 96 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `targetSize == originalSize`, in step 98 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
-- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if ``, in step 142 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `source.PathEquals(destination)`, in step 143 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws NzbDroneClientException, only if `!_diskProvider.FolderExists(rootFolder)`, in step `58929a30` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:70`)
+- throws NzbDroneClientException, only if `_diskProvider.GetDirectories(rootFolder).Empty()`, in step `58929a30` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:76`)
+- throws NzbDroneClientException, only if `(Exception e)`, in step `58929a30` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:92`)
+- throws RecycleBinException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `(IOException e)`, in step `f4a6d58d` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`)
+- throws RecycleBinException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `(IOException e)`, in step `f4a6d58d` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `sourcePath == targetPath`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
+- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if ``, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `sourcePath.IsParentPath(targetPath)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `mode.HasFlag(TransferMode.Copy)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `source.PathEquals(destination)`, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `overwrite`, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
+- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if `(Exception ex)`, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `targetSize == originalSize`, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
+- throws an exception, turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89 ❓, only if ``, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, then turned into NzbDroneClientException at src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:89, only if `source.PathEquals(destination)`, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
 
 ## Scenarios
 

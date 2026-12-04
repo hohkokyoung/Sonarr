@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:143`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–10 in [`part-68f5493e7a82`](pieces/part-68f5493e7a82.md); each part lists their guesses and links too
+- **Shared steps:** under `4e01a406` in [`part-294a5fe4`](pieces/part-294a5fe4.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90`)
+- ❓ step `8c2b8c42`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90`)
 
 ## Checks
 
@@ -19,15 +19,15 @@
 
 ## Steps
 
-- 1. calls XbmcService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:149`)
-  - 2. calls XbmcJsonApiProxy.Notify (`src/NzbDrone.Core/Notifications/Xbmc/XbmcService.cs:34`)
-    - 3. calls XbmcJsonApiProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:38`)
-      - steps 4–10: the same in other flows, written once in [`part-68f5493e7a82`](pieces/part-68f5493e7a82.md), where step 1 is step 4 here
+- `185b52e9` calls XbmcService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:149`)
+  - `a6e88c7b` calls XbmcJsonApiProxy.Notify (`src/NzbDrone.Core/Notifications/Xbmc/XbmcService.cs:34`)
+    - `4e01a406` calls XbmcJsonApiProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:38`)
+      - the steps under `4e01a406` are the same in other flows, written once in [`part-294a5fe4`](pieces/part-294a5fe4.md)
 
 ## Early exits
 
-- throws XbmcJsonException, only if `string.IsNullOrWhiteSpace(response.Content)`, in step 9 (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:102`)
-- throws XbmcJsonException, only if `response.Content.StartsWith("{\"error\"")`, in step 9 (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:114`)
+- throws XbmcJsonException, only if `string.IsNullOrWhiteSpace(response.Content)`, in step `1c4bf370` (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:102`)
+- throws XbmcJsonException, only if `response.Content.StartsWith("{\"error\"")`, in step `1c4bf370` (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:114`)
 
 ## Scenarios
 

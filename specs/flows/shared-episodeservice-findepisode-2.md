@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:78`)
-  - 2. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:57`)
+- `1ae2638d` calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:78`)
+  - `102689a8` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:57`)
 
 ## Scenarios
 

@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "30291452f81b",
-      "step": 3
+      "step": "0a2ad8ab"
     },
     {
       "ref": "d5baa269def5",
-      "step": 4
+      "step": "181fe3de"
     }
   ],
   "name": "AllowedHostsCheck.Check on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -53,23 +53,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5e084ebf",
       "ref": "468753088dc6"
     },
     {
-      "n": 2,
+      "id": "563639ba",
       "ref": "767072f770ee"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "563639ba",
+      "id": "0a2ad8ab",
       "ref": "15bb8e38dad9"
     },
     {
-      "n": 4,
+      "id": "181fe3de",
       "ref": "e8595ba9e812"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

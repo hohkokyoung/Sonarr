@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:103`)
-  - 2. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:74`)
+- `9398759e` calls EpisodeRepository.GetEpisodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:103`)
+  - `bcbcf696` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:74`)
 
 ## Scenarios
 

@@ -6,29 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/OAuth/OAuthRequest.cs:206`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–14 in [`part-807694f0b65e`](pieces/part-807694f0b65e.md), 16–28 in [`part-b145603594dd`](pieces/part-b145603594dd.md); each part lists their guesses and links too
+- **Shared steps:** under `10278311` in [`part-f11db6f4-501ff9`](pieces/part-f11db6f4-501ff9.md), under `1afa0198` in [`part-42c1e586`](pieces/part-42c1e586.md), under `3e8f8510` in [`part-e5567cde`](pieces/part-e5567cde.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:208`)
-  - 2. calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthTools.cs:85`)
-    - 3. calls OAuthTools.ToUnixTime (`src/NzbDrone.Common/OAuth/OAuthTools.cs:96`)
-- 4. calls OAuthTools.GetNonce (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:210`)
-- 5. calls OAuthRequest.AddAuthParameters (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:212`)
-  - steps 6–14: the same in other flows, written once in [`part-807694f0b65e`](pieces/part-807694f0b65e.md), where step 1 is step 6 here
-- 15. calls OAuthTools.ConcatenateRequestElements (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:214`)
-  - steps 16–28: the same in other flows, written once in [`part-b145603594dd`](pieces/part-b145603594dd.md), where step 1 is step 16 here
-- 29. calls OAuthTools.GetSignature (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:216`)
-  - 30. calls OAuthTools.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthTools.cs:355`)
-  - 31. calls OAuthTools.UrlEncodeRelaxed — as in step 17 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:360`)
-  - 32. calls OAuthTools.UrlEncodeRelaxed — as in step 17 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:361`)
-  - 33. calls OAuthTools.HashWith, only if `signatureMethod` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:380`)
-  - 34. calls OAuthTools.UrlEncodeRelaxed, only if `signatureTreatment == OAuthSignatureTreatment.Escaped` — as in step 17 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:391`)
+- `c866eafe` calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:208`)
+  - `64187300` calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthTools.cs:85`)
+    - `51269b1f` calls OAuthTools.ToUnixTime (`src/NzbDrone.Common/OAuth/OAuthTools.cs:96`)
+- `707f22a1` calls OAuthTools.GetNonce (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:210`)
+- `10278311` calls OAuthRequest.AddAuthParameters (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:212`)
+  - the steps under `10278311` are the same in other flows, written once in [`part-f11db6f4-501ff9`](pieces/part-f11db6f4-501ff9.md)
+- `1afa0198` calls OAuthTools.ConcatenateRequestElements (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:214`)
+  - the steps under `1afa0198` are the same in other flows, written once in [`part-42c1e586`](pieces/part-42c1e586.md)
+- `3e8f8510` calls OAuthTools.GetSignature (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:216`)
+  - the steps under `3e8f8510` are the same in other flows, written once in [`part-e5567cde`](pieces/part-e5567cde.md)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `url == null`, in step 16 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:245`)
-- throws NotImplementedException, only if `signatureMethod`, in step 29 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:387`)
+- throws ArgumentNullException, only if `url == null`, in step `42c1e586` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:245`)
+- throws NotImplementedException, only if `signatureMethod`, in step `3e8f8510` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:387`)
 
 ## Scenarios
 

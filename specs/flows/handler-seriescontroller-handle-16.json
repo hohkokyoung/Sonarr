@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "60bb450ab0c9",
-      "step": 1
+      "step": "0084a72b"
     }
   ],
   "name": "SeriesController.Handle on NzbDrone.Core.Tv.Events.SeriesEpisodesMonitoredChangedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0084a72b",
       "ref": "074ce7b4dddd"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

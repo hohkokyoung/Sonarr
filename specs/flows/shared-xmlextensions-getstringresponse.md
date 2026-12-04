@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
-  - 2. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+- `27e51b67` calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
+  - `be965642` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
 
 ## Scenarios
 

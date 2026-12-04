@@ -10,19 +10,19 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: calls a value taken from getFilterTypePredicate's result; what it runs isn't known, so getFilterTypePredicate stands for it
-  - step 3: calls getFilterTypePredicate
-  - step 4: calls getFilterTypePredicate
-  - step 5: calls getFilterTypePredicate
+  - step `66862004`: calls getFilterTypePredicate
+  - step `ac3c5cb1`: calls getFilterTypePredicate
+  - step `096a78e8`: calls getFilterTypePredicate
 
 ## Steps
 
-- 1. calls findSelectedFilters, only if `!selectedFilterKey` is false (an earlier guard) (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:41`)
-- 2. calls getFilterTypePredicate, only if `item.hasOwnProperty(key)` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:70`)
-- 3. calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
-            type === filterTypes.NOT_EQUAL` — as in step 2 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:77`)
-- 4. calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
-            type === filterTypes.NOT_EQUAL` is false — as in step 2 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:79`)
-- 5. calls getFilterTypePredicate 🟡, only if `Array.isArray(value)` is false — as in step 2 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:82`)
+- `54d41319` calls findSelectedFilters, only if `!selectedFilterKey` is false (an earlier guard) (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:41`)
+- `3b243287` calls getFilterTypePredicate, only if `item.hasOwnProperty(key)` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:70`)
+- `66862004` calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
+            type === filterTypes.NOT_EQUAL` — as in step `3b243287` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:77`)
+- `ac3c5cb1` calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
+            type === filterTypes.NOT_EQUAL` is false — as in step `3b243287` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:79`)
+- `096a78e8` calls getFilterTypePredicate 🟡, only if `Array.isArray(value)` is false — as in step `3b243287` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:82`)
 
 ## Scenarios
 

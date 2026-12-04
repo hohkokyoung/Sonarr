@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:428`)
-- 2. calls UnixFileSystemInfo.CreateLink in the package Openur.Mono.Unix, only if `fileInfo.IsSymbolicLink` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:435`)
+- `be810e43` calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:428`)
+- `23101eb5` calls UnixFileSystemInfo.CreateLink in the package Openur.Mono.Unix, only if `fileInfo.IsSymbolicLink` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:435`)
 
 ## Scenarios
 

@@ -13,7 +13,7 @@
 
 ## Steps
 
-- 1. calls StringExtensions.Join, only if `values.Length > 1` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- `ed5e29d1` calls StringExtensions.Join, only if `values.Length > 1` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Early exits
 

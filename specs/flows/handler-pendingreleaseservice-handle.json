@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "1aa37af5f08b",
-      "step": 1
+      "step": "fed462b9"
     }
   ],
   "name": "PendingReleaseService.Handle on NzbDrone.Core.Configuration.Events.ConfigSavedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "fed462b9",
       "ref": "64089f39814f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

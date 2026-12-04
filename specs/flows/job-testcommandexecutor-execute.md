@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:18`)
-- 2. calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:20`)
+- `041ae1c2` calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:18`)
+- `9cc1dba1` calls LoggerExtensions.ProgressInfo — ends: hub, LoggerExtensions.ProgressInfo: shared code used by 22 places (`src/NzbDrone.Core/Messaging/Commands/TestCommandExecutor.cs:20`)
 
 ## Scenarios
 

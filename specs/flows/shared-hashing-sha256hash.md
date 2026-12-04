@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
+- `cf5fc0e4` calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
 
 ## Scenarios
 

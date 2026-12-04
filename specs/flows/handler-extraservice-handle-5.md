@@ -7,43 +7,28 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent, `src/NzbDrone.Core/Extras/ExtraService.cs:131`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent
-- **Shared steps:** 7–10 in [`part-788f744b9991`](pieces/part-788f744b9991.md), 23–28 in [`part-b81d4a003051`](pieces/part-b81d4a003051.md), 39–174 in [`part-dac079dd1ec3`](pieces/part-dac079dd1ec3.md), 182–199 in [`part-e142eac67498`](pieces/part-e142eac67498.md), 203–205 in [`part-a8c4692d36e7`](pieces/part-a8c4692d36e7.md), 229–251 in [`part-ecf9b2778985`](pieces/part-ecf9b2778985.md), 259–263 in [`part-98a949435cc4`](pieces/part-98a949435cc4.md), 282–291 in [`part-8c04a130eaaf`](pieces/part-8c04a130eaaf.md); each part lists their guesses and links too
+- **Shared steps:** under `465e9adf` in [`part-33bb0fbf`](pieces/part-33bb0fbf.md), under `63e17f52` in [`part-fcfb6995`](pieces/part-fcfb6995.md), under `82135baf` in [`part-d1e7836b`](pieces/part-d1e7836b.md), under `05bf6e4f` in [`part-01bd5c8a`](pieces/part-01bd5c8a.md), under `06c4e9f2` in [`part-0bd041c3`](pieces/part-0bd041c3.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: MetadataService.CreateAfterSeriesScan, OtherExtraService.CreateAfterSeriesScan, SubtitleService.CreateAfterSeriesScan; which one runs depends on the IManageExtraFiles the call is made on at run time
-  - step 4: calls MetadataService.CreateAfterSeriesScan
-  - step 314: calls OtherExtraService.CreateAfterSeriesScan
-  - step 315: calls SubtitleService.CreateAfterSeriesScan
-- 🟡 4 guesses, each because: one of 4: PlexMetadata.SeriesMetadata, RoksboxMetadata.SeriesMetadata, WdtvMetadata.SeriesMetadata, XbmcMetadata.SeriesMetadata; which one runs depends on the IMetadata the call is made on at run time
-  - step 17: calls PlexMetadata.SeriesMetadata
-  - step 20: calls RoksboxMetadata.SeriesMetadata
-  - step 21: calls WdtvMetadata.SeriesMetadata
-  - step 22: calls XbmcMetadata.SeriesMetadata
-- 🟡 4 guesses, each because: one of 4: PlexMetadata.SeriesImages, RoksboxMetadata.SeriesImages, WdtvMetadata.SeriesImages, XbmcMetadata.SeriesImages; which one runs depends on the IMetadata the call is made on at run time
-  - step 201: calls PlexMetadata.SeriesImages
-  - step 202: calls RoksboxMetadata.SeriesImages
-  - step 206: calls WdtvMetadata.SeriesImages
-  - step 208: calls XbmcMetadata.SeriesImages
-- 🟡 4 guesses, each because: one of 4: PlexMetadata.SeasonImages, RoksboxMetadata.SeasonImages, WdtvMetadata.SeasonImages, XbmcMetadata.SeasonImages; which one runs depends on the IMetadata the call is made on at run time
-  - step 257: calls PlexMetadata.SeasonImages
-  - step 258: calls RoksboxMetadata.SeasonImages
-  - step 264: calls WdtvMetadata.SeasonImages
-  - step 267: calls XbmcMetadata.SeasonImages
+  - step `f8344eed`: calls MetadataService.CreateAfterSeriesScan
+  - step `5a7fccc2`: calls OtherExtraService.CreateAfterSeriesScan
+  - step `b9ddb90a`: calls SubtitleService.CreateAfterSeriesScan
 - 🟡 4 guesses, each because: one of 4: PlexMetadata.EpisodeMetadata, RoksboxMetadata.EpisodeMetadata, WdtvMetadata.EpisodeMetadata, XbmcMetadata.EpisodeMetadata; which one runs depends on the IMetadata the call is made on at run time
-  - step 275: calls PlexMetadata.EpisodeMetadata
-  - step 276: calls RoksboxMetadata.EpisodeMetadata
-  - step 279: calls WdtvMetadata.EpisodeMetadata
-  - step 281: calls XbmcMetadata.EpisodeMetadata
+  - step `1cff2290`: calls PlexMetadata.EpisodeMetadata
+  - step `f279ec79`: calls RoksboxMetadata.EpisodeMetadata
+  - step `98aeef71`: calls WdtvMetadata.EpisodeMetadata
+  - step `06c4e9f2`: calls XbmcMetadata.EpisodeMetadata
 - 🟡 4 guesses, each because: one of 4: PlexMetadata.EpisodeImages, RoksboxMetadata.EpisodeImages, WdtvMetadata.EpisodeImages, XbmcMetadata.EpisodeImages; which one runs depends on the IMetadata the call is made on at run time
-  - step 300: calls PlexMetadata.EpisodeImages
-  - step 301: calls RoksboxMetadata.EpisodeImages
-  - step 303: calls WdtvMetadata.EpisodeImages
-  - step 305: calls XbmcMetadata.EpisodeImages
+  - step `3584245b`: calls PlexMetadata.EpisodeImages
+  - step `48f77103`: calls RoksboxMetadata.EpisodeImages
+  - step `317dcffe`: calls WdtvMetadata.EpisodeImages
+  - step `425c2432`: calls XbmcMetadata.EpisodeImages
 
 ## Can't be followed
 
-- ❓ step 252: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:477`)
+- ❓ step `532e7137`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:477`)
 
 ## Checks
 
@@ -64,156 +49,90 @@
 
 ## Steps
 
-- 1. calls ExtraService.GetEpisodeFiles (`src/NzbDrone.Core/Extras/ExtraService.cs:134`)
-  - 2. calls IMediaFileService.GetFilesBySeries — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/Extras/ExtraService.cs:195`)
-  - 3. calls IEpisodeService.GetEpisodeBySeries — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Extras/ExtraService.cs:196`)
-- 4. calls MetadataService.CreateAfterSeriesScan 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:138`)
-  - 5. calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:87`)
-  - 6. calls CleanExtraFileService.Clean (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:88`)
-    - steps 7–10: the same in other flows, written once in [`part-788f744b9991`](pieces/part-788f744b9991.md), where step 1 is step 7 here
-  - 11. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:90`)
-  - 12. calls MetadataFactory.Enabled, only if `!_diskProvider.FolderExists(series.Path)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:98`)
-    - 13. calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Extras/Metadata/MetadataFactory.cs:52`)
-  - 14. calls MetadataService.GetMetadataFilesForConsumer, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:100`)
-  - 15. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var consumer in _metadataFactory.Enabled())` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:102`)
-  - 16. calls MetadataService.ProcessSeriesMetadata, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:102`)
-    - 17. calls PlexMetadata.SeriesMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:248`)
-      - 18. calls IEpisodeService.GetEpisodeBySeries, only if `Settings.EpisodeMappings` — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:66`)
-      - 19. calls IMediaFileService.GetFilesBySeries, only if `Settings.EpisodeMappings` — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:67`)
-    - 20. calls RoksboxMetadata.SeriesMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:248`)
-    - 21. calls WdtvMetadata.SeriesMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:248`)
-    - 22. calls XbmcMetadata.SeriesMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:248`)
-      - steps 23–28: the same in other flows, written once in [`part-b81d4a003051`](pieces/part-b81d4a003051.md), where step 1 is step 23 here
-    - 29. calls Hashing.SHA256Hash, only if `seriesMetadata == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:255`)
-      - 30. calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
-    - 31. calls MetadataService.GetMetadataFile, only if `seriesMetadata == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:257`)
-      - 32. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:517`)
-      - 33. calls DiskProviderBase.GetParentFolder, only if `foreach (var file in matchingMetadataFiles.Skip(1))` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:529`)
-        - 34. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:397`)
-        - 35. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:397`)
-      - 36. calls DiskProviderBase.GetParentFolder, only if `foreach (var file in matchingMetadataFiles.Skip(1))` — as in step 33 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:529`)
-      - 37. calls PathExtensions.GetRelativePath, only if `foreach (var file in matchingMetadataFiles.Skip(1))` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:529`)
-      - 38. calls RecycleBinProvider.DeleteFile, only if `foreach (var file in matchingMetadataFiles.Skip(1))` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:530`)
-        - steps 39–174: the same in other flows, written once in [`part-dac079dd1ec3`](pieces/part-dac079dd1ec3.md), where step 1 is step 39 here
-      - 175. calls ExtraFileService.Delete, only if `foreach (var file in matchingMetadataFiles.Skip(1))` — as in step 9 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:531`)
-    - 176. calls MetadataService.SaveMetadataFile, only if `hash == metadata.Hash` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:280`)
-      - 177. calls DiskProviderBase.WriteAllText (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:509`)
-        - 178. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-        - 179. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-        - 180. calls DiskProviderBase.RemoveReadOnly — as in step 72 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
-      - 181. calls MediaFileAttributeService.SetFilePermissions (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:510`)
-        - steps 182–199: the same in other flows, written once in [`part-e142eac67498`](pieces/part-e142eac67498.md), where step 1 is step 182 here
-  - 200. calls MetadataService.ProcessSeriesImages, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:103`)
-    - 201. calls PlexMetadata.SeriesImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:346`)
-    - 202. calls RoksboxMetadata.SeriesImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:346`)
-      - steps 203–205: the same in other flows, written once in [`part-a8c4692d36e7`](pieces/part-a8c4692d36e7.md), where step 1 is step 203 here
-    - 206. calls WdtvMetadata.SeriesImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:346`)
-      - 207. calls MediaCoverService.GetCoverPath, only if `image == null` is false (an earlier guard) — as in step 203 (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:187`)
-    - 208. calls XbmcMetadata.SeriesImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:346`)
-      - 209. calls XbmcMetadata.ProcessSeriesImages, only if `!Settings.SeriesImages` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:432`)
-        - 210. calls MediaCoverService.GetCoverPath, only if `foreach (var image in series.Images)` — as in step 203 (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:487`)
-    - 211. calls IDiskProvider.FileExists, only if `foreach (var image in consumer.SeriesImages(series))` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:350`)
-    - 212. calls OtherExtraFileRenamer.RenameOtherExtraFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:356`)
-      - 213. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:38`)
-      - 214. calls PathExtensions.GetRelativePath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:43`)
-      - 215. calls ExtraFileService.FindByPath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:44`)
-        - 216. calls ExtraFileRepository.FindByPath (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:64`)
-          - 217. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
-      - 218. calls OtherExtraFileRenamer.RemoveOtherExtraFile, only if `otherExtraFile != null` (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:51`)
-        - 219. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:63`)
-        - 220. calls PathExtensions.GetRelativePath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:68`)
-        - 221. calls ExtraFileService.FindByPath, only if `!_diskProvider.FileExists(path)` is false (an earlier guard) — as in step 215 (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:69`)
-        - 222. calls RecycleBinProvider.DeleteFile, only if `otherExtraFile != null` — as in step 38 (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:74`)
-      - 223. calls DiskProviderBase.MoveFile, only if `otherExtraFile != null` — as in step 64 (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:54`)
-      - 224. calls ExtraFileService.Upsert, only if `otherExtraFile != null` (`src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:57`)
-        - 225. calls ExtraFileService.Upsert — ends: hub, ExtraFileService.Upsert: shared code used by 12 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:69`)
-    - 226. calls MetadataService.GetMetadataFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 31 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:358`)
-    - 227. calls MetadataService.DownloadImage, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:369`)
-      - 228. calls HttpClient.DownloadFile, only if `image.Url.StartsWith("http")` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:477`)
-        - steps 229–251: the same in other flows, written once in [`part-ecf9b2778985`](pieces/part-ecf9b2778985.md), where step 1 is step 229 here
-      - 252. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `image.Url.StartsWith("http")` — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:477`)
-      - 253. calls IDiskProvider.FileExists, only if `image.Url.StartsWith("http")` is false — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:479`)
-      - 254. calls DiskProviderBase.CopyFile, only if `_diskProvider.FileExists(image.Url)` — as in step 142 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:481`)
-      - 255. calls MediaFileAttributeService.SetFilePermissions, only if `downloaded` — as in step 181 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:490`)
-  - 256. calls MetadataService.ProcessSeasonImages, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:104`)
-    - 257. calls PlexMetadata.SeasonImages 🟡, only if `foreach (var season in series.Seasons)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:383`)
-    - 258. calls RoksboxMetadata.SeasonImages 🟡, only if `foreach (var season in series.Seasons)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:383`)
-      - steps 259–263: the same in other flows, written once in [`part-98a949435cc4`](pieces/part-98a949435cc4.md), where step 1 is step 259 here
-    - 264. calls WdtvMetadata.SeasonImages 🟡, only if `foreach (var season in series.Seasons)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:383`)
-      - 265. calls WdtvMetadata.GetSeasonFolders, only if `!Settings.SeasonImages` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:203`)
-        - 266. calls DiskProviderBase.GetDirectories — as in step 260 (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:257`)
-    - 267. calls XbmcMetadata.SeasonImages 🟡, only if `foreach (var season in series.Seasons)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:383`)
-      - 268. calls XbmcMetadata.ProcessSeasonImages, only if `!Settings.SeasonImages` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:442`)
-    - 269. calls IDiskProvider.FileExists, only if `foreach (var image in consumer.SeasonImages(series, season))` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:387`)
-    - 270. calls OtherExtraFileRenamer.RenameOtherExtraFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 212 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:393`)
-    - 271. calls MetadataService.GetMetadataFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 31 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:395`)
-    - 272. calls MetadataService.DownloadImage, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 227 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:408`)
-  - 273. calls EnumerableExtensions.AddIfNotNull, only if `foreach (var episodeFile in episodeFiles)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:108`)
-  - 274. calls MetadataService.ProcessEpisodeMetadata, only if `foreach (var episodeFile in episodeFiles)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:108`)
-    - 275. calls PlexMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
-    - 276. calls RoksboxMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
-      - 277. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var episode in episodeFile.Episodes.Value)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:163`)
-      - 278. calls RoksboxMetadata.GetEpisodeMetadataFilename, only if `!Settings.EpisodeMetadata` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:181`)
-    - 279. calls WdtvMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
-      - 280. calls WdtvMetadata.GetEpisodeMetadataFilename, only if `!Settings.EpisodeMetadata` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:167`)
-    - 281. calls XbmcMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
-      - steps 282–291: the same in other flows, written once in [`part-8c04a130eaaf`](pieces/part-8c04a130eaaf.md), where step 1 is step 282 here
-    - 292. calls OtherExtraFileRenamer.RenameOtherExtraFile, only if `episodeMetadata == null` is false (an earlier guard) — as in step 212 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:300`)
-    - 293. calls MetadataService.GetMetadataFile, only if `episodeMetadata == null` is false (an earlier guard) — as in step 31 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:302`)
-    - 294. calls PathExtensions.PathNotEquals, only if `existingMetadata != null` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:308`)
-      - 295. calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:52`)
-    - 296. calls DiskTransferService.TransferFile, only if `fullPath.PathNotEquals(existingFullPath)` — as in step 47 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:310`)
-    - 297. calls Hashing.SHA256Hash, only if `episodeMetadata == null` is false (an earlier guard) — as in step 29 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:315`)
-    - 298. calls MetadataService.SaveMetadataFile, only if `hash == metadata.Hash` is false (an earlier guard) — as in step 176 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:335`)
-  - 299. calls MetadataService.ProcessEpisodeImages, only if `foreach (var episodeFile in episodeFiles)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:109`)
-    - 300. calls PlexMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
-    - 301. calls RoksboxMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
-      - 302. calls RoksboxMetadata.GetEpisodeImageFilename, only if `screenshot == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:248`)
-    - 303. calls WdtvMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
-      - 304. calls WdtvMetadata.GetEpisodeImageFilename, only if `screenshot == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:240`)
-    - 305. calls XbmcMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
-      - 306. calls XbmcMetadata.GetEpisodeImageFilename, only if `screenshot == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:472`)
-    - 307. calls IDiskProvider.FileExists, only if `foreach (var image in consumer.EpisodeImages(series, episodeFile))` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:425`)
-    - 308. calls OtherExtraFileRenamer.RenameOtherExtraFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 212 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:431`)
-    - 309. calls MetadataService.GetMetadataFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 31 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:433`)
-    - 310. calls PathExtensions.PathNotEquals, only if `existingMetadata != null` — as in step 294 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:439`)
-    - 311. calls DiskTransferService.TransferFile, only if `fullPath.PathNotEquals(existingFullPath)` — as in step 47 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:441`)
-    - 312. calls MetadataService.DownloadImage, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step 227 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:460`)
-  - 313. calls IExtraFileService.Upsert, only if `!_diskProvider.FolderExists(series.Path)` is false (an earlier guard) — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:113`)
-- 314. calls OtherExtraService.CreateAfterSeriesScan 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:138`)
-- 315. calls SubtitleService.CreateAfterSeriesScan 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:138`)
+- `d9b8568c` calls ExtraService.GetEpisodeFiles (`src/NzbDrone.Core/Extras/ExtraService.cs:134`)
+  - `edffe971` calls IMediaFileService.GetFilesBySeries — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/Extras/ExtraService.cs:195`)
+  - `e340e283` calls IEpisodeService.GetEpisodeBySeries — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Extras/ExtraService.cs:196`)
+- `f8344eed` calls MetadataService.CreateAfterSeriesScan 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:138`)
+  - `79f0454c` calls IExtraFileService.GetFilesBySeries — ends: hub, IExtraFileService.GetFilesBySeries: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:87`)
+  - `465e9adf` calls CleanExtraFileService.Clean (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:88`)
+    - the steps under `465e9adf` are the same in other flows, written once in [`part-33bb0fbf`](pieces/part-33bb0fbf.md)
+  - `1cfd450d` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:90`)
+  - `7adc1e08` calls MetadataFactory.Enabled, only if `!_diskProvider.FolderExists(series.Path)` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:98`)
+    - `c4b0aff9` calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Extras/Metadata/MetadataFactory.cs:52`)
+  - `34b483c9` calls MetadataService.GetMetadataFilesForConsumer, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:100`)
+  - `e36cb304` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var consumer in _metadataFactory.Enabled())` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:102`)
+  - `63e17f52` calls MetadataService.ProcessSeriesMetadata, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:102`)
+    - the steps under `63e17f52` are the same in other flows, written once in [`part-fcfb6995`](pieces/part-fcfb6995.md)
+  - `82135baf` calls MetadataService.ProcessSeriesImages, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:103`)
+    - the steps under `82135baf` are the same in other flows, written once in [`part-d1e7836b`](pieces/part-d1e7836b.md)
+  - `05bf6e4f` calls MetadataService.ProcessSeasonImages, only if `foreach (var consumer in _metadataFactory.Enabled())` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:104`)
+    - the steps under `05bf6e4f` are the same in other flows, written once in [`part-01bd5c8a`](pieces/part-01bd5c8a.md)
+  - `7f68b905` calls EnumerableExtensions.AddIfNotNull, only if `foreach (var episodeFile in episodeFiles)` — ends: hub, EnumerableExtensions.AddIfNotNull: shared code used by 64 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:108`)
+  - `e49ada88` calls MetadataService.ProcessEpisodeMetadata, only if `foreach (var episodeFile in episodeFiles)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:108`)
+    - `1cff2290` calls PlexMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
+    - `f279ec79` calls RoksboxMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
+      - `34f80ba1` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var episode in episodeFile.Episodes.Value)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:163`)
+      - `a12d6da3` calls RoksboxMetadata.GetEpisodeMetadataFilename, only if `!Settings.EpisodeMetadata` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:181`)
+    - `98aeef71` calls WdtvMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
+      - `2fc6cb6d` calls WdtvMetadata.GetEpisodeMetadataFilename, only if `!Settings.EpisodeMetadata` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:167`)
+    - `06c4e9f2` calls XbmcMetadata.EpisodeMetadata 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:291`)
+      - the steps under `06c4e9f2` are the same in other flows, written once in [`part-0bd041c3`](pieces/part-0bd041c3.md)
+    - `61f086a3` calls OtherExtraFileRenamer.RenameOtherExtraFile, only if `episodeMetadata == null` is false (an earlier guard) — as in step `95429cf9` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:300`)
+    - `654b8e03` calls MetadataService.GetMetadataFile, only if `episodeMetadata == null` is false (an earlier guard) — as in step `4e401983` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:302`)
+    - `74aeb53f` calls PathExtensions.PathNotEquals, only if `existingMetadata != null` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:308`)
+      - `c97e3743` calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:52`)
+    - `87dc62ae` calls DiskTransferService.TransferFile, only if `fullPath.PathNotEquals(existingFullPath)` — as in step `8595e28d` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:310`)
+    - `eb24a408` calls Hashing.SHA256Hash, only if `episodeMetadata == null` is false (an earlier guard) — as in step `4a52646a` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:315`)
+    - `c05bb733` calls MetadataService.SaveMetadataFile, only if `hash == metadata.Hash` is false (an earlier guard) — as in step `aa8d6570` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:335`)
+  - `54559408` calls MetadataService.ProcessEpisodeImages, only if `foreach (var episodeFile in episodeFiles)` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:109`)
+    - `3584245b` calls PlexMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
+    - `48f77103` calls RoksboxMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
+      - `0d3e2a1f` calls RoksboxMetadata.GetEpisodeImageFilename, only if `screenshot == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:248`)
+    - `317dcffe` calls WdtvMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
+      - `16e89776` calls WdtvMetadata.GetEpisodeImageFilename, only if `screenshot == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:240`)
+    - `425c2432` calls XbmcMetadata.EpisodeImages 🟡 (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:421`)
+      - `fde98587` calls XbmcMetadata.GetEpisodeImageFilename, only if `screenshot == null` is false (an earlier guard) (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:472`)
+    - `54e7b2e8` calls IDiskProvider.FileExists, only if `foreach (var image in consumer.EpisodeImages(series, episodeFile))` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:425`)
+    - `d09afbd4` calls OtherExtraFileRenamer.RenameOtherExtraFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step `95429cf9` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:431`)
+    - `0ff6fafd` calls MetadataService.GetMetadataFile, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step `4e401983` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:433`)
+    - `fe828f72` calls PathExtensions.PathNotEquals, only if `existingMetadata != null` — as in step `74aeb53f` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:439`)
+    - `f21b009b` calls DiskTransferService.TransferFile, only if `fullPath.PathNotEquals(existingFullPath)` — as in step `8595e28d` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:441`)
+    - `f422f5b8` calls MetadataService.DownloadImage, only if `_diskProvider.FileExists(fullPath)` is false (an earlier guard) — as in step `f1d27305` (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:460`)
+  - `5b1f5323` calls IExtraFileService.Upsert, only if `!_diskProvider.FolderExists(series.Path)` is false (an earlier guard) — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:113`)
+- `5a7fccc2` calls OtherExtraService.CreateAfterSeriesScan 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:138`)
+- `b9ddb90a` calls SubtitleService.CreateAfterSeriesScan 🟡, only if `foreach (var extraFileManager in _extraFileManagers)` (`src/NzbDrone.Core/Extras/ExtraService.cs:138`)
 
 ## Early exits
 
-- throws RecycleBinException, only if `(IOException e)`, in step 38 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`)
-- throws RecycleBinException, only if `(IOException e)`, in step 38 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath == targetPath`, in step 47 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step 47 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
-- throws an exception ❓, only if ``, in step 47 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath.IsParentPath(targetPath)`, in step 47 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.Copy)`, in step 47 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step 64 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 73 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception ❓, only if ``, in step 75 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step 85 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step 85 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `overwrite`, in step 92 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
-- throws an exception ❓, only if `(Exception ex)`, in step 101 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `targetSize == originalSize`, in step 103 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
-- throws an exception ❓, only if ``, in step 141 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step 142 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
+- throws RecycleBinException, only if `(IOException e)`, in step `76764fa5` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`)
+- throws RecycleBinException, only if `(IOException e)`, in step `76764fa5` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath == targetPath`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
+- throws an exception ❓, only if ``, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `sourcePath.IsParentPath(targetPath)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `mode.HasFlag(TransferMode.Copy)`, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception ❓, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `overwrite`, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
+- throws an exception ❓, only if `(Exception ex)`, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `targetSize == originalSize`, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
+- throws an exception ❓, only if ``, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125` takes it: the error's type isn't known
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, only if `source.PathEquals(destination)`, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
 
 ## Handled errors
 
-- throws LinuxPermissionsException, in step 190 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 190 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 190 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 195 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws HttpException, in step 229 (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:493`
-- throws WebException, in step 231 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:497`
-- throws TooManyRequestsException, in step 231 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:493`
-- throws HttpException, in step 231 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:493`
-- throws ApplicationException, in step 243 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:501`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws HttpException, in step `d5e88e1f` (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:493`
+- throws WebException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:497`
+- throws TooManyRequestsException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:493`
+- throws HttpException, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:493`
+- throws ApplicationException, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:501`
 
 ## Scenarios
 
@@ -244,23 +163,6 @@
 - Stops here: shared code used by 51 places; IDiskProvider.FolderExists's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:90) → [`shared-diskproviderbase-folderexists`](shared-diskproviderbase-folderexists.md)
 - Stops here: shared code used by 29 places; ProviderFactory.GetAvailableProviders's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataFactory.cs:52) → [`shared-providerfactory-getavailableproviders--metadatafactory`](shared-providerfactory-getavailableproviders--metadatafactory.md)
 - Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:102) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
-- Stops here: shared code used by 14 places; IEpisodeService.GetEpisodeBySeries's own walk continues it (src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:66) → [`shared-episodeservice-getepisodebyseries`](shared-episodeservice-getepisodebyseries.md)
-- Stops here: shared code used by 12 places; IMediaFileService.GetFilesBySeries's own walk continues it (src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:67) → [`shared-mediafileservice-getfilesbyseries`](shared-mediafileservice-getfilesbyseries.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:517) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:397) → [`shared-ensure-that`](shared-ensure-that.md)
-- Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:397) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
-- Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:529) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)
-- Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:345) → [`shared-ensure-that`](shared-ensure-that.md)
-- Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Common/Disk/DiskProviderBase.cs:345) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
-- Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:350) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
-- Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:38) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
-- Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:43) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)
-- Stops here: shared code used by 60 places; BasicRepository.Query's own walk continues it (src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60) → [`shared-basicrepository-query--extrafilerepository`](shared-basicrepository-query--extrafilerepository.md)
-- Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:63) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
-- Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Extras/Others/OtherExtraFileRenamer.cs:68) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)
-- Stops here: shared code used by 12 places; ExtraFileService.Upsert's own walk continues it (src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:69) → [`shared-extrafileservice-upsert`](shared-extrafileservice-upsert.md)
-- Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:479) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
-- Stops here: shared code used by 50 places; IDiskProvider.FileExists's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:387) → [`shared-diskproviderbase-fileexists`](shared-diskproviderbase-fileexists.md)
 - Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/Extras/Metadata/MetadataService.cs:108) → [`shared-enumerableextensions-addifnotnull`](shared-enumerableextensions-addifnotnull.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Extras/Metadata/Consumers/Roksbox/RoksboxMetadata.cs:163) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 28 places; PathExtensions.PathEquals's own walk continues it (src/NzbDrone.Common/Extensions/PathExtensions.cs:52) → [`shared-pathextensions-pathequals`](shared-pathextensions-pathequals.md)

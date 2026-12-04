@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:205`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:207`)
-- 3. calls TorrentRssParser.GetSeeders, only if `seeders.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:212`)
-  - 4. calls XmlExtensions.FindDecendants (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:140`)
+- `e76b1d5f` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:205`)
+- `352fa92c` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:207`)
+- `b7ad49c2` calls TorrentRssParser.GetSeeders, only if `seeders.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:212`)
+  - `8b0d0b8f` calls XmlExtensions.FindDecendants (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:140`)
 
 ## Scenarios
 

@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:12`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–22 in [`part-28e49b614fbb`](pieces/part-28e49b614fbb.md); each part lists their guesses and links too
+- **Shared steps:** under `050d9b68` in [`part-06244e74`](pieces/part-06244e74.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
-- 2. calls TmdbDiscoverRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
-  - steps 3–22: the same in other flows, written once in [`part-28e49b614fbb`](pieces/part-28e49b614fbb.md), where step 1 is step 3 here
+- `ae158ae1` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
+- `050d9b68` calls TmdbDiscoverRequestGenerator.GetSeriesRequests (`src/NzbDrone.Core/ImportLists/Tmdb/Discover/TmdbDiscoverRequestGenerator.cs:15`)
+  - the steps under `050d9b68` are the same in other flows, written once in [`part-06244e74`](pieces/part-06244e74.md)
 
 ## Scenarios
 

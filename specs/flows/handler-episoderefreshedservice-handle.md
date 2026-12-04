@@ -10,11 +10,11 @@
 
 ## Steps
 
-- 1. calls DateTimeExtensions.Between, only if `!message.Series.Monitored` is false (an earlier guard) (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:69`)
-- 2. calls EnumerableExtensions.Empty, only if `!message.Series.Monitored` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:74`)
-- 3. calls DateTimeExtensions.Between, only if `!message.Series.Monitored` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:84`)
-- 4. calls EnumerableExtensions.Empty, only if `!message.Series.Monitored` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:89`)
-- 5. calls ICached.Set, only if `toSearch.Any()` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:98`)
+- `3d13bff1` calls DateTimeExtensions.Between, only if `!message.Series.Monitored` is false (an earlier guard) (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:69`)
+- `afab2804` calls EnumerableExtensions.Empty, only if `!message.Series.Monitored` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:74`)
+- `bf05c4ff` calls DateTimeExtensions.Between, only if `!message.Series.Monitored` is false (an earlier guard) — as in step `3d13bff1` (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:84`)
+- `08ce13e2` calls EnumerableExtensions.Empty, only if `!message.Series.Monitored` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:89`)
+- `f37b8454` calls ICached.Set, only if `toSearch.Any()` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Tv/EpisodeRefreshedService.cs:98`)
 
 ## Scenarios
 

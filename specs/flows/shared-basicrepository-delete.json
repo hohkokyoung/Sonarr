@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "04f0a3675811",
-      "step": 1
+      "step": "e03d0598"
     }
   ],
   "name": "BasicRepository.Delete",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e03d0598",
       "ref": "0bb7253e8753"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

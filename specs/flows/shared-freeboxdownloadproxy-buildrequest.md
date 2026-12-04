@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 11: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
 
 ## Checks
 
@@ -17,40 +17,40 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.SetHeader, only if `authentication == true` — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:216`)
-- 2. calls FreeboxDownloadProxy.GetSessionToken, only if `authentication == true` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:216`)
-  - 3. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:157`)
-  - 4. calls FreeboxDownloadProxy.BuildCachedHeaderKey (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:157`)
-  - 5. calls ICached.Remove, only if `sessionToken == null || force` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:161`)
-  - 6. calls FreeboxDownloadProxy.BuildCachedHeaderKey, only if `sessionToken == null || force` — as in step 4 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:161`)
-  - 7. calls HttpRequestBuilder.Build, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:174`)
-  - 8. calls HttpRequestBuilder.Resource, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:174`)
-  - 9. calls FreeboxDownloadProxy.ProcessRequest, only if `sessionToken == null || force` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:177`)
-    - 10. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-    - 11. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-    - 12. calls ICached.Remove, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:244`)
-    - 13. calls FreeboxDownloadProxy.BuildCachedHeaderKey, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` — as in step 4 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:244`)
-    - 14. calls Json.Deserialize, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:246`)
-    - 15. calls FreeboxResponse.GetErrorDescription, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:248`)
-    - 16. calls Json.Deserialize, only if `response.StatusCode == HttpStatusCode.OK` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:258`)
-    - 17. calls FreeboxResponse.GetErrorDescription, only if `responseContent.Success` is false — as in step 15 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:266`)
-  - 18. calls HttpRequestBuilder.Build, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:187`)
-  - 19. calls HttpRequestBuilder.Post, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:187`)
-  - 20. calls HttpRequestBuilder.Resource, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:187`)
-  - 21. calls HttpRequest.SetContent, only if `sessionToken == null || force` — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:193`)
-  - 22. calls Json.ToJson, only if `sessionToken == null || force` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:193`)
-  - 23. calls FreeboxDownloadProxy.ProcessRequest, only if `sessionToken == null || force` — as in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:195`)
-  - 24. calls ICached.Set, only if `sessionToken == null || force` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:197`)
-  - 25. calls FreeboxDownloadProxy.BuildCachedHeaderKey, only if `sessionToken == null || force` — as in step 4 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:197`)
+- `e14dc49d` calls HttpRequestBuilder.SetHeader, only if `authentication == true` — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:216`)
+- `2e1cefd0` calls FreeboxDownloadProxy.GetSessionToken, only if `authentication == true` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:216`)
+  - `6134646a` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:157`)
+  - `89777326` calls FreeboxDownloadProxy.BuildCachedHeaderKey (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:157`)
+  - `b49d2132` calls ICached.Remove, only if `sessionToken == null || force` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:161`)
+  - `25e6c637` calls FreeboxDownloadProxy.BuildCachedHeaderKey, only if `sessionToken == null || force` — as in step `89777326` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:161`)
+  - `6323c09e` calls HttpRequestBuilder.Build, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:174`)
+  - `60304b0c` calls HttpRequestBuilder.Resource, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:174`)
+  - `931630b8` calls FreeboxDownloadProxy.ProcessRequest, only if `sessionToken == null || force` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:177`)
+    - `dd8101cc` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+    - `86e0da7c` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+    - `e723a3ec` calls ICached.Remove, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:244`)
+    - `aa7cb5d1` calls FreeboxDownloadProxy.BuildCachedHeaderKey, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` — as in step `89777326` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:244`)
+    - `9d64710a` calls Json.Deserialize, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:246`)
+    - `b869786f` calls FreeboxResponse.GetErrorDescription, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:248`)
+    - `c1f601c7` calls Json.Deserialize, only if `response.StatusCode == HttpStatusCode.OK` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:258`)
+    - `ba426498` calls FreeboxResponse.GetErrorDescription, only if `responseContent.Success` is false — as in step `b869786f` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:266`)
+  - `c86a34d2` calls HttpRequestBuilder.Build, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:187`)
+  - `d8a59182` calls HttpRequestBuilder.Post, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:187`)
+  - `8bee7832` calls HttpRequestBuilder.Resource, only if `sessionToken == null || force` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:187`)
+  - `9b9b19c8` calls HttpRequest.SetContent, only if `sessionToken == null || force` — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:193`)
+  - `42155ec7` calls Json.ToJson, only if `sessionToken == null || force` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:193`)
+  - `60290bc9` calls FreeboxDownloadProxy.ProcessRequest, only if `sessionToken == null || force` — as in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:195`)
+  - `78a3b513` calls ICached.Set, only if `sessionToken == null || force` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:197`)
+  - `a67ba843` calls FreeboxDownloadProxy.BuildCachedHeaderKey, only if `sessionToken == null || force` — as in step `89777326` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:197`)
 
 ## Early exits
 
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized`, in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`)
-- throws FreeboxDownloadException, only if `response.StatusCode == HttpStatusCode.NotFound`, in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`)
-- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.OK`, in step 9 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `(WebException ex)`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Forbidden || response.StatusCode == HttpStatusCode.Unauthorized`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`)
+- throws FreeboxDownloadException, only if `response.StatusCode == HttpStatusCode.NotFound`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`)
+- throws DownloadClientException, only if `response.StatusCode == HttpStatusCode.OK`, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`)
 
 ## Scenarios
 

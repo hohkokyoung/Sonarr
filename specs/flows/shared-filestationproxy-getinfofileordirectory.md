@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:35`)
-- 2. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:36`)
-- 3. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:36`)
-- 4. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:37`)
-- 5. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:39`)
+- `c7084a1f` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:35`)
+- `97e7c621` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:36`)
+- `5b2938eb` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:36`)
+- `35371b13` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:37`)
+- `547c4479` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/FileStationProxy.cs:39`)
 
 ## Scenarios
 

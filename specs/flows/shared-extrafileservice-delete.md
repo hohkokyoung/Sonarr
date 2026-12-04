@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls IBasicRepository.Delete — ends: hub, IBasicRepository.Delete: shared code used by 16 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:90`)
+- `1c4c7b7c` calls IBasicRepository.Delete — ends: hub, IBasicRepository.Delete: shared code used by 16 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:90`)
 
 ## Scenarios
 

@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls HistoryService.FindByDownloadId, only if `downloadClientItem == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseInfo.cs:27`)
-  - 2. calls HistoryRepository.FindByDownloadId (`src/NzbDrone.Core/History/HistoryService.cs:98`)
-    - 3. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:52`)
-- 4. calls EnumerableExtensions.Empty, only if `downloadClientItem == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseInfo.cs:31`)
+- `aefc5756` calls HistoryService.FindByDownloadId, only if `downloadClientItem == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseInfo.cs:27`)
+  - `42fea0c0` calls HistoryRepository.FindByDownloadId (`src/NzbDrone.Core/History/HistoryService.cs:98`)
+    - `4514514b` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:52`)
+- `601a0e4f` calls EnumerableExtensions.Empty, only if `downloadClientItem == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseInfo.cs:31`)
 
 ## Scenarios
 

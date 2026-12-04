@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:830`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–33 in [`part-54c66dda2de1`](pieces/part-54c66dda2de1.md); each part lists their guesses and links too
+- **Shared steps:** under `427b8020` in [`part-5b0c3efe`](pieces/part-5b0c3efe.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,14 +14,14 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:832`)
-- 2. calls UpdateMediaInfoService.Update, only if `shouldUpdateMediaInfo` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:846`)
-  - 3. calls UpdateMediaInfoService.UpdateMediaInfo, only if `!_configService.EnableMediaInfo` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:67`)
-    - steps 4–33: the same in other flows, written once in [`part-54c66dda2de1`](pieces/part-54c66dda2de1.md), where step 1 is step 4 here
+- `b189ea96` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:832`)
+- `92e724f0` calls UpdateMediaInfoService.Update, only if `shouldUpdateMediaInfo` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:846`)
+  - `427b8020` calls UpdateMediaInfoService.UpdateMediaInfo, only if `!_configService.EnableMediaInfo` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/UpdateMediaInfoService.cs:67`)
+    - the steps under `427b8020` are the same in other flows, written once in [`part-5b0c3efe`](pieces/part-5b0c3efe.md)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 6 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `85c10ffc` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 

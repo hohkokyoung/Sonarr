@@ -10,15 +10,15 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: TraktImportBase.GetParser, TraktPopularImport.GetParser, TraktUserImport.GetParser; which one runs depends on the TraktImportBase the call is made on at run time
-  - step 1: runs TraktImportBase.GetParser
-  - step 2: runs TraktPopularImport.GetParser
-  - step 3: runs TraktUserImport.GetParser
+  - step `c38d9b87`: runs TraktImportBase.GetParser
+  - step `863f60a8`: runs TraktPopularImport.GetParser
+  - step `083f834c`: runs TraktUserImport.GetParser
 
 ## Steps
 
-- 1. runs TraktImportBase.GetParser 🟡 — goes back to the start (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:56`)
-- 2. runs TraktPopularImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularImport.cs:24`)
-- 3. runs TraktUserImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserImport.cs:24`)
+- `c38d9b87` runs TraktImportBase.GetParser 🟡 — goes back to the start (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:56`)
+- `863f60a8` runs TraktPopularImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularImport.cs:24`)
+- `083f834c` runs TraktUserImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserImport.cs:24`)
 
 ## Scenarios
 

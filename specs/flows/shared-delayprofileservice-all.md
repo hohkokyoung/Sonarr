@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:72`)
+- `6dcb283a` reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:72`)
 
 ## Scenarios
 

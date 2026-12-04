@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls PathExtensions.GetProperCapitalization, only if `parentDirInfo == null` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Common/Extensions/PathExtensions.cs:234`)
+- `2fa36728` calls PathExtensions.GetProperCapitalization, only if `parentDirInfo == null` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Common/Extensions/PathExtensions.cs:234`)
 
 ## Scenarios
 

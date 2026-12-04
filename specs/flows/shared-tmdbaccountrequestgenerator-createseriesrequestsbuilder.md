@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:29`)
-- 2. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:29`)
+- `610ace07` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:29`)
+- `13ac0628` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/Account/TmdbAccountRequestGenerator.cs:29`)
 
 ## Scenarios
 

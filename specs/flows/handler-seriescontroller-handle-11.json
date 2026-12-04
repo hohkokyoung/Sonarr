@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "86354fa661c2",
-      "step": 1
+      "step": "074c89db"
     }
   ],
   "name": "SeriesController.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "074c89db",
       "ref": "7574d242491f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

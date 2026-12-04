@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Mono/Disk/DiskProvider.cs:37`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–14 in [`part-d876c24c5693`](pieces/part-d876c24c5693.md), 16–24 in [`part-f300c1830e99`](pieces/part-f300c1830e99.md); each part lists their guesses and links too
+- **Shared steps:** under `73aad2a0` in [`part-995d936d`](pieces/part-995d936d.md), under `e71d4b4d` in [`part-a2e7292c-1c79f7`](pieces/part-a2e7292c-1c79f7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
-- 3. calls DiskProvider.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:41`)
-  - 4. calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
-    - steps 5–14: the same in other flows, written once in [`part-d876c24c5693`](pieces/part-d876c24c5693.md), where step 1 is step 5 here
-  - 15. calls DiskProviderBase.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
-    - steps 16–24: the same in other flows, written once in [`part-f300c1830e99`](pieces/part-f300c1830e99.md), where step 1 is step 16 here
+- `aa63429d` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
+- `75ba1b0f` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
+- `45e8ecb6` calls DiskProvider.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:41`)
+  - `73aad2a0` calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
+    - the steps under `73aad2a0` are the same in other flows, written once in [`part-995d936d`](pieces/part-995d936d.md)
+  - `e71d4b4d` calls DiskProviderBase.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
+    - the steps under `e71d4b4d` are the same in other flows, written once in [`part-a2e7292c-1c79f7`](pieces/part-a2e7292c-1c79f7.md)
 
 ## Scenarios
 

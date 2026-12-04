@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "fbb926940587",
-      "step": 2
+      "step": "05d168d4"
     },
     {
       "ref": "c7d8191c5490",
-      "step": 3
+      "step": "72971417"
     }
   ],
   "name": "DatabaseRestorationService.HandleAsync on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -52,19 +52,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8bc76480",
       "ref": "148276b0b2cc"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8bc76480",
+      "id": "05d168d4",
       "ref": "31da547665f3"
     },
     {
-      "n": 3,
+      "id": "72971417",
       "ref": "485921532afd"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

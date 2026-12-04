@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "fdcbe4956323",
-      "step": 1
+      "step": "3ee2ec86"
     }
   ],
   "name": "PendingReleaseService.Handle on NzbDrone.Core.Tv.Events.SeriesUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3ee2ec86",
       "ref": "aedb2e71660d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,31 +17,31 @@
   "links": [
     {
       "ref": "59e714444a91",
-      "step": 1
+      "step": "d2cadbaf"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 2
+      "step": "aecfb9da"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 3
+      "step": "0c170044"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 4
+      "step": "6e4e2c5c"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 5
+      "step": "af22f01d"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 6
+      "step": "15ec2d9d"
     },
     {
       "ref": "c60dd81d5fda",
-      "step": 7
+      "step": "3b8aac1f"
     }
   ],
   "name": "PlexTvProxy.BuildRequest",
@@ -68,34 +68,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d2cadbaf",
       "ref": "cada3841f5bd"
     },
     {
-      "n": 2,
+      "id": "aecfb9da",
       "ref": "bbeafe92bc75"
     },
     {
-      "n": 3,
+      "id": "0c170044",
       "ref": "bbeafe92bc75"
     },
     {
-      "n": 4,
+      "id": "6e4e2c5c",
       "ref": "bbeafe92bc75"
     },
     {
-      "n": 5,
+      "id": "af22f01d",
       "ref": "bbeafe92bc75"
     },
     {
-      "n": 6,
+      "id": "15ec2d9d",
       "ref": "bbeafe92bc75"
     },
     {
-      "n": 7,
+      "id": "3b8aac1f",
       "ref": "bbeafe92bc75"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

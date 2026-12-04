@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `LastRecentTorrentId is > 0` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:28`)
-  - 2. calls JsonRpcRequestBuilder.Call (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:255`)
-    - 3. calls JsonRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:42`)
-      - 4. calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
-  - 5. calls HttpRequestBuilder.Build, only if `for (var page = 0; page < maxPages; page++)` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:263`)
-- 6. calls IndexerPageableRequestChain.Add, only if `LastRecentTorrentId is > 0` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:28`)
-- 7. calls BroadcastheNetRequestGenerator.GetPagedRequests — as in step 1 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:34`)
-- 8. calls IndexerPageableRequestChain.AddTier (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:34`)
-  - 9. calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/IndexerPageableRequestChain.cs:50`)
-  - 10. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/IndexerPageableRequestChain.cs:51`)
+- `fb832b89` calls BroadcastheNetRequestGenerator.GetPagedRequests, only if `LastRecentTorrentId is > 0` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:28`)
+  - `62cff6c3` calls JsonRpcRequestBuilder.Call (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:255`)
+    - `249fdc12` calls JsonRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:42`)
+      - `a65e46b9` calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
+  - `0b48d142` calls HttpRequestBuilder.Build, only if `for (var page = 0; page < maxPages; page++)` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:263`)
+- `eb466d05` calls IndexerPageableRequestChain.Add, only if `LastRecentTorrentId is > 0` — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:28`)
+- `fe1b7db6` calls BroadcastheNetRequestGenerator.GetPagedRequests — as in step `fb832b89` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:34`)
+- `dc7538b1` calls IndexerPageableRequestChain.AddTier (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetRequestGenerator.cs:34`)
+  - `2a123d38` calls IndexerPageableRequestChain.AddTier — ends: hub, IndexerPageableRequestChain.AddTier: shared code used by 11 places (`src/NzbDrone.Core/Indexers/IndexerPageableRequestChain.cs:50`)
+  - `a6723199` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/IndexerPageableRequestChain.cs:51`)
 
 ## Scenarios
 

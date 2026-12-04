@@ -15,19 +15,19 @@
   "guesses": [
     {
       "ref": "f547ee4f5685",
-      "step": 4
+      "step": "8d80b952"
     },
     {
       "ref": "a96248efa3dd",
-      "step": 5
+      "step": "4b49b21d"
     },
     {
       "ref": "f47a29c2b9d0",
-      "step": 6
+      "step": "9746a19a"
     },
     {
       "ref": "3844cddcdcf9",
-      "step": 7
+      "step": "93811fd5"
     }
   ],
   "handled": [],
@@ -38,11 +38,11 @@
   "links": [
     {
       "ref": "f4386bc08826",
-      "step": 1
+      "step": "7e0a296c"
     },
     {
       "ref": "a090a1d88d11",
-      "step": 2
+      "step": "2af02a52"
     }
   ],
   "name": "SchemaBuilder.GetSelectOptions",
@@ -89,34 +89,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7e0a296c",
       "ref": "7d07c6edd893"
     },
     {
-      "n": 2,
+      "id": "2af02a52",
       "ref": "bd6ade250d7f"
     },
     {
-      "n": 3,
+      "id": "7289378f",
       "ref": "250915cf4703"
     },
     {
-      "n": 4,
+      "id": "8d80b952",
       "ref": "0f043be02fe4"
     },
     {
-      "n": 5,
+      "id": "4b49b21d",
       "ref": "30c154b82781"
     },
     {
-      "n": 6,
+      "id": "9746a19a",
       "ref": "0427ec703d5c"
     },
     {
-      "n": 7,
+      "id": "93811fd5",
       "ref": "889bf7ccb8c1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

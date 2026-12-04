@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:40`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `SceneName.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:45`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `RelativePath.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:50`)
+- `65d95c55` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:40`)
+- `67308c23` calls StringExtensions.IsNotNullOrWhiteSpace, only if `SceneName.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:45`)
+- `f82a70eb` calls StringExtensions.IsNotNullOrWhiteSpace, only if `RelativePath.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/EpisodeFile.cs:50`)
 
 ## Scenarios
 

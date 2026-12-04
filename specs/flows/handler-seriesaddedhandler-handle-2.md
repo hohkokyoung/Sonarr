@@ -11,12 +11,12 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: a queued command matched to its job by type
-  - step 1: queues RefreshSeriesCommand, which runs later, in the background
-  - step 1: Queues the job RefreshSeriesCommand, which runs later, in the background (src/NzbDrone.Core/Tv/SeriesAddedHandler.cs:27)
+  - step `f4ef435b`: queues RefreshSeriesCommand, which runs later, in the background
+  - step `f4ef435b`: Queues the job RefreshSeriesCommand, which runs later, in the background (src/NzbDrone.Core/Tv/SeriesAddedHandler.cs:27)
 
 ## Steps
 
-- 1. queues RefreshSeriesCommand, which runs later, in the background 🟡 (`src/NzbDrone.Core/Tv/SeriesAddedHandler.cs:27`)
+- `f4ef435b` queues RefreshSeriesCommand, which runs later, in the background 🟡 (`src/NzbDrone.Core/Tv/SeriesAddedHandler.cs:27`)
 
 ## Scenarios
 

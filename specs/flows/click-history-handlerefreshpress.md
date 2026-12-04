@@ -7,30 +7,22 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ToolbarItem onPress (frontend/src/Activity/History/History.tsx:138)
-- **Shared steps:** 3–5 in [`part-5b8ad44c0e77`](pieces/part-5b8ad44c0e77.md), 11–64 in [`part-f7b88910a0f2`](pieces/part-f7b88910a0f2.md); each part lists their guesses and links too
+- **Shared steps:** under `5c073171` in [`part-50ecb0eb`](pieces/part-50ecb0eb.md), under `f17090c5` in [`part-5dfe03b4`](pieces/part-5dfe03b4.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 6: runs useHistory's own work, through a library callback: useHistory.handleGoToPage reaches no server work itself; what useHistory hands a library (a mutation's function) may run when it's called
-- 🟡 step 65: calls useHistory: calls a value taken from useHistory's result; what it runs isn't known, so useHistory stands for it
+- 🟡 step `f17090c5`: runs useHistory's own work, through a library callback: useHistory.handleGoToPage reaches no server work itself; what useHistory hands a library (a mutation's function) may run when it's called
+- 🟡 step `e2b978c4`: calls useHistory: calls a value taken from useHistory's result; what it runs isn't known, so useHistory stands for it
 
 ## Steps
 
-- 1. calls useHistory.handleGoToPage (`frontend/src/Activity/History/History.tsx:102`)
-  - 2. calls usePage.goToPage (`frontend/src/Activity/History/useHistory.ts:146`)
-    - steps 3–5: the same in other flows, written once in [`part-5b8ad44c0e77`](pieces/part-5b8ad44c0e77.md), where step 1 is step 3 here
-  - 6. runs useHistory's own work, through a library callback 🟡 (`frontend/src/Activity/History/History.tsx:102`)
-    - 7. calls usePage — as in step 3 (`frontend/src/Activity/History/useHistory.ts:123`)
-    - 8. calls useCustomFiltersList — ends: hub, useCustomFiltersList: shared code used by 19 places (`frontend/src/Activity/History/useHistory.ts:126`)
-    - 9. calls findSelectedFilters (`frontend/src/Activity/History/useHistory.ts:129`)
-    - 10. calls GET {base}/api/v5/history (`frontend/src/Activity/History/useHistory.ts:132`)
-      - steps 11–64: the same in other flows, written once in [`part-f7b88910a0f2`](pieces/part-f7b88910a0f2.md), where step 1 is step 11 here
-- 65. calls useHistory 🟡 — as in step 6 (`frontend/src/Activity/History/History.tsx:103`)
+- `200998a6` calls useHistory.handleGoToPage (`frontend/src/Activity/History/History.tsx:102`)
+  - `5c073171` calls usePage.goToPage (`frontend/src/Activity/History/useHistory.ts:146`)
+    - the steps under `5c073171` are the same in other flows, written once in [`part-50ecb0eb`](pieces/part-50ecb0eb.md)
+  - `f17090c5` runs useHistory's own work, through a library callback 🟡 (`frontend/src/Activity/History/History.tsx:102`)
+    - the steps under `f17090c5` are the same in other flows, written once in [`part-5dfe03b4`](pieces/part-5dfe03b4.md)
+- `e2b978c4` calls useHistory 🟡 — as in step `f17090c5` (`frontend/src/Activity/History/History.tsx:103`)
 
 ## Scenarios
 
 - main path: no early exit taken · tests not measured: no coverage run yet (`stangent tests coverage`)
-
-## Links
-
-- Stops here: shared code used by 19 places; useCustomFiltersList's own walk continues it (frontend/src/Activity/History/useHistory.ts:126) → [`shared-usecustomfilterslist`](shared-usecustomfilterslist.md)

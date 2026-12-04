@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/DiskProviderBase.cs:103`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–9 in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md); each part lists their guesses and links too
+- **Shared steps:** under `f83990bb` in [`part-03dc137c`](pieces/part-03dc137c.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:105`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:105`)
-- 3. calls DiskProviderBase.FileExists (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:106`)
-  - 4. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:111`)
-  - 5. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:111`)
-  - 6. calls PathExtensions.GetActualCasing, only if `stringComparison` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:119`)
-    - steps 7–9: the same in other flows, written once in [`part-c624ce579ad5`](pieces/part-c624ce579ad5.md), where step 1 is step 7 here
+- `4ef30ad3` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:105`)
+- `7053e87b` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:105`)
+- `d8bcc6c8` calls DiskProviderBase.FileExists (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:106`)
+  - `2dc0ec02` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:111`)
+  - `dddaa440` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:111`)
+  - `f83990bb` calls PathExtensions.GetActualCasing, only if `stringComparison` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:119`)
+    - the steps under `f83990bb` are the same in other flows, written once in [`part-03dc137c`](pieces/part-03dc137c.md)
 
 ## Scenarios
 

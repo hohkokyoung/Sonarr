@@ -7,38 +7,38 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /settings/tags
-- **Shared steps:** 8–24 in [`part-c8152fa0a1ca`](pieces/part-c8152fa0a1ca.md), 148–151 in [`part-b5fa387dd324`](pieces/part-b5fa387dd324.md); each part lists their guesses and links too
+- **Shared steps:** under `c8e3e658` in [`part-97cc1ebe`](pieces/part-97cc1ebe.md), under `34443b00` in [`part-8d9c6858-35a25e`](pieces/part-8d9c6858-35a25e.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 8 guesses, each because: 8 endpoints fit (GET /api/v5/AutoTagging/schema and GET /api/v5/Connection/schema and GET /api/v5/CustomFormat/schema …)
-  - step 107: calls GET {base}/api/v5/{*}/schema
-  - step 112: calls GET {base}/api/v5/{*}/schema
-  - step 132: calls GET {base}/api/v5/{*}/schema
-  - step 139: calls GET {base}/api/v5/{*}/schema
-  - step 141: calls GET {base}/api/v5/{*}/schema
-  - step 143: calls GET {base}/api/v5/{*}/schema
-  - step 145: calls GET {base}/api/v5/{*}/schema
-  - step 147: calls GET {base}/api/v5/{*}/schema
+  - step `3d728c4c`: calls GET {base}/api/v5/{*}/schema
+  - step `39520692`: calls GET {base}/api/v5/{*}/schema
+  - step `1e74f351`: calls GET {base}/api/v5/{*}/schema
+  - step `7f83d8cb`: calls GET {base}/api/v5/{*}/schema
+  - step `086e7d41`: calls GET {base}/api/v5/{*}/schema
+  - step `b6e6fb02`: calls GET {base}/api/v5/{*}/schema
+  - step `7c5f4428`: calls GET {base}/api/v5/{*}/schema
+  - step `34443b00`: calls GET {base}/api/v5/{*}/schema
 - 🟡 2 guesses, each because: one of 2: IndexerFactory.GetDefaultDefinitions, ProviderFactory.GetDefaultDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 115: calls IndexerFactory.GetDefaultDefinitions
-  - step 116: calls ProviderFactory.GetDefaultDefinitions
+  - step `2b49a68b`: calls IndexerFactory.GetDefaultDefinitions
+  - step `9c186bd4`: calls ProviderFactory.GetDefaultDefinitions
 - 🟡 12 guesses, each because: one of 6: ProviderResourceMapper.ToResource, ConnectionResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 117: calls ProviderResourceMapper.ToResource
-  - step 118: calls ConnectionResourceMapper.ToResource
-  - step 119: calls DownloadClientResourceMapper.ToResource
-  - step 120: calls ImportListResourceMapper.ToResource
-  - step 121: calls IndexerResourceMapper.ToResource
-  - step 122: calls MetadataResourceMapper.ToResource
-  - step 125: calls ProviderResourceMapper.ToResource
-  - step 126: calls ConnectionResourceMapper.ToResource
-  - step 127: calls DownloadClientResourceMapper.ToResource
-  - step 128: calls ImportListResourceMapper.ToResource
-  - step 129: calls IndexerResourceMapper.ToResource
-  - step 130: calls MetadataResourceMapper.ToResource
+  - step `182d1cc2`: calls ProviderResourceMapper.ToResource
+  - step `4a137840`: calls ConnectionResourceMapper.ToResource
+  - step `9073db65`: calls DownloadClientResourceMapper.ToResource
+  - step `4b2f95eb`: calls ImportListResourceMapper.ToResource
+  - step `1d0aa5c1`: calls IndexerResourceMapper.ToResource
+  - step `9b3c0e9b`: calls MetadataResourceMapper.ToResource
+  - step `52e35311`: calls ProviderResourceMapper.ToResource
+  - step `c7703dcf`: calls ConnectionResourceMapper.ToResource
+  - step `b8ea3afc`: calls DownloadClientResourceMapper.ToResource
+  - step `7b6222b8`: calls ImportListResourceMapper.ToResource
+  - step `4e995d16`: calls IndexerResourceMapper.ToResource
+  - step `94a898dc`: calls MetadataResourceMapper.ToResource
 - 🟡 2 guesses, each because: one of 2: IndexerFactory.GetPresetDefinitions, ProviderFactory.GetPresetDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 123: calls IndexerFactory.GetPresetDefinitions
-  - step 124: calls ProviderFactory.GetPresetDefinitions
+  - step `be204e80`: calls IndexerFactory.GetPresetDefinitions
+  - step `721de660`: calls ProviderFactory.GetPresetDefinitions
 
 ## Checks
 
@@ -49,156 +49,156 @@
 
 ## Steps
 
-- 1. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:13`)
-- 2. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:17`)
-- 3. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:18`)
-- 4. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:23`)
-- 5. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:24`)
-- 6. shows Tags (`frontend/src/Settings/Tags/TagSettings.tsx:27`)
-  - 7. runs on open: useTags (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:21`)
-    - steps 8–24: the same in other flows, written once in [`part-c8152fa0a1ca`](pieces/part-c8152fa0a1ca.md), where step 1 is step 8 here
-  - 25. runs on open: useSortedTagList (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:22`)
-    - 26. calls useTagList — ends: hub, useTagList: shared code used by 17 places (`frontend/src/Tags/useTags.ts:42`)
-    - 27. calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Tags/useTags.ts:44`)
-  - 28. runs on open: useTagDetails (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:27`)
-    - 29. calls GET {base}/api/v5/tag/detail (`frontend/src/Tags/useTagDetails.ts:20`)
-      - 30. runs TagDetailsController.GetAll (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:27`)
-        - 31. runs first: RestController.OnActionExecuting — as in step 10 (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - 32. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:29`)
-        - 33. calls TagDetailsResourceMapper.ToResource (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:29`)
-        - 34. calls TagService.Details (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:29`)
-          - 35. calls TagService.All — as in step 23 (`src/NzbDrone.Core/Tags/TagService.cs:119`)
-          - 36. calls DelayProfileService.All (`src/NzbDrone.Core/Tags/TagService.cs:120`)
-            - 37. reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:72`)
-          - 38. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:121`)
-          - 39. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:122`)
-          - 40. calls ReleaseProfileService.All (`src/NzbDrone.Core/Tags/TagService.cs:123`)
-            - 41. reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:31`)
-          - 42. calls ReleaseProfileService.All — as in step 40 (`src/NzbDrone.Core/Tags/TagService.cs:124`)
-          - 43. calls SeriesService.GetAllSeriesTags (`src/NzbDrone.Core/Tags/TagService.cs:125`)
-            - 44. calls SeriesRepository.AllSeriesTags (`src/NzbDrone.Core/Tv/SeriesService.cs:217`)
-              - 45. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:121`)
-              - 46. calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Tv/SeriesRepository.cs:124`)
-          - 47. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:126`)
-          - 48. calls AutoTaggingService.All (`src/NzbDrone.Core/Tags/TagService.cs:127`)
-            - 49. calls AutoTaggingService.AllDictionary (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:48`)
-              - 50. reads AutoTagging, only if `_cache.Get` finds nothing stored for the key — ends: database, AutoTagging (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:43`)
-          - 51. calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:128`)
-          - 52. calls TagService.GetAutoTagIds, only if `foreach (var tag in tags)` (`src/NzbDrone.Core/Tags/TagService.cs:145`)
-  - 53. runs on open: useDelayProfiles (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:29`)
-    - 54. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:48`)
-  - 55. runs on open: useReleaseProfiles (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:30`)
-    - 56. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Profiles/Release/useReleaseProfiles.ts:46`)
-  - 57. runs on open: useConnections (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:31`)
-    - 58. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Notifications/useConnections.ts:80`)
-  - 59. runs on open: useIndexers (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:32`)
-    - 60. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Indexers/useIndexers.ts:105`)
-  - 61. runs on open: useImportLists (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:33`)
-    - 62. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/ImportLists/ImportLists/useImportLists.ts:59`)
-  - 63. runs on open: useDownloadClients (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:34`)
-    - 64. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:47`)
-  - 65. runs on open: useEffect (first render, then again when a dependency changes; again when queryClient changes) (`frontend/src/Settings/Tags/Tags.tsx:36`)
-  - 66. calls translate, only if `!items.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/Tags.tsx:42`)
-  - 67. calls translate, only if `!items.length` is false (an earlier guard) — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/Tags.tsx:48`)
-- 68. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:32`)
-- 69. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:33`)
-- 70. shows AutoTaggings (`frontend/src/Settings/Tags/TagSettings.tsx:36`)
-  - 71. runs on open: useSortedAutoTaggings (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:17`)
-    - 72. calls useAutoTaggings (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:50`)
-    - 73. calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:53`)
-  - 74. runs on open: useTagList (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:19`)
-    - 75. calls useTags — as in step 7 (`frontend/src/Tags/useTags.ts:36`)
-  - 76. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:40`)
-  - 77. shows AutoTagging (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:48`)
-    - 78. runs on open: useDeleteAutoTagging (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:37`)
-      - 79. calls useDeleteProvider — ends: hub, useDeleteProvider: shared code used by 11 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:77`)
-    - 80. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:69`)
-    - 81. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:72`)
-    - 82. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:73`)
-    - 83. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:82`)
-    - 84. shows EditAutoTaggingModal (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:120`)
-      - 85. shows EditAutoTaggingModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModal.tsx:20`)
-        - 86. runs on open: useManageAutoTagging (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:55`)
-          - 87. calls useAutoTagging (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:99`)
-            - 88. calls useAutoTaggings (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:61`)
-          - 89. calls translate, only if `cloneId && cloneSource` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:110`)
-          - 90. calls useManageProviderSettings, only if `cloneId && !cloneSource` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:119`)
-        - 91. runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:106`)
-          - 92. runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
-        - 93. runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:108`)
-        - 94. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:119`)
-        - 95. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:119`)
-        - 96. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:129`)
-        - 97. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:140`)
-        - 98. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:143`)
-        - 99. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:155`)
-        - 100. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:168`)
-        - 101. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:189`)
-        - 102. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:197`)
-        - 103. shows AddSpecificationModal (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:203`)
-          - 104. shows AddSpecificationModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModal.tsx:18`)
-            - 105. runs on open: useAutoTaggingSchema (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:30`)
-              - 106. calls useProviderSchema (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:86`)
-                - 107. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 108. runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
-                    - 109. runs first: RestController.OnActionExecuting — as in step 10 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 110. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                    - 111. calls AutoTaggingSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                - 112. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 113. runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                    - 114. runs first: RestController.OnActionExecuting — as in step 10 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 115. calls IndexerFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: IndexerFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - 116. calls ProviderFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - 117. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 118. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 119. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 120. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 121. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 122. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 123. calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                    - 124. calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                    - 125. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 126. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 127. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 128. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 129. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 130. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 131. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
-                - 132. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 133. runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
-                    - 134. runs first: RestController.OnActionExecuting — as in step 10 (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 135. calls CustomFormatSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
-                    - 136. calls CustomFormatController.GetPresets — ends: depth, 8 real calls; not walked: CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
-                    - 137. calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
-                    - 138. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
-                - 139. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 140. runs ProviderControllerBase.GetTemplates — as in step 113 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 141. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 142. runs ProviderControllerBase.GetTemplates — as in step 113 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 143. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 144. runs ProviderControllerBase.GetTemplates — as in step 113 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 145. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 146. runs ProviderControllerBase.GetTemplates — as in step 113 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 147. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - steps 148–151: the same in other flows, written once in [`part-b5fa387dd324`](pieces/part-b5fa387dd324.md), where step 1 is step 148 here
-            - 152. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:69`)
-            - 153. calls translate, only if `!isSchemaLoading && schemaError` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:75`)
-            - 154. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:95`)
-        - 155. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:226`)
-        - 156. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:231`)
-        - 157. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:238`)
-    - 158. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:130`)
-    - 159. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:131`)
-    - 160. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:132`)
-  - 161. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:57`)
-  - 162. shows EditAutoTaggingModal — as in step 84 (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:60`)
+- `c315879c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:13`)
+- `52814925` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:17`)
+- `e7a78358` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:18`)
+- `f24908b0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:23`)
+- `3059f99e` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:24`)
+- `0eaf90e2` shows Tags (`frontend/src/Settings/Tags/TagSettings.tsx:27`)
+  - `c8e3e658` runs on open: useTags (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:21`)
+    - the steps under `c8e3e658` are the same in other flows, written once in [`part-97cc1ebe`](pieces/part-97cc1ebe.md)
+  - `79ecae92` runs on open: useSortedTagList (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:22`)
+    - `9de16d18` calls useTagList — ends: hub, useTagList: shared code used by 17 places (`frontend/src/Tags/useTags.ts:42`)
+    - `f0994c32` calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Tags/useTags.ts:44`)
+  - `410e172b` runs on open: useTagDetails (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:27`)
+    - `4f55aa72` calls GET {base}/api/v5/tag/detail (`frontend/src/Tags/useTagDetails.ts:20`)
+      - `0f743732` runs TagDetailsController.GetAll (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:27`)
+        - `137e3c7c` runs first: RestController.OnActionExecuting — as in step `104def7f` (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - `ff274668` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:29`)
+        - `29120d40` calls TagDetailsResourceMapper.ToResource (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:29`)
+        - `eaade01a` calls TagService.Details (`src/Sonarr.Api.V5/Tags/TagDetailsController.cs:29`)
+          - `c34d070d` calls TagService.All — as in step `b88c4cd3` (`src/NzbDrone.Core/Tags/TagService.cs:119`)
+          - `59d8cda3` calls DelayProfileService.All (`src/NzbDrone.Core/Tags/TagService.cs:120`)
+            - `eda7b41d` reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:72`)
+          - `3acd366f` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:121`)
+          - `e66f63fc` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:122`)
+          - `3fe43ad6` calls ReleaseProfileService.All (`src/NzbDrone.Core/Tags/TagService.cs:123`)
+            - `09974a3f` reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:31`)
+          - `ba8ccca1` calls ReleaseProfileService.All — as in step `3fe43ad6` (`src/NzbDrone.Core/Tags/TagService.cs:124`)
+          - `36046b77` calls SeriesService.GetAllSeriesTags (`src/NzbDrone.Core/Tags/TagService.cs:125`)
+            - `f5ecb28a` calls SeriesRepository.AllSeriesTags (`src/NzbDrone.Core/Tv/SeriesService.cs:217`)
+              - `2e44f97c` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:121`)
+              - `1b4a8846` calls SqlMapper.Query in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Tv/SeriesRepository.cs:124`)
+          - `47023452` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:126`)
+          - `c0e71b38` calls AutoTaggingService.All (`src/NzbDrone.Core/Tags/TagService.cs:127`)
+            - `738f9c5c` calls AutoTaggingService.AllDictionary (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:48`)
+              - `d4b64bc9` reads AutoTagging, only if `_cache.Get` finds nothing stored for the key — ends: database, AutoTagging (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:43`)
+          - `79a52510` calls IProviderFactory.All — ends: hub, IProviderFactory.All: shared code used by 14 places (`src/NzbDrone.Core/Tags/TagService.cs:128`)
+          - `049b8528` calls TagService.GetAutoTagIds, only if `foreach (var tag in tags)` (`src/NzbDrone.Core/Tags/TagService.cs:145`)
+  - `6699409f` runs on open: useDelayProfiles (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:29`)
+    - `f810d847` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:48`)
+  - `c89316eb` runs on open: useReleaseProfiles (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:30`)
+    - `174e7b1c` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Profiles/Release/useReleaseProfiles.ts:46`)
+  - `f918d64b` runs on open: useConnections (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:31`)
+    - `8c68c3c8` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Notifications/useConnections.ts:80`)
+  - `11feb8e8` runs on open: useIndexers (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:32`)
+    - `e9553093` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/Indexers/useIndexers.ts:105`)
+  - `569f0159` runs on open: useImportLists (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:33`)
+    - `261c4bd3` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/ImportLists/ImportLists/useImportLists.ts:59`)
+  - `209e38b7` runs on open: useDownloadClients (first render, then every render) (`frontend/src/Settings/Tags/Tags.tsx:34`)
+    - `73100395` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:47`)
+  - `cbe8758d` runs on open: useEffect (first render, then again when a dependency changes; again when queryClient changes) (`frontend/src/Settings/Tags/Tags.tsx:36`)
+  - `4ace6d10` calls translate, only if `!items.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/Tags.tsx:42`)
+  - `deae56f6` calls translate, only if `!items.length` is false (an earlier guard) — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/Tags.tsx:48`)
+- `ebc490b7` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:32`)
+- `c65c9130` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/TagSettings.tsx:33`)
+- `fb171a41` shows AutoTaggings (`frontend/src/Settings/Tags/TagSettings.tsx:36`)
+  - `eabe254c` runs on open: useSortedAutoTaggings (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:17`)
+    - `73f11a5f` calls useAutoTaggings (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:50`)
+    - `0b584947` calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:53`)
+  - `795441ab` runs on open: useTagList (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:19`)
+    - `b30e5ef5` calls useTags — as in step `c8e3e658` (`frontend/src/Tags/useTags.ts:36`)
+  - `9655daec` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:40`)
+  - `ed4f4564` shows AutoTagging (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:48`)
+    - `68d1ec2d` runs on open: useDeleteAutoTagging (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:37`)
+      - `2188365f` calls useDeleteProvider — ends: hub, useDeleteProvider: shared code used by 11 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:77`)
+    - `ee35e425` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:69`)
+    - `5d06fda9` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:72`)
+    - `1510e16f` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:73`)
+    - `0dd601ea` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:82`)
+    - `dbc10953` shows EditAutoTaggingModal (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:120`)
+      - `8102e1ad` shows EditAutoTaggingModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModal.tsx:20`)
+        - `7d899942` runs on open: useManageAutoTagging (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:55`)
+          - `8081f730` calls useAutoTagging (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:99`)
+            - `c387cf61` calls useAutoTaggings (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:61`)
+          - `6f0df784` calls translate, only if `cloneId && cloneSource` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:110`)
+          - `0749e98c` calls useManageProviderSettings, only if `cloneId && !cloneSource` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:119`)
+        - `7bf75ea0` runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:106`)
+          - `47cd4c9e` runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
+        - `a3a12421` runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:108`)
+        - `3ea5a29c` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:119`)
+        - `95ecdaf1` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:119`)
+        - `e8ad5edd` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:129`)
+        - `f549680b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:140`)
+        - `16a4baec` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:143`)
+        - `4b58e86d` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:155`)
+        - `99988db3` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:168`)
+        - `e96cf64a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:189`)
+        - `a8268c44` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:197`)
+        - `c2545d6b` shows AddSpecificationModal (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:203`)
+          - `d24c134e` shows AddSpecificationModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModal.tsx:18`)
+            - `9680f042` runs on open: useAutoTaggingSchema (first render, then every render) (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:30`)
+              - `6866e3e8` calls useProviderSchema (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:86`)
+                - `3d728c4c` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `e597115a` runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
+                    - `8f72a105` runs first: RestController.OnActionExecuting — as in step `104def7f` (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `b79e7abe` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
+                    - `a422cac3` calls AutoTaggingSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
+                - `39520692` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `cc7a21e8` runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                    - `ba9e9a73` runs first: RestController.OnActionExecuting — as in step `104def7f` (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `2b49a68b` calls IndexerFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: IndexerFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
+                    - `9c186bd4` calls ProviderFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
+                    - `182d1cc2` calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `4a137840` calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `9073db65` calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `4b2f95eb` calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `1d0aa5c1` calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `9b3c0e9b` calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `be204e80` calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
+                    - `721de660` calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
+                    - `52e35311` calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `c7703dcf` calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `b8ea3afc` calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `7b6222b8` calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `4e995d16` calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `94a898dc` calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `7e706db3` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
+                - `1e74f351` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `3545502c` runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
+                    - `6f82ce84` runs first: RestController.OnActionExecuting — as in step `104def7f` (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `c5c92e69` calls CustomFormatSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
+                    - `9a26e782` calls CustomFormatController.GetPresets — ends: depth, 8 real calls; not walked: CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
+                    - `e97c6be4` calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
+                    - `6b6be9b5` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
+                - `7f83d8cb` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `2301b80c` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `086e7d41` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `9066ceac` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `b6e6fb02` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `6d6af2fc` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `7c5f4428` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `7f51f93a` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `34443b00` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - the steps under `34443b00` are the same in other flows, written once in [`part-8d9c6858-35a25e`](pieces/part-8d9c6858-35a25e.md)
+            - `754575f7` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:69`)
+            - `2c3e3519` calls translate, only if `!isSchemaLoading && schemaError` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:75`)
+            - `1b4a1468` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/Specifications/AddSpecificationModalContent.tsx:95`)
+        - `b0049b69` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:226`)
+        - `fb3347d0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:231`)
+        - `478ea4cb` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/EditAutoTaggingModalContent.tsx:238`)
+    - `7066cbb9` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:130`)
+    - `c2a5c03c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:131`)
+    - `df32e8b0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTagging.tsx:132`)
+  - `dc48d541` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:57`)
+  - `12ddf167` shows EditAutoTaggingModal — as in step `dbc10953` (`frontend/src/Settings/Tags/AutoTagging/AutoTaggings.tsx:60`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 18 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws Error, only if `cloneId && !cloneSource`, in step 86 (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:102`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws Error, only if `cloneId && !cloneSource`, in step `7d899942` (`frontend/src/Settings/Tags/AutoTagging/useAutoTaggings.ts:102`)
 
 ## Scenarios
 

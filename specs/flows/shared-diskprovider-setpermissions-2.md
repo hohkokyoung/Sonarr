@@ -16,21 +16,21 @@
 
 ## Steps
 
-- 1. calls Syscall.stat in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:92`)
-- 2. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:94`)
-- 3. calls Syscall.chmod in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:105`)
-- 4. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:107`)
-- 5. calls DiskProvider.GetGroupId, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:112`)
-  - 6. calls Syscall.getgrnam in the package Openur.Mono.Unix, only if `int.TryParse(group, out var groupId)` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:492`)
-- 7. calls Syscall.chown in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:114`)
-- 8. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chown(path, -1, groupId) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:116`)
+- `f010b641` calls Syscall.stat in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:92`)
+- `3b6baedf` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:94`)
+- `b09e97c0` calls Syscall.chmod in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:105`)
+- `082f127e` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:107`)
+- `174358e4` calls DiskProvider.GetGroupId, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:112`)
+  - `4604f996` calls Syscall.getgrnam in the package Openur.Mono.Unix, only if `int.TryParse(group, out var groupId)` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:492`)
+- `6d453482` calls Syscall.chown in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:114`)
+- `142df925` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chown(path, -1, groupId) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:116`)
 
 ## Early exits
 
 - throws LinuxPermissionsException, only if `Syscall.stat(path, out var curStat) < 0` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`)
 - throws LinuxPermissionsException, only if `Syscall.chmod(path, permissions) < 0` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`)
 - throws LinuxPermissionsException, only if `Syscall.chown(path, -1, groupId) < 0` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`)
-- throws LinuxPermissionsException, only if `g == null`, in step 5 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`)
+- throws LinuxPermissionsException, only if `g == null`, in step `174358e4` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`)
 
 ## Scenarios
 

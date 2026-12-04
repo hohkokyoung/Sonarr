@@ -7,7 +7,7 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /system/logs/files/update
-- **Shared steps:** 5–18 in [`part-a6920ee8d779`](pieces/part-a6920ee8d779.md), 20–38 in [`part-739a5cdac0a5`](pieces/part-739a5cdac0a5.md), 40–56 in [`part-43776e3ef6da`](pieces/part-43776e3ef6da.md); each part lists their guesses and links too
+- **Shared steps:** under `f901b109` in [`part-71217ab8`](pieces/part-71217ab8.md), under `13198e73` in [`part-fc48c412`](pieces/part-fc48c412.md), under `8690f9b2` in [`part-516ce61d`](pieces/part-516ce61d.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -18,21 +18,21 @@
 
 ## Steps
 
-- 1. runs on open: useExecuteCommand (first render, then every render) (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:8`)
-  - 2. declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
-  - 3. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
-- 4. runs on open: useUpdateLogFiles (first render, then every render) (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:9`)
-  - steps 5–18: the same in other flows, written once in [`part-a6920ee8d779`](pieces/part-a6920ee8d779.md), where step 1 is step 5 here
-- 19. runs on open: useCommandExecuting (first render, then every render) (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:11`)
-  - steps 20–38: the same in other flows, written once in [`part-739a5cdac0a5`](pieces/part-739a5cdac0a5.md), where step 1 is step 20 here
-- 39. shows LogFiles (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:31`)
-  - steps 40–56: the same in other flows, written once in [`part-43776e3ef6da`](pieces/part-43776e3ef6da.md), where step 1 is step 40 here
+- `b1df4794` runs on open: useExecuteCommand (first render, then every render) (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:8`)
+  - `b01fed7f` declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
+  - `452a554f` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
+- `f901b109` runs on open: useUpdateLogFiles (first render, then every render) (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:9`)
+  - the steps under `f901b109` are the same in other flows, written once in [`part-71217ab8`](pieces/part-71217ab8.md)
+- `13198e73` runs on open: useCommandExecuting (first render, then every render) (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:11`)
+  - the steps under `13198e73` are the same in other flows, written once in [`part-fc48c412`](pieces/part-fc48c412.md)
+- `8690f9b2` shows LogFiles (`frontend/src/System/Logs/Update/UpdateLogFiles.tsx:31`)
+  - the steps under `8690f9b2` are the same in other flows, written once in [`part-516ce61d`](pieces/part-516ce61d.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 26 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 26 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 32 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

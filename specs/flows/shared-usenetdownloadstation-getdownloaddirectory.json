@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "c3455b04cefb",
-      "step": 1
+      "step": "4afee417"
     },
     {
       "ref": "3b36d35d68fa",
-      "step": 4
+      "step": "b2e561ff"
     },
     {
       "ref": "5288df22bdd0",
-      "step": 5
+      "step": "594bbaf5"
     },
     {
       "ref": "8c280f34a18c",
-      "step": 6
+      "step": "91ef0617"
     },
     {
       "ref": "8c280f34a18c",
-      "step": 7
+      "step": "abc84e38"
     }
   ],
   "name": "UsenetDownloadStation.GetDownloadDirectory",
@@ -60,37 +60,37 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4afee417",
       "ref": "e3a8606a9156"
     },
     {
-      "n": 2,
+      "id": "77e62830",
       "ref": "dc2c7202bc35"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "77e62830",
+      "id": "7549bd42",
       "ref": "138e0ed85dee"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "7549bd42",
+      "id": "b2e561ff",
       "ref": "c2f4c9ee23a4"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "7549bd42",
+      "id": "594bbaf5",
       "ref": "20eaf122a04f"
     },
     {
-      "n": 6,
+      "id": "91ef0617",
       "ref": "1090b202b5f6"
     },
     {
-      "n": 7,
+      "id": "abc84e38",
       "ref": "1090b202b5f6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

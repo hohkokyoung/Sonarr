@@ -10,16 +10,16 @@
 
 ## Guesses
 
-- 🟡 step 3: saves QualityDefinitions: a repository method read as a save or read by its name
+- 🟡 step `58b3385c`: saves QualityDefinitions: a repository method read as a save or read by its name
 
 ## Steps
 
-- 1. calls QualityDefinitionService.InsertMissingDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:109`)
-  - 2. reads QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:74`)
-  - 3. saves QualityDefinitions 🟡 — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:91`)
-  - 4. saves QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:92`)
-  - 5. saves QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:93`)
-  - 6. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:95`)
+- `0bb94e29` calls QualityDefinitionService.InsertMissingDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:109`)
+  - `e9fb2f8a` reads QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:74`)
+  - `58b3385c` saves QualityDefinitions 🟡 — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:91`)
+  - `62ee8a0a` saves QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:92`)
+  - `b5d11332` saves QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:93`)
+  - `dff339ef` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:95`)
 
 ## Scenarios
 

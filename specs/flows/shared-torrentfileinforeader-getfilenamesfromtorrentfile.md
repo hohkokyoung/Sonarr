@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls Torrent.Load in the package MonoTorrent.Client — ends: unknown, a package's code (MonoTorrent.Client), not walked (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:41`)
+- `d62ea16f` calls Torrent.Load in the package MonoTorrent.Client — ends: unknown, a package's code (MonoTorrent.Client), not walked (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:41`)
 
 ## Early exits
 

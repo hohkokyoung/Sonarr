@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:98`)
+- `a3e32f5b` saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:98`)
 
 ## Scenarios
 

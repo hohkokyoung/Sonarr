@@ -14,7 +14,7 @@
   "exits": [
     {
       "ref": "42288273fbec",
-      "step": 12
+      "step": "c9320846"
     }
   ],
   "guesses": [],
@@ -78,78 +78,78 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a15733a9",
       "ref": "e8ebbb397a24"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "a15733a9",
+      "id": "5c29dd0d",
       "ref": "df1540dd273d"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "5c29dd0d",
+      "id": "11eaef03",
       "ref": "27601cda8ce2"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "11eaef03",
+      "id": "9f2e7928",
       "ref": "4c1ea596a24b"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "11eaef03",
+      "id": "46144105",
       "ref": "40567cc4cff2"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "46144105",
+      "id": "f02acf7f",
       "ref": "a62b863a3dbc"
     },
     {
-      "from": 3,
-      "n": 7,
+      "from": "11eaef03",
+      "id": "8a515a85",
       "ref": "e1d0cb3bf390",
-      "sameAs": 5
+      "sameAs": "46144105"
     },
     {
-      "from": 2,
-      "n": 8,
+      "from": "5c29dd0d",
+      "id": "41532bf4",
       "ref": "209b4e529df2"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "41532bf4",
+      "id": "8ee83ced",
       "ref": "bd4f4e6bb8f8"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "8ee83ced",
+      "id": "55e217f6",
       "ref": "bea49a7cce29"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "55e217f6",
+      "id": "ed2f639b",
       "ref": "6bd719a80242"
     },
     {
-      "from": 10,
-      "n": 12,
+      "from": "55e217f6",
+      "id": "c9320846",
       "ref": "8c28e99286cf"
     },
     {
-      "from": 12,
-      "n": 13,
+      "from": "c9320846",
+      "id": "7569a25d",
       "ref": "ac929751dcb2",
-      "sameAs": 5
+      "sameAs": "46144105"
     },
     {
-      "from": 12,
-      "n": 14,
+      "from": "c9320846",
+      "id": "cb616ae0",
       "ref": "17cd12937c4a",
-      "sameAs": 6
+      "sameAs": "f02acf7f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

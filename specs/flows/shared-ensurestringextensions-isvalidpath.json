@@ -27,19 +27,19 @@
   "links": [
     {
       "ref": "fa608db9fb10",
-      "step": 1
+      "step": "b6c6afe9"
     },
     {
       "ref": "5ec00b44604b",
-      "step": 2
+      "step": "9c7afd12"
     },
     {
       "ref": "99eabfa52889",
-      "step": 3
+      "step": "8c59786a"
     },
     {
       "ref": "d21507eb7217",
-      "step": 4
+      "step": "3f715eb8"
     }
   ],
   "name": "EnsureStringExtensions.IsValidPath",
@@ -131,22 +131,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b6c6afe9",
       "ref": "3aecc0979e62"
     },
     {
-      "n": 2,
+      "id": "9c7afd12",
       "ref": "c6dd74aef792"
     },
     {
-      "n": 3,
+      "id": "8c59786a",
       "ref": "6edd98305151"
     },
     {
-      "n": 4,
+      "id": "3f715eb8",
       "ref": "ce660838086f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

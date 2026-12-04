@@ -17,31 +17,31 @@
   "links": [
     {
       "ref": "6844cac89f42",
-      "step": 1
+      "step": "d44b9759"
     },
     {
       "ref": "7d605993948c",
-      "step": 3
+      "step": "8cf2d4da"
     },
     {
       "ref": "06ab64a11ca7",
-      "step": 4
+      "step": "bbeafb83"
     },
     {
       "ref": "f500453bfa82",
-      "step": 5
+      "step": "8641263a"
     },
     {
       "ref": "fe76c028545f",
-      "step": 6
+      "step": "8552ef59"
     },
     {
       "ref": "fc2638b429a5",
-      "step": 7
+      "step": "5193d411"
     },
     {
       "ref": "38a2142706fe",
-      "step": 8
+      "step": "9bf602f4"
     }
   ],
   "name": "MyAnimeListRequestGenerator.GetListItems",
@@ -68,44 +68,44 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d44b9759",
       "ref": "4f3c63c3dacb"
     },
     {
-      "n": 2,
+      "id": "18144faf",
       "ref": "facddd2a04df"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "18144faf",
+      "id": "8cf2d4da",
       "ref": "ed325519af66"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "18144faf",
+      "id": "bbeafb83",
       "ref": "55c666c6fce9"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "18144faf",
+      "id": "8641263a",
       "ref": "1705a5707397"
     },
     {
-      "from": 2,
-      "n": 6,
+      "from": "18144faf",
+      "id": "8552ef59",
       "ref": "450ef03e7924"
     },
     {
-      "from": 2,
-      "n": 7,
+      "from": "18144faf",
+      "id": "5193d411",
       "ref": "2585c55108d0"
     },
     {
-      "from": 2,
-      "n": 8,
+      "from": "18144faf",
+      "id": "9bf602f4",
       "ref": "935ef18b04c7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

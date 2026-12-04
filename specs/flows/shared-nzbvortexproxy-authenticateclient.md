@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:177`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–9 in [`part-38d29a12cc3c`](pieces/part-38d29a12cc3c.md); each part lists their guesses and links too
+- **Shared steps:** under `50ff3e0c` in [`part-82e53861`](pieces/part-82e53861.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 11: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- ❓ step 23: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- ❓ step `0ab6f1a2`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- ❓ step `b3942759`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
 
 ## Checks
 
@@ -19,29 +19,29 @@
 
 ## Steps
 
-- 1. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:181`)
-- 2. calls ICached.Remove, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:185`)
-- 3. calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
-- 4. calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
-- 5. calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
-  - steps 6–9: the same in other flows, written once in [`part-38d29a12cc3c`](pieces/part-38d29a12cc3c.md), where step 1 is step 6 here
-- 10. calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- 11. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- 12. calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:190`)
-- 13. calls StringExtensions.HexToByteArray, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
-- 14. calls Hashing.SHA256Hash, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
-  - 15. calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
-- 16. calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-- 17. calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-- 18. calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-- 19. calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-- 20. calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-- 21. calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` — as in step 5 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-- 22. calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-- 23. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-- 24. calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:203`)
-- 25. calls ICached.Set, only if `authResult.LoginResult == NzbVortexLoginResultType.Failed` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:212`)
-- 26. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:215`)
+- `2f972c5d` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:181`)
+- `70217cdb` calls ICached.Remove, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:185`)
+- `fef542b0` calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
+- `5d7227f7` calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
+- `50ff3e0c` calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
+  - the steps under `50ff3e0c` are the same in other flows, written once in [`part-82e53861`](pieces/part-82e53861.md)
+- `58f3aa42` calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- `0ab6f1a2` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- `41090562` calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:190`)
+- `84571030` calls StringExtensions.HexToByteArray, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
+- `f7cb6306` calls Hashing.SHA256Hash, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
+  - `8842ca86` calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
+- `4590bec4` calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+- `68c428a1` calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+- `46693a71` calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+- `ff1c4a11` calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+- `94627205` calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+- `76093e19` calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` — as in step `50ff3e0c` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+- `fe67d551` calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- `b3942759` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- `25a9cbea` calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:203`)
+- `dbba5871` calls ICached.Set, only if `authResult.LoginResult == NzbVortexLoginResultType.Failed` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:212`)
+- `69500f95` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:215`)
 
 ## Early exits
 

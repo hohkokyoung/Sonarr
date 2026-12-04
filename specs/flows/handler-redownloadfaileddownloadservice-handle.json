@@ -13,27 +13,27 @@
   "guesses": [
     {
       "ref": "55c781225d5a",
-      "step": 1
+      "step": "a3928dd9"
     },
     {
       "ref": "87cac06c0bfc",
-      "step": 6
+      "step": "45081297"
     },
     {
       "ref": "55c781225d5a",
-      "step": 7
+      "step": "ce938322"
     },
     {
       "ref": "a413c63c18b4",
-      "step": 1
+      "step": "a3928dd9"
     },
     {
       "ref": "1694a13b4d01",
-      "step": 6
+      "step": "45081297"
     },
     {
       "ref": "83f42f1514e1",
-      "step": 7
+      "step": "ce938322"
     }
   ],
   "handled": [],
@@ -44,19 +44,19 @@
   "links": [
     {
       "ref": "a133c7c3de31",
-      "step": 1
+      "step": "a3928dd9"
     },
     {
       "ref": "b26a0445f503",
-      "step": 2
+      "step": "204da312"
     },
     {
       "ref": "0b77bdbf234c",
-      "step": 6
+      "step": "45081297"
     },
     {
       "ref": "46c32dd7851e",
-      "step": 7
+      "step": "ce938322"
     }
   ],
   "name": "RedownloadFailedDownloadService.Handle on NzbDrone.Core.Download.DownloadFailedEvent",
@@ -85,36 +85,36 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a3928dd9",
       "ref": "f0357b9ff4b0"
     },
     {
-      "n": 2,
+      "id": "204da312",
       "ref": "4d4bd9838ae1"
     },
     {
-      "n": 3,
+      "id": "78528190",
       "ref": "e49cec0f2e9d"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "78528190",
+      "id": "0e4a28f7",
       "ref": "1210a7dbc616"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "0e4a28f7",
+      "id": "8dd1a242",
       "ref": "9b9eee9771ea"
     },
     {
-      "n": 6,
+      "id": "45081297",
       "ref": "0196c73965eb"
     },
     {
-      "n": 7,
+      "id": "ce938322",
       "ref": "e40151621293"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "97a05e45d500",
-      "step": 1
+      "step": "86969f06"
     }
   ],
   "name": "NotificationFactory.FilterBlockedNotifications",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "86969f06",
       "ref": "d6723d5df3da"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

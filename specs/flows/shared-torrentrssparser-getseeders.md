@@ -10,16 +10,16 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetSeeders, TorznabRssParser.GetSeeders; which one runs depends on the TorrentRssParser the call is made on at run time
-  - step 1: runs TorrentRssParser.GetSeeders
-  - step 2: runs TorznabRssParser.GetSeeders
+  - step `9379b300`: runs TorrentRssParser.GetSeeders
+  - step `592b3695`: runs TorznabRssParser.GetSeeders
 
 ## Steps
 
-- 1. runs TorrentRssParser.GetSeeders 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:117`)
-- 2. runs TorznabRssParser.GetSeeders 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:203`)
-  - 3. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:205`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:207`)
-  - 5. calls TorrentRssParser.GetSeeders, only if `seeders.IsNotNullOrWhiteSpace()` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:212`)
+- `9379b300` runs TorrentRssParser.GetSeeders 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:117`)
+- `592b3695` runs TorznabRssParser.GetSeeders 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:203`)
+  - `0d836a83` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:205`)
+  - `84fa7d93` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:207`)
+  - `1b2f83eb` calls TorrentRssParser.GetSeeders, only if `seeders.IsNotNullOrWhiteSpace()` is false (an earlier guard) — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:212`)
 
 ## Scenarios
 

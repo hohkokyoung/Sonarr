@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "e5a4eb37355c",
-      "step": 2
+      "step": "a8fd7562"
     },
     {
       "ref": "6052ae1824a7",
-      "step": 3
+      "step": "e0fbfba3"
     },
     {
       "ref": "5519e26ab4c0",
-      "step": 4
+      "step": "cbf8a3c7"
     },
     {
       "ref": "e1e92e07aed9",
-      "step": 5
+      "step": "837a5e01"
     },
     {
       "ref": "997ce2793327",
-      "step": 6
+      "step": "599caacb"
     }
   ],
   "name": "TraktListRequestGenerator.GetFilterParameters",
@@ -60,35 +60,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8ee6cd2e",
       "ref": "ad1a3857a35b"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8ee6cd2e",
+      "id": "a8fd7562",
       "ref": "d59415e49968"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8ee6cd2e",
+      "id": "e0fbfba3",
       "ref": "fa78233efad5"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "8ee6cd2e",
+      "id": "cbf8a3c7",
       "ref": "1c42add646ae"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "8ee6cd2e",
+      "id": "837a5e01",
       "ref": "86f6fcb1320c"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "8ee6cd2e",
+      "id": "599caacb",
       "ref": "2663a563ae65"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

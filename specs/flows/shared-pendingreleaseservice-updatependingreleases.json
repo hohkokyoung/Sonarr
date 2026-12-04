@@ -11,27 +11,27 @@
   "guesses": [
     {
       "ref": "3a0fbedbf9b0",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "6d93fc4b3dd3",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "c6ef01a62f2e",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "3a0fbedbf9b0",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "6d93fc4b3dd3",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "c6ef01a62f2e",
-      "step": 2
+      "step": "46443292"
     }
   ],
   "handled": [],
@@ -42,31 +42,31 @@
   "links": [
     {
       "ref": "7c626eb805a1",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "97912f7c39b9",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "b8a1a5bc1fa0",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "7a5cef5c146f",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "d3e49008657c",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "fd0c78dccbc2",
-      "step": 2
+      "step": "46443292"
     },
     {
       "ref": "00dfbd290b05",
-      "step": 3
+      "step": "dce861be"
     }
   ],
   "name": "PendingReleaseService.UpdatePendingReleases",
@@ -93,18 +93,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "dd593fbf",
       "ref": "bfd59d02d5c7"
     },
     {
-      "n": 2,
+      "id": "46443292",
       "ref": "08e936bb0fa7"
     },
     {
-      "n": 3,
+      "id": "dce861be",
       "ref": "fdc525cd933b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

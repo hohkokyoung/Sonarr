@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Delete — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:298`)
+- `e03d0598` calls BasicRepository.Delete — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:298`)
 
 ## Scenarios
 

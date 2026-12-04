@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/FetchAndParseRssService.cs:25`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-dda44d7bec0b`](pieces/part-dda44d7bec0b.md); each part lists their guesses and links too
+- **Shared steps:** under `d40632aa` in [`part-b1dba5fe`](pieces/part-b1dba5fe.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls IndexerFactory.RssEnabled (`src/NzbDrone.Core/Indexers/FetchAndParseRssService.cs:27`)
-  - steps 2–4: the same in other flows, written once in [`part-dda44d7bec0b`](pieces/part-dda44d7bec0b.md), where step 1 is step 2 here
+- `d40632aa` calls IndexerFactory.RssEnabled (`src/NzbDrone.Core/Indexers/FetchAndParseRssService.cs:27`)
+  - the steps under `d40632aa` are the same in other flows, written once in [`part-b1dba5fe`](pieces/part-b1dba5fe.md)
 
 ## Scenarios
 

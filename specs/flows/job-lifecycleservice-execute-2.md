@@ -11,16 +11,16 @@
 ## Guesses
 
 - 🟡 4 guesses, each because: handlers found by the event's type
-  - step 2: Sends ApplicationShutdownRequested, handled by DatabaseTarget.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
-  - step 2: Sends ApplicationShutdownRequested, handled by Scheduler.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
-  - step 2: Sends ApplicationShutdownRequested, handled by CommandExecutor.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
-  - step 2: Sends ApplicationShutdownRequested, handled by AppLifetime.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by DatabaseTarget.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by Scheduler.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by CommandExecutor.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by AppLifetime.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
 
 ## Steps
 
-- 1. calls LifecycleService.Shutdown (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:45`)
-  - 2. sends ApplicationShutdownRequested — ends: message, ApplicationShutdownRequested (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
-  - 3. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
+- `0ffa3f04` calls LifecycleService.Shutdown (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:45`)
+  - `bc401ee6` sends ApplicationShutdownRequested — ends: message, ApplicationShutdownRequested (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
+  - `16bfd41e` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
 
 ## Scenarios
 

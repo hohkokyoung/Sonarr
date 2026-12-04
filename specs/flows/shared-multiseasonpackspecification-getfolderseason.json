@@ -10,7 +10,7 @@
   "exits": [
     {
       "ref": "a5a9bf96b5e9",
-      "step": 4
+      "step": "75cda3aa"
     }
   ],
   "guesses": [],
@@ -22,19 +22,19 @@
   "links": [
     {
       "ref": "ff67cf838770",
-      "step": 1
+      "step": "49580b95"
     },
     {
       "ref": "0dfb6c08b623",
-      "step": 2
+      "step": "eb87d78d"
     },
     {
       "ref": "844fc79247bc",
-      "step": 6
+      "step": "9f5d6f2d"
     },
     {
       "ref": "1752da9cc418",
-      "step": 7
+      "step": "41657faf"
     }
   ],
   "name": "MultiSeasonPackSpecification.GetFolderSeason",
@@ -96,37 +96,37 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "49580b95",
       "ref": "fc72e88e128b"
     },
     {
-      "n": 2,
+      "id": "eb87d78d",
       "ref": "33c1dd2ec696"
     },
     {
-      "n": 3,
+      "id": "47a3cddb",
       "ref": "5fc4820e116a"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "47a3cddb",
+      "id": "75cda3aa",
       "ref": "02fd1af59b85"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "75cda3aa",
+      "id": "8cbde823",
       "ref": "02f8ea44fc4f"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "47a3cddb",
+      "id": "9f5d6f2d",
       "ref": "b6d561e02f8e"
     },
     {
-      "n": 7,
+      "id": "41657faf",
       "ref": "59676decd4f7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

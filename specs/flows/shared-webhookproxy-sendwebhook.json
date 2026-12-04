@@ -24,31 +24,31 @@
   "links": [
     {
       "ref": "778526912efc",
-      "step": 1
+      "step": "1eb2042b"
     },
     {
       "ref": "f030f902c478",
-      "step": 2
+      "step": "bf8d8da5"
     },
     {
       "ref": "62a5c2a3f91c",
-      "step": 3
+      "step": "fe8d3c8b"
     },
     {
       "ref": "af215300655a",
-      "step": 4
+      "step": "e933094f"
     },
     {
       "ref": "54e1ad0935e3",
-      "step": 5
+      "step": "ba221e41"
     },
     {
       "ref": "54e1ad0935e3",
-      "step": 6
+      "step": "793ca8a6"
     },
     {
       "ref": "75cfabbc8e55",
-      "step": 7
+      "step": "08355d8e"
     }
   ],
   "name": "WebhookProxy.SendWebhook",
@@ -106,43 +106,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1eb2042b",
       "ref": "0ba825e6af12"
     },
     {
-      "n": 2,
+      "id": "bf8d8da5",
       "ref": "15829c0df768"
     },
     {
-      "n": 3,
+      "id": "fe8d3c8b",
       "ref": "4e3ad605893a"
     },
     {
-      "n": 4,
+      "id": "e933094f",
       "ref": "619372be3d37"
     },
     {
-      "n": 5,
+      "id": "ba221e41",
       "ref": "1264bf6347b5"
     },
     {
-      "n": 6,
+      "id": "793ca8a6",
       "ref": "1264bf6347b5"
     },
     {
-      "n": 7,
+      "id": "08355d8e",
       "ref": "8c9993c2d9d4"
     },
     {
-      "n": 8,
+      "id": "174231dc",
       "ref": "4b5f9fd28aa1"
     }
   ],
   "unknowns": [
     {
       "ref": "659fde527c70",
-      "step": 8
+      "step": "174231dc"
     }
   ],
-  "version": 8
+  "version": 9
 }

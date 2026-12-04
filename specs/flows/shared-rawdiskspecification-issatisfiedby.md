@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `subject.Release == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:35`)
-- 2. calls DownloadSpecDecision.Reject, only if `regex.IsMatch(subject.Release.Title)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:43`)
-- 3. calls StringExtensions.IsNullOrWhiteSpace, only if `subject.Release == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:47`)
-- 4. calls DownloadSpecDecision.Accept, only if `subject.Release.Container.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:49`)
-- 5. calls DownloadSpecDecision.Reject, only if `_dvdContainerTypes.Contains(subject.Release.Container.ToLower())` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:55`)
-- 6. calls DownloadSpecDecision.Reject, only if `_blurayContainerTypes.Contains(subject.Release.Container.ToLower())` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:61`)
-- 7. calls DownloadSpecDecision.Accept, only if `_blurayContainerTypes.Contains(subject.Release.Container.ToLower())` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:64`)
+- `eadae61e` calls DownloadSpecDecision.Accept, only if `subject.Release == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:35`)
+- `6ba867a6` calls DownloadSpecDecision.Reject, only if `regex.IsMatch(subject.Release.Title)` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:43`)
+- `805aa2cb` calls StringExtensions.IsNullOrWhiteSpace, only if `subject.Release == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:47`)
+- `7b95ff90` calls DownloadSpecDecision.Accept, only if `subject.Release.Container.IsNullOrWhiteSpace()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:49`)
+- `d61b1632` calls DownloadSpecDecision.Reject, only if `_dvdContainerTypes.Contains(subject.Release.Container.ToLower())` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:55`)
+- `e9ea760c` calls DownloadSpecDecision.Reject, only if `_blurayContainerTypes.Contains(subject.Release.Container.ToLower())` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:61`)
+- `08a0201b` calls DownloadSpecDecision.Accept, only if `_blurayContainerTypes.Contains(subject.Release.Container.ToLower())` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RawDiskSpecification.cs:64`)
 
 ## Scenarios
 

@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `frontend/src/Tags/useTags.ts:35`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–18 in [`part-c8152fa0a1ca`](pieces/part-c8152fa0a1ca.md); each part lists their guesses and links too
+- **Shared steps:** under `94815384` in [`part-97cc1ebe`](pieces/part-97cc1ebe.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -17,14 +17,14 @@
 
 ## Steps
 
-- 1. calls useTags (`frontend/src/Tags/useTags.ts:36`)
-  - steps 2–18: the same in other flows, written once in [`part-c8152fa0a1ca`](pieces/part-c8152fa0a1ca.md), where step 1 is step 2 here
+- `94815384` calls useTags (`frontend/src/Tags/useTags.ts:36`)
+  - the steps under `94815384` are the same in other flows, written once in [`part-97cc1ebe`](pieces/part-97cc1ebe.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

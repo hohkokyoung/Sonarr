@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:353`)
-- 2. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:358`)
-- 3. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:363`)
-- 4. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:368`)
-- 5. calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:373`)
+- `135be63a` calls OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:353`)
+- `8dbdad9b` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(Method)` is false (an earlier guard) — as in step `135be63a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:358`)
+- `9af09327` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(RequestUrl)` is false (an earlier guard) — as in step `135be63a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:363`)
+- `202b5220` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerKey)` is false (an earlier guard) — as in step `135be63a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:368`)
+- `a7309217` calls OAuthRequest.IsNullOrBlank, only if `IsNullOrBlank(ConsumerSecret)` is false (an earlier guard) — as in step `135be63a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:373`)
 
 ## Early exits
 

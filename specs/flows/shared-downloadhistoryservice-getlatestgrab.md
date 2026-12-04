@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls DownloadHistoryRepository.FindByDownloadId (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:91`)
-  - 2. reads DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:23`)
+- `36234460` calls DownloadHistoryRepository.FindByDownloadId (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:91`)
+  - `16807eb3` reads DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:23`)
 
 ## Scenarios
 

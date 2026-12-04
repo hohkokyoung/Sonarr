@@ -11,19 +11,19 @@
   "guesses": [
     {
       "ref": "afeba0508f71",
-      "step": 1
+      "step": "d5f97330"
     },
     {
       "ref": "ac6cd5c3f093",
-      "step": 3
+      "step": "8222dd7c"
     },
     {
       "ref": "be7749dd7402",
-      "step": 8
+      "step": "25215d13"
     },
     {
       "ref": "cb842e7bdf99",
-      "step": 9
+      "step": "f2a87660"
     }
   ],
   "handled": [],
@@ -34,7 +34,7 @@
   "links": [
     {
       "ref": "c83095e7473a",
-      "step": 7
+      "step": "6c532e9e"
     }
   ],
   "name": "DiskProviderBase.GetMounts",
@@ -61,48 +61,48 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d5f97330",
       "ref": "27652541e04c"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "d5f97330",
+      "id": "7a4e7131",
       "ref": "786f3995b845"
     },
     {
-      "n": 3,
+      "id": "8222dd7c",
       "ref": "03b942724633"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "8222dd7c",
+      "id": "afe2675a",
       "ref": "8cbe07de94cb"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "8222dd7c",
+      "id": "4471e9ad",
       "ref": "f207dee02f8a",
-      "sameAs": 2
+      "sameAs": "7a4e7131"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "8222dd7c",
+      "id": "d8887931",
       "ref": "19e90f30d516"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "d8887931",
+      "id": "6c532e9e",
       "ref": "3259d3beea07"
     },
     {
-      "n": 8,
+      "id": "25215d13",
       "ref": "30a88a565a95"
     },
     {
-      "n": 9,
+      "id": "f2a87660",
       "ref": "adde885bcb4f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

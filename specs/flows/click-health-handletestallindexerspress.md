@@ -7,34 +7,34 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerIconButton onPress (frontend/src/System/Status/Health/Health.tsx:134)
-- **Shared steps:** 2–1582 in [`part-8fe2e84882a2`](pieces/part-8fe2e84882a2.md); each part lists their guesses and links too
+- **Shared steps:** under `dd1ae76e` in [`part-a30996b1`](pieces/part-a30996b1.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useTestAllIndexers: calls a value taken from useTestAllIndexers's result; what it runs isn't known, so useTestAllIndexers stands for it
+- 🟡 step `dd1ae76e`: calls useTestAllIndexers: calls a value taken from useTestAllIndexers's result; what it runs isn't known, so useTestAllIndexers stands for it
 
 ## Can't be followed
 
-- ❓ step 248: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- ❓ step 463: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- ❓ step 491: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-- ❓ step 507: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-- ❓ step 533: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-- ❓ step 538: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-- ❓ step 577: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- ❓ step 735: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:63`)
-- ❓ step 750: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
-- ❓ step 934: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
-- ❓ step 972: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
-- ❓ step 1125: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-- ❓ step 1217: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
-- ❓ step 1333: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27`)
-- ❓ step 1351: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
-- ❓ step 1398: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
-- ❓ step 1418: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
-- ❓ step 1516: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
-- ❓ step 1525: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
-- ❓ step 1550: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `c7a805cf`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+- ❓ step `7a3bdc79`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `eeff8083`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:63`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `98c958cc`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Custom/CustomImportProxy.cs:76`)
+- ❓ step `b8c3e6fa`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:202`)
+- ❓ step `bef3ff31`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+- ❓ step `ffd56cca`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
+- ❓ step `fd86f353`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27`)
+- ❓ step `82dee28c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `cad0bdf6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:127`)
+- ❓ step `8d2db6da`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- ❓ step `497609ba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
+- ❓ step `8c2b8c42`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:90`)
 
 ## Checks
 
@@ -407,80 +407,80 @@
 
 ## Steps
 
-- 1. calls useTestAllIndexers 🟡 (`frontend/src/System/Status/Health/Health.tsx:56`)
-  - steps 2–1582: the same in other flows, written once in [`part-8fe2e84882a2`](pieces/part-8fe2e84882a2.md), where step 1 is step 2 here
+- `dd1ae76e` calls useTestAllIndexers 🟡 (`frontend/src/System/Status/Health/Health.tsx:56`)
+  - the steps under `dd1ae76e` are the same in other flows, written once in [`part-a30996b1`](pieces/part-a30996b1.md)
 
 ## Early exits
 
-- answers BadRequest, only if `result.Any(c => !c.IsValid)`, in step 3 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:255`)
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.NotFound`, in step 1326 (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:99`)
+- answers BadRequest, only if `result.Any(c => !c.IsValid)`, in step `357c7807` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:255`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.NotFound`, in step `1785a5ba` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:99`)
 
 ## Handled errors
 
-- throws DownloadClientException, in step 244 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:247`, which returns new NzbDroneValidationFailure(…)
-- throws an exception, in step 358 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:424`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientAuthenticationException, in step 461 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:266`
-- throws DownloadClientException, in step 461 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:270`
-- throws DownloadClientException, in step 461 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:270`
-- throws DownloadClientAuthenticationException, in step 468 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:45`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
-- throws DownloadClientUnavailableException, in step 489 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:174`
-- throws DownloadClientUnavailableException, in step 489 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:174`
-- throws DownloadClientAuthenticationException, in step 489 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
-- throws FreeboxDownloadException, in step 489 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:184`
-- throws DownloadClientException, in step 489 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
-- throws DownloadClientException, in step 489 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
-- throws DownloadClientException, in step 502 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientUnavailableException, in step 502 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientUnavailableException, in step 502 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientException, in step 502 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientException, in step 529 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientException, in step 529 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientException, in step 529 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientUnavailableException, in step 529 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientUnavailableException, in step 529 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
-- throws DownloadClientAuthenticationException, in step 573 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
-- throws DownloadClientException, in step 573 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
-- throws DownloadClientUnavailableException, in step 573 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
-- throws DownloadClientException, in step 573 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
-- throws NotSupportedException, in step 665 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:238`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
-- throws DownloadClientException, in step 745 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:267`, which returns new NzbDroneValidationFailure(…)
-- throws an exception, in step 788 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:434`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
-- throws ArgumentNullException, in step 893 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:184`), caught by `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:290`, which returns new NzbDroneValidationFailure(…)
-- throws ArgumentNullException, in step 893 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:189`), caught by `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:290`, which returns new NzbDroneValidationFailure(…)
-- throws an exception, in step 984 (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:50`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:241`, which returns new ValidationFailure(…)
-- throws Exception, in step 1104 (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:207`, which returns new ValidationFailure(…)
-- throws ImportListException, in step 1110 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:201`, which returns new ValidationFailure(…)
-- throws ImportListException, in step 1110 (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:201`, which returns new ValidationFailure(…)
-- throws HttpException, in step 1117 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`), caught by `src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:67`, which returns new ValidationFailure(…)
-- throws an exception, in step 1213 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:474`, which returns new ValidationFailure(…)
-- throws ApiKeyException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:390`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws RequestLimitReachedException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:396`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws RequestLimitReachedException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:396`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1218 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1223 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1223 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1228 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1228 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws IndexerException, in step 1228 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
-- throws an exception, in step 1234 (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:474`, which returns new ValidationFailure(…)
-- throws GotifyException, in step 1342 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
-- throws GotifyException, in step 1342 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
-- throws NzbDroneClientException, in step 1395 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 1395 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws PlexAuthenticationException, in step 1415 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:172`, which returns new ValidationFailure(…)
-- throws PlexException, in step 1415 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
-- throws PlexException, in step 1415 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
-- throws PlexException, in step 1415 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
-- throws PlexException, in step 1419 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
-- throws SynologyException, in step 1490 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:38`, which returns false
-- throws SynologyException, in step 1490 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:38`, which returns false
+- throws DownloadClientException, in step `d11f7af0` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:247`, which returns new NzbDroneValidationFailure(…)
+- throws an exception, in step `234bd3c3` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:424`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientAuthenticationException, in step `6ca654ca` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:266`
+- throws DownloadClientException, in step `6ca654ca` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:270`
+- throws DownloadClientException, in step `6ca654ca` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:270`
+- throws DownloadClientAuthenticationException, in step `8fa43103` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:45`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
+- throws DownloadClientUnavailableException, in step `9c6e4560` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:174`
+- throws DownloadClientUnavailableException, in step `9c6e4560` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:174`
+- throws DownloadClientAuthenticationException, in step `9c6e4560` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
+- throws FreeboxDownloadException, in step `9c6e4560` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:184`
+- throws DownloadClientException, in step `9c6e4560` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
+- throws DownloadClientException, in step `9c6e4560` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
+- throws DownloadClientException, in step `241c86a0` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientUnavailableException, in step `241c86a0` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientUnavailableException, in step `241c86a0` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientException, in step `241c86a0` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:180`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientException, in step `25e447dc` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientException, in step `25e447dc` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientException, in step `25e447dc` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientUnavailableException, in step `25e447dc` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientUnavailableException, in step `25e447dc` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:163`, which returns new NzbDroneValidationFailure(…)
+- throws DownloadClientAuthenticationException, in step `c8dbec1e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
+- throws DownloadClientException, in step `c8dbec1e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
+- throws DownloadClientUnavailableException, in step `c8dbec1e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
+- throws DownloadClientException, in step `c8dbec1e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:287`, which returns new ValidationFailure(…)
+- throws NotSupportedException, in step `21bc8756` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:238`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
+- throws DownloadClientException, in step `40566a04` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:267`, which returns new NzbDroneValidationFailure(…)
+- throws an exception, in step `fa23c3f1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:434`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
+- throws ArgumentNullException, in step `e25da4a3` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:184`), caught by `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:290`, which returns new NzbDroneValidationFailure(…)
+- throws ArgumentNullException, in step `e25da4a3` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:189`), caught by `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:290`, which returns new NzbDroneValidationFailure(…)
+- throws an exception, in step `b9107383` (`src/NzbDrone.Core/ImportLists/Rss/RssImportBaseParser.cs:50`), caught by `src/NzbDrone.Core/ImportLists/HttpImportListBase.cs:241`, which returns new ValidationFailure(…)
+- throws Exception, in step `9212b3a0` (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:207`, which returns new ValidationFailure(…)
+- throws ImportListException, in step `6594ee23` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:97`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:201`, which returns new ValidationFailure(…)
+- throws ImportListException, in step `6594ee23` (`src/NzbDrone.Core/ImportLists/AniList/List/AniListParser.cs:103`), caught by `src/NzbDrone.Core/ImportLists/AniList/List/AniListImport.cs:201`, which returns new ValidationFailure(…)
+- throws HttpException, in step `9bac8272` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`), caught by `src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:67`, which returns new ValidationFailure(…)
+- throws an exception, in step `9f36907e` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:474`, which returns new ValidationFailure(…)
+- throws ApiKeyException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:390`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:396`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:396`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:419`, which returns new ValidationFailure(…)
+- throws an exception, in step `0d6e50f6` (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:474`, which returns new ValidationFailure(…)
+- throws GotifyException, in step `e338919d` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
+- throws GotifyException, in step `e338919d` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws PlexAuthenticationException, in step `0c2cf706` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:133`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:172`, which returns new ValidationFailure(…)
+- throws PlexException, in step `0c2cf706` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:136`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
+- throws PlexException, in step `0c2cf706` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:142`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
+- throws PlexException, in step `0c2cf706` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:145`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
+- throws PlexException, in step `6715d641` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServerProxy.cs:167`), caught by `src/NzbDrone.Core/Notifications/Plex/Server/PlexServerService.cs:177`, which returns new NzbDroneValidationFailure(…)
+- throws SynologyException, in step `3606c879` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:38`, which returns false
+- throws SynologyException, in step `3606c879` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:38`, which returns false
 
 ## Scenarios
 

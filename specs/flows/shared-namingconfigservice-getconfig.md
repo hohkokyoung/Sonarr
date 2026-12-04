@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. reads NamingConfig — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:20`)
-- 2. reads NamingConfig, only if `config == null` — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:26`)
-- 3. saves NamingConfig, only if `config == null` — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:30`)
-- 4. reads NamingConfig, only if `config == null` — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:31`)
+- `2db12507` reads NamingConfig — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:20`)
+- `96251fd8` reads NamingConfig, only if `config == null` — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:26`)
+- `66f4a446` saves NamingConfig, only if `config == null` — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:30`)
+- `41792732` reads NamingConfig, only if `config == null` — ends: database, NamingConfig (`src/NzbDrone.Core/Organizer/NamingConfigService.cs:31`)
 
 ## Scenarios
 

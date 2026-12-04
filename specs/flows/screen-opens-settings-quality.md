@@ -7,14 +7,14 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /settings/quality
-- **Shared steps:** 5–23 in [`part-739a5cdac0a5`](pieces/part-739a5cdac0a5.md); each part lists their guesses and links too
+- **Shared steps:** under `e680b043` in [`part-fc48c412`](pieces/part-fc48c412.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 42: runs usePendingItemsStore's own work, through a library callback: usePendingItemsStore.getItemsWithPendingChanges reaches no server work itself; what usePendingItemsStore hands a library (a mutation's function) may run when it's called
-- 🟡 step 48: runs usePendingItemsStore's own work, through a library callback: usePendingItemsStore.getPendingChangesForSave reaches no server work itself; what usePendingItemsStore hands a library (a mutation's function) may run when it's called
-- 🟡 step 49: calls useSaveSettings: calls a value taken from useSaveSettings's result; what it runs isn't known, so useSaveSettings stands for it
-- 🟡 step 50: runs useManageQualityDefinitions's own work, through a library callback: useManageQualityDefinitions.saveQualityDefinitions reaches no server work itself; what useManageQualityDefinitions hands a library (a mutation's function) may run when it's called
+- 🟡 step `37de62f6`: runs usePendingItemsStore's own work, through a library callback: usePendingItemsStore.getItemsWithPendingChanges reaches no server work itself; what usePendingItemsStore hands a library (a mutation's function) may run when it's called
+- 🟡 step `60891a86`: runs usePendingItemsStore's own work, through a library callback: usePendingItemsStore.getPendingChangesForSave reaches no server work itself; what usePendingItemsStore hands a library (a mutation's function) may run when it's called
+- 🟡 step `4ebe861f`: calls useSaveSettings: calls a value taken from useSaveSettings's result; what it runs isn't known, so useSaveSettings stands for it
+- 🟡 step `f979a623`: runs useManageQualityDefinitions's own work, through a library callback: useManageQualityDefinitions.saveQualityDefinitions reaches no server work itself; what useManageQualityDefinitions hands a library (a mutation's function) may run when it's called
 
 ## Checks
 
@@ -25,55 +25,55 @@
 
 ## Steps
 
-- 1. runs on open: useExecuteCommand (first render, then every render) (`frontend/src/Settings/Quality/Quality.tsx:21`)
-  - 2. declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
-  - 3. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
-- 4. runs on open: useCommandExecuting (first render, then every render) (`frontend/src/Settings/Quality/Quality.tsx:22`)
-  - steps 5–23: the same in other flows, written once in [`part-739a5cdac0a5`](pieces/part-739a5cdac0a5.md), where step 1 is step 5 here
-- 24. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:72`)
-- 25. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:85`)
-- 26. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:98`)
-- 27. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:99`)
-- 28. shows QualityDefinitions (`frontend/src/Settings/Quality/Quality.tsx:101`)
-  - 29. runs on open: useManageQualityDefinitions (first render, then every render) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:39`)
-    - 30. calls useQualityDefinitions (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:51`)
-      - 31. calls GET {base}/api/v5/qualitydefinition (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:13`)
-        - 32. runs QualityDefinitionController.GetAll (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:56`)
-          - 33. runs first: RestController.OnActionExecuting — as in step 9 (`src/Sonarr.Http/REST/RestController.cs:74`)
-          - 34. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:58`)
-          - 35. calls QualityDefinitionResourceMapper.ToResource (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:58`)
-          - 36. calls QualityDefinitionService.All (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:58`)
-            - 37. calls QualityDefinitionService.GetAll (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:55`)
-              - 38. reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
-    - 39. calls usePendingItemsStore (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:58`)
-    - 40. calls useSaveSettings — ends: hub, useSaveSettings: shared code used by 11 places (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:60`)
-    - 41. calls usePendingItemsStore.getItemsWithPendingChanges (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:67`)
-      - 42. runs usePendingItemsStore's own work, through a library callback 🟡 — as in step 39 (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:67`)
-  - 43. runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:41`)
-    - 44. runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
-  - 45. runs on open: useEffect (first render, then again when a dependency changes; again when saveQualityDefinitions, setChildSave changes) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:45`)
-    - 46. calls useManageQualityDefinitions.saveQualityDefinitions (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:47`)
-      - 47. calls usePendingItemsStore.getPendingChangesForSave (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:73`)
-        - 48. runs usePendingItemsStore's own work, through a library callback 🟡 — as in step 39 (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:73`)
-      - 49. calls useSaveSettings 🟡 — ends: hub, useSaveSettings: shared code used by 11 places (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:74`)
-      - 50. runs useManageQualityDefinitions's own work, through a library callback 🟡 — as in step 29 (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:47`)
-  - 51. runs on open: useEffect (first render, then again when a dependency changes; again when hasPendingChanges, isSaving, onChildStateChange changes) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:51`)
-  - 52. runs on open: useEffect (first render, then again when a dependency changes; again when isResettingQualityDefinitions, wasResettingQualityDefinitions, queryClient changes) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:58`)
-  - 53. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:70`)
-  - 54. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:71`)
-  - 55. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:74`)
-  - 56. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:79`)
-  - 57. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:85`)
-  - 58. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:86`)
-- 59. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:112`)
-- 60. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:113`)
-- 61. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:114`)
+- `1f83a296` runs on open: useExecuteCommand (first render, then every render) (`frontend/src/Settings/Quality/Quality.tsx:21`)
+  - `b01fed7f` declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
+  - `452a554f` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
+- `e680b043` runs on open: useCommandExecuting (first render, then every render) (`frontend/src/Settings/Quality/Quality.tsx:22`)
+  - the steps under `e680b043` are the same in other flows, written once in [`part-fc48c412`](pieces/part-fc48c412.md)
+- `915bba7f` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:72`)
+- `9637d663` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:85`)
+- `b438cdec` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:98`)
+- `602f9b13` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:99`)
+- `0db47fe3` shows QualityDefinitions (`frontend/src/Settings/Quality/Quality.tsx:101`)
+  - `4eea2191` runs on open: useManageQualityDefinitions (first render, then every render) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:39`)
+    - `00cde741` calls useQualityDefinitions (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:51`)
+      - `906eafe0` calls GET {base}/api/v5/qualitydefinition (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:13`)
+        - `e3804270` runs QualityDefinitionController.GetAll (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:56`)
+          - `9222be9b` runs first: RestController.OnActionExecuting — as in step `5a11f7af` (`src/Sonarr.Http/REST/RestController.cs:74`)
+          - `90ff3d2c` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:58`)
+          - `2a368967` calls QualityDefinitionResourceMapper.ToResource (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:58`)
+          - `838aa32c` calls QualityDefinitionService.All (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:58`)
+            - `5803cb0b` calls QualityDefinitionService.GetAll (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:55`)
+              - `e296a7bf` reads QualityDefinitions, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:37`)
+    - `d86b4db5` calls usePendingItemsStore (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:58`)
+    - `dcfb18c3` calls useSaveSettings — ends: hub, useSaveSettings: shared code used by 11 places (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:60`)
+    - `ebe6a309` calls usePendingItemsStore.getItemsWithPendingChanges (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:67`)
+      - `37de62f6` runs usePendingItemsStore's own work, through a library callback 🟡 — as in step `d86b4db5` (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:67`)
+  - `945d33c1` runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:41`)
+    - `47cd4c9e` runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
+  - `038332e4` runs on open: useEffect (first render, then again when a dependency changes; again when saveQualityDefinitions, setChildSave changes) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:45`)
+    - `b4f25f75` calls useManageQualityDefinitions.saveQualityDefinitions (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:47`)
+      - `b901b90d` calls usePendingItemsStore.getPendingChangesForSave (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:73`)
+        - `60891a86` runs usePendingItemsStore's own work, through a library callback 🟡 — as in step `d86b4db5` (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:73`)
+      - `4ebe861f` calls useSaveSettings 🟡 — ends: hub, useSaveSettings: shared code used by 11 places (`frontend/src/Settings/Quality/Definition/useQualityDefinitions.ts:74`)
+      - `f979a623` runs useManageQualityDefinitions's own work, through a library callback 🟡 — as in step `4eea2191` (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:47`)
+  - `7bc09731` runs on open: useEffect (first render, then again when a dependency changes; again when hasPendingChanges, isSaving, onChildStateChange changes) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:51`)
+  - `d30b3dc4` runs on open: useEffect (first render, then again when a dependency changes; again when isResettingQualityDefinitions, wasResettingQualityDefinitions, queryClient changes) (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:58`)
+  - `fd34512a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:70`)
+  - `19d0ebc3` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:71`)
+  - `8bf690b2` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:74`)
+  - `e7298cc6` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:79`)
+  - `0d62ef7b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:85`)
+  - `ec50c31b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Definition/QualityDefinitions.tsx:86`)
+- `6f6b2f54` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:112`)
+- `e2f4ce30` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:113`)
+- `4c03cec4` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/Quality/Quality.tsx:114`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 17 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

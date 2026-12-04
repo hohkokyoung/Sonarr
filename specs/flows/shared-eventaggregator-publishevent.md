@@ -10,21 +10,21 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: an event bus calls each handler of the event's type; which ones run depends on the event sent
-  - step 5: hands the event to its handlers (159 handle events of this kind), each a flow of its own
-  - step 7: hands the event to its handlers (26 handle events of this kind), each a flow of its own
-  - step 9: hands the event to its handlers (26 handle events of this kind), each a flow of its own
+  - step `a5156d3b`: hands the event to its handlers (159 handle events of this kind), each a flow of its own
+  - step `05997927`: hands the event to its handlers (26 handle events of this kind), each a flow of its own
+  - step `6184f1de`: hands the event to its handlers (26 handle events of this kind), each a flow of its own
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:56`)
-- 2. calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:56`)
-- 3. calls EventAggregator.GetEventName (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:58`)
-- 4. calls ReflectionExtensions.HasAttribute (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:60`)
-- 5. hands the event to its handlers (159 handle events of this kind), each a flow of its own 🟡, only if `foreach (var handler in handlers)` — ends: message, the event's handlers, through IHandle.Handle (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:117`)
-- 6. calls TaskExtensions.LogExceptions, only if `foreach (var handler in subscribers._globalHandlers)` (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:130`)
-- 7. hands the event to its handlers (26 handle events of this kind), each a flow of its own 🟡, only if `foreach (var handler in subscribers._globalHandlers)` — ends: message, the event's handlers, through IHandleAsync.HandleAsync (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:132`)
-- 8. calls TaskExtensions.LogExceptions, only if `foreach (var handler in subscribers._asyncHandlers)` — as in step 6 (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:142`)
-- 9. hands the event to its handlers (26 handle events of this kind), each a flow of its own 🟡, only if `foreach (var handler in subscribers._asyncHandlers)` — ends: message, the event's handlers, through IHandleAsync.HandleAsync (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:145`)
+- `edd21f51` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:56`)
+- `2a21ad98` calls EnsureObjectExtensions.IsNotNull — ends: hub, EnsureObjectExtensions.IsNotNull: shared code used by 17 places (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:56`)
+- `ae50635b` calls EventAggregator.GetEventName (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:58`)
+- `9dae225b` calls ReflectionExtensions.HasAttribute (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:60`)
+- `a5156d3b` hands the event to its handlers (159 handle events of this kind), each a flow of its own 🟡, only if `foreach (var handler in handlers)` — ends: message, the event's handlers, through IHandle.Handle (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:117`)
+- `21e0f9ab` calls TaskExtensions.LogExceptions, only if `foreach (var handler in subscribers._globalHandlers)` (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:130`)
+- `05997927` hands the event to its handlers (26 handle events of this kind), each a flow of its own 🟡, only if `foreach (var handler in subscribers._globalHandlers)` — ends: message, the event's handlers, through IHandleAsync.HandleAsync (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:132`)
+- `9d433a02` calls TaskExtensions.LogExceptions, only if `foreach (var handler in subscribers._asyncHandlers)` — as in step `21e0f9ab` (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:142`)
+- `6184f1de` hands the event to its handlers (26 handle events of this kind), each a flow of its own 🟡, only if `foreach (var handler in subscribers._asyncHandlers)` — ends: message, the event's handlers, through IHandleAsync.HandleAsync (`src/NzbDrone.Core/Messaging/Events/EventAggregator.cs:145`)
 
 ## Scenarios
 

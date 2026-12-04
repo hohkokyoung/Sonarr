@@ -10,10 +10,10 @@
 
 ## Steps
 
-- 1. calls UpdateHistoryRepository.LastInstalled, only if `BuildInfo.Version.Major == 10 || !_configFileProvider.LogDbEnabled` is false (an earlier guard) (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:73`)
-  - 2. reads UpdateHistory — ends: database, UpdateHistory (`src/NzbDrone.Core/Update/History/UpdateHistoryRepository.cs:25`)
-- 3. saves UpdateHistory, only if `(Exception ex)` — ends: database, UpdateHistory (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:78`)
-- 4. saves UpdateHistory, only if `history == null || history.Version != BuildInfo.Version` — ends: database, UpdateHistory (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:86`)
+- `3e4ef1d0` calls UpdateHistoryRepository.LastInstalled, only if `BuildInfo.Version.Major == 10 || !_configFileProvider.LogDbEnabled` is false (an earlier guard) (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:73`)
+  - `e492fdaa` reads UpdateHistory — ends: database, UpdateHistory (`src/NzbDrone.Core/Update/History/UpdateHistoryRepository.cs:25`)
+- `0687ac6c` saves UpdateHistory, only if `(Exception ex)` — ends: database, UpdateHistory (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:78`)
+- `52516470` saves UpdateHistory, only if `history == null || history.Version != BuildInfo.Version` — ends: database, UpdateHistory (`src/NzbDrone.Core/Update/History/UpdateHistoryService.cs:86`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+- `4c47646b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
 
 ## Scenarios
 

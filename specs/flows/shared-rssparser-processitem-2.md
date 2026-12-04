@@ -6,116 +6,116 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/RssParser.cs:155`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 29–37 in [`part-c645f75de178`](pieces/part-c645f75de178.md); each part lists their guesses and links too
+- **Shared steps:** under `c1123c8b` in [`part-2faee54d`](pieces/part-2faee54d.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 4 guesses, each because: one of 4: RssParser.ProcessItem, NewznabRssParser.ProcessItem, TorrentRssParser.ProcessItem, TorznabRssParser.ProcessItem; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.ProcessItem
-  - step 2: runs NewznabRssParser.ProcessItem
-  - step 19: runs TorrentRssParser.ProcessItem
-  - step 70: runs TorznabRssParser.ProcessItem
+  - step `a16f5ccd`: runs RssParser.ProcessItem
+  - step `edb8beaf`: runs NewznabRssParser.ProcessItem
+  - step `f74fadef`: runs TorrentRssParser.ProcessItem
+  - step `5f7d446d`: runs TorznabRssParser.ProcessItem
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetInfoHash, TorznabRssParser.GetInfoHash; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 21: calls TorrentRssParser.GetInfoHash
-  - step 47: calls TorznabRssParser.GetInfoHash
+  - step `3c26e584`: calls TorrentRssParser.GetInfoHash
+  - step `69c6a3fd`: calls TorznabRssParser.GetInfoHash
 - 🟡 4 guesses, each because: one of 2: TorrentRssParser.GetMagnetUrl, TorznabRssParser.GetMagnetUrl; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 24: calls TorrentRssParser.GetMagnetUrl
-  - step 42: calls TorznabRssParser.GetMagnetUrl
-  - step 49: calls TorrentRssParser.GetMagnetUrl
-  - step 50: calls TorznabRssParser.GetMagnetUrl
+  - step `7fc77f58`: calls TorrentRssParser.GetMagnetUrl
+  - step `db56461f`: calls TorznabRssParser.GetMagnetUrl
+  - step `0d363e68`: calls TorrentRssParser.GetMagnetUrl
+  - step `6b90c2f4`: calls TorznabRssParser.GetMagnetUrl
 - 🟡 2 guesses, each because: one of 2: RssParser.GetDownloadUrl, TorznabRssParser.GetDownloadUrl; which one runs depends on the RssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 28: calls RssParser.GetDownloadUrl
-  - step 38: calls TorznabRssParser.GetDownloadUrl
+  - step `c1123c8b`: calls RssParser.GetDownloadUrl
+  - step `2d028512`: calls TorznabRssParser.GetDownloadUrl
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetSeeders, TorznabRssParser.GetSeeders; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 51: calls TorrentRssParser.GetSeeders
-  - step 53: calls TorznabRssParser.GetSeeders
+  - step `d3834ad7`: calls TorrentRssParser.GetSeeders
+  - step `32aff7d4`: calls TorznabRssParser.GetSeeders
 - 🟡 4 guesses, each because: one of 2: TorrentRssParser.GetPeers, TorznabRssParser.GetPeers; which one runs depends on the TorrentRssParser the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 57: calls TorrentRssParser.GetPeers
-  - step 60: calls TorznabRssParser.GetPeers
-  - step 68: calls TorrentRssParser.GetPeers
-  - step 69: calls TorznabRssParser.GetPeers
+  - step `b912b336`: calls TorrentRssParser.GetPeers
+  - step `b4fc2db6`: calls TorznabRssParser.GetPeers
+  - step `c2ac2193`: calls TorrentRssParser.GetPeers
+  - step `d4d29b9b`: calls TorznabRssParser.GetPeers
 
 ## Steps
 
-- 1. runs RssParser.ProcessItem 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:155`)
-- 2. runs NewznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:87`)
-  - 3. calls RssParser.ProcessItem — goes back to the start (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:89`)
-  - 4. calls NewznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:91`)
-    - 5. calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:165`)
-    - 6. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:167`)
-  - 7. calls NewznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:92`)
-    - 8. calls NewznabRssParser.TryGetNewznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:177`)
-    - 9. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:179`)
-  - 10. calls NewznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:93`)
-    - 11. calls NewznabRssParser.TryGetNewznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:189`)
-    - 12. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:191`)
-  - 13. calls NewznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:94`)
-    - 14. calls NewznabRssParser.TryGetNewznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
-    - 15. calls NewznabRssParser.TryGetNewznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
-    - 16. calls NewznabRssParser.TryGetNewznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:208`)
-    - 17. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
-    - 18. calls NewznabRssParser.TryGetNewznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
-- 19. runs TorrentRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:52`)
-  - 20. calls RssParser.ProcessItem — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:54`)
-  - 21. calls TorrentRssParser.GetInfoHash 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
-    - 22. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:74`)
-    - 23. calls XmlExtensions.FindDecendants, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:76`)
-    - 24. calls TorrentRssParser.GetMagnetUrl 🟡, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:79`)
-      - 25. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:97`)
-      - 26. calls XmlExtensions.FindDecendants, only if `MagnetElementName.IsNotNullOrWhiteSpace()` — as in step 23 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:99`)
-      - 27. calls StringExtensions.IsNotNullOrWhiteSpace, only if `MagnetElementName.IsNotNullOrWhiteSpace()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:100`)
-      - 28. calls RssParser.GetDownloadUrl 🟡, only if `MagnetElementName.IsNotNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:107`)
-        - steps 29–37: the same in other flows, written once in [`part-c645f75de178`](pieces/part-c645f75de178.md), where step 1 is step 29 here
-      - 38. calls TorznabRssParser.GetDownloadUrl 🟡, only if `MagnetElementName.IsNotNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:107`)
-        - 39. calls RssParser.GetDownloadUrl — as in step 28 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:147`)
-        - 40. calls RssParser.ParseUrl, only if `!Uri.IsWellFormedUriString(url, UriKind.Absolute)` — as in step 35 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:151`)
-      - 41. calls StringExtensions.IsNotNullOrWhiteSpace, only if `MagnetElementName.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:108`)
-    - 42. calls TorznabRssParser.GetMagnetUrl 🟡, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:79`)
-      - 43. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:200`)
-    - 44. calls StringExtensions.IsNotNullOrWhiteSpace, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:81`)
-    - 45. calls InfoHash.ToHex in the package MonoTorrent, only if `magnetUrl.IsNotNullOrWhiteSpace()` — ends: unknown, a package's code (MonoTorrent), not walked (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:85`)
-    - 46. calls MagnetLink.Parse in the package MonoTorrent.Client, only if `magnetUrl.IsNotNullOrWhiteSpace()` — ends: unknown, a package's code (MonoTorrent.Client), not walked (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:85`)
-  - 47. calls TorznabRssParser.GetInfoHash 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
-    - 48. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:195`)
-  - 49. calls TorrentRssParser.GetMagnetUrl 🟡 — as in step 24 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
-  - 50. calls TorznabRssParser.GetMagnetUrl 🟡 — as in step 42 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
-  - 51. calls TorrentRssParser.GetSeeders 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
-    - 52. calls XmlExtensions.FindDecendants — as in step 23 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:140`)
-  - 53. calls TorznabRssParser.GetSeeders 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
-    - 54. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:205`)
-    - 55. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:207`)
-    - 56. calls TorrentRssParser.GetSeeders, only if `seeders.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 51 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:212`)
-  - 57. calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
-    - 58. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:169`)
-    - 59. calls XmlExtensions.FindDecendants, only if `PeersElementName.IsNotNullOrWhiteSpace()` — as in step 23 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:171`)
-  - 60. calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
-    - 61. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:217`)
-    - 62. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:219`)
-    - 63. calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:224`)
-    - 64. calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:225`)
-    - 65. calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
-    - 66. calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
-    - 67. calls TorrentRssParser.GetPeers, only if `seeders.IsNotNullOrWhiteSpace() && leechers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step 57 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:232`)
-  - 68. calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — as in step 57 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
-  - 69. calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — as in step 60 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
-- 70. runs TorznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:78`)
-  - 71. calls TorrentRssParser.ProcessItem — as in step 19 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:80`)
-  - 72. calls TorznabRssParser.GetTvdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:84`)
-    - 73. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:159`)
-    - 74. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:161`)
-  - 75. calls TorznabRssParser.GetTvRageId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:85`)
-    - 76. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:171`)
-    - 77. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:173`)
-  - 78. calls TorznabRssParser.GetImdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:86`)
-    - 79. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:183`)
-    - 80. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:185`)
-  - 81. calls TorznabRssParser.GetFlags, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:87`)
-    - 82. calls TorznabRssParser.TryGetFloatTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:239`)
-      - 83. calls TorznabRssParser.TryGetTorznabAttribute — as in step 43 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:299`)
-    - 84. calls TorznabRssParser.TryGetFloatTorznabAttribute — as in step 82 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:240`)
-    - 85. calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:267`)
-    - 86. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:269`)
-    - 87. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:274`)
+- `a16f5ccd` runs RssParser.ProcessItem 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:155`)
+- `edb8beaf` runs NewznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:87`)
+  - `5698371b` calls RssParser.ProcessItem — goes back to the start (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:89`)
+  - `73ad646b` calls NewznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:91`)
+    - `a873212f` calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:165`)
+    - `c937cd96` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:167`)
+  - `39a33394` calls NewznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:92`)
+    - `8019bfdf` calls NewznabRssParser.TryGetNewznabAttribute — as in step `a873212f` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:177`)
+    - `9e48c8a1` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:179`)
+  - `24d801fa` calls NewznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:93`)
+    - `87c16a50` calls NewznabRssParser.TryGetNewznabAttribute — as in step `a873212f` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:189`)
+    - `58948e75` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:191`)
+  - `49417fd5` calls NewznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:94`)
+    - `a1a7bb9f` calls NewznabRssParser.TryGetNewznabAttribute — as in step `a873212f` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
+    - `fb880803` calls NewznabRssParser.TryGetNewznabAttribute — as in step `a873212f` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
+    - `d173d684` calls NewznabRssParser.TryGetNewznabAttribute — as in step `a873212f` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:208`)
+    - `bbc98ed4` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
+    - `3939823c` calls NewznabRssParser.TryGetNewznabAttribute — as in step `a873212f` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
+- `f74fadef` runs TorrentRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:52`)
+  - `2060a7d5` calls RssParser.ProcessItem — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:54`)
+  - `3c26e584` calls TorrentRssParser.GetInfoHash 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
+    - `3c483849` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:74`)
+    - `099dab57` calls XmlExtensions.FindDecendants, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:76`)
+    - `7fc77f58` calls TorrentRssParser.GetMagnetUrl 🟡, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:79`)
+      - `28d0fe57` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:97`)
+      - `d4a4c980` calls XmlExtensions.FindDecendants, only if `MagnetElementName.IsNotNullOrWhiteSpace()` — as in step `099dab57` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:99`)
+      - `e2e391a2` calls StringExtensions.IsNotNullOrWhiteSpace, only if `MagnetElementName.IsNotNullOrWhiteSpace()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:100`)
+      - `c1123c8b` calls RssParser.GetDownloadUrl 🟡, only if `MagnetElementName.IsNotNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:107`)
+        - the steps under `c1123c8b` are the same in other flows, written once in [`part-2faee54d`](pieces/part-2faee54d.md)
+      - `2d028512` calls TorznabRssParser.GetDownloadUrl 🟡, only if `MagnetElementName.IsNotNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:107`)
+        - `9a5a7d9e` calls RssParser.GetDownloadUrl — as in step `c1123c8b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:147`)
+        - `10ef18fc` calls RssParser.ParseUrl, only if `!Uri.IsWellFormedUriString(url, UriKind.Absolute)` — as in step `b4e55757` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:151`)
+      - `be530b69` calls StringExtensions.IsNotNullOrWhiteSpace, only if `MagnetElementName.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:108`)
+    - `db56461f` calls TorznabRssParser.GetMagnetUrl 🟡, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:79`)
+      - `4023d25b` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:200`)
+    - `bd415218` calls StringExtensions.IsNotNullOrWhiteSpace, only if `InfoHashElementName.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:81`)
+    - `ab9f37eb` calls InfoHash.ToHex in the package MonoTorrent, only if `magnetUrl.IsNotNullOrWhiteSpace()` — ends: unknown, a package's code (MonoTorrent), not walked (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:85`)
+    - `5888e51a` calls MagnetLink.Parse in the package MonoTorrent.Client, only if `magnetUrl.IsNotNullOrWhiteSpace()` — ends: unknown, a package's code (MonoTorrent.Client), not walked (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:85`)
+  - `69c6a3fd` calls TorznabRssParser.GetInfoHash 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:56`)
+    - `c376ccac` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:195`)
+  - `0d363e68` calls TorrentRssParser.GetMagnetUrl 🟡 — as in step `7fc77f58` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
+  - `6b90c2f4` calls TorznabRssParser.GetMagnetUrl 🟡 — as in step `db56461f` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:57`)
+  - `d3834ad7` calls TorrentRssParser.GetSeeders 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
+    - `8b0d0b8f` calls XmlExtensions.FindDecendants — as in step `099dab57` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:140`)
+  - `32aff7d4` calls TorznabRssParser.GetSeeders 🟡 (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:58`)
+    - `0d836a83` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:205`)
+    - `84fa7d93` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:207`)
+    - `1b2f83eb` calls TorrentRssParser.GetSeeders, only if `seeders.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `d3834ad7` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:212`)
+  - `b912b336` calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
+    - `bb8fc52f` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:169`)
+    - `6d436a69` calls XmlExtensions.FindDecendants, only if `PeersElementName.IsNotNullOrWhiteSpace()` — as in step `099dab57` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:171`)
+  - `b4fc2db6` calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:62`)
+    - `5cb09da8` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:217`)
+    - `0f2e40bf` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:219`)
+    - `6c3ccae4` calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:224`)
+    - `65af65e2` calls TorznabRssParser.TryGetTorznabAttribute, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:225`)
+    - `ad2e7837` calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
+    - `73b618fa` calls StringExtensions.IsNotNullOrWhiteSpace, only if `peers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:227`)
+    - `54232566` calls TorrentRssParser.GetPeers, only if `seeders.IsNotNullOrWhiteSpace() && leechers.IsNotNullOrWhiteSpace()` is false (an earlier guard) — as in step `b912b336` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:232`)
+  - `c2ac2193` calls TorrentRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — as in step `b912b336` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
+  - `d4d29b9b` calls TorznabRssParser.GetPeers 🟡, only if `CalculatePeersAsSum` is false — as in step `b4fc2db6` (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:66`)
+- `5f7d446d` runs TorznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:78`)
+  - `7a4a3b01` calls TorrentRssParser.ProcessItem — as in step `f74fadef` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:80`)
+  - `c4767ce0` calls TorznabRssParser.GetTvdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:84`)
+    - `4459b088` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:159`)
+    - `559a81ee` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:161`)
+  - `b1a5091e` calls TorznabRssParser.GetTvRageId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:85`)
+    - `60292e21` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:171`)
+    - `b4fe8676` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:173`)
+  - `079fef71` calls TorznabRssParser.GetImdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:86`)
+    - `b4800363` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:183`)
+    - `82a6ef92` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:185`)
+  - `0a1dc0cd` calls TorznabRssParser.GetFlags, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:87`)
+    - `0122a8fe` calls TorznabRssParser.TryGetFloatTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:239`)
+      - `3966508c` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4023d25b` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:299`)
+    - `7dd1dd1c` calls TorznabRssParser.TryGetFloatTorznabAttribute — as in step `0122a8fe` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:240`)
+    - `f3c516b5` calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:267`)
+    - `d11c9991` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:269`)
+    - `80889171` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:274`)
 
 ## Scenarios
 

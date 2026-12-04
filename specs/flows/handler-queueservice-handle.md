@@ -11,14 +11,14 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: handlers found by the event's type
-  - step 2: Sends QueueUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Queue/QueueService.cs:103)
-  - step 2: Sends QueueUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Queue/QueueService.cs:103)
-  - step 2: Sends QueueUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Queue/QueueService.cs:103)
+  - step `df77a0de`: Sends QueueUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Queue/QueueService.cs:103)
+  - step `df77a0de`: Sends QueueUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Queue/QueueService.cs:103)
+  - step `df77a0de`: Sends QueueUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Queue/QueueService.cs:103)
 
 ## Steps
 
-- 1. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Queue/QueueService.cs:103`)
-- 2. sends QueueUpdatedEvent — ends: message, QueueUpdatedEvent (`src/NzbDrone.Core/Queue/QueueService.cs:103`)
+- `311b1e46` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Queue/QueueService.cs:103`)
+- `df77a0de` sends QueueUpdatedEvent — ends: message, QueueUpdatedEvent (`src/NzbDrone.Core/Queue/QueueService.cs:103`)
 
 ## Scenarios
 

@@ -10,13 +10,13 @@
 
 ## Guesses
 
-- 🟡 step 3: saves ImportListExclusions: a repository method read as a save or read by its name
+- 🟡 step `482465c9`: saves ImportListExclusions: a repository method read as a save or read by its name
 
 ## Steps
 
-- 1. calls ImportListExclusionRepository.FindByTvdbId, only if `foreach (var series in message.Series.DistinctBy(s => s.TvdbId))` (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:81`)
-  - 2. reads ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionRepository.cs:21`)
-- 3. saves ImportListExclusions 🟡, only if `!message.AddImportListExclusion` is false (an earlier guard) — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:95`)
+- `58f64220` calls ImportListExclusionRepository.FindByTvdbId, only if `foreach (var series in message.Series.DistinctBy(s => s.TvdbId))` (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:81`)
+  - `f7640ae2` reads ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionRepository.cs:21`)
+- `482465c9` saves ImportListExclusions 🟡, only if `!message.AddImportListExclusion` is false (an earlier guard) — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:95`)
 
 ## Scenarios
 

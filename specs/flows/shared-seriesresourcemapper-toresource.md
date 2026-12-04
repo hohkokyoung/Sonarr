@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls SeasonResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Series/SeriesResource.cs:118`)
-  - 2. calls SeasonResourceMapper.ToResource (`src/Sonarr.Api.V3/Series/SeasonResource.cs:52`)
-- 3. calls SeasonTypeResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Series/SeriesResource.cs:119`)
-- 4. calls SeriesTranslationResourceMapper.ToResource, only if `model.Translations` is set (`src/Sonarr.Api.V3/Series/SeriesResource.cs:143`)
+- `1bbfd00c` calls SeasonResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Series/SeriesResource.cs:118`)
+  - `0f95b9b3` calls SeasonResourceMapper.ToResource (`src/Sonarr.Api.V3/Series/SeasonResource.cs:52`)
+- `637e8118` calls SeasonTypeResourceMapper.ToResource, only if `model == null` is false (an earlier guard) (`src/Sonarr.Api.V3/Series/SeriesResource.cs:119`)
+- `e4c02506` calls SeriesTranslationResourceMapper.ToResource, only if `model.Translations` is set (`src/Sonarr.Api.V3/Series/SeriesResource.cs:143`)
 
 ## Scenarios
 

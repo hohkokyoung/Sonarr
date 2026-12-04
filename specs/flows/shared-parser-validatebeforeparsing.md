@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
+- `ccca15a5` calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
 
 ## Scenarios
 

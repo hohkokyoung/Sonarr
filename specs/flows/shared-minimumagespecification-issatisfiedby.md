@@ -9,10 +9,11 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:27`)
-- 2. calls DownloadSpecDecision.Accept, only if `minimumAge == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:37`)
-- 3. calls DownloadSpecDecision.Reject, only if `age < minimumAge` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:45`)
-- 4. calls DownloadSpecDecision.Accept, only if `age < minimumAge` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:50`)
+- `38e53a52` calls DownloadSpecDecision.Accept, only if `subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:27`)
+- `8fc69149` calls DownloadSpecDecision.Accept, only if `age < 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:37`)
+- `c3c0bc19` calls DownloadSpecDecision.Accept, only if `minimumAge == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:43`)
+- `97ac526f` calls DownloadSpecDecision.Reject, only if `age < minimumAge` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:51`)
+- `4e326328` calls DownloadSpecDecision.Accept, only if `age < minimumAge` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:56`)
 
 ## Scenarios
 
@@ -22,5 +23,6 @@
 
 - Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:27) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
 - Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:37) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
-- Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:45) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)
-- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:50) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
+- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:43) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)
+- Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:51) → [`shared-downloadspecdecision-reject-2`](shared-downloadspecdecision-reject-2.md)
+- Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:56) → [`shared-downloadspecdecision-accept`](shared-downloadspecdecision-accept.md)

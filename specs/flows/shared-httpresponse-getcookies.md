@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
+- `76f993cd` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
 
 ## Scenarios
 

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "6cae3fd5f315",
-      "step": 1
+      "step": "0ddd63dd"
     }
   ],
   "name": "CachedIndexerSettingsProvider.FetchIndexerSettings",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0ddd63dd",
       "ref": "4581b0358c6d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

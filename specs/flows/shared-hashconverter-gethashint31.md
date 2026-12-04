@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
+- `edc28a58` calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
 
 ## Scenarios
 

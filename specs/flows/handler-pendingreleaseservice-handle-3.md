@@ -10,12 +10,12 @@
 
 ## Steps
 
-- 1. calls PendingReleaseService.RemoveRejected (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:670`)
-  - 2. calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:593`)
-  - 3. calls PendingReleaseService.MatchingReleasePredicate, only if `foreach (var rejectedRelease in rejected)` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:597`)
-  - 4. calls PendingReleaseService.Delete, only if `foreach (var pendingRelease in matching)` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:602`)
-    - 5. saves PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:546`)
-- 6. reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:671`)
+- `8ef1a37e` calls PendingReleaseService.RemoveRejected (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:670`)
+  - `c0854642` calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:593`)
+  - `9dc4f465` calls PendingReleaseService.MatchingReleasePredicate, only if `foreach (var rejectedRelease in rejected)` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:597`)
+  - `bbc13008` calls PendingReleaseService.Delete, only if `foreach (var pendingRelease in matching)` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:602`)
+    - `69f6f43c` saves PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:546`)
+- `27cedf95` reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:671`)
 
 ## Scenarios
 

@@ -13,11 +13,11 @@
   "guesses": [
     {
       "ref": "abacc019b53b",
-      "step": 1
+      "step": "ecd71b93"
     },
     {
       "ref": "5ece87ec7f0f",
-      "step": 1
+      "step": "ecd71b93"
     }
   ],
   "handled": [],
@@ -28,7 +28,7 @@
   "links": [
     {
       "ref": "d2078257e6f7",
-      "step": 1
+      "step": "ecd71b93"
     }
   ],
   "name": "SeriesAddedHandler.Handle on NzbDrone.Core.Tv.Events.SeriesAddedEvent",
@@ -57,10 +57,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ecd71b93",
       "ref": "887e4bd546c7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

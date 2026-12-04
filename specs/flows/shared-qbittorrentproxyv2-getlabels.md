@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:223`)
-- 2. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:223`)
-- 3. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:224`)
-- 4. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:224`)
+- `efaec675` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:223`)
+- `d3112105` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:223`)
+- `bd72d162` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:224`)
+- `ce076845` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:224`)
 
 ## Scenarios
 

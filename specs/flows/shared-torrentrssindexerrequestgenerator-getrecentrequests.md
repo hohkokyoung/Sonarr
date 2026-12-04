@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:16`)
-- 2. calls TorrentRssIndexerRequestGenerator.GetRssRequests (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:16`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:60`)
-  - 4. calls HttpHeader.ParseCookies, only if `Settings.Cookie.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:62`)
+- `c06ea6b1` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:16`)
+- `7a791e33` calls TorrentRssIndexerRequestGenerator.GetRssRequests (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:16`)
+  - `51979c02` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:60`)
+  - `6d36d3ea` calls HttpHeader.ParseCookies, only if `Settings.Cookie.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:62`)
 
 ## Scenarios
 

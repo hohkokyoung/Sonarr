@@ -11,14 +11,14 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: handlers found by the event's type
-  - step 2: Sends ObsoleteQueueUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106)
-  - step 2: Sends ObsoleteQueueUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106)
-  - step 2: Sends ObsoleteQueueUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106)
+  - step `0c29c5c2`: Sends ObsoleteQueueUpdatedEvent, handled by QueueController.Handle (src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106)
+  - step `0c29c5c2`: Sends ObsoleteQueueUpdatedEvent, handled by QueueDetailsController.Handle (src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106)
+  - step `0c29c5c2`: Sends ObsoleteQueueUpdatedEvent, handled by QueueStatusController.Handle (src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106)
 
 ## Steps
 
-- 1. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106`)
-- 2. sends ObsoleteQueueUpdatedEvent — ends: message, ObsoleteQueueUpdatedEvent (`src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106`)
+- `5c370f85` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106`)
+- `0c29c5c2` sends ObsoleteQueueUpdatedEvent — ends: message, ObsoleteQueueUpdatedEvent (`src/NzbDrone.Core/Queue/ObsoleteQueueService.cs:106`)
 
 ## Scenarios
 

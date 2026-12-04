@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "500840efa7b3",
-      "step": 2
+      "step": "8a2cdd79"
     },
     {
       "ref": "512fafdd8e79",
-      "step": 3
+      "step": "1dd381d9"
     }
   ],
   "name": "HttpImportListBase.FetchImportListResponse",
@@ -48,28 +48,28 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2effa37a",
       "ref": "f497f697ecd0"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "2effa37a",
+      "id": "8a2cdd79",
       "ref": "47e21bb07b50"
     },
     {
-      "n": 3,
+      "id": "1dd381d9",
       "ref": "f1f60f1a6ba3"
     },
     {
-      "n": 4,
+      "id": "42ab6979",
       "ref": "befc45179fa7"
     }
   ],
   "unknowns": [
     {
       "ref": "307f0ae170d2",
-      "step": 4
+      "step": "42ab6979"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -9605,6 +9605,15 @@
       "sentence": "Stops here: 8 calls deep; DownloadStationTaskProxyV2.AddTaskFromUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170)",
       "to": "DownloadStationTaskProxyV2.AddTaskFromUrl"
     },
+    "27c4c67a08af": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45",
+      "code": "return DownloadSpecDecision.Accept();",
+      "flow": "shared-downloadspecdecision-accept",
+      "kind": "continues",
+      "label": "certain",
+      "sentence": "Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:45)",
+      "to": "DownloadSpecDecision.Accept"
+    },
     "27c918d79471": {
       "at": "src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:83",
       "code": "var subfolder = _diskProvider.GetParentFolder(series.Path).GetRelativePath(_diskProvider.GetParentFolder(fullPath));",
@@ -16066,6 +16075,15 @@
       "label": "certain",
       "sentence": "Stops here: shared code used by 64 places; EnumerableExtensions.AddIfNotNull's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:267)",
       "to": "EnumerableExtensions.AddIfNotNull"
+    },
+    "41f2c5f5d5d6": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:43",
+      "code": "return DownloadSpecDecision.Accept();",
+      "flow": "shared-downloadspecdecision-accept",
+      "kind": "continues",
+      "label": "certain",
+      "sentence": "Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:43)",
+      "to": "DownloadSpecDecision.Accept"
     },
     "42091abc753b": {
       "at": "frontend/src/Wanted/Missing/Missing.tsx:160",
@@ -22529,6 +22547,15 @@
       "sentence": "Stops here: 8 calls deep; FileNameBuilder.AddSeriesTokens's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:295)",
       "to": "FileNameBuilder.AddSeriesTokens"
     },
+    "5c6613db5a85": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35",
+      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Published in the future\");",
+      "flow": "shared-downloadspecdecision-reject",
+      "kind": "continues",
+      "label": "certain",
+      "sentence": "Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:35)",
+      "to": "DownloadSpecDecision.Reject"
+    },
     "5c6ac2c7d514": {
       "at": "src/NzbDrone.Core/Indexers/RssParser.cs:162",
       "code": "releaseInfo.CommentUrl = GetCommentUrl(item);",
@@ -23762,15 +23789,6 @@
       "sentence": "Stops here: shared code used by 10 places; IRootFolderService.GetBestRootFolderPath's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:187)",
       "to": "IRootFolderService.GetBestRootFolderPath"
     },
-    "6172faf35735": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:45",
-      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MinimumAge, \"Only {0} minutes old, minimum age is {1} minutes\", ageRounded, minimumAge);",
-      "flow": "shared-downloadspecdecision-reject-2",
-      "kind": "continues",
-      "label": "certain",
-      "sentence": "Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:45)",
-      "to": "DownloadSpecDecision.Reject"
-    },
     "617c1bb9ad4a": {
       "at": "src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:417",
       "code": "return new ValidationFailure(string.Empty, _localizationService.GetLocalizedString(\"IndexerValidationFeedNotSupported\", new Dictionary<string, object> { { \"exceptionMessage\", ex.Message } }));",
@@ -23878,15 +23896,6 @@
       "label": "certain",
       "sentence": "Stops here: shared code used by 14 places; RemoteEpisode.IsRecentEpisode's own walk continues it (src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:74)",
       "to": "RemoteEpisode.IsRecentEpisode"
-    },
-    "61f815e25b1d": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:39",
-      "code": "return DownloadSpecDecision.Accept();",
-      "flow": "shared-downloadspecdecision-accept",
-      "kind": "continues",
-      "label": "certain",
-      "sentence": "Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:39)",
-      "to": "DownloadSpecDecision.Accept"
     },
     "61fe6db5d2d8": {
       "at": "src/NzbDrone.Core/Notifications/Apprise/AppriseProxy.cs:74",
@@ -29036,6 +29045,15 @@
       "sentence": "Stops here: 8 calls deep; FileNameBuilder.Truncate's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:473)",
       "to": "FileNameBuilder.Truncate"
     },
+    "787777a7a997": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:42",
+      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Older than the retention you set\");",
+      "flow": "shared-downloadspecdecision-reject",
+      "kind": "continues",
+      "label": "certain",
+      "sentence": "Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:42)",
+      "to": "DownloadSpecDecision.Reject"
+    },
     "78796304ae8d": {
       "at": "src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32",
       "code": "var baseUrl = HttpRequestBuilder.BuildBaseUrl(settings.UseSsl, settings.Host, settings.Port, settings.UrlBase);",
@@ -32905,6 +32923,15 @@
       "label": "certain",
       "sentence": "Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:118)",
       "to": "StringExtensions.IsNotNullOrWhiteSpace"
+    },
+    "86ce22a03db5": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:56",
+      "code": "return DownloadSpecDecision.Accept();",
+      "flow": "shared-downloadspecdecision-accept",
+      "kind": "continues",
+      "label": "certain",
+      "sentence": "Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:56)",
+      "to": "DownloadSpecDecision.Accept"
     },
     "86d169b76365": {
       "at": "src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:50",
@@ -49689,6 +49716,15 @@
       "sentence": "Stops here: shared code used by 27 places; useUiSettingsValues's own walk continues it (frontend/src/Helpers/Hooks/useTheme.ts:5)",
       "to": "useUiSettingsValues"
     },
+    "c98340a7f723": {
+      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:51",
+      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MinimumAge, \"Only {0} minutes old, minimum age is {1} minutes\", ageRounded, minimumAge);",
+      "flow": "shared-downloadspecdecision-reject-2",
+      "kind": "continues",
+      "label": "certain",
+      "sentence": "Stops here: shared code used by 13 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:51)",
+      "to": "DownloadSpecDecision.Reject"
+    },
     "c98a53cb6d4a": {
       "at": "src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:197",
       "code": "return Json.Deserialize<List<TorrentContent>>(HandleRequest(contentsRequest, settings).Content).ConvertAll(content => content.Path);",
@@ -57069,15 +57105,6 @@
       "sentence": "Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40)",
       "to": "HttpRequestBuilder.BuildBaseUrl"
     },
-    "e67ded03e0af": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:50",
-      "code": "return DownloadSpecDecision.Accept();",
-      "flow": "shared-downloadspecdecision-accept",
-      "kind": "continues",
-      "label": "certain",
-      "sentence": "Stops here: shared code used by 40 places; DownloadSpecDecision.Accept's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/MinimumAgeSpecification.cs:50)",
-      "to": "DownloadSpecDecision.Accept"
-    },
     "e68142078a39": {
       "at": "src/NzbDrone.Core/HealthCheck/Checks/DownloadClientRootFolderCheck.cs:58",
       "code": "_localizationService.GetLocalizedString(\"DownloadClientRootFolderHealthCheckMessage\", new Dictionary<string, object>",
@@ -62675,15 +62702,6 @@
       "sentence": "Stops here: 8 calls deep; NzbgetProxy.GetQueue's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:89)",
       "to": "NzbgetProxy.GetQueue"
     },
-    "fcae18b16973": {
-      "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:36",
-      "code": "return DownloadSpecDecision.Reject(DownloadRejectionReason.MaximumAge, \"Older than the retention you set\");",
-      "flow": "shared-downloadspecdecision-reject",
-      "kind": "continues",
-      "label": "certain",
-      "sentence": "Stops here: shared code used by 33 places; DownloadSpecDecision.Reject's own walk continues it (src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:36)",
-      "to": "DownloadSpecDecision.Reject"
-    },
     "fcae2d90ac75": {
       "at": "src/NzbDrone.Core/DecisionEngine/Specifications/RetentionSpecification.cs:26",
       "code": "return DownloadSpecDecision.Accept();",
@@ -63621,5 +63639,5 @@
       "to": "CustomFormatCalculationService.ParseCustomFormat"
     }
   },
-  "version": 8
+  "version": 9
 }

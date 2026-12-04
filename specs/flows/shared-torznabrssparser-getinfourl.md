@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls StringExtensions.TrimEnd (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:95`)
-- 2. calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:95`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
-- 4. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:95`)
+- `f6e1db4b` calls StringExtensions.TrimEnd (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:95`)
+- `eba59900` calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:95`)
+  - `10d2a852` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
+- `55c54d1d` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:95`)
 
 ## Scenarios
 

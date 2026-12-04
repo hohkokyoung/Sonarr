@@ -8,12 +8,12 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Settings/DownloadClients/DownloadClients/Manage/ManageDownloadClientsModalContent.tsx:289)
 - **Inputs:** DownloadClientBulkResource.Enable, DownloadClientBulkResource.Priority, DownloadClientBulkResource.RemoveCompletedDownloads, DownloadClientBulkResource.RemoveFailedDownloads, ImportListBulkResource.EnableAutomaticAdd, ImportListBulkResource.Language, ImportListBulkResource.QualityProfileId, ImportListBulkResource.RootFolderPath, ImportListBulkResource.TagExisting, IndexerBulkResource.EnableAutomaticSearch, IndexerBulkResource.EnableInteractiveSearch, IndexerBulkResource.EnableRss, IndexerBulkResource.Priority, IndexerBulkResource.SeasonSearchMaximumSingleEpisodeAge
-- **Shared steps:** 4–21 in [`part-e1452325b5eb`](pieces/part-e1452325b5eb.md); each part lists their guesses and links too
+- **Shared steps:** under `da21ab76` in [`part-5d8f3724`](pieces/part-5d8f3724.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
-- 🟡 step 2: calls useBulkDeleteDownloadClients: calls a value taken from useBulkDeleteDownloadClients's result; what it runs isn't known, so useBulkDeleteDownloadClients stands for it
+- 🟡 step `f58d805b`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `64cfb7cf`: calls useBulkDeleteDownloadClients: calls a value taken from useBulkDeleteDownloadClients's result; what it runs isn't known, so useBulkDeleteDownloadClients stands for it
 
 ## Checks
 
@@ -29,16 +29,17 @@
 
 ## Steps
 
-- 1. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/DownloadClients/DownloadClients/Manage/ManageDownloadClientsModalContent.tsx:141`)
-- 2. calls useBulkDeleteDownloadClients 🟡 (`frontend/src/Settings/DownloadClients/DownloadClients/Manage/ManageDownloadClientsModalContent.tsx:141`)
-  - 3. calls DELETE {base}/api/v5/downloadclient/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:289`)
-    - steps 4–21: the same in other flows, written once in [`part-e1452325b5eb`](pieces/part-e1452325b5eb.md), where step 1 is step 4 here
+- `f58d805b` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/DownloadClients/DownloadClients/Manage/ManageDownloadClientsModalContent.tsx:141`)
+- `64cfb7cf` calls useBulkDeleteDownloadClients 🟡 (`frontend/src/Settings/DownloadClients/DownloadClients/Manage/ManageDownloadClientsModalContent.tsx:141`)
+  - `61e5d190` calls DELETE {base}/api/v5/downloadclient/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:289`)
+    - `da21ab76` runs ProviderControllerBase.DeleteProviders (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:189`)
+      - the steps under `da21ab76` are the same in other flows, written once in [`part-5d8f3724`](pieces/part-5d8f3724.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

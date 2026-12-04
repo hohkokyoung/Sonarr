@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "b850a1fdde3b",
-      "step": 1
+      "step": "17f1b5d0"
     }
   ],
   "name": "RssIndexerRequestGenerator.GetRecentRequests",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "17f1b5d0",
       "ref": "4e6cf8eecdd1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

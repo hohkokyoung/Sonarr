@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "a0c458aaf4d5",
-      "step": 2
+      "step": "10d2a852"
     },
     {
       "ref": "f1d776289ed9",
-      "step": 3
+      "step": "280b27e7"
     }
   ],
   "name": "TorznabRssParser.GetCommentUrl",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "686f0958",
       "ref": "d461c0ac6494"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "686f0958",
+      "id": "10d2a852",
       "ref": "5e2f990cb7bf"
     },
     {
-      "n": 3,
+      "id": "280b27e7",
       "ref": "e5843c67105b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls ManagedWebProxyFactory.GetProxyUri (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:33`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
+- `c31fc1a5` calls ManagedWebProxyFactory.GetProxyUri (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:33`)
+- `ce71d2e9` calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
+- `29d390c5` calls StringExtensions.IsNotNullOrWhiteSpace, only if `uri == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Proxy/ManagedWebProxyFactory.cs:40`)
 
 ## Scenarios
 

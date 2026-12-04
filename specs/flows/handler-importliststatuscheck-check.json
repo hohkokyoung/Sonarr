@@ -19,23 +19,23 @@
   "links": [
     {
       "ref": "3dfd90b646e5",
-      "step": 1
+      "step": "72ecaf04"
     },
     {
       "ref": "94ad244de4c7",
-      "step": 2
+      "step": "68e2844d"
     },
     {
       "ref": "6e25bba95e40",
-      "step": 3
+      "step": "c4f37945"
     },
     {
       "ref": "d4bcb9dffc1b",
-      "step": 4
+      "step": "5c801955"
     },
     {
       "ref": "ebf7ce704031",
-      "step": 5
+      "step": "6fb69ed8"
     }
   ],
   "name": "ImportListStatusCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -66,26 +66,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "72ecaf04",
       "ref": "0a8999274656"
     },
     {
-      "n": 2,
+      "id": "68e2844d",
       "ref": "ae8c527251d0"
     },
     {
-      "n": 3,
+      "id": "c4f37945",
       "ref": "77add9e31db2"
     },
     {
-      "n": 4,
+      "id": "5c801955",
       "ref": "a4f0ac4560aa"
     },
     {
-      "n": 5,
+      "id": "6fb69ed8",
       "ref": "80962397f913"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

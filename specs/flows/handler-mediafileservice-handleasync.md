@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls MediaFileRepository.DeleteForSeries (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:119`)
-  - 2. saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileRepository.cs:53`)
+- `40d015eb` calls MediaFileRepository.DeleteForSeries (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:119`)
+  - `de852b35` saves EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileRepository.cs:53`)
 
 ## Scenarios
 

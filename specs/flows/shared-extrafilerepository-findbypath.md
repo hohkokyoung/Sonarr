@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
+- `b69e8074` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
 
 ## Scenarios
 

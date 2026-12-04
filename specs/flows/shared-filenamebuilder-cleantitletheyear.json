@@ -39,47 +39,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e5066107",
       "ref": "0e89116ce82b"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "e5066107",
+      "id": "c0b8dcdf",
       "ref": "87f889841d84"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "c0b8dcdf",
+      "id": "d8c11b6e",
       "ref": "8ed0e90cb79c"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "d8c11b6e",
+      "id": "a7dcd766",
       "ref": "31c48d68ff1b"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "e5066107",
+      "id": "7ed07dcd",
       "ref": "87f889841d84",
-      "sameAs": 2
+      "sameAs": "c0b8dcdf"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "e5066107",
+      "id": "6614726f",
       "ref": "57236d010703",
-      "sameAs": 2
+      "sameAs": "c0b8dcdf"
     },
     {
-      "n": 7,
+      "id": "cb1a92a8",
       "ref": "929edf0024b9",
-      "sameAs": 1
+      "sameAs": "e5066107"
     },
     {
-      "n": 8,
+      "id": "b83afb87",
       "ref": "c797f62a2891",
-      "sameAs": 1
+      "sameAs": "e5066107"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

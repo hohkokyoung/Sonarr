@@ -6,28 +6,28 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–7 in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md), 11–15 in [`part-7287a24145ae`](pieces/part-7287a24145ae.md); each part lists their guesses and links too
+- **Shared steps:** under `880d46c6` in [`part-a4e02991`](pieces/part-a4e02991.md), under `d0a9ab67` in [`part-34090d47`](pieces/part-34090d47.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:37`)
-- 2. calls DelayProfileService.BestForTags, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:41`)
-  - steps 3–7: the same in other flows, written once in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md), where step 1 is step 3 here
-- 8. calls DelayProfile.GetProtocolDelay, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:42`)
-- 9. calls DownloadSpecDecision.Accept, only if `delay == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:49`)
-- 10. calls QualityModelComparer.Compare, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:62`)
-  - steps 11–15: the same in other flows, written once in [`part-7287a24145ae`](pieces/part-7287a24145ae.md), where step 1 is step 11 here
-- 16. calls Revision.CompareTo, only if `newQuality` is set (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:64`)
-- 17. calls DownloadSpecDecision.Accept, only if `qualityCompare == 0 && newQuality?.Revision.CompareTo(currentQuality.Revision) > 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:67`)
-- 18. calls QualityProfile.LastAllowedQuality, only if `delayProfile.BypassIfHighestQuality` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:75`)
-- 19. calls QualityModelComparer.Compare, only if `delayProfile.BypassIfHighestQuality` — as in step 10 (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:76`)
-- 20. calls DownloadSpecDecision.Accept, only if `isBestInProfile && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:81`)
-- 21. calls DownloadSpecDecision.Accept, only if `score >= minimum && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:94`)
-- 22. calls PendingReleaseService.OldestPendingRelease, only if `delay == 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:100`)
-  - 23. calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:310`)
-- 24. calls DownloadSpecDecision.Accept, only if `oldest != null && oldest.Release.AgeMinutes > delay` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:105`)
-- 25. calls DownloadSpecDecision.Reject, only if `subject.Release.AgeMinutes < delay` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:111`)
-- 26. calls DownloadSpecDecision.Accept, only if `subject.Release.AgeMinutes < delay` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:114`)
+- `3510037e` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:37`)
+- `880d46c6` calls DelayProfileService.BestForTags, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:41`)
+  - the steps under `880d46c6` are the same in other flows, written once in [`part-a4e02991`](pieces/part-a4e02991.md)
+- `750e60fb` calls DelayProfile.GetProtocolDelay, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:42`)
+- `74673e1b` calls DownloadSpecDecision.Accept, only if `delay == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:49`)
+- `d0a9ab67` calls QualityModelComparer.Compare, only if `foreach (var file in subject.Episodes.Where(c => c.EpisodeFileId != 0).Select(c => c.EpisodeFile.Value))` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:62`)
+  - the steps under `d0a9ab67` are the same in other flows, written once in [`part-34090d47`](pieces/part-34090d47.md)
+- `469ac912` calls Revision.CompareTo, only if `newQuality` is set (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:64`)
+- `ef69f937` calls DownloadSpecDecision.Accept, only if `qualityCompare == 0 && newQuality?.Revision.CompareTo(currentQuality.Revision) > 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:67`)
+- `3157fe95` calls QualityProfile.LastAllowedQuality, only if `delayProfile.BypassIfHighestQuality` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:75`)
+- `3b9f7746` calls QualityModelComparer.Compare, only if `delayProfile.BypassIfHighestQuality` — as in step `d0a9ab67` (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:76`)
+- `f2493b3a` calls DownloadSpecDecision.Accept, only if `isBestInProfile && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:81`)
+- `c38a0e62` calls DownloadSpecDecision.Accept, only if `score >= minimum && isPreferredProtocol` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:94`)
+- `ad4a2446` calls PendingReleaseService.OldestPendingRelease, only if `delay == 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:100`)
+  - `548ff766` calls PendingReleaseService.GetPendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:310`)
+- `0fc4bb57` calls DownloadSpecDecision.Accept, only if `oldest != null && oldest.Release.AgeMinutes > delay` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:105`)
+- `880fd602` calls DownloadSpecDecision.Reject, only if `subject.Release.AgeMinutes < delay` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:111`)
+- `a27e97cd` calls DownloadSpecDecision.Accept, only if `subject.Release.AgeMinutes < delay` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/DelaySpecification.cs:114`)
 
 ## Scenarios
 

@@ -9,19 +9,19 @@
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63`)
+- ❓ step `38d1251f`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:39`)
-- 2. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:45`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:47`)
-- 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:47`)
-- 5. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:52`)
-- 6. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:62`)
-- 7. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:62`)
-- 8. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63`)
-- 9. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63`)
+- `0b855495` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:39`)
+- `e1da41ee` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:45`)
+- `030c34d2` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:47`)
+- `d6587c98` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:47`)
+- `4374d37f` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:52`)
+- `e9efb51d` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:62`)
+- `c383b2a1` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:62`)
+- `aa05eaed` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63`)
+- `38d1251f` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Signal/SignalProxy.cs:63`)
 
 ## Scenarios
 

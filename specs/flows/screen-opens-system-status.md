@@ -7,28 +7,28 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /system/status
-- **Shared steps:** 9–18 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 46–48 in [`part-0f6362cf74d3`](pieces/part-0f6362cf74d3.md), 77–80 in [`part-f865125b3581`](pieces/part-f865125b3581.md), 92–94 in [`part-6e52e32fda3b`](pieces/part-6e52e32fda3b.md), 117–120 in [`part-253b8753f3e3`](pieces/part-253b8753f3e3.md); each part lists their guesses and links too
+- **Shared steps:** under `2b7d1606` in [`part-a13d6456`](pieces/part-a13d6456.md), under `8a3d092b` in [`part-dd8821f8`](pieces/part-dd8821f8.md), under `995d936d` in [`part-639cc289`](pieces/part-639cc289.md), under `e06bfc30` in [`part-52ffc8e8`](pieces/part-52ffc8e8.md), under `ace5bcfa` in [`part-e254a1b5`](pieces/part-e254a1b5.md), under `41297fed` in [`part-4db05959`](pieces/part-4db05959.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.GetPathRoot, DiskProvider.GetPathRoot; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 52: calls DiskProviderBase.GetPathRoot
-  - step 55: calls DiskProvider.GetPathRoot
+  - step `546103c6`: calls DiskProviderBase.GetPathRoot
+  - step `edb9df4b`: calls DiskProvider.GetPathRoot
 - 🟡 4 guesses, each because: one of 2: DiskProviderBase.GetAllMounts, DiskProvider.GetAllMounts; which one runs depends on the DiskProviderBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 62: calls DiskProviderBase.GetAllMounts
-  - step 64: calls DiskProvider.GetAllMounts
-  - step 82: calls DiskProviderBase.GetAllMounts
-  - step 83: calls DiskProvider.GetAllMounts
+  - step `e311ab88`: calls DiskProviderBase.GetAllMounts
+  - step `1e9b7716`: calls DiskProvider.GetAllMounts
+  - step `a2e7292c`: calls DiskProviderBase.GetAllMounts
+  - step `fc026bd3`: calls DiskProvider.GetAllMounts
 - 🟡 2 guesses, each because: one of 2: DiskProviderBase.IsSpecialMount, DiskProvider.IsSpecialMount; which one runs depends on the DiskProviderBase the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 69: calls DiskProviderBase.IsSpecialMount
-  - step 70: calls DiskProvider.IsSpecialMount
+  - step `5bc6edec`: calls DiskProviderBase.IsSpecialMount
+  - step `12eef157`: calls DiskProvider.IsSpecialMount
 - 🟡 2 guesses, each because: one of 2: DiskProvider.GetAvailableSpace, DiskProvider.GetAvailableSpace; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 72: calls DiskProvider.GetAvailableSpace
-  - step 86: calls DiskProvider.GetAvailableSpace
+  - step `1373a0f9`: calls DiskProvider.GetAvailableSpace
+  - step `073e855b`: calls DiskProvider.GetAvailableSpace
 - 🟡 2 guesses, each because: one of 2: DiskProvider.GetTotalSize, DiskProvider.GetTotalSize; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 95: calls DiskProvider.GetTotalSize
-  - step 99: calls DiskProvider.GetTotalSize
-- 🟡 step 122: calls useSystemStatus: calls a value taken from useSystemStatus's result; what it runs isn't known, so useSystemStatus stands for it
+  - step `ace5bcfa`: calls DiskProvider.GetTotalSize
+  - step `b1a413ec`: calls DiskProvider.GetTotalSize
+- 🟡 step `54440338`: calls useSystemStatus: calls a value taken from useSystemStatus's result; what it runs isn't known, so useSystemStatus stands for it
 
 ## Checks
 
@@ -41,138 +41,137 @@
 
 ## Steps
 
-- 1. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Status.tsx:13`)
-- 2. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Status.tsx:15`)
-- 3. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Status.tsx:15`)
-- 4. shows Health (`frontend/src/System/Status/Status.tsx:16`)
-  - 5. runs on open: useHealth (first render, then every render) (`frontend/src/System/Status/Health/Health.tsx:43`)
-    - 6. calls GET {base}/api/v5/health (`frontend/src/System/Status/Health/useHealth.ts:5`)
-      - 7. runs HealthController.GetHealth (`src/Sonarr.Api.V5/Health/HealthController.cs:38`)
-        - 8. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-          - steps 9–18: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 9 here
-        - 19. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Health/HealthController.cs:40`)
-        - 20. calls HealthResourceMapper.ToResource (`src/Sonarr.Api.V5/Health/HealthController.cs:40`)
-        - 21. calls HealthCheckService.Results (`src/Sonarr.Api.V5/Health/HealthController.cs:40`)
-  - 22. runs on open: useTestAllIndexers (first render, then every render) (`frontend/src/System/Status/Health/Health.tsx:45`)
-    - 23. declares POST {base}/api/v5/indexer/testall, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/Indexers/useIndexers.ts:208`)
-    - 24. calls getProviderTestAllResults (`frontend/src/Settings/Indexers/useIndexers.ts:220`)
-  - 25. runs on open: useTestAllDownloadClients (first render, then every render) (`frontend/src/System/Status/Health/Health.tsx:47`)
-    - 26. declares POST {base}/api/v5/downloadclient/testall, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:219`)
-    - 27. calls getProviderTestAllResults — as in step 24 (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:231`)
-  - 28. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:63`)
-  - 29. calls translate, only if `isFetched && !healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:75`)
-  - 30. calls titleCase, only if `healthIssues` — ends: hub, titleCase: shared code used by 12 places (`frontend/src/System/Status/Health/Health.tsx:107`)
-  - 31. calls translate, only if `healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:117`)
-  - 32. calls translate, only if `healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:120`)
-  - 33. calls translate, only if `source === 'IndexerStatusCheck' ||
+- `5808f8a2` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Status.tsx:13`)
+- `a7237f19` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Status.tsx:15`)
+- `d48bec1c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Status.tsx:15`)
+- `3017e868` shows Health (`frontend/src/System/Status/Status.tsx:16`)
+  - `86149b3c` runs on open: useHealth (first render, then every render) (`frontend/src/System/Status/Health/Health.tsx:43`)
+    - `f73a8622` calls GET {base}/api/v5/health (`frontend/src/System/Status/Health/useHealth.ts:5`)
+      - `c9a950aa` runs HealthController.GetHealth (`src/Sonarr.Api.V5/Health/HealthController.cs:38`)
+        - `2b7d1606` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+          - the steps under `2b7d1606` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+        - `e583f084` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Health/HealthController.cs:40`)
+        - `7e3509e8` calls HealthResourceMapper.ToResource (`src/Sonarr.Api.V5/Health/HealthController.cs:40`)
+        - `09b56c72` calls HealthCheckService.Results (`src/Sonarr.Api.V5/Health/HealthController.cs:40`)
+  - `19904f05` runs on open: useTestAllIndexers (first render, then every render) (`frontend/src/System/Status/Health/Health.tsx:45`)
+    - `50867b00` declares POST {base}/api/v5/indexer/testall, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/Indexers/useIndexers.ts:208`)
+    - `6833ca9e` calls getProviderTestAllResults (`frontend/src/Settings/Indexers/useIndexers.ts:220`)
+  - `50595ba6` runs on open: useTestAllDownloadClients (first render, then every render) (`frontend/src/System/Status/Health/Health.tsx:47`)
+    - `4909fb18` declares POST {base}/api/v5/downloadclient/testall, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:219`)
+    - `33a02940` calls getProviderTestAllResults — as in step `6833ca9e` (`frontend/src/Settings/DownloadClients/DownloadClients/useDownloadClients.ts:231`)
+  - `175afeec` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:63`)
+  - `ab98737c` calls translate, only if `isFetched && !healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:75`)
+  - `535a0c27` calls titleCase, only if `healthIssues` — ends: hub, titleCase: shared code used by 12 places (`frontend/src/System/Status/Health/Health.tsx:107`)
+  - `1e85e949` calls translate, only if `healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:117`)
+  - `ede2469d` calls translate, only if `healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:120`)
+  - `cbd2e0ea` calls translate, only if `source === 'IndexerStatusCheck' ||
                       source === 'IndexerLongTermStatusCheck'` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:131`)
-  - 34. calls translate, only if `source === 'IndexerStatusCheck' ||
+  - `344f9dba` calls translate, only if `source === 'IndexerStatusCheck' ||
                       source === 'IndexerLongTermStatusCheck'` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:132`)
-  - 35. calls translate, only if `source === 'DownloadClientCheck' ||
+  - `489c418f` calls translate, only if `source === 'DownloadClientCheck' ||
                       source === 'DownloadClientStatusCheck'` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:142`)
-  - 36. calls translate, only if `source === 'DownloadClientCheck' ||
+  - `8764e116` calls translate, only if `source === 'DownloadClientCheck' ||
                       source === 'DownloadClientStatusCheck'` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:143`)
-  - 37. calls translate, only if `healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:157`)
-- 38. shows DiskSpace (`frontend/src/System/Status/Status.tsx:17`)
-  - 39. runs on open: useDiskSpace (first render, then every render) (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:41`)
-    - 40. calls GET {base}/api/v5/diskspace (`frontend/src/System/Status/DiskSpace/useDiskSpace.ts:5`)
-      - 41. runs DiskSpaceController.GetFreeSpace (`src/Sonarr.Api.V5/DiskSpace/DiskSpaceController.cs:21`)
-        - 42. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/DiskSpace/DiskSpaceController.cs:23`)
-        - 43. calls DiskSpaceService.GetFreeSpace (`src/Sonarr.Api.V5/DiskSpace/DiskSpaceController.cs:23`)
-          - 44. calls DiskSpaceService.GetSeriesRootPaths (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:38`)
-            - 45. calls SeriesService.GetAllSeriesPaths (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:55`)
-              - steps 46–48: the same in other flows, written once in [`part-0f6362cf74d3`](pieces/part-0f6362cf74d3.md), where step 1 is step 46 here
-            - 49. calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:56`)
-            - 50. calls IRootFolderService.GetBestRootFolderPath — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:57`)
-            - 51. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:59`)
-            - 52. calls DiskProviderBase.GetPathRoot 🟡 (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:60`)
-              - 53. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
-              - 54. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
-            - 55. calls DiskProvider.GetPathRoot 🟡 (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:60`)
-              - 56. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
-              - 57. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
-              - 58. calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:41`)
-              - 59. calls DiskProviderBase.GetPathRoot — as in step 52 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:43`)
-          - 60. calls DiskSpaceService.GetFixedDisksRootPaths (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:40`)
-            - 61. calls DiskProviderBase.GetMounts (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:66`)
-              - 62. calls DiskProviderBase.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-                - 63. calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:482`)
-              - 64. calls DiskProvider.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-                - 65. calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
-                - 66. calls DiskProviderBase.GetDriveInfoMounts — as in step 63 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
-                - 67. calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
-                  - 68. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
-              - 69. calls DiskProviderBase.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-              - 70. calls DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
-          - 71. calls DiskSpaceService.GetDiskSpace (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:42`)
-            - 72. calls DiskProvider.GetAvailableSpace 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:80`)
-              - 73. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
-              - 74. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
-              - 75. calls DiskProvider.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:41`)
-                - 76. calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
-                  - steps 77–80: the same in other flows, written once in [`part-f865125b3581`](pieces/part-f865125b3581.md), where step 1 is step 77 here
-                - 81. calls DiskProviderBase.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
-                  - 82. calls DiskProviderBase.GetAllMounts 🟡 — as in step 62 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:497`)
-                  - 83. calls DiskProvider.GetAllMounts 🟡 — as in step 64 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:497`)
-                  - 84. calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:499`)
-                  - 85. calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:500`)
-            - 86. calls DiskProvider.GetAvailableSpace 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:80`)
-              - 87. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
-              - 88. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
-              - 89. calls DiskProvider.GetPathRoot — as in step 55 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:50`)
-              - 90. calls DiskProviderBase.FolderExists — ends: hub, DiskProviderBase.FolderExists: shared code used by 55 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:52`)
-              - 91. calls DiskProvider.DriveFreeSpaceEx, only if `!FolderExists(root)` is false (an earlier guard) (`src/NzbDrone.Windows/Disk/DiskProvider.cs:57`)
-                - steps 92–94: the same in other flows, written once in [`part-6e52e32fda3b`](pieces/part-6e52e32fda3b.md), where step 1 is step 92 here
-            - 95. calls DiskProvider.GetTotalSize 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:81`)
-              - 96. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:234`)
-              - 97. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:234`)
-              - 98. calls DiskProvider.GetMount — as in step 75 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:236`)
-            - 99. calls DiskProvider.GetTotalSize 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:81`)
-              - 100. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:136`)
-              - 101. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:136`)
-              - 102. calls DiskProvider.GetPathRoot — as in step 55 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:138`)
-              - 103. calls DiskProviderBase.FolderExists — ends: hub, DiskProviderBase.FolderExists: shared code used by 55 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:140`)
-              - 104. calls DiskProvider.DriveTotalSizeEx, only if `!FolderExists(root)` is false (an earlier guard) (`src/NzbDrone.Windows/Disk/DiskProvider.cs:145`)
-                - 105. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:167`)
-                - 106. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:167`)
-                - 107. calls DiskProvider.GetDiskFreeSpaceEx — as in step 94 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:174`)
-            - 108. calls DiskProviderBase.GetVolumeLabel, only if `!freeSpace.HasValue || !totalSpace.HasValue` is false (an earlier guard) (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:95`)
-              - 109. calls DiskProviderBase.GetMounts — as in step 61 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:450`)
-              - 110. calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:450`)
-          - 111. calls DiskSpaceService.GetDiskSpace — as in step 71 (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:43`)
-  - 112. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:44`)
-  - 113. calls formatBytes, only if `isFetching` is false — ends: hub, formatBytes: shared code used by 28 places (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:71`)
-  - 114. calls formatBytes, only if `isFetching` is false — ends: hub, formatBytes: shared code used by 28 places (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:75`)
-- 115. shows About (`frontend/src/System/Status/Status.tsx:18`)
-  - 116. runs on open: useSystemStatus (first render, then every render) (`frontend/src/System/Status/About/About.tsx:13`)
-    - steps 117–120: the same in other flows, written once in [`part-253b8753f3e3`](pieces/part-253b8753f3e3.md), where step 1 is step 117 here
-  - 121. runs on open: useEffect (first render, then again when a dependency changes; again when refetch changes) (`frontend/src/System/Status/About/About.tsx:31`)
-    - 122. calls useSystemStatus 🟡 — as in step 116 (`frontend/src/System/Status/About/About.tsx:32`)
-  - 123. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:36`)
-  - 124. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:38`)
-  - 125. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:42`)
-  - 126. calls translate, only if `packageAuthor` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:46`)
-  - 127. calls translate, only if `isNetCore` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:60`)
-  - 128. calls translate, only if `isContainerized` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:66`)
-  - 129. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:70`)
-  - 130. calls titleCase — ends: hub, titleCase: shared code used by 12 places (`frontend/src/System/Status/About/About.tsx:71`)
-  - 131. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:75`)
-  - 132. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:80`)
-  - 133. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:85`)
-  - 134. calls titleCase — ends: hub, titleCase: shared code used by 12 places (`frontend/src/System/Status/About/About.tsx:89`)
-  - 135. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:89`)
-  - 136. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:92`)
+  - `86419eb8` calls translate, only if `healthIssues` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/Health/Health.tsx:157`)
+- `9bce5f28` shows DiskSpace (`frontend/src/System/Status/Status.tsx:17`)
+  - `8d13d3ce` runs on open: useDiskSpace (first render, then every render) (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:41`)
+    - `1092cc3a` calls GET {base}/api/v5/diskspace (`frontend/src/System/Status/DiskSpace/useDiskSpace.ts:5`)
+      - `96ae60a7` runs DiskSpaceController.GetFreeSpace (`src/Sonarr.Api.V5/DiskSpace/DiskSpaceController.cs:21`)
+        - `d4e0397d` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/DiskSpace/DiskSpaceController.cs:23`)
+        - `6c477412` calls DiskSpaceService.GetFreeSpace (`src/Sonarr.Api.V5/DiskSpace/DiskSpaceController.cs:23`)
+          - `24bdb0d2` calls DiskSpaceService.GetSeriesRootPaths (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:38`)
+            - `8a3d092b` calls SeriesService.GetAllSeriesPaths (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:55`)
+              - the steps under `8a3d092b` are the same in other flows, written once in [`part-dd8821f8`](pieces/part-dd8821f8.md)
+            - `ef994128` calls PathExtensions.IsPathValid — ends: hub, PathExtensions.IsPathValid: shared code used by 15 places (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:56`)
+            - `d6817d7a` calls IRootFolderService.GetBestRootFolderPath — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:57`)
+            - `8f4b2518` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:59`)
+            - `546103c6` calls DiskProviderBase.GetPathRoot 🟡 (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:60`)
+              - `7cb411f0` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
+              - `c73a2d74` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:390`)
+            - `edb9df4b` calls DiskProvider.GetPathRoot 🟡 (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:60`)
+              - `7b265ac4` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
+              - `2553af51` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:39`)
+              - `b0fe65c6` calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:41`)
+              - `9fe975b7` calls DiskProviderBase.GetPathRoot — as in step `546103c6` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:43`)
+          - `03e7fc61` calls DiskSpaceService.GetFixedDisksRootPaths (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:40`)
+            - `687bf16a` calls DiskProviderBase.GetMounts (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:66`)
+              - `e311ab88` calls DiskProviderBase.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+                - `7a4e7131` calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:482`)
+              - `1e9b7716` calls DiskProvider.GetAllMounts 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+                - `afe2675a` calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
+                - `4471e9ad` calls DiskProviderBase.GetDriveInfoMounts — as in step `7a4e7131` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
+                - `d8887931` calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
+                  - `6c532e9e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
+              - `5bc6edec` calls DiskProviderBase.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+              - `12eef157` calls DiskProvider.IsSpecialMount 🟡 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:477`)
+          - `a90dac96` calls DiskSpaceService.GetDiskSpace (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:42`)
+            - `1373a0f9` calls DiskProvider.GetAvailableSpace 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:80`)
+              - `70ba87ae` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
+              - `8565b164` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Mono/Disk/DiskProvider.cs:39`)
+              - `24ded778` calls DiskProvider.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:41`)
+                - `73aad2a0` calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
+                  - `995d936d` calls SymbolicLinkResolver.TryFollowFirstSymbolicLink, only if `for (var links = 0; links < 32; links++)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:34`)
+                    - the steps under `995d936d` are the same in other flows, written once in [`part-639cc289`](pieces/part-639cc289.md)
+                - `e71d4b4d` calls DiskProviderBase.GetMount (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
+                  - `a2e7292c` calls DiskProviderBase.GetAllMounts 🟡 — as in step `e311ab88` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:497`)
+                  - `fc026bd3` calls DiskProvider.GetAllMounts 🟡 — as in step `1e9b7716` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:497`)
+                  - `314db50a` calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:499`)
+                  - `6affc1f3` calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:500`)
+            - `073e855b` calls DiskProvider.GetAvailableSpace 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:80`)
+              - `ec021de9` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
+              - `d83ecf21` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:48`)
+              - `837fd66c` calls DiskProvider.GetPathRoot — as in step `edb9df4b` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:50`)
+              - `c306762d` calls DiskProviderBase.FolderExists — ends: hub, DiskProviderBase.FolderExists: shared code used by 55 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:52`)
+              - `e06bfc30` calls DiskProvider.DriveFreeSpaceEx, only if `!FolderExists(root)` is false (an earlier guard) (`src/NzbDrone.Windows/Disk/DiskProvider.cs:57`)
+                - the steps under `e06bfc30` are the same in other flows, written once in [`part-52ffc8e8`](pieces/part-52ffc8e8.md)
+            - `ace5bcfa` calls DiskProvider.GetTotalSize 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:81`)
+              - the steps under `ace5bcfa` are the same in other flows, written once in [`part-e254a1b5`](pieces/part-e254a1b5.md)
+            - `b1a413ec` calls DiskProvider.GetTotalSize 🟡, only if `foreach (var path in paths)` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:81`)
+              - `799d5a11` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:136`)
+              - `834ff34a` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:136`)
+              - `79b548e6` calls DiskProvider.GetPathRoot — as in step `edb9df4b` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:138`)
+              - `bc20eeb9` calls DiskProviderBase.FolderExists — ends: hub, DiskProviderBase.FolderExists: shared code used by 55 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:140`)
+              - `adb14b32` calls DiskProvider.DriveTotalSizeEx, only if `!FolderExists(root)` is false (an earlier guard) (`src/NzbDrone.Windows/Disk/DiskProvider.cs:145`)
+                - `d1c637b2` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:167`)
+                - `1f08c255` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:167`)
+                - `c0f9ace1` calls DiskProvider.GetDiskFreeSpaceEx — as in step `ce4e4710` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:174`)
+            - `4d85ba17` calls DiskProviderBase.GetVolumeLabel, only if `!freeSpace.HasValue || !totalSpace.HasValue` is false (an earlier guard) (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:95`)
+              - `9142c795` calls DiskProviderBase.GetMounts — as in step `687bf16a` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:450`)
+              - `7d4260e8` calls PathExtensions.PathEquals — ends: hub, PathExtensions.PathEquals: shared code used by 28 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:450`)
+          - `8d4d66ab` calls DiskSpaceService.GetDiskSpace — as in step `a90dac96` (`src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:43`)
+  - `1bf56973` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:44`)
+  - `dfb29439` calls formatBytes, only if `isFetching` is false — ends: hub, formatBytes: shared code used by 28 places (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:71`)
+  - `f48af93d` calls formatBytes, only if `isFetching` is false — ends: hub, formatBytes: shared code used by 28 places (`frontend/src/System/Status/DiskSpace/DiskSpace.tsx:75`)
+- `7a6f9b8c` shows About (`frontend/src/System/Status/Status.tsx:18`)
+  - `41297fed` runs on open: useSystemStatus (first render, then every render) (`frontend/src/System/Status/About/About.tsx:13`)
+    - the steps under `41297fed` are the same in other flows, written once in [`part-4db05959`](pieces/part-4db05959.md)
+  - `5bbd63dc` runs on open: useEffect (first render, then again when a dependency changes; again when refetch changes) (`frontend/src/System/Status/About/About.tsx:31`)
+    - `54440338` calls useSystemStatus 🟡 — as in step `41297fed` (`frontend/src/System/Status/About/About.tsx:32`)
+  - `df729bb0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:36`)
+  - `c77a5809` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:38`)
+  - `c05f728a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:42`)
+  - `7b47f9f6` calls translate, only if `packageAuthor` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:46`)
+  - `23989a90` calls translate, only if `isNetCore` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:60`)
+  - `cad21a29` calls translate, only if `isContainerized` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:66`)
+  - `28de872a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:70`)
+  - `12c81f04` calls titleCase — ends: hub, titleCase: shared code used by 12 places (`frontend/src/System/Status/About/About.tsx:71`)
+  - `5b4168a1` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:75`)
+  - `475ec9cd` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:80`)
+  - `f82d1650` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:85`)
+  - `f0f45192` calls titleCase — ends: hub, titleCase: shared code used by 12 places (`frontend/src/System/Status/About/About.tsx:89`)
+  - `d607f7cb` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:89`)
+  - `8e028ed0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Status/About/About.tsx:92`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 10 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 10 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 16 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Handled errors
 
-- throws DirectoryNotFoundException, in step 86 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:97`
-- throws DirectoryNotFoundException, in step 99 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`), caught by `src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:97`
+- throws DirectoryNotFoundException, in step `073e855b` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:97`
+- throws DirectoryNotFoundException, in step `b1a413ec` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`), caught by `src/NzbDrone.Core/DiskSpace/DiskSpaceService.cs:97`
 
 ## Scenarios
 
@@ -211,8 +210,6 @@
 - Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Windows/Disk/DiskProvider.cs:48) → [`shared-ensure-that`](shared-ensure-that.md)
 - Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Windows/Disk/DiskProvider.cs:48) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
 - Stops here: shared code used by 55 places; DiskProviderBase.FolderExists's own walk continues it (src/NzbDrone.Windows/Disk/DiskProvider.cs:52) → [`shared-diskproviderbase-folderexists`](shared-diskproviderbase-folderexists.md)
-- Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Mono/Disk/DiskProvider.cs:234) → [`shared-ensure-that`](shared-ensure-that.md)
-- Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Mono/Disk/DiskProvider.cs:234) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
 - Stops here: shared code used by 62 places; Ensure.That's own walk continues it (src/NzbDrone.Windows/Disk/DiskProvider.cs:136) → [`shared-ensure-that`](shared-ensure-that.md)
 - Stops here: shared code used by 40 places; EnsureStringExtensions.IsValidPath's own walk continues it (src/NzbDrone.Windows/Disk/DiskProvider.cs:136) → [`shared-ensurestringextensions-isvalidpath`](shared-ensurestringextensions-isvalidpath.md)
 - Stops here: shared code used by 55 places; DiskProviderBase.FolderExists's own walk continues it (src/NzbDrone.Windows/Disk/DiskProvider.cs:140) → [`shared-diskproviderbase-folderexists`](shared-diskproviderbase-folderexists.md)

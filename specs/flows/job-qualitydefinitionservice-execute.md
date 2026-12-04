@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. reads QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:117`)
-- 2. saves QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:128`)
-- 3. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:130`)
+- `3ed2c135` reads QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:117`)
+- `cdb7b3bb` saves QualityDefinitions — ends: database, QualityDefinitions (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:128`)
+- `0b6e3a38` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Qualities/QualityDefinitionService.cs:130`)
 
 ## Scenarios
 

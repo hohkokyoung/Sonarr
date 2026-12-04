@@ -21,31 +21,31 @@
   "links": [
     {
       "ref": "0cfa5aedad10",
-      "step": 1
+      "step": "b8e41f46"
     },
     {
       "ref": "42f60603445a",
-      "step": 2
+      "step": "dfcffbf6"
     },
     {
       "ref": "906faf71d12a",
-      "step": 3
+      "step": "58194d0b"
     },
     {
       "ref": "e4162fee7605",
-      "step": 4
+      "step": "ab50b94e"
     },
     {
       "ref": "8705390a7770",
-      "step": 5
+      "step": "66ba6b67"
     },
     {
       "ref": "ca442982fc18",
-      "step": 6
+      "step": "87469800"
     },
     {
       "ref": "4d9d92e7e102",
-      "step": 7
+      "step": "772718a2"
     }
   ],
   "name": "PushcutProxy.SendNotification",
@@ -92,43 +92,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b8e41f46",
       "ref": "4ad39bb98c8d"
     },
     {
-      "n": 2,
+      "id": "dfcffbf6",
       "ref": "409993fbdfa0"
     },
     {
-      "n": 3,
+      "id": "58194d0b",
       "ref": "36966daa05fd"
     },
     {
-      "n": 4,
+      "id": "ab50b94e",
       "ref": "e5bd8f2eb177"
     },
     {
-      "n": 5,
+      "id": "66ba6b67",
       "ref": "92c5162a9ece"
     },
     {
-      "n": 6,
+      "id": "87469800",
       "ref": "b74d0f555b8a"
     },
     {
-      "n": 7,
+      "id": "772718a2",
       "ref": "ee65856a3e3d"
     },
     {
-      "n": 8,
+      "id": "d9135726",
       "ref": "3c22fd6c5ab1"
     }
   ],
   "unknowns": [
     {
       "ref": "8283765a340e",
-      "step": 8
+      "step": "d9135726"
     }
   ],
-  "version": 8
+  "version": 9
 }

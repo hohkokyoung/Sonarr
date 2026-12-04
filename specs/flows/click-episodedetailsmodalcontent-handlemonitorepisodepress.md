@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Link onPress (frontend/src/Episode/EpisodeDetailsModalContent.tsx:164)
 - **Inputs:** EpisodesMonitoredResource.EpisodeIds, EpisodesMonitoredResource.Monitored
-- **Shared steps:** 2–103 in [`part-890aac7b3fc7`](pieces/part-890aac7b3fc7.md); each part lists their guesses and links too
+- **Shared steps:** under `755d38dd` in [`part-5eef03ee`](pieces/part-5eef03ee.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useToggleEpisodesMonitored: calls a value taken from useToggleEpisodesMonitored's result; what it runs isn't known, so useToggleEpisodesMonitored stands for it
+- 🟡 step `755d38dd`: calls useToggleEpisodesMonitored: calls a value taken from useToggleEpisodesMonitored's result; what it runs isn't known, so useToggleEpisodesMonitored stands for it
 
 ## Checks
 
@@ -23,14 +23,14 @@
 
 ## Steps
 
-- 1. calls useToggleEpisodesMonitored 🟡 (`frontend/src/Episode/EpisodeDetailsModalContent.tsx:105`)
-  - steps 2–103: the same in other flows, written once in [`part-890aac7b3fc7`](pieces/part-890aac7b3fc7.md), where step 1 is step 2 here
+- `755d38dd` calls useToggleEpisodesMonitored 🟡 (`frontend/src/Episode/EpisodeDetailsModalContent.tsx:105`)
+  - the steps under `755d38dd` are the same in other flows, written once in [`part-5eef03ee`](pieces/part-5eef03ee.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

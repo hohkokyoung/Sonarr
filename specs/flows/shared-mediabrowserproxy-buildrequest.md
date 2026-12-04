@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls MediaBrowserProxy.GetUrl (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:166`)
-- 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:167`)
+- `714d6591` calls MediaBrowserProxy.GetUrl (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:166`)
+- `bb2d66b8` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:167`)
 
 ## Scenarios
 

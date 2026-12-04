@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "e0bdf1b85064",
-      "step": 1
+      "step": "c29dfa24"
     },
     {
       "ref": "e0bdf1b85064",
-      "step": 2
+      "step": "7f11af02"
     },
     {
       "ref": "aeeb1f5cdbcd",
-      "step": 3
+      "step": "8a0080f6"
     },
     {
       "ref": "eb0a7142ffc7",
-      "step": 4
+      "step": "5b72cdfb"
     }
   ],
   "name": "UTorrentProxy.AddTorrentFromUrl",
@@ -56,22 +56,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c29dfa24",
       "ref": "ce03ddc7d3c6"
     },
     {
-      "n": 2,
+      "id": "7f11af02",
       "ref": "ce03ddc7d3c6"
     },
     {
-      "n": 3,
+      "id": "8a0080f6",
       "ref": "2c6ae9897b03"
     },
     {
-      "n": 4,
+      "id": "5b72cdfb",
       "ref": "f435f23fcdcb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

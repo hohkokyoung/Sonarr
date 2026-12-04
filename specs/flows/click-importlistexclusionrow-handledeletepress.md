@@ -7,12 +7,12 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusionRow.tsx:103)
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `da0d4468` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteImportListExclusion: calls a value taken from useDeleteImportListExclusion's result; what it runs isn't known, so useDeleteImportListExclusion stands for it
-- 🟡 step 2: calls DELETE {base}/api/v5/importlistexclusion/{*}: 2 endpoints fit (DELETE /api/v5/ImportListExclusion/bulk and DELETE /api/v5/ImportListExclusion/{id:int})
+- 🟡 step `d2ad6dd1`: calls useDeleteImportListExclusion: calls a value taken from useDeleteImportListExclusion's result; what it runs isn't known, so useDeleteImportListExclusion stands for it
+- 🟡 step `993a951c`: calls DELETE {base}/api/v5/importlistexclusion/{*}: 2 endpoints fit (DELETE /api/v5/ImportListExclusion/bulk and DELETE /api/v5/ImportListExclusion/{id:int})
 
 ## Checks
 
@@ -23,20 +23,20 @@
 
 ## Steps
 
-- 1. calls useDeleteImportListExclusion 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusionRow.tsx:65`)
-  - 2. calls DELETE {base}/api/v5/importlistexclusion/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:127`)
-    - 3. runs ImportListExclusionController.DeleteImportListExclusion (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:73`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls ImportListExclusionService.Delete (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:75`)
-        - 16. saves ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:42`)
-      - 17. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:77`)
+- `d2ad6dd1` calls useDeleteImportListExclusion 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusionRow.tsx:65`)
+  - `993a951c` calls DELETE {base}/api/v5/importlistexclusion/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:127`)
+    - `c0346d3b` runs ImportListExclusionController.DeleteImportListExclusion (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:73`)
+      - `da0d4468` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `da0d4468` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `b1f2bdfe` calls ImportListExclusionService.Delete (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:75`)
+        - `327b845c` saves ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:42`)
+      - `45566479` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:77`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

@@ -17,35 +17,35 @@
   "links": [
     {
       "ref": "c72b2e28ef1d",
-      "step": 1
+      "step": "0b855495"
     },
     {
       "ref": "b0b63891c5c5",
-      "step": 2
+      "step": "e1da41ee"
     },
     {
       "ref": "227166dcfc87",
-      "step": 3
+      "step": "030c34d2"
     },
     {
       "ref": "227166dcfc87",
-      "step": 4
+      "step": "d6587c98"
     },
     {
       "ref": "370a51b73a3c",
-      "step": 5
+      "step": "4374d37f"
     },
     {
       "ref": "afe61941501e",
-      "step": 6
+      "step": "e9efb51d"
     },
     {
       "ref": "92fac987751b",
-      "step": 7
+      "step": "c383b2a1"
     },
     {
       "ref": "3bb5660ca763",
-      "step": 8
+      "step": "aa05eaed"
     }
   ],
   "name": "SignalProxy.SendNotification",
@@ -72,47 +72,47 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0b855495",
       "ref": "c0261d6e36bf"
     },
     {
-      "n": 2,
+      "id": "e1da41ee",
       "ref": "b25966d193e6"
     },
     {
-      "n": 3,
+      "id": "030c34d2",
       "ref": "d217a655f8cf"
     },
     {
-      "n": 4,
+      "id": "d6587c98",
       "ref": "d217a655f8cf"
     },
     {
-      "n": 5,
+      "id": "4374d37f",
       "ref": "f7879e54b30c"
     },
     {
-      "n": 6,
+      "id": "e9efb51d",
       "ref": "4d5ae2e377f7"
     },
     {
-      "n": 7,
+      "id": "c383b2a1",
       "ref": "8d153267aaad"
     },
     {
-      "n": 8,
+      "id": "aa05eaed",
       "ref": "16514f89eaa0"
     },
     {
-      "n": 9,
+      "id": "38d1251f",
       "ref": "b93a96018e74"
     }
   ],
   "unknowns": [
     {
       "ref": "b933e71531bc",
-      "step": 9
+      "step": "38d1251f"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -6,36 +6,36 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:97`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 10–35 in [`part-28558adaef20`](pieces/part-28558adaef20.md); each part lists their guesses and links too
+- **Shared steps:** under `82d68c5d` in [`part-09357197`](pieces/part-09357197.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 29: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
 
 ## Steps
 
-- 1. calls Flood.HandleTags (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:99`)
-  - 2. calls Quality.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:61`)
-  - 3. calls Language.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:64`)
-  - 4. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:84`)
-- 5. calls FloodProxy.AddTorrentByUrl (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:99`)
-  - 6. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-  - 7. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-  - 8. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-  - 9. calls FloodProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
-    - steps 10–35: the same in other flows, written once in [`part-28558adaef20`](pieces/part-28558adaef20.md), where step 1 is step 10 here
-  - 36. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
-  - 37. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
-  - 38. calls FloodProxy.HandleRequest — as in step 27 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:165`)
+- `30ed6cef` calls Flood.HandleTags (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:99`)
+  - `09cd6b53` calls Quality.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:61`)
+  - `6928760a` calls Language.ToString, only if `additionalTag` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:64`)
+  - `5a6054a4` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:84`)
+- `d46108dd` calls FloodProxy.AddTorrentByUrl (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:99`)
+  - `804cafe3` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+  - `343ddeba` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+  - `6924ab00` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+  - `82d68c5d` calls FloodProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:145`)
+    - the steps under `82d68c5d` are the same in other flows, written once in [`part-09357197`](pieces/part-09357197.md)
+  - `4cc7ad5c` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
+  - `d52ddd6d` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:163`)
+  - `1f066c3f` calls FloodProxy.HandleRequest — as in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:165`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `additionalTag`, in step 1 (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:79`)
+- throws DownloadClientException, only if `additionalTag`, in step `30ed6cef` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:79`)
 - throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 27 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
 - throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 27 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
-- throws DownloadClientException, only if ``, in step 27 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
+- throws DownloadClientException, only if ``, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
 
 ## Scenarios
 

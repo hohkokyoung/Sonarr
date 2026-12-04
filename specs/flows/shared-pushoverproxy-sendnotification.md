@@ -9,31 +9,31 @@
 
 ## Can't be followed
 
-- ❓ step 21: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79`)
+- ❓ step `de7dc95c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:38`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:40`)
-- 3. calls PushoverProxy.HexStringToBytes, only if `encrypted` (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:44`)
-- 4. calls PushoverProxy.EncryptField, only if `encrypted` (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:45`)
-  - 5. calls PushoverProxy.GzipCompress (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:102`)
-- 6. calls PushoverProxy.EncryptField, only if `encrypted` — as in step 4 (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:46`)
-- 7. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
-- 8. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
-- 9. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
-- 10. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
-- 11. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
-- 12. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
-- 13. calls HttpRequestBuilder.AddFormParameter, only if `encrypted` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:58`)
-- 14. calls HttpRequestBuilder.AddFormParameter, only if `(PushoverPriority)settings.Priority == PushoverPriority.Emergency` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:63`)
-- 15. calls HttpRequestBuilder.AddFormParameter, only if `(PushoverPriority)settings.Priority == PushoverPriority.Emergency` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:64`)
-- 16. calls HttpRequestBuilder.AddFormParameter, only if `settings.Ttl > 0` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:69`)
-- 17. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:72`)
-- 18. calls HttpRequestBuilder.AddFormParameter, only if `!settings.Sound.IsNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:74`)
-- 19. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:77`)
-- 20. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79`)
-- 21. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79`)
+- `4245c84b` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:38`)
+- `5b5ca3d9` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:40`)
+- `43d2bc44` calls PushoverProxy.HexStringToBytes, only if `encrypted` (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:44`)
+- `c373113c` calls PushoverProxy.EncryptField, only if `encrypted` (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:45`)
+  - `123d5fa9` calls PushoverProxy.GzipCompress (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:102`)
+- `40e05c9a` calls PushoverProxy.EncryptField, only if `encrypted` — as in step `c373113c` (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:46`)
+- `db79b3a8` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
+- `b8e5ab36` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
+- `35bd7a64` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
+- `5b13656f` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
+- `f0691d3b` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
+- `9b42b953` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:49`)
+- `f7ec46e2` calls HttpRequestBuilder.AddFormParameter, only if `encrypted` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:58`)
+- `6c804a32` calls HttpRequestBuilder.AddFormParameter, only if `(PushoverPriority)settings.Priority == PushoverPriority.Emergency` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:63`)
+- `8a70d750` calls HttpRequestBuilder.AddFormParameter, only if `(PushoverPriority)settings.Priority == PushoverPriority.Emergency` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:64`)
+- `dfbd6b4a` calls HttpRequestBuilder.AddFormParameter, only if `settings.Ttl > 0` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:69`)
+- `ca3eeec6` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:72`)
+- `44c9b6b4` calls HttpRequestBuilder.AddFormParameter, only if `!settings.Sound.IsNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:74`)
+- `8c28327a` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:77`)
+- `f2db0111` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79`)
+- `de7dc95c` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushover/PushoverProxy.cs:79`)
 
 ## Scenarios
 

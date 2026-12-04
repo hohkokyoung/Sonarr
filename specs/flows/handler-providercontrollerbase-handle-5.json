@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "76711905c76e",
-      "step": 1
+      "step": "10117b0f"
     }
   ],
   "name": "ProviderControllerBase.Handle on NzbDrone.Core.ThingiProvider.Events.ProviderDeletedEvent<TProvider>",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "10117b0f",
       "ref": "36231ccd1160"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

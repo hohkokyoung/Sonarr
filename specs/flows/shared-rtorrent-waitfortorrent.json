@@ -16,7 +16,7 @@
   "handled": [
     {
       "ref": "267d55c04896",
-      "step": 2
+      "step": "69aea1a9"
     }
   ],
   "home": "src/NzbDrone.Core/Download/Clients/rTorrent",
@@ -26,19 +26,19 @@
   "links": [
     {
       "ref": "2055f6be0f8f",
-      "step": 3
+      "step": "8ac72684"
     },
     {
       "ref": "b888e23fe537",
-      "step": 4
+      "step": "d0d51d77"
     },
     {
       "ref": "25bb312a63f3",
-      "step": 8
+      "step": "2c560aa2"
     },
     {
       "ref": "e7294fbc3be7",
-      "step": 13
+      "step": "94089baa"
     }
   ],
   "name": "RTorrent.WaitForTorrent",
@@ -65,75 +65,75 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7a4cc96c",
       "ref": "461190dc9cd6"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "7a4cc96c",
+      "id": "69aea1a9",
       "ref": "c1c87772fb04"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "69aea1a9",
+      "id": "8ac72684",
       "ref": "d71432baf60c"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "69aea1a9",
+      "id": "d0d51d77",
       "ref": "cc6b7eb3d5e9"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "69aea1a9",
+      "id": "f84a7539",
       "ref": "1115b09a2ea2"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "f84a7539",
+      "id": "133cbf56",
       "ref": "5c56abbd63db"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "133cbf56",
+      "id": "22b636b2",
       "ref": "3618c2a8e629"
     },
     {
-      "from": 2,
-      "n": 8,
+      "from": "69aea1a9",
+      "id": "2c560aa2",
       "ref": "4bfcf1e96ee9"
     },
     {
-      "from": 2,
-      "n": 9,
+      "from": "69aea1a9",
+      "id": "91395662",
       "ref": "9d4ab4e5e733"
     },
     {
-      "from": 1,
-      "n": 10,
+      "from": "7a4cc96c",
+      "id": "3cf69104",
       "ref": "ebfeae0887fc"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "3cf69104",
+      "id": "16683e41",
       "ref": "ac97ae17090c"
     },
     {
-      "from": 11,
-      "n": 12,
+      "from": "16683e41",
+      "id": "be965642",
       "ref": "791782b327d1"
     },
     {
-      "from": 1,
-      "n": 13,
+      "from": "7a4cc96c",
+      "id": "94089baa",
       "ref": "7a670b0103aa"
     }
   ],
   "unknowns": [
     {
       "ref": "1fd525a745fe",
-      "step": 9
+      "step": "91395662"
     }
   ],
-  "version": 8
+  "version": 9
 }

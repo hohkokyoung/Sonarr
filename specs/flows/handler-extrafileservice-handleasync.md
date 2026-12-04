@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls ExtraFileRepository.DeleteForSeriesIds (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:101`)
-  - 2. calls BasicRepository.Delete — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:30`)
+- `e3004776` calls ExtraFileRepository.DeleteForSeriesIds (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:101`)
+  - `a8670a69` calls BasicRepository.Delete — ends: hub, BasicRepository.Delete: shared code used by 15 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:30`)
 
 ## Scenarios
 

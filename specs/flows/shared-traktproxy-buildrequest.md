@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:87`)
-- 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:87`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:96`)
+- `1195932f` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:87`)
+- `8b916181` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:87`)
+- `47b515e8` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:96`)
 
 ## Scenarios
 

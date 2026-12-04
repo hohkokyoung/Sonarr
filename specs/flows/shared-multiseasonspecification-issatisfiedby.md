@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsMultiSeason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:23`)
-- 2. calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:26`)
+- `fa6696bb` calls DownloadSpecDecision.Reject, only if `subject.ParsedEpisodeInfo.IsMultiSeason` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:23`)
+- `ae9e2eec` calls DownloadSpecDecision.Accept, only if `subject.ParsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/MultiSeasonSpecification.cs:26`)
 
 ## Scenarios
 

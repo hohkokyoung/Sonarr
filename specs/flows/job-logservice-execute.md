@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. saves Logs — ends: database, Logs (`src/NzbDrone.Core/Instrumentation/LogService.cs:28`)
+- `39db2850` saves Logs — ends: database, Logs (`src/NzbDrone.Core/Instrumentation/LogService.cs:28`)
 
 ## Scenarios
 

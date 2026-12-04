@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "ea520a8e2506",
-      "step": 2
+      "step": "d4b81269"
     },
     {
       "ref": "65a8ecf82b15",
-      "step": 3
+      "step": "0a817263"
     }
   ],
   "name": "ExceptionExtensions.WithData",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cd01aab9",
       "ref": "6452b31ff45c"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "cd01aab9",
+      "id": "d4b81269",
       "ref": "0c609c047f4c"
     },
     {
-      "n": 3,
+      "id": "0a817263",
       "ref": "9186cfe9d404"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

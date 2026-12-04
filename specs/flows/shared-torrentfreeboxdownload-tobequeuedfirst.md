@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:224`)
-- 2. calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:225`)
+- `5f26ea76` calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:224`)
+- `24d5d3d3` calls RemoteEpisode.IsRecentEpisode — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:225`)
 
 ## Scenarios
 

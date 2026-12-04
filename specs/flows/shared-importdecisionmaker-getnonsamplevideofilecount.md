@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:207`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–31 in [`part-a2d279fec21d`](pieces/part-a2d279fec21d.md); each part lists their guesses and links too
+- **Shared steps:** under `8f54306e` in [`part-407c955d`](pieces/part-407c955d.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,12 +14,12 @@
 
 ## Steps
 
-- 1. calls DetectSample.IsSample (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:216`)
-  - steps 2–31: the same in other flows, written once in [`part-a2d279fec21d`](pieces/part-a2d279fec21d.md), where step 1 is step 2 here
+- `8f54306e` calls DetectSample.IsSample (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportDecisionMaker.cs:216`)
+  - the steps under `8f54306e` are the same in other flows, written once in [`part-407c955d`](pieces/part-407c955d.md)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 4 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `5caf358c` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Scenarios
 

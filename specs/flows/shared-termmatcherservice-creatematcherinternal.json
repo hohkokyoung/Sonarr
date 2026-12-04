@@ -10,7 +10,7 @@
   "exits": [
     {
       "ref": "36fb19afa01f",
-      "step": 3
+      "step": "1d7f6872"
     }
   ],
   "guesses": [],
@@ -70,20 +70,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "fc8bd074",
       "ref": "d301e5ea29d7"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "fc8bd074",
+      "id": "7533e86e",
       "ref": "5ae7acb3d53e"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "7533e86e",
+      "id": "1d7f6872",
       "ref": "cd215e0692a6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

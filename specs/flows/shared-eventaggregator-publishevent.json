@@ -11,15 +11,15 @@
   "guesses": [
     {
       "ref": "48da45c7550c",
-      "step": 5
+      "step": "a5156d3b"
     },
     {
       "ref": "b220bf9e1820",
-      "step": 7
+      "step": "05997927"
     },
     {
       "ref": "b220bf9e1820",
-      "step": 9
+      "step": "6184f1de"
     }
   ],
   "handled": [],
@@ -30,11 +30,11 @@
   "links": [
     {
       "ref": "0d19ffbf83e9",
-      "step": 1
+      "step": "edd21f51"
     },
     {
       "ref": "95ce656932e6",
-      "step": 2
+      "step": "2a21ad98"
     }
   ],
   "name": "EventAggregator.PublishEvent",
@@ -61,43 +61,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "edd21f51",
       "ref": "b6db761324ee"
     },
     {
-      "n": 2,
+      "id": "2a21ad98",
       "ref": "06a72ffb40eb"
     },
     {
-      "n": 3,
+      "id": "ae50635b",
       "ref": "24a9679186d0"
     },
     {
-      "n": 4,
+      "id": "9dae225b",
       "ref": "5a02d0b5a280"
     },
     {
-      "n": 5,
+      "id": "a5156d3b",
       "ref": "7fd468d18edf"
     },
     {
-      "n": 6,
+      "id": "21e0f9ab",
       "ref": "4a8b45e52580"
     },
     {
-      "n": 7,
+      "id": "05997927",
       "ref": "686ead194d84"
     },
     {
-      "n": 8,
+      "id": "9d433a02",
       "ref": "5c29530c1532",
-      "sameAs": 6
+      "sameAs": "21e0f9ab"
     },
     {
-      "n": 9,
+      "id": "6184f1de",
       "ref": "64ebeb46ae27"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

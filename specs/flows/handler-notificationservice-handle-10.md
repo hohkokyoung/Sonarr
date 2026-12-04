@@ -7,44 +7,44 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesAddCompletedEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:432`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesAddCompletedEvent
-- **Shared steps:** 14–18 in [`part-8533df24ba75`](pieces/part-8533df24ba75.md), 30–40 in [`part-980a538dbbad`](pieces/part-980a538dbbad.md), 55–74 in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), 83–97 in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), 122–126 in [`part-19acda055128`](pieces/part-19acda055128.md), 133–145 in [`part-9b35e7b4542a`](pieces/part-9b35e7b4542a.md), 148–156 in [`part-a73202fa26bb`](pieces/part-a73202fa26bb.md); each part lists their guesses and links too
+- **Shared steps:** under `3b7c1d0a` in [`part-f4bccbcf`](pieces/part-f4bccbcf.md), under `e6b5fb0f` in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md), under `d9069113` in [`part-80df6d1b`](pieces/part-80df6d1b.md), under `528dc63a` in [`part-f4d25e17`](pieces/part-f4d25e17.md), under `f6e67294` in [`part-2f64360c`](pieces/part-2f64360c.md), under `f0495a9b` in [`part-b9497fa6`](pieces/part-b9497fa6.md), under `43edadb1` in [`part-f1c3706f`](pieces/part-f1c3706f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 26 guesses, each because: one of 26: NotificationBase.OnSeriesAdd, Apprise.OnSeriesAdd, CustomScript.OnSeriesAdd, Discord.OnSeriesAdd, Email.OnSeriesAdd, MediaBrowser.OnSeriesAdd, Gotify.OnSeriesAdd, Join.OnSeriesAdd, MailGun.OnSeriesAdd, Notifiarr.OnSeriesAdd, Ntfy.OnSeriesAdd, PlexServer.OnSeriesAdd, Prowl.OnSeriesAdd, PushBullet.OnSeriesAdd, Pushcut.OnSeriesAdd, Pushover.OnSeriesAdd, SendGrid.OnSeriesAdd, Signal.OnSeriesAdd, Simplepush.OnSeriesAdd, Slack.OnSeriesAdd, SynologyIndexer.OnSeriesAdd, Telegram.OnSeriesAdd, Trakt.OnSeriesAdd, Twitter.OnSeriesAdd, Webhook.OnSeriesAdd, Xbmc.OnSeriesAdd; which one runs depends on the INotification the call is made on at run time
-  - step 7: calls NotificationBase.OnSeriesAdd
-  - step 8: calls Apprise.OnSeriesAdd
-  - step 11: calls CustomScript.OnSeriesAdd
-  - step 20: calls Discord.OnSeriesAdd
-  - step 26: calls Email.OnSeriesAdd
-  - step 28: calls MediaBrowser.OnSeriesAdd
-  - step 44: calls Gotify.OnSeriesAdd
-  - step 46: calls Join.OnSeriesAdd
-  - step 48: calls MailGun.OnSeriesAdd
-  - step 50: calls Notifiarr.OnSeriesAdd
-  - step 78: calls Ntfy.OnSeriesAdd
-  - step 80: calls PlexServer.OnSeriesAdd
-  - step 99: calls Prowl.OnSeriesAdd
-  - step 101: calls PushBullet.OnSeriesAdd
-  - step 103: calls Pushcut.OnSeriesAdd
-  - step 109: calls Pushover.OnSeriesAdd
-  - step 111: calls SendGrid.OnSeriesAdd
-  - step 113: calls Signal.OnSeriesAdd
-  - step 115: calls Simplepush.OnSeriesAdd
-  - step 117: calls Slack.OnSeriesAdd
-  - step 120: calls SynologyIndexer.OnSeriesAdd
-  - step 127: calls Telegram.OnSeriesAdd
-  - step 131: calls Trakt.OnSeriesAdd
-  - step 157: calls Twitter.OnSeriesAdd
-  - step 159: calls Webhook.OnSeriesAdd
-  - step 162: calls Xbmc.OnSeriesAdd
+  - step `9da0fd93`: calls NotificationBase.OnSeriesAdd
+  - step `d39e09e2`: calls Apprise.OnSeriesAdd
+  - step `9efcbdf4`: calls CustomScript.OnSeriesAdd
+  - step `73ef6474`: calls Discord.OnSeriesAdd
+  - step `7170ae65`: calls Email.OnSeriesAdd
+  - step `68adec8c`: calls MediaBrowser.OnSeriesAdd
+  - step `bde066c4`: calls Gotify.OnSeriesAdd
+  - step `0cfcf2b7`: calls Join.OnSeriesAdd
+  - step `c94c8125`: calls MailGun.OnSeriesAdd
+  - step `8588e539`: calls Notifiarr.OnSeriesAdd
+  - step `d468b211`: calls Ntfy.OnSeriesAdd
+  - step `a6ee90a5`: calls PlexServer.OnSeriesAdd
+  - step `0815d57b`: calls Prowl.OnSeriesAdd
+  - step `548deb46`: calls PushBullet.OnSeriesAdd
+  - step `19318055`: calls Pushcut.OnSeriesAdd
+  - step `639086b1`: calls Pushover.OnSeriesAdd
+  - step `7aa02946`: calls SendGrid.OnSeriesAdd
+  - step `f591c478`: calls Signal.OnSeriesAdd
+  - step `0001a5e4`: calls Simplepush.OnSeriesAdd
+  - step `50fa540c`: calls Slack.OnSeriesAdd
+  - step `034b5fe4`: calls SynologyIndexer.OnSeriesAdd
+  - step `89004e9c`: calls Telegram.OnSeriesAdd
+  - step `6552647c`: calls Trakt.OnSeriesAdd
+  - step `a155c9eb`: calls Twitter.OnSeriesAdd
+  - step `d23ed594`: calls Webhook.OnSeriesAdd
+  - step `5f501b80`: calls Xbmc.OnSeriesAdd
 
 ## Can't be followed
 
-- ❓ step 39: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
-- ❓ step 97: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
-- ❓ step 143: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
-- ❓ step 156: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `8d2db6da`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- ❓ step `dbed9f9a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108`)
 
 ## Checks
 
@@ -56,111 +56,105 @@
 
 ## Steps
 
-- 1. calls NotificationFactory.OnSeriesAddEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:441`)
-  - 2. calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:99`)
-  - 3. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:99`)
-  - 4. calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:102`)
-- 5. calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnSeriesAddEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:445`)
-  - 6. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
-- 7. calls NotificationBase.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-- 8. calls Apprise.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 9. calls Apprise.GetPosterUrl (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:45`)
-  - 10. calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:45`)
-- 11. calls CustomScript.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 12. calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:249`)
-  - 13. calls CustomScript.AddSeriesVariables (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:250`)
-    - steps 14–18: the same in other flows, written once in [`part-8533df24ba75`](pieces/part-8533df24ba75.md), where step 1 is step 14 here
-  - 19. calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:252`)
-- 20. calls Discord.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 21. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:395`)
-  - 22. calls Discord.GetLinksString (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:402`)
-    - 23. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:704`)
-  - 24. calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:421`)
-  - 25. calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:423`)
-- 26. calls Email.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 27. calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:64`)
-- 28. calls MediaBrowser.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 29. calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:79`)
-    - steps 30–40: the same in other flows, written once in [`part-980a538dbbad`](pieces/part-980a538dbbad.md), where step 1 is step 30 here
-  - 41. calls MediaBrowser.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:82`)
-    - 42. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:143`)
-      - 43. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28`)
-- 44. calls Gotify.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 45. calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:54`)
-- 46. calls Join.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 47. calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:42`)
-- 48. calls MailGun.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 49. calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:51`)
-- 50. calls Notifiarr.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 51. calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:55`)
-  - 52. calls WebhookBase.BuildOnSeriesAdd (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:55`)
-    - 53. calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:131`)
-      - 54. calls MediaCoverService.ConvertToLocalUrls, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:255`)
-        - steps 55–74: the same in other flows, written once in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), where step 1 is step 55 here
-      - 75. calls WebhookBase.GetTagLabels, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:257`)
-        - 76. calls TagRepository.GetTags, only if `series == null` is false (an earlier guard) — as in step 16 (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:267`)
-        - 77. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269`)
-- 78. calls Ntfy.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 79. calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:43`)
-- 80. calls PlexServer.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 81. calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:57`)
-    - 82. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:70`)
-      - steps 83–97: the same in other flows, written once in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), where step 1 is step 83 here
-    - 98. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` — as in step 42 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:75`)
-- 99. calls Prowl.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 100. calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:41`)
-- 101. calls PushBullet.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 102. calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:44`)
-- 103. calls Pushcut.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 104. calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:54`)
-  - 105. calls Pushcut.GetLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:54`)
-    - 106. calls NotificationMetadataLinkGenerator.GenerateLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:89`)
-      - 107. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var link in metadataLinks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/NotificationMetadataLinkGenerator.cs:22`)
-  - 108. calls Pushcut.GetPosterUrl (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:54`)
-- 109. calls Pushover.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 110. calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:41`)
-- 111. calls SendGrid.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 112. calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:47`)
-- 113. calls Signal.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 114. calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:41`)
-- 115. calls Simplepush.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 116. calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:41`)
-- 117. calls Slack.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 118. calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:120`)
-  - 119. calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:122`)
-- 120. calls SynologyIndexer.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 121. calls SynologyIndexerProxy.UpdateFolder, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:74`)
-    - steps 122–126: the same in other flows, written once in [`part-19acda055128`](pieces/part-19acda055128.md), where step 1 is step 122 here
-- 127. calls Telegram.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 128. calls Telegram.GetLinks (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:65`)
-    - 129. calls NotificationMetadataLinkGenerator.GenerateLinks — as in step 106 (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:123`)
-  - 130. calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:67`)
-- 131. calls Trakt.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 132. calls Trakt.RefreshTokenIfNecessary (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:58`)
-    - steps 133–145: the same in other flows, written once in [`part-9b35e7b4542a`](pieces/part-9b35e7b4542a.md), where step 1 is step 133 here
-  - 146. calls Trakt.AddSeriesToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:59`)
-    - 147. calls TraktProxy.AddToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:274`)
-      - steps 148–156: the same in other flows, written once in [`part-a73202fa26bb`](pieces/part-a73202fa26bb.md), where step 1 is step 148 here
-- 157. calls Twitter.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 158. calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:43`)
-- 159. calls Webhook.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 160. calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:53`)
-  - 161. calls WebhookBase.BuildOnSeriesAdd — as in step 52 (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:53`)
-- 162. calls Xbmc.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
-  - 163. calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:68`)
-  - 164. calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:69`)
-    - 165. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step 42 (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
-- 166. calls IProviderStatusServiceBase.RecordSuccess, only if `ShouldHandleSeries(notification.Definition, series)` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:448`)
-- 167. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:453`)
+- `6554ce87` calls NotificationFactory.OnSeriesAddEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:441`)
+  - `b0439ada` calls NotificationFactory.FilterBlockedNotifications, only if `filterBlockedNotifications` — ends: hub, NotificationFactory.FilterBlockedNotifications: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:99`)
+  - `1a4a4123` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:99`)
+  - `b78abfc3` calls ProviderFactory.GetAvailableProviders, only if `filterBlockedNotifications` is false (an earlier guard) — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:102`)
+- `3395a15b` calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnSeriesAddEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:445`)
+  - `c8a560c6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
+- `9da0fd93` calls NotificationBase.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+- `d39e09e2` calls Apprise.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `3fc395f1` calls Apprise.GetPosterUrl (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:45`)
+  - `2116e057` calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:45`)
+- `9efcbdf4` calls CustomScript.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `d6a7876d` calls CustomScript.AddInstanceVariables — ends: hub, CustomScript.AddInstanceVariables: shared code used by 11 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:249`)
+  - `3b7c1d0a` calls CustomScript.AddSeriesVariables (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:250`)
+    - the steps under `3b7c1d0a` are the same in other flows, written once in [`part-f4bccbcf`](pieces/part-f4bccbcf.md)
+  - `46173708` calls CustomScript.ExecuteScript — ends: hub, CustomScript.ExecuteScript: shared code used by 12 places (`src/NzbDrone.Core/Notifications/CustomScript/CustomScript.cs:252`)
+- `73ef6474` calls Discord.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `2e2c8d21` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:395`)
+  - `414d4263` calls Discord.GetLinksString (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:402`)
+    - `320de395` calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:704`)
+  - `ed794e58` calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:421`)
+  - `e068aa27` calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:423`)
+- `7170ae65` calls Email.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `bfbc9b59` calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:64`)
+- `68adec8c` calls MediaBrowser.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `e6b5fb0f` calls MediaBrowserService.Notify, only if `Settings.Notify` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:79`)
+    - the steps under `e6b5fb0f` are the same in other flows, written once in [`part-c7fcb6ec`](pieces/part-c7fcb6ec.md)
+  - `bf90615f` calls MediaBrowser.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:82`)
+    - `2a77c923` calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowser.cs:143`)
+      - `e34bd7d8` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Notifications/MediaServerUpdateQueue.cs:28`)
+- `bde066c4` calls Gotify.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `42d5bc42` calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:54`)
+- `0cfcf2b7` calls Join.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `d5cbd762` calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:42`)
+- `c94c8125` calls MailGun.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `a68952e6` calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:51`)
+- `8588e539` calls Notifiarr.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `a90d9ad2` calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:55`)
+  - `ca6abf24` calls WebhookBase.BuildOnSeriesAdd (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:55`)
+    - `d9069113` calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:131`)
+      - the steps under `d9069113` are the same in other flows, written once in [`part-80df6d1b`](pieces/part-80df6d1b.md)
+- `d468b211` calls Ntfy.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `0032b70a` calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:43`)
+- `a6ee90a5` calls PlexServer.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `528dc63a` calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:57`)
+    - the steps under `528dc63a` are the same in other flows, written once in [`part-f4d25e17`](pieces/part-f4d25e17.md)
+- `0815d57b` calls Prowl.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `8a2aa2be` calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:41`)
+- `548deb46` calls PushBullet.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `51f9adc2` calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:44`)
+- `19318055` calls Pushcut.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `925d845b` calls IPushcutProxy.SendNotification — ends: hub, IPushcutProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:54`)
+  - `b8820839` calls Pushcut.GetLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:54`)
+    - `bb3857d2` calls NotificationMetadataLinkGenerator.GenerateLinks (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:89`)
+      - `bf91500a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var link in metadataLinks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/NotificationMetadataLinkGenerator.cs:22`)
+  - `a2e1fd91` calls Pushcut.GetPosterUrl (`src/NzbDrone.Core/Notifications/Pushcut/Pushcut.cs:54`)
+- `639086b1` calls Pushover.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `650d5de8` calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:41`)
+- `7aa02946` calls SendGrid.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `4058cce2` calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:47`)
+- `f591c478` calls Signal.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `ca4bb506` calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:41`)
+- `0001a5e4` calls Simplepush.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `525c3adc` calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:41`)
+- `50fa540c` calls Slack.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `1ead7eae` calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:120`)
+  - `5dd07afa` calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:122`)
+- `034b5fe4` calls SynologyIndexer.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `f6e67294` calls SynologyIndexerProxy.UpdateFolder, only if `Settings.UpdateLibrary` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexer.cs:74`)
+    - the steps under `f6e67294` are the same in other flows, written once in [`part-2f64360c`](pieces/part-2f64360c.md)
+- `89004e9c` calls Telegram.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `08e04312` calls Telegram.GetLinks (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:65`)
+    - `1dff9693` calls NotificationMetadataLinkGenerator.GenerateLinks — as in step `bb3857d2` (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:123`)
+  - `2bdf9bcb` calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:67`)
+- `6552647c` calls Trakt.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `f0495a9b` calls Trakt.RefreshTokenIfNecessary (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:58`)
+    - the steps under `f0495a9b` are the same in other flows, written once in [`part-b9497fa6`](pieces/part-b9497fa6.md)
+  - `28a25dac` calls Trakt.AddSeriesToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:59`)
+    - `43edadb1` calls TraktProxy.AddToCollection (`src/NzbDrone.Core/Notifications/Trakt/Trakt.cs:274`)
+      - the steps under `43edadb1` are the same in other flows, written once in [`part-f1c3706f`](pieces/part-f1c3706f.md)
+- `a155c9eb` calls Twitter.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `e403ca94` calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:43`)
+- `d23ed594` calls Webhook.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `dfdc3378` calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:53`)
+  - `def9db0d` calls WebhookBase.BuildOnSeriesAdd — as in step `ca6abf24` (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:53`)
+- `5f501b80` calls Xbmc.OnSeriesAdd 🟡, only if `ShouldHandleSeries(notification.Definition, series)` (`src/NzbDrone.Core/Notifications/NotificationService.cs:447`)
+  - `d7f89426` calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:68`)
+  - `ad5e92f0` calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:69`)
+    - `f9fbcb9b` calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step `2a77c923` (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
+- `4606962a` calls IProviderStatusServiceBase.RecordSuccess, only if `ShouldHandleSeries(notification.Definition, series)` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:448`)
+- `e4165e1a` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:453`)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 94 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 94 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws SynologyException, in step 123 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
-- throws SynologyException, in step 123 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
-- throws an exception, in step 125 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
-- throws TraktException, in step 154 (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:112`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws SynologyException, in step `7acdf4c4` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
+- throws SynologyException, in step `7acdf4c4` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
+- throws an exception, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
+- throws TraktException, in step `e3d5f075` (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:112`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:451`
 
 ## Scenarios
 
@@ -185,7 +179,6 @@
 - Stops here: shared code used by 10 places; IJoinProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Join/Join.cs:42) → [`shared-joinproxy-sendnotification`](shared-joinproxy-sendnotification.md)
 - Stops here: shared code used by 11 places; IMailgunProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:51) → [`shared-mailgunproxy-sendnotification`](shared-mailgunproxy-sendnotification.md)
 - Stops here: shared code used by 12 places; INotifiarrProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:55) → [`shared-notifiarrproxy-sendnotification`](shared-notifiarrproxy-sendnotification.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 10 places; INtfyProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:43) → [`shared-ntfyproxy-sendnotification`](shared-ntfyproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; IProwlProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:41) → [`shared-prowlproxy-sendnotification`](shared-prowlproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; IPushBulletProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:44) → [`shared-pushbulletproxy-sendnotification`](shared-pushbulletproxy-sendnotification.md)

@@ -8,12 +8,12 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ToolbarItem onPress (frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:260)
 - **Inputs:** EpisodesMonitoredResource.EpisodeIds, EpisodesMonitoredResource.Monitored
-- **Shared steps:** 2–103 in [`part-890aac7b3fc7`](pieces/part-890aac7b3fc7.md); each part lists their guesses and links too
+- **Shared steps:** under `5c74a4b8` in [`part-5eef03ee`](pieces/part-5eef03ee.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useToggleEpisodesMonitored: calls a value taken from useToggleEpisodesMonitored's result; what it runs isn't known, so useToggleEpisodesMonitored stands for it
-- 🟡 step 104: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `5c74a4b8`: calls useToggleEpisodesMonitored: calls a value taken from useToggleEpisodesMonitored's result; what it runs isn't known, so useToggleEpisodesMonitored stands for it
+- 🟡 step `dfc90b50`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
 
 ## Checks
 
@@ -24,15 +24,15 @@
 
 ## Steps
 
-- 1. calls useToggleEpisodesMonitored 🟡 (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:165`)
-  - steps 2–103: the same in other flows, written once in [`part-890aac7b3fc7`](pieces/part-890aac7b3fc7.md), where step 1 is step 2 here
-- 104. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:166`)
+- `5c74a4b8` calls useToggleEpisodesMonitored 🟡 (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:165`)
+  - the steps under `5c74a4b8` are the same in other flows, written once in [`part-5eef03ee`](pieces/part-5eef03ee.md)
+- `dfc90b50` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Wanted/CutoffUnmet/CutoffUnmet.tsx:166`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

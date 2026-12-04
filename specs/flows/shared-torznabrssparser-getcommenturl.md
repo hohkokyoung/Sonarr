@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:100`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
-- 3. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:100`)
+- `686f0958` calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:100`)
+  - `10d2a852` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
+- `280b27e7` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:100`)
 
 ## Scenarios
 

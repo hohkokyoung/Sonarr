@@ -13,20 +13,20 @@
 
 ## Steps
 
-- 1. calls DelugeProxy.AddTorrentFromMagnet (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:60`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:107`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:112`)
-  - 4. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:118`)
-- 5. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:62`)
-- 6. calls DelugeProxy.SetTorrentSeedingConfiguration, only if `actualHash.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:67`)
-  - 7. calls DelugeProxy.ProcessRequest, only if `seedConfiguration == null` is false (an earlier guard) — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:195`)
-- 8. calls StringExtensions.IsNotNullOrWhiteSpace, only if `actualHash.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:69`)
-- 9. calls DelugeProxy.SetTorrentLabel, only if `Settings.TvCategory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:71`)
-  - 10. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:205`)
-- 11. calls RemoteEpisode.IsRecentEpisode, only if `actualHash.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:74`)
-- 12. calls DelugeProxy.MoveTorrentToTopInQueue, only if `(isRecentEpisode && Settings.RecentTvPriority == (int)DelugePriority.First) ||
+- `5a39330d` calls DelugeProxy.AddTorrentFromMagnet (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:60`)
+  - `1b0a270f` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:107`)
+  - `97a1d3b1` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:112`)
+  - `e31984bf` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:118`)
+- `b543f1de` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:62`)
+- `728c3530` calls DelugeProxy.SetTorrentSeedingConfiguration, only if `actualHash.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:67`)
+  - `7d4c45b3` calls DelugeProxy.ProcessRequest, only if `seedConfiguration == null` is false (an earlier guard) — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:195`)
+- `302b7d1b` calls StringExtensions.IsNotNullOrWhiteSpace, only if `actualHash.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:69`)
+- `79be5a64` calls DelugeProxy.SetTorrentLabel, only if `Settings.TvCategory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:71`)
+  - `4c9f5bd4` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:205`)
+- `8116a232` calls RemoteEpisode.IsRecentEpisode, only if `actualHash.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:74`)
+- `528d2b40` calls DelugeProxy.MoveTorrentToTopInQueue, only if `(isRecentEpisode && Settings.RecentTvPriority == (int)DelugePriority.First) ||
                 (!isRecentEpisode && Settings.OlderTvPriority == (int)DelugePriority.First)` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:79`)
-  - 13. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:155`)
+  - `ac828b68` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:155`)
 
 ## Early exits
 

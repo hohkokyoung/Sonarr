@@ -13,7 +13,7 @@
   "guesses": [
     {
       "ref": "9e91b25fa483",
-      "step": 1
+      "step": "716d5c18"
     }
   ],
   "handled": [],
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "716d5c18",
       "ref": "06b2efe90390"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

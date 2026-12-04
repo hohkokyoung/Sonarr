@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Qualities/QualityModelComparer.cs:45`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–5 in [`part-7aa697803146`](pieces/part-7aa697803146.md); each part lists their guesses and links too
+- **Shared steps:** under `35e06313` in [`part-dbb590cf`](pieces/part-dbb590cf.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls QualityModelComparer.Compare (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:47`)
-  - steps 2–5: the same in other flows, written once in [`part-7aa697803146`](pieces/part-7aa697803146.md), where step 1 is step 2 here
-- 6. calls Revision.CompareTo, only if `result == 0` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:51`)
+- `35e06313` calls QualityModelComparer.Compare (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:47`)
+  - the steps under `35e06313` are the same in other flows, written once in [`part-dbb590cf`](pieces/part-dbb590cf.md)
+- `8954d8f6` calls Revision.CompareTo, only if `result == 0` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:51`)
 
 ## Scenarios
 

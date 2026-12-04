@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:99`)
-- 2. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:100`)
+- `f728ef0f` reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:99`)
+- `57d35c77` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:100`)
 
 ## Scenarios
 

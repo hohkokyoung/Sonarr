@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/HttpRequestBuilder.cs:131`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–8 in [`part-1d7c383e0fc6`](pieces/part-1d7c383e0fc6.md); each part lists their guesses and links too
+- **Shared steps:** under `18c72ee1` in [`part-d920f6ce`](pieces/part-d920f6ce.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: HttpRequestBuilder.Apply, JsonRpcRequestBuilder.Apply, XmlRpcRequestBuilder.Apply; which one runs depends on the HttpRequestBuilder the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 9: calls HttpRequestBuilder.Apply
-  - step 18: calls JsonRpcRequestBuilder.Apply
-  - step 25: calls XmlRpcRequestBuilder.Apply
+  - step `5ac7e334`: calls HttpRequestBuilder.Apply
+  - step `1d342a41`: calls JsonRpcRequestBuilder.Apply
+  - step `80ed241f`: calls XmlRpcRequestBuilder.Apply
 
 ## Checks
 
@@ -21,34 +21,34 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.CreateRequest (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:133`)
-  - 2. calls HttpRequestBuilder.CreateUri (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:101`)
-    - steps 3–8: the same in other flows, written once in [`part-1d7c383e0fc6`](pieces/part-1d7c383e0fc6.md), where step 1 is step 3 here
-- 9. calls HttpRequestBuilder.Apply 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:135`)
-  - 10. calls HttpRequestBuilder.ApplyFormData (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:128`)
-    - 11. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:152`)
-    - 12. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:180`)
-    - 13. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:185`)
-    - 14. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:192`)
-    - 15. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:203`)
-    - 16. calls HttpRequest.SetContent, only if `shouldSendAsMultipart` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:221`)
-    - 17. calls HttpRequest.SetContent, only if `shouldSendAsMultipart` is false — as in step 16 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:235`)
-- 18. calls JsonRpcRequestBuilder.Apply 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:135`)
-  - 19. calls HttpRequestBuilder.Apply — as in step 9 (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:50`)
-  - 20. calls JsonRpcRequestBuilder.ConvertParameter, only if `for (var i = 0; i < JsonParameters.Count; i++)` (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:59`)
-    - 21. calls JsonConvert.SerializeObject in the package Newtonsoft.Json, only if `value is Array && ((Array)value).Length > 0` is false — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:91`)
-  - 22. calls JsonRpcRequestBuilder.CreateNextId (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:66`)
-  - 23. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:68`)
-  - 24. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:68`)
-- 25. calls XmlRpcRequestBuilder.Apply 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:135`)
-  - 26. calls HttpRequestBuilder.Apply — as in step 9 (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:49`)
-  - 27. calls XmlRpcRequestBuilder.ConvertParameter, only if `XmlParameters.Any()` (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:57`)
-  - 28. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:72`)
+- `543a7869` calls HttpRequestBuilder.CreateRequest (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:133`)
+  - `18c72ee1` calls HttpRequestBuilder.CreateUri (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:101`)
+    - the steps under `18c72ee1` are the same in other flows, written once in [`part-d920f6ce`](pieces/part-d920f6ce.md)
+- `5ac7e334` calls HttpRequestBuilder.Apply 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:135`)
+  - `a6d6bfee` calls HttpRequestBuilder.ApplyFormData (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:128`)
+    - `6b59fd7b` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:152`)
+    - `b7f99815` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:180`)
+    - `9e4cbbee` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:185`)
+    - `2370b0f5` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:192`)
+    - `66f90a22` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var formData in FormData)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:203`)
+    - `3435b553` calls HttpRequest.SetContent, only if `shouldSendAsMultipart` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:221`)
+    - `2c061118` calls HttpRequest.SetContent, only if `shouldSendAsMultipart` is false — as in step `3435b553` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:235`)
+- `1d342a41` calls JsonRpcRequestBuilder.Apply 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:135`)
+  - `20500bed` calls HttpRequestBuilder.Apply — as in step `5ac7e334` (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:50`)
+  - `6d8ac16d` calls JsonRpcRequestBuilder.ConvertParameter, only if `for (var i = 0; i < JsonParameters.Count; i++)` (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:59`)
+    - `c1c5b24f` calls JsonConvert.SerializeObject in the package Newtonsoft.Json, only if `value is Array && ((Array)value).Length > 0` is false — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:91`)
+  - `3510292b` calls JsonRpcRequestBuilder.CreateNextId (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:66`)
+  - `ef213a63` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:68`)
+  - `6dd403db` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:68`)
+- `80ed241f` calls XmlRpcRequestBuilder.Apply 🟡 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:135`)
+  - `9e5ea0f7` calls HttpRequestBuilder.Apply — as in step `5ac7e334` (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:49`)
+  - `712ac1b1` calls XmlRpcRequestBuilder.ConvertParameter, only if `XmlParameters.Any()` (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:57`)
+  - `6e8cac1f` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:72`)
 
 ## Early exits
 
-- throws ApplicationException, only if `request.ContentData != null`, in step 10 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:159`)
-- throws InvalidOperationException, only if `value is Dictionary<string, string> d`, in step 27 (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:101`)
+- throws ApplicationException, only if `request.ContentData != null`, in step `a6d6bfee` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:159`)
+- throws InvalidOperationException, only if `value is Dictionary<string, string> d`, in step `712ac1b1` (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:101`)
 
 ## Scenarios
 

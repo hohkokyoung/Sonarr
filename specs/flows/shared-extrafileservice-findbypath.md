@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ExtraFileRepository.FindByPath (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:64`)
-  - 2. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
+- `2a01b96a` calls ExtraFileRepository.FindByPath (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:64`)
+  - `0cbdd622` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/Extras/Files/ExtraFileRepository.cs:60`)
 
 ## Scenarios
 

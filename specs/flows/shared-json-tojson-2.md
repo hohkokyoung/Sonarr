@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls JsonConvert.SerializeObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:144`)
+- `88cb193d` calls JsonConvert.SerializeObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:144`)
 
 ## Scenarios
 

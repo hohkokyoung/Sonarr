@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:24`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–5 in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md); each part lists their guesses and links too
+- **Shared steps:** under `56a34496` in [`part-b69715e4`](pieces/part-b69715e4.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FullSeasonSpecification.AllowedWithoutAllEpisodesAired (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:26`)
-  - 2. calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:42`)
-    - steps 3–5: the same in other flows, written once in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md), where step 1 is step 3 here
-  - 6. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:44`)
-- 7. calls DateTimeExtensions.After, only if `subject.ParsedEpisodeInfo.FullSeason && !AllowedWithoutAllEpisodesAired(subject)` (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:30`)
-- 8. calls DownloadSpecDecision.Reject, only if `subject.Episodes.Any(e => !e.AirDateUtc.HasValue || e.AirDateUtc.Value.After(DateTime.UtcNow.AddHours(24)))` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:33`)
-- 9. calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:37`)
+- `130ba9b1` calls FullSeasonSpecification.AllowedWithoutAllEpisodesAired (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:26`)
+  - `56a34496` calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:42`)
+    - the steps under `56a34496` are the same in other flows, written once in [`part-b69715e4`](pieces/part-b69715e4.md)
+  - `7a48100e` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:44`)
+- `1c6992e8` calls DateTimeExtensions.After, only if `subject.ParsedEpisodeInfo.FullSeason && !AllowedWithoutAllEpisodesAired(subject)` (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:30`)
+- `6a1b4f80` calls DownloadSpecDecision.Reject, only if `subject.Episodes.Any(e => !e.AirDateUtc.HasValue || e.AirDateUtc.Value.After(DateTime.UtcNow.AddHours(24)))` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:33`)
+- `6c2a907f` calls DownloadSpecDecision.Accept — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FullSeasonSpecification.cs:37`)
 
 ## Scenarios
 

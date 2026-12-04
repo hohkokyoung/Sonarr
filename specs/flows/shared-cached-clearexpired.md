@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:121`)
+- `abaebde2` calls CacheItem.IsExpired (`src/NzbDrone.Common/Cache/Cached.cs:121`)
 
 ## Scenarios
 

@@ -9,31 +9,31 @@
 
 ## Can't be followed
 
-- ❓ step 11: outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:159`)
-- ❓ step 12: outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:165`)
-- ❓ step 13: outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:170`)
+- ❓ step `44474f45`: outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:159`)
+- ❓ step `7952badc`: outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:165`)
+- ❓ step `a7a337b4`: outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:170`)
 
 ## Steps
 
-- 1. calls InternetAddressList.Add in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:111`)
-- 2. calls Email.ParseAddress (`src/NzbDrone.Core/Notifications/Email/Email.cs:111`)
-  - 3. calls MailboxAddress.Parse in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:200`)
-- 4. calls InternetAddressList.AddRange in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:112`)
-- 5. calls Email.ParseAddress — as in step 2 (`src/NzbDrone.Core/Notifications/Email/Email.cs:112`)
-- 6. calls InternetAddressList.AddRange in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:113`)
-- 7. calls Email.ParseAddress — as in step 2 (`src/NzbDrone.Core/Notifications/Email/Email.cs:113`)
-- 8. calls InternetAddressList.AddRange in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:114`)
-- 9. calls Email.ParseAddress — as in step 2 (`src/NzbDrone.Core/Notifications/Email/Email.cs:114`)
-- 10. calls Email.Send (`src/NzbDrone.Core/Notifications/Email/Email.cs:126`)
-  - 11. calls outside the app: outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime — ends: outside-call, outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:159`)
-  - 12. calls outside the app: outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime, only if `!string.IsNullOrWhiteSpace(settings.Username)` — ends: outside-call, outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:165`)
-  - 13. calls outside the app: outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime — ends: outside-call, outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:170`)
-  - 14. calls SmtpClient.Disconnect outside the app (MailKit) — ends: outside-call, MailKit: SmtpClient.Disconnect (`src/NzbDrone.Core/Notifications/Email/Email.cs:174`)
+- `72bcb731` calls InternetAddressList.Add in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:111`)
+- `e8071815` calls Email.ParseAddress (`src/NzbDrone.Core/Notifications/Email/Email.cs:111`)
+  - `29485063` calls MailboxAddress.Parse in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:200`)
+- `5464c0b5` calls InternetAddressList.AddRange in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:112`)
+- `788b25e1` calls Email.ParseAddress — as in step `e8071815` (`src/NzbDrone.Core/Notifications/Email/Email.cs:112`)
+- `d574faf4` calls InternetAddressList.AddRange in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:113`)
+- `f63d5a3f` calls Email.ParseAddress — as in step `e8071815` (`src/NzbDrone.Core/Notifications/Email/Email.cs:113`)
+- `346e2516` calls InternetAddressList.AddRange in the package MimeKit — ends: unknown, a package's code (MimeKit), not walked (`src/NzbDrone.Core/Notifications/Email/Email.cs:114`)
+- `e4e157f6` calls Email.ParseAddress — as in step `e8071815` (`src/NzbDrone.Core/Notifications/Email/Email.cs:114`)
+- `91bb6679` calls Email.Send (`src/NzbDrone.Core/Notifications/Email/Email.cs:126`)
+  - `44474f45` calls outside the app: outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime — ends: outside-call, outside SMTP connect through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:159`)
+  - `7952badc` calls outside the app: outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime, only if `!string.IsNullOrWhiteSpace(settings.Username)` — ends: outside-call, outside SMTP sign-in through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:165`)
+  - `a7a337b4` calls outside the app: outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime — ends: outside-call, outside SMTP send through MailKit.Net.Smtp.SmtpClient: the mail server is set at runtime (`src/NzbDrone.Core/Notifications/Email/Email.cs:170`)
+  - `75034f0f` calls SmtpClient.Disconnect outside the app (MailKit) — ends: outside-call, MailKit: SmtpClient.Disconnect (`src/NzbDrone.Core/Notifications/Email/Email.cs:174`)
 
 ## Early exits
 
 - throws an exception, only if `(Exception ex)` (`src/NzbDrone.Core/Notifications/Email/Email.cs:133`)
-- throws an exception, only if `(Exception ex)`, in step 2 (`src/NzbDrone.Core/Notifications/Email/Email.cs:205`)
+- throws an exception, only if `(Exception ex)`, in step `e8071815` (`src/NzbDrone.Core/Notifications/Email/Email.cs:205`)
 
 ## Scenarios
 

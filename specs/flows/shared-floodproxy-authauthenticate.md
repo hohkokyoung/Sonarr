@@ -6,41 +6,41 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:86`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–6 in [`part-abfd59e45991`](pieces/part-abfd59e45991.md); each part lists their guesses and links too
+- **Shared steps:** under `07b27b69` in [`part-99e44782`](pieces/part-99e44782.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
 
 ## Steps
 
-- 1. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:88`)
-- 2. calls FloodProxy.BuildCachedCookieKey (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:88`)
-  - steps 3–6: the same in other flows, written once in [`part-abfd59e45991`](pieces/part-abfd59e45991.md), where step 1 is step 3 here
-- 7. calls HttpRequestBuilder.Build, only if `cachedCookies == null || force` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:92`)
-- 8. calls HttpRequestBuilder.Post, only if `cachedCookies == null || force` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:92`)
-- 9. calls HttpRequestBuilder.Resource, only if `cachedCookies == null || force` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:92`)
-- 10. calls HttpRequest.SetContent, only if `cachedCookies == null || force` — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:99`)
-- 11. calls Json.ToJson, only if `cachedCookies == null || force` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:99`)
-- 12. calls FloodProxy.HandleRequest, only if `cachedCookies == null || force` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:101`)
-  - 13. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-  - 14. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-  - 15. calls ICached.Remove, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
+- `c7213c29` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:88`)
+- `07b27b69` calls FloodProxy.BuildCachedCookieKey (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:88`)
+  - the steps under `07b27b69` are the same in other flows, written once in [`part-99e44782`](pieces/part-99e44782.md)
+- `1a1e9cee` calls HttpRequestBuilder.Build, only if `cachedCookies == null || force` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:92`)
+- `94841cae` calls HttpRequestBuilder.Post, only if `cachedCookies == null || force` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:92`)
+- `3df49091` calls HttpRequestBuilder.Resource, only if `cachedCookies == null || force` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:92`)
+- `ed271d99` calls HttpRequest.SetContent, only if `cachedCookies == null || force` — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:99`)
+- `d0d167d0` calls Json.ToJson, only if `cachedCookies == null || force` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:99`)
+- `7626f132` calls FloodProxy.HandleRequest, only if `cachedCookies == null || force` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:101`)
+  - `6ba912ed` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+  - `1620f05a` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+  - `230eae47` calls ICached.Remove, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
                     ex.Response.StatusCode == HttpStatusCode.Unauthorized` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:74`)
-  - 16. calls FloodProxy.BuildCachedCookieKey, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized` — as in step 2 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:74`)
-- 17. calls HttpResponse.GetCookies, only if `cachedCookies == null || force` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:102`)
-  - 18. calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
-- 19. calls ICached.Set, only if `cachedCookies == null || force` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:103`)
-- 20. calls FloodProxy.BuildCachedCookieKey, only if `cachedCookies == null || force` — as in step 2 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:103`)
+  - `8b940a87` calls FloodProxy.BuildCachedCookieKey, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized` — as in step `07b27b69` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:74`)
+- `d045fbcf` calls HttpResponse.GetCookies, only if `cachedCookies == null || force` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:102`)
+  - `1f955d0e` calls HttpResponse.GetCookieHeaders (`src/NzbDrone.Common/Http/HttpResponse.cs:75`)
+- `5b0329ff` calls ICached.Set, only if `cachedCookies == null || force` — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:103`)
+- `a1543fab` calls FloodProxy.BuildCachedCookieKey, only if `cachedCookies == null || force` — as in step `07b27b69` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:103`)
 
 ## Early exits
 
 - throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 12 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `7626f132` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`)
 - throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Forbidden ||
-                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 12 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
-- throws DownloadClientException, only if ``, in step 12 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
+                    ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `7626f132` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`)
+- throws DownloadClientException, only if ``, in step `7626f132` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`)
 
 ## Scenarios
 

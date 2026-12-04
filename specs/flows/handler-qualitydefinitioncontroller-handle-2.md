@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Command.Name == "ResetQualityDefinitions"` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:89`)
+- `00de66f6` calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Command.Name == "ResetQualityDefinitions"` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 21 places (`src/Sonarr.Api.V5/Qualities/QualityDefinitionController.cs:89`)
 
 ## Scenarios
 

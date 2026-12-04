@@ -17,14 +17,14 @@
     },
     {
       "ref": "0da58e5eccc6",
-      "step": 5
+      "step": "f1e06dd2"
     }
   ],
   "guesses": [],
   "handled": [
     {
       "ref": "8a97d212d1a4",
-      "step": 5
+      "step": "f1e06dd2"
     }
   ],
   "home": "src/NzbDrone.Core/Notifications/PushBullet",
@@ -34,59 +34,59 @@
   "links": [
     {
       "ref": "70ec9b92b2df",
-      "step": 2
+      "step": "cf888141"
     },
     {
       "ref": "851f17a75144",
-      "step": 3
+      "step": "ddc83599"
     },
     {
       "ref": "4a736228c750",
-      "step": 4
+      "step": "93c82360"
     },
     {
       "ref": "adf747213063",
-      "step": 6
+      "step": "fe987ccf"
     },
     {
       "ref": "adf747213063",
-      "step": 7
+      "step": "f5135f20"
     },
     {
       "ref": "adf747213063",
-      "step": 8
+      "step": "b383a62d"
     },
     {
       "ref": "cf1d1c3b150e",
-      "step": 9
+      "step": "7bdaede3"
     },
     {
       "ref": "77679beb4e21",
-      "step": 10
+      "step": "260a3d4e"
     },
     {
       "ref": "d4f219d579f0",
-      "step": 11
+      "step": "3d4a873f"
     },
     {
       "ref": "8ca8caf48fb9",
-      "step": 12
+      "step": "08a97b2f"
     },
     {
       "ref": "4481072580db",
-      "step": 15
+      "step": "bfcdd7c0"
     },
     {
       "ref": "04a18fcf7b72",
-      "step": 16
+      "step": "a1b300dc"
     },
     {
       "ref": "4cb894a48af0",
-      "step": 17
+      "step": "a284b561"
     },
     {
       "ref": "2da334d50829",
-      "step": 18
+      "step": "951491e4"
     }
   ],
   "name": "PushBulletProxy.SendNotification",
@@ -158,113 +158,113 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cde8e819",
       "ref": "5ac6495b8e4a"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "cde8e819",
+      "id": "cf888141",
       "ref": "51005d6ab0b5"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "cde8e819",
+      "id": "ddc83599",
       "ref": "c65748fcca58"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "cde8e819",
+      "id": "93c82360",
       "ref": "da69bbb561c2"
     },
     {
-      "n": 5,
+      "id": "f1e06dd2",
       "ref": "349372e677ac"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "f1e06dd2",
+      "id": "fe987ccf",
       "ref": "8c8f98049186"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "f1e06dd2",
+      "id": "f5135f20",
       "ref": "8c8f98049186"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "f1e06dd2",
+      "id": "b383a62d",
       "ref": "8c8f98049186"
     },
     {
-      "from": 5,
-      "n": 9,
+      "from": "f1e06dd2",
+      "id": "7bdaede3",
       "ref": "a8186a2234ce"
     },
     {
-      "from": 5,
-      "n": 10,
+      "from": "f1e06dd2",
+      "id": "260a3d4e",
       "ref": "9efbd12d3968"
     },
     {
-      "from": 5,
-      "n": 11,
+      "from": "f1e06dd2",
+      "id": "3d4a873f",
       "ref": "8aea909694cd"
     },
     {
-      "from": 5,
-      "n": 12,
+      "from": "f1e06dd2",
+      "id": "08a97b2f",
       "ref": "bab09464251d"
     },
     {
-      "from": 5,
-      "n": 13,
+      "from": "f1e06dd2",
+      "id": "fb6869e3",
       "ref": "564b73d4a137"
     },
     {
-      "n": 14,
+      "id": "b66ebf96",
       "ref": "14684cb261d3"
     },
     {
-      "from": 14,
-      "n": 15,
+      "from": "b66ebf96",
+      "id": "bfcdd7c0",
       "ref": "6a225e180491"
     },
     {
-      "from": 14,
-      "n": 16,
+      "from": "b66ebf96",
+      "id": "a1b300dc",
       "ref": "da9208644eb8"
     },
     {
-      "from": 14,
-      "n": 17,
+      "from": "b66ebf96",
+      "id": "a284b561",
       "ref": "398126c5ab69"
     },
     {
-      "from": 14,
-      "n": 18,
+      "from": "b66ebf96",
+      "id": "951491e4",
       "ref": "3a38905c7b24"
     },
     {
-      "n": 19,
+      "id": "2be60f48",
       "ref": "b9da36683e6f",
-      "sameAs": 5
+      "sameAs": "f1e06dd2"
     },
     {
-      "n": 20,
+      "id": "f5d2dc37",
       "ref": "eb3a4efedf67",
-      "sameAs": 14
+      "sameAs": "b66ebf96"
     },
     {
-      "n": 21,
+      "id": "9d603fb3",
       "ref": "2ad45a0f5cb8",
-      "sameAs": 5
+      "sameAs": "f1e06dd2"
     }
   ],
   "unknowns": [
     {
       "ref": "ab89695d659a",
-      "step": 13
+      "step": "fb6869e3"
     }
   ],
-  "version": 8
+  "version": 9
 }

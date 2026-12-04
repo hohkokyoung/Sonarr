@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "63936d9ec55e",
-      "step": 1
+      "step": "4b1e2578"
     },
     {
       "ref": "ab5ff5657666",
-      "step": 2
+      "step": "3f3b7118"
     }
   ],
   "name": "Sabnzbd.ContainsCategory",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4b1e2578",
       "ref": "22e3794edb0a"
     },
     {
-      "n": 2,
+      "id": "3f3b7118",
       "ref": "a0c8bf02f109"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.ReplaceNumberToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:971`)
+- `f244288b` calls FileNameBuilder.ReplaceNumberToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:971`)
 
 ## Scenarios
 

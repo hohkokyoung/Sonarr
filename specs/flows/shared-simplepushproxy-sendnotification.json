@@ -17,31 +17,31 @@
   "links": [
     {
       "ref": "d6dff3ed0af7",
-      "step": 1
+      "step": "ff939a50"
     },
     {
       "ref": "24bc2e46a4d6",
-      "step": 2
+      "step": "a25f50ae"
     },
     {
       "ref": "24bc2e46a4d6",
-      "step": 3
+      "step": "90acdb28"
     },
     {
       "ref": "24bc2e46a4d6",
-      "step": 4
+      "step": "7442822d"
     },
     {
       "ref": "24bc2e46a4d6",
-      "step": 5
+      "step": "74a7a809"
     },
     {
       "ref": "bc9e53eec280",
-      "step": 6
+      "step": "04470c65"
     },
     {
       "ref": "42b9b46c1b8b",
-      "step": 7
+      "step": "4bbf1692"
     }
   ],
   "name": "SimplepushProxy.SendNotification",
@@ -68,43 +68,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ff939a50",
       "ref": "7665a1f166f6"
     },
     {
-      "n": 2,
+      "id": "a25f50ae",
       "ref": "e20251ce996b"
     },
     {
-      "n": 3,
+      "id": "90acdb28",
       "ref": "e20251ce996b"
     },
     {
-      "n": 4,
+      "id": "7442822d",
       "ref": "e20251ce996b"
     },
     {
-      "n": 5,
+      "id": "74a7a809",
       "ref": "e20251ce996b"
     },
     {
-      "n": 6,
+      "id": "04470c65",
       "ref": "af14d6725076"
     },
     {
-      "n": 7,
+      "id": "4bbf1692",
       "ref": "881b81a0aea7"
     },
     {
-      "n": 8,
+      "id": "0dbff8c4",
       "ref": "85e5acefa34e"
     }
   ],
   "unknowns": [
     {
       "ref": "b9216e6f0f88",
-      "step": 8
+      "step": "0dbff8c4"
     }
   ],
-  "version": 8
+  "version": 9
 }

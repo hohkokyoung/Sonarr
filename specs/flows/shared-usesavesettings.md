@@ -9,12 +9,12 @@
 
 ## Can't be followed
 
-- ❓ step 2: HTTP PUT to a URL built at runtime (`frontend/src/Settings/useSettings.ts:29`)
+- ❓ step `e6b838db`: HTTP PUT to a URL built at runtime (`frontend/src/Settings/useSettings.ts:29`)
 
 ## Steps
 
-- 1. calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/useSettings.ts:29`)
-- 2. can't be followed: HTTP PUT to a URL built at runtime — ends: unknown, HTTP PUT to a URL built at runtime (`frontend/src/Settings/useSettings.ts:29`)
+- `f27c93af` calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/useSettings.ts:29`)
+- `e6b838db` can't be followed: HTTP PUT to a URL built at runtime — ends: unknown, HTTP PUT to a URL built at runtime (`frontend/src/Settings/useSettings.ts:29`)
 
 ## Scenarios
 

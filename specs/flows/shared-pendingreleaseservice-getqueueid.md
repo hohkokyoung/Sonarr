@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls HashConverter.GetHashInt31 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:619`)
-  - 2. calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
+- `2df53eaa` calls HashConverter.GetHashInt31 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:619`)
+  - `fc55c591` calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
 
 ## Scenarios
 

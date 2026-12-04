@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:67`)
-- 2. calls FileExtensions.ParseExtensions, only if `input.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:69`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:55`)
+- `3479ed5c` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:67`)
+- `fa14a1f1` calls FileExtensions.ParseExtensions, only if `input.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:69`)
+  - `3aa3db9e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/FileExtensions.cs:55`)
 
 ## Scenarios
 

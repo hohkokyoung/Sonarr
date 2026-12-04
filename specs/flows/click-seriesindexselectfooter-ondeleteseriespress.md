@@ -8,20 +8,20 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** DeleteSeriesModal onDeletePress (frontend/src/Series/Index/Select/SeriesIndexSelectFooter.tsx:267)
 - **Inputs:** SeriesEditorResource.AddImportListExclusion, SeriesEditorResource.ApplyTags, SeriesEditorResource.DeleteFiles, SeriesEditorResource.Language, SeriesEditorResource.MonitorNewItems, SeriesEditorResource.Monitored, SeriesEditorResource.MoveFiles, SeriesEditorResource.QualityProfileId, SeriesEditorResource.RootFolderPath, SeriesEditorResource.SeasonFolder, SeriesEditorResource.SeriesIds, SeriesEditorResource.SeriesType, SeriesEditorResource.Tags
-- **Shared steps:** 5–8 in [`part-fe12b0b5fffc`](pieces/part-fe12b0b5fffc.md); each part lists their guesses and links too
+- **Shared steps:** under `0df86b4b` in [`part-c480043a`](pieces/part-c480043a.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useBulkDeleteSeries: calls a value taken from useBulkDeleteSeries's result; what it runs isn't known, so useBulkDeleteSeries stands for it
+- 🟡 step `9d3ec766`: calls useBulkDeleteSeries: calls a value taken from useBulkDeleteSeries's result; what it runs isn't known, so useBulkDeleteSeries stands for it
 
 ## Steps
 
-- 1. calls useBulkDeleteSeries 🟡 (`frontend/src/Series/Index/Select/SeriesIndexSelectFooter.tsx:147`)
-  - 2. calls DELETE {base}/api/v5/series/editor, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Series/useSeries.ts:1068`)
-    - 3. runs SeriesEditorController.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:101`)
-      - 4. calls SeriesService.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:103`)
-        - steps 5–8: the same in other flows, written once in [`part-fe12b0b5fffc`](pieces/part-fe12b0b5fffc.md), where step 1 is step 5 here
-      - 9. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:105`)
+- `9d3ec766` calls useBulkDeleteSeries 🟡 (`frontend/src/Series/Index/Select/SeriesIndexSelectFooter.tsx:147`)
+  - `8186d186` calls DELETE {base}/api/v5/series/editor, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Series/useSeries.ts:1068`)
+    - `b3716b53` runs SeriesEditorController.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:101`)
+      - `0df86b4b` calls SeriesService.DeleteSeries (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:103`)
+        - the steps under `0df86b4b` are the same in other flows, written once in [`part-c480043a`](pieces/part-c480043a.md)
+      - `7cf1ade3` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:105`)
 
 ## Scenarios
 

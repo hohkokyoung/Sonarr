@@ -8,14 +8,14 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerErrorButton onPress (frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:197)
 - **Inputs:** CustomFilterResource.Filters, CustomFilterResource.Label, CustomFilterResource.Type
-- **Shared steps:** 6–15 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `9026426f` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 2: calls useSaveCustomFilter: calls a value taken from useSaveCustomFilter's result; what it runs isn't known, so useSaveCustomFilter stands for it
+- 🟡 step `e824d3b8`: calls useSaveCustomFilter: calls a value taken from useSaveCustomFilter's result; what it runs isn't known, so useSaveCustomFilter stands for it
 - 🟡 2 guesses, each because: the URL is a parameter: one of 2 values its callers pass, this one given in a caller
-  - step 3: calls POST {base}/api/v5/customFilter
-  - step 21: calls PUT {base}/api/v5/customFilter/{*}
+  - step `5cd072a5`: calls POST {base}/api/v5/customFilter
+  - step `8ea3b3b9`: calls PUT {base}/api/v5/customFilter/{*}
 
 ## Checks
 
@@ -26,30 +26,30 @@
 
 ## Steps
 
-- 1. calls translate, only if `!label` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:112`)
-- 2. calls useSaveCustomFilter 🟡, only if `!label` is false (an earlier guard) (`frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:119`)
-  - 3. calls POST {base}/api/v5/customFilter 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Filters/useCustomFilters.ts:37`)
-    - 4. runs CustomFilterController.AddCustomFilter (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:35`)
-      - 5. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 6–15: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 6 here
-      - 16. calls CustomFilterResourceMapper.ToModel (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:37`)
-        - 17. calls STJson.ToJson (`src/Sonarr.Api.V5/CustomFilters/CustomFilterResource.cs:35`)
-      - 18. calls CustomFilterService.Add (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:37`)
-        - 19. saves CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:26`)
-      - 20. calls RestController.TypedCreated — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:39`)
-  - 21. calls PUT {base}/api/v5/customFilter/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Filters/useCustomFilters.ts:37`)
-    - 22. runs CustomFilterController.UpdateCustomFilter (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:44`)
-      - 23. runs first: RestController.OnActionExecuting — as in step 5 (`src/Sonarr.Http/REST/RestController.cs:74`)
-      - 24. calls CustomFilterResourceMapper.ToModel — as in step 16 (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:46`)
-      - 25. calls CustomFilterService.Update (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:46`)
-        - 26. saves CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:31`)
-      - 27. calls RestController.TypedAccepted — ends: hub, RestController.TypedAccepted: shared code used by 14 places (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:47`)
+- `49114880` calls translate, only if `!label` — ends: hub, translate: shared code used by 477 places (`frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:112`)
+- `e824d3b8` calls useSaveCustomFilter 🟡, only if `!label` is false (an earlier guard) (`frontend/src/Components/Filter/Builder/FilterBuilderModalContent.tsx:119`)
+  - `5cd072a5` calls POST {base}/api/v5/customFilter 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Filters/useCustomFilters.ts:37`)
+    - `c7f7d115` runs CustomFilterController.AddCustomFilter (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:35`)
+      - `9026426f` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `9026426f` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `cc4050d0` calls CustomFilterResourceMapper.ToModel (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:37`)
+        - `aff425a1` calls STJson.ToJson (`src/Sonarr.Api.V5/CustomFilters/CustomFilterResource.cs:35`)
+      - `3f091d67` calls CustomFilterService.Add (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:37`)
+        - `d0e84e00` saves CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:26`)
+      - `e4e597fe` calls RestController.TypedCreated — ends: hub, RestController.TypedCreated: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:39`)
+  - `8ea3b3b9` calls PUT {base}/api/v5/customFilter/{*} 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Filters/useCustomFilters.ts:37`)
+    - `6c37002b` runs CustomFilterController.UpdateCustomFilter (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:44`)
+      - `6dd5b309` runs first: RestController.OnActionExecuting — as in step `9026426f` (`src/Sonarr.Http/REST/RestController.cs:74`)
+      - `96e5f1e3` calls CustomFilterResourceMapper.ToModel — as in step `cc4050d0` (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:46`)
+      - `2c249306` calls CustomFilterService.Update (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:46`)
+        - `ec90e411` saves CustomFilters — ends: database, CustomFilters (`src/NzbDrone.Core/CustomFilters/CustomFilterService.cs:31`)
+      - `1fdbf18c` calls RestController.TypedAccepted — ends: hub, RestController.TypedAccepted: shared code used by 14 places (`src/Sonarr.Api.V5/CustomFilters/CustomFilterController.cs:47`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

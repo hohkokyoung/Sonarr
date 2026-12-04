@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:23`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–26 in [`part-7b2d3288a02a`](pieces/part-7b2d3288a02a.md); each part lists their guesses and links too
+- **Shared steps:** under `798fce4a` in [`part-137edff7`](pieces/part-137edff7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `subject.ReleaseSource == ReleaseSourceType.Rss` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:29`)
-- 2. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:35`)
-- 3. calls PendingReleaseService.GetPendingQueue, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:38`)
-  - steps 4–26: the same in other flows, written once in [`part-7b2d3288a02a`](pieces/part-7b2d3288a02a.md), where step 1 is step 4 here
-- 27. calls DownloadSpecDecision.Reject, only if `matchingEpisode.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:48`)
-- 28. calls DownloadSpecDecision.Accept, only if `matchingEpisode.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:51`)
+- `66ad4ea9` calls DownloadSpecDecision.Accept, only if `subject.ReleaseSource == ReleaseSourceType.Rss` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:29`)
+- `837235a4` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { UserInvokedSearch: true }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:35`)
+- `798fce4a` calls PendingReleaseService.GetPendingQueue, only if `information.SearchCriteria is { UserInvokedSearch: true }` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:38`)
+  - the steps under `798fce4a` are the same in other flows, written once in [`part-137edff7`](pieces/part-137edff7.md)
+- `7eadbe69` calls DownloadSpecDecision.Reject, only if `matchingEpisode.Any()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:48`)
+- `2e27cdb2` calls DownloadSpecDecision.Accept, only if `matchingEpisode.Any()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/PendingSpecification.cs:51`)
 
 ## Scenarios
 

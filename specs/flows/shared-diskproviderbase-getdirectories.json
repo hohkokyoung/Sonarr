@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "fe35e3a6b36d",
-      "step": 1
+      "step": "2c347e92"
     },
     {
       "ref": "7d1df5fc7ce6",
-      "step": 2
+      "step": "9453a012"
     }
   ],
   "name": "DiskProviderBase.GetDirectories",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2c347e92",
       "ref": "1ade7632bd28"
     },
     {
-      "n": 2,
+      "id": "9453a012",
       "ref": "65e90e2cc5d5"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

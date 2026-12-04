@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "593f3cf1769d",
-      "step": 1
+      "step": "501901dd"
     }
   ],
   "name": "TorznabRssParser.PostProcess",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "501901dd",
       "ref": "daebd1ba08a7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

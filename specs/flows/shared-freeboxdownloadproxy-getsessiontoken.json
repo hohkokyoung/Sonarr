@@ -14,27 +14,27 @@
   "exits": [
     {
       "ref": "bbb561b58764",
-      "step": 7
+      "step": "a30e1d6c"
     },
     {
       "ref": "a56ad42719ce",
-      "step": 7
+      "step": "a30e1d6c"
     },
     {
       "ref": "84e4081cc521",
-      "step": 7
+      "step": "a30e1d6c"
     },
     {
       "ref": "f368ae7a135e",
-      "step": 7
+      "step": "a30e1d6c"
     },
     {
       "ref": "d712315c0fb4",
-      "step": 7
+      "step": "a30e1d6c"
     },
     {
       "ref": "e0df5c3df1b4",
-      "step": 7
+      "step": "a30e1d6c"
     }
   ],
   "guesses": [],
@@ -46,59 +46,59 @@
   "links": [
     {
       "ref": "5a73023345ea",
-      "step": 1
+      "step": "3977a051"
     },
     {
       "ref": "ba07a458bbbc",
-      "step": 3
+      "step": "d94cc606"
     },
     {
       "ref": "2bcdc643fff9",
-      "step": 5
+      "step": "5ccef685"
     },
     {
       "ref": "000565fc9a3e",
-      "step": 6
+      "step": "5340ef60"
     },
     {
       "ref": "e81e1aff118a",
-      "step": 8
+      "step": "dd8101cc"
     },
     {
       "ref": "c37c38ecdbbc",
-      "step": 10
+      "step": "e723a3ec"
     },
     {
       "ref": "d1586c64b9ab",
-      "step": 12
+      "step": "9d64710a"
     },
     {
       "ref": "a091ebaac395",
-      "step": 14
+      "step": "c1f601c7"
     },
     {
       "ref": "3c3b398b8afd",
-      "step": 16
+      "step": "d86267ce"
     },
     {
       "ref": "efa24cd64156",
-      "step": 17
+      "step": "a66e0c7f"
     },
     {
       "ref": "583cac6027c8",
-      "step": 18
+      "step": "6d95b923"
     },
     {
       "ref": "97b2cf31f5ec",
-      "step": 19
+      "step": "980776af"
     },
     {
       "ref": "f5261e333780",
-      "step": 20
+      "step": "a306b865"
     },
     {
       "ref": "8199f082b51e",
-      "step": 22
+      "step": "25940f4e"
     }
   ],
   "name": "FreeboxDownloadProxy.GetSessionToken",
@@ -275,116 +275,116 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3977a051",
       "ref": "b7e2ff05eca0"
     },
     {
-      "n": 2,
+      "id": "aeed8807",
       "ref": "0f05ff292c91"
     },
     {
-      "n": 3,
+      "id": "d94cc606",
       "ref": "d9f1d48a1975"
     },
     {
-      "n": 4,
+      "id": "454485d1",
       "ref": "d3a7a25a879e",
-      "sameAs": 2
+      "sameAs": "aeed8807"
     },
     {
-      "n": 5,
+      "id": "5ccef685",
       "ref": "3cd7990f690e"
     },
     {
-      "n": 6,
+      "id": "5340ef60",
       "ref": "d5d7add3305e"
     },
     {
-      "n": 7,
+      "id": "a30e1d6c",
       "ref": "12db28d57b04"
     },
     {
-      "from": 7,
-      "n": 8,
+      "from": "a30e1d6c",
+      "id": "dd8101cc",
       "ref": "696f91d0add1"
     },
     {
-      "from": 7,
-      "n": 9,
+      "from": "a30e1d6c",
+      "id": "86e0da7c",
       "ref": "b2f43853034b"
     },
     {
-      "from": 7,
-      "n": 10,
+      "from": "a30e1d6c",
+      "id": "e723a3ec",
       "ref": "95c9042cc0c2"
     },
     {
-      "from": 7,
-      "n": 11,
+      "from": "a30e1d6c",
+      "id": "aa7cb5d1",
       "ref": "76fc1417faaa",
-      "sameAs": 2
+      "sameAs": "aeed8807"
     },
     {
-      "from": 7,
-      "n": 12,
+      "from": "a30e1d6c",
+      "id": "9d64710a",
       "ref": "4c8e1fb9ca93"
     },
     {
-      "from": 7,
-      "n": 13,
+      "from": "a30e1d6c",
+      "id": "b869786f",
       "ref": "484ce760902b"
     },
     {
-      "from": 7,
-      "n": 14,
+      "from": "a30e1d6c",
+      "id": "c1f601c7",
       "ref": "cca368c471ca"
     },
     {
-      "from": 7,
-      "n": 15,
+      "from": "a30e1d6c",
+      "id": "ba426498",
       "ref": "5f5c91900d72",
-      "sameAs": 13
+      "sameAs": "b869786f"
     },
     {
-      "n": 16,
+      "id": "d86267ce",
       "ref": "fb38a2bbdfb8"
     },
     {
-      "n": 17,
+      "id": "a66e0c7f",
       "ref": "d2520ffd6fd4"
     },
     {
-      "n": 18,
+      "id": "6d95b923",
       "ref": "10835cfecf5e"
     },
     {
-      "n": 19,
+      "id": "980776af",
       "ref": "98306a394fba"
     },
     {
-      "n": 20,
+      "id": "a306b865",
       "ref": "2cb081a4358f"
     },
     {
-      "n": 21,
+      "id": "5d1d2a71",
       "ref": "359f32283772",
-      "sameAs": 7
+      "sameAs": "a30e1d6c"
     },
     {
-      "n": 22,
+      "id": "25940f4e",
       "ref": "560d6f073f0f"
     },
     {
-      "n": 23,
+      "id": "1e254c74",
       "ref": "6cf92bf3df37",
-      "sameAs": 2
+      "sameAs": "aeed8807"
     }
   ],
   "unknowns": [
     {
       "ref": "7b33d0131a33",
-      "step": 9
+      "step": "86e0da7c"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -6,24 +6,24 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/History/HistoryController.cs:43`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–23 in [`part-3bd67633b8fa`](pieces/part-3bd67633b8fa.md), 26–67 in [`part-0a9d3dc51a69`](pieces/part-0a9d3dc51a69.md), 71–77 in [`part-5ba7c0ce11cb`](pieces/part-5ba7c0ce11cb.md); each part lists their guesses and links too
+- **Shared steps:** under `a84c19d6` in [`part-305bbc0a`](pieces/part-305bbc0a.md), under `32618df5` in [`part-b8eb6ff7-1a300c`](pieces/part-b8eb6ff7-1a300c.md), under `21baa434` in [`part-fea013c2`](pieces/part-fea013c2.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls HistoryResourceMapper.ToResource (`src/Sonarr.Api.V5/History/HistoryController.cs:45`)
-  - 2. calls CustomFormatCalculationService.ParseCustomFormat (`src/Sonarr.Api.V5/History/HistoryResource.cs:34`)
-    - steps 3–23: the same in other flows, written once in [`part-3bd67633b8fa`](pieces/part-3bd67633b8fa.md), where step 1 is step 3 here
-  - 24. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V5/History/HistoryResource.cs:35`)
-  - 25. calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V5/History/HistoryResource.cs:45`)
-    - steps 26–67: the same in other flows, written once in [`part-0a9d3dc51a69`](pieces/part-0a9d3dc51a69.md), where step 1 is step 26 here
-- 68. calls SeriesResourceMapper.ToResource, only if `includeSeries` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V5/History/HistoryController.cs:49`)
-- 69. calls EpisodeResourceMapper.ToResource, only if `includeEpisode` (`src/Sonarr.Api.V5/History/HistoryController.cs:54`)
-- 70. calls UpgradableSpecification.QualityCutoffNotMet, only if `model.Series != null` (`src/Sonarr.Api.V5/History/HistoryController.cs:59`)
-  - steps 71–77: the same in other flows, written once in [`part-5ba7c0ce11cb`](pieces/part-5ba7c0ce11cb.md), where step 1 is step 71 here
+- `8fbaf264` calls HistoryResourceMapper.ToResource (`src/Sonarr.Api.V5/History/HistoryController.cs:45`)
+  - `a84c19d6` calls CustomFormatCalculationService.ParseCustomFormat (`src/Sonarr.Api.V5/History/HistoryResource.cs:34`)
+    - the steps under `a84c19d6` are the same in other flows, written once in [`part-305bbc0a`](pieces/part-305bbc0a.md)
+  - `85e85f6a` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/Sonarr.Api.V5/History/HistoryResource.cs:35`)
+  - `32618df5` calls CustomFormatResourceMapper.ToResource (`src/Sonarr.Api.V5/History/HistoryResource.cs:45`)
+    - the steps under `32618df5` are the same in other flows, written once in [`part-b8eb6ff7-1a300c`](pieces/part-b8eb6ff7-1a300c.md)
+- `33470f8c` calls SeriesResourceMapper.ToResource, only if `includeSeries` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V5/History/HistoryController.cs:49`)
+- `1bf3787f` calls EpisodeResourceMapper.ToResource, only if `includeEpisode` (`src/Sonarr.Api.V5/History/HistoryController.cs:54`)
+- `21baa434` calls UpgradableSpecification.QualityCutoffNotMet, only if `model.Series != null` (`src/Sonarr.Api.V5/History/HistoryController.cs:59`)
+  - the steps under `21baa434` are the same in other flows, written once in [`part-fea013c2`](pieces/part-fea013c2.md)
 
 ## Early exits
 
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 48 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

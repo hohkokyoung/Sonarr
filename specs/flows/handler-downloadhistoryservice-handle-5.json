@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "da02aeba333d",
-      "step": 1
+      "step": "29bd8a7f"
     },
     {
       "ref": "2f33e3cd01c5",
-      "step": 5
+      "step": "9f37c305"
     }
   ],
   "name": "DownloadHistoryService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeImportedEvent",
@@ -52,32 +52,32 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "29bd8a7f",
       "ref": "d3234c52bf71"
     },
     {
-      "n": 2,
+      "id": "b02b87db",
       "ref": "55cf17d2c486"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "b02b87db",
+      "id": "e1ee5f1e",
       "ref": "621d41b676e9"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "e1ee5f1e",
+      "id": "bc012250",
       "ref": "c0adf31488bc"
     },
     {
-      "n": 5,
+      "id": "9f37c305",
       "ref": "6ff815918e7d"
     },
     {
-      "n": 6,
+      "id": "1d48da4c",
       "ref": "81367b6d72d5"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

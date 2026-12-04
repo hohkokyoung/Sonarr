@@ -7,18 +7,18 @@
 - **Who:** system (runs when NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent is sent, `src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:341`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent
-- **Shared steps:** 3–33 in [`part-ffca3bd9678b`](pieces/part-ffca3bd9678b.md); each part lists their guesses and links too
+- **Shared steps:** under `ef10bf24` in [`part-c752557f`](pieces/part-c752557f.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingProxy.cs:29`)
-- ❓ step 17: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:81`)
+- ❓ step `e8092c1f`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingProxy.cs:29`)
+- ❓ step `62ad91e3`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/DataAugmentation/Xem/XemProxy.cs:81`)
 
 ## Steps
 
-- 1. calls CachedDictionary.IsExpired (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:343`)
-- 2. calls SceneMappingService.UpdateMappings, only if `message.ManualTrigger && (_findByTvdbIdCache.IsExpired(TimeSpan.FromMinutes(1)) || !_updatedAfterStartup)` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:345`)
-  - steps 3–33: the same in other flows, written once in [`part-ffca3bd9678b`](pieces/part-ffca3bd9678b.md), where step 1 is step 3 here
+- `98439748` calls CachedDictionary.IsExpired (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:343`)
+- `ef10bf24` calls SceneMappingService.UpdateMappings, only if `message.ManualTrigger && (_findByTvdbIdCache.IsExpired(TimeSpan.FromMinutes(1)) || !_updatedAfterStartup)` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:345`)
+  - the steps under `ef10bf24` are the same in other flows, written once in [`part-c752557f`](pieces/part-c752557f.md)
 
 ## Scenarios
 

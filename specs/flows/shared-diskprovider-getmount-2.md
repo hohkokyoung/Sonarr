@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Windows/Disk/DiskProvider.cs:30`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–11 in [`part-f300c1830e99`](pieces/part-f300c1830e99.md); each part lists their guesses and links too
+- **Shared steps:** under `3b4944a6` in [`part-a2e7292c-1c79f7`](pieces/part-a2e7292c-1c79f7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:32`)
-- 2. calls DiskProviderBase.GetMount (`src/NzbDrone.Windows/Disk/DiskProvider.cs:34`)
-  - steps 3–11: the same in other flows, written once in [`part-f300c1830e99`](pieces/part-f300c1830e99.md), where step 1 is step 3 here
+- `6e8f376b` calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:32`)
+- `3b4944a6` calls DiskProviderBase.GetMount (`src/NzbDrone.Windows/Disk/DiskProvider.cs:34`)
+  - the steps under `3b4944a6` are the same in other flows, written once in [`part-a2e7292c-1c79f7`](pieces/part-a2e7292c-1c79f7.md)
 
 ## Scenarios
 

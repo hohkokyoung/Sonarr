@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:60`)
-- 2. calls HttpHeader.ParseCookies, only if `Settings.Cookie.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:62`)
+- `c15b99b1` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:60`)
+- `2186144e` calls HttpHeader.ParseCookies, only if `Settings.Cookie.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssIndexerRequestGenerator.cs:62`)
 
 ## Scenarios
 

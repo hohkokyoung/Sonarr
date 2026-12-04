@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:25`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md); each part lists their guesses and links too
+- **Shared steps:** under `1497cea8` in [`part-b69715e4`](pieces/part-b69715e4.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:29`)
-  - steps 2–4: the same in other flows, written once in [`part-8c408f7a18c1`](pieces/part-8c408f7a18c1.md), where step 1 is step 2 here
-- 5. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:31`)
-- 6. calls DownloadSpecDecision.Accept, only if `releaseProfiles.Empty()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:34`)
-- 7. calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:45`)
-- 8. calls DownloadSpecDecision.Reject, only if `!airDate.HasValue` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:58`)
-- 9. calls DownloadSpecDecision.Reject, only if `releaseDate < adjustedAirDate` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:65`)
-- 10. calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:70`)
+- `1497cea8` calls ReleaseProfileService.EnabledForTags (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:29`)
+  - the steps under `1497cea8` are the same in other flows, written once in [`part-b69715e4`](pieces/part-b69715e4.md)
+- `e0defddf` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:31`)
+- `51204008` calls DownloadSpecDecision.Accept, only if `releaseProfiles.Empty()` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:34`)
+- `81910e84` calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:45`)
+- `05cbf1ce` calls DownloadSpecDecision.Reject, only if `!airDate.HasValue` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:58`)
+- `f374dbfa` calls DownloadSpecDecision.Reject, only if `releaseDate < adjustedAirDate` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:65`)
+- `64e908ab` calls DownloadSpecDecision.Accept, only if `!bestProfile.AirDateRestriction` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/AirDateSpecification.cs:70`)
 
 ## Scenarios
 

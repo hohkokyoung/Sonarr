@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:16`)
-- 2. calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:16`)
-- 3. calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:16`)
-- 4. calls StringExtensions.ToUrlSlug (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:19`)
-  - 5. calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Common/Extensions/StringExtensions.cs:180`)
-    - 6. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+- `5c2117ec` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:16`)
+- `3e5d7a96` calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:16`)
+- `5b91bcfc` calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:16`)
+- `051dcb54` calls StringExtensions.ToUrlSlug (`src/NzbDrone.Core/ImportLists/Trakt/List/TraktListRequestGenerator.cs:19`)
+  - `756a4f0e` calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Common/Extensions/StringExtensions.cs:180`)
+    - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
 
 ## Scenarios
 

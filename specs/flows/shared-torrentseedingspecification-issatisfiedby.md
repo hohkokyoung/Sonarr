@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:28`)
-- 2. calls ProviderFactory.Get, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:34`)
-  - 3. calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
-- 4. calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:39`)
-- 5. calls DownloadSpecDecision.Reject, only if `torrentInfo.Seeders.HasValue && torrentInfo.Seeders.Value < minimumSeeders` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:51`)
-- 6. calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:55`)
+- `5348409b` calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:28`)
+- `64bbce5f` calls ProviderFactory.Get, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:34`)
+  - `c31c2e2e` calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
+- `ae5a9e7f` calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:39`)
+- `bffbaba1` calls DownloadSpecDecision.Reject, only if `torrentInfo.Seeders.HasValue && torrentInfo.Seeders.Value < minimumSeeders` — ends: hub, DownloadSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:51`)
+- `0a07bf67` calls DownloadSpecDecision.Accept, only if `torrentInfo == null || torrentInfo.IndexerId == 0` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/TorrentSeedingSpecification.cs:55`)
 
 ## Scenarios
 

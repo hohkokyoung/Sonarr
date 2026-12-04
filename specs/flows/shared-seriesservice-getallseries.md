@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
+- `f8a7c6c4` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
 
 ## Scenarios
 

@@ -6,21 +6,21 @@
 - **Starts:** shared code, walked for the flows that run it on EpisodeControllerWithSignalR (D310), at `src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 10–75 in [`part-c3d7293c5df8`](pieces/part-c3d7293c5df8.md); each part lists their guesses and links too
+- **Shared steps:** under `66ed35aa` in [`part-41322642-afdcab`](pieces/part-41322642-afdcab.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
-- 2. calls EpisodeControllerWithSignalR.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
-  - 3. calls EpisodeService.GetEpisode (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:55`)
-    - 4. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:68`)
-  - 5. calls EpisodeControllerWithSignalR.MapToResource (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:56`)
-    - 6. calls EpisodeResourceMapper.ToResource (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:62`)
-    - 7. reads Series through ISeriesService.GetSeries, only if `includeSeries || includeEpisodeFile || includeImages` — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:66`)
-    - 8. calls SeriesResourceMapper.ToResource, only if `includeSeries` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:70`)
-    - 9. calls EpisodeFileResourceMapper.ToResource, only if `episode.EpisodeFile.Value` is set (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:75`)
-      - steps 10–75: the same in other flows, written once in [`part-c3d7293c5df8`](pieces/part-c3d7293c5df8.md), where step 1 is step 10 here
-- 76. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
+- `343dad69` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
+- `976719fd` calls EpisodeControllerWithSignalR.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
+  - `fa85cf14` calls EpisodeService.GetEpisode (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:55`)
+    - `ba46de12` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:68`)
+  - `09a8c3e6` calls EpisodeControllerWithSignalR.MapToResource (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:56`)
+    - `f7220511` calls EpisodeResourceMapper.ToResource (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:62`)
+    - `f74cde81` reads Series through ISeriesService.GetSeries, only if `includeSeries || includeEpisodeFile || includeImages` — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:66`)
+    - `1090ff06` calls SeriesResourceMapper.ToResource, only if `includeSeries` — ends: hub, SeriesResourceMapper.ToResource: shared code used by 11 places (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:70`)
+    - `66ed35aa` calls EpisodeFileResourceMapper.ToResource, only if `episode.EpisodeFile.Value` is set (`src/Sonarr.Api.V5/Episodes/EpisodeControllerWithSignalR.cs:75`)
+      - the steps under `66ed35aa` are the same in other flows, written once in [`part-41322642-afdcab`](pieces/part-41322642-afdcab.md)
+- `74c085d4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
 
 ## Scenarios
 

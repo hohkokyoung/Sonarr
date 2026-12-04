@@ -7,7 +7,7 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /system/events
-- **Shared steps:** 5–14 in [`part-ecbb403e7d5b`](pieces/part-ecbb403e7d5b.md), 18–36 in [`part-739a5cdac0a5`](pieces/part-739a5cdac0a5.md); each part lists their guesses and links too
+- **Shared steps:** under `534fb744` in [`part-033b11fa`](pieces/part-033b11fa.md), under `21e42cd1` in [`part-fc48c412`](pieces/part-fc48c412.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -18,28 +18,28 @@
 
 ## Steps
 
-- 1. runs on open: useExecuteCommand (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:31`)
-  - 2. declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
-  - 3. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
-- 4. runs on open: useEvents (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:43`)
-  - steps 5–14: the same in other flows, written once in [`part-ecbb403e7d5b`](pieces/part-ecbb403e7d5b.md), where step 1 is step 5 here
-- 15. runs on open: useEventOptions (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:46`)
-- 16. runs on open: useFilters (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:48`)
-- 17. runs on open: useCommandExecuting (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:50`)
-  - steps 18–36: the same in other flows, written once in [`part-739a5cdac0a5`](pieces/part-739a5cdac0a5.md), where step 1 is step 18 here
-- 37. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:103`)
-- 38. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:109`)
-- 39. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:120`)
-- 40. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:132`)
-- 41. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:149`)
-- 42. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:149`)
-- 43. calls translate, only if `isFetched && !error && !records.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:154`)
+- `2cac9d45` runs on open: useExecuteCommand (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:31`)
+  - `b01fed7f` declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
+  - `452a554f` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
+- `534fb744` runs on open: useEvents (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:43`)
+  - the steps under `534fb744` are the same in other flows, written once in [`part-033b11fa`](pieces/part-033b11fa.md)
+- `aecdb29a` runs on open: useEventOptions (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:46`)
+- `9fd3125a` runs on open: useFilters (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:48`)
+- `21e42cd1` runs on open: useCommandExecuting (first render, then every render) (`frontend/src/System/Events/LogsTable.tsx:50`)
+  - the steps under `21e42cd1` are the same in other flows, written once in [`part-fc48c412`](pieces/part-fc48c412.md)
+- `6fecb254` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:103`)
+- `28b3c358` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:109`)
+- `06889d3c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:120`)
+- `fd158231` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:132`)
+- `c98f707a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:149`)
+- `cb3195c4` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:149`)
+- `6f665f61` calls translate, only if `isFetched && !error && !records.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/System/Events/LogsTable.tsx:154`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 24 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 24 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 30 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

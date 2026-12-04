@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls ExpressionExtensions.GetPath (`src/NzbDrone.Common/EnsureThat/Ensure.cs:15`)
-  - 2. calls ExpressionExtensions.GetRightMostMember (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:21`)
-    - 3. calls ExpressionExtensions.GetRightMostMember, only if `e is LambdaExpression` — goes back to step 2 (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:28`)
-    - 4. calls ExpressionExtensions.GetRightMostMember, only if `callExpression.Object is MethodCallExpression || callExpression.Object is MemberExpression` — goes back to step 2 (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:42`)
-    - 5. calls ExpressionExtensions.GetRightMostMember, only if `callExpression.Object is MethodCallExpression || callExpression.Object is MemberExpression` is false (an earlier guard) — goes back to step 2 (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:46`)
-    - 6. calls ExpressionExtensions.GetRightMostMember, only if `e is UnaryExpression` — goes back to step 2 (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:52`)
-  - 7. calls ExpressionExtensions.ToPath (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:21`)
-    - 8. calls ExpressionExtensions.ToPath, only if `e.Expression is MemberExpression parent` — goes back to step 7 (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:13`)
+- `8b9efb3e` calls ExpressionExtensions.GetPath (`src/NzbDrone.Common/EnsureThat/Ensure.cs:15`)
+  - `4b26b229` calls ExpressionExtensions.GetRightMostMember (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:21`)
+    - `891cfa65` calls ExpressionExtensions.GetRightMostMember, only if `e is LambdaExpression` — goes back to step `4b26b229` (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:28`)
+    - `097b2a71` calls ExpressionExtensions.GetRightMostMember, only if `callExpression.Object is MethodCallExpression || callExpression.Object is MemberExpression` — goes back to step `4b26b229` (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:42`)
+    - `7e837fef` calls ExpressionExtensions.GetRightMostMember, only if `callExpression.Object is MethodCallExpression || callExpression.Object is MemberExpression` is false (an earlier guard) — goes back to step `4b26b229` (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:46`)
+    - `e8341849` calls ExpressionExtensions.GetRightMostMember, only if `e is UnaryExpression` — goes back to step `4b26b229` (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:52`)
+  - `3f3cd567` calls ExpressionExtensions.ToPath (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:21`)
+    - `efcae654` calls ExpressionExtensions.ToPath, only if `e.Expression is MemberExpression parent` — goes back to step `3f3cd567` (`src/NzbDrone.Common/EnsureThat/ExpressionExtensions.cs:13`)
 
 ## Scenarios
 

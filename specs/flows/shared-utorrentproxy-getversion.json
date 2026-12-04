@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "d594a1de2325",
-      "step": 1
+      "step": "18b5bd16"
     },
     {
       "ref": "a456b5112776",
-      "step": 2
+      "step": "6fdbe96e"
     },
     {
       "ref": "bc29867fee63",
-      "step": 3
+      "step": "02b12484"
     }
   ],
   "name": "UTorrentProxy.GetVersion",
@@ -52,18 +52,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "18b5bd16",
       "ref": "bde678a18d65"
     },
     {
-      "n": 2,
+      "id": "6fdbe96e",
       "ref": "ef646bff6e2d"
     },
     {
-      "n": 3,
+      "id": "02b12484",
       "ref": "280062c8e4ae"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "73b6182dfcee",
-      "step": 2
+      "step": "7b67c15f"
     },
     {
       "ref": "a28c8a34fb2d",
-      "step": 3
+      "step": "e68e7f2b"
     }
   ],
   "name": "HttpRequest.SetContent",
@@ -48,20 +48,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7ba79942",
       "ref": "f83d61243ed0"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "7ba79942",
+      "id": "7b67c15f",
       "ref": "26e0c252fdec"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "7ba79942",
+      "id": "e68e7f2b",
       "ref": "707e1d5c05a5"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

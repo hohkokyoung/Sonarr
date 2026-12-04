@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:144`)
+- `24f284e3` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:144`)
 
 ## Scenarios
 

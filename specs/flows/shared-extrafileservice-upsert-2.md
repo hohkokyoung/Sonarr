@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ExtraFileService.Upsert — ends: hub, ExtraFileService.Upsert: shared code used by 12 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:69`)
+- `b01b626d` calls ExtraFileService.Upsert — ends: hub, ExtraFileService.Upsert: shared code used by 12 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:69`)
 
 ## Scenarios
 

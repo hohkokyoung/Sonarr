@@ -6,25 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/DiskProviderBase.cs:493`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–13 in [`part-d876c24c5693`](pieces/part-d876c24c5693.md); each part lists their guesses and links too
+- **Shared steps:** under `73aad2a0` in [`part-995d936d`](pieces/part-995d936d.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: DiskProviderBase.GetMount, DiskProvider.GetMount, DiskProvider.GetMount; which one runs depends on the DiskProviderBase the call is made on at run time
-  - step 1: runs DiskProviderBase.GetMount
-  - step 2: runs DiskProvider.GetMount
-  - step 15: runs DiskProvider.GetMount
+  - step `f1bdfad4`: runs DiskProviderBase.GetMount
+  - step `a02c7241`: runs DiskProvider.GetMount
+  - step `484b4d13`: runs DiskProvider.GetMount
 
 ## Steps
 
-- 1. runs DiskProviderBase.GetMount 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:493`)
-- 2. runs DiskProvider.GetMount 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:30`)
-  - 3. calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
-    - steps 4–13: the same in other flows, written once in [`part-d876c24c5693`](pieces/part-d876c24c5693.md), where step 1 is step 4 here
-  - 14. calls DiskProviderBase.GetMount — goes back to the start (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
-- 15. runs DiskProvider.GetMount 🟡 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:30`)
-  - 16. calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:32`)
-  - 17. calls DiskProviderBase.GetMount — goes back to the start (`src/NzbDrone.Windows/Disk/DiskProvider.cs:34`)
+- `f1bdfad4` runs DiskProviderBase.GetMount 🟡 — goes back to the start (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:493`)
+- `a02c7241` runs DiskProvider.GetMount 🟡 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:30`)
+  - `73aad2a0` calls SymbolicLinkResolver.GetCompleteRealPath (`src/NzbDrone.Mono/Disk/DiskProvider.cs:32`)
+    - the steps under `73aad2a0` are the same in other flows, written once in [`part-995d936d`](pieces/part-995d936d.md)
+  - `e71d4b4d` calls DiskProviderBase.GetMount — goes back to the start (`src/NzbDrone.Mono/Disk/DiskProvider.cs:34`)
+- `484b4d13` runs DiskProvider.GetMount 🟡 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:30`)
+  - `df7b5405` calls DiskProvider.GetReparsePoint (`src/NzbDrone.Windows/Disk/DiskProvider.cs:32`)
+  - `e47c0c9d` calls DiskProviderBase.GetMount — goes back to the start (`src/NzbDrone.Windows/Disk/DiskProvider.cs:34`)
 
 ## Scenarios
 

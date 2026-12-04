@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:38`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–10 in [`part-5063fbca76a2`](pieces/part-5063fbca76a2.md); each part lists their guesses and links too
+- **Shared steps:** under `7c29fe80` in [`part-207cc6c3-cabe1c`](pieces/part-207cc6c3-cabe1c.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
 
 ## Checks
 
@@ -19,18 +19,18 @@
 
 ## Steps
 
-- 1. calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:40`)
-  - steps 2–10: the same in other flows, written once in [`part-5063fbca76a2`](pieces/part-5063fbca76a2.md), where step 1 is step 2 here
-- 11. calls HadoukenProxy.GetTorrents (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:42`)
-  - 12. calls HadoukenProxy.MapTorrent, only if `foreach (var item in torrentsRaw)` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:122`)
-    - 13. calls HadoukenProxy.ParseState (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:142`)
+- `7c29fe80` calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:40`)
+  - the steps under `7c29fe80` are the same in other flows, written once in [`part-207cc6c3-cabe1c`](pieces/part-207cc6c3-cabe1c.md)
+- `34e971d8` calls HadoukenProxy.GetTorrents (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:42`)
+  - `616ee542` calls HadoukenProxy.MapTorrent, only if `foreach (var item in torrentsRaw)` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:122`)
+    - `3dabcf5c` calls HadoukenProxy.ParseState (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:142`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `(HttpException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 1 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 1 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`)
-- throws DownloadClientException, only if `result.Error != null`, in step 1 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `7c29fe80` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `7c29fe80` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `7c29fe80` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`)
+- throws DownloadClientException, only if `result.Error != null`, in step `7c29fe80` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
 
 ## Scenarios
 

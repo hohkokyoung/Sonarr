@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
+- `501901dd` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:63`)
 
 ## Scenarios
 

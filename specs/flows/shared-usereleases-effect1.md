@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls enumToTitle, only if `!rejectionsMap.has(rejection.reason)` (`frontend/src/InteractiveSearch/useReleases.ts:472`)
-- 2. calls sortByProp, only if `!data` is false (an earlier guard) — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/InteractiveSearch/useReleases.ts:479`)
+- `74945a55` calls enumToTitle, only if `!rejectionsMap.has(rejection.reason)` (`frontend/src/InteractiveSearch/useReleases.ts:472`)
+- `249c5113` calls sortByProp, only if `!data` is false (an earlier guard) — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/InteractiveSearch/useReleases.ts:479`)
 
 ## Scenarios
 

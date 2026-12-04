@@ -7,23 +7,23 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Update/InstallUpdateService.cs:23`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Update/InstallUpdateService.cs:23)
-- **Shared steps:** 2–24 in [`part-cf549248c2c1`](pieces/part-cf549248c2c1.md); each part lists their guesses and links too
+- **Shared steps:** under `089e07cc` in [`part-f078158f`](pieces/part-f078158f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: a queued command matched to its job by type
-  - step 25: queues ApplicationUpdateCommand, which runs later, in the background
-  - step 25: Queues the job ApplicationUpdateCommand, which runs later, in the background (src/NzbDrone.Core/Update/InstallUpdateService.cs:283)
+  - step `875ab6b3`: queues ApplicationUpdateCommand, which runs later, in the background
+  - step `875ab6b3`: Queues the job ApplicationUpdateCommand, which runs later, in the background (src/NzbDrone.Core/Update/InstallUpdateService.cs:283)
 
 ## Can't be followed
 
-- ❓ step 18: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
+- ❓ step `4429818a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
 
 ## Steps
 
-- 1. calls InstallUpdateService.GetUpdatePackage (`src/NzbDrone.Core/Update/InstallUpdateService.cs:281`)
-  - steps 2–24: the same in other flows, written once in [`part-cf549248c2c1`](pieces/part-cf549248c2c1.md), where step 1 is step 2 here
-- 25. queues ApplicationUpdateCommand, which runs later, in the background 🟡, only if `GetUpdatePackage(message.Trigger, true) != null` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:283`)
+- `089e07cc` calls InstallUpdateService.GetUpdatePackage (`src/NzbDrone.Core/Update/InstallUpdateService.cs:281`)
+  - the steps under `089e07cc` are the same in other flows, written once in [`part-f078158f`](pieces/part-f078158f.md)
+- `875ab6b3` queues ApplicationUpdateCommand, which runs later, in the background 🟡, only if `GetUpdatePackage(message.Trigger, true) != null` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:283`)
 
 ## Scenarios
 

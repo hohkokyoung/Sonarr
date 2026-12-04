@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:192`)
-- 2. calls CustomFormatSpecificationBase.Clone, only if `foreach (var condition in format.Specifications)` (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:197`)
+- `26f036be` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:192`)
+- `fac18ef0` calls CustomFormatSpecificationBase.Clone, only if `foreach (var condition in format.Specifications)` (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:197`)
 
 ## Scenarios
 

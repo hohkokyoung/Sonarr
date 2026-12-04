@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "f01ef98a1392",
-      "step": 2
+      "step": "c7fa029c"
     },
     {
       "ref": "0cd92cea93d5",
-      "step": 4
+      "step": "e7cd39b6"
     }
   ],
   "name": "SqlBuilderExtensions.Join",
@@ -48,23 +48,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "9d45891e",
       "ref": "28dd1857658b"
     },
     {
-      "n": 2,
+      "id": "c7fa029c",
       "ref": "80d68adbc456"
     },
     {
-      "n": 3,
+      "id": "c3346b11",
       "ref": "3e8aa8206a14"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "c3346b11",
+      "id": "e7cd39b6",
       "ref": "8de0759d8ebe"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

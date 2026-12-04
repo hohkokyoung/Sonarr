@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:64`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–11 in [`part-f9779317414f`](pieces/part-f9779317414f.md), 13–63 in [`part-b882b7f79d66`](pieces/part-b882b7f79d66.md), 85–95 in [`part-54933e64c22d`](pieces/part-54933e64c22d.md); each part lists their guesses and links too
+- **Shared steps:** under `0784d1a1` in [`part-b2ee0838`](pieces/part-b2ee0838.md), under `cb202211` in [`part-c4524ee8`](pieces/part-c4524ee8.md), under `cece57d5` in [`part-1d1c740f`](pieces/part-1d1c740f.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 52: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
+- ❓ step `d4f6b599`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
 
 ## Checks
 
@@ -19,45 +19,45 @@
 
 ## Steps
 
-- 1. calls TorrentDownloadStation.GetTasks (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:66`)
-  - steps 2–11: the same in other flows, written once in [`part-f9779317414f`](pieces/part-f9779317414f.md), where step 1 is step 2 here
-- 12. calls SerialNumberProvider.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:67`)
-  - steps 13–63: the same in other flows, written once in [`part-b882b7f79d66`](pieces/part-b882b7f79d66.md), where step 1 is step 13 here
-- 64. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var torrent in torrents)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:75`)
-- 65. calls OsPath.Contains, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:77`)
-  - 66. calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) (`src/NzbDrone.Common/Disk/OsPath.cs:351`)
-  - 67. calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) — as in step 66 (`src/NzbDrone.Common/Disk/OsPath.cs:352`)
-- 68. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:82`)
-- 69. calls DownloadClientItemClientInfo.FromDownloadClient, only if `foreach (var torrent in torrents)` — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:94`)
-- 70. calls TorrentDownloadStation.CreateDownloadId, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:95`)
-- 71. calls TorrentDownloadStation.GetRemainingSize, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:98`)
-  - 72. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:267`)
-- 73. calls TorrentDownloadStation.GetRemainingTime, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:99`)
-  - 74. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:280`)
-  - 75. calls TorrentDownloadStation.GetRemainingSize, only if `downloadSpeed <= 0` is false (an earlier guard) — as in step 71 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:291`)
-- 76. calls TorrentDownloadStation.GetSeedRatio, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:100`)
-  - 77. calls TryParseExtensions.ParseInt64 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:298`)
-  - 78. calls TryParseExtensions.ParseInt64 — as in step 77 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:299`)
-- 79. calls TorrentDownloadStation.GetStatus, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:101`)
-  - 80. calls TorrentDownloadStation.GetRemainingSize, only if `torrent.Status` — as in step 71 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:250`)
-- 81. calls TorrentDownloadStation.GetMessage, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:102`)
-  - 82. calls ILocalizationService.GetLocalizedString, only if `torrent.Status == DownloadStationTaskStatus.Extracting` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:229`)
-- 83. calls TorrentDownloadStation.IsFinished, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:105`)
-- 84. calls TorrentDownloadStation.GetOutputPath, only if `item.Status == DownloadItemStatus.Completed || item.Status == DownloadItemStatus.Failed` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:109`)
-  - steps 85–95: the same in other flows, written once in [`part-54933e64c22d`](pieces/part-54933e64c22d.md), where step 1 is step 85 here
+- `0784d1a1` calls TorrentDownloadStation.GetTasks (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:66`)
+  - the steps under `0784d1a1` are the same in other flows, written once in [`part-b2ee0838`](pieces/part-b2ee0838.md)
+- `cb202211` calls SerialNumberProvider.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:67`)
+  - the steps under `cb202211` are the same in other flows, written once in [`part-c4524ee8`](pieces/part-c4524ee8.md)
+- `0792c3e3` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var torrent in torrents)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:75`)
+- `1c584433` calls OsPath.Contains, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:77`)
+  - `52357f41` calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) (`src/NzbDrone.Common/Disk/OsPath.cs:351`)
+  - `c150e8d1` calls OsPath.GetFragments, only if `!IsRooted || !other.IsRooted` is false (an earlier guard) — as in step `52357f41` (`src/NzbDrone.Common/Disk/OsPath.cs:352`)
+- `b19be065` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:82`)
+- `4af415e8` calls DownloadClientItemClientInfo.FromDownloadClient, only if `foreach (var torrent in torrents)` — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:94`)
+- `ed4e6a4a` calls TorrentDownloadStation.CreateDownloadId, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:95`)
+- `7f4925b4` calls TorrentDownloadStation.GetRemainingSize, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:98`)
+  - `5361c509` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:267`)
+- `b8dab969` calls TorrentDownloadStation.GetRemainingTime, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:99`)
+  - `488182b5` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:280`)
+  - `0294519b` calls TorrentDownloadStation.GetRemainingSize, only if `downloadSpeed <= 0` is false (an earlier guard) — as in step `7f4925b4` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:291`)
+- `121d42f4` calls TorrentDownloadStation.GetSeedRatio, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:100`)
+  - `0e7d9a69` calls TryParseExtensions.ParseInt64 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:298`)
+  - `d37ef3a7` calls TryParseExtensions.ParseInt64 — as in step `0e7d9a69` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:299`)
+- `d72df5f1` calls TorrentDownloadStation.GetStatus, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:101`)
+  - `758abd51` calls TorrentDownloadStation.GetRemainingSize, only if `torrent.Status` — as in step `7f4925b4` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:250`)
+- `e51fce01` calls TorrentDownloadStation.GetMessage, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:102`)
+  - `30c59a76` calls ILocalizationService.GetLocalizedString, only if `torrent.Status == DownloadStationTaskStatus.Extracting` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:229`)
+- `15cb771d` calls TorrentDownloadStation.IsFinished, only if `foreach (var torrent in torrents)` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:105`)
+- `cece57d5` calls TorrentDownloadStation.GetOutputPath, only if `item.Status == DownloadItemStatus.Completed || item.Status == DownloadItemStatus.Failed` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:109`)
+  - the steps under `cece57d5` are the same in other flows, written once in [`part-1d1c740f`](pieces/part-1d1c740f.md)
 
 ## Early exits
 
-- throws an exception, only if `(Exception ex)`, in step 12 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`)
-- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step 17 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
-- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step 21 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
-- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
-- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step 49 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
-- throws an exception, only if `(Exception ex)`, in step 87 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`)
+- throws an exception, only if `(Exception ex)`, in step `cb202211` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`)
+- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step `ecb0771f` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
+- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
+- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
+- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
+- throws an exception, only if `(Exception ex)`, in step `e2013aa7` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SharedFolderResolver.cs:40`)
 
 ## Scenarios
 

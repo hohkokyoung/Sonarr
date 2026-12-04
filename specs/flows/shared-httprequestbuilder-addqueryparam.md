@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DictionaryExtensions.Add (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:314`)
+- `ed10699b` calls DictionaryExtensions.Add (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:314`)
 
 ## Scenarios
 

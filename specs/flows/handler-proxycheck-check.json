@@ -19,31 +19,31 @@
   "links": [
     {
       "ref": "45f1e2cc2a19",
-      "step": 1
+      "step": "17544d95"
     },
     {
       "ref": "42658f32cf8b",
-      "step": 2
+      "step": "154501d9"
     },
     {
       "ref": "c882dd5b1b36",
-      "step": 3
+      "step": "46b65573"
     },
     {
       "ref": "2e773f03a4ad",
-      "step": 4
+      "step": "a7d9aae9"
     },
     {
       "ref": "1e75111092bd",
-      "step": 5
+      "step": "ad62bf49"
     },
     {
       "ref": "a1f6b5dfb909",
-      "step": 7
+      "step": "136619e6"
     },
     {
       "ref": "e0c9bfd8fe53",
-      "step": 8
+      "step": "5a1c158d"
     }
   ],
   "name": "ProxyCheck.Check on NzbDrone.Core.Configuration.Events.ConfigSavedEvent",
@@ -72,43 +72,43 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "17544d95",
       "ref": "edb1ff878e29"
     },
     {
-      "n": 2,
+      "id": "154501d9",
       "ref": "d3e6f4bb4454"
     },
     {
-      "n": 3,
+      "id": "46b65573",
       "ref": "0c13d9ad540c"
     },
     {
-      "n": 4,
+      "id": "a7d9aae9",
       "ref": "7ce7dc0e5ff7"
     },
     {
-      "n": 5,
+      "id": "ad62bf49",
       "ref": "0822b935ed24"
     },
     {
-      "n": 6,
+      "id": "7750ad18",
       "ref": "dfbb47b6f325"
     },
     {
-      "n": 7,
+      "id": "136619e6",
       "ref": "c13bbfe120df"
     },
     {
-      "n": 8,
+      "id": "5a1c158d",
       "ref": "a85edc318a55"
     }
   ],
   "unknowns": [
     {
       "ref": "4c1d45535979",
-      "step": 6
+      "step": "7750ad18"
     }
   ],
-  "version": 8
+  "version": 9
 }

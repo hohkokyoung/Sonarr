@@ -7,7 +7,7 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:26`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:26)
-- **Shared steps:** 7–9 in [`part-73bd698d7470`](pieces/part-73bd698d7470.md), 24–165 in [`part-e253446784cd`](pieces/part-e253446784cd.md), 168–172 in [`part-ded80a68962b`](pieces/part-ded80a68962b.md); each part lists their guesses and links too
+- **Shared steps:** under `8645bb3e` in [`part-34e6b8a3`](pieces/part-34e6b8a3.md), under `d71d13c3` in [`part-0b1d24c0`](pieces/part-0b1d24c0.md), under `3054e5f4` in [`part-ef462599`](pieces/part-ef462599.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -20,53 +20,53 @@
 
 ## Steps
 
-- 1. reads Series through ISeriesService.GetSeries, only if `foreach (var seriesId in message.SeriesIds)` — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:108`)
-- 2. calls IMediaFileService.GetFilesBySeries, only if `foreach (var seriesId in message.SeriesIds)` — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:109`)
-- 3. calls LoggerExtensions.ProgressDebug, only if `foreach (var seriesId in message.SeriesIds)` — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:111`)
-- 4. calls IRootFolderService.GetBestRootFolderPath, only if `mediaFiles.Count == 0` is false (an earlier guard) — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:119`)
-- 5. calls IDiskProvider.FolderExists, only if `mediaFiles.Count == 0` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:121`)
-- 6. calls CommandResultReporter.Report, only if `!_diskProvider.FolderExists(rootFolder)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:124`)
-  - steps 7–9: the same in other flows, written once in [`part-73bd698d7470`](pieces/part-73bd698d7470.md), where step 1 is step 7 here
-- 10. calls DiskProviderBase.GetDirectories, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:128`)
-  - 11. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:157`)
-  - 12. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:157`)
-- 13. calls EnumerableExtensions.Empty, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:128`)
-- 14. calls CommandResultReporter.Report, only if `_diskProvider.GetDirectories(rootFolder).Empty()` — as in step 6 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:131`)
-- 15. calls IDiskProvider.FolderExists, only if `_diskProvider.GetDirectories(rootFolder).Empty()` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:135`)
-- 16. calls CommandResultReporter.Report, only if `!_diskProvider.FolderExists(series.Path)` — as in step 6 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:138`)
-- 17. calls IDiskProvider.FileExists, only if `foreach (var episodeFile in mediaFiles)` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:146`)
-- 18. calls DiskProviderBase.GetParentFolder, only if `_diskProvider.FileExists(fullPath)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:150`)
-  - 19. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:397`)
-  - 20. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:397`)
-- 21. calls DiskProviderBase.GetParentFolder, only if `_diskProvider.FileExists(fullPath)` — as in step 18 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:150`)
-- 22. calls PathExtensions.GetRelativePath, only if `_diskProvider.FileExists(fullPath)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:150`)
-- 23. calls RecycleBinProvider.DeleteFile, only if `_diskProvider.FileExists(fullPath)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:154`)
-  - steps 24–165: the same in other flows, written once in [`part-e253446784cd`](pieces/part-e253446784cd.md), where step 1 is step 24 here
-- 166. calls CommandResultReporter.Report, only if `(Exception e)` — as in step 6 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:159`)
-- 167. calls MediaFileService.Delete, only if `_diskProvider.FileExists(fullPath)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:163`)
-  - steps 168–172: the same in other flows, written once in [`part-ded80a68962b`](pieces/part-ded80a68962b.md), where step 1 is step 168 here
-- 173. calls LoggerExtensions.ProgressDebug, only if `!_diskProvider.FolderExists(series.Path)` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:167`)
-- 174. calls CommandResultReporter.Report, only if `(Exception ex)` — as in step 6 (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:172`)
+- `9042d8b9` reads Series through ISeriesService.GetSeries, only if `foreach (var seriesId in message.SeriesIds)` — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:108`)
+- `cae15365` calls IMediaFileService.GetFilesBySeries, only if `foreach (var seriesId in message.SeriesIds)` — ends: hub, IMediaFileService.GetFilesBySeries: shared code used by 12 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:109`)
+- `92650d50` calls LoggerExtensions.ProgressDebug, only if `foreach (var seriesId in message.SeriesIds)` — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:111`)
+- `17124fb8` calls IRootFolderService.GetBestRootFolderPath, only if `mediaFiles.Count == 0` is false (an earlier guard) — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:119`)
+- `d8a2e59f` calls IDiskProvider.FolderExists, only if `mediaFiles.Count == 0` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:121`)
+- `8645bb3e` calls CommandResultReporter.Report, only if `!_diskProvider.FolderExists(rootFolder)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:124`)
+  - the steps under `8645bb3e` are the same in other flows, written once in [`part-34e6b8a3`](pieces/part-34e6b8a3.md)
+- `660cf9e9` calls DiskProviderBase.GetDirectories, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:128`)
+  - `c8303212` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:157`)
+  - `397267c0` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:157`)
+- `f9b1992b` calls EnumerableExtensions.Empty, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:128`)
+- `20373c70` calls CommandResultReporter.Report, only if `_diskProvider.GetDirectories(rootFolder).Empty()` — as in step `8645bb3e` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:131`)
+- `75b28157` calls IDiskProvider.FolderExists, only if `_diskProvider.GetDirectories(rootFolder).Empty()` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:135`)
+- `77301d68` calls CommandResultReporter.Report, only if `!_diskProvider.FolderExists(series.Path)` — as in step `8645bb3e` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:138`)
+- `e040d9f2` calls IDiskProvider.FileExists, only if `foreach (var episodeFile in mediaFiles)` — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:146`)
+- `04401ade` calls DiskProviderBase.GetParentFolder, only if `_diskProvider.FileExists(fullPath)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:150`)
+  - `5d32773c` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:397`)
+  - `d0694b4e` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:397`)
+- `9f06c8e3` calls DiskProviderBase.GetParentFolder, only if `_diskProvider.FileExists(fullPath)` — as in step `04401ade` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:150`)
+- `dfe7dc6c` calls PathExtensions.GetRelativePath, only if `_diskProvider.FileExists(fullPath)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:150`)
+- `d71d13c3` calls RecycleBinProvider.DeleteFile, only if `_diskProvider.FileExists(fullPath)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:154`)
+  - the steps under `d71d13c3` are the same in other flows, written once in [`part-0b1d24c0`](pieces/part-0b1d24c0.md)
+- `de110cd9` calls CommandResultReporter.Report, only if `(Exception e)` — as in step `8645bb3e` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:159`)
+- `3054e5f4` calls MediaFileService.Delete, only if `_diskProvider.FileExists(fullPath)` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:163`)
+  - the steps under `3054e5f4` are the same in other flows, written once in [`part-ef462599`](pieces/part-ef462599.md)
+- `0b2e4db7` calls LoggerExtensions.ProgressDebug, only if `!_diskProvider.FolderExists(series.Path)` is false (an earlier guard) — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:167`)
+- `3882b604` calls CommandResultReporter.Report, only if `(Exception ex)` — as in step `8645bb3e` (`src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:172`)
 
 ## Handled errors
 
-- throws RecycleBinException, in step 23 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws RecycleBinException, in step 23 (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 32 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 32 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws an exception, in step 32 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 32 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 32 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 49 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws FileAlreadyExistsException, in step 58 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws an exception, in step 60 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws an exception, in step 70 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws an exception, in step 70 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 78 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws an exception, in step 87 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 89 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws an exception, in step 133 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
-- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step 134 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws RecycleBinException, in step `d71d13c3` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:103`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws RecycleBinException, in step `d71d13c3` (`src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:128`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws an exception, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `8595e28d` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws FileAlreadyExistsException, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws an exception, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws an exception, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws DestinationAlreadyExistsException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws an exception, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws an exception, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
+- throws IOException, turned into RecycleBinException at src/NzbDrone.Core/MediaFiles/RecycleBinProvider.cs:125, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileDeletionService.cs:156`
 
 ## Scenarios
 

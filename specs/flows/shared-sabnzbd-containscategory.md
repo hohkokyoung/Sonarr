@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:525`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace, only if `categories == null || categories.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:530`)
+- `4b1e2578` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:525`)
+- `3f3b7118` calls StringExtensions.IsNullOrWhiteSpace, only if `categories == null || categories.Empty()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:530`)
 
 ## Scenarios
 

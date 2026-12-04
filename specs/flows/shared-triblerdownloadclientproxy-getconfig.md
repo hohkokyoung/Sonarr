@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:73`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-5a45ff005817`](pieces/part-5a45ff005817.md), 8–12 in [`part-2ff018ba21d2`](pieces/part-2ff018ba21d2.md); each part lists their guesses and links too
+- **Shared steps:** under `29989ff2` in [`part-79977069-d806af`](pieces/part-79977069-d806af.md), under `a3285805` in [`part-27998818`](pieces/part-27998818.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 11: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -18,18 +18,24 @@
 
 ## Steps
 
-- 1. calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:75`)
-  - steps 2–6: the same in other flows, written once in [`part-5a45ff005817`](pieces/part-5a45ff005817.md), where step 1 is step 2 here
-- 7. calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:76`)
-  - steps 8–12: the same in other flows, written once in [`part-2ff018ba21d2`](pieces/part-2ff018ba21d2.md), where step 1 is step 8 here
+- `29989ff2` calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:75`)
+  - the steps under `29989ff2` are the same in other flows, written once in [`part-79977069-d806af`](pieces/part-79977069-d806af.md)
+- `64bdffef` calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:76`)
+  - `28662a3a` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47`)
+  - `a3285805` calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47`)
+    - the steps under `a3285805` are the same in other flows, written once in [`part-27998818`](pieces/part-27998818.md)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 9 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
-- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 9 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
+- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `a3285805` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
 
 ## Scenarios
 
 - main path: no early exit taken · tests not measured: no coverage run yet (`stangent tests coverage`)
 - throws DownloadClientAuthenticationException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66): `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized` ← `(HttpException ex)` · tests not measured: no coverage run yet (`stangent tests coverage`)
 - throws DownloadClientUnavailableException (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69): `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized` ← `(HttpException ex)` · tests not measured: no coverage run yet (`stangent tests coverage`)
+
+## Links
+
+- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)

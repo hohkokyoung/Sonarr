@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls StringExtensions.TrimEnd (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:101`)
-- 2. calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:101`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
-- 4. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:101`)
+- `76c03f1b` calls StringExtensions.TrimEnd (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:101`)
+- `182daf22` calls RssParser.ParseUrl (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:101`)
+  - `10d2a852` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:347`)
+- `e4d174dd` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:101`)
 
 ## Scenarios
 

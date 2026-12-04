@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls TaskExtensions.LogExceptions (`src/NzbDrone.Core/Jobs/Scheduler.cs:58`)
+- `0dbc4f8b` calls TaskExtensions.LogExceptions (`src/NzbDrone.Core/Jobs/Scheduler.cs:58`)
 
 ## Scenarios
 

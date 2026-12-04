@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls getQueryPath (`frontend/src/Helpers/Hooks/useApiMutation.ts:42`)
-- 2. leaves fetchJson to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
-- 3. declares GET (URL built at runtime), sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by a mutation hook, sent when `mutate(…)` is called (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
-- 4. leaves getQueryString to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Helpers/Hooks/useApiMutation.ts:61`)
+- `cce488c8` calls getQueryPath (`frontend/src/Helpers/Hooks/useApiMutation.ts:42`)
+- `b2bde7f2` leaves fetchJson to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
+- `5b69d678` declares GET (URL built at runtime), sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by a mutation hook, sent when `mutate(…)` is called (`frontend/src/Helpers/Hooks/useApiMutation.ts:59`)
+- `27a36f11` leaves getQueryString to the mutation it sets up: it runs only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, run when `mutate(…)` is called (`frontend/src/Helpers/Hooks/useApiMutation.ts:61`)
 
 ## Scenarios
 

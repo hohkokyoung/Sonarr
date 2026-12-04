@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:127`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–9 in [`part-e94538a84053`](pieces/part-e94538a84053.md); each part lists their guesses and links too
+- **Shared steps:** under `52165d99` in [`part-37dacdd7`](pieces/part-37dacdd7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:129`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:130`)
-- 3. calls RssParser.GetEnclosureLength, only if `!sizeString.IsNullOrWhiteSpace() && long.TryParse(sizeString, out var size)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:135`)
-  - steps 4–9: the same in other flows, written once in [`part-e94538a84053`](pieces/part-e94538a84053.md), where step 1 is step 4 here
+- `fd208ec0` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:129`)
+- `cec5cca3` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:130`)
+- `52165d99` calls RssParser.GetEnclosureLength, only if `!sizeString.IsNullOrWhiteSpace() && long.TryParse(sizeString, out var size)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:135`)
+  - the steps under `52165d99` are the same in other flows, written once in [`part-37dacdd7`](pieces/part-37dacdd7.md)
 
 ## Scenarios
 

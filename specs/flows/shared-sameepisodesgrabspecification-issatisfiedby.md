@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls SameEpisodesSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:22`)
-  - 2. calls EnumerableExtensions.SelectList (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:19`)
-  - 3. calls EpisodeService.GetEpisodesByFileId, only if `foreach (var episodeFileId in episodeFileIds)` (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:24`)
-    - 4. calls EpisodeRepository.GetEpisodeByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:171`)
-      - 5. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:94`)
-- 6. calls DownloadSpecDecision.Accept, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:24`)
-- 7. calls DownloadSpecDecision.Reject, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:28`)
+- `42d29900` calls SameEpisodesSpecification.IsSatisfiedBy (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:22`)
+  - `7e72fe8c` calls EnumerableExtensions.SelectList (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:19`)
+  - `2441d55c` calls EpisodeService.GetEpisodesByFileId, only if `foreach (var episodeFileId in episodeFileIds)` (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesSpecification.cs:24`)
+    - `77f1e957` calls EpisodeRepository.GetEpisodeByFileId (`src/NzbDrone.Core/Tv/EpisodeService.cs:171`)
+      - `e97a2d63` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:94`)
+- `b4f6df90` calls DownloadSpecDecision.Accept, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:24`)
+- `61ec8675` calls DownloadSpecDecision.Reject, only if `_sameEpisodesSpecification.IsSatisfiedBy(subject.Episodes)` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/SameEpisodesGrabSpecification.cs:28`)
 
 ## Scenarios
 

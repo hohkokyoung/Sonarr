@@ -7,12 +7,12 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:3`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:3)
-- **Shared steps:** 2–5 in [`part-22d6a21b5445`](pieces/part-22d6a21b5445.md); each part lists their guesses and links too
+- **Shared steps:** under `358a9a3c` in [`part-93263f11`](pieces/part-93263f11.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls CommandQueueManager.CleanCommands (`src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:14`)
-  - steps 2–5: the same in other flows, written once in [`part-22d6a21b5445`](pieces/part-22d6a21b5445.md), where step 1 is step 2 here
+- `358a9a3c` calls CommandQueueManager.CleanCommands (`src/NzbDrone.Core/Messaging/Commands/CleanupCommandMessagingService.cs:14`)
+  - the steps under `358a9a3c` are the same in other flows, written once in [`part-93263f11`](pieces/part-93263f11.md)
 
 ## Scenarios
 

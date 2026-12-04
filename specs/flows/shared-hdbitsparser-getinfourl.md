@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:99`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–7 in [`part-17b8c13f653a`](pieces/part-17b8c13f653a.md); each part lists their guesses and links too
+- **Shared steps:** under `6682856e` in [`part-02c3ee2d`](pieces/part-02c3ee2d.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
-  - 3. calls HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
-- 4. calls HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
-  - steps 5–7: the same in other flows, written once in [`part-17b8c13f653a`](pieces/part-17b8c13f653a.md), where step 1 is step 5 here
+- `11a29db2` calls HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
+  - `3acaea31` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
+  - `99d7f5f1` calls HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
+- `6682856e` calls HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:101`)
+  - the steps under `6682856e` are the same in other flows, written once in [`part-02c3ee2d`](pieces/part-02c3ee2d.md)
 
 ## Scenarios
 

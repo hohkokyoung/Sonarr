@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls OAuthTools.EqualsIgnoreCase (`src/NzbDrone.Common/OAuth/OAuthTools.cs:211`)
-- 2. calls WebParameterCollection.RemoveAll (`src/NzbDrone.Common/OAuth/OAuthTools.cs:213`)
-- 3. calls OAuthTools.UrlEncodeStrict, only if `foreach (var parameter in copy)` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:217`)
-  - 4. calls OAuthTools.PercentEncode (`src/NzbDrone.Common/OAuth/OAuthTools.cs:160`)
-- 5. calls WebParameterCollection.Sort (`src/NzbDrone.Common/OAuth/OAuthTools.cs:220`)
+- `bfd1f063` calls OAuthTools.EqualsIgnoreCase (`src/NzbDrone.Common/OAuth/OAuthTools.cs:211`)
+- `1a3b09f9` calls WebParameterCollection.RemoveAll (`src/NzbDrone.Common/OAuth/OAuthTools.cs:213`)
+- `0d18c2e3` calls OAuthTools.UrlEncodeStrict, only if `foreach (var parameter in copy)` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:217`)
+  - `f6397ca2` calls OAuthTools.PercentEncode (`src/NzbDrone.Common/OAuth/OAuthTools.cs:160`)
+- `8a46ebad` calls WebParameterCollection.Sort (`src/NzbDrone.Common/OAuth/OAuthTools.cs:220`)
 
 ## Scenarios
 

@@ -19,17 +19,17 @@
   "exits": [
     {
       "ref": "856db3dae732",
-      "step": 3
+      "step": "f29995da"
     },
     {
       "ref": "9c6aaed00384",
-      "step": 3
+      "step": "f29995da"
     }
   ],
   "guesses": [
     {
       "ref": "f255a1db2259",
-      "step": 1
+      "step": "10957284"
     }
   ],
   "handled": [],
@@ -40,31 +40,31 @@
   "links": [
     {
       "ref": "be779c2f849b",
-      "step": 11
+      "step": "7680a24a"
     },
     {
       "ref": "7779c94ea0d8",
-      "step": 12
+      "step": "6b20cf54"
     },
     {
       "ref": "4d4c27f40746",
-      "step": 14
+      "step": "f2e300ad"
     },
     {
       "ref": "d8d1058fb5ed",
-      "step": 15
+      "step": "d6388490"
     },
     {
       "ref": "91188a1a4b7d",
-      "step": 16
+      "step": "0b499bd7"
     },
     {
       "ref": "744bd6850373",
-      "step": 19
+      "step": "cd44a45d"
     },
     {
       "ref": "b03d8c32e442",
-      "step": 20
+      "step": "22162bf5"
     }
   ],
   "name": "Are you sure you want to delete the backup '{name}'?",
@@ -140,111 +140,111 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "10957284",
       "ref": "79031b592923"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "10957284",
+      "id": "28433c42",
       "ref": "d564c4756333"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "28433c42",
+      "id": "f29995da",
       "ref": "5aa0c1ec4d6f"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "f29995da",
+      "id": "4acb17bc",
       "ref": "26cbaaf11312"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "4acb17bc",
+      "id": "305ff9df",
       "ref": "2a44697813ca"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "305ff9df",
+      "id": "4527b72f",
       "ref": "832a1cb4a28c"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "4527b72f",
+      "id": "fc55c591",
       "ref": "3502b81d78c1"
     },
     {
-      "from": 4,
-      "n": 8,
+      "from": "4acb17bc",
+      "id": "bff6ce2e",
       "ref": "5b1552b6fb39"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "bff6ce2e",
+      "id": "5cf40d21",
       "ref": "e4cb03f01d1c"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "5cf40d21",
+      "id": "8df2189f",
       "ref": "0b39e051c346"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "8df2189f",
+      "id": "7680a24a",
       "ref": "d4c56f91ce3f"
     },
     {
-      "from": 8,
-      "n": 12,
+      "from": "bff6ce2e",
+      "id": "6b20cf54",
       "ref": "4fa6c68452ac"
     },
     {
-      "from": 8,
-      "n": 13,
+      "from": "bff6ce2e",
+      "id": "93f6e248",
       "ref": "fa46a136b02c"
     },
     {
-      "from": 13,
-      "n": 14,
+      "from": "93f6e248",
+      "id": "f2e300ad",
       "ref": "8afd43dfe4c5"
     },
     {
-      "from": 8,
-      "n": 15,
+      "from": "bff6ce2e",
+      "id": "d6388490",
       "ref": "4e121c072b99"
     },
     {
-      "from": 8,
-      "n": 16,
+      "from": "bff6ce2e",
+      "id": "0b499bd7",
       "ref": "62b15b6de107"
     },
     {
-      "from": 3,
-      "n": 17,
+      "from": "f29995da",
+      "id": "a8dcbf5a",
       "ref": "cbac9858e593"
     },
     {
-      "from": 17,
-      "n": 18,
+      "from": "a8dcbf5a",
+      "id": "82639ba9",
       "ref": "5629d7d58dfa",
-      "sameAs": 9
+      "sameAs": "5cf40d21"
     },
     {
-      "from": 3,
-      "n": 19,
+      "from": "f29995da",
+      "id": "cd44a45d",
       "ref": "3f9c80553577"
     },
     {
-      "from": 3,
-      "n": 20,
+      "from": "f29995da",
+      "id": "22162bf5",
       "ref": "225a2266f7ce"
     },
     {
-      "from": 3,
-      "n": 21,
+      "from": "f29995da",
+      "id": "85326f75",
       "ref": "f93035fd7c4f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

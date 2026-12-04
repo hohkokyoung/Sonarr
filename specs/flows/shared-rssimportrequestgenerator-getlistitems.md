@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
-- 2. calls RssImportRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
+- `1fd3a073` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
+- `f9e1cdb3` calls RssImportRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Rss/RssImportRequestGenerator.cs:15`)
 
 ## Scenarios
 

@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls StringExtensions.Join — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:93`)
-- 2. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:94`)
-- 3. calls DelayProfileService.FetchBestForTags, only if `_bestForTagsCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:94`)
-  - 4. reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:99`)
-  - 5. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:100`)
+- `d060178b` calls StringExtensions.Join — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:93`)
+- `8eba6575` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:94`)
+- `f39bb926` calls DelayProfileService.FetchBestForTags, only if `_bestForTagsCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:94`)
+  - `82fff1c7` reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:99`)
+  - `2701bbf8` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:100`)
 
 ## Scenarios
 

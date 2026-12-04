@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "55bc68f66e5c",
-      "step": 1
+      "step": "21975716"
     }
   ],
   "name": "PendingReleaseService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "21975716",
       "ref": "b617442d7bcf"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

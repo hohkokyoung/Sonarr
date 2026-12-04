@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:47`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-ef50652a0c07`](pieces/part-ef50652a0c07.md); each part lists their guesses and links too
+- **Shared steps:** under `9f73c7aa` in [`part-a8fd7562`](pieces/part-a8fd7562.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls TraktQueryHelper.BuildFilterParameters (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:49`)
-  - steps 2–6: the same in other flows, written once in [`part-ef50652a0c07`](pieces/part-ef50652a0c07.md), where step 1 is step 2 here
+- `9f73c7aa` calls TraktQueryHelper.BuildFilterParameters (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:49`)
+  - the steps under `9f73c7aa` are the same in other flows, written once in [`part-a8fd7562`](pieces/part-a8fd7562.md)
 
 ## Scenarios
 

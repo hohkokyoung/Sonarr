@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "f565fde5da0a",
-      "step": 7
+      "step": "292aacc9"
     },
     {
       "ref": "338dca889b8a",
-      "step": 8
+      "step": "d651d426"
     }
   ],
   "name": "TaskManager.HandleAsync on NzbDrone.Core.Configuration.Events.ConfigSavedEvent",
@@ -52,40 +52,40 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3f164564",
       "ref": "e624b181b009"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "3f164564",
+      "id": "02462e9a",
       "ref": "10d3ef60dabd"
     },
     {
-      "n": 3,
+      "id": "0222235e",
       "ref": "1c8b0bc7334a"
     },
     {
-      "n": 4,
+      "id": "829ebc0e",
       "ref": "1bbc3afa2d98",
-      "sameAs": 1
+      "sameAs": "3f164564"
     },
     {
-      "n": 5,
+      "id": "21816c8e",
       "ref": "b17da31c9fd4"
     },
     {
-      "n": 6,
+      "id": "ba149f9c",
       "ref": "08440e5573bf"
     },
     {
-      "n": 7,
+      "id": "292aacc9",
       "ref": "e75115bf0bc9"
     },
     {
-      "n": 8,
+      "id": "d651d426",
       "ref": "ac4f4ace0e06"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

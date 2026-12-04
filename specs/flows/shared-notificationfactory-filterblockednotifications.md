@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:177`)
+- `86969f06` calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/Notifications/NotificationFactory.cs:177`)
 
 ## Scenarios
 

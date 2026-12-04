@@ -8,14 +8,14 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:234)
 - **Inputs:** ImportListExclusionBulkResource.Ids
-- **Shared steps:** 6–15 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `bcc0db4d` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
-  - step 1: calls useSelect
-  - step 19: calls useSelect
-- 🟡 step 2: calls useDeleteImportListExclusions: calls a value taken from useDeleteImportListExclusions's result; what it runs isn't known, so useDeleteImportListExclusions stands for it
+  - step `1f4954ca`: calls useSelect
+  - step `60c41f74`: calls useSelect
+- 🟡 step `4cb41724`: calls useDeleteImportListExclusions: calls a value taken from useDeleteImportListExclusions's result; what it runs isn't known, so useDeleteImportListExclusions stands for it
 
 ## Checks
 
@@ -29,22 +29,22 @@
 
 ## Steps
 
-- 1. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:105`)
-- 2. calls useDeleteImportListExclusions 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:105`)
-  - 3. calls DELETE {base}/api/v5/importlistexclusion/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:146`)
-    - 4. runs ImportListExclusionController.DeleteImportListExclusions (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:82`)
-      - 5. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 6–15: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 6 here
-      - 16. calls ImportListExclusionService.Delete (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:84`)
-        - 17. saves ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:47`)
-      - 18. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:86`)
-- 19. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:107`)
+- `1f4954ca` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:105`)
+- `4cb41724` calls useDeleteImportListExclusions 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:105`)
+  - `4f5bab1e` calls DELETE {base}/api/v5/importlistexclusion/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:146`)
+    - `93687d9a` runs ImportListExclusionController.DeleteImportListExclusions (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:82`)
+      - `bcc0db4d` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `bcc0db4d` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `d6728cda` calls ImportListExclusionService.Delete (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:84`)
+        - `587c3c05` saves ImportListExclusions — ends: database, ImportListExclusions (`src/NzbDrone.Core/ImportLists/Exclusions/ImportListExclusionService.cs:47`)
+      - `e87c38da` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/ImportLists/ImportListExclusionController.cs:86`)
+- `60c41f74` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/ImportLists/ImportListExclusions/ImportListExclusions.tsx:107`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

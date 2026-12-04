@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked for the flows that run it on IndexerFactory (D310), at `src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:89`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–150 in [`part-04ab2e4fbcef`](pieces/part-04ab2e4fbcef.md); each part lists their guesses and links too
+- **Shared steps:** under `52da68f6` in [`part-7db33365`](pieces/part-7db33365.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -340,9 +340,9 @@
 
 ## Steps
 
-- 1. calls IndexerFactory.Active (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
-  - 2. calls ProviderFactory.Active (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:42`)
-    - steps 3–150: the same in other flows, written once in [`part-04ab2e4fbcef`](pieces/part-04ab2e4fbcef.md), where step 1 is step 3 here
+- `02a456fd` calls IndexerFactory.Active (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:91`)
+  - `52da68f6` calls ProviderFactory.Active (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:42`)
+    - the steps under `52da68f6` are the same in other flows, written once in [`part-7db33365`](pieces/part-7db33365.md)
 
 ## Scenarios
 

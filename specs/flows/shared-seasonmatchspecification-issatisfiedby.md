@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:23`)
-- 2. calls DownloadSpecDecision.Accept, only if `singleEpisodeSpec == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:30`)
-- 3. calls DownloadSpecDecision.Reject, only if `!matches` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:42`)
-- 4. calls DownloadSpecDecision.Accept, only if `!matches` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:45`)
+- `c40adf6c` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:23`)
+- `08683d06` calls DownloadSpecDecision.Accept, only if `singleEpisodeSpec == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:30`)
+- `e7efc4ea` calls DownloadSpecDecision.Reject, only if `!matches` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:42`)
+- `76f57fb3` calls DownloadSpecDecision.Accept, only if `!matches` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/SeasonMatchSpecification.cs:45`)
 
 ## Scenarios
 

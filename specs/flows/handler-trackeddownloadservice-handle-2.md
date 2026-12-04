@@ -11,14 +11,14 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: handlers found by the event's type
-  - step 1: Sends TrackedDownloadRefreshedEvent, handled by ObsoleteQueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325)
-  - step 1: Sends TrackedDownloadRefreshedEvent, handled by QueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325)
+  - step `ce51e812`: Sends TrackedDownloadRefreshedEvent, handled by ObsoleteQueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325)
+  - step `ce51e812`: Sends TrackedDownloadRefreshedEvent, handled by QueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325)
 
 ## Steps
 
-- 1. sends TrackedDownloadRefreshedEvent, only if `cachedItems.Any()` — ends: message, TrackedDownloadRefreshedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325`)
-- 2. calls TrackedDownloadService.GetTrackedDownloads, only if `cachedItems.Any()` — ends: hub, TrackedDownloadService.GetTrackedDownloads: shared code used by 11 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325`)
-- 3. calls IEventAggregator.PublishEvent, only if `cachedItems.Any()` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325`)
+- `ce51e812` sends TrackedDownloadRefreshedEvent, only if `cachedItems.Any()` — ends: message, TrackedDownloadRefreshedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325`)
+- `70f2a4b1` calls TrackedDownloadService.GetTrackedDownloads, only if `cachedItems.Any()` — ends: hub, TrackedDownloadService.GetTrackedDownloads: shared code used by 11 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325`)
+- `a3b94d45` calls IEventAggregator.PublishEvent, only if `cachedItems.Any()` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:325`)
 
 ## Scenarios
 

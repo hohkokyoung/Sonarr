@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:795`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:808`)
-- 3. calls StringExtensions.IsNotNullOrWhiteSpace, only if `skipEnglishOnly && filteredTokens.Count == 1 && filteredTokens.First() == "EN"` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:820`)
+- `6004b6e5` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:795`)
+- `b19805a1` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:808`)
+- `68a08a1a` calls StringExtensions.IsNotNullOrWhiteSpace, only if `skipEnglishOnly && filteredTokens.Count == 1 && filteredTokens.First() == "EN"` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:820`)
 
 ## Scenarios
 

@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "7abb161195b8",
-      "step": 1
+      "step": "b6d7a0d8"
     },
     {
       "ref": "15d718a807ae",
-      "step": 2
+      "step": "900ed6cd"
     },
     {
       "ref": "464a40fd9deb",
-      "step": 3
+      "step": "771cfa1c"
     },
     {
       "ref": "f51bbadcdf6a",
-      "step": 4
+      "step": "0372bbb3"
     }
   ],
   "name": "SeriesRepository.FindByTitleInexact",
@@ -56,26 +56,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b6d7a0d8",
       "ref": "24a6e45ce9aa"
     },
     {
-      "n": 2,
+      "id": "900ed6cd",
       "ref": "fea0fba0211a"
     },
     {
-      "n": 3,
+      "id": "771cfa1c",
       "ref": "868733087e35"
     },
     {
-      "n": 4,
+      "id": "0372bbb3",
       "ref": "fe65270330f8"
     },
     {
-      "n": 5,
+      "id": "83cab17a",
       "ref": "60a3c0feec2a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

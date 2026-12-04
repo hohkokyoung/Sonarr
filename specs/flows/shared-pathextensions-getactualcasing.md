@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls PathExtensions.GetProperCapitalization, only if `Directory.Exists(path) && (File.GetAttributes(path) & FileAttributes.Directory) == FileAttributes.Directory` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:246`)
-  - 2. calls PathExtensions.GetProperCapitalization, only if `parentDirInfo == null` is false (an earlier guard) — goes back to step 1 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:234`)
-- 3. calls PathExtensions.GetProperCapitalization, only if `Directory.Exists(path) && (File.GetAttributes(path) & FileAttributes.Directory) == FileAttributes.Directory` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:259`)
+- `5ba69dd6` calls PathExtensions.GetProperCapitalization, only if `Directory.Exists(path) && (File.GetAttributes(path) & FileAttributes.Directory) == FileAttributes.Directory` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:246`)
+  - `15ef47f9` calls PathExtensions.GetProperCapitalization, only if `parentDirInfo == null` is false (an earlier guard) — goes back to step `5ba69dd6` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:234`)
+- `d00ca99f` calls PathExtensions.GetProperCapitalization, only if `Directory.Exists(path) && (File.GetAttributes(path) & FileAttributes.Directory) == FileAttributes.Directory` is false (an earlier guard) — as in step `5ba69dd6` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:259`)
 
 ## Scenarios
 

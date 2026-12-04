@@ -142,25 +142,25 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ba84f7b3",
       "ref": "2ae66ce88a80"
     },
     {
-      "n": 2,
+      "id": "d77f1512",
       "ref": "05055f905a79",
-      "sameAs": 1
+      "sameAs": "ba84f7b3"
     },
     {
-      "n": 3,
+      "id": "849620c6",
       "ref": "cdf23788770d",
-      "sameAs": 1
+      "sameAs": "ba84f7b3"
     },
     {
-      "n": 4,
+      "id": "46fd5a9c",
       "ref": "357d4f611191",
-      "sameAs": 1
+      "sameAs": "ba84f7b3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

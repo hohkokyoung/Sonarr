@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** Table onTableOptionChange (frontend/src/Wanted/Missing/Missing.tsx:324); TableOptionsModal onTableOptionChange (frontend/src/Wanted/Missing/Missing.tsx:379)
-- **Shared steps:** 2–99 in [`part-1a382060a396`](pieces/part-1a382060a396.md); each part lists their guesses and links too
+- **Shared steps:** under `b1ffdb81` in [`part-a40870f5`](pieces/part-a40870f5.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useMissing: calls a value taken from useMissing's result; what it runs isn't known, so useMissing stands for it
+- 🟡 step `b1ffdb81`: calls useMissing: calls a value taken from useMissing's result; what it runs isn't known, so useMissing stands for it
 
 ## Checks
 
@@ -22,14 +22,14 @@
 
 ## Steps
 
-- 1. calls useMissing 🟡, only if `payload.pageSize` (`frontend/src/Wanted/Missing/Missing.tsx:192`)
-  - steps 2–99: the same in other flows, written once in [`part-1a382060a396`](pieces/part-1a382060a396.md), where step 1 is step 2 here
+- `b1ffdb81` calls useMissing 🟡, only if `payload.pageSize` (`frontend/src/Wanted/Missing/Missing.tsx:192`)
+  - the steps under `b1ffdb81` are the same in other flows, written once in [`part-a40870f5`](pieces/part-a40870f5.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 11 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 17 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

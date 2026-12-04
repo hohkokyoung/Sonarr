@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SelectIndexerFlagsModal onIndexerFlagsSelect (frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:1060)
 - **Inputs:** ManualImportReprocessResource.CustomFormatScore, ManualImportReprocessResource.CustomFormats, ManualImportReprocessResource.DownloadId, ManualImportReprocessResource.EpisodeIds, ManualImportReprocessResource.Episodes, ManualImportReprocessResource.IndexerFlags, ManualImportReprocessResource.Languages, ManualImportReprocessResource.Path, ManualImportReprocessResource.Quality, ManualImportReprocessResource.Rejections, ManualImportReprocessResource.RelativePath, ManualImportReprocessResource.ReleaseGroup, ManualImportReprocessResource.ReleaseType, ManualImportReprocessResource.SeasonNumber, ManualImportReprocessResource.SeriesId
-- **Shared steps:** 4–692 in [`part-c79823a17889`](pieces/part-c79823a17889.md); each part lists their guesses and links too
+- **Shared steps:** under `77836ff9` in [`part-24a30164`](pieces/part-24a30164.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 2: runs useUpdateInteractiveImportItems's own work, through a library callback: useUpdateInteractiveImportItems.updateInteractiveImportItems reaches no server work itself; what useUpdateInteractiveImportItems hands a library (a mutation's function) may run when it's called
+- 🟡 step `7eb72e3f`: runs useUpdateInteractiveImportItems's own work, through a library callback: useUpdateInteractiveImportItems.updateInteractiveImportItems reaches no server work itself; what useUpdateInteractiveImportItems hands a library (a mutation's function) may run when it's called
 
 ## Checks
 
@@ -26,25 +26,25 @@
 
 ## Steps
 
-- 1. calls useUpdateInteractiveImportItems.updateInteractiveImportItems (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:810`)
-  - 2. runs useUpdateInteractiveImportItems's own work, through a library callback 🟡 (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:810`)
-- 3. calls InteractiveImportModalContentInner.handleReprocessItems (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:812`)
-  - steps 4–692: the same in other flows, written once in [`part-c79823a17889`](pieces/part-c79823a17889.md), where step 1 is step 4 here
+- `04e66872` calls useUpdateInteractiveImportItems.updateInteractiveImportItems (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:810`)
+  - `7eb72e3f` runs useUpdateInteractiveImportItems's own work, through a library callback 🟡 (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:810`)
+- `77836ff9` calls InteractiveImportModalContentInner.handleReprocessItems (`frontend/src/InteractiveImport/Interactive/InteractiveImportModalContent.tsx:812`)
+  - the steps under `77836ff9` are the same in other flows, written once in [`part-24a30164`](pieces/part-24a30164.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `items is { Count: 0 }`, in step 7 (`src/Sonarr.Api.V5/ManualImport/ManualImportController.cs:61`)
-- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step 50 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
-- throws NamingFormatException, only if `namingConfig.StandardEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Standard`, in step 62 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:151`)
-- throws NamingFormatException, only if `namingConfig.DailyEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Daily`, in step 62 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:156`)
-- throws NamingFormatException, only if `namingConfig.AnimeEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Anime`, in step 62 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:161`)
-- throws AugmentingFailedException, only if `isMediaFile`, in step 268 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:51`)
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 277 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws BadRequestException, only if `items is { Count: 0 }`, in step `4099b4ff` (`src/Sonarr.Api.V5/ManualImport/ManualImportController.cs:61`)
+- throws ArgumentNullException, only if `text.IsNullOrWhiteSpace()`, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`)
+- throws NamingFormatException, only if `namingConfig.StandardEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Standard`, in step `79834fa3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:151`)
+- throws NamingFormatException, only if `namingConfig.DailyEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Daily`, in step `79834fa3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:156`)
+- throws NamingFormatException, only if `namingConfig.AnimeEpisodeFormat.IsNullOrWhiteSpace() && series.SeriesType == SeriesTypes.Anime`, in step `79834fa3` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:161`)
+- throws AugmentingFailedException, only if `isMediaFile`, in step `5f8c95e8` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:51`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `08212056` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Handled errors
 
-- throws DirectoryNotFoundException, in step 444 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/FreeSpaceSpecification.cs:56`, which returns Accept(…)
-- throws InvalidSceneMappingException, in step 629 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Manual/ManualImportService.cs:379`, which returns new ManualImportItem(…)
+- throws DirectoryNotFoundException, in step `5415b35f` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Specifications/FreeSpaceSpecification.cs:56`, which returns Accept(…)
+- throws InvalidSceneMappingException, in step `5deb9490` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Manual/ManualImportService.cs:379`, which returns new ManualImportItem(…)
 
 ## Scenarios
 

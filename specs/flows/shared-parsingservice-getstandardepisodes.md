@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls EpisodeService.FindEpisodesBySceneNumbering, only if `!episodes.Any()` (`src/NzbDrone.Core/Parser/ParsingService.cs:849`)
-  - 2. calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
-    - 3. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:144`)
-- 4. calls EpisodeService.FindEpisode, only if `episodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:874`)
-  - 5. calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:78`)
-    - 6. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:57`)
+- `4b865411` calls EpisodeService.FindEpisodesBySceneNumbering, only if `!episodes.Any()` (`src/NzbDrone.Core/Parser/ParsingService.cs:849`)
+  - `8fc4b256` calls EpisodeRepository.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Tv/EpisodeService.cs:88`)
+    - `d3d2edc1` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:144`)
+- `fa045be3` calls EpisodeService.FindEpisode, only if `episodeInfo == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:874`)
+  - `688a71ac` calls EpisodeRepository.Find (`src/NzbDrone.Core/Tv/EpisodeService.cs:78`)
+    - `102689a8` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:57`)
 
 ## Scenarios
 

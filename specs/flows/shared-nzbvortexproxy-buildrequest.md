@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:118`)
-- 2. calls HttpUri.CombinePath (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:119`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
+- `8705d9b7` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:118`)
+- `bf149b7f` calls HttpUri.CombinePath (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:119`)
+  - `77d37e54` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
+  - `df5e773a` calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
 
 ## Scenarios
 

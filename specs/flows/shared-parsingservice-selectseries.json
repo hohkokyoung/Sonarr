@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "ecb9d6ebd97a",
-      "step": 1
+      "step": "3baa098b"
     },
     {
       "ref": "67e8e1db5d55",
-      "step": 2
+      "step": "0d35bf33"
     }
   ],
   "name": "ParsingService.SelectSeries",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3baa098b",
       "ref": "067503d0ad83"
     },
     {
-      "n": 2,
+      "id": "0d35bf33",
       "ref": "b69a6e7f15a7"
     },
     {
-      "n": 3,
+      "id": "a37260bf",
       "ref": "f22935c5c01d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

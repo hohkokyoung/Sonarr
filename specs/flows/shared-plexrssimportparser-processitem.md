@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:23`)
-- 2. calls XElementExtensions.TryGetValue, only if `category != "show"` is false (an earlier guard) — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:32`)
-- 3. calls XElementExtensions.TryGetValue, only if `category != "show"` is false (an earlier guard) — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:35`)
-- 4. calls StringExtensions.IsNotNullOrWhiteSpace, only if `category != "show"` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:37`)
-- 5. calls PlexRssImportParser.ParseImdbId, only if `guid.StartsWith("imdb://")` (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:41`)
-  - 6. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:67`)
-- 7. calls StringExtensions.IsNullOrWhiteSpace, only if `category != "show"` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:55`)
+- `415a27f9` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:23`)
+- `5d56c590` calls XElementExtensions.TryGetValue, only if `category != "show"` is false (an earlier guard) — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:32`)
+- `e2797d98` calls XElementExtensions.TryGetValue, only if `category != "show"` is false (an earlier guard) — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:35`)
+- `e063e902` calls StringExtensions.IsNotNullOrWhiteSpace, only if `category != "show"` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:37`)
+- `83faea09` calls PlexRssImportParser.ParseImdbId, only if `guid.StartsWith("imdb://")` (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:41`)
+  - `aeae9b5c` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:67`)
+- `ce5add3f` calls StringExtensions.IsNullOrWhiteSpace, only if `category != "show"` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImportParser.cs:55`)
 
 ## Scenarios
 

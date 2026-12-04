@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 6: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `4fdb7082`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
 
 ## Checks
 
@@ -17,12 +17,12 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
-- 2. calls XmlRpcRequestBuilder.Call (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
-  - 3. calls XmlRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:41`)
-    - 4. calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
-- 5. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- 6. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- `56e8f206` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
+- `e1328bdb` calls XmlRpcRequestBuilder.Call (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
+  - `133cbf56` calls XmlRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:41`)
+    - `22b636b2` calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
+- `cc5d614b` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- `4fdb7082` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
 
 ## Early exits
 

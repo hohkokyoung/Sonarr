@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–28 in [`part-e4816be329ab`](pieces/part-e4816be329ab.md), 30–43 in [`part-9b514f5c2385`](pieces/part-9b514f5c2385.md); each part lists their guesses and links too
+- **Shared steps:** under `c7dc5d87` in [`part-70ba87ae-22afe9`](pieces/part-70ba87ae-22afe9.md), under `9494fcc6` in [`part-ec021de9-d75d6f`](pieces/part-ec021de9-d75d6f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProvider.GetAvailableSpace, DiskProvider.GetAvailableSpace; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 4: calls DiskProvider.GetAvailableSpace
-  - step 29: calls DiskProvider.GetAvailableSpace
+  - step `c7dc5d87`: calls DiskProvider.GetAvailableSpace
+  - step `9494fcc6`: calls DiskProvider.GetAvailableSpace
 
 ## Checks
 
@@ -20,26 +20,26 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:37`)
-- 2. calls ICached.Get, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
-- 3. calls FreeSpaceSpecification.GetFreeSpaceForPath, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
-  - 4. calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
-    - steps 5–28: the same in other flows, written once in [`part-e4816be329ab`](pieces/part-e4816be329ab.md), where step 1 is step 5 here
-  - 29. calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
-    - steps 30–43: the same in other flows, written once in [`part-9b514f5c2385`](pieces/part-9b514f5c2385.md), where step 1 is step 30 here
-- 44. calls DownloadSpecDecision.Accept, only if `!freeSpace.HasValue` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:48`)
-- 45. calls NumberExtensions.Megabytes, only if `!freeSpace.HasValue` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:51`)
-- 46. calls DownloadSpecDecision.Reject, only if `remainingSpace <= 0` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:59`)
-- 47. calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
-  - 48. calls NumberExtensions.SizeSuffix, only if `bytes == long.MinValue` — goes back to step 47 (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:21`)
-  - 49. calls NumberExtensions.SizeSuffix, only if `bytes < 0` — goes back to step 47 (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:26`)
-- 50. calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` — as in step 47 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
-- 51. calls DownloadSpecDecision.Reject, only if `remainingSpace < minimumSpace` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:67`)
-- 52. calls DownloadSpecDecision.Accept, only if `remainingSpace < minimumSpace` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:70`)
+- `14c94d58` calls DownloadSpecDecision.Accept, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:37`)
+- `44aa6bec` calls ICached.Get, only if `_configService.SkipFreeSpaceCheckWhenGrabbing` is false (an earlier guard) — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
+- `b356ce86` calls FreeSpaceSpecification.GetFreeSpaceForPath, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:42`)
+  - `c7dc5d87` calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
+    - the steps under `c7dc5d87` are the same in other flows, written once in [`part-70ba87ae-22afe9`](pieces/part-70ba87ae-22afe9.md)
+  - `9494fcc6` calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
+    - the steps under `9494fcc6` are the same in other flows, written once in [`part-ec021de9-d75d6f`](pieces/part-ec021de9-d75d6f.md)
+- `07fef7b6` calls DownloadSpecDecision.Accept, only if `!freeSpace.HasValue` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:48`)
+- `cf49cd42` calls NumberExtensions.Megabytes, only if `!freeSpace.HasValue` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:51`)
+- `bba8ed6a` calls DownloadSpecDecision.Reject, only if `remainingSpace <= 0` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:59`)
+- `bfd73a8d` calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
+  - `64f9f787` calls NumberExtensions.SizeSuffix, only if `bytes == long.MinValue` — goes back to step `bfd73a8d` (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:21`)
+  - `02a297ac` calls NumberExtensions.SizeSuffix, only if `bytes < 0` — goes back to step `bfd73a8d` (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:26`)
+- `42ddd637` calls NumberExtensions.SizeSuffix, only if `remainingSpace < minimumSpace` — as in step `bfd73a8d` (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:64`)
+- `6a46c54a` calls DownloadSpecDecision.Reject, only if `remainingSpace < minimumSpace` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:67`)
+- `9b9c60de` calls DownloadSpecDecision.Accept, only if `remainingSpace < minimumSpace` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:70`)
 
 ## Handled errors
 
-- throws DirectoryNotFoundException, in step 29 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:79`, which returns null
+- throws DirectoryNotFoundException, in step `9494fcc6` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:79`, which returns null
 
 ## Scenarios
 

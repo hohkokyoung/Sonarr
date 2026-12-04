@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "1c51e8804e90",
-      "step": 1
+      "step": "8555b637"
     },
     {
       "ref": "ea0f8da7b500",
-      "step": 2
+      "step": "77d11857"
     }
   ],
   "handled": [],
@@ -48,21 +48,21 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "8555b637",
       "ref": "3827e984ee0c"
     },
     {
-      "n": 2,
+      "id": "77d11857",
       "ref": "ecd560da7e82"
     },
     {
-      "backTo": 0,
-      "from": 2,
-      "n": 3,
+      "backTo": "start",
+      "from": "77d11857",
+      "id": "ed52e9a1",
       "ref": "11d466c09e9f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

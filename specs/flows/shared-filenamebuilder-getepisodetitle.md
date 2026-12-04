@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.GetMaxLengthFromFormatter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1057`)
-- 2. calls Fluent.GetByteCount (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1068`)
-- 3. calls Fluent.GetByteCount, only if `joined.GetByteCount() <= maxLength` is false (an earlier guard) — as in step 2 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1074`)
-- 4. calls Fluent.GetByteCount, only if `titles.Count >= 2` — as in step 2 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1079`)
-- 5. calls Fluent.Truncate, only if `titles.Count == 1 && firstTitleLength <= maxLength` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1096`)
+- `db524042` calls FileNameBuilder.GetMaxLengthFromFormatter (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1057`)
+- `5c36f166` calls Fluent.GetByteCount (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1068`)
+- `c37c702b` calls Fluent.GetByteCount, only if `joined.GetByteCount() <= maxLength` is false (an earlier guard) — as in step `5c36f166` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1074`)
+- `eb03c694` calls Fluent.GetByteCount, only if `titles.Count >= 2` — as in step `5c36f166` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1079`)
+- `65fe7a55` calls Fluent.Truncate, only if `titles.Count == 1 && firstTitleLength <= maxLength` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1096`)
 
 ## Scenarios
 

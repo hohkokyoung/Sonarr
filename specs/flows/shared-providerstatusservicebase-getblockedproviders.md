@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IBasicRepository.All — ends: hub, IBasicRepository.All: shared code used by 38 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:45`)
-- 2. calls ProviderStatusBase.IsDisabled (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:45`)
+- `47f41049` calls IBasicRepository.All — ends: hub, IBasicRepository.All: shared code used by 38 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:45`)
+- `535108ef` calls ProviderStatusBase.IsDisabled (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:45`)
 
 ## Scenarios
 

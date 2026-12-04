@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "c9704f9f5f01",
-      "step": 4
+      "step": "6ef6a368"
     }
   ],
   "name": "NewznabRssParser.GetFlags",
@@ -44,29 +44,29 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8f741e56",
       "ref": "e6f757f1e7a6"
     },
     {
-      "n": 2,
+      "id": "1dc9c4f3",
       "ref": "e6f757f1e7a6",
-      "sameAs": 1
+      "sameAs": "8f741e56"
     },
     {
-      "n": 3,
+      "id": "20eee968",
       "ref": "77877569fef6",
-      "sameAs": 1
+      "sameAs": "8f741e56"
     },
     {
-      "n": 4,
+      "id": "6ef6a368",
       "ref": "0bd9eaebee35"
     },
     {
-      "n": 5,
+      "id": "a5ca0eb4",
       "ref": "ce6ed610302d",
-      "sameAs": 1
+      "sameAs": "8f741e56"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

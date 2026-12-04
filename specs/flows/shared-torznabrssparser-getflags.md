@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls TorznabRssParser.TryGetFloatTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:239`)
-  - 2. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:299`)
-- 3. calls TorznabRssParser.TryGetFloatTorznabAttribute — as in step 1 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:240`)
-- 4. calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:267`)
-- 5. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:269`)
-- 6. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:274`)
+- `69cbe603` calls TorznabRssParser.TryGetFloatTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:239`)
+  - `3966508c` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:299`)
+- `ffdfcd78` calls TorznabRssParser.TryGetFloatTorznabAttribute — as in step `69cbe603` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:240`)
+- `bf1df466` calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:267`)
+- `bc508989` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:269`)
+- `68dc2618` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:274`)
 
 ## Scenarios
 

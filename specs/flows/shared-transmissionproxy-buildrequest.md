@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:252`)
-- 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:252`)
-- 3. calls TransmissionProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:252`)
-  - 4. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:247`)
+- `b4eb8b1b` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:252`)
+- `00bf12d5` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:252`)
+- `983a3401` calls TransmissionProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:252`)
+  - `5f68e2e8` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:247`)
 
 ## Scenarios
 

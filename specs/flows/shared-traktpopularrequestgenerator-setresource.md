@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularRequestGenerator.cs:58`)
+- `18c3d386` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/Popular/TraktPopularRequestGenerator.cs:58`)
 
 ## Scenarios
 

@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:117`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–21 in [`part-282d1e0e9b13`](pieces/part-282d1e0e9b13.md); each part lists their guesses and links too
+- **Shared steps:** under `7a2b1e66` in [`part-6577bda7-d0fddb`](pieces/part-6577bda7-d0fddb.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:122`)
-- 2. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:139`)
-  - steps 3–21: the same in other flows, written once in [`part-282d1e0e9b13`](pieces/part-282d1e0e9b13.md), where step 1 is step 3 here
+- `95bf08ed` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:122`)
+- `7a2b1e66` calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:139`)
+  - the steps under `7a2b1e66` are the same in other flows, written once in [`part-6577bda7-d0fddb`](pieces/part-6577bda7-d0fddb.md)
 
 ## Scenarios
 

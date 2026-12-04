@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:408`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–29 in [`part-d8196b48244f`](pieces/part-d8196b48244f.md), 32–34 in [`part-318e037c79a5`](pieces/part-318e037c79a5.md); each part lists their guesses and links too
+- **Shared steps:** under `f844b6fb` in [`part-3182fc9c`](pieces/part-3182fc9c.md), under `6d8e8ee3` in [`part-b85dd8b5-937c65`](pieces/part-b85dd8b5-937c65.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,16 +14,16 @@
 
 ## Steps
 
-- 1. calls SceneMappingService.FindSceneMappings, only if `sceneSource` (`src/NzbDrone.Core/Parser/ParsingService.cs:411`)
-  - steps 2–29: the same in other flows, written once in [`part-d8196b48244f`](pieces/part-d8196b48244f.md), where step 1 is step 2 here
-- 30. calls IEpisodeService.GetEpisodeBySeries — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Parser/ParsingService.cs:414`)
-- 31. calls ParsingService.MapSeasonNumber, only if `sceneMappings.TryGetValue(seasonNumber, out var sceneMapping)` (`src/NzbDrone.Core/Parser/ParsingService.cs:424`)
-  - steps 32–34: the same in other flows, written once in [`part-318e037c79a5`](pieces/part-318e037c79a5.md), where step 1 is step 32 here
-- 35. calls EnumerableExtensions.Empty, only if `foreach (var seasonNumber in parsedEpisodeInfo.SeasonNumbers)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:432`)
+- `f844b6fb` calls SceneMappingService.FindSceneMappings, only if `sceneSource` (`src/NzbDrone.Core/Parser/ParsingService.cs:411`)
+  - the steps under `f844b6fb` are the same in other flows, written once in [`part-3182fc9c`](pieces/part-3182fc9c.md)
+- `5823f2f1` calls IEpisodeService.GetEpisodeBySeries — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/Parser/ParsingService.cs:414`)
+- `6d8e8ee3` calls ParsingService.MapSeasonNumber, only if `sceneMappings.TryGetValue(seasonNumber, out var sceneMapping)` (`src/NzbDrone.Core/Parser/ParsingService.cs:424`)
+  - the steps under `6d8e8ee3` are the same in other flows, written once in [`part-b85dd8b5-937c65`](pieces/part-b85dd8b5-937c65.md)
+- `839fde4e` calls EnumerableExtensions.Empty, only if `foreach (var seasonNumber in parsedEpisodeInfo.SeasonNumbers)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:432`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 13 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

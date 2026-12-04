@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "392ff9611e33",
-      "step": 1
+      "step": "78d434d4"
     }
   ],
   "name": "DelugeProxy.GetMethods",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "78d434d4",
       "ref": "4411fa7bb061"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

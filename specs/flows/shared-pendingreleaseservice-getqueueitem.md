@@ -6,19 +6,19 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:416`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–5 in [`part-839e56f134d9`](pieces/part-839e56f134d9.md); each part lists their guesses and links too
+- **Shared steps:** under `9ca43019` in [`part-dd03bc91`](pieces/part-dd03bc91.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls PendingReleaseService.GetDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:418`)
-  - 2. calls DelayProfileService.AllForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:551`)
-    - steps 3–5: the same in other flows, written once in [`part-839e56f134d9`](pieces/part-839e56f134d9.md), where step 1 is step 3 here
-  - 6. calls DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:552`)
-- 7. calls IProviderFactory.Find — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:437`)
-- 8. calls IProviderFactory.Find, only if `indexer is { DownloadClientId: > 0 }` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:441`)
-- 9. calls PendingReleaseService.GetQueueId (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:448`)
-  - 10. calls HashConverter.GetHashInt31 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:619`)
-    - 11. calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
+- `f38390a0` calls PendingReleaseService.GetDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:418`)
+  - `9ca43019` calls DelayProfileService.AllForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:551`)
+    - the steps under `9ca43019` are the same in other flows, written once in [`part-dd03bc91`](pieces/part-dd03bc91.md)
+  - `3b4c9728` calls DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:552`)
+- `36359976` calls IProviderFactory.Find — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:437`)
+- `2dc0c4d1` calls IProviderFactory.Find, only if `indexer is { DownloadClientId: > 0 }` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:441`)
+- `d2c46920` calls PendingReleaseService.GetQueueId (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:448`)
+  - `3a946484` calls HashConverter.GetHashInt31 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:619`)
+    - `fc55c591` calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
 
 ## Scenarios
 

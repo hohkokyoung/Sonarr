@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
-- 2. calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
-- 3. calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
+- `e9fa0b15` calls ProcMountProvider.GetMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:179`)
+- `50cc5c2a` calls DiskProviderBase.GetDriveInfoMounts (`src/NzbDrone.Mono/Disk/DiskProvider.cs:188`)
+- `db2aa03f` calls FindDriveType.Find (`src/NzbDrone.Mono/Disk/DiskProvider.cs:193`)
+  - `6c532e9e` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Mono/Disk/FindDriveType.cs:23`)
 
 ## Scenarios
 

@@ -17,43 +17,43 @@
   "links": [
     {
       "ref": "a4b6ab2eeeba",
-      "step": 1
+      "step": "b8335195"
     },
     {
       "ref": "2eccc4785f86",
-      "step": 2
+      "step": "c34d984d"
     },
     {
       "ref": "2eccc4785f86",
-      "step": 3
+      "step": "74b9c17d"
     },
     {
       "ref": "3cffd73c8f80",
-      "step": 4
+      "step": "35d58759"
     },
     {
       "ref": "dbfab2cfac38",
-      "step": 5
+      "step": "19e3a7cf"
     },
     {
       "ref": "9c680f645f2f",
-      "step": 6
+      "step": "56d307df"
     },
     {
       "ref": "9ad61f858ebd",
-      "step": 7
+      "step": "3a04462e"
     },
     {
       "ref": "db13686e5c88",
-      "step": 9
+      "step": "ac1a8124"
     },
     {
       "ref": "cfb579c49798",
-      "step": 12
+      "step": "9839dfa9"
     },
     {
       "ref": "cd675380ec36",
-      "step": 13
+      "step": "13fd2692"
     }
   ],
   "name": "TmdbDiscoverRequestGenerator.CreateSeriesRequestsBuilder",
@@ -80,82 +80,82 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b8335195",
       "ref": "3dc7b4d2ad10"
     },
     {
-      "n": 2,
+      "id": "c34d984d",
       "ref": "67e5eacea804"
     },
     {
-      "n": 3,
+      "id": "74b9c17d",
       "ref": "67e5eacea804"
     },
     {
-      "n": 4,
+      "id": "35d58759",
       "ref": "b907381b6ea6"
     },
     {
-      "n": 5,
+      "id": "19e3a7cf",
       "ref": "706dbbc776f6"
     },
     {
-      "n": 6,
+      "id": "56d307df",
       "ref": "b07cab4cb018"
     },
     {
-      "n": 7,
+      "id": "3a04462e",
       "ref": "0ac3cd0a3922"
     },
     {
-      "n": 8,
+      "id": "ea2dd74b",
       "ref": "bea5449836fb"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "ea2dd74b",
+      "id": "ac1a8124",
       "ref": "cfef223aa705"
     },
     {
-      "n": 10,
+      "id": "e81ae8cb",
       "ref": "5345f027a319",
-      "sameAs": 8
+      "sameAs": "ea2dd74b"
     },
     {
-      "n": 11,
+      "id": "91c6f2ae",
       "ref": "ecb915465506"
     },
     {
-      "from": 11,
-      "n": 12,
+      "from": "91c6f2ae",
+      "id": "9839dfa9",
       "ref": "6fb27d0f0a29"
     },
     {
-      "from": 11,
-      "n": 13,
+      "from": "91c6f2ae",
+      "id": "13fd2692",
       "ref": "a17cd7a5a771"
     },
     {
-      "n": 14,
+      "id": "1a90c7ec",
       "ref": "f6cac6ec1727",
-      "sameAs": 11
+      "sameAs": "91c6f2ae"
     },
     {
-      "n": 15,
+      "id": "021de2bd",
       "ref": "228f793dfdb9",
-      "sameAs": 11
+      "sameAs": "91c6f2ae"
     },
     {
-      "n": 16,
+      "id": "f4bc944c",
       "ref": "1bd310d7c270",
-      "sameAs": 11
+      "sameAs": "91c6f2ae"
     },
     {
-      "n": 17,
+      "id": "b79a2911",
       "ref": "16e010a72ce2",
-      "sameAs": 11
+      "sameAs": "91c6f2ae"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

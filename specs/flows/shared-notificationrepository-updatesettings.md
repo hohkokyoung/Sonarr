@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. saves Notifications — ends: database, Notifications (`src/NzbDrone.Core/Notifications/NotificationRepository.cs:21`)
+- `f22cba45` saves Notifications — ends: database, Notifications (`src/NzbDrone.Core/Notifications/NotificationRepository.cs:21`)
 
 ## Scenarios
 

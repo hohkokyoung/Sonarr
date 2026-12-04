@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls PendingReleaseRepository.DeleteBySeriesIds (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:658`)
-  - 2. saves PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseRepository.cs:24`)
-- 3. reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:659`)
+- `d1775774` calls PendingReleaseRepository.DeleteBySeriesIds (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:658`)
+  - `24a26a6b` saves PendingReleases — ends: database, PendingReleases (`src/NzbDrone.Core/Download/Pending/PendingReleaseRepository.cs:24`)
+- `373fcb14` reads PendingReleases through PendingReleaseService.UpdatePendingReleases — ends: database, PendingReleases (PendingReleaseService.UpdatePendingReleases, shared code used by 11 places) (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:659`)
 
 ## Scenarios
 

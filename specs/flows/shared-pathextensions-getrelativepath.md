@@ -13,7 +13,7 @@
 
 ## Steps
 
-- 1. calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:87`)
+- `4783299a` calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:87`)
 
 ## Early exits
 

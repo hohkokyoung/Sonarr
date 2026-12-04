@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/RootFolder/RootFolderRow.tsx:157)
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `ea3df7ca` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteRootFolder: calls a value taken from useDeleteRootFolder's result; what it runs isn't known, so useDeleteRootFolder stands for it
+- 🟡 step `a8987ec8`: calls useDeleteRootFolder: calls a value taken from useDeleteRootFolder's result; what it runs isn't known, so useDeleteRootFolder stands for it
 
 ## Checks
 
@@ -22,21 +22,21 @@
 
 ## Steps
 
-- 1. calls useDeleteRootFolder 🟡 (`frontend/src/RootFolder/RootFolderRow.tsx:70`)
-  - 2. calls DELETE {base}/api/v5/rootFolder/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/RootFolder/useRootFolders.ts:61`)
-    - 3. runs RootFolderController.DeleteFolder (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:69`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls RootFolderService.Remove (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:71`)
-        - 16. saves RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:133`)
-        - 17. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:134`)
-      - 18. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:73`)
+- `a8987ec8` calls useDeleteRootFolder 🟡 (`frontend/src/RootFolder/RootFolderRow.tsx:70`)
+  - `c8a87afc` calls DELETE {base}/api/v5/rootFolder/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/RootFolder/useRootFolders.ts:61`)
+    - `2a9f2574` runs RootFolderController.DeleteFolder (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:69`)
+      - `ea3df7ca` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `ea3df7ca` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `f8d48379` calls RootFolderService.Remove (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:71`)
+        - `b224dc40` saves RootFolders — ends: database, RootFolders (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:133`)
+        - `b298d117` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:134`)
+      - `e372c538` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:73`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

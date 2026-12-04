@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "8dc2eb360e29",
-      "step": 6
+      "step": "dcfe9d8b"
     },
     {
       "ref": "a0c458aaf4d5",
-      "step": 9
+      "step": "10d2a852"
     }
   ],
   "name": "TorznabRssParser.GetDownloadUrl",
@@ -48,61 +48,61 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "56ed1c56",
       "ref": "b532e3f43ace"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "56ed1c56",
+      "id": "2faee54d",
       "ref": "7f20554536ce"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "2faee54d",
+      "id": "61d5b56a",
       "ref": "aedee88b6b2b"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "61d5b56a",
+      "id": "d5974983",
       "ref": "f7a27e8d270a"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "61d5b56a",
+      "id": "52e6a882",
       "ref": "9c47e0cdc1b1"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "52e6a882",
+      "id": "dcfe9d8b",
       "ref": "00ce5517b251"
     },
     {
-      "from": 2,
-      "n": 7,
+      "from": "2faee54d",
+      "id": "17994286",
       "ref": "90345bde113e"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "56ed1c56",
+      "id": "b4e55757",
       "ref": "acaa72dad210"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "b4e55757",
+      "id": "10d2a852",
       "ref": "5e2f990cb7bf"
     },
     {
-      "from": 1,
-      "n": 10,
+      "from": "56ed1c56",
+      "id": "e3acee87",
       "ref": "b3f72d334e5e",
-      "sameAs": 8
+      "sameAs": "b4e55757"
     },
     {
-      "n": 11,
+      "id": "325f69dd",
       "ref": "1f1ddf2e478b",
-      "sameAs": 8
+      "sameAs": "b4e55757"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

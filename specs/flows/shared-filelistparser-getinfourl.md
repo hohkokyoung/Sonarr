@@ -6,15 +6,15 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:92`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 5–7 in [`part-17b8c13f653a`](pieces/part-17b8c13f653a.md); each part lists their guesses and links too
+- **Shared steps:** under `39b08d02` in [`part-02c3ee2d`](pieces/part-02c3ee2d.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
-  - 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
-  - 3. calls HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
-- 4. calls HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
-  - steps 5–7: the same in other flows, written once in [`part-17b8c13f653a`](pieces/part-17b8c13f653a.md), where step 1 is step 5 here
+- `071fd42a` calls HttpUri.AddQueryParam (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
+  - `3acaea31` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpUri.cs:189`)
+  - `99d7f5f1` calls HttpUri.SetQuery (`src/NzbDrone.Common/Http/HttpUri.cs:194`)
+- `39b08d02` calls HttpUri.CombinePath (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:94`)
+  - the steps under `39b08d02` are the same in other flows, written once in [`part-02c3ee2d`](pieces/part-02c3ee2d.md)
 
 ## Scenarios
 

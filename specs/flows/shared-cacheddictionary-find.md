@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Cache/CachedDictionary.cs:97`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–7 in [`part-fefe90a35d13`](pieces/part-fefe90a35d13.md); each part lists their guesses and links too
+- **Shared steps:** under `a1f4ac3b` in [`part-55e217f6`](pieces/part-55e217f6.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,12 +14,12 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
-  - steps 2–7: the same in other flows, written once in [`part-fefe90a35d13`](pieces/part-fefe90a35d13.md), where step 1 is step 2 here
+- `a1f4ac3b` calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
+  - the steps under `a1f4ac3b` are the same in other flows, written once in [`part-55e217f6`](pieces/part-55e217f6.md)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 4 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

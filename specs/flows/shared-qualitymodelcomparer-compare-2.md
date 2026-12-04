@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:34`)
-  - 2. calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
-- 3. calls QualityProfile.GetIndex — as in step 1 (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:35`)
-- 4. calls QualityIndex.CompareTo (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:37`)
+- `da35030b` calls QualityProfile.GetIndex (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:34`)
+  - `3efe188c` calls QualityProfile.GetIndex (`src/NzbDrone.Core/Profiles/Qualities/QualityProfile.cs:55`)
+- `63829d64` calls QualityProfile.GetIndex — as in step `da35030b` (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:35`)
+- `92af1c85` calls QualityIndex.CompareTo (`src/NzbDrone.Core/Qualities/QualityModelComparer.cs:37`)
 
 ## Scenarios
 

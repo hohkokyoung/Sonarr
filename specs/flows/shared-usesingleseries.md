@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls useSeries — ends: hub, useSeries: shared code used by 17 places (`frontend/src/Series/useSeries.ts:676`)
+- `fc8fc543` calls useSeries — ends: hub, useSeries: shared code used by 17 places (`frontend/src/Series/useSeries.ts:676`)
 
 ## Scenarios
 

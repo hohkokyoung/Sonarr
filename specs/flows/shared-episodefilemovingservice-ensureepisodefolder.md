@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:182`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–72 in [`part-271b994205e9`](pieces/part-271b994205e9.md), 84–86 in [`part-172e3ec25d14`](pieces/part-172e3ec25d14.md), 88–101 in [`part-62841b73ae2a`](pieces/part-62841b73ae2a.md); each part lists their guesses and links too
+- **Shared steps:** under `4dde58f1` in [`part-4bac2f13`](pieces/part-4bac2f13.md), under `54cbb650` in [`part-0026ad8a`](pieces/part-0026ad8a.md), under `408e0259` in [`part-ef2f4a22`](pieces/part-ef2f4a22.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 76: Sends EpisodeFolderCreatedEvent, handled by ExtraService.Handle (src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:200): handlers found by the event's type
+- 🟡 step `899d5d4e`: Sends EpisodeFolderCreatedEvent, handled by ExtraService.Handle (src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:200): handlers found by the event's type
 
 ## Checks
 
@@ -23,27 +23,27 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.BuildSeasonPath (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:185`)
-  - steps 2–72: the same in other flows, written once in [`part-271b994205e9`](pieces/part-271b994205e9.md), where step 1 is step 2 here
-- 73. calls IRootFolderService.GetBestRootFolderPath — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:187`)
-- 74. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:189`)
-- 75. calls IDiskProvider.FolderExists, only if `rootFolder.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:194`)
-- 76. sends EpisodeFolderCreatedEvent, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: message, EpisodeFolderCreatedEvent (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:200`)
-- 77. calls IDiskProvider.FolderExists, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:202`)
-- 78. calls EpisodeFileMovingService.CreateFolder, only if `!_diskProvider.FolderExists(seriesFolder)` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:204`)
-  - 79. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:231`)
-  - 80. calls EnsureStringExtensions.IsNotNullOrWhiteSpace — ends: hub, EnsureStringExtensions.IsNotNullOrWhiteSpace: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:231`)
-  - 81. calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:234`)
-  - 82. calls EpisodeFileMovingService.CreateFolder, only if `!_diskProvider.FolderExists(parentFolder)` — goes back to step 78 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:236`)
-  - 83. calls DiskProviderBase.CreateFolder (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:241`)
-    - steps 84–86: the same in other flows, written once in [`part-172e3ec25d14`](pieces/part-172e3ec25d14.md), where step 1 is step 84 here
-  - 87. calls MediaFileAttributeService.SetFolderPermissions (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:248`)
-    - steps 88–101: the same in other flows, written once in [`part-62841b73ae2a`](pieces/part-62841b73ae2a.md), where step 1 is step 88 here
-- 102. calls IDiskProvider.FolderExists, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:209`)
-- 103. calls EpisodeFileMovingService.CreateFolder, only if `seriesFolder != seasonFolder && !_diskProvider.FolderExists(seasonFolder)` — as in step 78 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:211`)
-- 104. calls IDiskProvider.FolderExists, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:216`)
-- 105. calls EpisodeFileMovingService.CreateFolder, only if `seasonFolder != episodeFolder && !_diskProvider.FolderExists(episodeFolder)` — as in step 78 (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:218`)
-- 106. calls IEventAggregator.PublishEvent, only if `changed` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:225`)
+- `4dde58f1` calls FileNameBuilder.BuildSeasonPath (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:185`)
+  - the steps under `4dde58f1` are the same in other flows, written once in [`part-4bac2f13`](pieces/part-4bac2f13.md)
+- `04d7999b` calls IRootFolderService.GetBestRootFolderPath — ends: hub, IRootFolderService.GetBestRootFolderPath: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:187`)
+- `b9dffb22` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:189`)
+- `ccda5194` calls IDiskProvider.FolderExists, only if `rootFolder.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:194`)
+- `899d5d4e` sends EpisodeFolderCreatedEvent, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: message, EpisodeFolderCreatedEvent (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:200`)
+- `06f63b99` calls IDiskProvider.FolderExists, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:202`)
+- `3b6dcc3e` calls EpisodeFileMovingService.CreateFolder, only if `!_diskProvider.FolderExists(seriesFolder)` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:204`)
+  - `c4eb0069` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:231`)
+  - `923305ca` calls EnsureStringExtensions.IsNotNullOrWhiteSpace — ends: hub, EnsureStringExtensions.IsNotNullOrWhiteSpace: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:231`)
+  - `b4c29cba` calls IDiskProvider.FolderExists — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:234`)
+  - `d742aaf2` calls EpisodeFileMovingService.CreateFolder, only if `!_diskProvider.FolderExists(parentFolder)` — goes back to step `3b6dcc3e` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:236`)
+  - `54cbb650` calls DiskProviderBase.CreateFolder (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:241`)
+    - the steps under `54cbb650` are the same in other flows, written once in [`part-0026ad8a`](pieces/part-0026ad8a.md)
+  - `408e0259` calls MediaFileAttributeService.SetFolderPermissions (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:248`)
+    - the steps under `408e0259` are the same in other flows, written once in [`part-ef2f4a22`](pieces/part-ef2f4a22.md)
+- `b02aa662` calls IDiskProvider.FolderExists, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:209`)
+- `b4f70393` calls EpisodeFileMovingService.CreateFolder, only if `seriesFolder != seasonFolder && !_diskProvider.FolderExists(seasonFolder)` — as in step `3b6dcc3e` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:211`)
+- `a9d75568` calls IDiskProvider.FolderExists, only if `!_diskProvider.FolderExists(rootFolder)` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:216`)
+- `a92691a0` calls EpisodeFileMovingService.CreateFolder, only if `seasonFolder != episodeFolder && !_diskProvider.FolderExists(episodeFolder)` — as in step `3b6dcc3e` (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:218`)
+- `6b315d0f` calls IEventAggregator.PublishEvent, only if `changed` — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/MediaFiles/EpisodeFileMovingService.cs:225`)
 
 ## Early exits
 
@@ -52,10 +52,10 @@
 
 ## Handled errors
 
-- throws LinuxPermissionsException, in step 92 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 92 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 92 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 97 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
 
 ## Scenarios
 

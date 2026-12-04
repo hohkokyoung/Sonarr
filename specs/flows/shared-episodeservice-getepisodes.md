@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:73`)
+- `df403f29` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeService.cs:73`)
 
 ## Scenarios
 

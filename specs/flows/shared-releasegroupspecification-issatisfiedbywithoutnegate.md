@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls RegexSpecificationBase.MatchString (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseGroupSpecification.cs:11`)
+- `42f4b64f` calls RegexSpecificationBase.MatchString (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseGroupSpecification.cs:11`)
 
 ## Scenarios
 

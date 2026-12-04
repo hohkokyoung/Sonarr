@@ -7,144 +7,144 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /settings/customformats
-- **Shared steps:** 85–88 in [`part-b5fa387dd324`](pieces/part-b5fa387dd324.md); each part lists their guesses and links too
+- **Shared steps:** under `34443b00` in [`part-8d9c6858-35a25e`](pieces/part-8d9c6858-35a25e.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 8 guesses, each because: 8 endpoints fit (GET /api/v5/AutoTagging/schema and GET /api/v5/Connection/schema and GET /api/v5/CustomFormat/schema …)
-  - step 44: calls GET {base}/api/v5/{*}/schema
-  - step 49: calls GET {base}/api/v5/{*}/schema
-  - step 69: calls GET {base}/api/v5/{*}/schema
-  - step 76: calls GET {base}/api/v5/{*}/schema
-  - step 78: calls GET {base}/api/v5/{*}/schema
-  - step 80: calls GET {base}/api/v5/{*}/schema
-  - step 82: calls GET {base}/api/v5/{*}/schema
-  - step 84: calls GET {base}/api/v5/{*}/schema
+  - step `3d728c4c`: calls GET {base}/api/v5/{*}/schema
+  - step `39520692`: calls GET {base}/api/v5/{*}/schema
+  - step `1e74f351`: calls GET {base}/api/v5/{*}/schema
+  - step `7f83d8cb`: calls GET {base}/api/v5/{*}/schema
+  - step `086e7d41`: calls GET {base}/api/v5/{*}/schema
+  - step `b6e6fb02`: calls GET {base}/api/v5/{*}/schema
+  - step `7c5f4428`: calls GET {base}/api/v5/{*}/schema
+  - step `34443b00`: calls GET {base}/api/v5/{*}/schema
 - 🟡 2 guesses, each because: one of 2: IndexerFactory.GetDefaultDefinitions, ProviderFactory.GetDefaultDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 52: calls IndexerFactory.GetDefaultDefinitions
-  - step 53: calls ProviderFactory.GetDefaultDefinitions
+  - step `2b49a68b`: calls IndexerFactory.GetDefaultDefinitions
+  - step `9c186bd4`: calls ProviderFactory.GetDefaultDefinitions
 - 🟡 12 guesses, each because: one of 6: ProviderResourceMapper.ToResource, ConnectionResourceMapper.ToResource, DownloadClientResourceMapper.ToResource, ImportListResourceMapper.ToResource, IndexerResourceMapper.ToResource, MetadataResourceMapper.ToResource; which one runs depends on the ProviderResourceMapper the call is made on at run time
-  - step 54: calls ProviderResourceMapper.ToResource
-  - step 55: calls ConnectionResourceMapper.ToResource
-  - step 56: calls DownloadClientResourceMapper.ToResource
-  - step 57: calls ImportListResourceMapper.ToResource
-  - step 58: calls IndexerResourceMapper.ToResource
-  - step 59: calls MetadataResourceMapper.ToResource
-  - step 62: calls ProviderResourceMapper.ToResource
-  - step 63: calls ConnectionResourceMapper.ToResource
-  - step 64: calls DownloadClientResourceMapper.ToResource
-  - step 65: calls ImportListResourceMapper.ToResource
-  - step 66: calls IndexerResourceMapper.ToResource
-  - step 67: calls MetadataResourceMapper.ToResource
+  - step `182d1cc2`: calls ProviderResourceMapper.ToResource
+  - step `4a137840`: calls ConnectionResourceMapper.ToResource
+  - step `9073db65`: calls DownloadClientResourceMapper.ToResource
+  - step `4b2f95eb`: calls ImportListResourceMapper.ToResource
+  - step `1d0aa5c1`: calls IndexerResourceMapper.ToResource
+  - step `9b3c0e9b`: calls MetadataResourceMapper.ToResource
+  - step `52e35311`: calls ProviderResourceMapper.ToResource
+  - step `c7703dcf`: calls ConnectionResourceMapper.ToResource
+  - step `b8ea3afc`: calls DownloadClientResourceMapper.ToResource
+  - step `7b6222b8`: calls ImportListResourceMapper.ToResource
+  - step `4e995d16`: calls IndexerResourceMapper.ToResource
+  - step `94a898dc`: calls MetadataResourceMapper.ToResource
 - 🟡 2 guesses, each because: one of 2: IndexerFactory.GetPresetDefinitions, ProviderFactory.GetPresetDefinitions; which one runs depends on the IProviderFactory the call is made on at run time
-  - step 60: calls IndexerFactory.GetPresetDefinitions
-  - step 61: calls ProviderFactory.GetPresetDefinitions
+  - step `be204e80`: calls IndexerFactory.GetPresetDefinitions
+  - step `721de660`: calls ProviderFactory.GetPresetDefinitions
 
 ## Steps
 
-- 1. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:29`)
-- 2. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:41`)
-- 3. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:51`)
-- 4. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:52`)
-- 5. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:57`)
-- 6. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:58`)
-- 7. shows CustomFormats (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:61`)
-  - 8. runs on open: useSortedCustomFormats (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:16`)
-    - 9. calls useCustomFormats (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:61`)
-      - 10. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:52`)
-    - 11. calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:64`)
-  - 12. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:38`)
-  - 13. shows CustomFormat (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:46`)
-    - 14. runs on open: useDeleteCustomFormat (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:32`)
-      - 15. calls useDeleteProvider — ends: hub, useDeleteProvider: shared code used by 11 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:88`)
-    - 16. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:80`)
-    - 17. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:84`)
-    - 18. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:85`)
-    - 19. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:91`)
-    - 20. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:92`)
-    - 21. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:102`)
-    - 22. shows EditCustomFormatModal (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:136`)
-      - 23. shows EditCustomFormatModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModal.tsx:19`)
-        - 24. runs on open: useManageCustomFormat (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:56`)
-          - 25. calls useCustomFormat (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:110`)
-            - 26. calls useCustomFormats — as in step 9 (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:72`)
-          - 27. calls translate, only if `cloneId && cloneSource` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:121`)
-          - 28. calls useManageProviderSettings, only if `cloneId && !cloneSource` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:130`)
-        - 29. runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:68`)
-          - 30. runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
-        - 31. runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:138`)
-        - 32. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:147`)
-        - 33. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:147`)
-        - 34. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:156`)
-        - 35. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:168`)
-        - 36. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:171`)
-        - 37. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:184`)
-        - 38. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:188`)
-        - 39. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:213`)
-        - 40. shows AddSpecificationModal (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:219`)
-          - 41. shows AddSpecificationModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModal.tsx:18`)
-            - 42. runs on open: useCustomFormatSchema (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:30`)
-              - 43. calls useProviderSchema (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:97`)
-                - 44. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 45. runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
-                    - 46. runs first: RestController.OnActionExecuting — ends: depth, 8 real calls; not walked: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 47. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                    - 48. calls AutoTaggingSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
-                - 49. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 50. runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                    - 51. runs first: RestController.OnActionExecuting — ends: depth, 8 real calls; not walked: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 52. calls IndexerFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: IndexerFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - 53. calls ProviderFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
-                    - 54. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 55. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 56. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 57. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 58. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 59. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
-                    - 60. calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                    - 61. calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
-                    - 62. calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 63. calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 64. calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 65. calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 66. calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 67. calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
-                    - 68. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
-                - 69. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 70. runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
-                    - 71. runs first: RestController.OnActionExecuting — ends: depth, 8 real calls; not walked: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-                    - 72. calls CustomFormatSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
-                    - 73. calls CustomFormatController.GetPresets — ends: depth, 8 real calls; not walked: CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
-                    - 74. calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
-                    - 75. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
-                - 76. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 77. runs ProviderControllerBase.GetTemplates — as in step 50 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 78. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 79. runs ProviderControllerBase.GetTemplates — as in step 50 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 80. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 81. runs ProviderControllerBase.GetTemplates — as in step 50 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 82. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - 83. runs ProviderControllerBase.GetTemplates — as in step 50 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
-                - 84. calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
-                  - steps 85–88: the same in other flows, written once in [`part-b5fa387dd324`](pieces/part-b5fa387dd324.md), where step 1 is step 85 here
-            - 89. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:69`)
-            - 90. calls translate, only if `!isSchemaLoading && schemaError` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:75`)
-            - 91. calls translate, only if `!isSchemaLoading && !schemaError && schema.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:81`)
-            - 92. calls translate, only if `!isSchemaLoading && !schemaError && schema.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:83`)
-            - 93. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:104`)
-        - 94. calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:244`)
-        - 95. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:248`)
-        - 96. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:251`)
-        - 97. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:258`)
-    - 98. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:152`)
-    - 99. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:153`)
-    - 100. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:154`)
-  - 101. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:55`)
-  - 102. shows EditCustomFormatModal — as in step 22 (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:60`)
+- `b3157a3a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:29`)
+- `fe0e74d0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:41`)
+- `7221a7f2` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:51`)
+- `a837fedd` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:52`)
+- `f5421f97` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:57`)
+- `7f8120f0` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:58`)
+- `36483da7` shows CustomFormats (`frontend/src/Settings/CustomFormats/CustomFormatSettingsPage.tsx:61`)
+  - `c27ed6b1` runs on open: useSortedCustomFormats (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:16`)
+    - `164e3073` calls useCustomFormats (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:61`)
+      - `aa22c4ea` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:52`)
+    - `ee441953` calls sortByProp — ends: hub, sortByProp: shared code used by 26 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:64`)
+  - `4f5e9f20` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:38`)
+  - `cef0e725` shows CustomFormat (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:46`)
+    - `d7d0382c` runs on open: useDeleteCustomFormat (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:32`)
+      - `51047d54` calls useDeleteProvider — ends: hub, useDeleteProvider: shared code used by 11 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:88`)
+    - `17cb76bb` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:80`)
+    - `8698271d` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:84`)
+    - `d22a434c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:85`)
+    - `0525bc52` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:91`)
+    - `13183f1a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:92`)
+    - `69e7346d` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:102`)
+    - `fa08ec7c` shows EditCustomFormatModal (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:136`)
+      - `56d31cb1` shows EditCustomFormatModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModal.tsx:19`)
+        - `2c6bb272` runs on open: useManageCustomFormat (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:56`)
+          - `8515942b` calls useCustomFormat (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:110`)
+            - `e3c494ae` calls useCustomFormats — as in step `164e3073` (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:72`)
+          - `eec42112` calls translate, only if `cloneId && cloneSource` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:121`)
+          - `cca4e6cb` calls useManageProviderSettings, only if `cloneId && !cloneSource` is false (an earlier guard) — ends: hub, useManageProviderSettings: shared code used by 11 places (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:130`)
+        - `a8553ab5` runs on open: usePrevious (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:68`)
+          - `47cd4c9e` runs on open: useEffect (first render, then again when a dependency changes; again when value changes) (`frontend/src/Helpers/Hooks/usePrevious.tsx:6`)
+        - `e0363a69` runs on open: useEffect (first render, then again when a dependency changes; again when isSaving, wasSaving, saveError, onModalClose changes) (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:138`)
+        - `1bab854b` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:147`)
+        - `f0e95be6` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:147`)
+        - `98ef3b37` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:156`)
+        - `f1b20527` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:168`)
+        - `f94f5dfc` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:171`)
+        - `935f385c` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:184`)
+        - `310d5968` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:188`)
+        - `ad5bb479` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:213`)
+        - `634e089a` shows AddSpecificationModal (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:219`)
+          - `7d53ed8d` shows AddSpecificationModalContent, only while `isOpen` (Modal draws nothing otherwise; here isOpen=isOpen) (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModal.tsx:18`)
+            - `2776f763` runs on open: useCustomFormatSchema (first render, then every render) (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:30`)
+              - `bcd3af62` calls useProviderSchema (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:97`)
+                - `3d728c4c` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `e597115a` runs AutoTaggingController.GetTemplates (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:92`)
+                    - `8f72a105` runs first: RestController.OnActionExecuting — ends: depth, 8 real calls; not walked: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `b79e7abe` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
+                    - `a422cac3` calls AutoTaggingSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: AutoTaggingSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/AutoTagging/AutoTaggingController.cs:94`)
+                - `39520692` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `cc7a21e8` runs ProviderControllerBase.GetTemplates (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                    - `ba9e9a73` runs first: RestController.OnActionExecuting — ends: depth, 8 real calls; not walked: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `2b49a68b` calls IndexerFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: IndexerFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
+                    - `9c186bd4` calls ProviderFactory.GetDefaultDefinitions 🟡 — ends: depth, 8 real calls; not walked: ProviderFactory.GetDefaultDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:200`)
+                    - `182d1cc2` calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `4a137840` calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `9073db65` calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `4b2f95eb` calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `1d0aa5c1` calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `9b3c0e9b` calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:206`)
+                    - `be204e80` calls IndexerFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
+                    - `721de660` calls ProviderFactory.GetPresetDefinitions 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderFactory.GetPresetDefinitions (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:207`)
+                    - `52e35311` calls ProviderResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ProviderResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `c7703dcf` calls ConnectionResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ConnectionResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `b8ea3afc` calls DownloadClientResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: DownloadClientResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `7b6222b8` calls ImportListResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: ImportListResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `4e995d16` calls IndexerResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: IndexerResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `94a898dc` calls MetadataResourceMapper.ToResource 🟡, only if `foreach (var providerDefinition in defaultDefinitions)` — ends: depth, 8 real calls; not walked: MetadataResourceMapper.ToResource (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:210`)
+                    - `7e706db3` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:216`)
+                - `1e74f351` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `3545502c` runs CustomFormatController.GetTemplates (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:122`)
+                    - `6f82ce84` runs first: RestController.OnActionExecuting — ends: depth, 8 real calls; not walked: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+                    - `c5c92e69` calls CustomFormatSpecificationSchemaMapper.ToSchema — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:124`)
+                    - `9a26e782` calls CustomFormatController.GetPresets — ends: depth, 8 real calls; not walked: CustomFormatController.GetPresets (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:126`)
+                    - `e97c6be4` calls CustomFormatSpecificationSchemaMapper.ToSchema, only if `foreach (var item in schema)` — ends: depth, 8 real calls; not walked: CustomFormatSpecificationSchemaMapper.ToSchema (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:130`)
+                    - `6b6be9b5` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:133`)
+                - `7f83d8cb` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `2301b80c` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `086e7d41` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `9066ceac` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `b6e6fb02` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `6d6af2fc` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `7c5f4428` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - `7f51f93a` runs ProviderControllerBase.GetTemplates — as in step `cc7a21e8` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:198`)
+                - `34443b00` calls GET {base}/api/v5/{*}/schema 🟡 (`frontend/src/Settings/useProviderSchema.ts:20`)
+                  - the steps under `34443b00` are the same in other flows, written once in [`part-8d9c6858-35a25e`](pieces/part-8d9c6858-35a25e.md)
+            - `3138e0ee` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:69`)
+            - `048467e9` calls translate, only if `!isSchemaLoading && schemaError` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:75`)
+            - `a8301485` calls translate, only if `!isSchemaLoading && !schemaError && schema.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:81`)
+            - `ffa766c3` calls translate, only if `!isSchemaLoading && !schemaError && schema.length` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:83`)
+            - `137878bb` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/Specifications/AddSpecificationModalContent.tsx:104`)
+        - `ee1bab94` calls translate, only if `id` — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:244`)
+        - `a74e6507` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:248`)
+        - `64ad2501` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:251`)
+        - `17c33018` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/EditCustomFormatModalContent.tsx:258`)
+    - `321be04b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:152`)
+    - `33152955` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:153`)
+    - `5fbdd363` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormat.tsx:154`)
+  - `02f434c6` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:55`)
+  - `84a37702` shows EditCustomFormatModal — as in step `fa08ec7c` (`frontend/src/Settings/CustomFormats/CustomFormats/CustomFormats.tsx:60`)
 
 ## Early exits
 
-- throws Error, only if `cloneId && !cloneSource`, in step 24 (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:113`)
+- throws Error, only if `cloneId && !cloneSource`, in step `2c6bb272` (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:113`)
 
 ## Scenarios
 

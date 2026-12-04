@@ -6,19 +6,21 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:665`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-d21fc5dff2b5`](pieces/part-d21fc5dff2b5.md), 8–10 in [`part-db83292fd034`](pieces/part-db83292fd034.md), 14–16 in [`part-a5923801db96`](pieces/part-a5923801db96.md), 24–26 in [`part-c67cfdecea28`](pieces/part-c67cfdecea28.md); each part lists their guesses and links too
+- **Shared steps:** under `2e28c6d6` in [`part-fe323e84`](pieces/part-fe323e84.md), under `e4527600` in [`part-c92444b5`](pieces/part-c92444b5.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls EpisodeFile.GetSceneOrFileName, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:674`)
-  - steps 2–4: the same in other flows, written once in [`part-d21fc5dff2b5`](pieces/part-d21fc5dff2b5.md), where step 1 is step 2 here
-- 5. calls MediaInfoFormatter.FormatVideoCodec, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:676`)
-  - 6. calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
-  - 7. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
-    - steps 8–10: the same in other flows, written once in [`part-db83292fd034`](pieces/part-db83292fd034.md), where step 1 is step 8 here
-  - 11. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step 7 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
-  - 12. calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step 7 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
-  - 13. calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
+- `2e28c6d6` calls EpisodeFile.GetSceneOrFileName, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:674`)
+  - the steps under `2e28c6d6` are the same in other flows, written once in [`part-fe323e84`](pieces/part-fe323e84.md)
+- `09b39e72` calls MediaInfoFormatter.FormatVideoCodec, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:676`)
+  - `0b8ede34` calls StringExtensions.IsNullOrWhiteSpace, only if `mediaInfo?.VideoFormat == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166`)
+  - `68f04513` calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "h264"` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:179`)
+    - `d3c22dca` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
+    - `61c5988e` calls FileExtensions.RemoveFileExtension, only if `sceneName.IsNotNullOrWhiteSpace()` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297`)
+    - `830d6d59` calls StringExtensions.ContainsIgnoreCase, only if `foreach (var token in tokens)` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:301`)
+  - `1cf640de` calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "hevc"` — as in step `68f04513` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:189`)
+  - `d2c39b69` calls MediaInfoFormatter.GetSceneNameMatch, only if `videoFormat == "vvc"` — as in step `68f04513` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:199`)
+  - `e4527600` calls SentryLoggerExtensions.WriteSentryWarn, only if `videoFormat == "qtrle" ||
                 videoFormat == "rpza" ||
                 videoFormat == "rv10" ||
                 videoFormat == "rv20" ||
@@ -27,24 +29,26 @@
                 videoFormat == "cinepak" ||
                 videoFormat == "rawvideo" ||
                 videoFormat == "msvideo1"` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:271`)
-    - steps 14–16: the same in other flows, written once in [`part-a5923801db96`](pieces/part-a5923801db96.md), where step 1 is step 14 here
-- 17. calls MediaInfoFormatter.FormatAudioCodec, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:677`)
-  - 18. calls StringExtensions.IsNullOrWhiteSpace, only if `audioStream?.Format == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43`)
-  - 19. calls SentryLoggerExtensions.WriteSentryWarn, only if `audioFormat == "wmav1" ||
+    - the steps under `e4527600` are the same in other flows, written once in [`part-c92444b5`](pieces/part-c92444b5.md)
+- `bf095ed7` calls MediaInfoFormatter.FormatAudioCodec, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:677`)
+  - `313b9097` calls StringExtensions.IsNullOrWhiteSpace, only if `audioStream?.Format == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43`)
+  - `c8db1015` calls SentryLoggerExtensions.WriteSentryWarn, only if `audioFormat == "wmav1" ||
                 audioFormat == "wmav2" ||
-                audioFormat == "wmapro"` is false (an earlier guard) — as in step 13 (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:148`)
-- 20. calls MediaInfoFormatter.FormatAudioChannels, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:678`)
-  - 21. calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
-    - 22. calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
-- 23. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:694`)
-  - steps 24–26: the same in other flows, written once in [`part-c67cfdecea28`](pieces/part-c67cfdecea28.md), where step 1 is step 24 here
-- 27. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 23 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:695`)
-- 28. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 23 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:697`)
-- 29. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 23 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:698`)
-- 30. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 23 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:702`)
-- 31. calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step 23 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:702`)
-- 32. calls MediaInfoFormatter.FormatVideoDynamicRange, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:705`)
-- 33. calls MediaInfoFormatter.FormatVideoDynamicRangeType, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:707`)
+                audioFormat == "wmapro"` is false (an earlier guard) — as in step `e4527600` (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:148`)
+- `a57f9740` calls MediaInfoFormatter.FormatAudioChannels, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:678`)
+  - `6a896fbc` calls MediaInfoFormatter.FormatAudioChannelsFromAudioChannelPositions (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:22`)
+    - `5f746132` calls MediaInfoFormatter.PositionRegex, only if `audioStream?.ChannelPositions == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:286`)
+- `4edd458a` calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:694`)
+  - `d403d192` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:795`)
+  - `98be503c` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:808`)
+  - `527b1935` calls StringExtensions.IsNotNullOrWhiteSpace, only if `skipEnglishOnly && filteredTokens.Count == 1 && filteredTokens.First() == "EN"` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:820`)
+- `610f8db3` calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step `4edd458a` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:695`)
+- `52349e79` calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step `4edd458a` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:697`)
+- `17e12b2a` calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step `4edd458a` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:698`)
+- `0e53cc22` calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step `4edd458a` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:702`)
+- `019c6f00` calls FileNameBuilder.GetLanguagesToken, only if `episodeFile.MediaInfo == null` is false (an earlier guard) — as in step `4edd458a` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:702`)
+- `bc9a4cd6` calls MediaInfoFormatter.FormatVideoDynamicRange, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:705`)
+- `242e69df` calls MediaInfoFormatter.FormatVideoDynamicRangeType, only if `episodeFile.MediaInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:707`)
 
 ## Scenarios
 
@@ -53,4 +57,10 @@
 ## Links
 
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:166) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
+- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
+- Stops here: shared code used by 10 places; FileExtensions.RemoveFileExtension's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:297) → [`shared-fileextensions-removefileextension`](shared-fileextensions-removefileextension.md)
+- Stops here: shared code used by 13 places; StringExtensions.ContainsIgnoreCase's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:301) → [`shared-stringextensions-containsignorecase-2`](shared-stringextensions-containsignorecase-2.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/MediaFiles/MediaInfo/MediaInfoFormatter.cs:43) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
+- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:795) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
+- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:808) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
+- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:820) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)

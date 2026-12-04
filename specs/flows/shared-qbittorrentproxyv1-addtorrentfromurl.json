@@ -25,39 +25,39 @@
   "links": [
     {
       "ref": "6e9c61d9e64f",
-      "step": 1
+      "step": "dd941dc9"
     },
     {
       "ref": "d3ec8baa86b7",
-      "step": 2
+      "step": "662ce84b"
     },
     {
       "ref": "ea601e9a6655",
-      "step": 3
+      "step": "4d240186"
     },
     {
       "ref": "6e8615e81c7f",
-      "step": 4
+      "step": "65161551"
     },
     {
       "ref": "7c08cd1b2ee7",
-      "step": 5
+      "step": "3c948846"
     },
     {
       "ref": "8491ce2fc815",
-      "step": 6
+      "step": "5eded45f"
     },
     {
       "ref": "85206d217c90",
-      "step": 7
+      "step": "7df15848"
     },
     {
       "ref": "225d890d1d28",
-      "step": 8
+      "step": "c3c717e9"
     },
     {
       "ref": "7517372508b2",
-      "step": 9
+      "step": "4de78501"
     }
   ],
   "name": "QBittorrentProxyV1.AddTorrentFromUrl",
@@ -99,42 +99,42 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "dd941dc9",
       "ref": "6ade01b8d1e2"
     },
     {
-      "n": 2,
+      "id": "662ce84b",
       "ref": "e895f6659f54"
     },
     {
-      "n": 3,
+      "id": "4d240186",
       "ref": "763ab48a276a"
     },
     {
-      "n": 4,
+      "id": "65161551",
       "ref": "421ed9cfcc2e"
     },
     {
-      "n": 5,
+      "id": "3c948846",
       "ref": "03e26fb3b53e"
     },
     {
-      "n": 6,
+      "id": "5eded45f",
       "ref": "04a107f8a0bf"
     },
     {
-      "n": 7,
+      "id": "7df15848",
       "ref": "dbeb9cec6191"
     },
     {
-      "n": 8,
+      "id": "c3c717e9",
       "ref": "51e9129e027f"
     },
     {
-      "n": 9,
+      "id": "4de78501",
       "ref": "b699eca502ed"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

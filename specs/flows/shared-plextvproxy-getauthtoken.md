@@ -6,25 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:30`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–8 in [`part-d2b481e329c3`](pieces/part-d2b481e329c3.md), 12–14 in [`part-e6f7c598fb5e`](pieces/part-e6f7c598fb5e.md); each part lists their guesses and links too
+- **Shared steps:** under `6de876ba` in [`part-0885d046`](pieces/part-0885d046.md), under `82e00c19` in [`part-d91e96f4`](pieces/part-d91e96f4.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
 
 ## Steps
 
-- 1. calls PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:32`)
-  - steps 2–8: the same in other flows, written once in [`part-d2b481e329c3`](pieces/part-d2b481e329c3.md), where step 1 is step 2 here
-- 9. calls Json.TryDeserialize (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:35`)
-  - 10. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
-- 11. calls PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:35`)
-  - steps 12–14: the same in other flows, written once in [`part-e6f7c598fb5e`](pieces/part-e6f7c598fb5e.md), where step 1 is step 12 here
+- `6de876ba` calls PlexTvProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:32`)
+  - the steps under `6de876ba` are the same in other flows, written once in [`part-0885d046`](pieces/part-0885d046.md)
+- `88a95116` calls Json.TryDeserialize (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:35`)
+  - `86f2f42e` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
+- `82e00c19` calls PlexTvProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:35`)
+  - the steps under `82e00c19` are the same in other flows, written once in [`part-d91e96f4`](pieces/part-d91e96f4.md)
 
 ## Early exits
 
-- throws NzbDroneClientException, only if `(HttpException ex)`, in step 11 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`)
-- throws NzbDroneClientException, only if `(WebException)`, in step 11 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`)
+- throws NzbDroneClientException, only if `(HttpException ex)`, in step `82e00c19` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`)
+- throws NzbDroneClientException, only if `(WebException)`, in step `82e00c19` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`)
 
 ## Scenarios
 

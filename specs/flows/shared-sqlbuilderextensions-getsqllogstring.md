@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls SqlBuilderExtensions.ToDictionary (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:141`)
-  - 2. calls SqlBuilderExtensions.GetPropertyValuePairs, only if `templates.GetValue(dynamicParams) is List<object> list` (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:182`)
-    - 3. calls MappingExtensions.IsMappableProperty (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:195`)
-      - 4. calls ReflectionExtensions.IsReadable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
-      - 5. calls ReflectionExtensions.IsWritable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
-      - 6. calls SqlMapper.LookupDbType in the package Dapper, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:37`)
-      - 7. calls ReflectionExtensions.IsSimpleType, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:39`)
-- 8. calls Json.ToJson, only if `foreach (var p in parameters.ToDictionary())` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:144`)
+- `47e96ce7` calls SqlBuilderExtensions.ToDictionary (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:141`)
+  - `323c1e47` calls SqlBuilderExtensions.GetPropertyValuePairs, only if `templates.GetValue(dynamicParams) is List<object> list` (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:182`)
+    - `774747aa` calls MappingExtensions.IsMappableProperty (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:195`)
+      - `8fb686c9` calls ReflectionExtensions.IsReadable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
+      - `462ec98d` calls ReflectionExtensions.IsWritable, only if `propertyInfo == null` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:30`)
+      - `bf1c067c` calls SqlMapper.LookupDbType in the package Dapper, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:37`)
+      - `7a02c952` calls ReflectionExtensions.IsSimpleType, only if `!propertyInfo.IsReadable() || !propertyInfo.IsWritable()` is false (an earlier guard) (`src/NzbDrone.Core/Datastore/Extensions/MappingExtensions.cs:39`)
+- `da8bd143` calls Json.ToJson, only if `foreach (var p in parameters.ToDictionary())` — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:144`)
 
 ## Scenarios
 

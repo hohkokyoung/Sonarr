@@ -15,10 +15,10 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TorrentClientBase.cs:367`)
-- 2. calls BlocklistService.BlocklistedTorrentHash, only if `torrentInfo != null && torrentInfoHash.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:374`)
-  - 3. calls BlocklistRepository.BlocklistedByTorrentInfoHash (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:66`)
-    - 4. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
+- `82513039` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/TorrentClientBase.cs:367`)
+- `5ecbe875` calls BlocklistService.BlocklistedTorrentHash, only if `torrentInfo != null && torrentInfoHash.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:374`)
+  - `812262e8` calls BlocklistRepository.BlocklistedByTorrentInfoHash (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:66`)
+    - `58924a2c` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
 
 ## Early exits
 

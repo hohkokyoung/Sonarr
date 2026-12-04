@@ -10,19 +10,19 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: RssParser.GetLanguages, NewznabRssParser.GetLanguages, TorznabRssParser.GetLanguages; which one runs depends on the RssParser the call is made on at run time
-  - step 1: runs RssParser.GetLanguages
-  - step 2: runs NewznabRssParser.GetLanguages
-  - step 5: runs TorznabRssParser.GetLanguages
+  - step `84492f15`: runs RssParser.GetLanguages
+  - step `c690617a`: runs NewznabRssParser.GetLanguages
+  - step `036df658`: runs TorznabRssParser.GetLanguages
 
 ## Steps
 
-- 1. runs RssParser.GetLanguages 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:232`)
-- 2. runs NewznabRssParser.GetLanguages 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:109`)
-  - 3. calls NewznabRssParser.TryGetMultipleNewznabAttributes (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:111`)
-  - 4. calls IsoLanguages.FindByName, only if `foreach (var language in languages)` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:127`)
-- 5. runs TorznabRssParser.GetLanguages 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:103`)
-  - 6. calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:105`)
-  - 7. calls IsoLanguages.FindByName, only if `foreach (var language in languages)` — as in step 4 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:116`)
+- `84492f15` runs RssParser.GetLanguages 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/RssParser.cs:232`)
+- `c690617a` runs NewznabRssParser.GetLanguages 🟡 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:109`)
+  - `b5f5e5ee` calls NewznabRssParser.TryGetMultipleNewznabAttributes (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:111`)
+  - `21e67d3d` calls IsoLanguages.FindByName, only if `foreach (var language in languages)` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:127`)
+- `036df658` runs TorznabRssParser.GetLanguages 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:103`)
+  - `b40707e2` calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:105`)
+  - `e6a36267` calls IsoLanguages.FindByName, only if `foreach (var language in languages)` — as in step `21e67d3d` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:116`)
 
 ## Scenarios
 

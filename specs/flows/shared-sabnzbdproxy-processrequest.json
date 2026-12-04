@@ -17,23 +17,23 @@
   "exits": [
     {
       "ref": "50f9d087e0ca",
-      "step": 1
+      "step": "f261167f"
     },
     {
       "ref": "a28a52625fc4",
-      "step": 1
+      "step": "f261167f"
     },
     {
       "ref": "af8b2978e909",
-      "step": 1
+      "step": "f261167f"
     },
     {
       "ref": "b98604d8be23",
-      "step": 1
+      "step": "f261167f"
     },
     {
       "ref": "1c9057b9e83c",
-      "step": 5
+      "step": "621324a8"
     }
   ],
   "guesses": [],
@@ -45,15 +45,15 @@
   "links": [
     {
       "ref": "7b63454fc016",
-      "step": 2
+      "step": "e167a3e7"
     },
     {
       "ref": "0fbb48af88a8",
-      "step": 3
+      "step": "ff3c29ff"
     },
     {
       "ref": "f0d707e63e0f",
-      "step": 7
+      "step": "86f2f42e"
     }
   ],
   "name": "SabnzbdProxy.ProcessRequest",
@@ -165,44 +165,44 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f261167f",
       "ref": "6f1685248d79"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "f261167f",
+      "id": "e167a3e7",
       "ref": "875a32048a0f"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "f261167f",
+      "id": "ff3c29ff",
       "ref": "f9e6822766ca"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "f261167f",
+      "id": "e548ba1b",
       "ref": "51e77025701e"
     },
     {
-      "n": 5,
+      "id": "621324a8",
       "ref": "f66ed6c42ba0"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "621324a8",
+      "id": "a4f7e722",
       "ref": "02b258268223"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "a4f7e722",
+      "id": "86f2f42e",
       "ref": "5d3120b96a1c"
     }
   ],
   "unknowns": [
     {
       "ref": "dce6c94f668e",
-      "step": 4
+      "step": "e548ba1b"
     }
   ],
-  "version": 8
+  "version": 9
 }

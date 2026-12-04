@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59`)
+- ❓ step `6a984ec8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59`)
 
 ## Checks
 
@@ -17,14 +17,14 @@
 
 ## Steps
 
-- 1. calls SendGridProxy.BuildRequest (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:26`)
-  - 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:74`)
-  - 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:74`)
-  - 4. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:74`)
-- 5. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:57`)
-- 6. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:57`)
-- 7. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59`)
-- 8. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59`)
+- `8e1c7afe` calls SendGridProxy.BuildRequest (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:26`)
+  - `ca131a88` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:74`)
+  - `ef89402e` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:74`)
+  - `c9a2c9fc` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:74`)
+- `840874c1` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:57`)
+- `d8241b1f` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:57`)
+- `4fc5e4de` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59`)
+- `6a984ec8` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/SendGrid/SendGridProxy.cs:59`)
 
 ## Early exits
 

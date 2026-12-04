@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls BlocklistRepository.BlocklistedByTorrentInfoHash (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:66`)
-  - 2. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
+- `50f36407` calls BlocklistRepository.BlocklistedByTorrentInfoHash (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:66`)
+  - `58924a2c` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:31`)
 
 ## Scenarios
 

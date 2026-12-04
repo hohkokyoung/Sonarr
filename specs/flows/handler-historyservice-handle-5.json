@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "0af914064ed9",
-      "step": 1
+      "step": "cdb728ad"
     }
   ],
   "name": "HistoryService.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileRenamedEvent",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cdb728ad",
       "ref": "01b85398a9ff"
     },
     {
-      "n": 2,
+      "id": "e3d3ec17",
       "ref": "339fa958d75a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -8,20 +8,20 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** MenuItem onPress (frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:57)
 - **Inputs:** DownloadClientResource.Enable, DownloadClientResource.Priority, DownloadClientResource.Protocol, DownloadClientResource.RemoveCompletedDownloads, DownloadClientResource.RemoveFailedDownloads, ImportListResource.EnableAutomaticAdd, ImportListResource.Language, ImportListResource.ListOrder, ImportListResource.ListType, ImportListResource.MinRefreshInterval, ImportListResource.MonitorNewItems, ImportListResource.QualityProfileId, ImportListResource.RootFolderPath, ImportListResource.SearchForMissingEpisodes, ImportListResource.SeasonFolder, ImportListResource.SeriesType, ImportListResource.ShouldMonitor, ImportListResource.TagExisting, IndexerResource.DownloadClientId, IndexerResource.EnableAutomaticSearch, IndexerResource.EnableInteractiveSearch, IndexerResource.EnableRss, IndexerResource.Priority, IndexerResource.Protocol, IndexerResource.SeasonSearchMaximumSingleEpisodeAge, IndexerResource.SupportsRss, IndexerResource.SupportsSearch, MetadataResource.Enable, NotificationResource.IncludeHealthWarnings, NotificationResource.Link, NotificationResource.OnApplicationUpdate, NotificationResource.OnDownload, NotificationResource.OnEpisodeFileDelete, NotificationResource.OnEpisodeFileDeleteForUpgrade, NotificationResource.OnGrab, NotificationResource.OnHealthIssue, NotificationResource.OnHealthRestored, NotificationResource.OnImportComplete, NotificationResource.OnManualInteractionRequired, NotificationResource.OnRename, NotificationResource.OnSeriesAdd, NotificationResource.OnSeriesDelete, NotificationResource.OnUpgrade, NotificationResource.SupportsOnApplicationUpdate, NotificationResource.SupportsOnDownload, NotificationResource.SupportsOnEpisodeFileDelete, NotificationResource.SupportsOnEpisodeFileDeleteForUpgrade, NotificationResource.SupportsOnGrab, NotificationResource.SupportsOnHealthIssue, NotificationResource.SupportsOnHealthRestored, NotificationResource.SupportsOnImportComplete, NotificationResource.SupportsOnManualInteractionRequired, NotificationResource.SupportsOnRename, NotificationResource.SupportsOnSeriesAdd, NotificationResource.SupportsOnSeriesDelete, NotificationResource.SupportsOnUpgrade, NotificationResource.TestCommand, ConnectionResource.IncludeHealthWarnings, ConnectionResource.Link, ConnectionResource.OnApplicationUpdate, ConnectionResource.OnDownload, ConnectionResource.OnEpisodeFileDelete, ConnectionResource.OnEpisodeFileDeleteForUpgrade, ConnectionResource.OnGrab, ConnectionResource.OnHealthIssue, ConnectionResource.OnHealthRestored, ConnectionResource.OnImportComplete, ConnectionResource.OnManualInteractionRequired, ConnectionResource.OnRename, ConnectionResource.OnSeriesAdd, ConnectionResource.OnSeriesDelete, ConnectionResource.OnUpgrade, ConnectionResource.SupportsOnApplicationUpdate, ConnectionResource.SupportsOnDownload, ConnectionResource.SupportsOnEpisodeFileDelete, ConnectionResource.SupportsOnEpisodeFileDeleteForUpgrade, ConnectionResource.SupportsOnGrab, ConnectionResource.SupportsOnHealthIssue, ConnectionResource.SupportsOnHealthRestored, ConnectionResource.SupportsOnImportComplete, ConnectionResource.SupportsOnManualInteractionRequired, ConnectionResource.SupportsOnRename, ConnectionResource.SupportsOnSeriesAdd, ConnectionResource.SupportsOnSeriesDelete, ConnectionResource.SupportsOnUpgrade, ConnectionResource.TestCommand
-- **Shared steps:** 2–549 in [`part-ec063d316805`](pieces/part-ec063d316805.md); each part lists their guesses and links too
+- **Shared steps:** under `4c26869e` in [`part-0aaa03a5`](pieces/part-0aaa03a5.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 30: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
-- ❓ step 35: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
-- ❓ step 273: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:147`)
-- ❓ step 297: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:77`)
-- ❓ step 312: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:105`)
-- ❓ step 337: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:113`)
-- ❓ step 388: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:110`)
-- ❓ step 402: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
-- ❓ step 545: HTTP GET to a URL built at runtime (`frontend/src/Utilities/requestAction.js:37`)
-- ❓ step 546: HTTP GET to a URL built at runtime (`frontend/src/App/appStore.ts:130`)
+- ❓ step `b185a448`: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
+- ❓ step `a4f108dd`: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
+- ❓ step `662bf69b`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Simkl/SimklImportBase.cs:147`)
+- ❓ step `2122decd`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:77`)
+- ❓ step `7fb301a6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:105`)
+- ❓ step `915b6c17`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Trakt/TraktImportBase.cs:113`)
+- ❓ step `3c51fa6e`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:110`)
+- ❓ step `497609ba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
+- ❓ step `9a226ae4`: HTTP GET to a URL built at runtime (`frontend/src/Utilities/requestAction.js:37`)
+- ❓ step `06acb569`: HTTP GET to a URL built at runtime (`frontend/src/App/appStore.ts:130`)
 
 ## Checks
 
@@ -406,34 +406,34 @@
 
 ## Steps
 
-- 1. calls useRestart.restart (`frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:28`)
-  - steps 2–549: the same in other flows, written once in [`part-ec063d316805`](pieces/part-ec063d316805.md), where step 1 is step 2 here
+- `4c26869e` calls useRestart.restart (`frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:28`)
+  - the steps under `4c26869e` are the same in other flows, written once in [`part-0aaa03a5`](pieces/part-0aaa03a5.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 17 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 17 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 23 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ValidationException, only if `includeWarnings && (!result.IsValid || result.HasWarnings)`, in step 194 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:313`)
-- throws ValidationException, only if `!result.IsValid`, in step 194 (`src/Sonarr.Api.V3/ProviderControllerBase.cs:318`)
-- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step 219 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:69`)
-- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step 219 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:74`)
-- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step 219 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:79`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 219 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:90`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 219 (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:106`)
-- throws NzbDroneClientException, only if `!resource.IsSuccess || resource.RequestToken.IsNullOrWhiteSpace()`, in step 288 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:82`)
-- throws NzbDroneClientException, only if `!resource.IsSuccess`, in step 303 (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:110`)
-- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step 350 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:116`)
-- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step 350 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:121`)
-- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step 350 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:126`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 350 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:137`)
-- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step 350 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:153`)
-- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 385 (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:119`)
-- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step 403 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:79`)
-- throws BadRequestException, only if `query["oauth_token"].IsNullOrWhiteSpace()`, in step 403 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:94`)
-- throws BadRequestException, only if `query["oauth_verifier"].IsNullOrWhiteSpace()`, in step 403 (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:99`)
-- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step 532 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
-- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step 532 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ValidationException, only if `includeWarnings && (!result.IsValid || result.HasWarnings)`, in step `51d1f5e8` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:313`)
+- throws ValidationException, only if `!result.IsValid`, in step `51d1f5e8` (`src/Sonarr.Api.V3/ProviderControllerBase.cs:318`)
+- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:69`)
+- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:74`)
+- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:79`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:90`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `0f3d18ae` (`src/NzbDrone.Core/ImportLists/Plex/PlexImport.cs:106`)
+- throws NzbDroneClientException, only if `!resource.IsSuccess || resource.RequestToken.IsNullOrWhiteSpace()`, in step `1b01a86d` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:82`)
+- throws NzbDroneClientException, only if `!resource.IsSuccess`, in step `6431f6fc` (`src/NzbDrone.Core/ImportLists/Tmdb/TmdbImportBase.cs:110`)
+- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:116`)
+- throws BadRequestException, only if `query["id"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:121`)
+- throws BadRequestException, only if `query["code"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:126`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:137`)
+- throws BadRequestException, only if `query["pinId"].IsNullOrWhiteSpace()`, in step `6774c4f5` (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:153`)
+- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `441b4bc3` (`src/NzbDrone.Core/Notifications/PushBullet/PushBulletProxy.cs:119`)
+- throws BadRequestException, only if `query["callbackUrl"].IsNullOrWhiteSpace()`, in step `caec1372` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:79`)
+- throws BadRequestException, only if `query["oauth_token"].IsNullOrWhiteSpace()`, in step `caec1372` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:94`)
+- throws BadRequestException, only if `query["oauth_verifier"].IsNullOrWhiteSpace()`, in step `caec1372` (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:99`)
+- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
+- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
 
 ## Scenarios
 

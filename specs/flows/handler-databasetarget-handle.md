@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls DatabaseTarget.UnRegister, only if `LogManager.Configuration?.FindTargetByName(TARGET_NAME) is SlowRunningAsyncTargetWrapper { WrappedTarget: DatabaseTarget target }` (`src/NzbDrone.Core/Instrumentation/DatabaseTarget.cs:160`)
+- `b7551838` calls DatabaseTarget.UnRegister, only if `LogManager.Configuration?.FindTargetByName(TARGET_NAME) is SlowRunningAsyncTargetWrapper { WrappedTarget: DatabaseTarget target }` (`src/NzbDrone.Core/Instrumentation/DatabaseTarget.cs:160`)
 
 ## Scenarios
 

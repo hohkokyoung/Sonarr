@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "c966ab7f5dbd",
-      "step": 1
+      "step": "c36874bd"
     }
   ],
   "name": "VideoFileInfoReader.GetBitrate",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c36874bd",
       "ref": "f5a96d3d9249"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

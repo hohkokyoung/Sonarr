@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesService.cs:123`)
-- 2. calls SeriesRepository.FindAllByTitle (`src/NzbDrone.Core/Tv/SeriesService.cs:123`)
-  - 3. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:43`)
-  - 4. calls SeriesRepository.PreferCleanTitleMatches (`src/NzbDrone.Core/Tv/SeriesRepository.cs:46`)
+- `f4cdc11c` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesService.cs:123`)
+- `ef16dcd6` calls SeriesRepository.FindAllByTitle (`src/NzbDrone.Core/Tv/SeriesService.cs:123`)
+  - `64b05498` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:43`)
+  - `199d549f` calls SeriesRepository.PreferCleanTitleMatches (`src/NzbDrone.Core/Tv/SeriesRepository.cs:46`)
 
 ## Scenarios
 

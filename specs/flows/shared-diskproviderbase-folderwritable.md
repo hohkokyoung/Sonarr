@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:131`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:131`)
-- 3. calls DiskProviderBase.WriteAllText (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:137`)
-  - 4. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-  - 5. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-  - 6. calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
-- 7. deletes a file through File.Delete — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:138`)
+- `b5afcec9` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:131`)
+- `1839b92d` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:131`)
+- `76de21fb` calls DiskProviderBase.WriteAllText (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:137`)
+  - `dcae9ec0` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
+  - `163416e6` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
+  - `eb4b4e75` calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
+- `ac7a82ea` deletes a file through File.Delete — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:138`)
 
 ## Scenarios
 

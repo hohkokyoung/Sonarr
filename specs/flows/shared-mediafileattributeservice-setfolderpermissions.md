@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:61`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–14 in [`part-eb089167ea66`](pieces/part-eb089167ea66.md); each part lists their guesses and links too
+- **Shared steps:** under `66e09592` in [`part-5733b101`](pieces/part-5733b101.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -17,15 +17,15 @@
 
 ## Steps
 
-- 1. calls MediaFileAttributeService.SetMonoPermissions, only if `OsInfo.IsNotWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:65`)
-  - steps 2–14: the same in other flows, written once in [`part-eb089167ea66`](pieces/part-eb089167ea66.md), where step 1 is step 2 here
+- `66e09592` calls MediaFileAttributeService.SetMonoPermissions, only if `OsInfo.IsNotWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:65`)
+  - the steps under `66e09592` are the same in other flows, written once in [`part-5733b101`](pieces/part-5733b101.md)
 
 ## Handled errors
 
-- throws LinuxPermissionsException, in step 5 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 5 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 5 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 10 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
 
 ## Scenarios
 

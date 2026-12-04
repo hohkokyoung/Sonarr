@@ -6,22 +6,22 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/TorrentRssParser.cs:178`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–11 in [`part-e94538a84053`](pieces/part-e94538a84053.md); each part lists their guesses and links too
+- **Shared steps:** under `46e13365` in [`part-37dacdd7`](pieces/part-37dacdd7.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.GetSize, TorznabRssParser.GetSize; which one runs depends on the TorrentRssParser the call is made on at run time
-  - step 1: runs TorrentRssParser.GetSize
-  - step 2: runs TorznabRssParser.GetSize
+  - step `2d10be0f`: runs TorrentRssParser.GetSize
+  - step `3ac89d98`: runs TorznabRssParser.GetSize
 
 ## Steps
 
-- 1. runs TorrentRssParser.GetSize 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:178`)
-- 2. runs TorznabRssParser.GetSize 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:127`)
-  - 3. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:129`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:130`)
-  - 5. calls RssParser.GetEnclosureLength, only if `!sizeString.IsNullOrWhiteSpace() && long.TryParse(sizeString, out var size)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:135`)
-    - steps 6–11: the same in other flows, written once in [`part-e94538a84053`](pieces/part-e94538a84053.md), where step 1 is step 6 here
+- `2d10be0f` runs TorrentRssParser.GetSize 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:178`)
+- `3ac89d98` runs TorznabRssParser.GetSize 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:127`)
+  - `bb0c76ed` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:129`)
+  - `0a07f2fd` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:130`)
+  - `46e13365` calls RssParser.GetEnclosureLength, only if `!sizeString.IsNullOrWhiteSpace() && long.TryParse(sizeString, out var size)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:135`)
+    - the steps under `46e13365` are the same in other flows, written once in [`part-37dacdd7`](pieces/part-37dacdd7.md)
 
 ## Scenarios
 

@@ -13,9 +13,9 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
-  - 2. calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
-- 3. calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step 2 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
+- `de03f1a5` calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
+  - `f02acf7f` calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
+- `8d9c9277` calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step `f02acf7f` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
 
 ## Early exits
 

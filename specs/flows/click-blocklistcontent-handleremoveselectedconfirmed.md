@@ -11,18 +11,18 @@
 
 ## Guesses
 
-- 🟡 step 1: calls useRemoveBlocklistItems: calls a value taken from useRemoveBlocklistItems's result; what it runs isn't known, so useRemoveBlocklistItems stands for it
-- 🟡 step 7: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `c2a6e2bb`: calls useRemoveBlocklistItems: calls a value taken from useRemoveBlocklistItems's result; what it runs isn't known, so useRemoveBlocklistItems stands for it
+- 🟡 step `6b416d8d`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
 
 ## Steps
 
-- 1. calls useRemoveBlocklistItems 🟡 (`frontend/src/Activity/Blocklist/Blocklist.tsx:99`)
-  - 2. calls DELETE {base}/api/v5/blocklist/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Activity/Blocklist/useBlocklist.ts:99`)
-    - 3. runs BlocklistController.Remove (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:68`)
-      - 4. calls BlocklistService.Delete (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:70`)
-        - 5. saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:108`)
-      - 6. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:72`)
-- 7. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:99`)
+- `c2a6e2bb` calls useRemoveBlocklistItems 🟡 (`frontend/src/Activity/Blocklist/Blocklist.tsx:99`)
+  - `61118678` calls DELETE {base}/api/v5/blocklist/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Activity/Blocklist/useBlocklist.ts:99`)
+    - `f65622f2` runs BlocklistController.Remove (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:68`)
+      - `62676354` calls BlocklistService.Delete (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:70`)
+        - `5513bf85` saves Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistService.cs:108`)
+      - `66e26605` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Blocklist/BlocklistController.cs:72`)
+- `6b416d8d` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:99`)
 
 ## Scenarios
 

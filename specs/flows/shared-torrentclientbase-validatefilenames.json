@@ -21,15 +21,15 @@
   "links": [
     {
       "ref": "0bf4dd653ae9",
-      "step": 2
+      "step": "43a25fc2"
     },
     {
       "ref": "fc7de0e8d241",
-      "step": 4
+      "step": "3aa3db9e"
     },
     {
       "ref": "d823538448ee",
-      "step": 5
+      "step": "6b10dd67"
     }
   ],
   "name": "TorrentClientBase.ValidateFileNames",
@@ -71,38 +71,38 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4edadd90",
       "ref": "771028e65315"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "4edadd90",
+      "id": "43a25fc2",
       "ref": "708dccf4366e"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "4edadd90",
+      "id": "b0933204",
       "ref": "8ee65f2982b2"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "b0933204",
+      "id": "3aa3db9e",
       "ref": "0a377fe194bb"
     },
     {
-      "n": 5,
+      "id": "6b10dd67",
       "ref": "6378cb158491"
     },
     {
-      "n": 6,
+      "id": "c80c29bc",
       "ref": "927f2354ad60"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "c80c29bc",
+      "id": "4d6f4ae9",
       "ref": "940864e75b79"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

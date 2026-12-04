@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "9164e70b87a8",
-      "step": 2
+      "step": "dd07e147"
     }
   ],
   "name": "EpisodeControllerWithSignalR.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "90f5bca1",
       "ref": "b91f7f011ed6"
     },
     {
-      "n": 2,
+      "id": "dd07e147",
       "ref": "23555391ccfb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

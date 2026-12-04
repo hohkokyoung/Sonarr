@@ -7,44 +7,44 @@
 - **Who:** system (runs when NzbDrone.Core.Download.UntrackedDownloadCompletedEvent is sent, `src/NzbDrone.Core/Notifications/NotificationService.cs:260`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Download.UntrackedDownloadCompletedEvent
-- **Shared steps:** 2–4 in [`part-9b79e2606197`](pieces/part-9b79e2606197.md), 11–13 in [`part-78135c4e60a6`](pieces/part-78135c4e60a6.md), 21–28 in [`part-48d66654e0f9`](pieces/part-48d66654e0f9.md), 45–59 in [`part-fe89a8b69ddc`](pieces/part-fe89a8b69ddc.md), 71–90 in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), 99–113 in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), 120–124 in [`part-2de9a5cd0b96`](pieces/part-2de9a5cd0b96.md), 137–142 in [`part-0fc96b62bad0`](pieces/part-0fc96b62bad0.md), 148–187 in [`part-7db68c8a58d0`](pieces/part-7db68c8a58d0.md); each part lists their guesses and links too
+- **Shared steps:** under `88d8b64e` in [`part-22aa7d86`](pieces/part-22aa7d86.md), under `3c780a76` in [`part-7d194767`](pieces/part-7d194767.md), under `36cf7283` in [`part-642342a9`](pieces/part-642342a9.md), under `8bb73ca6` in [`part-b87f8d08`](pieces/part-b87f8d08.md), under `6dd81821` in [`part-66883921`](pieces/part-66883921.md), under `0b958335` in [`part-ef2ff3ff`](pieces/part-ef2ff3ff.md), under `784eeba7` in [`part-49a6096f`](pieces/part-49a6096f.md), under `b839af24` in [`part-c9195e11`](pieces/part-c9195e11.md), under `9d37c9be` in [`part-a40abb73`](pieces/part-a40abb73.md), under `aca80776` in [`part-3fd70ee4`](pieces/part-3fd70ee4.md), under `cdfa6391` in [`part-ba2b7383`](pieces/part-ba2b7383.md), under `7646c3c9` in [`part-1bd6ae0b`](pieces/part-1bd6ae0b.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 26 guesses, each because: one of 26: NotificationBase.OnImportComplete, Apprise.OnImportComplete, CustomScript.OnImportComplete, Discord.OnImportComplete, Email.OnImportComplete, MediaBrowser.OnImportComplete, Gotify.OnImportComplete, Join.OnImportComplete, MailGun.OnImportComplete, Notifiarr.OnImportComplete, Ntfy.OnImportComplete, PlexServer.OnImportComplete, Prowl.OnImportComplete, PushBullet.OnImportComplete, Pushcut.OnImportComplete, Pushover.OnImportComplete, SendGrid.OnImportComplete, Signal.OnImportComplete, Simplepush.OnImportComplete, Slack.OnImportComplete, SynologyIndexer.OnImportComplete, Telegram.OnImportComplete, Trakt.OnImportComplete, Twitter.OnImportComplete, Webhook.OnImportComplete, Xbmc.OnImportComplete; which one runs depends on the INotification the call is made on at run time
-  - step 16: calls NotificationBase.OnImportComplete
-  - step 17: calls Apprise.OnImportComplete
-  - step 20: calls CustomScript.OnImportComplete
-  - step 29: calls Discord.OnImportComplete
-  - step 42: calls Email.OnImportComplete
-  - step 44: calls MediaBrowser.OnImportComplete
-  - step 60: calls Gotify.OnImportComplete
-  - step 62: calls Join.OnImportComplete
-  - step 64: calls MailGun.OnImportComplete
-  - step 66: calls Notifiarr.OnImportComplete
-  - step 94: calls Ntfy.OnImportComplete
-  - step 96: calls PlexServer.OnImportComplete
-  - step 115: calls Prowl.OnImportComplete
-  - step 117: calls PushBullet.OnImportComplete
-  - step 119: calls Pushcut.OnImportComplete
-  - step 125: calls Pushover.OnImportComplete
-  - step 127: calls SendGrid.OnImportComplete
-  - step 129: calls Signal.OnImportComplete
-  - step 131: calls Simplepush.OnImportComplete
-  - step 133: calls Slack.OnImportComplete
-  - step 136: calls SynologyIndexer.OnImportComplete
-  - step 143: calls Telegram.OnImportComplete
-  - step 147: calls Trakt.OnImportComplete
-  - step 188: calls Twitter.OnImportComplete
-  - step 190: calls Webhook.OnImportComplete
-  - step 193: calls Xbmc.OnImportComplete
+  - step `07909248`: calls NotificationBase.OnImportComplete
+  - step `03789969`: calls Apprise.OnImportComplete
+  - step `36cf7283`: calls CustomScript.OnImportComplete
+  - step `8bb73ca6`: calls Discord.OnImportComplete
+  - step `192afb95`: calls Email.OnImportComplete
+  - step `6dd81821`: calls MediaBrowser.OnImportComplete
+  - step `870e5194`: calls Gotify.OnImportComplete
+  - step `479e44e7`: calls Join.OnImportComplete
+  - step `84e95115`: calls MailGun.OnImportComplete
+  - step `0b958335`: calls Notifiarr.OnImportComplete
+  - step `df56b386`: calls Ntfy.OnImportComplete
+  - step `784eeba7`: calls PlexServer.OnImportComplete
+  - step `5bcf3845`: calls Prowl.OnImportComplete
+  - step `2f1f656c`: calls PushBullet.OnImportComplete
+  - step `b839af24`: calls Pushcut.OnImportComplete
+  - step `31151f6c`: calls Pushover.OnImportComplete
+  - step `3f11ac12`: calls SendGrid.OnImportComplete
+  - step `2ec6f0da`: calls Signal.OnImportComplete
+  - step `9c90ce3e`: calls Simplepush.OnImportComplete
+  - step `d32f00eb`: calls Slack.OnImportComplete
+  - step `9d37c9be`: calls SynologyIndexer.OnImportComplete
+  - step `aca80776`: calls Telegram.OnImportComplete
+  - step `cdfa6391`: calls Trakt.OnImportComplete
+  - step `cd894c93`: calls Twitter.OnImportComplete
+  - step `1e7c440c`: calls Webhook.OnImportComplete
+  - step `7646c3c9`: calls Xbmc.OnImportComplete
 
 ## Can't be followed
 
-- ❓ step 55: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
-- ❓ step 113: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
-- ❓ step 159: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
-- ❓ step 187: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `4382a16b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:118`)
+- ❓ step `8d2db6da`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:82`)
+- ❓ step `dbed9f9a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:108`)
 
 ## Checks
 
@@ -56,107 +56,82 @@
 
 ## Steps
 
-- 1. calls NotificationService.GetFullSeasonMessage, only if `parsedEpisodeInfo.FullSeason` (`src/NzbDrone.Core/Notifications/NotificationService.cs:269`)
-  - steps 2–4: the same in other flows, written once in [`part-9b79e2606197`](pieces/part-9b79e2606197.md), where step 1 is step 2 here
-- 5. calls NotificationService.GetMessage, only if `parsedEpisodeInfo.FullSeason` is false (`src/NzbDrone.Core/Notifications/NotificationService.cs:270`)
-  - 6. calls NotificationService.GetQualityString — as in step 2 (`src/NzbDrone.Core/Notifications/NotificationService.cs:51`)
-  - 7. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:53`)
-  - 8. calls NotificationService.GetFullSeasonMessage, only if `episodes.Select(e => e.SeasonNumber).Distinct().Count() > 1` — as in step 1 (`src/NzbDrone.Core/Notifications/NotificationService.cs:67`)
-- 9. calls PathExtensions.GetLongestCommonPath (`src/NzbDrone.Core/Notifications/NotificationService.cs:276`)
-- 10. calls NotificationFactory.OnImportCompleteEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:281`)
-  - steps 11–13: the same in other flows, written once in [`part-78135c4e60a6`](pieces/part-78135c4e60a6.md), where step 1 is step 11 here
-- 14. calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnImportCompleteEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:285`)
-  - 15. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
-- 16. calls NotificationBase.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-- 17. calls Apprise.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 18. calls Apprise.GetPosterUrl (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:35`)
-  - 19. calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:35`)
-- 20. calls CustomScript.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - steps 21–28: the same in other flows, written once in [`part-48d66654e0f9`](pieces/part-48d66654e0f9.md), where step 1 is step 21 here
-- 29. calls Discord.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 30. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:261`)
-  - 31. calls Discord.GetTitle (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:266`)
-    - 32. calls EnumerableExtensions.Empty, only if `series == null` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:719`)
-    - 33. calls SeasonNumbersFormatter.Format, only if `seasonNumbers.Count > 1` — as in step 4 (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:735`)
-  - 34. calls StringExtensions.Join, only if `(DiscordImportFieldType)field` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:305`)
-  - 35. calls Discord.BytesToString, only if `(DiscordImportFieldType)field` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:318`)
-  - 36. calls Discord.GetLinksString, only if `(DiscordImportFieldType)field` (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:327`)
-    - 37. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:704`)
-  - 38. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var field in Settings.ImportFields)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:331`)
-  - 39. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var field in Settings.ImportFields)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:331`)
-  - 40. calls Discord.CreatePayload — ends: hub, Discord.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:337`)
-  - 41. calls IDiscordProxy.SendPayload — ends: hub, IDiscordProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Discord/Discord.cs:339`)
-- 42. calls Email.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 43. calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:50`)
-- 44. calls MediaBrowser.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - steps 45–59: the same in other flows, written once in [`part-fe89a8b69ddc`](pieces/part-fe89a8b69ddc.md), where step 1 is step 45 here
-- 60. calls Gotify.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 61. calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:44`)
-- 62. calls Join.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 63. calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:32`)
-- 64. calls MailGun.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 65. calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:37`)
-- 66. calls Notifiarr.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 67. calls INotifiarrProxy.SendNotification — ends: hub, INotifiarrProxy.SendNotification: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:40`)
-  - 68. calls WebhookBase.BuildOnImportCompletePayload (`src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:40`)
-    - 69. calls WebhookBase.GetSeries (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:96`)
-      - 70. calls MediaCoverService.ConvertToLocalUrls, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:255`)
-        - steps 71–90: the same in other flows, written once in [`part-71db2e5170c6`](pieces/part-71db2e5170c6.md), where step 1 is step 71 here
-      - 91. calls WebhookBase.GetTagLabels, only if `series == null` is false (an earlier guard) (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:257`)
-        - 92. calls TagRepository.GetTags, only if `series == null` is false (an earlier guard) — as in step 25 (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:267`)
-        - 93. calls StringExtensions.IsNotNullOrWhiteSpace, only if `series == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269`)
-- 94. calls Ntfy.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 95. calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:33`)
-- 96. calls PlexServer.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 97. calls PlexServer.UpdateIfEnabled (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:42`)
-    - 98. calls PlexTvService.Ping (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:70`)
-      - steps 99–113: the same in other flows, written once in [`part-70649ffa676a`](pieces/part-70649ffa676a.md), where step 1 is step 99 here
-    - 114. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary` — as in step 58 (`src/NzbDrone.Core/Notifications/Plex/Server/PlexServer.cs:75`)
-- 115. calls Prowl.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 116. calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:31`)
-- 117. calls PushBullet.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 118. calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:34`)
-- 119. calls Pushcut.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - steps 120–124: the same in other flows, written once in [`part-2de9a5cd0b96`](pieces/part-2de9a5cd0b96.md), where step 1 is step 120 here
-- 125. calls Pushover.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 126. calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:31`)
-- 127. calls SendGrid.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 128. calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:37`)
-- 129. calls Signal.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 130. calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:31`)
-- 131. calls Simplepush.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 132. calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:31`)
-- 133. calls Slack.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 134. calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:75`)
-  - 135. calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:77`)
-- 136. calls SynologyIndexer.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - steps 137–142: the same in other flows, written once in [`part-0fc96b62bad0`](pieces/part-0fc96b62bad0.md), where step 1 is step 137 here
-- 143. calls Telegram.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 144. calls Telegram.GetLinks (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:47`)
-    - 145. calls NotificationMetadataLinkGenerator.GenerateLinks — as in step 122 (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:123`)
-  - 146. calls ITelegramProxy.SendNotification — ends: hub, ITelegramProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:49`)
-- 147. calls Trakt.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - steps 148–187: the same in other flows, written once in [`part-7db68c8a58d0`](pieces/part-7db68c8a58d0.md), where step 1 is step 148 here
-- 188. calls Twitter.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 189. calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:33`)
-- 190. calls Webhook.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 191. calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:38`)
-  - 192. calls WebhookBase.BuildOnImportCompletePayload — as in step 68 (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:38`)
-- 193. calls Xbmc.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
-  - 194. calls Xbmc.Notify — ends: hub, Xbmc.Notify: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:47`)
-  - 195. calls Xbmc.UpdateAndClean (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:48`)
-    - 196. calls MediaServerUpdateQueue.Add, only if `Settings.UpdateLibrary || Settings.CleanLibrary` — as in step 58 (`src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:164`)
-- 197. calls IProviderStatusServiceBase.RecordSuccess, only if `((NotificationDefinition)notification.Definition).OnImportComplete` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:290`)
-- 198. calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:296`)
+- `88d8b64e` calls NotificationService.GetFullSeasonMessage, only if `parsedEpisodeInfo.FullSeason` (`src/NzbDrone.Core/Notifications/NotificationService.cs:269`)
+  - the steps under `88d8b64e` are the same in other flows, written once in [`part-22aa7d86`](pieces/part-22aa7d86.md)
+- `7f1aecfb` calls NotificationService.GetMessage, only if `parsedEpisodeInfo.FullSeason` is false (`src/NzbDrone.Core/Notifications/NotificationService.cs:270`)
+  - `72fd4ec8` calls NotificationService.GetQualityString — as in step `22aa7d86` (`src/NzbDrone.Core/Notifications/NotificationService.cs:51`)
+  - `64595ddb` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:53`)
+  - `97044971` calls NotificationService.GetFullSeasonMessage, only if `episodes.Select(e => e.SeasonNumber).Distinct().Count() > 1` — as in step `88d8b64e` (`src/NzbDrone.Core/Notifications/NotificationService.cs:67`)
+- `30a4402c` calls PathExtensions.GetLongestCommonPath (`src/NzbDrone.Core/Notifications/NotificationService.cs:276`)
+- `3c780a76` calls NotificationFactory.OnImportCompleteEnabled (`src/NzbDrone.Core/Notifications/NotificationService.cs:281`)
+  - the steps under `3c780a76` are the same in other flows, written once in [`part-7d194767`](pieces/part-7d194767.md)
+- `3ab6b8ff` calls NotificationService.ShouldHandleSeries, only if `foreach (var notification in _notificationFactory.OnImportCompleteEnabled())` (`src/NzbDrone.Core/Notifications/NotificationService.cs:285`)
+  - `c8a560c6` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:105`)
+- `07909248` calls NotificationBase.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+- `03789969` calls Apprise.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `911b6333` calls Apprise.GetPosterUrl (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:35`)
+  - `1b5e3510` calls IAppriseProxy.SendNotification — ends: hub, IAppriseProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:35`)
+- `36cf7283` calls CustomScript.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `36cf7283` are the same in other flows, written once in [`part-642342a9`](pieces/part-642342a9.md)
+- `8bb73ca6` calls Discord.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `8bb73ca6` are the same in other flows, written once in [`part-b87f8d08`](pieces/part-b87f8d08.md)
+- `192afb95` calls Email.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `370d7370` calls Email.SendEmail — ends: hub, Email.SendEmail: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Email/Email.cs:50`)
+- `6dd81821` calls MediaBrowser.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `6dd81821` are the same in other flows, written once in [`part-66883921`](pieces/part-66883921.md)
+- `870e5194` calls Gotify.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `515cbae3` calls Gotify.SendNotification — ends: hub, Gotify.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:44`)
+- `479e44e7` calls Join.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `47ecf8c8` calls IJoinProxy.SendNotification — ends: hub, IJoinProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Join/Join.cs:32`)
+- `84e95115` calls MailGun.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `303f8ee5` calls IMailgunProxy.SendNotification — ends: hub, IMailgunProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:37`)
+- `0b958335` calls Notifiarr.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `0b958335` are the same in other flows, written once in [`part-ef2ff3ff`](pieces/part-ef2ff3ff.md)
+- `df56b386` calls Ntfy.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `5931c7da` calls INtfyProxy.SendNotification — ends: hub, INtfyProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:33`)
+- `784eeba7` calls PlexServer.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `784eeba7` are the same in other flows, written once in [`part-49a6096f`](pieces/part-49a6096f.md)
+- `5bcf3845` calls Prowl.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `0296a5d7` calls IProwlProxy.SendNotification — ends: hub, IProwlProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:31`)
+- `2f1f656c` calls PushBullet.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `08867611` calls IPushBulletProxy.SendNotification — ends: hub, IPushBulletProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:34`)
+- `b839af24` calls Pushcut.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `b839af24` are the same in other flows, written once in [`part-c9195e11`](pieces/part-c9195e11.md)
+- `31151f6c` calls Pushover.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `e0a17809` calls IPushoverProxy.SendNotification — ends: hub, IPushoverProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushover/Pushover.cs:31`)
+- `3f11ac12` calls SendGrid.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `bc25fa20` calls ISendGridProxy.SendNotification — ends: hub, ISendGridProxy.SendNotification: shared code used by 11 places (`src/NzbDrone.Core/Notifications/SendGrid/SendGrid.cs:37`)
+- `2ec6f0da` calls Signal.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `47be5e08` calls ISignalProxy.SendNotification — ends: hub, ISignalProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Signal/Signal.cs:31`)
+- `9c90ce3e` calls Simplepush.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `80ec8492` calls ISimplepushProxy.SendNotification — ends: hub, ISimplepushProxy.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:31`)
+- `d32f00eb` calls Slack.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `dad7652f` calls Slack.CreatePayload — ends: hub, Slack.CreatePayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:75`)
+  - `9e9a365b` calls ISlackProxy.SendPayload — ends: hub, ISlackProxy.SendPayload: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Slack/Slack.cs:77`)
+- `9d37c9be` calls SynologyIndexer.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `9d37c9be` are the same in other flows, written once in [`part-a40abb73`](pieces/part-a40abb73.md)
+- `aca80776` calls Telegram.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `aca80776` are the same in other flows, written once in [`part-3fd70ee4`](pieces/part-3fd70ee4.md)
+- `cdfa6391` calls Trakt.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `cdfa6391` are the same in other flows, written once in [`part-ba2b7383`](pieces/part-ba2b7383.md)
+- `cd894c93` calls Twitter.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `0a7ee014` calls ITwitterService.SendNotification — ends: hub, ITwitterService.SendNotification: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:33`)
+- `1e7c440c` calls Webhook.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - `aa6641a4` calls IWebhookProxy.SendWebhook — ends: hub, IWebhookProxy.SendWebhook: shared code used by 12 places (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:38`)
+  - `b02df894` calls WebhookBase.BuildOnImportCompletePayload — as in step `2650954c` (`src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:38`)
+- `7646c3c9` calls Xbmc.OnImportComplete 🟡, only if `((NotificationDefinition)notification.Definition).OnImportComplete` (`src/NzbDrone.Core/Notifications/NotificationService.cs:289`)
+  - the steps under `7646c3c9` are the same in other flows, written once in [`part-1bd6ae0b`](pieces/part-1bd6ae0b.md)
+- `609f1d41` calls IProviderStatusServiceBase.RecordSuccess, only if `((NotificationDefinition)notification.Definition).OnImportComplete` — ends: hub, IProviderStatusServiceBase.RecordSuccess: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:290`)
+- `9dd07d17` calls IProviderStatusServiceBase.RecordFailure, only if `(Exception ex)` — ends: hub, IProviderStatusServiceBase.RecordFailure: shared code used by 23 places (`src/NzbDrone.Core/Notifications/NotificationService.cs:296`)
 
 ## Handled errors
 
-- throws NzbDroneClientException, in step 110 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws NzbDroneClientException, in step 110 (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
-- throws SynologyException, in step 139 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
-- throws SynologyException, in step 139 (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
-- throws an exception, in step 141 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
-- throws TraktException, in step 185 (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:112`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:122`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws NzbDroneClientException, in step `99ebed5e` (`src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:126`), caught by `src/NzbDrone.Core/Notifications/Plex/PlexTv/PlexTvProxy.cs:58`, which returns false
+- throws SynologyException, in step `7acdf4c4` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:81`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
+- throws SynologyException, in step `7acdf4c4` (`src/NzbDrone.Core/Notifications/Synology/SynologyIndexerProxy.cs:86`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
+- throws an exception, in step `40f7f81d` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
+- throws TraktException, in step `e3d5f075` (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:112`), caught by `src/NzbDrone.Core/Notifications/NotificationService.cs:294`
 
 ## Scenarios
 
@@ -167,20 +142,10 @@
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Notifications/NotificationService.cs:53) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Notifications/NotificationService.cs:105) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 10 places; IAppriseProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Apprise/Apprise.cs:35) → [`shared-appriseproxy-sendnotification`](shared-appriseproxy-sendnotification.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:261) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:719) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 16 places; StringExtensions.Join's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:305) → [`shared-stringextensions-join`](shared-stringextensions-join.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:704) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:331) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:331) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
-- Stops here: shared code used by 12 places; Discord.CreatePayload's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:337) → [`shared-discord-createpayload`](shared-discord-createpayload.md)
-- Stops here: shared code used by 12 places; IDiscordProxy.SendPayload's own walk continues it (src/NzbDrone.Core/Notifications/Discord/Discord.cs:339) → [`shared-discordproxy-sendpayload`](shared-discordproxy-sendpayload.md)
 - Stops here: shared code used by 11 places; Email.SendEmail's own walk continues it (src/NzbDrone.Core/Notifications/Email/Email.cs:50) → [`shared-email-sendemail`](shared-email-sendemail.md)
 - Stops here: shared code used by 10 places; Gotify.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:44) → [`shared-gotify-sendnotification`](shared-gotify-sendnotification.md)
 - Stops here: shared code used by 10 places; IJoinProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Join/Join.cs:32) → [`shared-joinproxy-sendnotification`](shared-joinproxy-sendnotification.md)
 - Stops here: shared code used by 11 places; IMailgunProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Mailgun/Mailgun.cs:37) → [`shared-mailgunproxy-sendnotification`](shared-mailgunproxy-sendnotification.md)
-- Stops here: shared code used by 12 places; INotifiarrProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Notifiarr/Notifiarr.cs:40) → [`shared-notifiarrproxy-sendnotification`](shared-notifiarrproxy-sendnotification.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Notifications/Webhook/WebhookBase.cs:269) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 10 places; INtfyProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Ntfy/Ntfy.cs:33) → [`shared-ntfyproxy-sendnotification`](shared-ntfyproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; IProwlProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Prowl/Prowl.cs:31) → [`shared-prowlproxy-sendnotification`](shared-prowlproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; IPushBulletProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/PushBullet/PushBullet.cs:34) → [`shared-pushbulletproxy-sendnotification`](shared-pushbulletproxy-sendnotification.md)
@@ -190,9 +155,7 @@
 - Stops here: shared code used by 10 places; ISimplepushProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Simplepush/Simplepush.cs:31) → [`shared-simplepushproxy-sendnotification`](shared-simplepushproxy-sendnotification.md)
 - Stops here: shared code used by 12 places; Slack.CreatePayload's own walk continues it (src/NzbDrone.Core/Notifications/Slack/Slack.cs:75) → [`shared-slack-createpayload`](shared-slack-createpayload.md)
 - Stops here: shared code used by 12 places; ISlackProxy.SendPayload's own walk continues it (src/NzbDrone.Core/Notifications/Slack/Slack.cs:77) → [`shared-slackproxy-sendpayload`](shared-slackproxy-sendpayload.md)
-- Stops here: shared code used by 10 places; ITelegramProxy.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Telegram/Telegram.cs:49) → [`shared-telegramproxy-sendnotification`](shared-telegramproxy-sendnotification.md)
 - Stops here: shared code used by 10 places; ITwitterService.SendNotification's own walk continues it (src/NzbDrone.Core/Notifications/Twitter/Twitter.cs:33) → [`shared-twitterservice-sendnotification`](shared-twitterservice-sendnotification.md)
 - Stops here: shared code used by 12 places; IWebhookProxy.SendWebhook's own walk continues it (src/NzbDrone.Core/Notifications/Webhook/Webhook.cs:38) → [`shared-webhookproxy-sendwebhook`](shared-webhookproxy-sendwebhook.md)
-- Stops here: shared code used by 10 places; Xbmc.Notify's own walk continues it (src/NzbDrone.Core/Notifications/Xbmc/Xbmc.cs:47) → [`shared-xbmc-notify`](shared-xbmc-notify.md)
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordSuccess's own walk continues it (src/NzbDrone.Core/Notifications/NotificationService.cs:290) → [`shared-providerstatusservicebase-recordsuccess`](shared-providerstatusservicebase-recordsuccess.md)
 - Stops here: shared code used by 23 places; IProviderStatusServiceBase.RecordFailure's own walk continues it (src/NzbDrone.Core/Notifications/NotificationService.cs:296) → [`shared-providerstatusservicebase-recordfailure`](shared-providerstatusservicebase-recordfailure.md)

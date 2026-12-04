@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls ExceptionExtensions.AddData, only if `response.Request != null` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:66`)
-- 3. calls HttpUri.ToString, only if `response.Request != null` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
-- 4. calls ExceptionExtensions.AddData, only if `response.Request.ContentSummary != null` — as in step 1 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:47`)
-- 5. calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:51`)
-- 6. calls ExceptionExtensions.AddData, only if `response.Headers != null` — as in step 1 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:55`)
-- 7. calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:58`)
-- 8. calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:59`)
+- `8912ad5f` calls ExceptionExtensions.AddData, only if `response.Request != null` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
+  - `d4b81269` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:66`)
+- `a34745ce` calls HttpUri.ToString, only if `response.Request != null` — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:43`)
+- `54fb0905` calls ExceptionExtensions.AddData, only if `response.Request.ContentSummary != null` — as in step `8912ad5f` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:47`)
+- `26a8f6d4` calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step `8912ad5f` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:51`)
+- `b1ba2037` calls ExceptionExtensions.AddData, only if `response.Headers != null` — as in step `8912ad5f` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:55`)
+- `53f1f00d` calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step `8912ad5f` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:58`)
+- `0e372769` calls ExceptionExtensions.AddData, only if `response == null || response.Content == null` is false (an earlier guard) — as in step `8912ad5f` (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:59`)
 
 ## Scenarios
 

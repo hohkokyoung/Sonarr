@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:87`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–21 in [`part-282d1e0e9b13`](pieces/part-282d1e0e9b13.md); each part lists their guesses and links too
+- **Shared steps:** under `de4e4cc6` in [`part-6577bda7-d0fddb`](pieces/part-6577bda7-d0fddb.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:89`)
-- 2. calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:114`)
-  - steps 3–21: the same in other flows, written once in [`part-282d1e0e9b13`](pieces/part-282d1e0e9b13.md), where step 1 is step 3 here
+- `aa1d8472` calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:89`)
+- `de4e4cc6` calls CustomFormatCalculationService.ParseCustomFormat (`src/NzbDrone.Core/CustomFormats/CustomFormatCalculationService.cs:114`)
+  - the steps under `de4e4cc6` are the same in other flows, written once in [`part-6577bda7-d0fddb`](pieces/part-6577bda7-d0fddb.md)
 
 ## Scenarios
 

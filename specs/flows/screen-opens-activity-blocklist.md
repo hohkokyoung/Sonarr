@@ -7,11 +7,11 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** /activity/blocklist
-- **Shared steps:** 2–65 in [`part-e2aa4efa6fbc`](pieces/part-e2aa4efa6fbc.md), 73–91 in [`part-7a21224415ed`](pieces/part-7a21224415ed.md); each part lists their guesses and links too
+- **Shared steps:** under `ab051996` in [`part-df9883fa`](pieces/part-df9883fa.md), under `c08a25c2` in [`part-e08e385f`](pieces/part-e08e385f.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 107: calls useBlocklist: calls a value taken from useBlocklist's result; what it runs isn't known, so useBlocklist stands for it
+- 🟡 step `87f69c45`: calls useBlocklist: calls a value taken from useBlocklist's result; what it runs isn't known, so useBlocklist stands for it
 
 ## Checks
 
@@ -22,56 +22,56 @@
 
 ## Steps
 
-- 1. runs on open: useBlocklist (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:306`)
-  - steps 2–65: the same in other flows, written once in [`part-e2aa4efa6fbc`](pieces/part-e2aa4efa6fbc.md), where step 1 is step 2 here
-- 66. shows BlocklistContent (`frontend/src/Activity/Blocklist/Blocklist.tsx:310`)
-  - 67. runs on open: useBlocklist (first render, then every render) — as in step 1 (`frontend/src/Activity/Blocklist/Blocklist.tsx:56`)
-  - 68. runs on open: useBlocklistOptions (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:59`)
-  - 69. runs on open: useFilters (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:61`)
-  - 70. runs on open: useRemoveBlocklistItems (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:62`)
-    - 71. declares DELETE {base}/api/v5/blocklist/bulk, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Activity/Blocklist/useBlocklist.ts:99`)
-  - 72. runs on open: useCustomFiltersList (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:64`)
-    - steps 73–91: the same in other flows, written once in [`part-7a21224415ed`](pieces/part-7a21224415ed.md), where step 1 is step 73 here
-  - 92. runs on open: useExecuteCommand (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:65`)
-    - 93. declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
-    - 94. leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
-  - 95. runs on open: useCommandExecuting (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:66`)
-    - 96. calls useCommand (`frontend/src/Commands/useCommands.ts:166`)
-      - 97. calls useCommands (`frontend/src/Commands/useCommands.ts:128`)
-        - 98. calls GET {base}/api/v5/command (`frontend/src/Commands/useCommands.ts:23`)
-          - 99. runs CommandController.GetStartedCommands (`src/Sonarr.Api.V5/Commands/CommandController.cs:81`)
-            - 100. runs first: RestController.OnActionExecuting — as in step 76 (`src/Sonarr.Http/REST/RestController.cs:74`)
-            - 101. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
-            - 102. calls CommandResourceMapper.ToResource (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
-            - 103. calls CommandQueueManager.All (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
-              - 104. calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
-  - 105. runs on open: useSelect (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:81`)
-  - 106. runs on open: useEffect (first render, then again when a dependency changes; again when refetch changes) (`frontend/src/Activity/Blocklist/Blocklist.tsx:161`)
-    - 107. calls useBlocklist 🟡 — as in step 1 (`frontend/src/Activity/Blocklist/Blocklist.tsx:163`)
-    - 108. calls registerPagePopulator (`frontend/src/Activity/Blocklist/Blocklist.tsx:166`)
-    - 109. calls unregisterPagePopulator (`frontend/src/Activity/Blocklist/Blocklist.tsx:169`)
-  - 110. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:174`)
-  - 111. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:180`)
-  - 112. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:191`)
-  - 113. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:204`)
-  - 114. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:223`)
-  - 115. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:224`)
-  - 116. calls translate, only if `!isLoading && !!error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:230`)
-  - 117. calls translate, only if `selectedFilterKey === 'all'` — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:236`)
-  - 118. calls translate, only if `selectedFilterKey === 'all'` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:237`)
-  - 119. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:277`)
-  - 120. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:278`)
-  - 121. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:279`)
-  - 122. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:287`)
-  - 123. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:288`)
-  - 124. calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:289`)
+- `ab051996` runs on open: useBlocklist (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:306`)
+  - the steps under `ab051996` are the same in other flows, written once in [`part-df9883fa`](pieces/part-df9883fa.md)
+- `8b87c105` shows BlocklistContent (`frontend/src/Activity/Blocklist/Blocklist.tsx:310`)
+  - `c120eddc` runs on open: useBlocklist (first render, then every render) — as in step `ab051996` (`frontend/src/Activity/Blocklist/Blocklist.tsx:56`)
+  - `8dbbbefe` runs on open: useBlocklistOptions (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:59`)
+  - `ab28b6e7` runs on open: useFilters (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:61`)
+  - `b2f00a73` runs on open: useRemoveBlocklistItems (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:62`)
+    - `68c3a47c` declares DELETE {base}/api/v5/blocklist/bulk, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Activity/Blocklist/useBlocklist.ts:99`)
+  - `c08a25c2` runs on open: useCustomFiltersList (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:64`)
+    - the steps under `c08a25c2` are the same in other flows, written once in [`part-e08e385f`](pieces/part-e08e385f.md)
+  - `03fd29e4` runs on open: useExecuteCommand (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:65`)
+    - `b01fed7f` declares POST {base}/api/v5/command, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Commands/useCommands.ts:46`)
+    - `452a554f` leaves code for later (onSuccess): it runs only when something calls it afterwards, such as a later click, so it isn't walked here — ends: waits, kept by onSuccess, run by a later call (`frontend/src/Commands/useCommands.ts:52`)
+  - `6705520b` runs on open: useCommandExecuting (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:66`)
+    - `fc48c412` calls useCommand (`frontend/src/Commands/useCommands.ts:166`)
+      - `6bc8f56c` calls useCommands (`frontend/src/Commands/useCommands.ts:128`)
+        - `66dfbaff` calls GET {base}/api/v5/command (`frontend/src/Commands/useCommands.ts:23`)
+          - `d65799f4` runs CommandController.GetStartedCommands (`src/Sonarr.Api.V5/Commands/CommandController.cs:81`)
+            - `5a11f7af` runs first: RestController.OnActionExecuting — as in step `7a8fbc16` (`src/Sonarr.Http/REST/RestController.cs:74`)
+            - `5bfa4a0a` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
+            - `6d7dd279` calls CommandResourceMapper.ToResource (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
+            - `51d783bc` calls CommandQueueManager.All (`src/Sonarr.Api.V5/Commands/CommandController.cs:83`)
+              - `01b361f4` calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:159`)
+  - `f3d189c7` runs on open: useSelect (first render, then every render) (`frontend/src/Activity/Blocklist/Blocklist.tsx:81`)
+  - `e3aa45aa` runs on open: useEffect (first render, then again when a dependency changes; again when refetch changes) (`frontend/src/Activity/Blocklist/Blocklist.tsx:161`)
+    - `87f69c45` calls useBlocklist 🟡 — as in step `ab051996` (`frontend/src/Activity/Blocklist/Blocklist.tsx:163`)
+    - `5f7c3a2a` calls registerPagePopulator (`frontend/src/Activity/Blocklist/Blocklist.tsx:166`)
+    - `8950e41b` calls unregisterPagePopulator (`frontend/src/Activity/Blocklist/Blocklist.tsx:169`)
+  - `2b00b575` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:174`)
+  - `01f98d41` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:180`)
+  - `f8987287` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:191`)
+  - `9e639594` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:204`)
+  - `f46d88dc` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:223`)
+  - `6e15be0a` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:224`)
+  - `f6649e24` calls translate, only if `!isLoading && !!error` — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:230`)
+  - `b94a759d` calls translate, only if `selectedFilterKey === 'all'` — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:236`)
+  - `5aa27328` calls translate, only if `selectedFilterKey === 'all'` is false — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:237`)
+  - `2d81be8d` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:277`)
+  - `a6b73c07` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:278`)
+  - `a9363da1` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:279`)
+  - `a9895f57` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:287`)
+  - `7bc796b8` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:288`)
+  - `1693733b` calls translate — ends: hub, translate: shared code used by 477 places (`frontend/src/Activity/Blocklist/Blocklist.tsx:289`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 78 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 78 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 84 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws Error, only if `context === undefined`, in step 105 (`frontend/src/App/Select/SelectContext.tsx:31`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws Error, only if `context === undefined`, in step `f3d189c7` (`frontend/src/App/Select/SelectContext.tsx:31`)
 
 ## Scenarios
 

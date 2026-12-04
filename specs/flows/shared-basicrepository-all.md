@@ -6,40 +6,33 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Datastore/BasicRepository.cs:110`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–27 in [`part-c062f4fbd2a6`](pieces/part-c062f4fbd2a6.md); each part lists their guesses and links too
+- **Shared steps:** under `5e06f2db` in [`part-1692ed01`](pieces/part-1692ed01.md), under `964a1688` in [`part-d0ff58ef`](pieces/part-d0ff58ef.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: BasicRepository.Query, QualityProfileRepository.Query, ProviderRepository.Query; which one runs depends on the BasicRepository the call is made on at run time; it is called on `this`, and which class the object is isn't known here
-  - step 2: calls BasicRepository.Query
-  - step 28: calls QualityProfileRepository.Query
-  - step 31: calls ProviderRepository.Query
+  - step `5e06f2db`: calls BasicRepository.Query
+  - step `99954cf9`: calls QualityProfileRepository.Query
+  - step `964a1688`: calls ProviderRepository.Query
 
 ## Can't be followed
 
-- ❓ step 38: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
+- ❓ step `b185a448`: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
 
 ## Steps
 
-- 1. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
-- 2. calls BasicRepository.Query 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
-  - steps 3–27: the same in other flows, written once in [`part-c062f4fbd2a6`](pieces/part-c062f4fbd2a6.md), where step 1 is step 3 here
-- 28. calls QualityProfileRepository.Query 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
-  - 29. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRepository.cs:28`)
-  - 30. reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRepository.cs:30`)
-- 31. calls ProviderRepository.Query 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
-  - 32. calls SqlBuilderExtensions.AddSelectTemplate — as in step 4 (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:41`)
-  - 33. calls SqlBuilderExtensions.Select — as in step 17 (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:41`)
-  - 34. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:45`)
-  - 35. calls SqlMapper.ExecuteReader in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:46`)
-  - 36. calls SqlMapper.GetRowParser in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:48`)
-  - 37. calls ReflectionExtensions.FindTypeByName, only if `while (reader.Read())` (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:55`)
-    - 38. can't be followed: reflection: Assembly.GetExportedTypes — ends: unknown, reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
-  - 39. calls StringExtensions.IsNullOrWhiteSpace, only if `while (reader.Read())` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:57`)
+- `825f7dd8` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
+- `5e06f2db` calls BasicRepository.Query 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
+  - the steps under `5e06f2db` are the same in other flows, written once in [`part-1692ed01`](pieces/part-1692ed01.md)
+- `99954cf9` calls QualityProfileRepository.Query 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
+  - `0982ab48` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRepository.cs:28`)
+  - `0005fec2` reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRepository.cs:30`)
+- `964a1688` calls ProviderRepository.Query 🟡 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:112`)
+  - the steps under `964a1688` are the same in other flows, written once in [`part-d0ff58ef`](pieces/part-d0ff58ef.md)
 
 ## Early exits
 
-- throws an exception, only if `(Exception e)`, in step 21 (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:22`)
+- throws an exception, only if `(Exception e)`, in step `c16400e6` (`src/NzbDrone.Core/Datastore/Extensions/SqlMapperExtensions.cs:22`)
 
 ## Scenarios
 
@@ -50,5 +43,3 @@
 
 - Stops here: shared code used by 15 places; BasicRepository.Builder's own walk continues it (src/NzbDrone.Core/Datastore/BasicRepository.cs:112) → [`shared-basicrepository-builder`](shared-basicrepository-builder.md)
 - Stops here: shared code used by 13 places; ICustomFormatService.All's own walk continues it (src/NzbDrone.Core/Profiles/Qualities/QualityProfileRepository.cs:28) → [`shared-customformatservice-all`](shared-customformatservice-all.md)
-- Stops here: shared code used by 58 places; IDatabase.OpenConnection's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:45) → [`shared-idatabase-openconnection`](shared-idatabase-openconnection.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/ThingiProvider/ProviderRepository.cs:57) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)

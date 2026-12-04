@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls AggregateReleaseHash.GetReleaseHash (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:13`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:15`)
-- 3. calls AggregateReleaseHash.GetReleaseHash, only if `releaseHash.IsNullOrWhiteSpace()` — as in step 1 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:17`)
-- 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:20`)
-- 5. calls AggregateReleaseHash.GetReleaseHash, only if `releaseHash.IsNullOrWhiteSpace()` — as in step 1 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:22`)
+- `25afbf7a` calls AggregateReleaseHash.GetReleaseHash (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:13`)
+- `328bf8ae` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:15`)
+- `b6b59877` calls AggregateReleaseHash.GetReleaseHash, only if `releaseHash.IsNullOrWhiteSpace()` — as in step `25afbf7a` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:17`)
+- `fa1f03a0` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:20`)
+- `6109327c` calls AggregateReleaseHash.GetReleaseHash, only if `releaseHash.IsNullOrWhiteSpace()` — as in step `25afbf7a` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateReleaseHash.cs:22`)
 
 ## Scenarios
 

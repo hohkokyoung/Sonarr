@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListRequestGenerator.cs:18`)
-- 2. calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListRequestGenerator.cs:18`)
+- `12f64c03` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListRequestGenerator.cs:18`)
+- `de97f3ea` calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/SmartList/TraktSmartListRequestGenerator.cs:18`)
 
 ## Scenarios
 

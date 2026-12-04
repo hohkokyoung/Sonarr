@@ -19,15 +19,15 @@
   "links": [
     {
       "ref": "6a89d0efeb72",
-      "step": 2
+      "step": "afab2804"
     },
     {
       "ref": "a47b2963cf8e",
-      "step": 4
+      "step": "08ce13e2"
     },
     {
       "ref": "90085d95a0bd",
-      "step": 5
+      "step": "f37b8454"
     }
   ],
   "name": "EpisodeRefreshedService.Handle on NzbDrone.Core.Tv.Events.EpisodeInfoRefreshedEvent",
@@ -56,27 +56,27 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3d13bff1",
       "ref": "91ae73a0504d"
     },
     {
-      "n": 2,
+      "id": "afab2804",
       "ref": "6903c06e045a"
     },
     {
-      "n": 3,
+      "id": "bf05c4ff",
       "ref": "7887ad5e44b8",
-      "sameAs": 1
+      "sameAs": "3d13bff1"
     },
     {
-      "n": 4,
+      "id": "08ce13e2",
       "ref": "cba3d53077e9"
     },
     {
-      "n": 5,
+      "id": "f37b8454",
       "ref": "ea6b96f70412"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

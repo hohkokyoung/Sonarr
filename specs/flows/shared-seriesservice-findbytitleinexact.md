@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesService.cs:129`)
-- 2. calls SeriesRepository.FindByTitleInexact (`src/NzbDrone.Core/Tv/SeriesService.cs:130`)
-  - 3. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
-  - 4. calls SqlBuilder.Where — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
-  - 5. calls BasicRepository.Builder, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
-  - 6. calls SqlBuilder.Where, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
-  - 7. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:67`)
-- 8. calls StringExtensions.IsNotNullOrWhiteSpace, only if `list.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Tv/SeriesService.cs:146`)
+- `a82f6a7d` calls Parser.CleanSeriesTitle — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesService.cs:129`)
+- `a16aa00f` calls SeriesRepository.FindByTitleInexact (`src/NzbDrone.Core/Tv/SeriesService.cs:130`)
+  - `00a49fc1` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
+  - `b0a9c810` calls SqlBuilder.Where — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
+  - `1731f189` calls BasicRepository.Builder, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
+  - `c378dd09` calls SqlBuilder.Where, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
+  - `46409c9b` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:67`)
+- `936ae6c7` calls StringExtensions.IsNotNullOrWhiteSpace, only if `list.Count == 1` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Tv/SeriesService.cs:146`)
 
 ## Scenarios
 

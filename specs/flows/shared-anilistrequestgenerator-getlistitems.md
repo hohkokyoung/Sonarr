@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:13`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–8 in [`part-537e1e9ae1d9`](pieces/part-537e1e9ae1d9.md); each part lists their guesses and links too
+- **Shared steps:** under `0b4bc4f8` in [`part-cbeaf703`](pieces/part-cbeaf703.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,15 +14,15 @@
 
 ## Steps
 
-- 1. calls AniListRequestGenerator.GetListItems (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:15`)
-  - 2. calls AniListRequestGenerator.GetRequestList (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
-    - 3. calls AniListRequestGenerator.GetRequest (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:49`)
-      - steps 4–8: the same in other flows, written once in [`part-537e1e9ae1d9`](pieces/part-537e1e9ae1d9.md), where step 1 is step 4 here
-  - 9. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
+- `6d9aa348` calls AniListRequestGenerator.GetListItems (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:15`)
+  - `10b26598` calls AniListRequestGenerator.GetRequestList (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
+    - `0b4bc4f8` calls AniListRequestGenerator.GetRequest (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:49`)
+      - the steps under `0b4bc4f8` are the same in other flows, written once in [`part-cbeaf703`](pieces/part-cbeaf703.md)
+  - `e6754fb4` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:22`)
 
 ## Early exits
 
-- throws Exception, only if `string.IsNullOrEmpty(querySource)`, in step 5 (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`)
+- throws Exception, only if `string.IsNullOrEmpty(querySource)`, in step `9212b3a0` (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`)
 
 ## Scenarios
 

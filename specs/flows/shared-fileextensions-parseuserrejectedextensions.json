@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "0bf4dd653ae9",
-      "step": 1
+      "step": "3479ed5c"
     },
     {
       "ref": "fc7de0e8d241",
-      "step": 3
+      "step": "3aa3db9e"
     }
   ],
   "name": "FileExtensions.ParseUserRejectedExtensions",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3479ed5c",
       "ref": "708dccf4366e"
     },
     {
-      "n": 2,
+      "id": "fa14a1f1",
       "ref": "8ee65f2982b2"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "fa14a1f1",
+      "id": "3aa3db9e",
       "ref": "0a377fe194bb"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

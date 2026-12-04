@@ -14,11 +14,11 @@
   "exits": [
     {
       "ref": "4c78b96bd149",
-      "step": 2
+      "step": "9b3dac1e"
     },
     {
       "ref": "17178dd34087",
-      "step": 2
+      "step": "9b3dac1e"
     }
   ],
   "guesses": [],
@@ -30,15 +30,15 @@
   "links": [
     {
       "ref": "4f7d668833ed",
-      "step": 1
+      "step": "a81cbe31"
     },
     {
       "ref": "206fa006722b",
-      "step": 3
+      "step": "27998818"
     },
     {
       "ref": "0471047c8190",
-      "step": 5
+      "step": "24f5a36a"
     }
   ],
   "name": "TriblerDownloadClientProxy.ProcessRequest",
@@ -105,34 +105,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a81cbe31",
       "ref": "5b3c3e7ec707"
     },
     {
-      "n": 2,
+      "id": "9b3dac1e",
       "ref": "a2c0e861ca0a"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "9b3dac1e",
+      "id": "27998818",
       "ref": "cb83a50d1327"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "9b3dac1e",
+      "id": "5f62cff6",
       "ref": "7036c769d77a"
     },
     {
-      "from": 2,
-      "n": 5,
+      "from": "9b3dac1e",
+      "id": "24f5a36a",
       "ref": "107aee982555"
     }
   ],
   "unknowns": [
     {
       "ref": "31c3074f7f7b",
-      "step": 4
+      "step": "5f62cff6"
     }
   ],
-  "version": 8
+  "version": 9
 }

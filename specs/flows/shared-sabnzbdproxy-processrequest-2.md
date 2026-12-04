@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:192`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-c3bdc0312474`](pieces/part-c3bdc0312474.md); each part lists their guesses and links too
+- **Shared steps:** under `514c5924` in [`part-e167a3e7`](pieces/part-e167a3e7.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 4: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
 
 ## Checks
 
@@ -20,21 +20,21 @@
 
 ## Steps
 
-- 1. calls SabnzbdProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:195`)
-  - steps 2–4: the same in other flows, written once in [`part-c3bdc0312474`](pieces/part-c3bdc0312474.md), where step 1 is step 2 here
-- 5. calls SabnzbdProxy.CheckForError, only if `(JsonException)` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:205`)
-  - 6. calls Json.TryDeserialize (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:252`)
-    - 7. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
+- `514c5924` calls SabnzbdProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:195`)
+  - the steps under `514c5924` are the same in other flows, written once in [`part-e167a3e7`](pieces/part-e167a3e7.md)
+- `f1e4b341` calls SabnzbdProxy.CheckForError, only if `(JsonException)` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:205`)
+  - `a4f7e722` calls Json.TryDeserialize (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:252`)
+    - `86f2f42e` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
 
 ## Early exits
 
 - throws an exception, only if `(JsonException)` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`)
 - throws DownloadClientException, only if `result.Failed` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 1 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 1 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
-- throws DownloadClientException, only if `result.Failed`, in step 5 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `514c5924` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `514c5924` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `514c5924` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `514c5924` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
+- throws DownloadClientException, only if `result.Failed`, in step `f1e4b341` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
 
 ## Scenarios
 

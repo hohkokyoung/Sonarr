@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls ILocalizationService.GetLocalizedString, only if `_configFileProvider.ApiKey.Length < MinimumLength` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ApiKeyValidationCheck.cs:35`)
+- `81420b96` calls ILocalizationService.GetLocalizedString, only if `_configFileProvider.ApiKey.Length < MinimumLength` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ApiKeyValidationCheck.cs:35`)
 
 ## Scenarios
 

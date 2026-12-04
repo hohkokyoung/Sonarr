@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "d8bcf0646830",
-      "step": 1
+      "step": "6cae4e97"
     },
     {
       "ref": "70030cbae784",
-      "step": 2
+      "step": "9ee97f09"
     }
   ],
   "name": "RTorrentProxy.GetCommands",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6cae4e97",
       "ref": "b10c15c01094"
     },
     {
-      "n": 2,
+      "id": "9ee97f09",
       "ref": "8d0f9acf70d7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

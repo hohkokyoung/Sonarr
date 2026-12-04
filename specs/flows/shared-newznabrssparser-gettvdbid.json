@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "b809ebadd6bd",
-      "step": 2
+      "step": "0248c029"
     }
   ],
   "name": "NewznabRssParser.GetTvdbId",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "2365af89",
       "ref": "901bf4b728ae"
     },
     {
-      "n": 2,
+      "id": "0248c029",
       "ref": "b287a8bcca15"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

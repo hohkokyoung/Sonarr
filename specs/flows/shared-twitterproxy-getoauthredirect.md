@@ -6,44 +6,44 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:30`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–84 in [`part-7e01e834a88c`](pieces/part-7e01e834a88c.md); each part lists their guesses and links too
+- **Shared steps:** under `f5dde764` in [`part-954138e8`](pieces/part-954138e8.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 5: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
+- ❓ step `dfdefb8c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
 
 ## Steps
 
-- 1. calls OAuthRequest.ForRequestToken (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:33`)
-  - 2. calls OAuthRequest.ForRequestToken (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:252`)
-- 3. calls TwitterProxy.ExecuteRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
-  - 4. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
-  - 5. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
-- 6. calls TwitterProxy.GetRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
-  - steps 7–84: the same in other flows, written once in [`part-7e01e834a88c`](pieces/part-7e01e834a88c.md), where step 1 is step 7 here
+- `bbef479d` calls OAuthRequest.ForRequestToken (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:33`)
+  - `7bb4cd1e` calls OAuthRequest.ForRequestToken (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:252`)
+- `74ef6f05` calls TwitterProxy.ExecuteRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
+  - `28a34f55` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
+  - `dfdefb8c` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:107`)
+- `f5dde764` calls TwitterProxy.GetRequest (`src/NzbDrone.Core/Notifications/Twitter/TwitterProxy.cs:35`)
+  - the steps under `f5dde764` are the same in other flows, written once in [`part-954138e8`](pieces/part-954138e8.md)
 
 ## Early exits
 
-- throws ArgumentOutOfRangeException, only if `Type`, in step 8 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:75`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 9 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:332`)
-- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step 9 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:337`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 9 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:342`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 9 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:347`)
-- throws ArgumentNullException, only if `url == null`, in step 31 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:245`)
-- throws NotImplementedException, only if `signatureMethod`, in step 43 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:387`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 56 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:355`)
-- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step 56 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:360`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 56 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:365`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 56 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:370`)
-- throws ArgumentException, only if `IsNullOrBlank(Token)`, in step 56 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:375`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 63 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:411`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 63 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:416`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 63 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:421`)
-- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step 68 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:383`)
-- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step 68 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:388`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step 68 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:393`)
-- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step 68 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:398`)
-- throws ArgumentException, only if `IsNullOrBlank(ClientUsername) || IsNullOrBlank(ClientPassword)`, in step 68 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:403`)
+- throws ArgumentOutOfRangeException, only if `Type`, in step `d23571c1` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:75`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:332`)
+- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:337`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:342`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `ce589bfb` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:347`)
+- throws ArgumentNullException, only if `url == null`, in step `42c1e586` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:245`)
+- throws NotImplementedException, only if `signatureMethod`, in step `dad544f2` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:387`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:355`)
+- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:360`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:365`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:370`)
+- throws ArgumentException, only if `IsNullOrBlank(Token)`, in step `ee1c15a4` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:375`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `8ec6dc1a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:411`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `8ec6dc1a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:416`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `8ec6dc1a` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:421`)
+- throws ArgumentException, only if `IsNullOrBlank(Method)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:383`)
+- throws ArgumentException, only if `IsNullOrBlank(RequestUrl)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:388`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerKey)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:393`)
+- throws ArgumentException, only if `IsNullOrBlank(ConsumerSecret)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:398`)
+- throws ArgumentException, only if `IsNullOrBlank(ClientUsername) || IsNullOrBlank(ClientPassword)`, in step `2f32ab09` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:403`)
 
 ## Scenarios
 

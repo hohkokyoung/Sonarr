@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls SeriesTranslationService.GetTranslations (`src/Sonarr.Api.V5/Series/SeriesController.cs:313`)
-  - 2. reads SeriesTranslations — ends: database, SeriesTranslations (`src/NzbDrone.Core/Tv/SeriesTranslationService.cs:29`)
+- `35710f94` calls SeriesTranslationService.GetTranslations (`src/Sonarr.Api.V5/Series/SeriesController.cs:313`)
+  - `f4232d6b` reads SeriesTranslations — ends: database, SeriesTranslations (`src/NzbDrone.Core/Tv/SeriesTranslationService.cs:29`)
 
 ## Scenarios
 

@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/ParsingService.cs:161`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–29 in [`part-100ff2051563`](pieces/part-100ff2051563.md); each part lists their guesses and links too
+- **Shared steps:** under `a0107eab` in [`part-5deb9490`](pieces/part-5deb9490.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,16 +14,16 @@
 
 ## Steps
 
-- 1. calls SceneMappingService.FindTvdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:165`)
-  - steps 2–29: the same in other flows, written once in [`part-100ff2051563`](pieces/part-100ff2051563.md), where step 1 is step 2 here
-- 30. calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` (`src/NzbDrone.Core/Parser/ParsingService.cs:169`)
-  - 31. calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
-    - 32. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
+- `a0107eab` calls SceneMappingService.FindTvdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:165`)
+  - the steps under `a0107eab` are the same in other flows, written once in [`part-5deb9490`](pieces/part-5deb9490.md)
+- `ca804209` calls SeriesService.FindByTvdbId, only if `tvdbId.HasValue` (`src/NzbDrone.Core/Parser/ParsingService.cs:169`)
+  - `46b6544f` calls SeriesRepository.FindByTvdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:108`)
+    - `ca7e4bec` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:72`)
 
 ## Early exits
 
-- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step 2 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 14 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidSceneMappingException, only if `distinctMappings.Count == 1`, in step `5deb9490` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

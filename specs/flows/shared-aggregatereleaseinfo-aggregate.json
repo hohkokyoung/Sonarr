@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "47939d205a13",
-      "step": 4
+      "step": "601a0e4f"
     }
   ],
   "name": "AggregateReleaseInfo.Aggregate",
@@ -44,24 +44,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "aefc5756",
       "ref": "1cc26803dd22"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "aefc5756",
+      "id": "42fea0c0",
       "ref": "6b4a9c434f87"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "42fea0c0",
+      "id": "4514514b",
       "ref": "0e997493abef"
     },
     {
-      "n": 4,
+      "id": "601a0e4f",
       "ref": "8d9e46a1ee32"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

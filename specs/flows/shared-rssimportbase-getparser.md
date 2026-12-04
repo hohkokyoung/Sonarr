@@ -10,13 +10,13 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: RssImportBase.GetParser, PlexRssImport.GetParser; which one runs depends on the RssImportBase the call is made on at run time
-  - step 1: runs RssImportBase.GetParser
-  - step 2: runs PlexRssImport.GetParser
+  - step `32785d93`: runs RssImportBase.GetParser
+  - step `7fb5b392`: runs PlexRssImport.GetParser
 
 ## Steps
 
-- 1. runs RssImportBase.GetParser 🟡 — goes back to the start (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:32`)
-- 2. runs PlexRssImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImport.cs:26`)
+- `32785d93` runs RssImportBase.GetParser 🟡 — goes back to the start (`src/NzbDrone.Core/ImportLists/Rss/RssImportBase.cs:32`)
+- `7fb5b392` runs PlexRssImport.GetParser 🟡 (`src/NzbDrone.Core/ImportLists/Rss/Plex/PlexRssImport.cs:26`)
 
 ## Scenarios
 

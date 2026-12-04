@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "60097be36106",
-      "step": 1
+      "step": "ec79c1ab"
     },
     {
       "ref": "b960a5e9323f",
-      "step": 3
+      "step": "ee7dcc76"
     }
   ],
   "name": "SimklUserRequestGenerator.GetListItems",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "ec79c1ab",
       "ref": "a892a72d10e3"
     },
     {
-      "n": 2,
+      "id": "3e407c27",
       "ref": "6f13f72a2e02"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "3e407c27",
+      "id": "ee7dcc76",
       "ref": "445da1b03cc0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

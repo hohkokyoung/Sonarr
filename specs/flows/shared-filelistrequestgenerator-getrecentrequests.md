@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls FileListRequestGenerator.GetRequest (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:19`)
-  - 2. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:140`)
-- 3. calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:19`)
+- `6978be55` calls FileListRequestGenerator.GetRequest (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:19`)
+  - `4a12cb94` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:140`)
+- `df59d5c6` calls IndexerPageableRequestChain.Add — ends: hub, IndexerPageableRequestChain.Add: shared code used by 38 places (`src/NzbDrone.Core/Indexers/FileList/FileListRequestGenerator.cs:19`)
 
 ## Scenarios
 

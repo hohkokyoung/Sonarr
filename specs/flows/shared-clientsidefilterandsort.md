@@ -10,25 +10,25 @@
 ## Guesses
 
 - 🟡 3 guesses, each because: calls a value taken from getFilterTypePredicate's result; what it runs isn't known, so getFilterTypePredicate stands for it
-  - step 4: calls getFilterTypePredicate
-  - step 5: calls getFilterTypePredicate
-  - step 6: calls getFilterTypePredicate
+  - step `f75da7f9`: calls getFilterTypePredicate
+  - step `122b342b`: calls getFilterTypePredicate
+  - step `ad22ce65`: calls getFilterTypePredicate
 
 ## Steps
 
-- 1. calls filter (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:158`)
-  - 2. calls findSelectedFilters, only if `!selectedFilterKey` is false (an earlier guard) (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:41`)
-  - 3. calls getFilterTypePredicate, only if `item.hasOwnProperty(key)` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:70`)
-  - 4. calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
-            type === filterTypes.NOT_EQUAL` — as in step 3 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:77`)
-  - 5. calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
-            type === filterTypes.NOT_EQUAL` is false — as in step 3 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:79`)
-  - 6. calls getFilterTypePredicate 🟡, only if `Array.isArray(value)` is false — as in step 3 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:82`)
-- 7. calls sort (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:159`)
-  - 8. calls getSortClause (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:111`)
-  - 9. calls getSortClause, only if `secondarySortKey &&
+- `c1e8d5ce` calls filter (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:158`)
+  - `8daa9e4c` calls findSelectedFilters, only if `!selectedFilterKey` is false (an earlier guard) (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:41`)
+  - `bdfac1e6` calls getFilterTypePredicate, only if `item.hasOwnProperty(key)` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:70`)
+  - `f75da7f9` calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
+            type === filterTypes.NOT_EQUAL` — as in step `bdfac1e6` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:77`)
+  - `122b342b` calls getFilterTypePredicate 🟡, only if `type === filterTypes.NOT_CONTAINS ||
+            type === filterTypes.NOT_EQUAL` is false — as in step `bdfac1e6` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:79`)
+  - `ad22ce65` calls getFilterTypePredicate 🟡, only if `Array.isArray(value)` is false — as in step `bdfac1e6` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:82`)
+- `dd854c69` calls sort (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:159`)
+  - `0f9a4507` calls getSortClause (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:111`)
+  - `ea78a87d` calls getSortClause, only if `secondarySortKey &&
     secondarySortDirection &&
-    (sortKey !== secondarySortKey || sortDirection !== secondarySortDirection)` — as in step 8 (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:120`)
+    (sortKey !== secondarySortKey || sortDirection !== secondarySortDirection)` — as in step `0f9a4507` (`frontend/src/Utilities/Filter/clientSideFilterAndSort.ts:120`)
 
 ## Scenarios
 

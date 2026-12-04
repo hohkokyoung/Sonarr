@@ -9,19 +9,19 @@
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69`)
+- ❓ step `f9981e12`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:50`)
-- 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:50`)
-- 3. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:52`)
-- 4. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:52`)
-- 5. calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:52`)
-- 6. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:67`)
-- 7. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:67`)
-- 8. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69`)
-- 9. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69`)
+- `2b1c8b2d` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:50`)
+- `719ec5f7` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:50`)
+- `ad1bf432` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:52`)
+- `584aecce` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:52`)
+- `6a8c15d9` calls HttpRequestBuilder.SetSegment — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:52`)
+- `05ee3558` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:67`)
+- `6741d316` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:67`)
+- `8b978d40` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69`)
+- `f9981e12` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Telegram/TelegramProxy.cs:69`)
 
 ## Scenarios
 

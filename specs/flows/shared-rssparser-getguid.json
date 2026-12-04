@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "4dfd99aa40c2",
-      "step": 1
+      "step": "3d584bf9"
     }
   ],
   "name": "RssParser.GetGuid",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3d584bf9",
       "ref": "13ddfa5e49d3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "f8f40ed28d20",
-      "step": 3
+      "step": "c96a95ac"
     }
   ],
   "name": "ReleaseProfileService.EnabledForTags",
@@ -44,19 +44,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "7b41829e",
       "ref": "f88b38d04b59"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "7b41829e",
+      "id": "e108b176",
       "ref": "baea5bdf001b"
     },
     {
-      "n": 3,
+      "id": "c96a95ac",
       "ref": "25dde06f1d49"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

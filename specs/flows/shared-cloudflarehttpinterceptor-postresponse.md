@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls CloudFlareHttpInterceptor.CreateCaptchaRequest, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- `47903f21` calls CloudFlareHttpInterceptor.CreateCaptchaRequest, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
 
 ## Early exits
 

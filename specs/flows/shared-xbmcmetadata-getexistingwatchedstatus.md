@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls XbmcMetadata.GetEpisodeMetadataFilename (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:521`)
-- 2. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:523`)
-- 3. calls IDiskProvider.ReadAllText, only if `!_diskProvider.FileExists(fullPath)` is false (an earlier guard) — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:528`)
+- `39938f85` calls XbmcMetadata.GetEpisodeMetadataFilename (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:521`)
+- `3f798ea1` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:523`)
+- `18ff02a9` calls IDiskProvider.ReadAllText, only if `!_diskProvider.FileExists(fullPath)` is false (an earlier guard) — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Xbmc/XbmcMetadata.cs:528`)
 
 ## Scenarios
 

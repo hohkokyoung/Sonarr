@@ -10,8 +10,8 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProvider.SetPermissions, DiskProvider.SetPermissions; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 1: calls DiskProvider.SetPermissions
-  - step 13: calls DiskProvider.SetPermissions
+  - step `5a9f869e`: calls DiskProvider.SetPermissions
+  - step `aa2c10c6`: calls DiskProvider.SetPermissions
 
 ## Checks
 
@@ -22,26 +22,26 @@
 
 ## Steps
 
-- 1. calls DiskProvider.SetPermissions 🟡, only if `!_configService.SetPermissionsLinux` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:87`)
-  - 2. calls NativeConvert.FromOctalPermissionString in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:77`)
-  - 3. calls DiskProvider.GetFilePermissions, only if `File.Exists(path)` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:81`)
-  - 4. calls DiskProvider.SetPermissions (`src/NzbDrone.Mono/Disk/DiskProvider.cs:84`)
-    - 5. calls Syscall.stat in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:92`)
-    - 6. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:94`)
-    - 7. calls Syscall.chmod in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:105`)
-    - 8. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:107`)
-    - 9. calls DiskProvider.GetGroupId, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:112`)
-      - 10. calls Syscall.getgrnam in the package Openur.Mono.Unix, only if `int.TryParse(group, out var groupId)` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:492`)
-    - 11. calls Syscall.chown in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:114`)
-    - 12. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chown(path, -1, groupId) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:116`)
-- 13. calls DiskProvider.SetPermissions 🟡, only if `!_configService.SetPermissionsLinux` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:87`)
+- `5a9f869e` calls DiskProvider.SetPermissions 🟡, only if `!_configService.SetPermissionsLinux` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:87`)
+  - `c07119b2` calls NativeConvert.FromOctalPermissionString in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:77`)
+  - `574b251d` calls DiskProvider.GetFilePermissions, only if `File.Exists(path)` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:81`)
+  - `c45509d2` calls DiskProvider.SetPermissions (`src/NzbDrone.Mono/Disk/DiskProvider.cs:84`)
+    - `e6178704` calls Syscall.stat in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:92`)
+    - `423e4bef` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:94`)
+    - `ae8e2141` calls Syscall.chmod in the package Openur.Mono.Unix, only if `Syscall.stat(path, out var curStat) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:105`)
+    - `0aad5b9a` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:107`)
+    - `05ce53fe` calls DiskProvider.GetGroupId, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) (`src/NzbDrone.Mono/Disk/DiskProvider.cs:112`)
+      - `4604f996` calls Syscall.getgrnam in the package Openur.Mono.Unix, only if `int.TryParse(group, out var groupId)` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:492`)
+    - `262c244c` calls Syscall.chown in the package Openur.Mono.Unix, only if `Syscall.chmod(path, permissions) < 0` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:114`)
+    - `8542024d` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `Syscall.chown(path, -1, groupId) < 0` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:116`)
+- `aa2c10c6` calls DiskProvider.SetPermissions 🟡, only if `!_configService.SetPermissionsLinux` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:87`)
 
 ## Handled errors
 
-- throws LinuxPermissionsException, in step 4 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 4 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 4 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 9 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
 
 ## Scenarios
 

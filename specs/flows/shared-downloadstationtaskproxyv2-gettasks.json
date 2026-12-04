@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "5af9baff13d1",
-      "step": 1
+      "step": "6be7a5ad"
     },
     {
       "ref": "b8531c4bb380",
-      "step": 2
+      "step": "921754d2"
     },
     {
       "ref": "712f48621b8f",
-      "step": 3
+      "step": "8a0f4a85"
     },
     {
       "ref": "ae1c945673fe",
-      "step": 4
+      "step": "9336cfe6"
     },
     {
       "ref": "390b52dc6bad",
-      "step": 5
+      "step": "6f76317d"
     }
   ],
   "name": "DownloadStationTaskProxyV2.GetTasks",
@@ -60,26 +60,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "6be7a5ad",
       "ref": "01c0604e63d0"
     },
     {
-      "n": 2,
+      "id": "921754d2",
       "ref": "fee7fa207ee7"
     },
     {
-      "n": 3,
+      "id": "8a0f4a85",
       "ref": "7242ec3d0e50"
     },
     {
-      "n": 4,
+      "id": "9336cfe6",
       "ref": "7d5802e1d4a1"
     },
     {
-      "n": 5,
+      "id": "6f76317d",
       "ref": "5fbab0a3c0b2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

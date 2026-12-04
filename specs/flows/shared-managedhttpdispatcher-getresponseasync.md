@@ -6,42 +6,42 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:47`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 12–16 in [`part-5e719a1d2b2a`](pieces/part-5e719a1d2b2a.md), 21–30 in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md); each part lists their guesses and links too
+- **Shared steps:** under `b2d4ef90` in [`part-2a7f11ec`](pieces/part-2a7f11ec.md), under `1a84516d` in [`part-b2b01899`](pieces/part-b2b01899.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 31: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `b8df3236`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
 
 ## Steps
 
-- 1. calls UserAgentBuilder.GetUserAgent (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:52`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56`)
-- 3. calls ManagedHttpDispatcher.GetCredentialCache, only if `request.Credentials is NetworkCredential nc` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:84`)
-  - 4. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
-- 5. calls ManagedHttpDispatcher.AddRequestHeaders, only if `request.Headers != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:100`)
-  - 6. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
-  - 7. calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — as in step 6 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
-  - 8. calls HttpHeader.ParseDateTime, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
-  - 9. calls HttpHeader.ParseDateTime, only if `header.Key` — as in step 8 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
-- 10. calls ManagedHttpDispatcher.GetClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:103`)
-  - 11. calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
-    - steps 12–16: the same in other flows, written once in [`part-5e719a1d2b2a`](pieces/part-5e719a1d2b2a.md), where step 1 is step 12 here
-  - 17. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-  - 18. calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
-    - 19. calls ManagedHttpDispatcher.GetCredentialCache — as in step 3 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
-    - 20. calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
-      - steps 21–30: the same in other flows, written once in [`part-62fa4ee11f66`](pieces/part-62fa4ee11f66.md), where step 1 is step 21 here
-- 31. calls outside the app: outside HTTP call through HttpClient.SendAsync: method and path not followed — ends: outside-call, outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-- 32. calls WebHeaderCollectionExtensions.ToNameValueCollection (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:127`)
-  - 33. calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
-- 34. calls WebHeaderCollectionExtensions.ToNameValueCollection — as in step 32 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:129`)
+- `e43c019e` calls UserAgentBuilder.GetUserAgent (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:52`)
+- `cc10be04` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:56`)
+- `3b64483f` calls ManagedHttpDispatcher.GetCredentialCache, only if `request.Credentials is NetworkCredential nc` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:84`)
+  - `e39cbff0` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:247`)
+- `352ffd14` calls ManagedHttpDispatcher.AddRequestHeaders, only if `request.Headers != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:100`)
+  - `7630e452` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:195`)
+  - `3267e13f` calls ManagedHttpDispatcher.AddContentHeader, only if `header.Key` — as in step `7630e452` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:198`)
+  - `958aa526` calls HttpHeader.ParseDateTime, only if `header.Key` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:202`)
+  - `ac4ec43b` calls HttpHeader.ParseDateTime, only if `header.Key` — as in step `958aa526` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:211`)
+- `119a4a62` calls ManagedHttpDispatcher.GetClient (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:103`)
+  - `b2d4ef90` calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:141`)
+    - the steps under `b2d4ef90` are the same in other flows, written once in [`part-2a7f11ec`](pieces/part-2a7f11ec.md)
+  - `fcd108ac` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
+  - `4ac95584` calls ManagedHttpDispatcher.CreateHttpClient, only if `_httpClientCache.Get` finds nothing stored for the key (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:145`)
+    - `6d2a96d8` calls ManagedHttpDispatcher.GetCredentialCache — as in step `3b64483f` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:155`)
+    - `1a84516d` calls ManagedWebProxyFactory.GetWebProxy, only if `proxySettings != null` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:168`)
+      - the steps under `1a84516d` are the same in other flows, written once in [`part-b2b01899`](pieces/part-b2b01899.md)
+- `b8df3236` calls outside the app: outside HTTP call through HttpClient.SendAsync: method and path not followed — ends: outside-call, outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- `267c037e` calls WebHeaderCollectionExtensions.ToNameValueCollection (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:127`)
+  - `faa5679b` calls EnumerableExtensions.ConcatToString, only if `foreach (var header in headers)` — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Common/Http/HttpHeader.cs:20`)
+- `97003197` calls WebHeaderCollectionExtensions.ToNameValueCollection — as in step `267c037e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:129`)
 
 ## Early exits
 
 - throws WebException, only if `(Exception ex)` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
 - throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 5 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 5 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws NotImplementedException, only if `header.Key`, in step `352ffd14` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `352ffd14` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
 
 ## Scenarios
 

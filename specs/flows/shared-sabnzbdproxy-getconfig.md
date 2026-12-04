@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:97`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–13 in [`part-7fbe7fb03c83`](pieces/part-7fbe7fb03c83.md), 16–22 in [`part-3beb832269b4`](pieces/part-3beb832269b4.md); each part lists their guesses and links too
+- **Shared steps:** under `be484d70` in [`part-817b70e4-5bf186`](pieces/part-817b70e4-5bf186.md), under `96e0f6e0` in [`part-e167a3e7`](pieces/part-e167a3e7.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 19: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
 
 ## Checks
 
@@ -19,19 +19,23 @@
 
 ## Steps
 
-- 1. calls SabnzbdProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:99`)
-  - steps 2–13: the same in other flows, written once in [`part-7fbe7fb03c83`](pieces/part-7fbe7fb03c83.md), where step 1 is step 2 here
-- 14. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101`)
-- 15. calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101`)
-  - steps 16–22: the same in other flows, written once in [`part-3beb832269b4`](pieces/part-3beb832269b4.md), where step 1 is step 16 here
+- `be484d70` calls SabnzbdProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:99`)
+  - the steps under `be484d70` are the same in other flows, written once in [`part-817b70e4-5bf186`](pieces/part-817b70e4-5bf186.md)
+- `3c8a2bb7` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101`)
+- `7a2c14df` calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101`)
+  - `96e0f6e0` calls SabnzbdProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:185`)
+    - the steps under `96e0f6e0` are the same in other flows, written once in [`part-e167a3e7`](pieces/part-e167a3e7.md)
+  - `3596bdd1` calls SabnzbdProxy.CheckForError (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:187`)
+    - `a4f7e722` calls Json.TryDeserialize (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:252`)
+      - `86f2f42e` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `(HttpException ex)`, in step 16 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 16 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 16 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 16 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
-- throws DownloadClientException, only if `result.Failed`, in step 20 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
+- throws DownloadClientException, only if `result.Failed`, in step `3596bdd1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
 
 ## Scenarios
 
@@ -45,3 +49,4 @@
 ## Links
 
 - Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:101) → [`shared-json-deserialize`](shared-json-deserialize.md)
+- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Common/Serializer/Newtonsoft.Json/Json.cs:122) → [`shared-json-deserialize`](shared-json-deserialize.md)

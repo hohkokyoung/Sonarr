@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "73398d50e870",
-      "step": 1
+      "step": "3eb821a1"
     }
   ],
   "name": "TagController.Handle on NzbDrone.Core.AutoTagging.AutoTagsUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3eb821a1",
       "ref": "8793937990a4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

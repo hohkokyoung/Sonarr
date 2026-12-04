@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls ExceptionExtensions.AddData (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:66`)
-- 3. calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
+- `cd01aab9` calls ExceptionExtensions.AddData (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
+  - `d4b81269` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:66`)
+- `0a817263` calls HttpUri.ToString — ends: hub, HttpUri.ToString: shared code used by 17 places (`src/NzbDrone.Common/Extensions/ExceptionExtensions.cs:26`)
 
 ## Scenarios
 

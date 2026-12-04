@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–7 in [`part-3b09f019b370`](pieces/part-3b09f019b370.md); each part lists their guesses and links too
+- **Shared steps:** under `a0262b14` in [`part-62a7bb84`](pieces/part-62a7bb84.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 7: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
 
 ## Checks
 
@@ -18,13 +18,13 @@
 
 ## Steps
 
-- 1. calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:34`)
-  - steps 2–7: the same in other flows, written once in [`part-3b09f019b370`](pieces/part-3b09f019b370.md), where step 1 is step 2 here
-- 8. calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:34`)
+- `a0262b14` calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:34`)
+  - the steps under `a0262b14` are the same in other flows, written once in [`part-62a7bb84`](pieces/part-62a7bb84.md)
+- `2961a373` calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:34`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `faultElement != null`, in step 1 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
+- throws DownloadClientException, only if `faultElement != null`, in step `a0262b14` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`)
 
 ## Scenarios
 

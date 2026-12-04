@@ -25,7 +25,7 @@
   "links": [
     {
       "ref": "ec2acad98023",
-      "step": 1
+      "step": "82513039"
     }
   ],
   "name": "TorrentClientBase.EnsureReleaseIsNotBlocklisted",
@@ -72,24 +72,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "82513039",
       "ref": "68da43ca2333"
     },
     {
-      "n": 2,
+      "id": "5ecbe875",
       "ref": "f34e6f39e7b5"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "5ecbe875",
+      "id": "812262e8",
       "ref": "91070afbfb84"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "812262e8",
+      "id": "58924a2c",
       "ref": "41da26503231"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

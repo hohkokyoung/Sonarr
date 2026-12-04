@@ -6,16 +6,16 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:150`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–8 in [`part-5ba7c0ce11cb`](pieces/part-5ba7c0ce11cb.md); each part lists their guesses and links too
+- **Shared steps:** under `1001b81b` in [`part-fea013c2`](pieces/part-fea013c2.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls UpgradableSpecification.QualityCutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:152`)
-  - steps 2–8: the same in other flows, written once in [`part-5ba7c0ce11cb`](pieces/part-5ba7c0ce11cb.md), where step 1 is step 2 here
-- 9. calls UpgradableSpecification.CustomFormatCutoffNotMet, only if `QualityCutoffNotMet(profile, currentQuality, newQuality)` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:157`)
-  - 10. calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:144`)
-- 11. calls EnumerableExtensions.ConcatToString, only if `CustomFormatCutoffNotMet(profile, currentFormats)` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:164`)
-- 12. calls QualityProfile.CalculateCustomFormatScore, only if `CustomFormatCutoffNotMet(profile, currentFormats)` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:165`)
+- `1001b81b` calls UpgradableSpecification.QualityCutoffNotMet (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:152`)
+  - the steps under `1001b81b` are the same in other flows, written once in [`part-fea013c2`](pieces/part-fea013c2.md)
+- `b510cd3b` calls UpgradableSpecification.CustomFormatCutoffNotMet, only if `QualityCutoffNotMet(profile, currentQuality, newQuality)` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:157`)
+  - `85d5d415` calls QualityProfile.CalculateCustomFormatScore — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:144`)
+- `b184c4bb` calls EnumerableExtensions.ConcatToString, only if `CustomFormatCutoffNotMet(profile, currentFormats)` is false (an earlier guard) — ends: hub, EnumerableExtensions.ConcatToString: shared code used by 13 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:164`)
+- `4ff8ea43` calls QualityProfile.CalculateCustomFormatScore, only if `CustomFormatCutoffNotMet(profile, currentFormats)` is false (an earlier guard) — ends: hub, QualityProfile.CalculateCustomFormatScore: shared code used by 21 places (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:165`)
 
 ## Scenarios
 

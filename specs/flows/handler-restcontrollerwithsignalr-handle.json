@@ -19,11 +19,11 @@
   "links": [
     {
       "ref": "de447efca008",
-      "step": 1
+      "step": "0dc4fdf9"
     },
     {
       "ref": "c5ee2a477bfe",
-      "step": 2
+      "step": "fe517ec4"
     }
   ],
   "name": "RestControllerWithSignalR.Handle on NzbDrone.Core.Datastore.Events.ModelEvent<TModel>",
@@ -52,14 +52,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0dc4fdf9",
       "ref": "0323df8444d7"
     },
     {
-      "n": 2,
+      "id": "fe517ec4",
       "ref": "f6a1cb7bcc9d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

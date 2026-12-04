@@ -10,18 +10,18 @@
 
 ## Can't be followed
 
-- ❓ step 6: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
+- ❓ step `7750ad18`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
 
 ## Steps
 
-- 1. calls ILocalizationService.GetLocalizedString, only if `!addresses.Any()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:47`)
-- 2. calls HttpRequestBuilder.Build, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:54`)
-- 3. calls HttpRequestBuilder.Resource, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:54`)
-- 4. calls IHttpRequestBuilderFactory.Create, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:54`)
-- 5. calls IHttpClient.Execute, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
-- 6. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `!addresses.Any()` is false (an earlier guard) — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
-- 7. calls ILocalizationService.GetLocalizedString, only if `response.StatusCode == HttpStatusCode.BadRequest` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:70`)
-- 8. calls ILocalizationService.GetLocalizedString, only if `(Exception ex)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:84`)
+- `17544d95` calls ILocalizationService.GetLocalizedString, only if `!addresses.Any()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:47`)
+- `154501d9` calls HttpRequestBuilder.Build, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:54`)
+- `46b65573` calls HttpRequestBuilder.Resource, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:54`)
+- `a7d9aae9` calls IHttpRequestBuilderFactory.Create, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, IHttpRequestBuilderFactory.Create: shared code used by 16 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:54`)
+- `ad62bf49` calls IHttpClient.Execute, only if `!addresses.Any()` is false (an earlier guard) — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
+- `7750ad18` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `!addresses.Any()` is false (an earlier guard) — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:60`)
+- `136619e6` calls ILocalizationService.GetLocalizedString, only if `response.StatusCode == HttpStatusCode.BadRequest` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:70`)
+- `5a1c158d` calls ILocalizationService.GetLocalizedString, only if `(Exception ex)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/ProxyCheck.cs:84`)
 
 ## Scenarios
 

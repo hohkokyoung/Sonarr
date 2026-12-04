@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. declares DELETE {base}/api/v5/{*}/{*}, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:403`)
+- `a5c09a15` declares DELETE {base}/api/v5/{*}/{*}, sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by useMutation, sent when `mutate(…)` is called (`frontend/src/Settings/useProviderSettings.ts:403`)
 
 ## Scenarios
 

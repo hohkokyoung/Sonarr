@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked for the flows that run it on EpisodeFileController (D310), at `src/Sonarr.Http/REST/RestControllerWithSignalR.cs:52`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–91 in [`part-98f3be6602a5`](pieces/part-98f3be6602a5.md); each part lists their guesses and links too
+- **Shared steps:** under `40ff3316` in [`part-41322642-b286f4`](pieces/part-41322642-b286f4.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
-- 2. calls EpisodeFileController.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
-  - 3. calls MediaFileService.Get (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:52`)
-    - 4. reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:104`)
-  - 5. reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:53`)
-  - 6. calls EpisodeFileResourceMapper.ToResource (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:55`)
-    - steps 7–91: the same in other flows, written once in [`part-98f3be6602a5`](pieces/part-98f3be6602a5.md), where step 1 is step 7 here
-- 92. calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
+- `343dad69` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:61`)
+- `b35b9ec6` calls EpisodeFileController.GetResourceById, only if `action == ModelAction.Deleted` is false (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:65`)
+  - `bbf65930` calls MediaFileService.Get (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:52`)
+    - `e59cdf0c` reads EpisodeFiles — ends: database, EpisodeFiles (`src/NzbDrone.Core/MediaFiles/MediaFileService.cs:104`)
+  - `cf9a4fa1` reads Series through ISeriesService.GetSeries — ends: database, Series (ISeriesService.GetSeries, shared code used by 49 places) (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:53`)
+  - `40ff3316` calls EpisodeFileResourceMapper.ToResource (`src/Sonarr.Api.V5/EpisodeFiles/EpisodeFileController.cs:55`)
+    - the steps under `40ff3316` are the same in other flows, written once in [`part-41322642-b286f4`](pieces/part-41322642-b286f4.md)
+- `74c085d4` calls RestControllerWithSignalR.BroadcastResourceChange, only if `action == ModelAction.Deleted` is false — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 14 places (`src/Sonarr.Http/REST/RestControllerWithSignalR.cs:66`)
 
 ## Scenarios
 

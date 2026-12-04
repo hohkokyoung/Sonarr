@@ -14,20 +14,20 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.AddFormUpload (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
-- 2. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
-- 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
-- 4. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
-- 5. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:170`)
-- 6. calls HttpRequestBuilder.AddFormParameter, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:172`)
-- 7. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Start` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:178`)
-- 8. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Stop` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:182`)
-- 9. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:185`)
+- `beb530dd` calls HttpRequestBuilder.AddFormUpload (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
+- `cd93fd32` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
+- `3c07ea83` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
+- `68ea8925` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:166`)
+- `012000e9` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:170`)
+- `aa913b5d` calls HttpRequestBuilder.AddFormParameter, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:172`)
+- `83e391f3` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Start` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:178`)
+- `9fe04af3` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Stop` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:182`)
+- `ab219fc6` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:185`)
 
 ## Early exits
 
 - throws DownloadClientException, only if `result == "Fails."` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:190`)
-- throws NotSupportedException, only if `Method != HttpMethod.Post`, in step 1 (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383`)
+- throws NotSupportedException, only if `Method != HttpMethod.Post`, in step `beb530dd` (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:383`)
 
 ## Scenarios
 

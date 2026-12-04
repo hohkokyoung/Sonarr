@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:105`)
-- 2. calls IsoLanguages.FindByName, only if `foreach (var language in languages)` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:116`)
+- `7dc3c5e7` calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:105`)
+- `165a9f5b` calls IsoLanguages.FindByName, only if `foreach (var language in languages)` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:116`)
 
 ## Scenarios
 

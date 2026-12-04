@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls SeriesRepository.FindByImdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:118`)
-  - 2. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:82`)
+- `0a6a4643` calls SeriesRepository.FindByImdbId (`src/NzbDrone.Core/Tv/SeriesService.cs:118`)
+  - `a7502e79` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:82`)
 
 ## Scenarios
 

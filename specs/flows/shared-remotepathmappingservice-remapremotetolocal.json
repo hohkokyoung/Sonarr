@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "21817fd1a74f",
-      "step": 3
+      "step": "52c60735"
     }
   ],
   "name": "RemotePathMappingService.RemapRemoteToLocal",
@@ -44,34 +44,34 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "78bec7b6",
       "ref": "3dc3b6cd439c"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "78bec7b6",
+      "id": "b40b064a",
       "ref": "fe4452b78818"
     },
     {
-      "n": 3,
+      "id": "52c60735",
       "ref": "790e9fe1bc08"
     },
     {
-      "n": 4,
+      "id": "4a0602d8",
       "ref": "c5eaf51e7731"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "4a0602d8",
+      "id": "52357f41",
       "ref": "2aadfb809408"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "4a0602d8",
+      "id": "c150e8d1",
       "ref": "c6cae0490e6d",
-      "sameAs": 5
+      "sameAs": "52357f41"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

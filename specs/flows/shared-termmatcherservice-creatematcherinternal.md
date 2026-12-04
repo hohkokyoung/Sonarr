@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls PerlRegexFactory.TryCreateRegex (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:39`)
-  - 2. calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
-    - 3. calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
+- `fc8bd074` calls PerlRegexFactory.TryCreateRegex (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:39`)
+  - `7533e86e` calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
+    - `1d7f6872` calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 3 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `1d7f6872` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

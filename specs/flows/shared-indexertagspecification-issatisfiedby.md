@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:28`)
-- 2. calls ProviderFactory.Get, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:34`)
-  - 3. calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
-- 4. calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:39`)
-- 5. calls EnumerableExtensions.Empty, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:45`)
-- 6. calls DownloadSpecDecision.Reject, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:49`)
-- 7. calls DownloadSpecDecision.Accept, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:52`)
+- `f98ff72e` calls DownloadSpecDecision.Accept, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:28`)
+- `354721cd` calls ProviderFactory.Get, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:34`)
+  - `c31c2e2e` calls IBasicRepository.Get — ends: hub, IBasicRepository.Get: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:101`)
+- `78e1b981` calls DownloadSpecDecision.Accept, only if `(ModelNotFoundException)` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:39`)
+- `a74e91d3` calls EnumerableExtensions.Empty, only if `subject.Release == null || subject.Series?.Tags == null || subject.Release.IndexerId == 0` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:45`)
+- `4aeca2ca` calls DownloadSpecDecision.Reject, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:49`)
+- `6295ce50` calls DownloadSpecDecision.Accept, only if `indexerTags.Any() && indexerTags.Intersect(subject.Series.Tags).Empty()` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/IndexerTagSpecification.cs:52`)
 
 ## Scenarios
 

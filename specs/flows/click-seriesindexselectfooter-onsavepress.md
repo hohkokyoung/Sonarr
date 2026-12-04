@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** EditSeriesModal onSavePress (frontend/src/Series/Index/Select/SeriesIndexSelectFooter.tsx:244)
 - **Inputs:** SeriesEditorResource.AddImportListExclusion, SeriesEditorResource.ApplyTags, SeriesEditorResource.DeleteFiles, SeriesEditorResource.Language, SeriesEditorResource.MonitorNewItems, SeriesEditorResource.Monitored, SeriesEditorResource.MoveFiles, SeriesEditorResource.QualityProfileId, SeriesEditorResource.RootFolderPath, SeriesEditorResource.SeasonFolder, SeriesEditorResource.SeriesIds, SeriesEditorResource.SeriesType, SeriesEditorResource.Tags
-- **Shared steps:** 2–114 in [`part-87a535870f10`](pieces/part-87a535870f10.md); each part lists their guesses and links too
+- **Shared steps:** under `b976c69f` in [`part-928bdb79`](pieces/part-928bdb79.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useSaveSeriesEditor: calls a value taken from useSaveSeriesEditor's result; what it runs isn't known, so useSaveSeriesEditor stands for it
+- 🟡 step `b976c69f`: calls useSaveSeriesEditor: calls a value taken from useSaveSeriesEditor's result; what it runs isn't known, so useSaveSeriesEditor stands for it
 
 ## Checks
 
@@ -26,13 +26,13 @@
 
 ## Steps
 
-- 1. calls useSaveSeriesEditor 🟡 (`frontend/src/Series/Index/Select/SeriesIndexSelectFooter.tsx:76`)
-  - steps 2–114: the same in other flows, written once in [`part-87a535870f10`](pieces/part-87a535870f10.md), where step 1 is step 2 here
+- `b976c69f` calls useSaveSeriesEditor 🟡 (`frontend/src/Series/Index/Select/SeriesIndexSelectFooter.tsx:76`)
+  - the steps under `b976c69f` are the same in other flows, written once in [`part-928bdb79`](pieces/part-928bdb79.md)
 
 ## Early exits
 
-- throws ValidationException, only if `!validationResult.IsValid`, in step 3 (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:90`)
-- throws ArgumentException, only if `series.RootFolderPath.IsNullOrWhiteSpace()`, in step 13 (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:32`)
+- throws ValidationException, only if `!validationResult.IsValid`, in step `d359d9ca` (`src/Sonarr.Api.V5/Series/SeriesEditorController.cs:90`)
+- throws ArgumentException, only if `series.RootFolderPath.IsNullOrWhiteSpace()`, in step `41a51210` (`src/NzbDrone.Core/Tv/SeriesPathBuilder.cs:32`)
 
 ## Scenarios
 

@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls HttpUri.SetQuery, only if `request.Url.Host == "torcache.net"` (`src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:13`)
+- `ae958a1e` calls HttpUri.SetQuery, only if `request.Url.Host == "torcache.net"` (`src/NzbDrone.Core/Http/TorcacheHttpInterceptor.cs:13`)
 
 ## Scenarios
 

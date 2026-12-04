@@ -13,16 +13,16 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.RefreshIfExpired, only if `_ttl.HasValue && _fetchFunc != null` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:31`)
-  - 2. calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
-  - 3. calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
-    - 4. calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
-      - 5. calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
-    - 6. calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
+- `d17a08e8` calls CachedDictionary.RefreshIfExpired, only if `_ttl.HasValue && _fetchFunc != null` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:31`)
+  - `ed2f639b` calls CachedDictionary.IsExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:37`)
+  - `c9320846` calls CachedDictionary.Refresh, only if `IsExpired(ttl)` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:39`)
+    - `7569a25d` calls CachedDictionary.Update, only if `_fetchFunc == null` is false (an earlier guard) (`src/NzbDrone.Common/Cache/CachedDictionary.cs:50`)
+      - `f02acf7f` calls CachedDictionary.ExtendTTL (`src/NzbDrone.Common/Cache/CachedDictionary.cs:57`)
+    - `cb616ae0` calls CachedDictionary.ExtendTTL, only if `_fetchFunc == null` is false (an earlier guard) — as in step `f02acf7f` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:51`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 3 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

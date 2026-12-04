@@ -39,39 +39,39 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b7790749",
       "ref": "f879141f91e9"
     },
     {
-      "n": 2,
+      "id": "a2514aef",
       "ref": "8c655a98b1f9"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "a2514aef",
+      "id": "6f6d4e82",
       "ref": "c2eac4d3bf17"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "a2514aef",
+      "id": "c3126bcf",
       "ref": "8833297ef463",
-      "sameAs": 3
+      "sameAs": "6f6d4e82"
     },
     {
-      "n": 5,
+      "id": "1078e3a3",
       "ref": "d85578427e42"
     },
     {
-      "n": 6,
+      "id": "9fb26fad",
       "ref": "deffe891aa8b",
-      "sameAs": 1
+      "sameAs": "b7790749"
     },
     {
-      "n": 7,
+      "id": "a5f5df65",
       "ref": "453cab6c18aa",
-      "sameAs": 1
+      "sameAs": "b7790749"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

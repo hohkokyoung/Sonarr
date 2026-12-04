@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls HistoryRepository.FindByEpisodeId (`src/NzbDrone.Core/History/HistoryService.cs:63`)
-  - 2. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
+- `f81435f4` calls HistoryRepository.FindByEpisodeId (`src/NzbDrone.Core/History/HistoryService.cs:63`)
+  - `99b4ccf5` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:40`)
 
 ## Scenarios
 

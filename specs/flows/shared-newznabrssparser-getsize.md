@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:139`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–9 in [`part-e94538a84053`](pieces/part-e94538a84053.md); each part lists their guesses and links too
+- **Shared steps:** under `4a0f43e3` in [`part-37dacdd7`](pieces/part-37dacdd7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:141`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:142`)
-- 3. calls RssParser.GetEnclosureLength, only if `!sizeString.IsNullOrWhiteSpace() && long.TryParse(sizeString, out var size)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:147`)
-  - steps 4–9: the same in other flows, written once in [`part-e94538a84053`](pieces/part-e94538a84053.md), where step 1 is step 4 here
+- `9e799d8a` calls NewznabRssParser.TryGetNewznabAttribute (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:141`)
+- `1fa91306` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:142`)
+- `4a0f43e3` calls RssParser.GetEnclosureLength, only if `!sizeString.IsNullOrWhiteSpace() && long.TryParse(sizeString, out var size)` is false (an earlier guard) (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:147`)
+  - the steps under `4a0f43e3` are the same in other flows, written once in [`part-37dacdd7`](pieces/part-37dacdd7.md)
 
 ## Scenarios
 

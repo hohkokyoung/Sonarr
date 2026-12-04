@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "b8bd91c81a06",
-      "step": 1
+      "step": "24f284e3"
     }
   ],
   "name": "UpgradableSpecification.CustomFormatCutoffNotMet",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "24f284e3",
       "ref": "ee7dea5b2963"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

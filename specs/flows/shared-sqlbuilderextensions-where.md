@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls SqlBuilderExtensions.GetWhereBuilder (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:45`)
-- 2. calls SqlBuilder.Where — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:47`)
+- `f417d915` calls SqlBuilderExtensions.GetWhereBuilder (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:45`)
+- `401adda2` calls SqlBuilder.Where — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Datastore/Extensions/BuilderExtensions.cs:47`)
 
 ## Scenarios
 

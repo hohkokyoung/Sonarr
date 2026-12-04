@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls TryParseExtensions.ParseInt64, only if `v.Attribute("length")?.Value` is set (`src/NzbDrone.Core/Indexers/RssParser.cs:275`)
-- 2. calls XElementExtensions.Title, only if `(Exception ex)` (`src/NzbDrone.Core/Indexers/RssParser.cs:280`)
-  - 3. calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
+- `4af50146` calls TryParseExtensions.ParseInt64, only if `v.Attribute("length")?.Value` is set (`src/NzbDrone.Core/Indexers/RssParser.cs:275`)
+- `6b277081` calls XElementExtensions.Title, only if `(Exception ex)` (`src/NzbDrone.Core/Indexers/RssParser.cs:280`)
+  - `dcfe9d8b` calls XElementExtensions.TryGetValue — ends: hub, XElementExtensions.TryGetValue: shared code used by 14 places (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:21`)
 
 ## Scenarios
 

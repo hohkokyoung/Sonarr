@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Datastore/BasicRepository.cs:223`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–15 in [`part-aba144cf258a`](pieces/part-aba144cf258a.md); each part lists their guesses and links too
+- **Shared steps:** under `8c6d5a6c` in [`part-ec8f5b8f`](pieces/part-ec8f5b8f.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,9 +14,9 @@
 
 ## Steps
 
-- 1. calls IDatabase.OpenConnection, only if `models.Any(x => x.Id != 0)` is false (an earlier guard) — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:230`)
-- 2. calls BasicRepository.Insert, only if `foreach (var model in models)` (`src/NzbDrone.Core/Datastore/BasicRepository.cs:236`)
-  - steps 3–15: the same in other flows, written once in [`part-aba144cf258a`](pieces/part-aba144cf258a.md), where step 1 is step 3 here
+- `ae234d79` calls IDatabase.OpenConnection, only if `models.Any(x => x.Id != 0)` is false (an earlier guard) — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Datastore/BasicRepository.cs:230`)
+- `8c6d5a6c` calls BasicRepository.Insert, only if `foreach (var model in models)` (`src/NzbDrone.Core/Datastore/BasicRepository.cs:236`)
+  - the steps under `8c6d5a6c` are the same in other flows, written once in [`part-ec8f5b8f`](pieces/part-ec8f5b8f.md)
 
 ## Early exits
 

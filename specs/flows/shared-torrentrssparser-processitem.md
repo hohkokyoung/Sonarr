@@ -10,30 +10,30 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: TorrentRssParser.ProcessItem, TorznabRssParser.ProcessItem; which one runs depends on the TorrentRssParser the call is made on at run time
-  - step 1: runs TorrentRssParser.ProcessItem
-  - step 2: runs TorznabRssParser.ProcessItem
+  - step `26dff78f`: runs TorrentRssParser.ProcessItem
+  - step `729b2b62`: runs TorznabRssParser.ProcessItem
 
 ## Steps
 
-- 1. runs TorrentRssParser.ProcessItem 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:52`)
-- 2. runs TorznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:78`)
-  - 3. calls TorrentRssParser.ProcessItem — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:80`)
-  - 4. calls TorznabRssParser.GetTvdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:84`)
-    - 5. calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:159`)
-    - 6. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:161`)
-  - 7. calls TorznabRssParser.GetTvRageId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:85`)
-    - 8. calls TorznabRssParser.TryGetTorznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:171`)
-    - 9. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:173`)
-  - 10. calls TorznabRssParser.GetImdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:86`)
-    - 11. calls TorznabRssParser.TryGetTorznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:183`)
-    - 12. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:185`)
-  - 13. calls TorznabRssParser.GetFlags, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:87`)
-    - 14. calls TorznabRssParser.TryGetFloatTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:239`)
-      - 15. calls TorznabRssParser.TryGetTorznabAttribute — as in step 5 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:299`)
-    - 16. calls TorznabRssParser.TryGetFloatTorznabAttribute — as in step 14 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:240`)
-    - 17. calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:267`)
-    - 18. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:269`)
-    - 19. calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:274`)
+- `26dff78f` runs TorrentRssParser.ProcessItem 🟡 — goes back to the start (`src/NzbDrone.Core/Indexers/TorrentRssParser.cs:52`)
+- `729b2b62` runs TorznabRssParser.ProcessItem 🟡 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:78`)
+  - `7a4a3b01` calls TorrentRssParser.ProcessItem — goes back to the start (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:80`)
+  - `c4767ce0` calls TorznabRssParser.GetTvdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:84`)
+    - `4459b088` calls TorznabRssParser.TryGetTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:159`)
+    - `559a81ee` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:161`)
+  - `b1a5091e` calls TorznabRssParser.GetTvRageId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:85`)
+    - `60292e21` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4459b088` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:171`)
+    - `b4fe8676` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:173`)
+  - `079fef71` calls TorznabRssParser.GetImdbId, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:86`)
+    - `b4800363` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4459b088` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:183`)
+    - `82a6ef92` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:185`)
+  - `0a1dc0cd` calls TorznabRssParser.GetFlags, only if `torrentInfo != null` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:87`)
+    - `0122a8fe` calls TorznabRssParser.TryGetFloatTorznabAttribute (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:239`)
+      - `3966508c` calls TorznabRssParser.TryGetTorznabAttribute — as in step `4459b088` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:299`)
+    - `7dd1dd1c` calls TorznabRssParser.TryGetFloatTorznabAttribute — as in step `0122a8fe` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:240`)
+    - `f3c516b5` calls TorznabRssParser.TryGetMultipleTorznabAttributes (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:267`)
+    - `d11c9991` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:269`)
+    - `80889171` calls StringExtensions.EqualsIgnoreCase — ends: hub, StringExtensions.EqualsIgnoreCase: shared code used by 10 places (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:274`)
 
 ## Scenarios
 

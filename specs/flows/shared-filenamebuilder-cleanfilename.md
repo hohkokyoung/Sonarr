@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.CleanFileName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:397`)
+- `cb8aaeb6` calls FileNameBuilder.CleanFileName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:397`)
 
 ## Scenarios
 

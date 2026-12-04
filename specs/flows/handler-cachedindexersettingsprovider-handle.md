@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Indexers/CachedIndexerSettingsProvider.cs:71`)
+- `6e85fc2f` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Indexers/CachedIndexerSettingsProvider.cs:71`)
 
 ## Scenarios
 

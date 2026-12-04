@@ -39,30 +39,30 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "57145d03",
       "ref": "87f889841d84"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "57145d03",
+      "id": "d8c11b6e",
       "ref": "8ed0e90cb79c"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "d8c11b6e",
+      "id": "a7dcd766",
       "ref": "31c48d68ff1b"
     },
     {
-      "n": 4,
+      "id": "9c2391c5",
       "ref": "87f889841d84",
-      "sameAs": 1
+      "sameAs": "57145d03"
     },
     {
-      "n": 5,
+      "id": "6e1e9589",
       "ref": "57236d010703",
-      "sameAs": 1
+      "sameAs": "57145d03"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -19,15 +19,15 @@
   "links": [
     {
       "ref": "b385e1b73574",
-      "step": 1
+      "step": "3e2951e6"
     },
     {
       "ref": "1a7282f8a259",
-      "step": 2
+      "step": "491131bd"
     },
     {
       "ref": "4b629c93e15c",
-      "step": 3
+      "step": "75a2926a"
     }
   ],
   "name": "TrackedDownloadService.Handle on NzbDrone.Core.Download.EpisodeGrabbedEvent",
@@ -56,18 +56,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "3e2951e6",
       "ref": "ef3f21a6e21d"
     },
     {
-      "n": 2,
+      "id": "491131bd",
       "ref": "4ba6fb4ddaf2"
     },
     {
-      "n": 3,
+      "id": "75a2926a",
       "ref": "ecadb2cdc8c0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

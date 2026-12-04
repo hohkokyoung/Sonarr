@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls LanguageSpecification.IsSatisfiedByWithNegate, only if `Negate` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:40`)
-- 2. calls LanguageSpecification.IsSatisfiedByWithoutNegate, only if `Negate` is false (an earlier guard) (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:43`)
+- `7c7b7208` calls LanguageSpecification.IsSatisfiedByWithNegate, only if `Negate` (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:40`)
+- `3c73e2ae` calls LanguageSpecification.IsSatisfiedByWithoutNegate, only if `Negate` is false (an earlier guard) (`src/NzbDrone.Core/CustomFormats/Specifications/LanguageSpecification.cs:43`)
 
 ## Scenarios
 

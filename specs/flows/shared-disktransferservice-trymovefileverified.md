@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Disk/DiskTransferService.cs:465`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–29 in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md), 31–33 in [`part-f23a5b247cfb`](pieces/part-f23a5b247cfb.md); each part lists their guesses and links too
+- **Shared steps:** under `39af03c9` in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md), under `462c1bdd` in [`part-7bb1040a`](pieces/part-7bb1040a.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -15,24 +15,24 @@
 
 ## Steps
 
-- 1. calls DiskProviderBase.MoveFile (`src/NzbDrone.Common/Disk/DiskTransferService.cs:469`)
-  - steps 2–29: the same in other flows, written once in [`part-b7217f02dcf8`](pieces/part-b7217f02dcf8.md), where step 1 is step 2 here
-- 30. calls DiskTransferService.VerifyFile (`src/NzbDrone.Common/Disk/DiskTransferService.cs:470`)
-  - steps 31–33: the same in other flows, written once in [`part-f23a5b247cfb`](pieces/part-f23a5b247cfb.md), where step 1 is step 31 here
-- 34. calls DiskTransferService.RollbackPartialMove, only if `ex is not FileAlreadyExistsException` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:476`)
-  - 35. calls DiskTransferService.WaitForIO — as in step 32 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:393`)
-  - 36. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:395`)
-  - 37. calls IDiskProvider.DeleteFile, only if `_diskProvider.FileExists(sourcePath)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:397`)
+- `39af03c9` calls DiskProviderBase.MoveFile (`src/NzbDrone.Common/Disk/DiskTransferService.cs:469`)
+  - the steps under `39af03c9` are the same in other flows, written once in [`part-8a811e69-3c083f`](pieces/part-8a811e69-3c083f.md)
+- `462c1bdd` calls DiskTransferService.VerifyFile (`src/NzbDrone.Common/Disk/DiskTransferService.cs:470`)
+  - the steps under `462c1bdd` are the same in other flows, written once in [`part-7bb1040a`](pieces/part-7bb1040a.md)
+- `f79c717e` calls DiskTransferService.RollbackPartialMove, only if `ex is not FileAlreadyExistsException` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:476`)
+  - `65366aca` calls DiskTransferService.WaitForIO — as in step `fc67ad7c` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:393`)
+  - `10877de8` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:395`)
+  - `9a8efb11` calls IDiskProvider.DeleteFile, only if `_diskProvider.FileExists(sourcePath)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:397`)
 
 ## Early exits
 
 - throws an exception, only if `(Exception ex)` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`)
-- throws IOException, only if `source.PathEquals(destination)`, in step 1 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 10 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception, only if ``, in step 12 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
-- throws an exception, only if `srcData[i] != dstData[i]`, in step 22 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
-- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step 22 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
-- throws IOException, only if `targetSize == originalSize`, in step 30 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
+- throws IOException, only if `source.PathEquals(destination)`, in step `39af03c9` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
+- throws an exception, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
+- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
+- throws IOException, only if `targetSize == originalSize`, in step `462c1bdd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
 
 ## Scenarios
 

@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.ReplaceNumberToken, only if `for (var i = 0; i < episodes.Count; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:951`)
-- 2. calls FileNameBuilder.ReplaceSeasonTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:954`)
-  - 3. calls FileNameBuilder.ReplaceNumberToken — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:971`)
+- `27ed971b` calls FileNameBuilder.ReplaceNumberToken, only if `for (var i = 0; i < episodes.Count; i++)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:951`)
+- `5cc17d09` calls FileNameBuilder.ReplaceSeasonTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:954`)
+  - `9ee5d32e` calls FileNameBuilder.ReplaceNumberToken — as in step `27ed971b` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:971`)
 
 ## Scenarios
 

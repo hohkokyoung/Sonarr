@@ -6,17 +6,22 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:91`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–6 in [`part-bec466c0d3e6`](pieces/part-bec466c0d3e6.md), 8–13 in [`part-82376191c8ae`](pieces/part-82376191c8ae.md); each part lists their guesses and links too
+- **Shared steps:** under `36c3aad5` in [`part-24ed4ca3`](pieces/part-24ed4ca3.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls PathExtensions.CleanFilePath (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:97`)
-  - steps 2–6: the same in other flows, written once in [`part-bec466c0d3e6`](pieces/part-bec466c0d3e6.md), where step 1 is step 2 here
-- 7. calls LocalEpisode.GetOriginalFilePath (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:109`)
-  - steps 8–13: the same in other flows, written once in [`part-82376191c8ae`](pieces/part-82376191c8ae.md), where step 1 is step 8 here
-- 14. calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:112`)
-- 15. calls PathExtensions.CleanFilePath, only if `Series.Path.IsParentPath(episodeFile.Path)` — as in step 1 (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114`)
-- 16. calls PathExtensions.GetRelativePath, only if `Series.Path.IsParentPath(episodeFile.Path)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114`)
+- `36c3aad5` calls PathExtensions.CleanFilePath (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:97`)
+  - the steps under `36c3aad5` are the same in other flows, written once in [`part-24ed4ca3`](pieces/part-24ed4ca3.md)
+- `5ec2ed62` calls LocalEpisode.GetOriginalFilePath (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:109`)
+  - `455e9f8d` calls PathExtensions.GetAncestorPath, only if `FolderEpisodeInfo != null` (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:132`)
+  - `413e4acc` calls PathExtensions.GetParentPath, only if `folderPath != null` (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:136`)
+  - `a68c1d03` calls PathExtensions.GetRelativePath, only if `folderPath != null` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:136`)
+  - `1257b296` calls PathExtensions.GetParentPath — as in step `413e4acc` (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:140`)
+  - `e7a546ce` calls PathExtensions.GetParentPath — as in step `413e4acc` (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:141`)
+  - `62fdc662` calls PathExtensions.GetRelativePath, only if `grandparentPath != null` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:145`)
+- `97dde07d` calls PathExtensions.IsParentPath — ends: hub, PathExtensions.IsParentPath: shared code used by 22 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:112`)
+- `fbe02061` calls PathExtensions.CleanFilePath, only if `Series.Path.IsParentPath(episodeFile.Path)` — as in step `36c3aad5` (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114`)
+- `eac2e0c0` calls PathExtensions.GetRelativePath, only if `Series.Path.IsParentPath(episodeFile.Path)` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114`)
 
 ## Scenarios
 
@@ -24,5 +29,7 @@
 
 ## Links
 
+- Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:136) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)
+- Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:145) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)
 - Stops here: shared code used by 22 places; PathExtensions.IsParentPath's own walk continues it (src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:112) → [`shared-pathextensions-isparentpath`](shared-pathextensions-isparentpath.md)
 - Stops here: shared code used by 34 places; PathExtensions.GetRelativePath's own walk continues it (src/NzbDrone.Core/Parser/Model/LocalEpisode.cs:114) → [`shared-pathextensions-getrelativepath`](shared-pathextensions-getrelativepath.md)

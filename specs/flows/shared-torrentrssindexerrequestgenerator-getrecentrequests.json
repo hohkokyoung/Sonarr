@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "2bea225c2bf9",
-      "step": 1
+      "step": "c06ea6b1"
     },
     {
       "ref": "7233e5515c4c",
-      "step": 3
+      "step": "51979c02"
     }
   ],
   "name": "TorrentRssIndexerRequestGenerator.GetRecentRequests",
@@ -48,24 +48,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c06ea6b1",
       "ref": "61eac6119dd3"
     },
     {
-      "n": 2,
+      "id": "7a791e33",
       "ref": "11ab074651ac"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "7a791e33",
+      "id": "51979c02",
       "ref": "6c7b6c2269b5"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "7a791e33",
+      "id": "6d36d3ea",
       "ref": "f711a8f34b2e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

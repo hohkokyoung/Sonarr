@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:29`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–8 in [`part-fefe90a35d13`](pieces/part-fefe90a35d13.md); each part lists their guesses and links too
+- **Shared steps:** under `8ee83ced` in [`part-55e217f6`](pieces/part-55e217f6.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,15 +14,15 @@
 
 ## Steps
 
-- 1. calls CachedDictionary.Find (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:31`)
-  - 2. calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
-    - steps 3–8: the same in other flows, written once in [`part-fefe90a35d13`](pieces/part-fefe90a35d13.md), where step 1 is step 3 here
-- 9. calls DownloadSpecDecision.Reject, only if `status != null` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:34`)
-- 10. calls DownloadSpecDecision.Accept, only if `status != null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:37`)
+- `13c3ef05` calls CachedDictionary.Find (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:31`)
+  - `8ee83ced` calls CachedDictionary.RefreshIfExpired (`src/NzbDrone.Common/Cache/CachedDictionary.cs:99`)
+    - the steps under `8ee83ced` are the same in other flows, written once in [`part-55e217f6`](pieces/part-55e217f6.md)
+- `54a7a545` calls DownloadSpecDecision.Reject, only if `status != null` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:34`)
+- `ce04cf25` calls DownloadSpecDecision.Accept, only if `status != null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/BlockedIndexerSpecification.cs:37`)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 5 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

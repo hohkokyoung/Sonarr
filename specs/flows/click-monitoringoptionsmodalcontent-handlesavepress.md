@@ -8,16 +8,16 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerButton onPress (frontend/src/Series/MonitoringOptions/MonitoringOptionsModalContent.tsx:111)
 - **Inputs:** SeasonPassResource.MonitoringOptions, SeasonPassResource.Series
-- **Shared steps:** 2–75 in [`part-cb44e441dac8`](pieces/part-cb44e441dac8.md); each part lists their guesses and links too
+- **Shared steps:** under `7bb07d70` in [`part-d41b9148`](pieces/part-d41b9148.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useUpdateSeriesMonitor: calls a value taken from useUpdateSeriesMonitor's result; what it runs isn't known, so useUpdateSeriesMonitor stands for it
+- 🟡 step `7bb07d70`: calls useUpdateSeriesMonitor: calls a value taken from useUpdateSeriesMonitor's result; what it runs isn't known, so useUpdateSeriesMonitor stands for it
 
 ## Steps
 
-- 1. calls useUpdateSeriesMonitor 🟡, only if `monitor === NO_CHANGE` is false (an earlier guard) (`frontend/src/Series/MonitoringOptions/MonitoringOptionsModalContent.tsx:52`)
-  - steps 2–75: the same in other flows, written once in [`part-cb44e441dac8`](pieces/part-cb44e441dac8.md), where step 1 is step 2 here
+- `7bb07d70` calls useUpdateSeriesMonitor 🟡, only if `monitor === NO_CHANGE` is false (an earlier guard) (`frontend/src/Series/MonitoringOptions/MonitoringOptionsModalContent.tsx:52`)
+  - the steps under `7bb07d70` are the same in other flows, written once in [`part-d41b9148`](pieces/part-d41b9148.md)
 
 ## Scenarios
 

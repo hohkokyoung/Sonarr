@@ -7,13 +7,13 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/Update/InstallUpdateService.cs:23`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/Update/InstallUpdateService.cs:23)
-- **Shared steps:** 2–24 in [`part-cf549248c2c1`](pieces/part-cf549248c2c1.md), 26–409 in [`part-ec9e6386e7cb`](pieces/part-ec9e6386e7cb.md); each part lists their guesses and links too
+- **Shared steps:** under `7ef75852` in [`part-f078158f`](pieces/part-f078158f.md), under `bac91824` in [`part-eeb452cd`](pieces/part-eeb452cd.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 18: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
-- ❓ step 111: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-- ❓ step 134: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/InstallUpdateService.cs:126`)
+- ❓ step `4429818a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `b348bd41`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/InstallUpdateService.cs:126`)
 
 ## Checks
 
@@ -50,68 +50,68 @@
 
 ## Steps
 
-- 1. calls InstallUpdateService.GetUpdatePackage (`src/NzbDrone.Core/Update/InstallUpdateService.cs:289`)
-  - steps 2–24: the same in other flows, written once in [`part-cf549248c2c1`](pieces/part-cf549248c2c1.md), where step 1 is step 2 here
-- 25. calls InstallUpdateService.InstallUpdate, only if `latestAvailable != null` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:295`)
-  - steps 26–409: the same in other flows, written once in [`part-ec9e6386e7cb`](pieces/part-ec9e6386e7cb.md), where step 1 is step 26 here
-- 410. calls LoggerExtensions.ProgressDebug, only if `latestAvailable != null` — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:296`)
+- `7ef75852` calls InstallUpdateService.GetUpdatePackage (`src/NzbDrone.Core/Update/InstallUpdateService.cs:289`)
+  - the steps under `7ef75852` are the same in other flows, written once in [`part-f078158f`](pieces/part-f078158f.md)
+- `bac91824` calls InstallUpdateService.InstallUpdate, only if `latestAvailable != null` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:295`)
+  - the steps under `bac91824` are the same in other flows, written once in [`part-eeb452cd`](pieces/part-eeb452cd.md)
+- `b50f3024` calls LoggerExtensions.ProgressDebug, only if `latestAvailable != null` — ends: hub, LoggerExtensions.ProgressDebug: shared code used by 10 places (`src/NzbDrone.Core/Update/InstallUpdateService.cs:296`)
 
 ## Early exits
 
 - throws CommandFailedException, only if `(UpdateFolderNotWritableException ex)` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:301`)
 - throws CommandFailedException, only if `(UpdateVerificationFailedException ex)` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:306`)
 - throws CommandFailedException, only if `(UpdateFailedException ex)` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:311`)
-- throws UpdateFolderNotWritableException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:298, only if `!_diskProvider.FolderWritable(startupFolder)`, in step 25 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:93`)
-- throws UpdateFolderNotWritableException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:298, only if `!_diskProvider.FolderWritable(uiFolder)`, in step 25 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:98`)
-- throws UpdateVerificationFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:303, only if `!_updateVerifier.Verify(updatePackage, packageDestination)`, in step 25 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:133`)
+- throws UpdateFolderNotWritableException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:298, only if `!_diskProvider.FolderWritable(startupFolder)`, in step `bac91824` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:93`)
+- throws UpdateFolderNotWritableException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:298, only if `!_diskProvider.FolderWritable(uiFolder)`, in step `bac91824` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:98`)
+- throws UpdateVerificationFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:303, only if `!_updateVerifier.Verify(updatePackage, packageDestination)`, in step `bac91824` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:133`)
 - throws UpdateFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:308, only if `_appFolderInfo.StartUpFolder.IsParentPath(_appFolderInfo.AppDataFolder) ||
-                _appFolderInfo.StartUpFolder.PathEquals(_appFolderInfo.AppDataFolder)`, in step 26 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:230`)
-- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step 65 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`)
-- throws HttpException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step 85 (`src/NzbDrone.Common/Http/HttpClient.cs:290`)
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 87 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 87 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 87 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws WebException, only if `(Exception ex)`, in step 97 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
-- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step 97 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 102 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 102 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
-- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step 121 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-- throws ApplicationException, only if `values.Length > 1`, in step 125 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
-- throws FileNotFoundException, only if `!FileExists(path)`, in step 137 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`)
-- throws IOException, only if `!zipFile.TestArchive(true, TestStrategy.FindFirstError, OnZipError)`, in step 143 (`src/NzbDrone.Common/ArchiveService.cs:69`)
-- throws IOException, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)`, in step 143 (`src/NzbDrone.Common/ArchiveService.cs:95`)
-- throws UnauthorizedAccessException, only if `!_diskProvider.FolderWritable(backupFolder)`, in step 169 (`src/NzbDrone.Core/Backup/BackupService.cs:79`)
-- throws IOException, only if `sourcePath == targetPath`, in step 201 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
-- throws IOException, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step 201 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
-- throws an exception ❓, only if ``, in step 201 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws IOException, only if `sourcePath.IsParentPath(targetPath)`, in step 201 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
-- throws IOException, only if `mode.HasFlag(TransferMode.Copy)`, in step 201 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
-- throws IOException, only if `source.PathEquals(destination)`, in step 218 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 227 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
-- throws an exception ❓, only if ``, in step 229 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step 239 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step 239 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws DestinationAlreadyExistsException, only if `overwrite`, in step 247 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
-- throws an exception ❓, only if `(Exception ex)`, in step 256 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws IOException, only if `targetSize == originalSize`, in step 258 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
-- throws an exception ❓, only if ``, in step 281 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws IOException, only if `source.PathEquals(destination)`, in step 282 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
-- throws UpdateFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:308, only if `scriptPath.IsNullOrWhiteSpace()`, in step 326 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:202`)
-- throws UpdateFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:308, only if `!_diskProvider.FileExists(scriptPath, StringComparison.Ordinal)`, in step 326 (`src/NzbDrone.Core/Update/InstallUpdateService.cs:207`)
-- throws an exception ❓, only if `(Exception e)`, in step 337 (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
-- throws IOException, only if `sourcePath == targetPath`, in step 345 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:56`)
-- throws IOException, only if `totalSize > (100 * 1024L * 1024L)`, in step 345 (`src/NzbDrone.Common/Disk/DiskTransferService.cs:130`)
-- throws LinuxPermissionsException, only if `Syscall.stat(path, out var curStat) < 0`, in step 397 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`)
-- throws LinuxPermissionsException, only if `Syscall.chmod(path, permissions) < 0`, in step 397 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`)
-- throws LinuxPermissionsException, only if `Syscall.chown(path, -1, groupId) < 0`, in step 397 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`)
-- throws LinuxPermissionsException, only if `g == null`, in step 402 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`)
+                _appFolderInfo.StartUpFolder.PathEquals(_appFolderInfo.AppDataFolder)`, in step `eeb452cd` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:230`)
+- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step `8d5518b7` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`)
+- throws HttpException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step `d5e88e1f` (`src/NzbDrone.Common/Http/HttpClient.cs:290`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws WebException, only if `(Exception ex)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
+- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws FileNotFoundException, only if `!FileExists(path)`, in step `c28315c0` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:464`)
+- throws IOException, only if `!zipFile.TestArchive(true, TestStrategy.FindFirstError, OnZipError)`, in step `00a1c641` (`src/NzbDrone.Common/ArchiveService.cs:69`)
+- throws IOException, only if `!Path.GetFullPath(fullZipToPath).StartsWith(Path.GetFullPath(destination).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar)`, in step `00a1c641` (`src/NzbDrone.Common/ArchiveService.cs:95`)
+- throws UnauthorizedAccessException, only if `!_diskProvider.FolderWritable(backupFolder)`, in step `a928675d` (`src/NzbDrone.Core/Backup/BackupService.cs:79`)
+- throws IOException, only if `sourcePath == targetPath`, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:270`)
+- throws IOException, only if `mode.HasFlag(TransferMode.HardLink) || mode.HasFlag(TransferMode.Copy)`, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:277`)
+- throws an exception ❓, only if ``, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:296`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws IOException, only if `sourcePath.IsParentPath(targetPath)`, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:314`)
+- throws IOException, only if `mode.HasFlag(TransferMode.Copy)`, in step `64d1eea6` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:333`)
+- throws IOException, only if `source.PathEquals(destination)`, in step `58910623` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:271`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `83e7b0b1` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception ❓, only if ``, in step `65464bb5` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws an exception ❓, only if `srcData[i] != dstData[i]`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws an exception ❓, only if `exists && dstInfo.Length == srcInfo.Length`, in step `3143a6bf` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws DestinationAlreadyExistsException, only if `overwrite`, in step `09362ad7` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:382`)
+- throws an exception ❓, only if `(Exception ex)`, in step `c119caf8` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:479`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws IOException, only if `targetSize == originalSize`, in step `56b927bd` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:501`)
+- throws an exception ❓, only if ``, in step `c295253a` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:461`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws IOException, only if `source.PathEquals(destination)`, in step `42fd7b95` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:253`)
+- throws UpdateFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:308, only if `scriptPath.IsNullOrWhiteSpace()`, in step `21d99fb5` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:202`)
+- throws UpdateFailedException, turned into CommandFailedException at src/NzbDrone.Core/Update/InstallUpdateService.cs:308, only if `!_diskProvider.FileExists(scriptPath, StringComparison.Ordinal)`, in step `21d99fb5` (`src/NzbDrone.Core/Update/InstallUpdateService.cs:207`)
+- throws an exception ❓, only if `(Exception e)`, in step `ac956c5e` (`src/NzbDrone.Common/Processes/ProcessProvider.cs:150`); can't tell whether the catch at `src/NzbDrone.Core/Update/InstallUpdateService.cs:298` takes it: the error's type isn't known
+- throws IOException, only if `sourcePath == targetPath`, in step `b4dfc351` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:56`)
+- throws IOException, only if `totalSize > (100 * 1024L * 1024L)`, in step `b4dfc351` (`src/NzbDrone.Common/Disk/DiskTransferService.cs:130`)
+- throws LinuxPermissionsException, only if `Syscall.stat(path, out var curStat) < 0`, in step `81899a6d` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`)
+- throws LinuxPermissionsException, only if `Syscall.chmod(path, permissions) < 0`, in step `81899a6d` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`)
+- throws LinuxPermissionsException, only if `Syscall.chown(path, -1, groupId) < 0`, in step `81899a6d` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`)
+- throws LinuxPermissionsException, only if `g == null`, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`)
 
 ## Handled errors
 
-- throws InvalidConfigFileException, in step 159 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws InvalidConfigFileException, in step 159 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws InvalidConfigFileException, in step 159 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
-- throws InvalidConfigFileException, in step 159 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
+- throws InvalidConfigFileException, in step `c624c578` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`), caught by `src/NzbDrone.Core/Update/InstallUpdateService.cs:189`
 
 ## Scenarios
 

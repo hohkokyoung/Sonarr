@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:912`)
-- 2. calls StringExtensions.RemoveDiacritics, only if `long.TryParse(title, out _)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:926`)
-  - 3. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
-- 4. calls RegexReplace.Replace, only if `long.TryParse(title, out _)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:926`)
+- `310ca33f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:912`)
+- `3c53b9a7` calls StringExtensions.RemoveDiacritics, only if `long.TryParse(title, out _)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:926`)
+  - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+- `526e88f1` calls RegexReplace.Replace, only if `long.TryParse(title, out _)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:926`)
 
 ## Scenarios
 

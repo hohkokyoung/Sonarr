@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:66`)
-- 2. calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:70`)
-  - 3. calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:138`)
+- `d3f67df9` calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:66`)
+- `bfb5788a` calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:70`)
+  - `1eda9493` calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:138`)
 
 ## Scenarios
 

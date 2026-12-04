@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "77dcab0eb856",
-      "step": 1
+      "step": "375b7798"
     }
   ],
   "name": "NewznabRssParser.PostProcess",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "375b7798",
       "ref": "71ce832212d6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

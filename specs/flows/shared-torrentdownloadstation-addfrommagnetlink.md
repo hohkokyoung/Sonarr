@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:166`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–52 in [`part-b882b7f79d66`](pieces/part-b882b7f79d66.md), 76–85 in [`part-f9779317414f`](pieces/part-f9779317414f.md); each part lists their guesses and links too
+- **Shared steps:** under `3c901ff5` in [`part-c4524ee8`](pieces/part-c4524ee8.md), under `38f6b909` in [`part-b2ee0838`](pieces/part-b2ee0838.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DownloadStationTaskProxyV1.AddTaskFromUrl, DownloadStationTaskProxyV2.AddTaskFromUrl; which one runs depends on the IDownloadStationTaskProxy the call is made on at run time
-  - step 53: calls DownloadStationTaskProxyV1.AddTaskFromUrl
-  - step 59: calls DownloadStationTaskProxyV2.AddTaskFromUrl
+  - step `9b242f9f`: calls DownloadStationTaskProxyV1.AddTaskFromUrl
+  - step `86e52f00`: calls DownloadStationTaskProxyV2.AddTaskFromUrl
 
 ## Can't be followed
 
-- ❓ step 41: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
+- ❓ step `d4f6b599`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:81`)
 
 ## Checks
 
@@ -25,46 +25,46 @@
 
 ## Steps
 
-- 1. calls SerialNumberProvider.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:168`)
-  - steps 2–52: the same in other flows, written once in [`part-b882b7f79d66`](pieces/part-b882b7f79d66.md), where step 1 is step 2 here
-- 53. calls DownloadStationTaskProxyV1.AddTaskFromUrl 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170`)
-  - 54. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:40`)
-  - 55. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:41`)
-  - 56. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:43`)
-  - 57. calls HttpRequestBuilder.AddQueryParam, only if `downloadDirectory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:45`)
-  - 58. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:48`)
-- 59. calls DownloadStationTaskProxyV2.AddTaskFromUrl 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170`)
-  - 60. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:45`)
-  - 61. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:47`)
-  - 62. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:48`)
-  - 63. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:49`)
-  - 64. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:51`)
-  - 65. calls HttpRequestBuilder.AddQueryParam, only if `downloadDirectory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:53`)
-  - 66. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:56`)
-- 67. calls TorrentDownloadStation.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170`)
-  - 68. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:451`)
-  - 69. calls TorrentDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:456`)
-    - 70. calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:442`)
-      - 71. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
-      - 72. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
-  - 73. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
-  - 74. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
-- 75. calls TorrentDownloadStation.GetTasks (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:172`)
-  - steps 76–85: the same in other flows, written once in [`part-f9779317414f`](pieces/part-f9779317414f.md), where step 1 is step 76 here
-- 86. calls TorrentDownloadStation.CreateDownloadId, only if `item != null` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:177`)
+- `3c901ff5` calls SerialNumberProvider.GetSerialNumber (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:168`)
+  - the steps under `3c901ff5` are the same in other flows, written once in [`part-c4524ee8`](pieces/part-c4524ee8.md)
+- `9b242f9f` calls DownloadStationTaskProxyV1.AddTaskFromUrl 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170`)
+  - `5e561479` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:40`)
+  - `6ca0661b` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:41`)
+  - `e3379314` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:43`)
+  - `bba43a61` calls HttpRequestBuilder.AddQueryParam, only if `downloadDirectory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:45`)
+  - `9a849642` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:48`)
+- `86e52f00` calls DownloadStationTaskProxyV2.AddTaskFromUrl 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170`)
+  - `1243184c` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:45`)
+  - `efd4d1fd` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:47`)
+  - `cfd97201` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:48`)
+  - `4bb8a3aa` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:49`)
+  - `6cac4ccf` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:51`)
+  - `46bd7af1` calls HttpRequestBuilder.AddQueryParam, only if `downloadDirectory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:53`)
+  - `1047f7e4` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:56`)
+- `351f68f9` calls TorrentDownloadStation.GetDownloadDirectory (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:170`)
+  - `9dc93d5d` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:451`)
+  - `06c940d5` calls TorrentDownloadStation.GetDefaultDir, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:456`)
+    - `71775c90` calls DownloadStationInfoProxy.GetConfig (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:442`)
+      - `b2e561ff` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:22`)
+      - `594bbaf5` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationInfoProxy.cs:24`)
+  - `2c5fd7f3` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
+  - `88795566` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvDirectory.IsNotNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:458`)
+- `38f6b909` calls TorrentDownloadStation.GetTasks (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:172`)
+  - the steps under `38f6b909` are the same in other flows, written once in [`part-b2ee0838`](pieces/part-b2ee0838.md)
+- `5db28e3d` calls TorrentDownloadStation.CreateDownloadId, only if `item != null` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:177`)
 
 ## Early exits
 
 - throws DownloadClientException, only if `item != null` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:182`)
-- throws an exception, only if `(Exception ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`)
-- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step 6 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
-- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step 10 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 38 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 38 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 38 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
-- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step 38 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
-- throws DownloadClientException, only if `responseContent.Success`, in step 38 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
-- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step 38 (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
+- throws an exception, only if `(Exception ex)`, in step `3c901ff5` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`)
+- throws DownloadClientException, only if `api == DiskStationApi.DownloadStation2Task`, in step `ecb0771f` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:258`)
+- throws ArgumentOutOfRangeException, only if `apiVersion < apiInfo.MinVersion || apiVersion > apiInfo.MaxVersion`, in step `68bd46eb` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:168`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:85`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:91`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:94`)
+- throws DownloadClientAuthenticationException, only if `responseContent.Error.Code == 105`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:118`)
+- throws DownloadClientException, only if `responseContent.Success`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:122`)
+- throws HttpException, only if `response.StatusCode == HttpStatusCode.OK`, in step `e1323523` (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DiskStationProxyBase.cs:127`)
 
 ## Scenarios
 

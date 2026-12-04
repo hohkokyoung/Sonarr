@@ -6,12 +6,12 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:36`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 9–57 in [`part-ebfaafdb5d9c`](pieces/part-ebfaafdb5d9c.md); each part lists their guesses and links too
+- **Shared steps:** under `0df90ed0` in [`part-08dfdad6-8173e4`](pieces/part-08dfdad6-8173e4.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 38: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
-- ❓ step 58: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `bef3ff31`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
 
 ## Checks
 
@@ -22,30 +22,30 @@
 
 ## Steps
 
-- 1. calls SonarrV3Proxy.Execute (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:38`)
-  - 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
-  - 4. calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-  - 5. calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-  - 6. calls HttpRequestBuilder.Resource, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-  - 7. calls HttpRequestBuilder.SetHeader, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
-  - 8. calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-    - steps 9–57: the same in other flows, written once in [`part-ebfaafdb5d9c`](pieces/part-ebfaafdb5d9c.md), where step 1 is step 9 here
-  - 58. calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
-  - 59. calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `(int)response.StatusCode >= 300` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:114`)
+- `4e427b0f` calls SonarrV3Proxy.Execute (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:38`)
+  - `365a340f` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
+  - `d6616eeb` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:95`)
+  - `42c75820` calls HttpRequestBuilder.Accept, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+  - `be06b05a` calls HttpRequestBuilder.Build, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+  - `1354f217` calls HttpRequestBuilder.Resource, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+  - `be8e143c` calls HttpRequestBuilder.SetHeader, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:102`)
+  - `0df90ed0` calls HttpClient.Get, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+    - the steps under `0df90ed0` are the same in other flows, written once in [`part-08dfdad6-8173e4`](pieces/part-08dfdad6-8173e4.md)
+  - `bef3ff31` calls outside the app: outside HTTP GET through IHttpClient: URL built at runtime, only if `settings.BaseUrl.IsNullOrWhiteSpace() || settings.ApiKey.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: outside-call, outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:107`)
+  - `95dbf645` calls JsonConvert.DeserializeObject in the package Newtonsoft.Json, only if `(int)response.StatusCode >= 300` is false (an earlier guard) — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:114`)
 
 ## Early exits
 
-- throws HttpException, only if `(int)response.StatusCode >= 300`, in step 1 (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`)
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 10 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 10 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 10 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws WebException, only if `(Exception ex)`, in step 20 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
-- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step 20 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 25 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 25 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
-- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step 48 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-- throws ApplicationException, only if `values.Length > 1`, in step 52 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws HttpException, only if `(int)response.StatusCode >= 300`, in step `4e427b0f` (`src/NzbDrone.Core/ImportLists/Sonarr/SonarrV3Proxy.cs:111`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws WebException, only if `(Exception ex)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
+- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Scenarios
 

@@ -28,11 +28,11 @@
   "links": [
     {
       "ref": "206fa006722b",
-      "step": 1
+      "step": "9aba8c85"
     },
     {
       "ref": "0471047c8190",
-      "step": 3
+      "step": "e4400ad9"
     }
   ],
   "name": "TriblerDownloadClientProxy.ProcessRequest",
@@ -99,23 +99,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "9aba8c85",
       "ref": "cb83a50d1327"
     },
     {
-      "n": 2,
+      "id": "55f1b446",
       "ref": "7036c769d77a"
     },
     {
-      "n": 3,
+      "id": "e4400ad9",
       "ref": "107aee982555"
     }
   ],
   "unknowns": [
     {
       "ref": "31c3074f7f7b",
-      "step": 2
+      "step": "55f1b446"
     }
   ],
-  "version": 8
+  "version": 9
 }

@@ -14,7 +14,7 @@
 
 ## Steps
 
-- 1. calls Json.Deserialize, only if `response.Content.StartsWith("{\"error\"")` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:109`)
+- `e4e770f2` calls Json.Deserialize, only if `response.Content.StartsWith("{\"error\"")` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Notifications/Xbmc/XbmcJsonApiProxy.cs:109`)
 
 ## Early exits
 

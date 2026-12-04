@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls getRelativeDay, only if `!date` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:40`)
-  - 2. calls isYesterday, only if `!includeRelativeDate` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:13`)
-  - 3. calls translate, only if `isYesterday(date)` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:14`)
-  - 4. calls isToday, only if `isYesterday(date)` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:17`)
-  - 5. calls translate, only if `isToday(date)` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:18`)
-  - 6. calls isTomorrow, only if `isToday(date)` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:21`)
-  - 7. calls translate, only if `isTomorrow(date)` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:22`)
-- 8. calls formatTime, only if `!date` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:42`)
-- 9. calls translate, only if `relativeDay` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:48`)
-- 10. calls translate, only if `relativeDay` is false (an earlier guard) — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:55`)
+- `7e7778a5` calls getRelativeDay, only if `!date` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:40`)
+  - `d5874afa` calls isYesterday, only if `!includeRelativeDate` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:13`)
+  - `d048ea73` calls translate, only if `isYesterday(date)` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:14`)
+  - `50a118b3` calls isToday, only if `isYesterday(date)` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:17`)
+  - `443f1f65` calls translate, only if `isToday(date)` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:18`)
+  - `2a43fd32` calls isTomorrow, only if `isToday(date)` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:21`)
+  - `b7ab07c5` calls translate, only if `isTomorrow(date)` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:22`)
+- `0ec24c5b` calls formatTime, only if `!date` is false (an earlier guard) (`frontend/src/Utilities/Date/formatDateTime.ts:42`)
+- `92db9e4a` calls translate, only if `relativeDay` — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:48`)
+- `96e5c397` calls translate, only if `relativeDay` is false (an earlier guard) — ends: hub, translate: shared code used by 477 places (`frontend/src/Utilities/Date/formatDateTime.ts:55`)
 
 ## Scenarios
 

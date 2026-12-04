@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. saves History, only if `foreach (var episodeId in message.EpisodeIds)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:263`)
+- `d2bf6fcd` saves History, only if `foreach (var episodeId in message.EpisodeIds)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:263`)
 
 ## Scenarios
 

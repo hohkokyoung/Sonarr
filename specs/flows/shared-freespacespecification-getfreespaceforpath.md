@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:73`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–25 in [`part-e4816be329ab`](pieces/part-e4816be329ab.md), 27–40 in [`part-9b514f5c2385`](pieces/part-9b514f5c2385.md); each part lists their guesses and links too
+- **Shared steps:** under `b475f7b5` in [`part-70ba87ae-22afe9`](pieces/part-70ba87ae-22afe9.md), under `a8f2d95c` in [`part-ec021de9-d75d6f`](pieces/part-ec021de9-d75d6f.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProvider.GetAvailableSpace, DiskProvider.GetAvailableSpace; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 1: calls DiskProvider.GetAvailableSpace
-  - step 26: calls DiskProvider.GetAvailableSpace
+  - step `b475f7b5`: calls DiskProvider.GetAvailableSpace
+  - step `a8f2d95c`: calls DiskProvider.GetAvailableSpace
 
 ## Checks
 
@@ -20,14 +20,14 @@
 
 ## Steps
 
-- 1. calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
-  - steps 2–25: the same in other flows, written once in [`part-e4816be329ab`](pieces/part-e4816be329ab.md), where step 1 is step 2 here
-- 26. calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
-  - steps 27–40: the same in other flows, written once in [`part-9b514f5c2385`](pieces/part-9b514f5c2385.md), where step 1 is step 27 here
+- `b475f7b5` calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
+  - the steps under `b475f7b5` are the same in other flows, written once in [`part-70ba87ae-22afe9`](pieces/part-70ba87ae-22afe9.md)
+- `a8f2d95c` calls DiskProvider.GetAvailableSpace 🟡 (`src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:77`)
+  - the steps under `a8f2d95c` are the same in other flows, written once in [`part-ec021de9-d75d6f`](pieces/part-ec021de9-d75d6f.md)
 
 ## Handled errors
 
-- throws DirectoryNotFoundException, in step 26 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:79`, which returns null
+- throws DirectoryNotFoundException, in step `a8f2d95c` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`), caught by `src/NzbDrone.Core/DecisionEngine/Specifications/FreeSpaceSpecification.cs:79`, which returns null
 
 ## Scenarios
 

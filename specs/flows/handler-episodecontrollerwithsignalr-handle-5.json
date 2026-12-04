@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "1b3dc89af055",
-      "step": 1
+      "step": "a79fa8c4"
     }
   ],
   "name": "EpisodeControllerWithSignalR.Handle on NzbDrone.Core.MediaFiles.Events.EpisodeFileDeletedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a79fa8c4",
       "ref": "f221eeb582aa"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

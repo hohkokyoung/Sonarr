@@ -10,21 +10,21 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DownloadStationTaskProxyV1.GetTasks, DownloadStationTaskProxyV2.GetTasks; which one runs depends on the IDownloadStationTaskProxy the call is made on at run time
-  - step 1: calls DownloadStationTaskProxyV1.GetTasks
-  - step 5: calls DownloadStationTaskProxyV2.GetTasks
+  - step `dbdfb544`: calls DownloadStationTaskProxyV1.GetTasks
+  - step `00f02538`: calls DownloadStationTaskProxyV2.GetTasks
 
 ## Steps
 
-- 1. calls DownloadStationTaskProxyV1.GetTasks 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:61`)
-  - 2. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:55`)
-  - 3. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:56`)
-  - 4. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:58`)
-- 5. calls DownloadStationTaskProxyV2.GetTasks 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:61`)
-  - 6. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:65`)
-  - 7. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:66`)
-  - 8. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:68`)
-  - 9. calls HttpRequestBuilder.AddQueryParam, only if `response.Success && response.Data.Total > 0` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:72`)
-  - 10. calls DiskStationProxyBase.ProcessRequest, only if `response.Success && response.Data.Total > 0` — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:73`)
+- `dbdfb544` calls DownloadStationTaskProxyV1.GetTasks 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:61`)
+  - `474c3a87` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:55`)
+  - `bc6fcbef` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:56`)
+  - `2b743295` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:58`)
+- `00f02538` calls DownloadStationTaskProxyV2.GetTasks 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:61`)
+  - `564f2b2f` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:65`)
+  - `37eda47a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:66`)
+  - `8427111c` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:68`)
+  - `0e2b0f6c` calls HttpRequestBuilder.AddQueryParam, only if `response.Success && response.Data.Total > 0` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:72`)
+  - `7ec7ffef` calls DiskStationProxyBase.ProcessRequest, only if `response.Success && response.Data.Total > 0` — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:73`)
 
 ## Scenarios
 

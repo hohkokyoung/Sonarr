@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32`)
+- ❓ step `9e3832b8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32`)
 
 ## Checks
 
@@ -17,15 +17,15 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:31`)
-- 2. calls MailgunProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:31`)
-  - 3. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:49`)
-  - 4. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:54`)
-  - 5. calls HttpRequestBuilder.AddFormParameter, only if `foreach (var recipient in settings.Recipients)` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:58`)
-  - 6. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:61`)
-  - 7. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:62`)
-- 8. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32`)
-- 9. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32`)
+- `e7c45e83` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:31`)
+- `07d16626` calls MailgunProxy.BuildRequest (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:31`)
+  - `38432f96` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:49`)
+  - `8f7b7f63` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:54`)
+  - `395d0017` calls HttpRequestBuilder.AddFormParameter, only if `foreach (var recipient in settings.Recipients)` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:58`)
+  - `e3c983ad` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:61`)
+  - `15db0698` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:62`)
+- `61135fe3` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32`)
+- `9e3832b8` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Mailgun/MailgunProxy.cs:32`)
 
 ## Early exits
 

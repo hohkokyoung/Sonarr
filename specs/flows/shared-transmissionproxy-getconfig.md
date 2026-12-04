@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:151`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–33 in [`part-ff75137cc3c2`](pieces/part-ff75137cc3c2.md); each part lists their guesses and links too
+- **Shared steps:** under `fcc0c1b0` in [`part-3bafe873`](pieces/part-3bafe873.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 25: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 32: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
 
 ## Checks
 
@@ -25,25 +25,25 @@
 
 ## Steps
 
-- 1. calls TransmissionProxy.GetSessionVariables (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:154`)
-  - 2. calls TransmissionProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:195`)
-    - steps 3–33: the same in other flows, written once in [`part-ff75137cc3c2`](pieces/part-ff75137cc3c2.md), where step 1 is step 3 here
-- 34. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
-- 35. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
+- `4ee9c501` calls TransmissionProxy.GetSessionVariables (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:154`)
+  - `fcc0c1b0` calls TransmissionProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:195`)
+    - the steps under `fcc0c1b0` are the same in other flows, written once in [`part-3bafe873`](pieces/part-3bafe873.md)
+- `a5873cef` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
+- `2bf03b29` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:156`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
-- throws TransmissionException, only if `transmissionResponse == null`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
-- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
-- throws DownloadClientException, only if `response.StatusCode`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`)
-- throws DownloadClientException, only if `response.StatusCode`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
-- throws DownloadClientException, only if `sessionId == null`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
-- throws ApplicationException, only if `values.Length > 1`, in step 15 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
+- throws TransmissionException, only if `transmissionResponse == null`, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
+- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `fcc0c1b0` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
+- throws DownloadClientException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`)
+- throws DownloadClientException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
+- throws DownloadClientException, only if `sessionId == null`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
+- throws ApplicationException, only if `values.Length > 1`, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Scenarios
 

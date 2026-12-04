@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls Parser.ParseNumber, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` (`src/NzbDrone.Core/Parser/Parser.cs:708`)
-  - 2. calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
-- 3. calls Parser.ParseTitle, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:711`)
+- `909c856d` calls Parser.ParseNumber, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` (`src/NzbDrone.Core/Parser/Parser.cs:708`)
+  - `8cbde823` calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
+- `c7e57495` calls Parser.ParseTitle, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:711`)
 
 ## Early exits
 
-- throws FormatException, only if `number != -1`, in step 1 (`src/NzbDrone.Core/Parser/Parser.cs:1354`)
+- throws FormatException, only if `number != -1`, in step `909c856d` (`src/NzbDrone.Core/Parser/Parser.cs:1354`)
 
 ## Scenarios
 

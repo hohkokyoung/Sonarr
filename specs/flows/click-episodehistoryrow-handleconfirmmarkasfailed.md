@@ -7,21 +7,21 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Episode/History/EpisodeHistoryRow.tsx:150)
-- **Shared steps:** 2–17 in [`part-44aa40dbb868`](pieces/part-44aa40dbb868.md); each part lists their guesses and links too
+- **Shared steps:** under `3fb9939f` in [`part-34849814`](pieces/part-34849814.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useMarkAsFailed: calls a value taken from useMarkAsFailed's result; what it runs isn't known, so useMarkAsFailed stands for it
+- 🟡 step `3fb9939f`: calls useMarkAsFailed: calls a value taken from useMarkAsFailed's result; what it runs isn't known, so useMarkAsFailed stands for it
 
 ## Steps
 
-- 1. calls useMarkAsFailed 🟡 (`frontend/src/Episode/History/EpisodeHistoryRow.tsx:78`)
-  - steps 2–17: the same in other flows, written once in [`part-44aa40dbb868`](pieces/part-44aa40dbb868.md), where step 1 is step 2 here
+- `3fb9939f` calls useMarkAsFailed 🟡 (`frontend/src/Episode/History/EpisodeHistoryRow.tsx:78`)
+  - the steps under `3fb9939f` are the same in other flows, written once in [`part-34849814`](pieces/part-34849814.md)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `history.EventType == EpisodeHistoryEventType.Grabbed`, in step 4 (`src/NzbDrone.Core/Download/FailedDownloadService.cs:49`)
-- throws InvalidOperationException, only if `grabbedHistory.Any()`, in step 4 (`src/NzbDrone.Core/Download/FailedDownloadService.cs:70`)
+- throws InvalidOperationException, only if `history.EventType == EpisodeHistoryEventType.Grabbed`, in step `b913963f` (`src/NzbDrone.Core/Download/FailedDownloadService.cs:49`)
+- throws InvalidOperationException, only if `grabbedHistory.Any()`, in step `b913963f` (`src/NzbDrone.Core/Download/FailedDownloadService.cs:70`)
 
 ## Scenarios
 

@@ -6,17 +6,17 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Release/ReleaseController.cs:290`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–6 in [`part-5674240336d4`](pieces/part-5674240336d4.md); each part lists their guesses and links too
+- **Shared steps:** under `6081d951` in [`part-ff49c3c0`](pieces/part-ff49c3c0.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Api.V5/Release/ReleaseController.cs:294`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `release is not TorrentInfo torrentInfo` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Api.V5/Release/ReleaseController.cs:303`)
-- 3. calls ReleaseComparer.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:306`)
-  - steps 4–6: the same in other flows, written once in [`part-5674240336d4`](pieces/part-5674240336d4.md), where step 1 is step 4 here
-- 7. calls ReleaseComparer.SameTorrent, only if `grabbed == null` — as in step 3 (`src/Sonarr.Api.V5/Release/ReleaseController.cs:317`)
-- 8. calls ReleaseComparer.SameNzb, only if `grabbed == null` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:324`)
-  - 9. calls ReleaseComparer.HasSameIndexer — as in step 5 (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
+- `80ac224b` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Api.V5/Release/ReleaseController.cs:294`)
+- `91755c60` calls StringExtensions.IsNotNullOrWhiteSpace, only if `release is not TorrentInfo torrentInfo` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/Sonarr.Api.V5/Release/ReleaseController.cs:303`)
+- `6081d951` calls ReleaseComparer.SameTorrent, only if `torrentInfo.InfoHash.IsNotNullOrWhiteSpace()` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:306`)
+  - the steps under `6081d951` are the same in other flows, written once in [`part-ff49c3c0`](pieces/part-ff49c3c0.md)
+- `08fecfdf` calls ReleaseComparer.SameTorrent, only if `grabbed == null` — as in step `6081d951` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:317`)
+- `10b9e766` calls ReleaseComparer.SameNzb, only if `grabbed == null` (`src/Sonarr.Api.V5/Release/ReleaseController.cs:324`)
+  - `bc89e6ab` calls ReleaseComparer.HasSameIndexer — as in step `f1186fc8` (`src/NzbDrone.Core/Parser/ReleaseComparer.cs:11`)
 
 ## Scenarios
 

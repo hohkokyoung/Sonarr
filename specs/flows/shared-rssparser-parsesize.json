@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "a1536296833f",
-      "step": 1
+      "step": "d32caf73"
     }
   ],
   "name": "RssParser.ParseSize",
@@ -44,39 +44,39 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d32caf73",
       "ref": "631a5cd3af41"
     },
     {
-      "n": 2,
+      "id": "056f7407",
       "ref": "0c49dde0e217"
     },
     {
-      "n": 3,
+      "id": "bc97f33f",
       "ref": "3defd06e0b96",
-      "sameAs": 2
+      "sameAs": "056f7407"
     },
     {
-      "n": 4,
+      "id": "b1db22a3",
       "ref": "34cf46b1ad05",
-      "sameAs": 2
+      "sameAs": "056f7407"
     },
     {
-      "n": 5,
+      "id": "28e15030",
       "ref": "237d415e0ced",
-      "sameAs": 2
+      "sameAs": "056f7407"
     },
     {
-      "n": 6,
+      "id": "8bc38b0f",
       "ref": "bd68453d139c",
-      "sameAs": 2
+      "sameAs": "056f7407"
     },
     {
-      "n": 7,
+      "id": "20bc11ee",
       "ref": "c3dca21574d3",
-      "sameAs": 2
+      "sameAs": "056f7407"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

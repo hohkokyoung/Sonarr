@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "c83095e7473a",
-      "step": 4
+      "step": "6c532e9e"
     }
   ],
   "name": "DiskProvider.GetAllMounts",
@@ -44,23 +44,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e9fa0b15",
       "ref": "8cbe07de94cb"
     },
     {
-      "n": 2,
+      "id": "50cc5c2a",
       "ref": "f207dee02f8a"
     },
     {
-      "n": 3,
+      "id": "db2aa03f",
       "ref": "19e90f30d516"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "db2aa03f",
+      "id": "6c532e9e",
       "ref": "3259d3beea07"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

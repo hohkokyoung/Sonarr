@@ -10,20 +10,20 @@
 
 ## Steps
 
-- 1. calls IndexerFactory.AutomaticSearchEnabled (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:24`)
-  - 2. calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:78`)
-  - 3. calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:82`)
-    - 4. calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:138`)
-- 5. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:26`)
-- 6. calls ILocalizationService.GetLocalizedString, only if `automaticSearchEnabled.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:31`)
-- 7. calls IndexerFactory.InteractiveSearchEnabled, only if `automaticSearchEnabled.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:35`)
-  - 8. calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:90`)
-  - 9. calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` — as in step 3 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:94`)
-- 10. calls EnumerableExtensions.Empty, only if `automaticSearchEnabled.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:37`)
-- 11. calls ILocalizationService.GetLocalizedString, only if `interactiveSearchEnabled.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:42`)
-- 12. calls IndexerFactory.AutomaticSearchEnabled, only if `interactiveSearchEnabled.Empty()` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:46`)
-- 13. calls EnumerableExtensions.Empty, only if `interactiveSearchEnabled.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:48`)
-- 14. calls ILocalizationService.GetLocalizedString, only if `active.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:53`)
+- `4c24abd1` calls IndexerFactory.AutomaticSearchEnabled (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:24`)
+  - `71558401` calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:78`)
+  - `12b82ea8` calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:82`)
+    - `1eda9493` calls IProviderStatusServiceBase.GetBlockedProviders — ends: hub, IProviderStatusServiceBase.GetBlockedProviders: shared code used by 13 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:138`)
+- `a4e83626` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:26`)
+- `dc6f1fa8` calls ILocalizationService.GetLocalizedString, only if `automaticSearchEnabled.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:31`)
+- `9612a580` calls IndexerFactory.InteractiveSearchEnabled, only if `automaticSearchEnabled.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:35`)
+  - `0a29a6b2` calls ProviderFactory.GetAvailableProviders — ends: hub, ProviderFactory.GetAvailableProviders: shared code used by 29 places (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:90`)
+  - `2d8169bd` calls IndexerFactory.FilterBlockedIndexers, only if `filterBlockedIndexers` — as in step `12b82ea8` (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:94`)
+- `62a11274` calls EnumerableExtensions.Empty, only if `automaticSearchEnabled.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:37`)
+- `c8258bf2` calls ILocalizationService.GetLocalizedString, only if `interactiveSearchEnabled.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:42`)
+- `0e24718c` calls IndexerFactory.AutomaticSearchEnabled, only if `interactiveSearchEnabled.Empty()` is false (an earlier guard) — as in step `4c24abd1` (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:46`)
+- `f6f6e6c9` calls EnumerableExtensions.Empty, only if `interactiveSearchEnabled.Empty()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:48`)
+- `0d1fe2e1` calls ILocalizationService.GetLocalizedString, only if `active.Empty()` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 73 places (`src/NzbDrone.Core/HealthCheck/Checks/IndexerSearchCheck.cs:53`)
 
 ## Scenarios
 

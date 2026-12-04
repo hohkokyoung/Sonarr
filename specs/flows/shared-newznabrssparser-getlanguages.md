@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls NewznabRssParser.TryGetMultipleNewznabAttributes (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:111`)
-- 2. calls IsoLanguages.FindByName, only if `foreach (var language in languages)` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:127`)
+- `9cfc0c7c` calls NewznabRssParser.TryGetMultipleNewznabAttributes (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:111`)
+- `c6e273d9` calls IsoLanguages.FindByName, only if `foreach (var language in languages)` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:127`)
 
 ## Scenarios
 

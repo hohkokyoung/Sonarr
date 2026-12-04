@@ -20,7 +20,7 @@
     },
     {
       "ref": "666f9055ef1a",
-      "step": 4
+      "step": "0c15090e"
     }
   ],
   "guesses": [],
@@ -129,40 +129,40 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f1a45b14",
       "ref": "a7ff6de91b82"
     },
     {
-      "n": 2,
+      "id": "5ad2bece",
       "ref": "732f032674cb"
     },
     {
-      "n": 3,
+      "id": "165d6b6a",
       "ref": "6d60ae52f26d"
     },
     {
-      "n": 4,
+      "id": "0c15090e",
       "ref": "e13b5a2412bb"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "0c15090e",
+      "id": "c78a3f8f",
       "ref": "afe58be354ca"
     },
     {
-      "n": 6,
+      "id": "f667f45f",
       "ref": "97fde6509a46"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "f667f45f",
+      "id": "d02ed411",
       "ref": "2b45179f7b33"
     },
     {
-      "n": 8,
+      "id": "6391db9f",
       "ref": "de97bcf276f0"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

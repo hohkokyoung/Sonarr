@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls CommandController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
-  - 2. calls CommandResourceMapper.ToResource (`src/Sonarr.Api.V5/Commands/CommandController.cs:45`)
-    - 3. calls StringExtensions.SplitCamelCase (`src/Sonarr.Api.V5/Commands/CommandResource.cs:93`)
-    - 4. calls UserAgentParser.SimplifyUserAgent (`src/Sonarr.Api.V5/Commands/CommandResource.cs:106`)
-  - 5. calls CommandQueueManager.Get (`src/Sonarr.Api.V5/Commands/CommandController.cs:45`)
-    - 6. calls CommandQueue.Find (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:164`)
-      - 7. calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueue.cs:62`)
-    - 8. reads Commands, only if `command == null` — ends: database, Commands (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:168`)
-- 9. calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
-- 10. calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `1854f503` calls CommandController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
+  - `df15ace3` calls CommandResourceMapper.ToResource (`src/Sonarr.Api.V5/Commands/CommandController.cs:45`)
+    - `044549b4` calls StringExtensions.SplitCamelCase (`src/Sonarr.Api.V5/Commands/CommandResource.cs:93`)
+    - `34ec77a2` calls UserAgentParser.SimplifyUserAgent (`src/Sonarr.Api.V5/Commands/CommandResource.cs:106`)
+  - `4028ebb5` calls CommandQueueManager.Get (`src/Sonarr.Api.V5/Commands/CommandController.cs:45`)
+    - `b0940511` calls CommandQueue.Find (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:164`)
+      - `76a7919d` calls CommandQueue.All (`src/NzbDrone.Core/Messaging/Commands/CommandQueue.cs:62`)
+    - `fe51237b` reads Commands, only if `command == null` — ends: database, Commands (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:168`)
+- `9790eb13` calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `2113e4a4` calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
 
 ## Scenarios
 

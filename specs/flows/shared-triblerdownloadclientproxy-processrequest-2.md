@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:44`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–5 in [`part-eda990c0f49f`](pieces/part-eda990c0f49f.md); each part lists their guesses and links too
+- **Shared steps:** under `9b3dac1e` in [`part-27998818`](pieces/part-27998818.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 4: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -18,14 +18,14 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47`)
-- 2. calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47`)
-  - steps 3–5: the same in other flows, written once in [`part-eda990c0f49f`](pieces/part-eda990c0f49f.md), where step 1 is step 3 here
+- `a81cbe31` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47`)
+- `9b3dac1e` calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:47`)
+  - the steps under `9b3dac1e` are the same in other flows, written once in [`part-27998818`](pieces/part-27998818.md)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 2 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
-- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step 2 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `9b3dac1e` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`)
+- throws DownloadClientUnavailableException, only if `ex.Response.StatusCode == System.Net.HttpStatusCode.Unauthorized`, in step `9b3dac1e` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`)
 
 ## Scenarios
 

@@ -13,23 +13,23 @@
   "guesses": [
     {
       "ref": "7c1148cbada0",
-      "step": 1
+      "step": "646ba577"
     },
     {
       "ref": "1d4753d6cb47",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "e1ee9c635bbe",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "f5a41bc07ba2",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "e06363476224",
-      "step": 5
+      "step": "bc401ee6"
     }
   ],
   "handled": [],
@@ -40,23 +40,23 @@
   "links": [
     {
       "ref": "09549b1ac528",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "10ea9cc65957",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "ccce10f88088",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "4ef5c0165840",
-      "step": 5
+      "step": "bc401ee6"
     },
     {
       "ref": "dd68c02778e4",
-      "step": 6
+      "step": "16bfd41e"
     }
   ],
   "name": "Shutdown",
@@ -85,40 +85,40 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "646ba577",
       "ref": "4b830a541615"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "646ba577",
+      "id": "563765d7",
       "ref": "b27948f2fd5a"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "563765d7",
+      "id": "2622efd8",
       "ref": "e21710818d9c"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "2622efd8",
+      "id": "a00cc1e4",
       "ref": "49b843072e14"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "a00cc1e4",
+      "id": "bc401ee6",
       "ref": "d3507003e9b0"
     },
     {
-      "from": 4,
-      "n": 6,
+      "from": "a00cc1e4",
+      "id": "16bfd41e",
       "ref": "bde793093316"
     },
     {
-      "from": 3,
-      "n": 7,
+      "from": "2622efd8",
+      "id": "1c1e6a5f",
       "ref": "b85cc33531b1"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

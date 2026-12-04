@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:155`)
+- `c74596ad` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:155`)
 
 ## Scenarios
 

@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls OidcOptionsChangeTokenSource.GetSettings (`src/Sonarr.Http/Authentication/OidcOptionsChangeTokenSource.cs:35`)
-- 2. calls ConfigurationReloadToken.OnReload in the package Microsoft.Extensions.Configuration, only if `settings == _settings` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.Extensions.Configuration), not walked (`src/Sonarr.Http/Authentication/OidcOptionsChangeTokenSource.cs:44`)
+- `30206a79` calls OidcOptionsChangeTokenSource.GetSettings (`src/Sonarr.Http/Authentication/OidcOptionsChangeTokenSource.cs:35`)
+- `5115296f` calls ConfigurationReloadToken.OnReload in the package Microsoft.Extensions.Configuration, only if `settings == _settings` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.Extensions.Configuration), not walked (`src/Sonarr.Http/Authentication/OidcOptionsChangeTokenSource.cs:44`)
 
 ## Scenarios
 

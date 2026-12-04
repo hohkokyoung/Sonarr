@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:26`)
+- `ca191599` reads Blocklist — ends: database, Blocklist (`src/NzbDrone.Core/Blocklisting/BlocklistRepository.cs:26`)
 
 ## Scenarios
 

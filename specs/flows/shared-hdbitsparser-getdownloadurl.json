@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "59752158b727",
-      "step": 2
+      "step": "3acaea31"
     },
     {
       "ref": "3c930324e2b5",
-      "step": 7
+      "step": "77d37e54"
     },
     {
       "ref": "dbc5117ab049",
-      "step": 8
+      "step": "df5e773a"
     }
   ],
   "name": "HDBitsParser.GetDownloadUrl",
@@ -52,44 +52,44 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8355d59e",
       "ref": "ea2236383ac8"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8355d59e",
+      "id": "3acaea31",
       "ref": "3e0b7083e948"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8355d59e",
+      "id": "99d7f5f1",
       "ref": "123e6975fb3b"
     },
     {
-      "n": 4,
+      "id": "2d41d24a",
       "ref": "ea2236383ac8",
-      "sameAs": 1
+      "sameAs": "8355d59e"
     },
     {
-      "n": 5,
+      "id": "ce4c0b54",
       "ref": "baaee536f8d9"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "ce4c0b54",
+      "id": "02c3ee2d",
       "ref": "a48834d2e272"
     },
     {
-      "from": 6,
-      "n": 7,
+      "from": "02c3ee2d",
+      "id": "77d37e54",
       "ref": "4a09d615dfac"
     },
     {
-      "from": 6,
-      "n": 8,
+      "from": "02c3ee2d",
+      "id": "df5e773a",
       "ref": "47974d1dad41"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

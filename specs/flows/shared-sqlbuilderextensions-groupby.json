@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "21574f614e6f",
-      "step": 1
+      "step": "cdcf1934"
     },
     {
       "ref": "feb2fd042775",
-      "step": 4
+      "step": "0021519c"
     }
   ],
   "name": "SqlBuilderExtensions.GroupBy",
@@ -48,23 +48,23 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "cdcf1934",
       "ref": "e18cd91e72d5"
     },
     {
-      "n": 2,
+      "id": "453bae7e",
       "ref": "502e0a66a690"
     },
     {
-      "n": 3,
+      "id": "f7e0e407",
       "ref": "82dcb0271286"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "f7e0e407",
+      "id": "0021519c",
       "ref": "38f3f1b01f98"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

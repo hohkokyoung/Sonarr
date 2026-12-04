@@ -17,15 +17,15 @@
   "links": [
     {
       "ref": "acf05f3d9d33",
-      "step": 1
+      "step": "42904165"
     },
     {
       "ref": "de752a9f466e",
-      "step": 2
+      "step": "0fbf9ccc"
     },
     {
       "ref": "e97ed5d9e921",
-      "step": 4
+      "step": "2df36ac6"
     }
   ],
   "name": "FileNameBuilder.ReplaceToken",
@@ -52,22 +52,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "42904165",
       "ref": "1bb3bacf035f"
     },
     {
-      "n": 2,
+      "id": "0fbf9ccc",
       "ref": "6fd362536b57"
     },
     {
-      "n": 3,
+      "id": "c7954a71",
       "ref": "05fd15d47aa8"
     },
     {
-      "n": 4,
+      "id": "2df36ac6",
       "ref": "103984aad707"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

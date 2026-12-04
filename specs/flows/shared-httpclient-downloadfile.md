@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/Http/HttpClient.cs:313`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–55 in [`part-a4706aadd863`](pieces/part-a4706aadd863.md); each part lists their guesses and links too
+- **Shared steps:** under `52861abe` in [`part-6bd8348b-e4bc10`](pieces/part-6bd8348b-e4bc10.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 36: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
+- ❓ step `38ffe3d7`: outside HTTP call through HttpClient.SendAsync: method and path not followed (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:107`)
 
 ## Checks
 
@@ -21,25 +21,25 @@
 
 ## Steps
 
-- 1. calls HttpClient.DownloadFileAsync (`src/NzbDrone.Common/Http/HttpClient.cs:316`)
-  - 2. calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:286`)
-    - steps 3–55: the same in other flows, written once in [`part-a4706aadd863`](pieces/part-a4706aadd863.md), where step 1 is step 3 here
-  - 56. deletes a file through File.Delete, only if `File.Exists(fileName)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:298`)
-  - 57. writes a file through File.Move, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")` is false (an earlier guard) — ends: file, writes a file (File.Move) (`src/NzbDrone.Common/Http/HttpClient.cs:301`)
-  - 58. deletes a file through File.Delete, only if `File.Exists(fileNamePart)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:308`)
+- `d60c0ace` calls HttpClient.DownloadFileAsync (`src/NzbDrone.Common/Http/HttpClient.cs:316`)
+  - `52861abe` calls HttpClient.GetAsync (`src/NzbDrone.Common/Http/HttpClient.cs:286`)
+    - the steps under `52861abe` are the same in other flows, written once in [`part-6bd8348b-e4bc10`](pieces/part-6bd8348b-e4bc10.md)
+  - `3858c18f` deletes a file through File.Delete, only if `File.Exists(fileName)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:298`)
+  - `b0d9b702` writes a file through File.Move, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")` is false (an earlier guard) — ends: file, writes a file (File.Move) (`src/NzbDrone.Common/Http/HttpClient.cs:301`)
+  - `62bd2043` deletes a file through File.Delete, only if `File.Exists(fileNamePart)` — ends: file, deletes a file (File.Delete) (`src/NzbDrone.Common/Http/HttpClient.cs:308`)
 
 ## Early exits
 
-- throws HttpException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step 1 (`src/NzbDrone.Common/Http/HttpClient.cs:290`)
-- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
-- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
-- throws HttpException, only if `(int)response.StatusCode == 429`, in step 3 (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
-- throws WebException, only if `(Exception ex)`, in step 13 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
-- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step 13 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
-- throws NotImplementedException, only if `header.Key`, in step 18 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
-- throws NotImplementedException, only if `header.Key`, in step 18 (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
-- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step 46 (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
-- throws ApplicationException, only if `values.Length > 1`, in step 50 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws HttpException, only if `response.Headers.ContentType != null && response.Headers.ContentType.Contains("text/html")`, in step `d60c0ace` (`src/NzbDrone.Common/Http/HttpClient.cs:290`)
+- throws WebException, only if `autoRedirectChain.Count > MaxRedirects`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:85`)
+- throws TooManyRequestsException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:115`)
+- throws HttpException, only if `(int)response.StatusCode == 429`, in step `6bd8348b` (`src/NzbDrone.Common/Http/HttpClient.cs:119`)
+- throws WebException, only if `(Exception ex)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:124`)
+- throws WebException, only if `(OperationCanceledException ex) when (cts.IsCancellationRequested)`, in step `c3c6455e` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:135`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:214`)
+- throws NotImplementedException, only if `header.Key`, in step `ad58bac0` (`src/NzbDrone.Common/Http/Dispatchers/ManagedHttpDispatcher.cs:225`)
+- throws CloudFlareCaptchaException, only if `response.StatusCode == HttpStatusCode.Forbidden && response.Content.Contains(_cloudFlareChallengeScript)`, in step `3ff77eab` (`src/NzbDrone.Core/Http/CloudFlare/CloudFlareHttpInterceptor.cs:31`)
+- throws ApplicationException, only if `values.Length > 1`, in step `17bdfe4b` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Scenarios
 

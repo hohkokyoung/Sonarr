@@ -16,7 +16,7 @@
   "handled": [
     {
       "ref": "267d55c04896",
-      "step": 1
+      "step": "a0e0e7fe"
     }
   ],
   "home": "src/NzbDrone.Core/Download/Clients/rTorrent",
@@ -26,19 +26,19 @@
   "links": [
     {
       "ref": "2055f6be0f8f",
-      "step": 2
+      "step": "8ac72684"
     },
     {
       "ref": "b888e23fe537",
-      "step": 3
+      "step": "d0d51d77"
     },
     {
       "ref": "25bb312a63f3",
-      "step": 7
+      "step": "2c560aa2"
     },
     {
       "ref": "e7294fbc3be7",
-      "step": 12
+      "step": "8ba79c15"
     }
   ],
   "name": "RTorrentProxy.HasHashTorrent",
@@ -65,68 +65,68 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a0e0e7fe",
       "ref": "c1c87772fb04"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "a0e0e7fe",
+      "id": "8ac72684",
       "ref": "d71432baf60c"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "a0e0e7fe",
+      "id": "d0d51d77",
       "ref": "cc6b7eb3d5e9"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "a0e0e7fe",
+      "id": "f84a7539",
       "ref": "1115b09a2ea2"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "f84a7539",
+      "id": "133cbf56",
       "ref": "5c56abbd63db"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "133cbf56",
+      "id": "22b636b2",
       "ref": "3618c2a8e629"
     },
     {
-      "from": 1,
-      "n": 7,
+      "from": "a0e0e7fe",
+      "id": "2c560aa2",
       "ref": "4bfcf1e96ee9"
     },
     {
-      "from": 1,
-      "n": 8,
+      "from": "a0e0e7fe",
+      "id": "91395662",
       "ref": "9d4ab4e5e733"
     },
     {
-      "n": 9,
+      "id": "dac1ebbd",
       "ref": "ebfeae0887fc"
     },
     {
-      "from": 9,
-      "n": 10,
+      "from": "dac1ebbd",
+      "id": "16683e41",
       "ref": "ac97ae17090c"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "16683e41",
+      "id": "be965642",
       "ref": "791782b327d1"
     },
     {
-      "n": 12,
+      "id": "8ba79c15",
       "ref": "7a670b0103aa"
     }
   ],
   "unknowns": [
     {
       "ref": "1fd525a745fe",
-      "step": 8
+      "step": "91395662"
     }
   ],
-  "version": 8
+  "version": 9
 }

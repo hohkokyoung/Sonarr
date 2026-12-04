@@ -18,7 +18,7 @@
   "handled": [
     {
       "ref": "5621af6d76e4",
-      "step": 9
+      "step": "fdda26f0"
     }
   ],
   "home": "src/NzbDrone.Core/DataAugmentation/Xem",
@@ -28,19 +28,19 @@
   "links": [
     {
       "ref": "ac3baebc8479",
-      "step": 4
+      "step": "cd1ce5b3"
     },
     {
       "ref": "d1ff7737e23a",
-      "step": 5
+      "step": "e0d5901a"
     },
     {
       "ref": "b5c42b423e75",
-      "step": 6
+      "step": "e8b19222"
     },
     {
       "ref": "8faeebe6687e",
-      "step": 7
+      "step": "901e25a0"
     }
   ],
   "name": "XemService.Handle on NzbDrone.Core.Tv.Events.SeriesRefreshStartingEvent",
@@ -69,76 +69,76 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "00b9a65b",
       "ref": "01013bf35e72"
     },
     {
-      "n": 2,
+      "id": "6d35eb3d",
       "ref": "433a0f30e647"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "6d35eb3d",
+      "id": "78d0b0e7",
       "ref": "b8478ea1c97f"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "78d0b0e7",
+      "id": "cd1ce5b3",
       "ref": "f14e525b3649"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "78d0b0e7",
+      "id": "e0d5901a",
       "ref": "184a15cc1a1e"
     },
     {
-      "from": 3,
-      "n": 6,
+      "from": "78d0b0e7",
+      "id": "e8b19222",
       "ref": "9c17efe87da2"
     },
     {
-      "from": 3,
-      "n": 7,
+      "from": "78d0b0e7",
+      "id": "901e25a0",
       "ref": "e082b8f4823f"
     },
     {
-      "from": 3,
-      "n": 8,
+      "from": "78d0b0e7",
+      "id": "171de48b",
       "ref": "12e105115c22"
     },
     {
-      "from": 3,
-      "n": 9,
+      "from": "78d0b0e7",
+      "id": "fdda26f0",
       "ref": "7215e6d042f0"
     },
     {
-      "from": 2,
-      "n": 10,
+      "from": "6d35eb3d",
+      "id": "b91e3029",
       "ref": "8e28dcef0120"
     },
     {
-      "from": 10,
-      "n": 11,
+      "from": "b91e3029",
+      "id": "f02acf7f",
       "ref": "a62b863a3dbc"
     },
     {
-      "from": 2,
-      "n": 12,
+      "from": "6d35eb3d",
+      "id": "219faa01",
       "ref": "05143a27866a",
-      "sameAs": 11
+      "sameAs": "f02acf7f"
     },
     {
-      "from": 2,
-      "n": 13,
+      "from": "6d35eb3d",
+      "id": "bbd6f5d8",
       "ref": "671eb36b69a3",
-      "sameAs": 11
+      "sameAs": "f02acf7f"
     }
   ],
   "unknowns": [
     {
       "ref": "d4c5f9e61b4d",
-      "step": 8
+      "step": "171de48b"
     }
   ],
-  "version": 8
+  "version": 9
 }

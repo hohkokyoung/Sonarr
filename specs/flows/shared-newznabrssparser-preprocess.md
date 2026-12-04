@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:53`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–13 in [`part-297e3698bd79`](pieces/part-297e3698bd79.md); each part lists their guesses and links too
+- **Shared steps:** under `698e1087` in [`part-731c8092`](pieces/part-731c8092.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -19,22 +19,22 @@
 
 ## Steps
 
-- 1. calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
+- `0f6f666f` calls RssParser.PreProcess, only if `indexerResponse.HttpResponse.HasHttpError &&
                 (indexerResponse.HttpResponse.Headers.ContentType == null || !indexerResponse.HttpResponse.Headers.ContentType.Contains("xml"))` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:58`)
-- 2. calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
-  - steps 3–13: the same in other flows, written once in [`part-297e3698bd79`](pieces/part-297e3698bd79.md), where step 1 is step 3 here
-- 14. calls NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
+- `698e1087` calls RssParser.LoadXmlDocument (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:61`)
+  - the steps under `698e1087` are the same in other flows, written once in [`part-731c8092`](pieces/part-731c8092.md)
+- `42da230a` calls NewznabRssParser.CheckError (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:63`)
 
 ## Early exits
 
-- throws IndexerException, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
+- throws IndexerException, only if `indexerResponse.HttpResponse.StatusCode != HttpStatusCode.OK && !indexerResponse.HttpResponse.HasHttpServerError`, in step `0f6f666f` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`)
 - throws IndexerException, only if `indexerResponse.HttpResponse.Headers.ContentType != null && indexerResponse.HttpResponse.Headers.ContentType.Contains("text/html") &&
-                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
-- throws an exception, only if `(XmlException ex)`, in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
-- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step 14 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`)
-- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && (errorMessage == "Missing parameter" || errorMessage.Contains("apikey"))`, in step 14 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`)
-- throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"`, in step 14 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`)
-- throws NewznabException, only if `errorMessage == "Request limit reached"`, in step 14 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`)
+                indexerResponse.HttpRequest.Headers.Accept != null && !indexerResponse.HttpRequest.Headers.Accept.Contains("text/html")`, in step `0f6f666f` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`)
+- throws an exception, only if `(XmlException ex)`, in step `698e1087` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`)
+- throws ApiKeyException, only if `code >= 100 && code <= 199`, in step `42da230a` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:37`)
+- throws ApiKeyException, only if `!indexerResponse.Request.Url.FullUri.Contains("apikey=") && (errorMessage == "Missing parameter" || errorMessage.Contains("apikey"))`, in step `42da230a` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:42`)
+- throws RequestLimitReachedException, only if `errorMessage == "Request limit reached"`, in step `42da230a` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:47`)
+- throws NewznabException, only if `errorMessage == "Request limit reached"`, in step `42da230a` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:50`)
 
 ## Scenarios
 

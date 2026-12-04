@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "4b6db22cbe6f",
-      "step": 1
+      "step": "58cacefd"
     },
     {
       "ref": "c92034e5924d",
-      "step": 2
+      "step": "b19d71f6"
     },
     {
       "ref": "11fafbabdf79",
-      "step": 4
+      "step": "bc3ab911"
     },
     {
       "ref": "df67b3f32be2",
-      "step": 5
+      "step": "d193a01f"
     }
   ],
   "name": "QBittorrentProxyV2.GetConfig",
@@ -56,28 +56,28 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "58cacefd",
       "ref": "3d7bac105d19"
     },
     {
-      "n": 2,
+      "id": "b19d71f6",
       "ref": "a0455ac9cb4b"
     },
     {
-      "n": 3,
+      "id": "c331f31d",
       "ref": "205132672218"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "c331f31d",
+      "id": "bc3ab911",
       "ref": "790674a44448"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "c331f31d",
+      "id": "d193a01f",
       "ref": "067540d87d8e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

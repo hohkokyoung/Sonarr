@@ -10,23 +10,23 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: CaseInsensitiveTermMatcher.IsMatch, RegexTermMatcher.IsMatch; which one runs depends on the ITermMatcher the call is made on at run time
-  - step 7: calls CaseInsensitiveTermMatcher.IsMatch
-  - step 8: calls RegexTermMatcher.IsMatch
+  - step `0e44ff10`: calls CaseInsensitiveTermMatcher.IsMatch
+  - step `90fbbed1`: calls RegexTermMatcher.IsMatch
 
 ## Steps
 
-- 1. calls TermMatcherService.GetMatcher (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:24`)
-  - 2. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
-  - 3. calls TermMatcherService.CreateMatcherInternal, only if `_matcherCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
-    - 4. calls PerlRegexFactory.TryCreateRegex (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:39`)
-      - 5. calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
-        - 6. calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
-- 7. calls CaseInsensitiveTermMatcher.IsMatch 🟡 (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:24`)
-- 8. calls RegexTermMatcher.IsMatch 🟡 (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:24`)
+- `43e31806` calls TermMatcherService.GetMatcher (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:24`)
+  - `8d8c71a6` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
+  - `23e42344` calls TermMatcherService.CreateMatcherInternal, only if `_matcherCache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:34`)
+    - `289b690e` calls PerlRegexFactory.TryCreateRegex (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:39`)
+      - `7533e86e` calls PerlRegexFactory.CreateRegex, only if `!match.Success` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:20`)
+        - `1d7f6872` calls PerlRegexFactory.GetOptions (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:26`)
+- `0e44ff10` calls CaseInsensitiveTermMatcher.IsMatch 🟡 (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:24`)
+- `90fbbed1` calls RegexTermMatcher.IsMatch 🟡 (`src/NzbDrone.Core/Profiles/Releases/TermMatcherService.cs:24`)
 
 ## Early exits
 
-- throws ArgumentException, only if `modifier`, in step 6 (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
+- throws ArgumentException, only if `modifier`, in step `1d7f6872` (`src/NzbDrone.Core/Profiles/Releases/PerlRegexFactory.cs:61`)
 
 ## Scenarios
 

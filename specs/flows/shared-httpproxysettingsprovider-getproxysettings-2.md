@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:22`)
-- 2. calls HttpProxySettingsProvider.ShouldProxyBeBypassed, only if `proxySettings == null` is false (an earlier guard) (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:28`)
-  - 3. calls HttpProxySettingsProvider.IsBypassedByIpAddressRange (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:57`)
-    - 4. calls IPAddressRange.TryParse in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:63`)
-    - 5. calls IPAddressRange.Contains in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:65`)
+- `41759fb6` calls HttpProxySettingsProvider.GetProxySettings (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:22`)
+- `c0742e80` calls HttpProxySettingsProvider.ShouldProxyBeBypassed, only if `proxySettings == null` is false (an earlier guard) (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:28`)
+  - `528fae85` calls HttpProxySettingsProvider.IsBypassedByIpAddressRange (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:57`)
+    - `47b4d0d6` calls IPAddressRange.TryParse in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:63`)
+    - `99c3ccab` calls IPAddressRange.Contains in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:65`)
 
 ## Scenarios
 

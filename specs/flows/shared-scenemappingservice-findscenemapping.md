@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:95`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–26 in [`part-41295a20ad03`](pieces/part-41295a20ad03.md); each part lists their guesses and links too
+- **Shared steps:** under `522f1cb7` in [`part-c9b8d41f`](pieces/part-c9b8d41f.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,15 +14,15 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:97`)
-- 2. calls SceneMappingService.FindMappings, only if `seriesTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:102`)
-  - steps 3–26: the same in other flows, written once in [`part-41295a20ad03`](pieces/part-41295a20ad03.md), where step 1 is step 3 here
-- 27. calls SceneMappingService.FilterSceneMappings, only if `mappings == null` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:109`)
+- `09bd3954` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:97`)
+- `522f1cb7` calls SceneMappingService.FindMappings, only if `seriesTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:102`)
+  - the steps under `522f1cb7` are the same in other flows, written once in [`part-c9b8d41f`](pieces/part-c9b8d41f.md)
+- `5fa290fe` calls SceneMappingService.FilterSceneMappings, only if `mappings == null` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:109`)
 
 ## Early exits
 
 - throws InvalidSceneMappingException, only if `distinctMappings.Count == 1` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`)
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 12 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

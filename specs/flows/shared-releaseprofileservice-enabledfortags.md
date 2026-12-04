@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls ReleaseProfileService.AllForTags (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:53`)
-  - 2. reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:48`)
-- 3. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:55`)
+- `7b41829e` calls ReleaseProfileService.AllForTags (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:53`)
+  - `e108b176` reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:48`)
+- `c96a95ac` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:55`)
 
 ## Scenarios
 

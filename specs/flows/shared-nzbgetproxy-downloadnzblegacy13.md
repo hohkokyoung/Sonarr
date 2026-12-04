@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:81`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–11 in [`part-8f347f917d66`](pieces/part-8f347f917d66.md); each part lists their guesses and links too
+- **Shared steps:** under `6d06f01e` in [`part-eabe4762-d75645`](pieces/part-eabe4762-d75645.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 9: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
 
 ## Checks
 
@@ -19,19 +19,19 @@
 
 ## Steps
 
-- 1. calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:83`)
-  - steps 2–11: the same in other flows, written once in [`part-8f347f917d66`](pieces/part-8f347f917d66.md), where step 1 is step 2 here
-- 12. calls NzbgetProxy.GetQueue, only if `response <= 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:89`)
-  - 13. calls NzbgetProxy.ProcessRequest — as in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:141`)
-- 14. calls NzbgetProxy.EditQueue, only if `item == null` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:98`)
-  - 15. calls NzbgetProxy.ProcessRequest — as in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:223`)
+- `6d06f01e` calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:83`)
+  - the steps under `6d06f01e` are the same in other flows, written once in [`part-eabe4762-d75645`](pieces/part-eabe4762-d75645.md)
+- `0337c668` calls NzbgetProxy.GetQueue, only if `response <= 0` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:89`)
+  - `d2723876` calls NzbgetProxy.ProcessRequest — as in step `6d06f01e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:141`)
+- `33e50bac` calls NzbgetProxy.EditQueue, only if `item == null` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:98`)
+  - `36788677` calls NzbgetProxy.ProcessRequest — as in step `6d06f01e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:223`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`)
-- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`)
-- throws DownloadClientException, only if `result.Error != null`, in step 1 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
+- throws DownloadClientAuthenticationException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `6d06f01e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`)
+- throws DownloadClientException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `6d06f01e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `6d06f01e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`)
+- throws DownloadClientException, only if `result.Error != null`, in step `6d06f01e` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
 
 ## Scenarios
 

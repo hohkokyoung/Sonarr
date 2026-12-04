@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
+- ❓ step `82dee28c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
 
 ## Checks
 
@@ -17,25 +17,25 @@
 
 ## Steps
 
-- 1. calls GotifyMessage.SetImage, only if `poster != null` (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:154`)
-- 2. calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var link in Settings.MetadataLinks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:169`)
-- 3. calls GotifyMessage.SetClickUrl, only if `link == Settings.PreferredMetadataLink` (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:197`)
-- 4. calls GotifyMessage.SetContentType (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:204`)
-- 5. calls GotifyProxy.SendNotification (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:206`)
-  - 6. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
-  - 7. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
-  - 8. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
-  - 9. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
-  - 10. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:33`)
-  - 11. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:34`)
-  - 12. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:34`)
-  - 13. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
-  - 14. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
+- `3b611c62` calls GotifyMessage.SetImage, only if `poster != null` (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:154`)
+- `e5ba5b7b` calls StringExtensions.IsNotNullOrWhiteSpace, only if `foreach (var link in Settings.MetadataLinks)` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:169`)
+- `94b9fbd1` calls GotifyMessage.SetClickUrl, only if `link == Settings.PreferredMetadataLink` (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:197`)
+- `fd58a1f0` calls GotifyMessage.SetContentType (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:204`)
+- `e13bcc1c` calls GotifyProxy.SendNotification (`src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:206`)
+  - `eebd6be3` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
+  - `b519c1ff` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
+  - `cd5fa53c` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
+  - `25c84284` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:25`)
+  - `6d949788` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:33`)
+  - `c0018c3b` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:34`)
+  - `7500e9ef` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:34`)
+  - `5fbfdce0` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
+  - `82dee28c` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
 
 ## Early exits
 
-- throws GotifyException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 5 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`)
-- throws GotifyException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step 5 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`)
+- throws GotifyException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `e13bcc1c` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`)
+- throws GotifyException, only if `ex.Response.StatusCode == HttpStatusCode.Unauthorized`, in step `e13bcc1c` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`)
 
 ## Scenarios
 

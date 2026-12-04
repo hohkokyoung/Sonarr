@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "e7f5704cc3b2",
-      "step": 1
+      "step": "65f8dbe0"
     }
   ],
   "name": "ProviderControllerBase.Handle on NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "65f8dbe0",
       "ref": "81acb2e56559"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

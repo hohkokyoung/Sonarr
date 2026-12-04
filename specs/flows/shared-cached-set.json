@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "da2060feabd7",
-      "step": 1
+      "step": "e8346c80"
     },
     {
       "ref": "4e080547e5ec",
-      "step": 2
+      "step": "d4ebc227"
     }
   ],
   "name": "Cached.Set",
@@ -48,14 +48,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e8346c80",
       "ref": "fb038a32a1ee"
     },
     {
-      "n": 2,
+      "id": "d4ebc227",
       "ref": "52a56ef9e631"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

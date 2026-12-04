@@ -7,12 +7,12 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Wanted/Missing/Missing.tsx:363)
-- **Shared steps:** 4–101 in [`part-1a382060a396`](pieces/part-1a382060a396.md); each part lists their guesses and links too
+- **Shared steps:** under `496bdad2` in [`part-a40870f5`](pieces/part-a40870f5.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
-- 🟡 step 3: calls useMissing: calls a value taken from useMissing's result; what it runs isn't known, so useMissing stands for it
+- 🟡 step `34cf4278`: calls useExecuteCommand: calls a value taken from useExecuteCommand's result; what it runs isn't known, so useExecuteCommand stands for it
+- 🟡 step `496bdad2`: calls useMissing: calls a value taken from useMissing's result; what it runs isn't known, so useMissing stands for it
 
 ## Checks
 
@@ -23,16 +23,16 @@
 
 ## Steps
 
-- 1. calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/Wanted/Missing/Missing.tsx:145`)
-- 2. calls toWantedSearchCommandBody (`frontend/src/Wanted/Missing/Missing.tsx:146`)
-- 3. calls useMissing 🟡 (`frontend/src/Wanted/Missing/Missing.tsx:151`)
-  - steps 4–101: the same in other flows, written once in [`part-1a382060a396`](pieces/part-1a382060a396.md), where step 1 is step 4 here
+- `34cf4278` calls useExecuteCommand 🟡 — ends: hub, useExecuteCommand: shared code used by 62 places (`frontend/src/Wanted/Missing/Missing.tsx:145`)
+- `914185b2` calls toWantedSearchCommandBody (`frontend/src/Wanted/Missing/Missing.tsx:146`)
+- `496bdad2` calls useMissing 🟡 (`frontend/src/Wanted/Missing/Missing.tsx:151`)
+  - the steps under `496bdad2` are the same in other flows, written once in [`part-a40870f5`](pieces/part-a40870f5.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 19 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

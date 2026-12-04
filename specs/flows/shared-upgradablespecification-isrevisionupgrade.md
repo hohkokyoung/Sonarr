@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
+- `0db26b80` calls Revision.CompareTo (`src/NzbDrone.Core/DecisionEngine/Specifications/UpgradableSpecification.cs:172`)
 
 ## Scenarios
 

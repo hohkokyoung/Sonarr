@@ -10,14 +10,14 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: ProviderFactory.GetDefaultDefinitions, IndexerFactory.GetDefaultDefinitions; which one runs depends on the ProviderFactory the call is made on at run time
-  - step 1: runs ProviderFactory.GetDefaultDefinitions
-  - step 2: runs IndexerFactory.GetDefaultDefinitions
+  - step `560088ee`: runs ProviderFactory.GetDefaultDefinitions
+  - step `fda99412`: runs IndexerFactory.GetDefaultDefinitions
 
 ## Steps
 
-- 1. runs ProviderFactory.GetDefaultDefinitions 🟡 — goes back to the start (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:42`)
-- 2. runs IndexerFactory.GetDefaultDefinitions 🟡 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:45`)
-  - 3. calls ProviderFactory.GetDefaultDefinitions — goes back to the start (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
+- `560088ee` runs ProviderFactory.GetDefaultDefinitions 🟡 — goes back to the start (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:42`)
+- `fda99412` runs IndexerFactory.GetDefaultDefinitions 🟡 (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:45`)
+  - `75559e75` calls ProviderFactory.GetDefaultDefinitions — goes back to the start (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:47`)
 
 ## Scenarios
 

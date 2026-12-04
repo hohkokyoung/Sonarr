@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "ad2df7bc7b78",
-      "step": 1
+      "step": "80ac224b"
     },
     {
       "ref": "8ab742fb0c73",
-      "step": 2
+      "step": "91755c60"
     },
     {
       "ref": "dd8f5a3812e6",
-      "step": 4
+      "step": "ff49c3c0"
     },
     {
       "ref": "2445ba2d77cb",
-      "step": 6
+      "step": "624e3c1b"
     }
   ],
   "name": "ReleaseController.AddHistory",
@@ -56,48 +56,48 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "80ac224b",
       "ref": "31fb7cd297f6"
     },
     {
-      "n": 2,
+      "id": "91755c60",
       "ref": "2925ea5a6ec2"
     },
     {
-      "n": 3,
+      "id": "6081d951",
       "ref": "0900a684e642"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "6081d951",
+      "id": "ff49c3c0",
       "ref": "2997c20291fc"
     },
     {
-      "from": 3,
-      "n": 5,
+      "from": "6081d951",
+      "id": "f1186fc8",
       "ref": "bec2c2023e72"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "f1186fc8",
+      "id": "624e3c1b",
       "ref": "446cffeb7a05"
     },
     {
-      "n": 7,
+      "id": "08fecfdf",
       "ref": "67773c042c48",
-      "sameAs": 3
+      "sameAs": "6081d951"
     },
     {
-      "n": 8,
+      "id": "10b9e766",
       "ref": "d8764fcbbfb2"
     },
     {
-      "from": 8,
-      "n": 9,
+      "from": "10b9e766",
+      "id": "bc89e6ab",
       "ref": "9d87617ce429",
-      "sameAs": 5
+      "sameAs": "f1186fc8"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

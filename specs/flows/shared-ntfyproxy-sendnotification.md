@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 18: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148`)
+- ❓ step `0d9562dd`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148`)
 
 ## Checks
 
@@ -17,33 +17,33 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:39`)
-- 2. calls NtfyProxy.BuildTopicRequest, only if `foreach (var topic in settings.Topics)` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:43`)
-  - 3. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:66`)
-- 4. calls NtfyProxy.SendNotification, only if `foreach (var topic in settings.Topics)` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:47`)
-  - 5. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:117`)
-  - 6. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:118`)
-  - 7. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:119`)
-  - 8. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:120`)
-  - 9. calls StringExtensions.Join, only if `settings.Tags.Any()` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:124`)
-  - 10. calls HttpRequestBuilder.AddQueryParam, only if `settings.Tags.Any()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:124`)
-  - 11. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:127`)
-  - 12. calls HttpRequestBuilder.AddQueryParam, only if `!settings.ClickUrl.IsNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:129`)
-  - 13. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:132`)
-  - 14. calls StringExtensions.IsNullOrWhiteSpace, only if `!settings.AccessToken.IsNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:136`)
-  - 15. calls StringExtensions.IsNullOrWhiteSpace, only if `!settings.AccessToken.IsNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:136`)
-  - 16. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:146`)
-  - 17. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148`)
-  - 18. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148`)
+- `447a80e0` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:39`)
+- `4177b2ff` calls NtfyProxy.BuildTopicRequest, only if `foreach (var topic in settings.Topics)` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:43`)
+  - `50495d4f` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:66`)
+- `b1d77f7b` calls NtfyProxy.SendNotification, only if `foreach (var topic in settings.Topics)` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:47`)
+  - `413662f0` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:117`)
+  - `3ef0f2a3` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:118`)
+  - `1ea2af93` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:119`)
+  - `004b2c93` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:120`)
+  - `650bd36b` calls StringExtensions.Join, only if `settings.Tags.Any()` — ends: hub, StringExtensions.Join: shared code used by 16 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:124`)
+  - `9685f077` calls HttpRequestBuilder.AddQueryParam, only if `settings.Tags.Any()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:124`)
+  - `8dac97c7` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:127`)
+  - `604963db` calls HttpRequestBuilder.AddQueryParam, only if `!settings.ClickUrl.IsNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:129`)
+  - `ee9df7f6` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:132`)
+  - `be31635b` calls StringExtensions.IsNullOrWhiteSpace, only if `!settings.AccessToken.IsNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:136`)
+  - `cf179832` calls StringExtensions.IsNullOrWhiteSpace, only if `!settings.AccessToken.IsNullOrWhiteSpace()` is false — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:136`)
+  - `de19ef8a` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:146`)
+  - `1170c7dc` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148`)
+  - `0d9562dd` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:148`)
 
 ## Early exits
 
 - throws NtfyException, only if `error` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:58`)
-- throws an exception ❓, only if `ex.Response.StatusCode is HttpStatusCode.Unauthorized or HttpStatusCode.Forbidden`, in step 4 (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:155`); can't tell whether the catch at `src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:49` takes it: the error's type isn't known
+- throws an exception ❓, only if `ex.Response.StatusCode is HttpStatusCode.Unauthorized or HttpStatusCode.Forbidden`, in step `b1d77f7b` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:155`); can't tell whether the catch at `src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:49` takes it: the error's type isn't known
 
 ## Handled errors
 
-- throws NtfyException, in step 4 (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:158`), caught by `src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:49`
+- throws NtfyException, in step `b1d77f7b` (`src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:158`), caught by `src/NzbDrone.Core/Notifications/Ntfy/NtfyProxy.cs:49`
 
 ## Scenarios
 

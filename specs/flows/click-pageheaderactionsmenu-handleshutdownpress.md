@@ -10,22 +10,22 @@
 
 ## Guesses
 
-- 🟡 step 1: calls useShutdown: calls a value taken from useShutdown's result; what it runs isn't known, so useShutdown stands for it
+- 🟡 step `646ba577`: calls useShutdown: calls a value taken from useShutdown's result; what it runs isn't known, so useShutdown stands for it
 - 🟡 4 guesses, each because: handlers found by the event's type
-  - step 5: Sends ApplicationShutdownRequested, handled by DatabaseTarget.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
-  - step 5: Sends ApplicationShutdownRequested, handled by Scheduler.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
-  - step 5: Sends ApplicationShutdownRequested, handled by CommandExecutor.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
-  - step 5: Sends ApplicationShutdownRequested, handled by AppLifetime.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by DatabaseTarget.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by Scheduler.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by CommandExecutor.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
+  - step `bc401ee6`: Sends ApplicationShutdownRequested, handled by AppLifetime.Handle (src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33)
 
 ## Steps
 
-- 1. calls useShutdown 🟡 (`frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:32`)
-  - 2. calls POST {base}/api/v5/system/shutdown, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/useSystem.ts:26`)
-    - 3. runs SystemController.Shutdown (`src/Sonarr.Api.V5/System/SystemController.cs:116`)
-      - 4. calls LifecycleService.Shutdown (`src/Sonarr.Api.V5/System/SystemController.cs:118`)
-        - 5. sends ApplicationShutdownRequested — ends: message, ApplicationShutdownRequested (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
-        - 6. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
-      - 7. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/SystemController.cs:120`)
+- `646ba577` calls useShutdown 🟡 (`frontend/src/Components/Page/Header/PageHeaderActionsMenu.tsx:32`)
+  - `563765d7` calls POST {base}/api/v5/system/shutdown, only when the mutation is started (`mutate(…)` is called) (`frontend/src/System/useSystem.ts:26`)
+    - `2622efd8` runs SystemController.Shutdown (`src/Sonarr.Api.V5/System/SystemController.cs:116`)
+      - `a00cc1e4` calls LifecycleService.Shutdown (`src/Sonarr.Api.V5/System/SystemController.cs:118`)
+        - `bc401ee6` sends ApplicationShutdownRequested — ends: message, ApplicationShutdownRequested (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
+        - `16bfd41e` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Lifecycle/LifecycleService.cs:33`)
+      - `1c1e6a5f` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/System/SystemController.cs:120`)
 
 ## Scenarios
 

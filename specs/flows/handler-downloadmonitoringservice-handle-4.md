@@ -11,15 +11,15 @@
 ## Guesses
 
 - 🟡 2 guesses, each because: handlers found by the event's type
-  - step 3: Sends TrackedDownloadRefreshedEvent, handled by ObsoleteQueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209)
-  - step 3: Sends TrackedDownloadRefreshedEvent, handled by QueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209)
+  - step `6cb4c60c`: Sends TrackedDownloadRefreshedEvent, handled by ObsoleteQueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209)
+  - step `6cb4c60c`: Sends TrackedDownloadRefreshedEvent, handled by QueueService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209)
 
 ## Steps
 
-- 1. calls DownloadMonitoringService.DownloadIsTrackable (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:207`)
-- 2. calls TrackedDownloadService.GetTrackedDownloads (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:207`)
-- 3. sends TrackedDownloadRefreshedEvent — ends: message, TrackedDownloadRefreshedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209`)
-- 4. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209`)
+- `9311482c` calls DownloadMonitoringService.DownloadIsTrackable (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:207`)
+- `825fbb38` calls TrackedDownloadService.GetTrackedDownloads (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:207`)
+- `6cb4c60c` sends TrackedDownloadRefreshedEvent — ends: message, TrackedDownloadRefreshedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209`)
+- `a4172c42` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/DownloadMonitoringService.cs:209`)
 
 ## Scenarios
 

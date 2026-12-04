@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
-- 2. calls SimklUserRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
-  - 3. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:30`)
+- `ec79c1ab` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
+- `3e407c27` calls SimklUserRequestGenerator.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:17`)
+  - `ee7dcc76` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Simkl/User/SimklUserRequestGenerator.cs:30`)
 
 ## Scenarios
 

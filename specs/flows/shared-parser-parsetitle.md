@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Parser/Parser.cs:721`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 11–35 in [`part-251da4d69692`](pieces/part-251da4d69692.md); each part lists their guesses and links too
+- **Shared steps:** under `e2bd2836` in [`part-7a338745`](pieces/part-7a338745.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -16,65 +16,65 @@
 
 ## Steps
 
-- 1. calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:725`)
-  - 2. calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
-- 3. calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:734`)
-- 4. calls FileExtensions.RemoveFileExtension, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:742`)
-- 5. calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` (`src/NzbDrone.Core/Parser/Parser.cs:748`)
-- 6. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:755`)
-- 7. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 6 (`src/NzbDrone.Core/Parser/Parser.cs:758`)
-- 8. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 6 (`src/NzbDrone.Core/Parser/Parser.cs:759`)
-- 9. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 6 (`src/NzbDrone.Core/Parser/Parser.cs:760`)
-- 10. calls QualityParser.ParseQualityName, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:764`)
-  - steps 11–35: the same in other flows, written once in [`part-251da4d69692`](pieces/part-251da4d69692.md), where step 1 is step 11 here
-- 36. calls Parser.ParseMatchCollection, only if `match.Count != 0` (`src/NzbDrone.Core/Parser/Parser.cs:796`)
-  - 37. calls RegexExtensions.EndIndex (`src/NzbDrone.Core/Parser/Parser.cs:1025`)
-  - 38. calls Parser.ParseNumber, only if `episodeCaptures.Any()` (`src/NzbDrone.Core/Parser/Parser.cs:1047`)
-    - 39. calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
-  - 40. calls Parser.ParseNumber, only if `episodeCaptures.Any()` — as in step 38 (`src/NzbDrone.Core/Parser/Parser.cs:1048`)
-  - 41. calls RegexExtensions.EndIndex, only if `first > last` is false (an earlier guard) — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1058`)
-  - 42. calls Parser.ParseDecimal, only if `absoluteEpisodeCaptures.Any()` (`src/NzbDrone.Core/Parser/Parser.cs:1073`)
-    - 43. calls Parser.ConvertToNumerals — as in step 39 (`src/NzbDrone.Core/Parser/Parser.cs:1359`)
-  - 44. calls Parser.ParseDecimal, only if `absoluteEpisodeCaptures.Any()` — as in step 42 (`src/NzbDrone.Core/Parser/Parser.cs:1074`)
-  - 45. calls RegexExtensions.EndIndex, only if `absoluteEpisodeCaptures.Count != 1` is false (an earlier guard) — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1091`)
-  - 46. calls RegexExtensions.EndIndex, only if `(first % 1) != 0 || (last % 1) != 0` is false — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1103`)
-  - 47. calls StringExtensions.IsNullOrWhiteSpace, only if `!episodeCaptures.Any() && !absoluteEpisodeCaptures.Any()` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:1111`)
-  - 48. calls StringExtensions.IsNotNullOrWhiteSpace, only if `!episodeCaptures.Any() && !absoluteEpisodeCaptures.Any()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/Parser.cs:1120`)
-  - 49. calls RegexExtensions.EndIndex, only if `int.TryParse(seasonCapture.Value, out var parsedSeason)` — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1150`)
-  - 50. calls StringExtensions.IsNullOrWhiteSpace, only if `airDate > DateTime.Now.AddDays(14).Date` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:1236`)
-  - 51. calls RegexExtensions.EndIndex, only if `airDate < new DateTime(1970, 1, 1) && matchCollection[0].Groups["titleyear"].Value.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1241`)
-  - 52. calls RegexExtensions.EndIndex, only if `airDate < new DateTime(1970, 1, 1) && matchCollection[0].Groups["titleyear"].Value.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1242`)
-  - 53. calls RegexExtensions.EndIndex, only if `airDate < new DateTime(1970, 1, 1) && matchCollection[0].Groups["titleyear"].Value.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 37 (`src/NzbDrone.Core/Parser/Parser.cs:1243`)
-  - 54. calls Parser.GetSeriesTitleInfo (`src/NzbDrone.Core/Parser/Parser.cs:1270`)
-- 55. calls StringExtensions.ContainsIgnoreCase, only if `result != null` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/Parser.cs:800`)
-- 56. calls LanguageParser.ParseLanguages, only if `result != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/Parser.cs:806`)
-- 57. calls QualityParser.ParseQuality, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:809`)
-  - 58. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/QualityParser.cs:72`)
-  - 59. calls QualityParser.ParseQualityName, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 10 (`src/NzbDrone.Core/Parser/QualityParser.cs:79`)
-  - 60. calls PathExtensions.ContainsInvalidPathChars, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:82`)
-    - 61. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
-  - 62. calls MediaFileExtensions.GetQualityForExtension, only if `result.Quality == Quality.Unknown && !name.ContainsInvalidPathChars()` — as in step 22 (`src/NzbDrone.Core/Parser/QualityParser.cs:86`)
-- 63. calls ReleaseGroupParser.ParseReleaseGroup, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:812`)
-  - 64. calls FileExtensions.RemoveFileExtension — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:31`)
-  - 65. calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` — as in step 5 (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:34`)
-  - 66. calls RegexReplace.Replace — as in step 6 (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:40`)
-  - 67. calls RegexReplace.Replace — as in step 6 (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:41`)
-  - 68. calls RegexReplace.Replace, only if `animeMatch.Success` is false (an earlier guard) — as in step 6 (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:50`)
-- 69. calls Parser.GetSubGroup, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:814`)
-- 70. calls StringExtensions.IsNullOrWhiteSpace, only if `result != null` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:815`)
-- 71. calls Parser.GetReleaseHash, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:822`)
-- 72. calls StringExtensions.IsNullOrWhiteSpace, only if `result != null` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:823`)
+- `c6beba3d` calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:725`)
+  - `dda6c041` calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
+- `26a8d1b6` calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:734`)
+- `6338d97c` calls FileExtensions.RemoveFileExtension, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:742`)
+- `7439edb1` calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` (`src/NzbDrone.Core/Parser/Parser.cs:748`)
+- `4bfc30c2` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:755`)
+- `d624c24a` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `4bfc30c2` (`src/NzbDrone.Core/Parser/Parser.cs:758`)
+- `84a3d4f0` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `4bfc30c2` (`src/NzbDrone.Core/Parser/Parser.cs:759`)
+- `81593d1d` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `4bfc30c2` (`src/NzbDrone.Core/Parser/Parser.cs:760`)
+- `e2bd2836` calls QualityParser.ParseQualityName, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:764`)
+  - the steps under `e2bd2836` are the same in other flows, written once in [`part-7a338745`](pieces/part-7a338745.md)
+- `7b48548c` calls Parser.ParseMatchCollection, only if `match.Count != 0` (`src/NzbDrone.Core/Parser/Parser.cs:796`)
+  - `0795efec` calls RegexExtensions.EndIndex (`src/NzbDrone.Core/Parser/Parser.cs:1025`)
+  - `645517c2` calls Parser.ParseNumber, only if `episodeCaptures.Any()` (`src/NzbDrone.Core/Parser/Parser.cs:1047`)
+    - `8cbde823` calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
+  - `fe294a11` calls Parser.ParseNumber, only if `episodeCaptures.Any()` — as in step `645517c2` (`src/NzbDrone.Core/Parser/Parser.cs:1048`)
+  - `9d6f0a52` calls RegexExtensions.EndIndex, only if `first > last` is false (an earlier guard) — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1058`)
+  - `bb8c3f4a` calls Parser.ParseDecimal, only if `absoluteEpisodeCaptures.Any()` (`src/NzbDrone.Core/Parser/Parser.cs:1073`)
+    - `48065260` calls Parser.ConvertToNumerals — as in step `8cbde823` (`src/NzbDrone.Core/Parser/Parser.cs:1359`)
+  - `48eb4125` calls Parser.ParseDecimal, only if `absoluteEpisodeCaptures.Any()` — as in step `bb8c3f4a` (`src/NzbDrone.Core/Parser/Parser.cs:1074`)
+  - `b88cd1a7` calls RegexExtensions.EndIndex, only if `absoluteEpisodeCaptures.Count != 1` is false (an earlier guard) — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1091`)
+  - `30627391` calls RegexExtensions.EndIndex, only if `(first % 1) != 0 || (last % 1) != 0` is false — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1103`)
+  - `d6cffcad` calls StringExtensions.IsNullOrWhiteSpace, only if `!episodeCaptures.Any() && !absoluteEpisodeCaptures.Any()` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:1111`)
+  - `5e86eaf6` calls StringExtensions.IsNotNullOrWhiteSpace, only if `!episodeCaptures.Any() && !absoluteEpisodeCaptures.Any()` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/Parser.cs:1120`)
+  - `5b9fb01b` calls RegexExtensions.EndIndex, only if `int.TryParse(seasonCapture.Value, out var parsedSeason)` — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1150`)
+  - `eb3ba89e` calls StringExtensions.IsNullOrWhiteSpace, only if `airDate > DateTime.Now.AddDays(14).Date` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:1236`)
+  - `9d499cb6` calls RegexExtensions.EndIndex, only if `airDate < new DateTime(1970, 1, 1) && matchCollection[0].Groups["titleyear"].Value.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1241`)
+  - `c7931696` calls RegexExtensions.EndIndex, only if `airDate < new DateTime(1970, 1, 1) && matchCollection[0].Groups["titleyear"].Value.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1242`)
+  - `aa9dade9` calls RegexExtensions.EndIndex, only if `airDate < new DateTime(1970, 1, 1) && matchCollection[0].Groups["titleyear"].Value.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `0795efec` (`src/NzbDrone.Core/Parser/Parser.cs:1243`)
+  - `9bd29d33` calls Parser.GetSeriesTitleInfo (`src/NzbDrone.Core/Parser/Parser.cs:1270`)
+- `d1697c05` calls StringExtensions.ContainsIgnoreCase, only if `result != null` — ends: hub, StringExtensions.ContainsIgnoreCase: shared code used by 13 places (`src/NzbDrone.Core/Parser/Parser.cs:800`)
+- `829f9df9` calls LanguageParser.ParseLanguages, only if `result != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/Parser.cs:806`)
+- `50d3d708` calls QualityParser.ParseQuality, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:809`)
+  - `3d5d7a8d` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/QualityParser.cs:72`)
+  - `59d33ec0` calls QualityParser.ParseQualityName, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `e2bd2836` (`src/NzbDrone.Core/Parser/QualityParser.cs:79`)
+  - `a200ab1f` calls PathExtensions.ContainsInvalidPathChars, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:82`)
+    - `b66be8f6` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
+  - `62db178c` calls MediaFileExtensions.GetQualityForExtension, only if `result.Quality == Quality.Unknown && !name.ContainsInvalidPathChars()` — as in step `8f5c5179` (`src/NzbDrone.Core/Parser/QualityParser.cs:86`)
+- `6bc55984` calls ReleaseGroupParser.ParseReleaseGroup, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:812`)
+  - `6aa49089` calls FileExtensions.RemoveFileExtension — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:31`)
+  - `ee462857` calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PreSubstitutionRegex)` — as in step `7439edb1` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:34`)
+  - `e2a3a74c` calls RegexReplace.Replace — as in step `4bfc30c2` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:40`)
+  - `df70b62e` calls RegexReplace.Replace — as in step `4bfc30c2` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:41`)
+  - `bb858969` calls RegexReplace.Replace, only if `animeMatch.Success` is false (an earlier guard) — as in step `4bfc30c2` (`src/NzbDrone.Core/Parser/ReleaseGroupParser.cs:50`)
+- `e4cad99b` calls Parser.GetSubGroup, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:814`)
+- `a137f983` calls StringExtensions.IsNullOrWhiteSpace, only if `result != null` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:815`)
+- `887385cf` calls Parser.GetReleaseHash, only if `result != null` (`src/NzbDrone.Core/Parser/Parser.cs:822`)
+- `c74a27e0` calls StringExtensions.IsNullOrWhiteSpace, only if `result != null` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/Parser.cs:823`)
 
 ## Handled errors
 
-- throws InvalidDateException, in step 36 (`src/NzbDrone.Core/Parser/Parser.cs:1186`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
-- throws InvalidDateException, in step 36 (`src/NzbDrone.Core/Parser/Parser.cs:1203`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
-- throws InvalidDateException, in step 36 (`src/NzbDrone.Core/Parser/Parser.cs:1226`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
-- throws InvalidDateException, in step 36 (`src/NzbDrone.Core/Parser/Parser.cs:1232`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
-- throws InvalidDateException, in step 36 (`src/NzbDrone.Core/Parser/Parser.cs:1238`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
-- throws FormatException, in step 38 (`src/NzbDrone.Core/Parser/Parser.cs:1354`), caught by `src/NzbDrone.Core/Parser/Parser.cs:839`
-- throws FormatException, in step 42 (`src/NzbDrone.Core/Parser/Parser.cs:1366`), caught by `src/NzbDrone.Core/Parser/Parser.cs:839`
-- throws ArgumentNullException, in step 60 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`), caught by `src/NzbDrone.Core/Parser/Parser.cs:839`
+- throws InvalidDateException, in step `7b48548c` (`src/NzbDrone.Core/Parser/Parser.cs:1186`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
+- throws InvalidDateException, in step `7b48548c` (`src/NzbDrone.Core/Parser/Parser.cs:1203`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
+- throws InvalidDateException, in step `7b48548c` (`src/NzbDrone.Core/Parser/Parser.cs:1226`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
+- throws InvalidDateException, in step `7b48548c` (`src/NzbDrone.Core/Parser/Parser.cs:1232`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
+- throws InvalidDateException, in step `7b48548c` (`src/NzbDrone.Core/Parser/Parser.cs:1238`), caught by `src/NzbDrone.Core/Parser/Parser.cs:831`
+- throws FormatException, in step `645517c2` (`src/NzbDrone.Core/Parser/Parser.cs:1354`), caught by `src/NzbDrone.Core/Parser/Parser.cs:839`
+- throws FormatException, in step `bb8c3f4a` (`src/NzbDrone.Core/Parser/Parser.cs:1366`), caught by `src/NzbDrone.Core/Parser/Parser.cs:839`
+- throws ArgumentNullException, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`), caught by `src/NzbDrone.Core/Parser/Parser.cs:839`
 
 ## Scenarios
 

@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1223`)
-- 2. calls FileNameBuilder.GetMaxLengthFromFormatter, only if `input.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1228`)
-- 3. calls StringExtensions.Reverse, only if `maxLength < 0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
-- 4. calls StringExtensions.Reverse, only if `maxLength < 0` — as in step 3 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
-- 5. calls Fluent.Truncate, only if `maxLength < 0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
-- 6. calls Fluent.Truncate, only if `maxLength < 0` is false (an earlier guard) — as in step 5 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1240`)
+- `5ca9f2b2` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1223`)
+- `1233a970` calls FileNameBuilder.GetMaxLengthFromFormatter, only if `input.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1228`)
+- `1d11ec3d` calls StringExtensions.Reverse, only if `maxLength < 0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
+- `cad1905f` calls StringExtensions.Reverse, only if `maxLength < 0` — as in step `1d11ec3d` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
+- `c74542fe` calls Fluent.Truncate, only if `maxLength < 0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1237`)
+- `22c9497f` calls Fluent.Truncate, only if `maxLength < 0` is false (an earlier guard) — as in step `c74542fe` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1240`)
 
 ## Scenarios
 

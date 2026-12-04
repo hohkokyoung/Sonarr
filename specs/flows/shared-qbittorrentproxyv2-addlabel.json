@@ -17,23 +17,23 @@
   "links": [
     {
       "ref": "eb093ab706c9",
-      "step": 1
+      "step": "99ae6eed"
     },
     {
       "ref": "6e542285d88d",
-      "step": 2
+      "step": "1355ee36"
     },
     {
       "ref": "283194e9e5b7",
-      "step": 3
+      "step": "b2364cda"
     },
     {
       "ref": "aa4460e668b1",
-      "step": 4
+      "step": "6f303323"
     },
     {
       "ref": "fadb43efa993",
-      "step": 5
+      "step": "94bd70c8"
     }
   ],
   "name": "QBittorrentProxyV2.AddLabel",
@@ -60,26 +60,26 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "99ae6eed",
       "ref": "6488de960499"
     },
     {
-      "n": 2,
+      "id": "1355ee36",
       "ref": "71dac158c746"
     },
     {
-      "n": 3,
+      "id": "b2364cda",
       "ref": "ee6f6e98e38c"
     },
     {
-      "n": 4,
+      "id": "6f303323",
       "ref": "053084c12dbb"
     },
     {
-      "n": 5,
+      "id": "94bd70c8",
       "ref": "83814c8048c3"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

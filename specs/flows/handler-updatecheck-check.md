@@ -7,26 +7,26 @@
 - **Who:** system (runs when NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent is sent, `src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:38`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Configuration.Events.ConfigFileSavedEvent
-- **Shared steps:** 4–10 in [`part-797d991e2df3`](pieces/part-797d991e2df3.md), 15–29 in [`part-78c4e438b70a`](pieces/part-78c4e438b70a.md); each part lists their guesses and links too
+- **Shared steps:** under `c1c157f4` in [`part-c1bdc841`](pieces/part-c1bdc841.md), under `03abb770` in [`part-8b585af2`](pieces/part-8b585af2.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 29: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
+- ❓ step `4429818a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Update/UpdatePackageProvider.cs:54`)
 
 ## Steps
 
-- 1. calls PathExtensions.GetAncestorFolders, only if `_configFileProvider.UpdateAutomatically &&
+- `831c2e74` calls PathExtensions.GetAncestorFolders, only if `_configFileProvider.UpdateAutomatically &&
                 _configFileProvider.UpdateMechanism == UpdateMechanism.BuiltIn &&
                 !_osInfo.IsDocker` (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:47`)
-- 2. calls ILocalizationService.GetLocalizedString, only if `OsInfo.IsOsx && startupFolder.GetAncestorFolders().Contains("AppTranslocation")` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:52`)
-- 3. calls DiskProviderBase.FolderWritable, only if `OsInfo.IsOsx && startupFolder.GetAncestorFolders().Contains("AppTranslocation")` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:61`)
-  - steps 4–10: the same in other flows, written once in [`part-797d991e2df3`](pieces/part-797d991e2df3.md), where step 1 is step 4 here
-- 11. calls ILocalizationService.GetLocalizedString, only if `!_diskProvider.FolderWritable(startupFolder)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:66`)
-- 12. calls DiskProviderBase.FolderWritable, only if `!_diskProvider.FolderWritable(startupFolder)` is false (an earlier guard) — as in step 3 (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:76`)
-- 13. calls ILocalizationService.GetLocalizedString, only if `!_diskProvider.FolderWritable(uiFolder)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:81`)
-- 14. calls CheckUpdateService.AvailableUpdate, only if `BuildInfo.BuildDateTime < DateTime.UtcNow.AddDays(-14)` (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:94`)
-  - steps 15–29: the same in other flows, written once in [`part-78c4e438b70a`](pieces/part-78c4e438b70a.md), where step 1 is step 15 here
-- 30. calls ILocalizationService.GetLocalizedString, only if `latestAvailable != null` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:101`)
+- `bf4fcbd5` calls ILocalizationService.GetLocalizedString, only if `OsInfo.IsOsx && startupFolder.GetAncestorFolders().Contains("AppTranslocation")` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:52`)
+- `c1c157f4` calls DiskProviderBase.FolderWritable, only if `OsInfo.IsOsx && startupFolder.GetAncestorFolders().Contains("AppTranslocation")` is false (an earlier guard) (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:61`)
+  - the steps under `c1c157f4` are the same in other flows, written once in [`part-c1bdc841`](pieces/part-c1bdc841.md)
+- `2de1d63d` calls ILocalizationService.GetLocalizedString, only if `!_diskProvider.FolderWritable(startupFolder)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:66`)
+- `3625e73c` calls DiskProviderBase.FolderWritable, only if `!_diskProvider.FolderWritable(startupFolder)` is false (an earlier guard) — as in step `c1c157f4` (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:76`)
+- `f000c5fb` calls ILocalizationService.GetLocalizedString, only if `!_diskProvider.FolderWritable(uiFolder)` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:81`)
+- `03abb770` calls CheckUpdateService.AvailableUpdate, only if `BuildInfo.BuildDateTime < DateTime.UtcNow.AddDays(-14)` (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:94`)
+  - the steps under `03abb770` are the same in other flows, written once in [`part-8b585af2`](pieces/part-8b585af2.md)
+- `ff706ae0` calls ILocalizationService.GetLocalizedString, only if `latestAvailable != null` — ends: hub, ILocalizationService.GetLocalizedString: shared code used by 98 places (`src/NzbDrone.Core/HealthCheck/Checks/UpdateCheck.cs:101`)
 
 ## Scenarios
 

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "13ce79141f35",
-      "step": 2
+      "step": "78121d70"
     }
   ],
   "name": "IPTorrentsRequestGenerator.GetRecentRequests",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "4925032d",
       "ref": "8cb6889d44e8"
     },
     {
-      "n": 2,
+      "id": "78121d70",
       "ref": "5a289dfced86"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

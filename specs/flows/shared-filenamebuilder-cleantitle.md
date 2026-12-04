@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
-  - 2. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+- `cdc76022` calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
+  - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
 
 ## Scenarios
 

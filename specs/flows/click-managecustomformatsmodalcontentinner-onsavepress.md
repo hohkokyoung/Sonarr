@@ -8,12 +8,12 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ManageCustomFormatsEditModal onSavePress (frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:228)
 - **Inputs:** CustomFormatBulkResource.Ids, CustomFormatBulkResource.IncludeCustomFormatWhenRenaming
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), 23–63 in [`part-9a236f797396`](pieces/part-9a236f797396.md); each part lists their guesses and links too
+- **Shared steps:** under `711b0f5e` in [`part-a13d6456`](pieces/part-a13d6456.md), under `f99faed0` in [`part-7fcfc9fe`](pieces/part-7fcfc9fe.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useBulkEditCustomFormats: calls a value taken from useBulkEditCustomFormats's result; what it runs isn't known, so useBulkEditCustomFormats stands for it
-- 🟡 step 64: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `24e9bd0b`: calls useBulkEditCustomFormats: calls a value taken from useBulkEditCustomFormats's result; what it runs isn't known, so useBulkEditCustomFormats stands for it
+- 🟡 step `82f2f7de`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
 
 ## Checks
 
@@ -40,30 +40,30 @@
 
 ## Steps
 
-- 1. calls useBulkEditCustomFormats 🟡 (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:149`)
-  - 2. calls PUT {base}/api/v5/customformat/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215`)
-    - 3. runs CustomFormatController.UpdateBulk (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:92`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls CustomFormatService.GetById, only if `!resource.Ids.Any()` is false (an earlier guard) (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:99`)
-        - 16. calls CustomFormatService.AllDictionary (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:47`)
-          - 17. reads CustomFormats, only if `_cache.Get` finds nothing stored for the key — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:37`)
-      - 18. calls CustomFormatService.Update, only if `!resource.Ids.Any()` is false (an earlier guard) (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:106`)
-        - 19. saves CustomFormats — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:58`)
-        - 20. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:59`)
-      - 21. calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results, only if `!resource.Ids.Any()` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:108`)
-      - 22. calls CustomFormatResourceMapper.ToResource, only if `!resource.Ids.Any()` is false (an earlier guard) (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:108`)
-        - steps 23–63: the same in other flows, written once in [`part-9a236f797396`](pieces/part-9a236f797396.md), where step 1 is step 23 here
-- 64. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:150`)
+- `24e9bd0b` calls useBulkEditCustomFormats 🟡 (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:149`)
+  - `237883b5` calls PUT {base}/api/v5/customformat/bulk, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/CustomFormats/CustomFormats/useCustomFormats.ts:215`)
+    - `0a61feac` runs CustomFormatController.UpdateBulk (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:92`)
+      - `711b0f5e` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `711b0f5e` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `bd2c00d5` calls CustomFormatService.GetById, only if `!resource.Ids.Any()` is false (an earlier guard) (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:99`)
+        - `2d4364ea` calls CustomFormatService.AllDictionary (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:47`)
+          - `7aedbfe6` reads CustomFormats, only if `_cache.Get` finds nothing stored for the key — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:37`)
+      - `e07c3946` calls CustomFormatService.Update, only if `!resource.Ids.Any()` is false (an earlier guard) (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:106`)
+        - `f42815bf` saves CustomFormats — ends: database, CustomFormats (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:58`)
+        - `3243623f` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/CustomFormats/CustomFormatService.cs:59`)
+      - `0219a4f7` calls TypedResults.Ok in the package Microsoft.AspNetCore.Http.Results, only if `!resource.Ids.Any()` is false (an earlier guard) — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:108`)
+      - `f99faed0` calls CustomFormatResourceMapper.ToResource, only if `!resource.Ids.Any()` is false (an earlier guard) (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:108`)
+        - the steps under `f99faed0` are the same in other flows, written once in [`part-7fcfc9fe`](pieces/part-7fcfc9fe.md)
+- `82f2f7de` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/CustomFormats/CustomFormats/Manage/ManageCustomFormatsModalContent.tsx:150`)
 
 ## Early exits
 
-- throws BadRequestException, only if `!resource.Ids.Any()`, in step 3 (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:96`)
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 30 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 44 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws BadRequestException, only if `!resource.Ids.Any()`, in step `0a61feac` (`src/Sonarr.Api.V5/CustomFormats/CustomFormatController.cs:96`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

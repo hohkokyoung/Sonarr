@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls DetectSample.GetMinimumAllowedRuntime (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:105`)
+- `ee3ee645` calls DetectSample.GetMinimumAllowedRuntime (`src/NzbDrone.Core/MediaFiles/EpisodeImport/DetectSample.cs:105`)
 
 ## Scenarios
 

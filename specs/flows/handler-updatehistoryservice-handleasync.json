@@ -13,7 +13,7 @@
   "guesses": [
     {
       "ref": "bcc6a221ccff",
-      "step": 2
+      "step": "e19e27f0"
     }
   ],
   "handled": [],
@@ -24,11 +24,11 @@
   "links": [
     {
       "ref": "e0369a8fcb91",
-      "step": 1
+      "step": "a5c40fc9"
     },
     {
       "ref": "f3aa604283da",
-      "step": 2
+      "step": "e19e27f0"
     }
   ],
   "name": "UpdateHistoryService.HandleAsync on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -57,14 +57,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a5c40fc9",
       "ref": "01ab61b96078"
     },
     {
-      "n": 2,
+      "id": "e19e27f0",
       "ref": "f038d1ca72a6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

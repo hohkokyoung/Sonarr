@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls PathExtensions.GetDatabase (`src/NzbDrone.Core/Datastore/DatabaseRestorationService.cs:77`)
-  - 2. calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:416`)
-- 3. calls IDiskProvider.DeleteFile, only if `foreach (var suffix in DatabaseFileSuffixes)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Datastore/DatabaseRestorationService.cs:81`)
+- `8bc76480` calls PathExtensions.GetDatabase (`src/NzbDrone.Core/Datastore/DatabaseRestorationService.cs:77`)
+  - `05d168d4` calls PathExtensions.GetAppDataPath — ends: hub, PathExtensions.GetAppDataPath: shared code used by 16 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:416`)
+- `72971417` calls IDiskProvider.DeleteFile, only if `foreach (var suffix in DatabaseFileSuffixes)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Datastore/DatabaseRestorationService.cs:81`)
 
 ## Scenarios
 

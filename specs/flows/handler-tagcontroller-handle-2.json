@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "0bdf3ed504e9",
-      "step": 1
+      "step": "b6a95255"
     }
   ],
   "name": "TagController.Handle on NzbDrone.Core.Tags.TagsUpdatedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "b6a95255",
       "ref": "12b9105dfb1a"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

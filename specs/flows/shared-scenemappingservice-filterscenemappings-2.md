@@ -9,15 +9,15 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:296`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:299`)
-- 3. calls Parser.SimplifyTitle, only if `releaseTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:304`)
-  - 4. calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:676`)
-    - 5. calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
-  - 6. calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:685`)
-  - 7. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:695`)
-  - 8. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 7 (`src/NzbDrone.Core/Parser/Parser.cs:696`)
-  - 9. calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step 7 (`src/NzbDrone.Core/Parser/Parser.cs:697`)
+- `d633c5bc` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:296`)
+- `e720eb42` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:299`)
+- `aaafc56a` calls Parser.SimplifyTitle, only if `releaseTitle.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:304`)
+  - `a03f9e3a` calls Parser.ValidateBeforeParsing (`src/NzbDrone.Core/Parser/Parser.cs:676`)
+    - `dda6c041` calls FileExtensions.RemoveFileExtension, only if `!title.Any(char.IsLetterOrDigit)` is false (an earlier guard) — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:1290`)
+  - `4fbfca8a` calls FileExtensions.RemoveFileExtension, only if `ReversedTitleRegex.IsMatch(title)` — ends: hub, FileExtensions.RemoveFileExtension: shared code used by 10 places (`src/NzbDrone.Core/Parser/Parser.cs:685`)
+  - `f2f4edc1` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/Parser.cs:695`)
+  - `3aed52e3` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `f2f4edc1` (`src/NzbDrone.Core/Parser/Parser.cs:696`)
+  - `aaee93ee` calls RegexReplace.Replace, only if `!ValidateBeforeParsing(title)` is false (an earlier guard) — as in step `f2f4edc1` (`src/NzbDrone.Core/Parser/Parser.cs:697`)
 
 ## Scenarios
 

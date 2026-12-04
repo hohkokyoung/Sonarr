@@ -7,30 +7,30 @@
 - **Who:** unknown 🟡 (the flow calls no endpoint and its screen has no guard)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** FormInput onChange (frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:93); FormInput onChange (frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:106)
-- **Shared steps:** 10–18 in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md); each part lists their guesses and links too
+- **Shared steps:** under `c529b902` in [`part-035d6989`](pieces/part-035d6989.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 actor: unknown: the flow calls no endpoint and its screen has no guard
-- 🟡 step 3: runs usePendingChangesStore's own work, through a library callback: usePendingChangesStore.setPendingChange reaches no server work itself; what usePendingChangesStore hands a library (a mutation's function) may run when it's called
-- 🟡 step 5: runs useManageImportListExclusion's own work, through a library callback: useManageImportListExclusion.updateValue reaches no server work itself; what useManageImportListExclusion hands a library (a mutation's function) may run when it's called
+- 🟡 step `0dc8ae83`: runs usePendingChangesStore's own work, through a library callback: usePendingChangesStore.setPendingChange reaches no server work itself; what usePendingChangesStore hands a library (a mutation's function) may run when it's called
+- 🟡 step `b994e4da`: runs useManageImportListExclusion's own work, through a library callback: useManageImportListExclusion.updateValue reaches no server work itself; what useManageImportListExclusion hands a library (a mutation's function) may run when it's called
 
 ## Can't be followed
 
-- ❓ step 8: HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
+- ❓ step `61288291`: HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
 
 ## Steps
 
-- 1. calls useManageImportListExclusion.updateValue (`frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:60`)
-  - 2. calls usePendingChangesStore.setPendingChange (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:95`)
-    - 3. runs usePendingChangesStore's own work, through a library callback 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:95`)
-      - 4. calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
-  - 5. runs useManageImportListExclusion's own work, through a library callback 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:60`)
-    - 6. calls usePendingChangesStore — as in step 3 (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:72`)
-    - 7. calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
-    - 8. can't be followed: HTTP POST to a URL built at runtime — ends: unknown, HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
-    - 9. calls selectSettings (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:89`)
-      - steps 10–18: the same in other flows, written once in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md), where step 1 is step 10 here
+- `dbd3e74b` calls useManageImportListExclusion.updateValue (`frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:60`)
+  - `e3f06d80` calls usePendingChangesStore.setPendingChange (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:95`)
+    - `0dc8ae83` runs usePendingChangesStore's own work, through a library callback 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:95`)
+      - `ef4676f3` calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
+  - `b994e4da` runs useManageImportListExclusion's own work, through a library callback 🟡 (`frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:60`)
+    - `deeeab3f` calls usePendingChangesStore — as in step `0dc8ae83` (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:72`)
+    - `41e17fae` calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
+    - `61288291` can't be followed: HTTP POST to a URL built at runtime — ends: unknown, HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
+    - `c529b902` calls selectSettings (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:89`)
+      - the steps under `c529b902` are the same in other flows, written once in [`part-035d6989`](pieces/part-035d6989.md)
 
 ## Scenarios
 

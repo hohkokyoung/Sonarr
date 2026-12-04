@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { MonitoredEpisodesOnly: false }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:24`)
-- 2. calls DownloadSpecDecision.Reject, only if `!subject.Series.Monitored` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:30`)
-- 3. calls DownloadSpecDecision.Accept, only if `monitoredCount == subject.Episodes.Count` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:36`)
-- 4. calls DownloadSpecDecision.Reject, only if `subject.Episodes.Count == 1` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:42`)
-- 5. calls DownloadSpecDecision.Reject, only if `subject.Episodes.Count == 1` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:54`)
+- `9b796ce7` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria is { MonitoredEpisodesOnly: false }` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:24`)
+- `2b7841ed` calls DownloadSpecDecision.Reject, only if `!subject.Series.Monitored` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:30`)
+- `2dcc168e` calls DownloadSpecDecision.Accept, only if `monitoredCount == subject.Episodes.Count` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:36`)
+- `d3d05c62` calls DownloadSpecDecision.Reject, only if `subject.Episodes.Count == 1` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:42`)
+- `09a79c08` calls DownloadSpecDecision.Reject, only if `subject.Episodes.Count == 1` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/RssSync/MonitoredEpisodeSpecification.cs:54`)
 
 ## Scenarios
 

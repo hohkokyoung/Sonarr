@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:145`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–10 in [`part-c645f75de178`](pieces/part-c645f75de178.md); each part lists their guesses and links too
+- **Shared steps:** under `56ed1c56` in [`part-2faee54d`](pieces/part-2faee54d.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls RssParser.GetDownloadUrl (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:147`)
-  - steps 2–10: the same in other flows, written once in [`part-c645f75de178`](pieces/part-c645f75de178.md), where step 1 is step 2 here
-- 11. calls RssParser.ParseUrl, only if `!Uri.IsWellFormedUriString(url, UriKind.Absolute)` — as in step 8 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:151`)
+- `56ed1c56` calls RssParser.GetDownloadUrl (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:147`)
+  - the steps under `56ed1c56` are the same in other flows, written once in [`part-2faee54d`](pieces/part-2faee54d.md)
+- `325f69dd` calls RssParser.ParseUrl, only if `!Uri.IsWellFormedUriString(url, UriKind.Absolute)` — as in step `b4e55757` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:151`)
 
 ## Scenarios
 

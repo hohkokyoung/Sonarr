@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:87`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–78 in [`part-c41eda253aa9`](pieces/part-c41eda253aa9.md); each part lists their guesses and links too
+- **Shared steps:** under `e6268bd9` in [`part-93797310`](pieces/part-93797310.md), under `3941e072` in [`part-a1a7bb9f`](pieces/part-a1a7bb9f.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,29 +14,25 @@
 
 ## Steps
 
-- 1. calls RssParser.ProcessItem (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:89`)
-  - steps 2–78: the same in other flows, written once in [`part-c41eda253aa9`](pieces/part-c41eda253aa9.md), where step 1 is step 2 here
-- 79. calls NewznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:91`)
-  - 80. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:165`)
-  - 81. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:167`)
-- 82. calls NewznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:92`)
-  - 83. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:177`)
-  - 84. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:179`)
-- 85. calls NewznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:93`)
-  - 86. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:189`)
-  - 87. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:191`)
-- 88. calls NewznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:94`)
-  - 89. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
-  - 90. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:203`)
-  - 91. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:208`)
-  - 92. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
-  - 93. calls NewznabRssParser.TryGetNewznabAttribute — as in step 11 (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213`)
+- `e6268bd9` calls RssParser.ProcessItem (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:89`)
+  - the steps under `e6268bd9` are the same in other flows, written once in [`part-93797310`](pieces/part-93797310.md)
+- `830d8e54` calls NewznabRssParser.GetTvdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:91`)
+  - `a873212f` calls NewznabRssParser.TryGetNewznabAttribute — as in step `14af0faa` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:165`)
+  - `c937cd96` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:167`)
+- `2f620321` calls NewznabRssParser.GetTvRageId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:92`)
+  - `8019bfdf` calls NewznabRssParser.TryGetNewznabAttribute — as in step `14af0faa` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:177`)
+  - `9e48c8a1` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:179`)
+- `cdbb24b4` calls NewznabRssParser.GetImdbId (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:93`)
+  - `87c16a50` calls NewznabRssParser.TryGetNewznabAttribute — as in step `14af0faa` (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:189`)
+  - `58948e75` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:191`)
+- `3941e072` calls NewznabRssParser.GetFlags (`src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:94`)
+  - the steps under `3941e072` are the same in other flows, written once in [`part-a1a7bb9f`](pieces/part-a1a7bb9f.md)
 
 ## Early exits
 
-- throws SizeParsingException, only if `(Exception)`, in step 1 (`src/NzbDrone.Core/Indexers/RssParser.cs:171`)
-- throws UnsupportedFeedException, only if `dateString.IsNullOrWhiteSpace()`, in step 6 (`src/NzbDrone.Core/Indexers/RssParser.cs:200`)
-- throws an exception, only if `(FormatException e)`, in step 9 (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:53`)
+- throws SizeParsingException, only if `(Exception)`, in step `e6268bd9` (`src/NzbDrone.Core/Indexers/RssParser.cs:171`)
+- throws UnsupportedFeedException, only if `dateString.IsNullOrWhiteSpace()`, in step `602e0370` (`src/NzbDrone.Core/Indexers/RssParser.cs:200`)
+- throws an exception, only if `(FormatException e)`, in step `34d9e2c0` (`src/NzbDrone.Core/Indexers/XElementExtensions.cs:53`)
 
 ## Scenarios
 
@@ -50,4 +46,3 @@
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:167) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:179) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:191) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Indexers/Newznab/NewznabRssParser.cs:213) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)

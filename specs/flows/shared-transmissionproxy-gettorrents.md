@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:48`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–33 in [`part-0eb9ba1ae309`](pieces/part-0eb9ba1ae309.md); each part lists their guesses and links too
+- **Shared steps:** under `523bab64` in [`part-48404a92`](pieces/part-48404a92.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 14: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 25: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 32: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
 
 ## Checks
 
@@ -25,23 +25,23 @@
 
 ## Steps
 
-- 1. calls TransmissionProxy.GetTorrentStatus (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:50`)
-  - steps 2–33: the same in other flows, written once in [`part-0eb9ba1ae309`](pieces/part-0eb9ba1ae309.md), where step 1 is step 2 here
-- 34. calls JToken.ToObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:52`)
+- `523bab64` calls TransmissionProxy.GetTorrentStatus (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:50`)
+  - the steps under `523bab64` are the same in other flows, written once in [`part-48404a92`](pieces/part-48404a92.md)
+- `5afe9acf` calls JToken.ToObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:52`)
 
 ## Early exits
 
-- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
-- throws TransmissionException, only if `transmissionResponse == null`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
-- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
-- throws DownloadClientException, only if `(HttpException ex)`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 2 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
-- throws DownloadClientException, only if `response.StatusCode`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`)
-- throws DownloadClientException, only if `response.StatusCode`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
-- throws DownloadClientException, only if `sessionId == null`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
-- throws DownloadClientAuthenticationException, only if `response.StatusCode`, in step 8 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
-- throws ApplicationException, only if `values.Length > 1`, in step 15 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode == HttpStatusCode.Unauthorized`, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`)
+- throws TransmissionException, only if `transmissionResponse == null`, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`)
+- throws TransmissionException, only if `transmissionResponse.Result != "success"`, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`)
+- throws DownloadClientException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`)
+- throws DownloadClientException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`)
+- throws DownloadClientException, only if `sessionId == null`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`)
+- throws DownloadClientAuthenticationException, only if `response.StatusCode`, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`)
+- throws ApplicationException, only if `values.Length > 1`, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`)
 
 ## Scenarios
 

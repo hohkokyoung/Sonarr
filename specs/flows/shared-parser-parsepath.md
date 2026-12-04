@@ -9,19 +9,19 @@
 
 ## Steps
 
-- 1. calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PathPreSubstitutionRegex)` (`src/NzbDrone.Core/Parser/Parser.cs:597`)
-- 2. calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:604`)
-- 3. calls Parser.ParseNumber, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` (`src/NzbDrone.Core/Parser/Parser.cs:616`)
-  - 4. calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
-- 5. calls Parser.ParseNumber, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` — as in step 3 (`src/NzbDrone.Core/Parser/Parser.cs:617`)
-- 6. calls Parser.ParseTitle, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:630`)
-- 7. calls Parser.ParseTitle, only if `result == null && int.TryParse(Path.GetFileNameWithoutExtension(fileName), out var number)` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:641`)
-- 8. calls Parser.ParseTitle, only if `result == null` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:662`)
-- 9. calls Parser.ParseTitle, only if `result == null` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:668`)
+- `3862d512` calls RegexReplace.TryReplace, only if `foreach (var replace in ParserCommon.PathPreSubstitutionRegex)` (`src/NzbDrone.Core/Parser/Parser.cs:597`)
+- `af8a253f` calls Parser.ParseTitle — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:604`)
+- `ec95beb3` calls Parser.ParseNumber, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` (`src/NzbDrone.Core/Parser/Parser.cs:616`)
+  - `8cbde823` calls Parser.ConvertToNumerals (`src/NzbDrone.Core/Parser/Parser.cs:1340`)
+- `0d3328a8` calls Parser.ParseNumber, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` — as in step `ec95beb3` (`src/NzbDrone.Core/Parser/Parser.cs:617`)
+- `bf7edd57` calls Parser.ParseTitle, only if `seasonMatch.Success && seasonMatch.Groups["season"].Success` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:630`)
+- `a63bacf7` calls Parser.ParseTitle, only if `result == null && int.TryParse(Path.GetFileNameWithoutExtension(fileName), out var number)` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:641`)
+- `e61a3b94` calls Parser.ParseTitle, only if `result == null` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:662`)
+- `3072908c` calls Parser.ParseTitle, only if `result == null` — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Parser/Parser.cs:668`)
 
 ## Early exits
 
-- throws FormatException, only if `number != -1`, in step 3 (`src/NzbDrone.Core/Parser/Parser.cs:1354`)
+- throws FormatException, only if `number != -1`, in step `ec95beb3` (`src/NzbDrone.Core/Parser/Parser.cs:1354`)
 
 ## Scenarios
 

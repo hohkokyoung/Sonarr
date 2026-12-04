@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ExceptionFactory.CreateForParamNullValidation, only if `param.Value == null` (`src/NzbDrone.Common/EnsureThat/EnsureObjectExtensions.cs:14`)
+- `db8c2984` calls ExceptionFactory.CreateForParamNullValidation, only if `param.Value == null` (`src/NzbDrone.Common/EnsureThat/EnsureObjectExtensions.cs:14`)
 
 ## Early exits
 

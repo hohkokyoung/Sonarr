@@ -10,7 +10,7 @@
 
 ## Steps
 
-- 1. calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Reason == DeleteMediaFileReason.Upgrade` is false (an earlier guard) — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:376`)
+- `aa01cba7` calls RestControllerWithSignalR.BroadcastResourceChange, only if `message.Reason == DeleteMediaFileReason.Upgrade` is false (an earlier guard) — ends: hub, RestControllerWithSignalR.BroadcastResourceChange: shared code used by 26 places (`src/Sonarr.Api.V5/Series/SeriesController.cs:376`)
 
 ## Scenarios
 

@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls TryParseExtensions.ParseInt32, only if `fieldValue` is set (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:269`)
-- 2. calls TryParseExtensions.ParseInt64, only if `fieldValue` is set (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:273`)
-- 3. calls TryParseExtensions.ParseDouble, only if `fieldValue` is set (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:277`)
-- 4. calls TryParseExtensions.ParseInt32, only if `fieldValue` is set — as in step 1 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:281`)
-- 5. calls TryParseExtensions.ParseInt64, only if `fieldValue` is set — as in step 2 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:285`)
-- 6. calls TryParseExtensions.ParseDouble, only if `fieldValue` is set — as in step 3 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:289`)
-- 7. calls STJson.Deserialize, only if `element == null || !element.HasValue` is false (an earlier guard) (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:339`)
+- `396c4718` calls TryParseExtensions.ParseInt32, only if `fieldValue` is set (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:269`)
+- `928b1ea9` calls TryParseExtensions.ParseInt64, only if `fieldValue` is set (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:273`)
+- `6340e58b` calls TryParseExtensions.ParseDouble, only if `fieldValue` is set (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:277`)
+- `e74a50fd` calls TryParseExtensions.ParseInt32, only if `fieldValue` is set — as in step `396c4718` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:281`)
+- `e9dbfd24` calls TryParseExtensions.ParseInt64, only if `fieldValue` is set — as in step `928b1ea9` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:285`)
+- `dc664d7d` calls TryParseExtensions.ParseDouble, only if `fieldValue` is set — as in step `6340e58b` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:289`)
+- `27288a79` calls STJson.Deserialize, only if `element == null || !element.HasValue` is false (an earlier guard) (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:339`)
 
 ## Scenarios
 

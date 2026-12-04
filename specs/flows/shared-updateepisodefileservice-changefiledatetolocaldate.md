@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls IDiskProvider.FileGetLastWrite — ends: hub, IDiskProvider.FileGetLastWrite: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:74`)
-- 2. calls DateTimeExtensions.WithoutTicks (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:82`)
-- 3. calls DateTimeExtensions.WithoutTicks — as in step 2 (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:82`)
-- 4. calls DateTimeExtensions.WithTicksFrom, only if `!DateTime.Equals(localDate.WithoutTicks(), oldLastWrite.WithoutTicks())` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:87`)
-  - 5. calls DateTimeExtensions.WithoutTicks — as in step 2 (`src/NzbDrone.Common/Extensions/DateTimeExtensions.cs:51`)
-- 6. calls DiskProviderBase.FileSetLastWriteTime, only if `!DateTime.Equals(localDate.WithoutTicks(), oldLastWrite.WithoutTicks())` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:89`)
-  - 7. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:368`)
-  - 8. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:368`)
+- `b108aa61` calls IDiskProvider.FileGetLastWrite — ends: hub, IDiskProvider.FileGetLastWrite: shared code used by 10 places (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:74`)
+- `08ca5075` calls DateTimeExtensions.WithoutTicks (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:82`)
+- `a6f5b725` calls DateTimeExtensions.WithoutTicks — as in step `08ca5075` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:82`)
+- `dd167a42` calls DateTimeExtensions.WithTicksFrom, only if `!DateTime.Equals(localDate.WithoutTicks(), oldLastWrite.WithoutTicks())` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:87`)
+  - `9e4ca8e3` calls DateTimeExtensions.WithoutTicks — as in step `08ca5075` (`src/NzbDrone.Common/Extensions/DateTimeExtensions.cs:51`)
+- `1e96f6bc` calls DiskProviderBase.FileSetLastWriteTime, only if `!DateTime.Equals(localDate.WithoutTicks(), oldLastWrite.WithoutTicks())` (`src/NzbDrone.Core/MediaFiles/UpdateEpisodeFileService.cs:89`)
+  - `848f2ca6` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:368`)
+  - `4882d27e` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:368`)
 
 ## Scenarios
 

@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "bad57503f327",
-      "step": 1
+      "step": "63d0f164"
     }
   ],
   "name": "TaskController.Handle on NzbDrone.Core.Messaging.Events.CommandExecutedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "63d0f164",
       "ref": "9f7ef96a29e4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

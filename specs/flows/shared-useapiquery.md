@@ -6,25 +6,25 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `frontend/src/Helpers/Hooks/useApiQuery.ts:20`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–7 in [`part-abf7684d9906`](pieces/part-abf7684d9906.md); each part lists their guesses and links too
+- **Shared steps:** under `45a0245d` in [`part-50764729`](pieces/part-50764729.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 4: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
-- ❓ step 8: HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiQuery.ts:44`)
+- ❓ step `50764729`: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
+- ❓ step `47e8ae9d`: HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiQuery.ts:44`)
 
 ## Steps
 
-- 1. calls getQueryPath (`frontend/src/Helpers/Hooks/useApiQuery.ts:28`)
-- 2. calls getQueryString (`frontend/src/Helpers/Hooks/useApiQuery.ts:28`)
-- 3. calls fetchJson (`frontend/src/Helpers/Hooks/useApiQuery.ts:44`)
-  - steps 4–7: the same in other flows, written once in [`part-abf7684d9906`](pieces/part-abf7684d9906.md), where step 1 is step 4 here
-- 8. can't be followed: HTTP GET to a URL built at runtime — ends: unknown, HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiQuery.ts:44`)
+- `11b81f0f` calls getQueryPath (`frontend/src/Helpers/Hooks/useApiQuery.ts:28`)
+- `efcab17b` calls getQueryString (`frontend/src/Helpers/Hooks/useApiQuery.ts:28`)
+- `45a0245d` calls fetchJson (`frontend/src/Helpers/Hooks/useApiQuery.ts:44`)
+  - the steps under `45a0245d` are the same in other flows, written once in [`part-50764729`](pieces/part-50764729.md)
+- `47e8ae9d` can't be followed: HTTP GET to a URL built at runtime — ends: unknown, HTTP GET to a URL built at runtime (`frontend/src/Helpers/Hooks/useApiQuery.ts:44`)
 
 ## Early exits
 
-- throws ApiError, only if ``, in step 3 (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
-- throws ApiError, only if `!response.ok`, in step 3 (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
+- throws ApiError, only if ``, in step `45a0245d` (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
+- throws ApiError, only if `!response.ok`, in step `45a0245d` (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
 
 ## Scenarios
 

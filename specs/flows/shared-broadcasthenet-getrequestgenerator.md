@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls IndexerStatusService.GetLastRssSyncReleaseInfo (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNet.cs:29`)
-  - 2. calls ProviderStatusServiceBase.GetProviderStatus (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:25`)
-    - 3. calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
-      - 4. calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
+- `868f4f7e` calls IndexerStatusService.GetLastRssSyncReleaseInfo (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNet.cs:29`)
+  - `e1f30fa8` calls ProviderStatusServiceBase.GetProviderStatus (`src/NzbDrone.Core/Indexers/IndexerStatusService.cs:25`)
+    - `2f9b02ed` calls ProviderStatusRepository.FindByProviderId (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusServiceBase.cs:50`)
+      - `d51dee4f` calls BasicRepository.Query — ends: hub, BasicRepository.Query: shared code used by 60 places (`src/NzbDrone.Core/ThingiProvider/Status/ProviderStatusRepository.cs:24`)
 
 ## Scenarios
 

@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32`)
-- 2. calls HttpUri.CombinePath (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:33`)
-  - 3. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
-- 5. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:35`)
+- `f71a740e` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32`)
+- `be0e71f3` calls HttpUri.CombinePath (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:33`)
+  - `77d37e54` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:145`)
+  - `df5e773a` calls StringExtensions.IsNullOrWhiteSpace, only if `relativePath.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Http/HttpUri.cs:150`)
+- `839e0eff` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:35`)
 
 ## Scenarios
 

@@ -6,20 +6,20 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:233`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 2–4 in [`part-dc21220bbf08`](pieces/part-dc21220bbf08.md), 6–9 in [`part-65f80cb38e27`](pieces/part-65f80cb38e27.md); each part lists their guesses and links too
+- **Shared steps:** under `a43ff02e` in [`part-da03f2de`](pieces/part-da03f2de.md), under `2bd5b896` in [`part-c941447e`](pieces/part-c941447e.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.IsTorrentLoaded, QBittorrentProxyV2.IsTorrentLoaded; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 1: calls QBittorrentProxyV1.IsTorrentLoaded
-  - step 5: calls QBittorrentProxyV2.IsTorrentLoaded
+  - step `a43ff02e`: calls QBittorrentProxyV1.IsTorrentLoaded
+  - step `2bd5b896`: calls QBittorrentProxyV2.IsTorrentLoaded
 
 ## Steps
 
-- 1. calls QBittorrentProxyV1.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
-  - steps 2–4: the same in other flows, written once in [`part-dc21220bbf08`](pieces/part-dc21220bbf08.md), where step 1 is step 2 here
-- 5. calls QBittorrentProxyV2.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
-  - steps 6–9: the same in other flows, written once in [`part-65f80cb38e27`](pieces/part-65f80cb38e27.md), where step 1 is step 6 here
+- `a43ff02e` calls QBittorrentProxyV1.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
+  - the steps under `a43ff02e` are the same in other flows, written once in [`part-da03f2de`](pieces/part-da03f2de.md)
+- `2bd5b896` calls QBittorrentProxyV2.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
+  - the steps under `2bd5b896` are the same in other flows, written once in [`part-c941447e`](pieces/part-c941447e.md)
 
 ## Scenarios
 

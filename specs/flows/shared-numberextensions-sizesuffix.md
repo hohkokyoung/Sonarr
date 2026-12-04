@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls NumberExtensions.SizeSuffix, only if `bytes == long.MinValue` — goes back to the start (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:21`)
-- 2. calls NumberExtensions.SizeSuffix, only if `bytes < 0` — goes back to the start (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:26`)
+- `4a054686` calls NumberExtensions.SizeSuffix, only if `bytes == long.MinValue` — goes back to the start (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:21`)
+- `463254da` calls NumberExtensions.SizeSuffix, only if `bytes < 0` — goes back to the start (`src/NzbDrone.Common/Extensions/NumberExtensions.cs:26`)
 
 ## Scenarios
 

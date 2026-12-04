@@ -9,18 +9,18 @@
 
 ## Can't be followed
 
-- ❓ step 8: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69`)
+- ❓ step `d9135726`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69`)
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
-- 2. calls HttpRequestBuilder.Build, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
-- 3. calls HttpRequestBuilder.SetHeader, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
-- 4. calls HttpRequestBuilder.SetSegment, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
-- 5. calls HttpRequest.SetContent, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:65`)
-- 6. calls Json.ToJson, only if `settings == null` is false (an earlier guard) — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:65`)
-- 7. calls IHttpClient.Execute, only if `settings == null` is false (an earlier guard) — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69`)
-- 8. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `settings == null` is false (an earlier guard) — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69`)
+- `b8e41f46` calls HttpRequestBuilder.Accept, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
+- `dfcffbf6` calls HttpRequestBuilder.Build, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
+- `58194d0b` calls HttpRequestBuilder.SetHeader, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
+- `ab50b94e` calls HttpRequestBuilder.SetSegment, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:39`)
+- `66ba6b67` calls HttpRequest.SetContent, only if `settings == null` is false (an earlier guard) — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:65`)
+- `87469800` calls Json.ToJson, only if `settings == null` is false (an earlier guard) — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:65`)
+- `772718a2` calls IHttpClient.Execute, only if `settings == null` is false (an earlier guard) — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69`)
+- `d9135726` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `settings == null` is false (an earlier guard) — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Pushcut/PushcutProxy.cs:69`)
 
 ## Early exits
 

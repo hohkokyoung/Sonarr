@@ -13,8 +13,8 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.CleanFileName, only if `!Settings.SaveMagnetFiles` is false (an earlier guard) — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:53`)
-- 2. calls DiskProviderBase.OpenWriteStream, only if `!Settings.SaveMagnetFiles` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:58`)
+- `529defbb` calls FileNameBuilder.CleanFileName, only if `!Settings.SaveMagnetFiles` is false (an earlier guard) — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:53`)
+- `7b77725f` calls DiskProviderBase.OpenWriteStream, only if `!Settings.SaveMagnetFiles` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:58`)
 
 ## Early exits
 

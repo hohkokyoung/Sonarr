@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls DelugeProxy.GetMethods (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:54`)
-  - 2. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:95`)
-- 3. calls DelugeProxy.ProcessRequest, only if `methods.Contains("daemon.get_version")` — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:58`)
-- 4. calls DelugeProxy.ProcessRequest, only if `methods.Contains("daemon.get_version")` is false (an earlier guard) — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:61`)
+- `fd5af3aa` calls DelugeProxy.GetMethods (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:54`)
+  - `0f60bff5` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:95`)
+- `33f5974b` calls DelugeProxy.ProcessRequest, only if `methods.Contains("daemon.get_version")` — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:58`)
+- `ecc168e9` calls DelugeProxy.ProcessRequest, only if `methods.Contains("daemon.get_version")` is false (an earlier guard) — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:61`)
 
 ## Scenarios
 

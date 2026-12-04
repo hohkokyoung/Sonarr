@@ -19,7 +19,7 @@
   "links": [
     {
       "ref": "7cd40250a281",
-      "step": 1
+      "step": "f67cde2b"
     }
   ],
   "name": "QualityDefinitionController.Handle on NzbDrone.Core.Messaging.Events.CommandExecutedEvent",
@@ -48,10 +48,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "f67cde2b",
       "ref": "d36221557044"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

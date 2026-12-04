@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "d2199cc2afe7",
-      "step": 1
+      "step": "20778574"
     }
   ],
   "name": "HttpClient.InitializeRequestCookies",
@@ -44,10 +44,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "20778574",
       "ref": "c42a7c78e2f6"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

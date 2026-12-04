@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:16`)
-- 2. calls HttpRequestBuilder.Resource, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:29`)
-- 3. calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:29`)
-- 4. calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:29`)
-- 5. calls HttpRequestBuilder.Resource, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:35`)
-- 6. calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:35`)
-- 7. calls HttpRequestBuilder.Resource, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:40`)
-- 8. calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:40`)
+- `ef6d8beb` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:16`)
+- `5ec2bbc0` calls HttpRequestBuilder.Resource, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:29`)
+- `ab9e4673` calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:29`)
+- `1cdde4b1` calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:29`)
+- `b2cd637f` calls HttpRequestBuilder.Resource, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:35`)
+- `cadf1ba0` calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:35`)
+- `0c802092` calls HttpRequestBuilder.Resource, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:40`)
+- `14c3a49a` calls HttpRequestBuilder.SetSegment, only if `Settings.TraktListType` — ends: hub, HttpRequestBuilder.SetSegment: shared code used by 10 places (`src/NzbDrone.Core/ImportLists/Trakt/User/TraktUserRequestGenerator.cs:40`)
 
 ## Scenarios
 

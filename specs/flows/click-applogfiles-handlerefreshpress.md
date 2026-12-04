@@ -7,16 +7,16 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** LogFiles onRefreshPress (frontend/src/System/Logs/App/AppLogFiles.tsx:36)
-- **Shared steps:** 2–15 in [`part-32444b5fb24f`](pieces/part-32444b5fb24f.md); each part lists their guesses and links too
+- **Shared steps:** under `6700448a` in [`part-ae9b1fb7`](pieces/part-ae9b1fb7.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useLogFiles: calls a value taken from useLogFiles's result; what it runs isn't known, so useLogFiles stands for it
+- 🟡 step `6700448a`: calls useLogFiles: calls a value taken from useLogFiles's result; what it runs isn't known, so useLogFiles stands for it
 
 ## Steps
 
-- 1. calls useLogFiles 🟡 (`frontend/src/System/Logs/App/AppLogFiles.tsx:16`)
-  - steps 2–15: the same in other flows, written once in [`part-32444b5fb24f`](pieces/part-32444b5fb24f.md), where step 1 is step 2 here
+- `6700448a` calls useLogFiles 🟡 (`frontend/src/System/Logs/App/AppLogFiles.tsx:16`)
+  - the steps under `6700448a` are the same in other flows, written once in [`part-ae9b1fb7`](pieces/part-ae9b1fb7.md)
 
 ## Scenarios
 

@@ -9,21 +9,21 @@
 
 ## Can't be followed
 
-- ❓ step 10: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+- ❓ step `185efb0c`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
 
 ## Steps
 
-- 1. calls MediaBrowserProxy.Notify (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:36`)
-  - 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:34`)
-  - 3. calls MediaBrowserProxy.BuildRequest (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:34`)
-    - 4. calls MediaBrowserProxy.GetUrl (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:166`)
-    - 5. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:167`)
-  - 6. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:38`)
-  - 7. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:38`)
-  - 8. calls MediaBrowserProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:45`)
-    - 9. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
-    - 10. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
-    - 11. calls MediaBrowserProxy.CheckForError (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:153`)
+- `43debff9` calls MediaBrowserProxy.Notify (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:36`)
+  - `d134060e` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:34`)
+  - `772d5bd9` calls MediaBrowserProxy.BuildRequest (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:34`)
+    - `975ebd0b` calls MediaBrowserProxy.GetUrl (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:166`)
+    - `dbc56b17` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:167`)
+  - `8f9e6ee6` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:38`)
+  - `0273c330` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:38`)
+  - `17120e51` calls MediaBrowserProxy.ProcessRequest (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:45`)
+    - `c51d6965` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+    - `185efb0c` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:150`)
+    - `28b42ef5` calls MediaBrowserProxy.CheckForError (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:153`)
 
 ## Scenarios
 

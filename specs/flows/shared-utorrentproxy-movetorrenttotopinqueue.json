@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "96fd42a20776",
-      "step": 1
+      "step": "d6ffe728"
     },
     {
       "ref": "96fd42a20776",
-      "step": 2
+      "step": "653c23f3"
     },
     {
       "ref": "9e865c7e02a1",
-      "step": 3
+      "step": "6bdffd85"
     },
     {
       "ref": "2c297a3e9e18",
-      "step": 4
+      "step": "3d2c7f7d"
     }
   ],
   "name": "UTorrentProxy.MoveTorrentToTopInQueue",
@@ -56,22 +56,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d6ffe728",
       "ref": "f8d31c005904"
     },
     {
-      "n": 2,
+      "id": "653c23f3",
       "ref": "f8d31c005904"
     },
     {
-      "n": 3,
+      "id": "6bdffd85",
       "ref": "4b27a428d648"
     },
     {
-      "n": 4,
+      "id": "3d2c7f7d",
       "ref": "3603cb72ff7e"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

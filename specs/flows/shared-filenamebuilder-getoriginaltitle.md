@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1132`)
-- 2. calls FileNameBuilder.CleanFileName, only if `episodeFile.SceneName.IsNullOrWhiteSpace()` — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1134`)
-- 3. calls FileNameBuilder.GetOriginalFileName, only if `episodeFile.SceneName.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1134`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace, only if `!useCurrentFilenameAsFallback` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1147`)
-- 5. calls FileNameBuilder.CleanFileName, only if `episodeFile.SceneName.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1137`)
+- `4e1ec751` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1132`)
+- `a0f0af98` calls FileNameBuilder.CleanFileName, only if `episodeFile.SceneName.IsNullOrWhiteSpace()` — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1134`)
+- `9548a0d2` calls FileNameBuilder.GetOriginalFileName, only if `episodeFile.SceneName.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1134`)
+  - `879d197c` calls StringExtensions.IsNullOrWhiteSpace, only if `!useCurrentFilenameAsFallback` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1147`)
+- `2f01d9f5` calls FileNameBuilder.CleanFileName, only if `episodeFile.SceneName.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:1137`)
 
 ## Scenarios
 

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls CacheItem.IsExpired, only if `!_store.TryGetValue(key, out var cacheItem)` is false (an earlier guard) (`src/NzbDrone.Common/Cache/Cached.cs:55`)
-- 2. calls Cached.TryRemove, only if `cacheItem.IsExpired()` (`src/NzbDrone.Common/Cache/Cached.cs:57`)
+- `d0a496fa` calls CacheItem.IsExpired, only if `!_store.TryGetValue(key, out var cacheItem)` is false (an earlier guard) (`src/NzbDrone.Common/Cache/Cached.cs:55`)
+- `2918e688` calls Cached.TryRemove, only if `cacheItem.IsExpired()` (`src/NzbDrone.Common/Cache/Cached.cs:57`)
 
 ## Scenarios
 

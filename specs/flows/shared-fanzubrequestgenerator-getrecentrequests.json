@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "c55371d2fe5c",
-      "step": 2
+      "step": "8a9837b9"
     },
     {
       "ref": "816c7dea8bbc",
-      "step": 3
+      "step": "f0eb8d6d"
     }
   ],
   "name": "FanzubRequestGenerator.GetRecentRequests",
@@ -48,19 +48,19 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "d1f9c805",
       "ref": "2f3dbccc0bb0"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "d1f9c805",
+      "id": "8a9837b9",
       "ref": "1214dc864e7d"
     },
     {
-      "n": 3,
+      "id": "f0eb8d6d",
       "ref": "23c401e44f81"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

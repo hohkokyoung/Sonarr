@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "14f5751a615a",
-      "step": 1
+      "step": "32135aa8"
     },
     {
       "ref": "e428a9ffba3a",
-      "step": 2
+      "step": "2ff93f74"
     },
     {
       "ref": "0bd6a6e5fa73",
-      "step": 3
+      "step": "c67edfd8"
     },
     {
       "ref": "4b3a69c537c1",
-      "step": 4
+      "step": "c43b8ba6"
     }
   ],
   "name": "SeasonPackOnlySpecification.IsSatisfiedBy",
@@ -56,22 +56,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "32135aa8",
       "ref": "433ec8c2c0d5"
     },
     {
-      "n": 2,
+      "id": "2ff93f74",
       "ref": "c540683d9179"
     },
     {
-      "n": 3,
+      "id": "c67edfd8",
       "ref": "28c926795dc7"
     },
     {
-      "n": 4,
+      "id": "c43b8ba6",
       "ref": "6e8726e704ad"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

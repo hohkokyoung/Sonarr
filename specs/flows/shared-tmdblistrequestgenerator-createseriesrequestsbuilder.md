@@ -9,9 +9,9 @@
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:28`)
-- 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:28`)
-- 3. calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:28`)
+- `46b944db` calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:28`)
+- `4b0acf18` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:28`)
+- `80ea88f1` calls HttpRequestBuilder.SetHeader — ends: hub, HttpRequestBuilder.SetHeader: shared code used by 15 places (`src/NzbDrone.Core/ImportLists/Tmdb/List/TmdbListRequestGenerator.cs:28`)
 
 ## Scenarios
 

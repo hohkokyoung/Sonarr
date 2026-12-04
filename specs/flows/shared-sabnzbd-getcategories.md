@@ -6,11 +6,11 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:216`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–24 in [`part-12af12928732`](pieces/part-12af12928732.md); each part lists their guesses and links too
+- **Shared steps:** under `c5283b40` in [`part-0933fcdb`](pieces/part-0933fcdb.md); each part lists their guesses and links too
 
 ## Can't be followed
 
-- ❓ step 22: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
 
 ## Checks
 
@@ -20,35 +20,35 @@
 
 ## Steps
 
-- 1. calls Sabnzbd.HasVersion, only if `!completeDir.IsRooted` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:222`)
-  - 2. calls SabnzbdProxy.GetVersion (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:296`)
-    - steps 3–24: the same in other flows, written once in [`part-12af12928732`](pieces/part-12af12928732.md), where step 1 is step 3 here
-  - 25. calls Sabnzbd.ParseVersion (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:297`)
-    - 26. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:336`)
-- 27. calls SabnzbdProxy.GetFullStatus, only if `HasVersion(2, 0)` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:224`)
-  - 28. calls SabnzbdProxy.BuildRequest — as in step 3 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:108`)
-  - 29. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:109`)
-  - 30. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111`)
-  - 31. calls SabnzbdProxy.ProcessRequest — as in step 18 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111`)
-- 32. calls SabnzbdProxy.GetQueue, only if `HasVersion(2, 0)` is false (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:229`)
-  - 33. calls SabnzbdProxy.BuildRequest — as in step 3 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:118`)
-  - 34. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119`)
-  - 35. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120`)
-  - 36. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122`)
-  - 37. calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:124`)
-  - 38. calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:127`)
-    - 39. calls SabnzbdProxy.ExecuteRequest — as in step 19 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:195`)
-    - 40. calls SabnzbdProxy.CheckForError, only if `(JsonException)` — as in step 23 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:205`)
+- `cb091da8` calls Sabnzbd.HasVersion, only if `!completeDir.IsRooted` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:222`)
+  - `c5283b40` calls SabnzbdProxy.GetVersion (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:296`)
+    - the steps under `c5283b40` are the same in other flows, written once in [`part-0933fcdb`](pieces/part-0933fcdb.md)
+  - `d8a858c6` calls Sabnzbd.ParseVersion (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:297`)
+    - `2f4e95ba` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:336`)
+- `401e11ae` calls SabnzbdProxy.GetFullStatus, only if `HasVersion(2, 0)` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:224`)
+  - `6a4eb8f4` calls SabnzbdProxy.BuildRequest — as in step `0933fcdb` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:108`)
+  - `456385b9` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:109`)
+  - `4ec1debf` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111`)
+  - `a5ec8a0a` calls SabnzbdProxy.ProcessRequest — as in step `303fcce7` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:111`)
+- `142d7c2b` calls SabnzbdProxy.GetQueue, only if `HasVersion(2, 0)` is false (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:229`)
+  - `d8b7397b` calls SabnzbdProxy.BuildRequest — as in step `0933fcdb` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:118`)
+  - `94c4711a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119`)
+  - `9d07f7fa` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120`)
+  - `c47b74f6` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122`)
+  - `79575e74` calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:124`)
+  - `4ebfa9c1` calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:127`)
+    - `85e97f82` calls SabnzbdProxy.ExecuteRequest — as in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:195`)
+    - `96483744` calls SabnzbdProxy.CheckForError, only if `(JsonException)` — as in step `3596bdd1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:205`)
 
 ## Early exits
 
-- throws DownloadClientException, only if `(HttpException ex)`, in step 19 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
-- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step 19 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 19 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
-- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step 19 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
-- throws DownloadClientException, only if `result.Failed`, in step 23 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
-- throws an exception, only if `(JsonException)`, in step 38 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`)
-- throws DownloadClientException, only if `result.Failed`, in step 38 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`)
+- throws DownloadClientException, only if `(HttpException ex)`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`)
+- throws DownloadClientUnavailableException, only if `(HttpRequestException ex)`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`)
+- throws DownloadClientUnavailableException, only if `ex.Status == WebExceptionStatus.TrustFailure`, in step `96e0f6e0` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`)
+- throws DownloadClientException, only if `result.Failed`, in step `3596bdd1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`)
+- throws an exception, only if `(JsonException)`, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`)
+- throws DownloadClientException, only if `result.Failed`, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`)
 
 ## Scenarios
 

@@ -10,35 +10,35 @@
 
 ## Guesses
 
-- 🟡 step 9: saves QualityProfileQualityRanks: a repository method read as a save or read by its name
+- 🟡 step `1be61814`: saves QualityProfileQualityRanks: a repository method read as a save or read by its name
 
 ## Steps
 
-- 1. calls QualityProfileService.All (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:100`)
-  - 2. reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
-- 3. calls QualityProfileRankService.SeedAll, only if `profiles.Any()` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:104`)
-  - 4. calls QualityProfileRankService.AllRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:100`)
-    - 5. reads QualityProfileQualityRanks, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityProfileQualityRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:122`)
-  - 6. calls QualityProfileRankRepository.ReplaceForProfile, only if `existingProfileIds.Contains(profile.Id)` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:110`)
-    - 7. calls QualityProfileRankRepository.DeleteForProfile (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankRepository.cs:23`)
-      - 8. saves QualityProfileQualityRanks — ends: database, QualityProfileQualityRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankRepository.cs:37`)
-    - 9. saves QualityProfileQualityRanks 🟡, only if `toInsert.Count == 0` is false (an earlier guard) — ends: database, QualityProfileQualityRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankRepository.cs:32`)
-  - 10. calls QualityProfileRankService.ComputeRanks, only if `existingProfileIds.Contains(profile.Id)` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:110`)
-  - 11. calls ICached.Clear, only if `seeded` — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:116`)
-- 12. calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:111`)
-  - 13. calls QualityProfileService.GetDefaultProfile (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:296`)
-    - 14. calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:253`)
-  - 15. calls QualityProfileService.Add (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:298`)
-    - 16. saves QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:59`)
-    - 17. calls QualityProfileRankService.UpdateRanksForProfile (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:60`)
-      - 18. calls QualityProfileRankRepository.ReplaceForProfile — as in step 6 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:88`)
-      - 19. calls QualityProfileRankService.ComputeRanks — as in step 10 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:88`)
-      - 20. calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:89`)
-- 21. calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step 12 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:128`)
-- 22. calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step 12 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:137`)
-- 23. calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step 12 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:144`)
-- 24. calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step 12 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:151`)
-- 25. calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step 12 (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:158`)
+- `28657a7a` calls QualityProfileService.All (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:100`)
+  - `bdc5abe4` reads QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:85`)
+- `87399e9a` calls QualityProfileRankService.SeedAll, only if `profiles.Any()` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:104`)
+  - `53e9e098` calls QualityProfileRankService.AllRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:100`)
+    - `7023841e` reads QualityProfileQualityRanks, only if `_cache.Get` finds nothing stored for the key — ends: database, QualityProfileQualityRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:122`)
+  - `406f9547` calls QualityProfileRankRepository.ReplaceForProfile, only if `existingProfileIds.Contains(profile.Id)` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:110`)
+    - `f745d722` calls QualityProfileRankRepository.DeleteForProfile (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankRepository.cs:23`)
+      - `49211eac` saves QualityProfileQualityRanks — ends: database, QualityProfileQualityRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankRepository.cs:37`)
+    - `1be61814` saves QualityProfileQualityRanks 🟡, only if `toInsert.Count == 0` is false (an earlier guard) — ends: database, QualityProfileQualityRanks (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankRepository.cs:32`)
+  - `1dba56d5` calls QualityProfileRankService.ComputeRanks, only if `existingProfileIds.Contains(profile.Id)` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:110`)
+  - `49c2b346` calls ICached.Clear, only if `seeded` — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:116`)
+- `676a4201` calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:111`)
+  - `bad88bdd` calls QualityProfileService.GetDefaultProfile (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:296`)
+    - `33e2ac19` calls ICustomFormatService.All — ends: hub, ICustomFormatService.All: shared code used by 13 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:253`)
+  - `5d038722` calls QualityProfileService.Add (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:298`)
+    - `07dae4a9` saves QualityProfiles — ends: database, QualityProfiles (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:59`)
+    - `e4e460bd` calls QualityProfileRankService.UpdateRanksForProfile (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:60`)
+      - `3731f66e` calls QualityProfileRankRepository.ReplaceForProfile — as in step `406f9547` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:88`)
+      - `ddefc738` calls QualityProfileRankService.ComputeRanks — as in step `1dba56d5` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:88`)
+      - `67e832e7` calls ICached.Clear — ends: hub, ICached.Clear: shared code used by 30 places (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileRankService.cs:89`)
+- `4bd81107` calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step `676a4201` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:128`)
+- `e49e248f` calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step `676a4201` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:137`)
+- `e7530165` calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step `676a4201` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:144`)
+- `38f7871f` calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step `676a4201` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:151`)
+- `3d0d54ad` calls QualityProfileService.AddDefaultProfile, only if `profiles.Any()` is false (an earlier guard) — as in step `676a4201` (`src/NzbDrone.Core/Profiles/Qualities/QualityProfileService.cs:158`)
 
 ## Scenarios
 

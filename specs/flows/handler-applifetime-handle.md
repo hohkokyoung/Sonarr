@@ -10,8 +10,8 @@
 
 ## Steps
 
-- 1. calls AppLifetime.Shutdown (`src/NzbDrone.Host/AppLifetime.cs:101`)
-  - 2. calls IHostApplicationLifetime.StopApplication in the package Microsoft.Extensions.Hosting.Abstractions — ends: unknown, a package's code (Microsoft.Extensions.Hosting.Abstractions), not walked (`src/NzbDrone.Host/AppLifetime.cs:85`)
+- `d8f71da0` calls AppLifetime.Shutdown (`src/NzbDrone.Host/AppLifetime.cs:101`)
+  - `e82605c5` calls IHostApplicationLifetime.StopApplication in the package Microsoft.Extensions.Hosting.Abstractions — ends: unknown, a package's code (Microsoft.Extensions.Hosting.Abstractions), not walked (`src/NzbDrone.Host/AppLifetime.cs:85`)
 
 ## Scenarios
 

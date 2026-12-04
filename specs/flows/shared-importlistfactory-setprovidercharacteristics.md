@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:40`)
+- `92ae089c` calls ProviderFactory.SetProviderCharacteristics (`src/NzbDrone.Core/ImportLists/ImportListFactory.cs:40`)
 
 ## Scenarios
 

@@ -19,19 +19,19 @@
   "links": [
     {
       "ref": "0106fa2cc608",
-      "step": 2
+      "step": "9351c698"
     },
     {
       "ref": "e9aff74d7209",
-      "step": 3
+      "step": "b88a48cc"
     },
     {
       "ref": "9af189411c0d",
-      "step": 4
+      "step": "5cd0259a"
     },
     {
       "ref": "94de6dad939b",
-      "step": 7
+      "step": "607279ee"
     }
   ],
   "name": "NzbDrone.Core.MediaFiles.Commands.CleanUpRecycleBinCommand",
@@ -60,46 +60,46 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "8a9d320e",
       "ref": "170e452c275c"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "8a9d320e",
+      "id": "9351c698",
       "ref": "1ef95c681502"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "8a9d320e",
+      "id": "b88a48cc",
       "ref": "27810cdf8bbd"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "8a9d320e",
+      "id": "5cd0259a",
       "ref": "a044e46bae7b"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "8a9d320e",
+      "id": "a5f91645",
       "ref": "50d0f7b8aaf5"
     },
     {
-      "backTo": 5,
-      "from": 5,
-      "n": 6,
+      "backTo": "a5f91645",
+      "from": "a5f91645",
+      "id": "4e7b0a28",
       "ref": "3fe3812cfea9"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "a5f91645",
+      "id": "607279ee",
       "ref": "05812fb1b386"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "a5f91645",
+      "id": "5dbeeebd",
       "ref": "3f47a01121e2"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls RegexSpecificationBase.MatchString (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
-- 2. calls RegexSpecificationBase.MatchString — as in step 1 (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
+- `2b321827` calls RegexSpecificationBase.MatchString (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
+- `eb684a22` calls RegexSpecificationBase.MatchString — as in step `2b321827` (`src/NzbDrone.Core/CustomFormats/Specifications/ReleaseTitleSpecification.cs:11`)
 
 ## Scenarios
 

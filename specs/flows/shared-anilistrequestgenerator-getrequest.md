@@ -13,15 +13,15 @@
 
 ## Steps
 
-- 1. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:32`)
-- 2. calls AniListAPI.BuildQuery (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:32`)
-  - 3. calls Json.ToJson, only if `string.IsNullOrEmpty(querySource)` is false (an earlier guard) — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:67`)
-- 4. calls AniListRequestGenerator.BuildStatusFilter (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:35`)
-- 5. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:39`)
+- `00350ff5` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:32`)
+- `a3fabfa0` calls AniListAPI.BuildQuery (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:32`)
+  - `e30236da` calls Json.ToJson, only if `string.IsNullOrEmpty(querySource)` is false (an earlier guard) — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:67`)
+- `a2098324` calls AniListRequestGenerator.BuildStatusFilter (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:35`)
+- `3d412d51` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/ImportLists/AniList/List/AniListRequestGenerator.cs:39`)
 
 ## Early exits
 
-- throws Exception, only if `string.IsNullOrEmpty(querySource)`, in step 2 (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`)
+- throws Exception, only if `string.IsNullOrEmpty(querySource)`, in step `a3fabfa0` (`src/NzbDrone.Core/ImportLists/AniList/AniListAPI.cs:64`)
 
 ## Scenarios
 

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "2a814b839b82",
-      "step": 2
+      "step": "1c1b2701"
     }
   ],
   "name": "TorznabRssParser.GetImdbId",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "aa4fab3a",
       "ref": "326dad913c68"
     },
     {
-      "n": 2,
+      "id": "1c1b2701",
       "ref": "ce13549ac39b"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -10,11 +10,11 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace, only if `!message.NewDownload` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/History/HistoryService.cs:205`)
-- 2. calls HistoryService.FindDownloadId, only if `downloadId.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/History/HistoryService.cs:207`)
-  - 3. calls HistoryRepository.FindDownloadHistory (`src/NzbDrone.Core/History/HistoryService.cs:106`)
-    - 4. reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:107`)
-- 5. saves History, only if `foreach (var episode in message.EpisodeInfo.Episodes)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:235`)
+- `8f553506` calls StringExtensions.IsNullOrWhiteSpace, only if `!message.NewDownload` is false (an earlier guard) — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/History/HistoryService.cs:205`)
+- `0a497d7b` calls HistoryService.FindDownloadId, only if `downloadId.IsNullOrWhiteSpace()` (`src/NzbDrone.Core/History/HistoryService.cs:207`)
+  - `e1ee5f1e` calls HistoryRepository.FindDownloadHistory (`src/NzbDrone.Core/History/HistoryService.cs:106`)
+    - `bc012250` reads History — ends: database, History (`src/NzbDrone.Core/History/HistoryRepository.cs:107`)
+- `4c927843` saves History, only if `foreach (var episode in message.EpisodeInfo.Episodes)` — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:235`)
 
 ## Scenarios
 

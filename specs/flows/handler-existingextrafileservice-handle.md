@@ -7,33 +7,33 @@
 - **Who:** system (runs when NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent is sent, `src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:44`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.MediaFiles.Events.SeriesScannedEvent
-- **Shared steps:** 4–16 in [`part-63b85ee141a3`](pieces/part-63b85ee141a3.md), 21–23 in [`part-6c3e4b256496`](pieces/part-6c3e4b256496.md), 28–33 in [`part-2ce541d3a21b`](pieces/part-2ce541d3a21b.md), 38–48 in [`part-22cff32d2c3b`](pieces/part-22cff32d2c3b.md), 50–74 in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md), 92–94 in [`part-68d74dfb001c`](pieces/part-68d74dfb001c.md), 96–98 in [`part-1d9580a4f049`](pieces/part-1d9580a4f049.md), 137–147 in [`part-fff0b5fe4eff`](pieces/part-fff0b5fe4eff.md), 153–184 in [`part-5f77256ab9dd`](pieces/part-5f77256ab9dd.md), 197–205 in [`part-8bee12a78f37`](pieces/part-8bee12a78f37.md), 207–211 in [`part-271dece5c9ea`](pieces/part-271dece5c9ea.md), 213–216 in [`part-e73b3b461f06`](pieces/part-e73b3b461f06.md); each part lists their guesses and links too
+- **Shared steps:** under `0425df6e` in [`part-fdce1c13`](pieces/part-fdce1c13.md), under `b25292b2` in [`part-60bce898`](pieces/part-60bce898.md), under `e07da163` in [`part-c319b04f`](pieces/part-c319b04f.md), under `2c1683c4` in [`part-27826f6f`](pieces/part-27826f6f.md), under `08212056` in [`part-1bc71207`](pieces/part-1bc71207.md), under `eba73a7c` in [`part-5abbfbf2-e2be9b`](pieces/part-5abbfbf2-e2be9b.md), under `afe244ca` in [`part-b85dd8b5-4c473b`](pieces/part-b85dd8b5-4c473b.md), under `9652a62f` in [`part-816226f1`](pieces/part-816226f1.md), under `4e4385e1` in [`part-8df6be74`](pieces/part-8df6be74.md), under `1e7b1f53` in [`part-fa581e25`](pieces/part-fa581e25.md), under `458c28d5` in [`part-ac2affc4`](pieces/part-ac2affc4.md), under `53d97688` in [`part-eb4d9e58`](pieces/part-eb4d9e58.md), under `40d3a748` in [`part-aee6157b`](pieces/part-aee6157b.md), under `a7259175` in [`part-f8e36141`](pieces/part-f8e36141.md), under `954d5624` in [`part-6c8674bd`](pieces/part-6c8674bd.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 3 guesses, each because: one of 3: ExistingMetadataImporter.ProcessFiles, ExistingOtherExtraImporter.ProcessFiles, ExistingSubtitleImporter.ProcessFiles; which one runs depends on the IImportExistingExtraFiles the call is made on at run time
-  - step 2: calls ExistingMetadataImporter.ProcessFiles
-  - step 234: calls ExistingOtherExtraImporter.ProcessFiles
-  - step 242: calls ExistingSubtitleImporter.ProcessFiles
+  - step `c8e41bec`: calls ExistingMetadataImporter.ProcessFiles
+  - step `b1391052`: calls ExistingOtherExtraImporter.ProcessFiles
+  - step `636c5443`: calls ExistingSubtitleImporter.ProcessFiles
 - 🟡 4 guesses, each because: one of 4: PlexMetadata.FindMetadataFile, RoksboxMetadata.FindMetadataFile, WdtvMetadata.FindMetadataFile, XbmcMetadata.FindMetadataFile; which one runs depends on the IMetadata the call is made on at run time
-  - step 17: calls PlexMetadata.FindMetadataFile
-  - step 20: calls RoksboxMetadata.FindMetadataFile
-  - step 24: calls WdtvMetadata.FindMetadataFile
-  - step 27: calls XbmcMetadata.FindMetadataFile
+  - step `56c28157`: calls PlexMetadata.FindMetadataFile
+  - step `b25292b2`: calls RoksboxMetadata.FindMetadataFile
+  - step `815ee176`: calls WdtvMetadata.FindMetadataFile
+  - step `e07da163`: calls XbmcMetadata.FindMetadataFile
 - 🟡 7 guesses, each because: one of 7: AggregateEpisodes.Aggregate, AggregateLanguage.Aggregate, AggregateQuality.Aggregate, AggregateReleaseGroup.Aggregate, AggregateReleaseHash.Aggregate, AggregateReleaseInfo.Aggregate, AggregateSubtitleInfo.Aggregate; which one runs depends on the IAggregateLocalEpisode the call is made on at run time
-  - step 75: calls AggregateEpisodes.Aggregate
-  - step 136: calls AggregateLanguage.Aggregate
-  - step 148: calls AggregateQuality.Aggregate
-  - step 196: calls AggregateReleaseGroup.Aggregate
-  - step 206: calls AggregateReleaseHash.Aggregate
-  - step 212: calls AggregateReleaseInfo.Aggregate
-  - step 217: calls AggregateSubtitleInfo.Aggregate
+  - step `f1d45db5`: calls AggregateEpisodes.Aggregate
+  - step `4e4385e1`: calls AggregateLanguage.Aggregate
+  - step `473a28fa`: calls AggregateQuality.Aggregate
+  - step `53d97688`: calls AggregateReleaseGroup.Aggregate
+  - step `40d3a748`: calls AggregateReleaseHash.Aggregate
+  - step `a7259175`: calls AggregateReleaseInfo.Aggregate
+  - step `954d5624`: calls AggregateSubtitleInfo.Aggregate
 - 🟡 5 guesses, each because: one of 5: AugmentQualityFromDownloadClientItem.AugmentQuality, AugmentQualityFromFileName.AugmentQuality, AugmentQualityFromFolder.AugmentQuality, AugmentQualityFromMediaInfo.AugmentQuality, AugmentQualityFromReleaseName.AugmentQuality; which one runs depends on the IAugmentQuality the call is made on at run time
-  - step 149: calls AugmentQualityFromDownloadClientItem.AugmentQuality
-  - step 150: calls AugmentQualityFromFileName.AugmentQuality
-  - step 151: calls AugmentQualityFromFolder.AugmentQuality
-  - step 152: calls AugmentQualityFromMediaInfo.AugmentQuality
-  - step 185: calls AugmentQualityFromReleaseName.AugmentQuality
+  - step `a99152a5`: calls AugmentQualityFromDownloadClientItem.AugmentQuality
+  - step `9dd18e6b`: calls AugmentQualityFromFileName.AugmentQuality
+  - step `ae8a4c17`: calls AugmentQualityFromFolder.AugmentQuality
+  - step `1e7b1f53`: calls AugmentQualityFromMediaInfo.AugmentQuality
+  - step `458c28d5`: calls AugmentQualityFromReleaseName.AugmentQuality
 
 ## Checks
 
@@ -42,158 +42,131 @@
 
 ## Steps
 
-- 1. calls ExistingExtraFileService.ImportExtraFiles (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:48`)
-  - 2. calls ExistingMetadataImporter.ProcessFiles 🟡, only if `foreach (var existingExtraFileImporter in _existingExtraFileImporters)` (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:36`)
-    - 3. calls ImportExistingExtraFilesBase.FilterAndClean (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:41`)
-      - steps 4–16: the same in other flows, written once in [`part-63b85ee141a3`](pieces/part-63b85ee141a3.md), where step 1 is step 4 here
-    - 17. calls PlexMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
-      - 18. calls PathExtensions.GetRelativePath, only if `filename == null` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:34`)
-      - 19. calls PathExtensions.GetRelativePath, only if `relativePath == ".plexmatch"` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:42`)
-    - 20. calls RoksboxMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
-      - steps 21–23: the same in other flows, written once in [`part-6c3e4b256496`](pieces/part-6c3e4b256496.md), where step 1 is step 21 here
-    - 24. calls WdtvMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
-      - 25. calls PathExtensions.GetRelativePath, only if `filename == null` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:69`)
-      - 26. calls Parser.ParseTitle, only if `Path.GetFileName(filename).Equals("folder.jpg", StringComparison.InvariantCultureIgnoreCase)` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:97`)
-    - 27. calls XbmcMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
-      - steps 28–33: the same in other flows, written once in [`part-2ce541d3a21b`](pieces/part-2ce541d3a21b.md), where step 1 is step 28 here
-    - 34. calls Parser.ParsePath, only if `metadata.Type == MetadataType.EpisodeImage ||
+- `b4553c9f` calls ExistingExtraFileService.ImportExtraFiles (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:48`)
+  - `c8e41bec` calls ExistingMetadataImporter.ProcessFiles 🟡, only if `foreach (var existingExtraFileImporter in _existingExtraFileImporters)` (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:36`)
+    - `0425df6e` calls ImportExistingExtraFilesBase.FilterAndClean (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:41`)
+      - the steps under `0425df6e` are the same in other flows, written once in [`part-fdce1c13`](pieces/part-fdce1c13.md)
+    - `56c28157` calls PlexMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
+      - `ee1e7ce2` calls PathExtensions.GetRelativePath, only if `filename == null` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:34`)
+      - `14202d7b` calls PathExtensions.GetRelativePath, only if `relativePath == ".plexmatch"` — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Plex/PlexMetadata.cs:42`)
+    - `b25292b2` calls RoksboxMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
+      - the steps under `b25292b2` are the same in other flows, written once in [`part-60bce898`](pieces/part-60bce898.md)
+    - `815ee176` calls WdtvMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
+      - `cee9dfd7` calls PathExtensions.GetRelativePath, only if `filename == null` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:69`)
+      - `0f5496d6` calls Parser.ParseTitle, only if `Path.GetFileName(filename).Equals("folder.jpg", StringComparison.InvariantCultureIgnoreCase)` is false (an earlier guard) — ends: hub, Parser.ParseTitle: shared code used by 30 places (`src/NzbDrone.Core/Extras/Metadata/Consumers/Wdtv/WdtvMetadata.cs:97`)
+    - `e07da163` calls XbmcMetadata.FindMetadataFile 🟡, only if `foreach (var consumer in _consumers)` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:54`)
+      - the steps under `e07da163` are the same in other flows, written once in [`part-c319b04f`](pieces/part-c319b04f.md)
+    - `b5e9fe06` calls Parser.ParsePath, only if `metadata.Type == MetadataType.EpisodeImage ||
                         metadata.Type == MetadataType.EpisodeMetadata` — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:66`)
-    - 35. calls AggregationService.Augment, only if `metadata.Type == MetadataType.EpisodeImage ||
+    - `f33ebaec` calls AggregationService.Augment, only if `metadata.Type == MetadataType.EpisodeImage ||
                         metadata.Type == MetadataType.EpisodeMetadata` (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:73`)
-      - 36. calls IDiskProvider.GetFileSize — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:55`)
-      - 37. calls SceneNameCalculator.GetSceneName, only if `localEpisode.SceneSource` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:56`)
-        - steps 38–48: the same in other flows, written once in [`part-22cff32d2c3b`](pieces/part-22cff32d2c3b.md), where step 1 is step 38 here
-      - 49. calls VideoFileInfoReader.GetMediaInfo, only if `isMediaFile && (!localEpisode.ExistingFile || _configService.EnableMediaInfo)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:60`)
-        - steps 50–74: the same in other flows, written once in [`part-f097c2ed61f3`](pieces/part-f097c2ed61f3.md), where step 1 is step 50 here
-      - 75. calls AggregateEpisodes.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - 76. calls AggregateEpisodes.GetEpisodes (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:24`)
-          - 77. calls AggregateEpisodes.GetBestEpisodeInfo (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:69`)
-            - 78. calls SceneChecker.IsSceneTitle — as in step 45 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:35`)
-            - 79. calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `!localEpisode.OtherVideoFiles && !SceneChecker.IsSceneTitle(Path.GetFileNameWithoutExtension(localEpisode.Path))` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:39`)
-            - 80. calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `downloadClientEpisodeInfo != null &&
+      - `96e44f5f` calls IDiskProvider.GetFileSize — ends: hub, IDiskProvider.GetFileSize: shared code used by 24 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:55`)
+      - `2c1683c4` calls SceneNameCalculator.GetSceneName, only if `localEpisode.SceneSource` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:56`)
+        - the steps under `2c1683c4` are the same in other flows, written once in [`part-27826f6f`](pieces/part-27826f6f.md)
+      - `08212056` calls VideoFileInfoReader.GetMediaInfo, only if `isMediaFile && (!localEpisode.ExistingFile || _configService.EnableMediaInfo)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:60`)
+        - the steps under `08212056` are the same in other flows, written once in [`part-1bc71207`](pieces/part-1bc71207.md)
+      - `f1d45db5` calls AggregateEpisodes.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - `b4591720` calls AggregateEpisodes.GetEpisodes (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:24`)
+          - `ac9fdc87` calls AggregateEpisodes.GetBestEpisodeInfo (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:69`)
+            - `7a4b466d` calls SceneChecker.IsSceneTitle — as in step `e6ad2af2` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:35`)
+            - `7809910f` calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `!localEpisode.OtherVideoFiles && !SceneChecker.IsSceneTitle(Path.GetFileNameWithoutExtension(localEpisode.Path))` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:39`)
+            - `70cec4cd` calls AggregateEpisodes.PreferOtherEpisodeInfo, only if `downloadClientEpisodeInfo != null &&
                     !downloadClientEpisodeInfo.FullSeason &&
-                    PreferOtherEpisodeInfo(parsedEpisodeInfo, downloadClientEpisodeInfo)` is false — as in step 79 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:45`)
-            - 81. calls AggregateEpisodes.GetSpecialEpisodeInfo, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:53`)
-              - 82. calls ParsingService.ParseSpecialEpisodeTitle (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:62`)
-                - 83. calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo != null && parsedEpisodeInfo.IsPossibleSceneSeasonSpecial && series.UseSceneNumbering` — ends: depth, 8 real calls; not walked: EpisodeService.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Parser/ParsingService.cs:481`)
-                - 84. calls EpisodeService.FindEpisodeByTitle — ends: depth, 8 real calls; not walked: EpisodeService.FindEpisodeByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:488`)
-                - 85. calls QualityParser.ParseQuality, only if `episode != null` — ends: depth, 8 real calls; not walked: QualityParser.ParseQuality (`src/NzbDrone.Core/Parser/ParsingService.cs:504`)
-                - 86. calls ReleaseGroupParser.ParseReleaseGroup, only if `episode != null` — ends: depth, 8 real calls; not walked: ReleaseGroupParser.ParseReleaseGroup (`src/NzbDrone.Core/Parser/ParsingService.cs:505`)
-                - 87. calls LanguageParser.ParseLanguages, only if `episode != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/ParsingService.cs:506`)
-          - 88. calls ValidateParsedEpisodeInfo.ValidateForSeriesType, only if `bestEpisodeInfoForEpisodes == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:77`)
-          - 89. calls ParsingService.GetEpisodes, only if `ValidateParsedEpisodeInfo.ValidateForSeriesType(bestEpisodeInfoForEpisodes, localEpisode.Series, isMediaFile)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:79`)
-            - 90. calls ParsingService.Map, only if `sceneSource` (`src/NzbDrone.Core/Parser/ParsingService.cs:280`)
-              - 91. calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/Parser/ParsingService.cs:203`)
-                - steps 92–94: the same in other flows, written once in [`part-68d74dfb001c`](pieces/part-68d74dfb001c.md), where step 1 is step 92 here
-              - 95. calls ParsingService.MapSeasonNumber, only if `sceneMapping != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:216`)
-                - steps 96–98: the same in other flows, written once in [`part-1d9580a4f049`](pieces/part-1d9580a4f049.md), where step 1 is step 96 here
-              - 99. calls ParsingService.FindSeries, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:226`)
-                - 100. calls SeriesService.FindByTvdbId, only if `searchCriteria != null && searchCriteria.Series.TvdbId == sceneMapping.TvdbId` is false (an earlier guard) — ends: depth, 8 real calls; not walked: SeriesService.FindByTvdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:528`)
-                - 101. calls StringExtensions.IsNotNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:541`)
-                - 102. calls Parser.CleanSeriesTitle, only if `searchCriteria != null` — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:542`)
-                - 103. calls Parser.CleanSeriesTitle, only if `searchCriteria.Series.CleanOriginalTitle.IsNotNullOrWhiteSpace() &&
+                    PreferOtherEpisodeInfo(parsedEpisodeInfo, downloadClientEpisodeInfo)` is false — as in step `7809910f` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:45`)
+            - `1c64b919` calls AggregateEpisodes.GetSpecialEpisodeInfo, only if `parsedEpisodeInfo == null` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:53`)
+              - `faea28bf` calls ParsingService.ParseSpecialEpisodeTitle (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:62`)
+                - `286af153` calls EpisodeService.FindEpisodesBySceneNumbering, only if `parsedEpisodeInfo != null && parsedEpisodeInfo.IsPossibleSceneSeasonSpecial && series.UseSceneNumbering` — ends: depth, 8 real calls; not walked: EpisodeService.FindEpisodesBySceneNumbering (`src/NzbDrone.Core/Parser/ParsingService.cs:481`)
+                - `35494bae` calls EpisodeService.FindEpisodeByTitle — ends: depth, 8 real calls; not walked: EpisodeService.FindEpisodeByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:488`)
+                - `67db6fb8` calls QualityParser.ParseQuality, only if `episode != null` — ends: depth, 8 real calls; not walked: QualityParser.ParseQuality (`src/NzbDrone.Core/Parser/ParsingService.cs:504`)
+                - `3b431218` calls ReleaseGroupParser.ParseReleaseGroup, only if `episode != null` — ends: depth, 8 real calls; not walked: ReleaseGroupParser.ParseReleaseGroup (`src/NzbDrone.Core/Parser/ParsingService.cs:505`)
+                - `f0ea8e58` calls LanguageParser.ParseLanguages, only if `episode != null` — ends: hub, LanguageParser.ParseLanguages: shared code used by 11 places (`src/NzbDrone.Core/Parser/ParsingService.cs:506`)
+          - `117fca52` calls ValidateParsedEpisodeInfo.ValidateForSeriesType, only if `bestEpisodeInfoForEpisodes == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:77`)
+          - `3f3e5b90` calls ParsingService.GetEpisodes, only if `ValidateParsedEpisodeInfo.ValidateForSeriesType(bestEpisodeInfoForEpisodes, localEpisode.Series, isMediaFile)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:79`)
+            - `60c2cb2e` calls ParsingService.Map, only if `sceneSource` (`src/NzbDrone.Core/Parser/ParsingService.cs:280`)
+              - `eba73a7c` calls SceneMappingService.FindSceneMapping (`src/NzbDrone.Core/Parser/ParsingService.cs:203`)
+                - the steps under `eba73a7c` are the same in other flows, written once in [`part-5abbfbf2-e2be9b`](pieces/part-5abbfbf2-e2be9b.md)
+              - `afe244ca` calls ParsingService.MapSeasonNumber, only if `sceneMapping != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:216`)
+                - the steps under `afe244ca` are the same in other flows, written once in [`part-b85dd8b5-4c473b`](pieces/part-b85dd8b5-4c473b.md)
+              - `ae39eb9a` calls ParsingService.FindSeries, only if `series == null` (`src/NzbDrone.Core/Parser/ParsingService.cs:226`)
+                - `b15d571d` calls SeriesService.FindByTvdbId, only if `searchCriteria != null && searchCriteria.Series.TvdbId == sceneMapping.TvdbId` is false (an earlier guard) — ends: depth, 8 real calls; not walked: SeriesService.FindByTvdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:528`)
+                - `bb966e68` calls StringExtensions.IsNotNullOrWhiteSpace, only if `searchCriteria != null` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:541`)
+                - `aef5844a` calls Parser.CleanSeriesTitle, only if `searchCriteria != null` — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:542`)
+                - `e0bf5577` calls Parser.CleanSeriesTitle, only if `searchCriteria.Series.CleanOriginalTitle.IsNotNullOrWhiteSpace() &&
                     searchCriteria.Series.CleanOriginalTitle == parsedEpisodeInfo.SeriesTitle.CleanSeriesTitle()` is false (an earlier guard) — ends: hub, Parser.CleanSeriesTitle: shared code used by 15 places (`src/NzbDrone.Core/Parser/ParsingService.cs:547`)
-                - 104. calls SentryLoggerExtensions.WriteSentryWarn, only if `tvdbId > 0 && tvdbId == searchCriteria.Series.TvdbId` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:554`)
-                - 105. calls SentryLoggerExtensions.WriteSentryWarn, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:566`)
-                - 106. calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:576`)
-                - 107. calls SentryLoggerExtensions.WriteSentryWarn, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal) && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:578`)
-                - 108. calls ParsingService.SelectTitleMatch, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
-                - 109. calls SeriesService.FindAllByTitle, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
-                - 110. calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesByAllTitles (`src/NzbDrone.Core/Parser/ParsingService.cs:600`)
-                - 111. calls ParsingService.SelectTitleMatch, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
-                - 112. calls SeriesService.FindAllByTitle, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
-                - 113. calls ParsingService.GetSeriesAliasTitleAndYear, only if `series == null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesAliasTitleAndYear (`src/NzbDrone.Core/Parser/ParsingService.cs:611`)
-                - 114. calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — ends: depth, 8 real calls; not walked: SeriesService.FindByTvdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:618`)
-                - 115. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:622`)
-                - 116. calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0 && tvdbId <= 0` — ends: depth, 8 real calls; not walked: ParsingService.FindSeriesByTvRageId (`src/NzbDrone.Core/Parser/ParsingService.cs:635`)
-                - 117. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:639`)
-                - 118. calls StringExtensions.IsNotNullOrWhiteSpace, only if `sceneMapping != null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:650`)
-                - 119. calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace() && tvdbId <= 0` — ends: depth, 8 real calls; not walked: ParsingService.FindSeriesByImdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:652`)
-                - 120. calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:656`)
-              - 121. calls ValidateParsedEpisodeInfo.ValidateForSeriesType, only if `series != null` — as in step 88 (`src/NzbDrone.Core/Parser/ParsingService.cs:254`)
-              - 122. calls ParsingService.GetEpisodes, only if `remoteEpisode.MappedSeasonNumber.HasValue &&
+                - `e3a41b39` calls SentryLoggerExtensions.WriteSentryWarn, only if `tvdbId > 0 && tvdbId == searchCriteria.Series.TvdbId` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:554`)
+                - `a6842bc1` calls SentryLoggerExtensions.WriteSentryWarn, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:566`)
+                - `0946eaf4` calls StringExtensions.IsNotNullOrWhiteSpace, only if `tvRageId > 0 && tvRageId == searchCriteria.Series.TvRageId && tvdbId <= 0` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:576`)
+                - `6736c8ba` calls SentryLoggerExtensions.WriteSentryWarn, only if `imdbId.IsNotNullOrWhiteSpace() && imdbId.Equals(searchCriteria.Series.ImdbId, StringComparison.Ordinal) && tvdbId <= 0` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:578`)
+                - `21d2f0eb` calls ParsingService.SelectTitleMatch, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
+                - `cdfab8f8` calls SeriesService.FindAllByTitle, only if `sceneMapping != null` is false (an earlier guard) — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:591`)
+                - `c1d3df42` calls ParsingService.GetSeriesByAllTitles, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.AllTitles != null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesByAllTitles (`src/NzbDrone.Core/Parser/ParsingService.cs:600`)
+                - `92891828` calls ParsingService.SelectTitleMatch, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: ParsingService.SelectTitleMatch (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
+                - `a0e8aecf` calls SeriesService.FindAllByTitle, only if `series == null && parsedEpisodeInfo.SeriesTitleInfo.Year > 0` — ends: depth, 8 real calls; not walked: SeriesService.FindAllByTitle (`src/NzbDrone.Core/Parser/ParsingService.cs:606`)
+                - `ffb574ae` calls ParsingService.GetSeriesAliasTitleAndYear, only if `series == null` — ends: depth, 8 real calls; not walked: ParsingService.GetSeriesAliasTitleAndYear (`src/NzbDrone.Core/Parser/ParsingService.cs:611`)
+                - `faa071e0` calls SeriesService.FindByTvdbId, only if `series == null && tvdbId > 0` — ends: depth, 8 real calls; not walked: SeriesService.FindByTvdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:618`)
+                - `3cc9a02e` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:622`)
+                - `283b243b` calls ParsingService.FindSeriesByTvRageId, only if `series == null && tvRageId > 0 && tvdbId <= 0` — ends: depth, 8 real calls; not walked: ParsingService.FindSeriesByTvRageId (`src/NzbDrone.Core/Parser/ParsingService.cs:635`)
+                - `e2bd9ed0` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:639`)
+                - `f7a99d42` calls StringExtensions.IsNotNullOrWhiteSpace, only if `sceneMapping != null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Parser/ParsingService.cs:650`)
+                - `21ea590c` calls ParsingService.FindSeriesByImdbId, only if `series == null && imdbId.IsNotNullOrWhiteSpace() && tvdbId <= 0` — ends: depth, 8 real calls; not walked: ParsingService.FindSeriesByImdbId (`src/NzbDrone.Core/Parser/ParsingService.cs:652`)
+                - `e319ee65` calls SentryLoggerExtensions.WriteSentryWarn, only if `series != null` — ends: depth, 8 real calls; not walked: SentryLoggerExtensions.WriteSentryWarn (`src/NzbDrone.Core/Parser/ParsingService.cs:656`)
+              - `8893d167` calls ValidateParsedEpisodeInfo.ValidateForSeriesType, only if `series != null` — as in step `117fca52` (`src/NzbDrone.Core/Parser/ParsingService.cs:254`)
+              - `9652a62f` calls ParsingService.GetEpisodes, only if `remoteEpisode.MappedSeasonNumber.HasValue &&
                     ValidateParsedEpisodeInfo.ValidateForSeriesType(parsedEpisodeInfo, series)` (`src/NzbDrone.Core/Parser/ParsingService.cs:256`)
-                - 123. calls ParsingService.GetMultiSeasonEpisodes, only if `parsedEpisodeInfo.IsMultiSeason` — ends: depth, 8 real calls; not walked: ParsingService.GetMultiSeasonEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:299`)
-                - 124. calls ParsingService.GetSeasonEpisodes, only if `parsedEpisodeInfo.IsMultiSeason` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.GetSeasonEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:302`)
-                - 125. calls ParsingService.GetDailyEpisode, only if `parsedEpisodeInfo.IsDaily` — ends: depth, 8 real calls; not walked: ParsingService.GetDailyEpisode (`src/NzbDrone.Core/Parser/ParsingService.cs:307`)
-                - 126. calls ParsingService.GetAnimeEpisodes, only if `parsedEpisodeInfo.IsAbsoluteNumbering` — ends: depth, 8 real calls; not walked: ParsingService.GetAnimeEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:319`)
-                - 127. calls ParsingService.ParseSpecialEpisodeTitle, only if `parsedEpisodeInfo.IsPossibleSceneSeasonSpecial` — as in step 82 (`src/NzbDrone.Core/Parser/ParsingService.cs:324`)
-                - 128. calls ParsingService.GetStandardEpisodes, only if `parsedSpecialEpisodeInfo != null` — ends: depth, 8 real calls; not walked: ParsingService.GetStandardEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:329`)
-                - 129. calls ParsingService.GetStandardEpisodes, only if `parsedEpisodeInfo.Special && mappedSeasonNumber != 0` is false (an earlier guard) — ends: depth, 8 real calls; not walked: ParsingService.GetStandardEpisodes (`src/NzbDrone.Core/Parser/ParsingService.cs:338`)
-              - 130. calls EnumerableExtensions.ToDictionaryIgnoreDuplicates, only if `searchCriteria != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:269`)
-            - 131. calls EnumerableExtensions.Empty, only if `sceneSource` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:285`)
-            - 132. calls ParsingService.GetEpisodes, only if `parsedEpisodeInfo.SeasonNumbers.Empty()` is false (an earlier guard) — as in step 122 (`src/NzbDrone.Core/Parser/ParsingService.cs:290`)
-          - 133. calls EnumerableExtensions.Empty, only if `ValidateParsedEpisodeInfo.ValidateForSeriesType(bestEpisodeInfoForEpisodes, localEpisode.Series, isMediaFile)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:81`)
-          - 134. calls AggregateEpisodes.GetSpecialEpisodeInfo, only if `episodes.Empty() && bestEpisodeInfoForEpisodes.IsPossibleSpecialEpisode` — as in step 81 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:83`)
-          - 135. calls ParsingService.GetEpisodes, only if `parsedSpecialEpisodeInfo != null` — as in step 89 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:87`)
-      - 136. calls AggregateLanguage.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - steps 137–147: the same in other flows, written once in [`part-fff0b5fe4eff`](pieces/part-fff0b5fe4eff.md), where step 1 is step 137 here
-      - 148. calls AggregateQuality.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - 149. calls AugmentQualityFromDownloadClientItem.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
-        - 150. calls AugmentQualityFromFileName.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
-        - 151. calls AugmentQualityFromFolder.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
-        - 152. calls AugmentQualityFromMediaInfo.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
-          - steps 153–184: the same in other flows, written once in [`part-5f77256ab9dd`](pieces/part-5f77256ab9dd.md), where step 1 is step 153 here
-        - 185. calls AugmentQualityFromReleaseName.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
-          - 186. calls DownloadHistoryService.GetLatestGrab, only if `downloadClientItem == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Quality/AugmentQualityFromReleaseName.cs:29`)
-            - 187. calls DownloadHistoryRepository.FindByDownloadId (`src/NzbDrone.Core/Download/History/DownloadHistoryService.cs:91`)
-              - 188. reads DownloadHistory — ends: database, DownloadHistory (`src/NzbDrone.Core/Download/History/DownloadHistoryRepository.cs:23`)
-          - 189. calls QualityParser.ParseQuality, only if `history == null` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/Augmenters/Quality/AugmentQualityFromReleaseName.cs:36`)
-            - 190. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Parser/QualityParser.cs:72`)
-            - 191. calls QualityParser.ParseQualityName, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 154 (`src/NzbDrone.Core/Parser/QualityParser.cs:79`)
-            - 192. calls PathExtensions.ContainsInvalidPathChars, only if `name.IsNullOrWhiteSpace()` is false (an earlier guard) (`src/NzbDrone.Core/Parser/QualityParser.cs:82`)
-              - 193. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/PathExtensions.cs:210`)
-            - 194. calls MediaFileExtensions.GetQualityForExtension, only if `result.Quality == Quality.Unknown && !name.ContainsInvalidPathChars()` — as in step 166 (`src/NzbDrone.Core/Parser/QualityParser.cs:86`)
-        - 195. calls QualityFinder.FindBySourceAndResolution — as in step 167 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:81`)
-      - 196. calls AggregateReleaseGroup.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - steps 197–205: the same in other flows, written once in [`part-8bee12a78f37`](pieces/part-8bee12a78f37.md), where step 1 is step 197 here
-      - 206. calls AggregateReleaseHash.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - steps 207–211: the same in other flows, written once in [`part-271dece5c9ea`](pieces/part-271dece5c9ea.md), where step 1 is step 207 here
-      - 212. calls AggregateReleaseInfo.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - steps 213–216: the same in other flows, written once in [`part-e73b3b461f06`](pieces/part-e73b3b461f06.md), where step 1 is step 213 here
-      - 217. calls AggregateSubtitleInfo.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
-        - 218. calls EnumerableExtensions.Empty, only if `!isSubtitleFile` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:34`)
-        - 219. calls AggregateSubtitleInfo.CleanSubtitleTitleInfo, only if `localEpisode.Episodes.Empty()` is false (an earlier guard) (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:41`)
-          - 220. calls LanguageParser.ParseSubtitleLanguageInformation (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:48`)
-            - 221. calls LanguageParser.ParseBasicSubtitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:283`)
-              - 222. calls LanguageParser.ParseLanguageTags (`src/NzbDrone.Core/Parser/LanguageParser.cs:269`)
-                - 223. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:337`)
-              - 224. calls LanguageParser.ParseSubtitleLanguage (`src/NzbDrone.Core/Parser/LanguageParser.cs:270`)
-                - 225. calls IsoLanguages.Find, only if `languageMatch.Success` — as in step 145 (`src/NzbDrone.Core/Parser/LanguageParser.cs:241`)
-                - 226. calls Language.ToString, only if `foreach (var language in Language.All)` — ends: depth, 8 real calls; not walked: Language.ToString (`src/NzbDrone.Core/Parser/LanguageParser.cs:248`)
-            - 227. calls IsoLanguages.Find, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — as in step 145 (`src/NzbDrone.Core/Parser/LanguageParser.cs:287`)
-            - 228. calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:294`)
-            - 229. calls EnumerableExtensions.Empty, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:300`)
-            - 230. calls LanguageParser.UpdateTitleAndCopyFromTitle, only if `!matchTitle.Groups["title"].Success || (matchTitle.Groups["iso_code"].Captures.Count is var languageCodeNumber && languageCodeNumber != 1)` is false (an earlier guard) (`src/NzbDrone.Core/Parser/LanguageParser.cs:306`)
-          - 231. calls LanguageParser.ParseBasicSubtitle, only if `subtitleTitleInfo.TitleFirst && (episodeFileTitle.Contains(subtitleTitleInfo.RawTitle, StringComparison.OrdinalIgnoreCase) || originalEpisodeFileTitle.Contains(subtitleTitleInfo.RawTitle, StringComparison.OrdinalIgnoreCase))` — as in step 221 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:57`)
-    - 232. calls EnumerableExtensions.Empty, only if `metadata.Type == MetadataType.EpisodeImage ||
+                - the steps under `9652a62f` are the same in other flows, written once in [`part-816226f1`](pieces/part-816226f1.md)
+              - `bdea3742` calls EnumerableExtensions.ToDictionaryIgnoreDuplicates, only if `searchCriteria != null` (`src/NzbDrone.Core/Parser/ParsingService.cs:269`)
+            - `261bb5a4` calls EnumerableExtensions.Empty, only if `sceneSource` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/ParsingService.cs:285`)
+            - `2d5f559a` calls ParsingService.GetEpisodes, only if `parsedEpisodeInfo.SeasonNumbers.Empty()` is false (an earlier guard) — as in step `9652a62f` (`src/NzbDrone.Core/Parser/ParsingService.cs:290`)
+          - `7c007108` calls EnumerableExtensions.Empty, only if `ValidateParsedEpisodeInfo.ValidateForSeriesType(bestEpisodeInfoForEpisodes, localEpisode.Series, isMediaFile)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:81`)
+          - `b226edc7` calls AggregateEpisodes.GetSpecialEpisodeInfo, only if `episodes.Empty() && bestEpisodeInfoForEpisodes.IsPossibleSpecialEpisode` — as in step `1c64b919` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:83`)
+          - `bd4079ea` calls ParsingService.GetEpisodes, only if `parsedSpecialEpisodeInfo != null` — as in step `3f3e5b90` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:87`)
+      - `4e4385e1` calls AggregateLanguage.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - the steps under `4e4385e1` are the same in other flows, written once in [`part-8df6be74`](pieces/part-8df6be74.md)
+      - `473a28fa` calls AggregateQuality.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - `a99152a5` calls AugmentQualityFromDownloadClientItem.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
+        - `9dd18e6b` calls AugmentQualityFromFileName.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
+        - `ae8a4c17` calls AugmentQualityFromFolder.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
+        - `1e7b1f53` calls AugmentQualityFromMediaInfo.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
+          - the steps under `1e7b1f53` are the same in other flows, written once in [`part-fa581e25`](pieces/part-fa581e25.md)
+        - `458c28d5` calls AugmentQualityFromReleaseName.AugmentQuality 🟡, only if `foreach (var augmentQuality in _augmentQualities)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:36`)
+          - the steps under `458c28d5` are the same in other flows, written once in [`part-ac2affc4`](pieces/part-ac2affc4.md)
+        - `2cdcea5c` calls QualityFinder.FindBySourceAndResolution — as in step `f15e4002` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateQuality.cs:81`)
+      - `53d97688` calls AggregateReleaseGroup.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - the steps under `53d97688` are the same in other flows, written once in [`part-eb4d9e58`](pieces/part-eb4d9e58.md)
+      - `40d3a748` calls AggregateReleaseHash.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - the steps under `40d3a748` are the same in other flows, written once in [`part-aee6157b`](pieces/part-aee6157b.md)
+      - `a7259175` calls AggregateReleaseInfo.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - the steps under `a7259175` are the same in other flows, written once in [`part-f8e36141`](pieces/part-f8e36141.md)
+      - `954d5624` calls AggregateSubtitleInfo.Aggregate 🟡, only if `foreach (var augmenter in _augmenters)` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:67`)
+        - the steps under `954d5624` are the same in other flows, written once in [`part-6c8674bd`](pieces/part-6c8674bd.md)
+    - `0f199af0` calls EnumerableExtensions.Empty, only if `metadata.Type == MetadataType.EpisodeImage ||
                         metadata.Type == MetadataType.EpisodeMetadata` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:81`)
-    - 233. calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:104`)
-  - 234. calls ExistingOtherExtraImporter.ProcessFiles 🟡, only if `foreach (var existingExtraFileImporter in _existingExtraFileImporters)` (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:36`)
-    - 235. calls ImportExistingExtraFilesBase.FilterAndClean — as in step 3 (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:36`)
-    - 236. calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var possibleExtraFile in filterResult.FilesOnDisk)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:42`)
-    - 237. calls Parser.ParsePath, only if `extension.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:50`)
-    - 238. calls AggregationService.Augment, only if `extension.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step 35 (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:57`)
-    - 239. calls EnumerableExtensions.Empty, only if `extension.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:65`)
-    - 240. calls PathExtensions.GetRelativePath, only if `localEpisode.Episodes.DistinctBy(e => e.EpisodeFileId).Count() > 1` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:82`)
-    - 241. calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:90`)
-  - 242. calls ExistingSubtitleImporter.ProcessFiles 🟡, only if `foreach (var existingExtraFileImporter in _existingExtraFileImporters)` (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:36`)
-    - 243. calls ImportExistingExtraFilesBase.FilterAndClean — as in step 3 (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:37`)
-    - 244. calls Parser.ParsePath, only if `SubtitleFileExtensions.Extensions.Contains(extension)` — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:47`)
-    - 245. calls AggregationService.Augment, only if `SubtitleFileExtensions.Extensions.Contains(extension)` — as in step 35 (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:55`)
-    - 246. calls EnumerableExtensions.Empty, only if `SubtitleFileExtensions.Extensions.Contains(extension)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:63`)
-    - 247. calls PathExtensions.GetRelativePath, only if `localEpisode.Episodes.DistinctBy(e => e.EpisodeFileId).Count() > 1` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:82`)
-    - 248. calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:95`)
+    - `1f9a81bb` calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:104`)
+  - `b1391052` calls ExistingOtherExtraImporter.ProcessFiles 🟡, only if `foreach (var existingExtraFileImporter in _existingExtraFileImporters)` (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:36`)
+    - `f9817bbe` calls ImportExistingExtraFilesBase.FilterAndClean — as in step `0425df6e` (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:36`)
+    - `d6d4c10e` calls StringExtensions.IsNullOrWhiteSpace, only if `foreach (var possibleExtraFile in filterResult.FilesOnDisk)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:42`)
+    - `14c36512` calls Parser.ParsePath, only if `extension.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:50`)
+    - `cd9187df` calls AggregationService.Augment, only if `extension.IsNullOrWhiteSpace()` is false (an earlier guard) — as in step `f33ebaec` (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:57`)
+    - `710d695e` calls EnumerableExtensions.Empty, only if `extension.IsNullOrWhiteSpace()` is false (an earlier guard) — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:65`)
+    - `9e826b54` calls PathExtensions.GetRelativePath, only if `localEpisode.Episodes.DistinctBy(e => e.EpisodeFileId).Count() > 1` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:82`)
+    - `ce90f3c9` calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:90`)
+  - `636c5443` calls ExistingSubtitleImporter.ProcessFiles 🟡, only if `foreach (var existingExtraFileImporter in _existingExtraFileImporters)` (`src/NzbDrone.Core/Extras/ExistingExtraFileService.cs:36`)
+    - `b73342e1` calls ImportExistingExtraFilesBase.FilterAndClean — as in step `0425df6e` (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:37`)
+    - `adee173f` calls Parser.ParsePath, only if `SubtitleFileExtensions.Extensions.Contains(extension)` — ends: hub, Parser.ParsePath: shared code used by 14 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:47`)
+    - `65683770` calls AggregationService.Augment, only if `SubtitleFileExtensions.Extensions.Contains(extension)` — as in step `f33ebaec` (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:55`)
+    - `5f9ec99f` calls EnumerableExtensions.Empty, only if `SubtitleFileExtensions.Extensions.Contains(extension)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:63`)
+    - `70538d7f` calls PathExtensions.GetRelativePath, only if `localEpisode.Episodes.DistinctBy(e => e.EpisodeFileId).Count() > 1` is false (an earlier guard) — ends: hub, PathExtensions.GetRelativePath: shared code used by 34 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:82`)
+    - `1c9b110b` calls IExtraFileService.Upsert — ends: hub, IExtraFileService.Upsert: shared code used by 11 places (`src/NzbDrone.Core/Extras/Subtitles/ExistingSubtitleImporter.cs:95`)
 
 ## Early exits
 
-- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step 49 (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
+- throws FileNotFoundException, only if `!_diskProvider.FileExists(filename)`, in step `08212056` (`src/NzbDrone.Core/MediaFiles/MediaInfo/VideoFileInfoReader.cs:45`)
 
 ## Handled errors
 
-- throws AugmentingFailedException, in step 35 (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:51`), caught by `src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:75`
-- throws InvalidSceneMappingException, in step 91 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
-- throws ArgumentNullException, in step 192 (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
+- throws AugmentingFailedException, in step `f33ebaec` (`src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:51`), caught by `src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:75`
+- throws InvalidSceneMappingException, in step `eba73a7c` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
+- throws ArgumentNullException, in step `a200ab1f` (`src/NzbDrone.Common/Extensions/PathExtensions.cs:212`), caught by `src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/AggregationService.cs:69`
 
 ## Scenarios
 
@@ -235,21 +208,8 @@
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:650) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: 8 calls deep; ParsingService.FindSeriesByImdbId's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:652) → [`shared-parsingservice-findseriesbyimdbid`](shared-parsingservice-findseriesbyimdbid.md)
 - Stops here: 8 calls deep; SentryLoggerExtensions.WriteSentryWarn's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:656) → [`shared-sentryloggerextensions-writesentrywarn`](shared-sentryloggerextensions-writesentrywarn.md)
-- Stops here: 8 calls deep; ParsingService.GetMultiSeasonEpisodes's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:299) → [`shared-parsingservice-getmultiseasonepisodes`](shared-parsingservice-getmultiseasonepisodes.md)
-- Stops here: 8 calls deep; ParsingService.GetSeasonEpisodes's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:302) → [`shared-parsingservice-getseasonepisodes`](shared-parsingservice-getseasonepisodes.md)
-- Stops here: 8 calls deep; ParsingService.GetDailyEpisode's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:307) → [`shared-parsingservice-getdailyepisode`](shared-parsingservice-getdailyepisode.md)
-- Stops here: 8 calls deep; ParsingService.GetAnimeEpisodes's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:319) → [`shared-parsingservice-getanimeepisodes`](shared-parsingservice-getanimeepisodes.md)
-- Stops here: 8 calls deep; ParsingService.GetStandardEpisodes's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:329) → [`shared-parsingservice-getstandardepisodes`](shared-parsingservice-getstandardepisodes.md)
-- Stops here: 8 calls deep; ParsingService.GetStandardEpisodes's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:338) → [`shared-parsingservice-getstandardepisodes`](shared-parsingservice-getstandardepisodes.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Parser/ParsingService.cs:285) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateEpisodes.cs:81) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Parser/QualityParser.cs:72) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Common/Extensions/PathExtensions.cs:210) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/MediaFiles/EpisodeImport/Aggregation/Aggregators/AggregateSubtitleInfo.cs:34) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Parser/LanguageParser.cs:337) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: 8 calls deep; Language.ToString's own walk continues it (src/NzbDrone.Core/Parser/LanguageParser.cs:248) → [`shared-language-tostring`](shared-language-tostring.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Parser/LanguageParser.cs:294) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
-- Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Parser/LanguageParser.cs:300) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 115 places; EnumerableExtensions.Empty's own walk continues it (src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:81) → [`shared-enumerableextensions-empty`](shared-enumerableextensions-empty.md)
 - Stops here: shared code used by 11 places; IExtraFileService.Upsert's own walk continues it (src/NzbDrone.Core/Extras/Metadata/ExistingMetadataImporter.cs:104) → [`shared-extrafileservice-upsert`](shared-extrafileservice-upsert.md)
 - Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Extras/Others/ExistingOtherExtraImporter.cs:42) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)

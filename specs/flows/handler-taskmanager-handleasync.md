@@ -10,14 +10,14 @@
 
 ## Steps
 
-- 1. calls ScheduledTaskRepository.GetDefinition (`src/NzbDrone.Core/Jobs/TaskManager.cs:231`)
-  - 2. reads ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/ScheduledTaskRepository.cs:23`)
-- 3. calls TaskManager.GetRssSyncInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:232`)
-- 4. calls ScheduledTaskRepository.GetDefinition — as in step 1 (`src/NzbDrone.Core/Jobs/TaskManager.cs:234`)
-- 5. calls TaskManager.GetBackupInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:235`)
-- 6. saves ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:237`)
-- 7. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:239`)
-- 8. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:240`)
+- `3f164564` calls ScheduledTaskRepository.GetDefinition (`src/NzbDrone.Core/Jobs/TaskManager.cs:231`)
+  - `02462e9a` reads ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/ScheduledTaskRepository.cs:23`)
+- `0222235e` calls TaskManager.GetRssSyncInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:232`)
+- `829ebc0e` calls ScheduledTaskRepository.GetDefinition — as in step `3f164564` (`src/NzbDrone.Core/Jobs/TaskManager.cs:234`)
+- `21816c8e` calls TaskManager.GetBackupInterval (`src/NzbDrone.Core/Jobs/TaskManager.cs:235`)
+- `ba149f9c` saves ScheduledTasks — ends: database, ScheduledTasks (`src/NzbDrone.Core/Jobs/TaskManager.cs:237`)
+- `292aacc9` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:239`)
+- `d651d426` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:240`)
 
 ## Scenarios
 

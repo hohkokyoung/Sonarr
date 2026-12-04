@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "d13057a5e47c",
-      "step": 1
+      "step": "efaec675"
     },
     {
       "ref": "f40119855d95",
-      "step": 2
+      "step": "d3112105"
     },
     {
       "ref": "4b2c01e5dbe5",
-      "step": 3
+      "step": "bd72d162"
     },
     {
       "ref": "12a774a74518",
-      "step": 4
+      "step": "ce076845"
     }
   ],
   "name": "QBittorrentProxyV2.GetLabels",
@@ -56,22 +56,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "efaec675",
       "ref": "ed2399ddca95"
     },
     {
-      "n": 2,
+      "id": "d3112105",
       "ref": "6c26aa9ba167"
     },
     {
-      "n": 3,
+      "id": "bd72d162",
       "ref": "4500d107f5c7"
     },
     {
-      "n": 4,
+      "id": "ce076845",
       "ref": "b57fafe82347"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

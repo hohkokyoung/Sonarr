@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IBasicRepository.InsertMany — ends: hub, IBasicRepository.InsertMany: shared code used by 11 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:84`)
-- 2. calls IBasicRepository.UpdateMany — ends: hub, IBasicRepository.UpdateMany: shared code used by 19 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:85`)
+- `87ac3b27` calls IBasicRepository.InsertMany — ends: hub, IBasicRepository.InsertMany: shared code used by 11 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:84`)
+- `a2c1ebbd` calls IBasicRepository.UpdateMany — ends: hub, IBasicRepository.UpdateMany: shared code used by 19 places (`src/NzbDrone.Core/Extras/Files/ExtraFileService.cs:85`)
 
 ## Scenarios
 

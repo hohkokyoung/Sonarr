@@ -13,9 +13,9 @@
 
 ## Steps
 
-- 1. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:187`)
-- 2. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:187`)
-- 3. calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:189`)
+- `8a7f9353` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:187`)
+- `222038a2` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:187`)
+- `38ec9b4e` calls DiskProviderBase.FileExists — ends: hub, DiskProviderBase.FileExists: shared code used by 55 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:189`)
 
 ## Early exits
 

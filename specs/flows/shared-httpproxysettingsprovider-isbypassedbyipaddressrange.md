@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IPAddressRange.TryParse in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:63`)
-- 2. calls IPAddressRange.Contains in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:65`)
+- `188aaad6` calls IPAddressRange.TryParse in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:63`)
+- `af37cb27` calls IPAddressRange.Contains in the package IPAddressRange — ends: unknown, a package's code (IPAddressRange), not walked (`src/NzbDrone.Core/Http/HttpProxySettingsProvider.cs:65`)
 
 ## Scenarios
 

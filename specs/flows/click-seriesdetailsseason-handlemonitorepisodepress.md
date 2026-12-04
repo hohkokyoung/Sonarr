@@ -8,11 +8,11 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** EpisodeRow onMonitorEpisodePress (frontend/src/Series/Details/SeriesDetailsSeason.tsx:554)
 - **Inputs:** EpisodesMonitoredResource.EpisodeIds, EpisodesMonitoredResource.Monitored
-- **Shared steps:** 3–104 in [`part-890aac7b3fc7`](pieces/part-890aac7b3fc7.md); each part lists their guesses and links too
+- **Shared steps:** under `e9c26955` in [`part-5eef03ee`](pieces/part-5eef03ee.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 2: calls useToggleEpisodesMonitored: calls a value taken from useToggleEpisodesMonitored's result; what it runs isn't known, so useToggleEpisodesMonitored stands for it
+- 🟡 step `e9c26955`: calls useToggleEpisodesMonitored: calls a value taken from useToggleEpisodesMonitored's result; what it runs isn't known, so useToggleEpisodesMonitored stands for it
 
 ## Checks
 
@@ -23,15 +23,15 @@
 
 ## Steps
 
-- 1. calls getToggledRange, only if `shiftKey && lastToggled` (`frontend/src/Series/Details/SeriesDetailsSeason.tsx:213`)
-- 2. calls useToggleEpisodesMonitored 🟡 (`frontend/src/Series/Details/SeriesDetailsSeason.tsx:222`)
-  - steps 3–104: the same in other flows, written once in [`part-890aac7b3fc7`](pieces/part-890aac7b3fc7.md), where step 1 is step 3 here
+- `d935aa4c` calls getToggledRange, only if `shiftKey && lastToggled` (`frontend/src/Series/Details/SeriesDetailsSeason.tsx:213`)
+- `e9c26955` calls useToggleEpisodesMonitored 🟡 (`frontend/src/Series/Details/SeriesDetailsSeason.tsx:222`)
+  - the steps under `e9c26955` are the same in other flows, written once in [`part-5eef03ee`](pieces/part-5eef03ee.md)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 7 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 13 (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
 
 ## Scenarios
 

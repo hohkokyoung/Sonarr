@@ -9,12 +9,12 @@
 
 ## Steps
 
-- 1. calls LanguageParser.ParseLanguageTags (`src/NzbDrone.Core/Parser/LanguageParser.cs:269`)
-  - 2. calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:337`)
-- 3. calls LanguageParser.ParseSubtitleLanguage (`src/NzbDrone.Core/Parser/LanguageParser.cs:270`)
-  - 4. calls IsoLanguages.Find, only if `languageMatch.Success` (`src/NzbDrone.Core/Parser/LanguageParser.cs:241`)
-    - 5. calls IsoLanguages.Get, only if `AlternateIsoCodeMappings.TryGetValue(isoCode, out var alternateLanguage)` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Parser/IsoLanguages.cs:100`)
-  - 6. calls Language.ToString, only if `foreach (var language in Language.All)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:248`)
+- `163cef35` calls LanguageParser.ParseLanguageTags (`src/NzbDrone.Core/Parser/LanguageParser.cs:269`)
+  - `e2ef81fd` calls EnumerableExtensions.Empty — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Parser/LanguageParser.cs:337`)
+- `08d335b2` calls LanguageParser.ParseSubtitleLanguage (`src/NzbDrone.Core/Parser/LanguageParser.cs:270`)
+  - `0acb72bd` calls IsoLanguages.Find, only if `languageMatch.Success` (`src/NzbDrone.Core/Parser/LanguageParser.cs:241`)
+    - `2b0147a1` calls IsoLanguages.Get, only if `AlternateIsoCodeMappings.TryGetValue(isoCode, out var alternateLanguage)` — ends: hub, IsoLanguages.Get: shared code used by 12 places (`src/NzbDrone.Core/Parser/IsoLanguages.cs:100`)
+  - `a909d7a1` calls Language.ToString, only if `foreach (var language in Language.All)` (`src/NzbDrone.Core/Parser/LanguageParser.cs:248`)
 
 ## Scenarios
 

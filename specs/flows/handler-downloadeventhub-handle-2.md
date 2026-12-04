@@ -7,70 +7,70 @@
 - **Who:** system (runs when NzbDrone.Core.Download.DownloadCompletedEvent is sent, `src/NzbDrone.Core/Download/DownloadEventHub.cs:50`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** NzbDrone.Core.Download.DownloadCompletedEvent
-- **Shared steps:** 14–39 in [`part-28558adaef20`](pieces/part-28558adaef20.md), 75–81 in [`part-31ff001e7581`](pieces/part-31ff001e7581.md), 94–125 in [`part-0eb9ba1ae309`](pieces/part-0eb9ba1ae309.md), 213–237 in [`part-fa58684ce59f`](pieces/part-fa58684ce59f.md), 362–368 in [`part-e2d7a7da54c1`](pieces/part-e2d7a7da54c1.md), 401–403 in [`part-eda990c0f49f`](pieces/part-eda990c0f49f.md); each part lists their guesses and links too
+- **Shared steps:** under `c4b61c30` in [`part-09357197`](pieces/part-09357197.md), under `3373cd7c` in [`part-8ac72684`](pieces/part-8ac72684.md), under `64f94c89` in [`part-48404a92`](pieces/part-48404a92.md), under `87bd5cbe` in [`part-726285a3`](pieces/part-726285a3.md), under `fe539a14` in [`part-207cc6c3-11e52f`](pieces/part-207cc6c3-11e52f.md), under `d2723876` in [`part-eabe4762-ed5504`](pieces/part-eabe4762-ed5504.md), under `d8b7397b` in [`part-817b70e4-d69731`](pieces/part-817b70e4-d69731.md), under `4ebfa9c1` in [`part-85e97f82`](pieces/part-85e97f82.md), under `c5d4274b` in [`part-79977069-a7b961`](pieces/part-79977069-a7b961.md), under `ec0a9e77` in [`part-27998818`](pieces/part-27998818.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 7 guesses, each because: one of 7: DownloadClientBase.MarkItemAsImported, Deluge.MarkItemAsImported, Flood.MarkItemAsImported, QBittorrent.MarkItemAsImported, RTorrent.MarkItemAsImported, Transmission.MarkItemAsImported, UTorrent.MarkItemAsImported; which one runs depends on the IDownloadClient the call is made on at run time
-  - step 4: calls DownloadClientBase.MarkItemAsImported
-  - step 5: calls Deluge.MarkItemAsImported
-  - step 9: calls Flood.MarkItemAsImported
-  - step 49: calls QBittorrent.MarkItemAsImported
-  - step 71: calls RTorrent.MarkItemAsImported
-  - step 90: calls Transmission.MarkItemAsImported
-  - step 130: calls UTorrent.MarkItemAsImported
+  - step `7ebb308a`: calls DownloadClientBase.MarkItemAsImported
+  - step `06719d29`: calls Deluge.MarkItemAsImported
+  - step `970019c2`: calls Flood.MarkItemAsImported
+  - step `d7f6c68a`: calls QBittorrent.MarkItemAsImported
+  - step `231e999b`: calls RTorrent.MarkItemAsImported
+  - step `fccbed25`: calls Transmission.MarkItemAsImported
+  - step `67d7a8dd`: calls UTorrent.MarkItemAsImported
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.SetTorrentLabel, QBittorrentProxyV2.SetTorrentLabel; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 51: calls QBittorrentProxyV1.SetTorrentLabel
-  - step 64: calls QBittorrentProxyV2.SetTorrentLabel
+  - step `2d5d73f8`: calls QBittorrentProxyV1.SetTorrentLabel
+  - step `d947d0a6`: calls QBittorrentProxyV2.SetTorrentLabel
 - 🟡 20 guesses, each because: one of 20: Aria2.RemoveItem, TorrentBlackhole.RemoveItem, UsenetBlackhole.RemoveItem, Deluge.RemoveItem, TorrentDownloadStation.RemoveItem, UsenetDownloadStation.RemoveItem, Flood.RemoveItem, TorrentFreeboxDownload.RemoveItem, Hadouken.RemoveItem, NzbVortex.RemoveItem, Nzbget.RemoveItem, Pneumatic.RemoveItem, QBittorrent.RemoveItem, RQBit.RemoveItem, RTorrent.RemoveItem, Sabnzbd.RemoveItem, TransmissionBase.RemoveItem, Vuze.RemoveItem, TriblerDownloadClient.RemoveItem, UTorrent.RemoveItem; which one runs depends on the IDownloadClient the call is made on at run time
-  - step 150: calls Aria2.RemoveItem
-  - step 174: calls TorrentBlackhole.RemoveItem
-  - step 176: calls UsenetBlackhole.RemoveItem
-  - step 178: calls Deluge.RemoveItem
-  - step 181: calls TorrentDownloadStation.RemoveItem
-  - step 194: calls UsenetDownloadStation.RemoveItem
-  - step 199: calls Flood.RemoveItem
-  - step 208: calls TorrentFreeboxDownload.RemoveItem
-  - step 239: calls Hadouken.RemoveItem
-  - step 251: calls NzbVortex.RemoveItem
-  - step 298: calls Nzbget.RemoveItem
-  - step 316: calls Pneumatic.RemoveItem
-  - step 317: calls QBittorrent.RemoveItem
-  - step 331: calls RQBit.RemoveItem
-  - step 338: calls RTorrent.RemoveItem
-  - step 343: calls Sabnzbd.RemoveItem
-  - step 386: calls TransmissionBase.RemoveItem
-  - step 389: calls Vuze.RemoveItem
-  - step 391: calls TriblerDownloadClient.RemoveItem
-  - step 404: calls UTorrent.RemoveItem
+  - step `3df4596c`: calls Aria2.RemoveItem
+  - step `d1a15088`: calls TorrentBlackhole.RemoveItem
+  - step `db4be806`: calls UsenetBlackhole.RemoveItem
+  - step `d8d90ce4`: calls Deluge.RemoveItem
+  - step `056e601d`: calls TorrentDownloadStation.RemoveItem
+  - step `73c7f033`: calls UsenetDownloadStation.RemoveItem
+  - step `28ee7faf`: calls Flood.RemoveItem
+  - step `4bceffdd`: calls TorrentFreeboxDownload.RemoveItem
+  - step `ac5b740f`: calls Hadouken.RemoveItem
+  - step `d0a8d1b7`: calls NzbVortex.RemoveItem
+  - step `986b5fd7`: calls Nzbget.RemoveItem
+  - step `6e53c03c`: calls Pneumatic.RemoveItem
+  - step `e25b38e4`: calls QBittorrent.RemoveItem
+  - step `9149c8d3`: calls RQBit.RemoveItem
+  - step `49db0b2a`: calls RTorrent.RemoveItem
+  - step `57641fd5`: calls Sabnzbd.RemoveItem
+  - step `1a737d83`: calls TransmissionBase.RemoveItem
+  - step `44548e9c`: calls Vuze.RemoveItem
+  - step `6162fa65`: calls TriblerDownloadClient.RemoveItem
+  - step `1a6aed48`: calls UTorrent.RemoveItem
 - 🟡 4 guesses, each because: one of 2: DownloadStationTaskProxyV1.RemoveTask, DownloadStationTaskProxyV2.RemoveTask; which one runs depends on the IDownloadStationTaskProxy the call is made on at run time
-  - step 183: calls DownloadStationTaskProxyV1.RemoveTask
-  - step 188: calls DownloadStationTaskProxyV2.RemoveTask
-  - step 196: calls DownloadStationTaskProxyV1.RemoveTask
-  - step 197: calls DownloadStationTaskProxyV2.RemoveTask
+  - step `d8afe9f6`: calls DownloadStationTaskProxyV1.RemoveTask
+  - step `bf3f7c3d`: calls DownloadStationTaskProxyV2.RemoveTask
+  - step `f22c1240`: calls DownloadStationTaskProxyV1.RemoveTask
+  - step `82d943df`: calls DownloadStationTaskProxyV2.RemoveTask
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.RemoveTorrent, QBittorrentProxyV2.RemoveTorrent; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 318: calls QBittorrentProxyV1.RemoveTorrent
-  - step 324: calls QBittorrentProxyV2.RemoveTorrent
-- 🟡 step 413: Sends TrackedDownloadsRemovedEvent, handled by DownloadMonitoringService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:81): handlers found by the event's type
+  - step `6d04a0ce`: calls QBittorrentProxyV1.RemoveTorrent
+  - step `26a948a2`: calls QBittorrentProxyV2.RemoveTorrent
+- 🟡 step `b4bf8fa4`: Sends TrackedDownloadsRemovedEvent, handled by DownloadMonitoringService.Handle (src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:81): handlers found by the event's type
 
 ## Can't be followed
 
-- ❓ step 33: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
-- ❓ step 81: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
-- ❓ step 106: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
-- ❓ step 117: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
-- ❓ step 124: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
-- ❓ step 158: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-- ❓ step 223: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
-- ❓ step 246: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-- ❓ step 265: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-- ❓ step 277: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-- ❓ step 283: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-- ❓ step 288: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-- ❓ step 308: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-- ❓ step 337: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
-- ❓ step 365: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
-- ❓ step 402: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
+- ❓ step `1620f05a`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:67`)
+- ❓ step `91395662`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `951aa8e8`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:276`)
+- ❓ step `ff6dac94`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:330`)
+- ❓ step `9310a8c7`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:341`)
+- ❓ step `a5cd6d64`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+- ❓ step `86e0da7c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:231`)
+- ❓ step `ff15a4be`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
+- ❓ step `d8952e3d`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+- ❓ step `8fd52310`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+- ❓ step `c7a805cf`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+- ❓ step `7a3bdc79`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+- ❓ step `83b498f4`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
+- ❓ step `9609355a`: outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
+- ❓ step `e548ba1b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:227`)
+- ❓ step `5f62cff6`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:59`)
 
 ## Checks
 
@@ -103,389 +103,365 @@
 
 ## Steps
 
-- 1. calls DownloadClientProvider.Get (`src/NzbDrone.Core/Download/DownloadEventHub.cs:53`)
-  - 2. calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:116`)
-- 3. calls DownloadEventHub.MarkItemAsImported (`src/NzbDrone.Core/Download/DownloadEventHub.cs:56`)
-  - 4. calls DownloadClientBase.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-  - 5. calls Deluge.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-    - 6. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:42`)
-    - 7. calls DelugeProxy.SetTorrentLabel, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+- `ee451380` calls DownloadClientProvider.Get (`src/NzbDrone.Core/Download/DownloadEventHub.cs:53`)
+  - `15ed8247` calls IProviderFactory.GetAvailableProviders — ends: hub, IProviderFactory.GetAvailableProviders: shared code used by 10 places (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:116`)
+- `1713bf17` calls DownloadEventHub.MarkItemAsImported (`src/NzbDrone.Core/Download/DownloadEventHub.cs:56`)
+  - `7ebb308a` calls DownloadClientBase.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+  - `06719d29` calls Deluge.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+    - `e9861de6` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:42`)
+    - `ba02849f` calls DelugeProxy.SetTorrentLabel, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:47`)
-      - 8. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:205`)
-  - 9. calls Flood.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-    - 10. calls FloodProxy.GetTorrents, only if `Settings.PostImportTags.Any()` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:228`)
-      - 11. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:184`)
-      - 12. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:184`)
-      - 13. calls FloodProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:184`)
-        - steps 14–39: the same in other flows, written once in [`part-28558adaef20`](pieces/part-28558adaef20.md), where step 1 is step 14 here
-      - 40. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:188`)
-      - 41. calls FloodProxy.HandleRequest — as in step 31 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:188`)
-    - 42. calls FloodProxy.SetTorrentsTags, only if `list.ContainsKey(downloadClientItem.DownloadId)` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:232`)
-      - 43. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:202`)
-      - 44. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:202`)
-      - 45. calls FloodProxy.BuildRequest — as in step 13 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:202`)
-      - 46. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:211`)
-      - 47. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:211`)
-      - 48. calls FloodProxy.HandleRequest — as in step 31 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:213`)
-  - 49. calls QBittorrent.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-    - 50. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:60`)
-    - 51. calls QBittorrentProxyV1.SetTorrentLabel 🟡, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+      - `4c9f5bd4` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:205`)
+  - `970019c2` calls Flood.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+    - `d7732bcf` calls FloodProxy.GetTorrents, only if `Settings.PostImportTags.Any()` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:228`)
+      - `383f8d59` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:184`)
+      - `76a2b9ff` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:184`)
+      - `c4b61c30` calls FloodProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:184`)
+        - the steps under `c4b61c30` are the same in other flows, written once in [`part-09357197`](pieces/part-09357197.md)
+      - `2dc1d691` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:188`)
+      - `5e3882f5` calls FloodProxy.HandleRequest — as in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:188`)
+    - `9a77864f` calls FloodProxy.SetTorrentsTags, only if `list.ContainsKey(downloadClientItem.DownloadId)` (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:232`)
+      - `6dc1e9aa` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:202`)
+      - `9fa810e5` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:202`)
+      - `e6e44d9f` calls FloodProxy.BuildRequest — as in step `c4b61c30` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:202`)
+      - `bfac089f` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:211`)
+      - `b1a0108c` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:211`)
+      - `cb680e03` calls FloodProxy.HandleRequest — as in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:213`)
+  - `d7f6c68a` calls QBittorrent.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+    - `61be9ecf` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:60`)
+    - `2d5d73f8` calls QBittorrentProxyV1.SetTorrentLabel 🟡, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:65`)
-      - 52. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
-      - 53. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
-      - 54. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
-      - 55. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
-      - 56. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
-      - 57. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:211`)
-      - 58. calls HttpRequestBuilder.AddFormParameter, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
-      - 59. calls HttpRequestBuilder.AddFormParameter, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
-      - 60. calls HttpRequestBuilder.Post, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
-      - 61. calls HttpRequestBuilder.Resource, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
-      - 62. calls QBittorrentProxyV1.BuildRequest, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
-      - 63. calls QBittorrentProxyV1.ProcessRequest, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:223`)
-    - 64. calls QBittorrentProxyV2.SetTorrentLabel 🟡, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+      - `b95046ed` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
+      - `e4e08480` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
+      - `2d011c3a` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
+      - `3b1c21a6` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
+      - `65c93610` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:205`)
+      - `b52c4690` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:211`)
+      - `0e9680e3` calls HttpRequestBuilder.AddFormParameter, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
+      - `0ce977b1` calls HttpRequestBuilder.AddFormParameter, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
+      - `e1eceb3a` calls HttpRequestBuilder.Post, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
+      - `ce77f982` calls HttpRequestBuilder.Resource, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
+      - `c65bef25` calls QBittorrentProxyV1.BuildRequest, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:218`)
+      - `fdb6ed53` calls QBittorrentProxyV1.ProcessRequest, only if `ex.InnerException is HttpException httpException && httpException.Response.StatusCode == HttpStatusCode.NotFound` — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:223`)
+    - `d947d0a6` calls QBittorrentProxyV2.SetTorrentLabel 🟡, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:65`)
-      - 65. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
-      - 66. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
-      - 67. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
-      - 68. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
-      - 69. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
-      - 70. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:210`)
-  - 71. calls RTorrent.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-    - 72. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:52`)
-    - 73. calls RTorrentProxy.SetTorrentLabel, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+      - `4228110b` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
+      - `f6536fa0` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
+      - `60a104fe` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
+      - `2521359b` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
+      - `b65f87c3` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:206`)
+      - `b84ca776` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:210`)
+  - `231e999b` calls RTorrent.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+    - `d3ed277f` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:52`)
+    - `903d0d6d` calls RTorrentProxy.SetTorrentLabel, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:57`)
-      - 74. calls RTorrentProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:116`)
-        - steps 75–81: the same in other flows, written once in [`part-31ff001e7581`](pieces/part-31ff001e7581.md), where step 1 is step 75 here
-      - 82. calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:118`)
-        - 83. calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
-          - 84. calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
-    - 85. calls RTorrentProxy.PushTorrentUniqueView (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:71`)
-      - 86. calls RTorrentProxy.ExecuteRequest — as in step 74 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:126`)
-      - 87. calls XmlExtensions.GetIntResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:128`)
-        - 88. calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
-          - 89. calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
-  - 90. calls Transmission.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-    - 91. calls StringExtensions.IsNotNullOrWhiteSpace, only if `!SupportsLabels` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:44`)
-    - 92. calls TransmissionProxy.GetTorrents, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+      - `3373cd7c` calls RTorrentProxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:116`)
+        - the steps under `3373cd7c` are the same in other flows, written once in [`part-8ac72684`](pieces/part-8ac72684.md)
+      - `ac15d3fd` calls XmlExtensions.GetStringResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:118`)
+        - `16683e41` calls XmlExtensions.GetStringValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:51`)
+          - `be965642` calls XmlExtensions.ElementAsString (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:10`)
+    - `81e4fa5b` calls RTorrentProxy.PushTorrentUniqueView (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:71`)
+      - `96b4dc99` calls RTorrentProxy.ExecuteRequest — as in step `3373cd7c` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:126`)
+      - `1961e30e` calls XmlExtensions.GetIntResponse (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:128`)
+        - `e0937782` calls XmlExtensions.GetIntValue (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:46`)
+          - `ebe5f493` calls XmlExtensions.ElementAsInt (`src/NzbDrone.Core/Download/Extensions/XmlExtensions.cs:20`)
+  - `fccbed25` calls Transmission.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+    - `5f03a43d` calls StringExtensions.IsNotNullOrWhiteSpace, only if `!SupportsLabels` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:44`)
+    - `5925b951` calls TransmissionProxy.GetTorrents, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:48`)
-      - 93. calls TransmissionProxy.GetTorrentStatus (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:50`)
-        - steps 94–125: the same in other flows, written once in [`part-0eb9ba1ae309`](pieces/part-0eb9ba1ae309.md), where step 1 is step 94 here
-      - 126. calls JToken.ToObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:52`)
-    - 127. calls StringExtensions.IsNotNullOrWhiteSpace, only if `torrent == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:61`)
-    - 128. calls TransmissionProxy.SetTorrentLabels, only if `torrent == null` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:66`)
-      - 129. calls TransmissionProxy.ProcessRequest — as in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:188`)
-  - 130. calls UTorrent.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
-    - 131. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:47`)
-    - 132. calls UTorrentProxy.SetTorrentLabel, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+      - `64f94c89` calls TransmissionProxy.GetTorrentStatus (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:50`)
+        - the steps under `64f94c89` are the same in other flows, written once in [`part-48404a92`](pieces/part-48404a92.md)
+      - `4f6cbcc0` calls JToken.ToObject in the package Newtonsoft.Json — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:52`)
+    - `4eef764b` calls StringExtensions.IsNotNullOrWhiteSpace, only if `torrent == null` is false (an earlier guard) — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:61`)
+    - `37bf688f` calls TransmissionProxy.SetTorrentLabels, only if `torrent == null` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:66`)
+      - `957c2b39` calls TransmissionProxy.ProcessRequest — as in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:188`)
+  - `67d7a8dd` calls UTorrent.MarkItemAsImported 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:110`)
+    - `5d7a6b98` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:47`)
+    - `f542c1d2` calls UTorrentProxy.SetTorrentLabel, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:50`)
-      - 133. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
-      - 134. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
-      - 135. calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
-      - 136. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
-      - 137. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
-      - 138. calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:155`)
-    - 139. calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
+      - `07ccc064` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
+      - `b22423b7` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
+      - `a45b126f` calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:148`)
+      - `a459f79f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
+      - `7cddbb75` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:152`)
+      - `63413315` calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:155`)
+    - `0f5afd02` calls StringExtensions.IsNotNullOrWhiteSpace, only if `Settings.TvImportedCategory.IsNotNullOrWhiteSpace() &&
                 Settings.TvImportedCategory != Settings.TvCategory` — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:53`)
-    - 140. calls UTorrentProxy.RemoveTorrentLabel, only if `Settings.TvCategory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:55`)
-      - 141. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:160`)
-      - 142. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:160`)
-      - 143. calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:160`)
-      - 144. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
-      - 145. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
-      - 146. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
-      - 147. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
-      - 148. calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:169`)
-- 149. calls DownloadEventHub.RemoveFromDownloadClient, only if `!definition.RemoveCompletedDownloads` is false (an earlier guard) (`src/NzbDrone.Core/Download/DownloadEventHub.cs:69`)
-  - 150. calls Aria2.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 151. calls Aria2Proxy.GetTorrents (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:156`)
-      - 152. calls Aria2Proxy.GetTorrentsMethod (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:73`)
-        - 153. calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:54`)
-        - 154. calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:60`)
-          - 155. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
-          - 156. calls XmlRpcRequestBuilder.Call — as in step 77 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
-          - 157. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-          - 158. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
-      - 159. calls Aria2Proxy.GetTorrentsMethod — as in step 152 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:75`)
-      - 160. calls Aria2Proxy.GetTorrentsMethod — as in step 152 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:77`)
-    - 161. calls Aria2Proxy.RemoveCompletedTorrent, only if `aria2Item.Status == "complete" || aria2Item.Status == "error" || aria2Item.Status == "removed"` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:168`)
-      - 162. calls Aria2Proxy.ExecuteRequest — as in step 154 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:142`)
-      - 163. calls Aria2Proxy.GetToken — as in step 153 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:142`)
-      - 164. calls XmlExtensions.GetStringResponse — as in step 82 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:144`)
-    - 165. calls Aria2Proxy.RemoveTorrent, only if `aria2Item.Status == "complete" || aria2Item.Status == "error" || aria2Item.Status == "removed"` is false (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:177`)
-      - 166. calls Aria2Proxy.ExecuteRequest — as in step 154 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:133`)
-      - 167. calls Aria2Proxy.GetToken — as in step 153 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:133`)
-      - 168. calls XmlExtensions.GetStringResponse — as in step 82 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:135`)
-    - 169. calls DownloadClientBase.DeleteItemData, only if `deleteData` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:187`)
-      - 170. calls IDiskProvider.FolderExists, only if `item.OutputPath.IsEmpty` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:130`)
-      - 171. calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(item.OutputPath.FullPath)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:134`)
-      - 172. calls IDiskProvider.FileExists, only if `_diskProvider.FolderExists(item.OutputPath.FullPath)` is false — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:136`)
-      - 173. calls IDiskProvider.DeleteFile, only if `_diskProvider.FileExists(item.OutputPath.FullPath)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:140`)
-  - 174. calls TorrentBlackhole.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 175. calls DownloadClientBase.DeleteItemData, only if `!deleteData` is false (an earlier guard) — as in step 169 (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:121`)
-  - 176. calls UsenetBlackhole.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 177. calls DownloadClientBase.DeleteItemData, only if `!deleteData` is false (an earlier guard) — as in step 169 (`src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:91`)
-  - 178. calls Deluge.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 179. calls DelugeProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:220`)
-      - 180. calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:148`)
-  - 181. calls TorrentDownloadStation.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 182. calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step 169 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:148`)
-    - 183. calls DownloadStationTaskProxyV1.RemoveTask 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:151`)
-      - 184. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:71`)
-      - 185. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:72`)
-      - 186. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:73`)
-      - 187. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:75`)
-    - 188. calls DownloadStationTaskProxyV2.RemoveTask 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:151`)
-      - 189. calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:112`)
-      - 190. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:113`)
-      - 191. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:114`)
-      - 192. calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:116`)
-    - 193. calls TorrentDownloadStation.ParseDownloadId (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:151`)
-  - 194. calls UsenetDownloadStation.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 195. calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step 169 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:170`)
-    - 196. calls DownloadStationTaskProxyV1.RemoveTask 🟡 — as in step 183 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:173`)
-    - 197. calls DownloadStationTaskProxyV2.RemoveTask 🟡 — as in step 188 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:173`)
-    - 198. calls UsenetDownloadStation.ParseDownloadId (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:173`)
-  - 199. calls Flood.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 200. calls FloodProxy.DeleteTorrent (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:241`)
-      - 201. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
-      - 202. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
-      - 203. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
-      - 204. calls FloodProxy.BuildRequest — as in step 13 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
-      - 205. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:177`)
-      - 206. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:177`)
-      - 207. calls FloodProxy.HandleRequest — as in step 31 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:179`)
-  - 208. calls TorrentFreeboxDownload.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 209. calls FreeboxDownloadProxy.DeleteTask (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:154`)
-      - 210. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95`)
-      - 211. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95`)
-      - 212. calls FreeboxDownloadProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95`)
-        - steps 213–237: the same in other flows, written once in [`part-fa58684ce59f`](pieces/part-fa58684ce59f.md), where step 1 is step 213 here
-      - 238. calls FreeboxDownloadProxy.ProcessRequest — as in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:99`)
-  - 239. calls Hadouken.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 240. calls HadoukenProxy.RemoveTorrentAndData, only if `deleteData` (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:110`)
-      - 241. calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:67`)
-        - 242. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:72`)
-        - 243. calls HttpUri.CombinePath — as in step 14 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:73`)
-        - 244. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:80`)
-        - 245. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-        - 246. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85`)
-        - 247. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:101`)
-        - 248. calls JToken.ToString in the package Newtonsoft.Json, only if `result.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`)
-    - 249. calls HadoukenProxy.RemoveTorrent, only if `deleteData` is false (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:114`)
-      - 250. calls HadoukenProxy.ProcessRequest — as in step 241 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:62`)
-  - 251. calls NzbVortex.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 252. calls NzbVortexProxy.Remove, only if `int.TryParse(item.DownloadId, out var id)` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:120`)
-      - 253. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:60`)
-      - 254. calls NzbVortexProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:60`)
-        - 255. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:118`)
-        - 256. calls HttpUri.CombinePath — as in step 14 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:119`)
-      - 257. calls NzbVortexProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:62`)
-        - 258. calls NzbVortexProxy.AuthenticateClient, only if `requiresAuthentication` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:131`)
-          - 259. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:181`)
-          - 260. calls ICached.Remove, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:185`)
-          - 261. calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
-          - 262. calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
-          - 263. calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` — as in step 254 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
-          - 264. calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-          - 265. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
-          - 266. calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:190`)
-          - 267. calls StringExtensions.HexToByteArray, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
-          - 268. calls Hashing.SHA256Hash, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
-            - 269. calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
-          - 270. calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-          - 271. calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-          - 272. calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-          - 273. calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-          - 274. calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-          - 275. calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` — as in step 254 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
-          - 276. calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-          - 277. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
-          - 278. calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:203`)
-          - 279. calls ICached.Set, only if `authResult.LoginResult == NzbVortexLoginResultType.Failed` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:212`)
-          - 280. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:215`)
-        - 281. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-        - 282. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-        - 283. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
-        - 284. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:139`)
-        - 285. calls NzbVortexProxy.AuthenticateClient, only if `result.Result == NzbVortexResultType.NotLoggedIn` — as in step 258 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:144`)
-        - 286. calls HttpRequestBuilder.Build, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-        - 287. calls IHttpClient.Execute, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-        - 288. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
-        - 289. calls Json.Deserialize, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:148`)
-    - 290. calls NzbVortexProxy.GetQueue, only if `int.TryParse(item.DownloadId, out var id)` is false (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:124`)
-      - 291. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:93`)
-      - 292. calls NzbVortexProxy.BuildRequest — as in step 254 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:93`)
-      - 293. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:95`)
-      - 294. calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:97`)
-      - 295. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:100`)
-      - 296. calls NzbVortexProxy.ProcessRequest — as in step 257 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:102`)
-    - 297. calls NzbVortexProxy.Remove, only if `queueItem != null` — as in step 252 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:129`)
-  - 298. calls Nzbget.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 299. calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step 169 (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:206`)
-    - 300. calls NzbgetProxy.RemoveItem (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:209`)
-      - 301. calls NzbgetProxy.GetQueue (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:165`)
-        - 302. calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:141`)
-          - 303. calls NzbgetProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:228`)
-            - 304. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:43`)
-            - 305. calls HttpUri.CombinePath — as in step 14 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:44`)
-          - 306. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:234`)
-          - 307. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-          - 308. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239`)
-          - 309. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:255`)
-          - 310. calls JToken.ToString in the package Newtonsoft.Json, only if `result.Error != null` — ends: unknown, a package's code (Newtonsoft.Json), not walked (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`)
-      - 311. calls NzbgetProxy.GetHistory (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:166`)
-        - 312. calls NzbgetProxy.ProcessRequest — as in step 302 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:146`)
-      - 313. calls NzbgetProxy.EditQueue, only if `queueItem != null` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:185`)
-        - 314. calls NzbgetProxy.ProcessRequest — as in step 302 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:223`)
-      - 315. calls NzbgetProxy.EditQueue, only if `historyItem != null` — as in step 313 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:192`)
-  - 316. calls Pneumatic.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-  - 317. calls QBittorrent.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 318. calls QBittorrentProxyV1.RemoveTorrent 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:391`)
-      - 319. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
-      - 320. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
-      - 321. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
-      - 322. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
-      - 323. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:200`)
-    - 324. calls QBittorrentProxyV2.RemoveTorrent 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:391`)
-      - 325. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
-      - 326. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
-      - 327. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
-      - 328. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
-      - 329. calls HttpRequestBuilder.AddFormParameter, only if `removeData` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:198`)
-      - 330. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:201`)
-  - 331. calls RQBit.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 332. calls RQbitProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/RQBit/RQBit.cs:132`)
-      - 333. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:150`)
-      - 334. calls RQbitProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:150`)
-      - 335. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
-      - 336. calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
-      - 337. calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
-  - 338. calls RTorrent.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 339. calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step 169 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:221`)
-    - 340. calls RTorrentProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:224`)
-      - 341. calls RTorrentProxy.ExecuteRequest — as in step 74 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:136`)
-      - 342. calls XmlExtensions.GetIntResponse — as in step 87 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:138`)
-  - 343. calls Sabnzbd.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 344. calls Sabnzbd.GetQueue (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:199`)
-      - 345. calls SabnzbdProxy.GetQueue (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:57`)
-        - 346. calls SabnzbdProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:118`)
-          - 347. calls SabnzbdProxy.GetBaseUrl (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:160`)
-            - 348. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40`)
-            - 349. calls HttpUri.CombinePath — as in step 14 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:41`)
-          - 350. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
-          - 351. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162`)
-          - 352. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:168`)
-          - 353. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:170`)
-          - 354. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step 353 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:174`)
-          - 355. calls HttpRequestBuilder.AddSuffixQueryParam, only if `settings.ApiKey.IsNotNullOrWhiteSpace()` is false — as in step 353 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:175`)
-          - 356. calls HttpRequestBuilder.AddSuffixQueryParam — as in step 353 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:178`)
-        - 357. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119`)
-        - 358. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120`)
-        - 359. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122`)
-        - 360. calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:124`)
-        - 361. calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:127`)
-          - steps 362–368: the same in other flows, written once in [`part-e2d7a7da54c1`](pieces/part-e2d7a7da54c1.md), where step 1 is step 362 here
-      - 369. calls DownloadClientItemClientInfo.FromDownloadClient, only if `sabQueueItem.Status == SabnzbdDownloadStatus.Deleted` is false (an earlier guard) — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:68`)
-    - 370. calls DownloadClientBase.DeleteItemData, only if `deleteData && item.Status == DownloadItemStatus.Completed` — as in step 169 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:205`)
-    - 371. calls SabnzbdProxy.RemoveFromHistory, only if `queueClientItem == null` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:208`)
-      - 372. calls SabnzbdProxy.BuildRequest — as in step 346 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:76`)
-      - 373. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:77`)
-      - 374. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:78`)
-      - 375. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:79`)
-      - 376. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:80`)
-      - 377. calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:82`)
-        - 378. calls SabnzbdProxy.ExecuteRequest — as in step 362 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:185`)
-        - 379. calls SabnzbdProxy.CheckForError — as in step 366 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:187`)
-    - 380. calls SabnzbdProxy.RemoveFromQueue, only if `queueClientItem == null` is false (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:212`)
-      - 381. calls SabnzbdProxy.BuildRequest — as in step 346 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:66`)
-      - 382. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:67`)
-      - 383. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:68`)
-      - 384. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:69`)
-      - 385. calls SabnzbdProxy.ProcessRequest — as in step 377 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:71`)
-  - 386. calls TransmissionBase.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 387. calls TransmissionProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:184`)
-      - 388. calls TransmissionProxy.ProcessRequest — as in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:167`)
-  - 389. calls Vuze.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 390. calls TransmissionProxy.RemoveTorrent — as in step 387 (`src/NzbDrone.Core/Download/Clients/Vuze/Vuze.cs:36`)
-  - 391. calls TriblerDownloadClient.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 392. calls TriblerDownloadClientProxy.RemoveDownload (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:160`)
-      - 393. calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:99`)
-        - 394. calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32`)
-        - 395. calls HttpUri.CombinePath — as in step 14 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:33`)
-        - 396. calls HttpRequestBuilder.Accept — ends: hub, HttpRequestBuilder.Accept: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:35`)
-      - 397. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:102`)
-      - 398. calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:103`)
-      - 399. calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:103`)
-      - 400. calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:105`)
-        - steps 401–403: the same in other flows, written once in [`part-eda990c0f49f`](pieces/part-eda990c0f49f.md), where step 1 is step 401 here
-  - 404. calls UTorrent.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
-    - 405. calls UTorrentProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:219`)
-      - 406. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:139`)
-      - 407. calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:139`)
-      - 408. calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:139`)
-      - 409. calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:143`)
-  - 410. calls TrackedDownloadService.StopTracking (`src/NzbDrone.Core/Download/DownloadEventHub.cs:93`)
-    - 411. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:78`)
-    - 412. calls ICached.Remove — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:80`)
-    - 413. sends TrackedDownloadsRemovedEvent — ends: message, TrackedDownloadsRemovedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:81`)
-    - 414. calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:81`)
+    - `c76207da` calls UTorrentProxy.RemoveTorrentLabel, only if `Settings.TvCategory.IsNotNullOrWhiteSpace()` (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:55`)
+      - `09a1325b` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:160`)
+      - `cd125909` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:160`)
+      - `ab6fe7b5` calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:160`)
+      - `1807ea90` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
+      - `b33a7f68` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
+      - `5ac2f170` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
+      - `53fe4dbb` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:164`)
+      - `8c2aa03c` calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:169`)
+- `a4b92862` calls DownloadEventHub.RemoveFromDownloadClient, only if `!definition.RemoveCompletedDownloads` is false (an earlier guard) (`src/NzbDrone.Core/Download/DownloadEventHub.cs:69`)
+  - `3df4596c` calls Aria2.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `c997362f` calls Aria2Proxy.GetTorrents (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:156`)
+      - `7f9ecec5` calls Aria2Proxy.GetTorrentsMethod (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:73`)
+        - `db43bd51` calls Aria2Proxy.GetToken (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:54`)
+        - `ac8b3f94` calls Aria2Proxy.ExecuteRequest (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:60`)
+          - `62a7bb84` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
+          - `f0547233` calls XmlRpcRequestBuilder.Call — as in step `f84a7539` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:161`)
+          - `20454a04` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+          - `a5cd6d64` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:163`)
+      - `afa57a04` calls Aria2Proxy.GetTorrentsMethod — as in step `7f9ecec5` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:75`)
+      - `d0a52409` calls Aria2Proxy.GetTorrentsMethod — as in step `7f9ecec5` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:77`)
+    - `f3869dff` calls Aria2Proxy.RemoveCompletedTorrent, only if `aria2Item.Status == "complete" || aria2Item.Status == "error" || aria2Item.Status == "removed"` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:168`)
+      - `dd1ef7b9` calls Aria2Proxy.ExecuteRequest — as in step `ac8b3f94` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:142`)
+      - `2a4a19a2` calls Aria2Proxy.GetToken — as in step `db43bd51` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:142`)
+      - `85833bf2` calls XmlExtensions.GetStringResponse — as in step `ac15d3fd` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:144`)
+    - `2bedf112` calls Aria2Proxy.RemoveTorrent, only if `aria2Item.Status == "complete" || aria2Item.Status == "error" || aria2Item.Status == "removed"` is false (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:177`)
+      - `4534b673` calls Aria2Proxy.ExecuteRequest — as in step `ac8b3f94` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:133`)
+      - `89615378` calls Aria2Proxy.GetToken — as in step `db43bd51` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:133`)
+      - `03500154` calls XmlExtensions.GetStringResponse — as in step `ac15d3fd` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:135`)
+    - `f27dd802` calls DownloadClientBase.DeleteItemData, only if `deleteData` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2.cs:187`)
+      - `92ab154f` calls IDiskProvider.FolderExists, only if `item.OutputPath.IsEmpty` is false (an earlier guard) — ends: hub, IDiskProvider.FolderExists: shared code used by 51 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:130`)
+      - `474dbf22` calls IDiskProvider.DeleteFolder, only if `_diskProvider.FolderExists(item.OutputPath.FullPath)` — ends: hub, IDiskProvider.DeleteFolder: shared code used by 15 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:134`)
+      - `d5056414` calls IDiskProvider.FileExists, only if `_diskProvider.FolderExists(item.OutputPath.FullPath)` is false — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:136`)
+      - `600ca20f` calls IDiskProvider.DeleteFile, only if `_diskProvider.FileExists(item.OutputPath.FullPath)` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Core/Download/DownloadClientBase.cs:140`)
+  - `d1a15088` calls TorrentBlackhole.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `0ab75004` calls DownloadClientBase.DeleteItemData, only if `!deleteData` is false (an earlier guard) — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:121`)
+  - `db4be806` calls UsenetBlackhole.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `7875127a` calls DownloadClientBase.DeleteItemData, only if `!deleteData` is false (an earlier guard) — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:91`)
+  - `d8d90ce4` calls Deluge.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `fd6952c4` calls DelugeProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:220`)
+      - `20337736` calls DelugeProxy.ProcessRequest — ends: hub, DelugeProxy.ProcessRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/Deluge/DelugeProxy.cs:148`)
+  - `056e601d` calls TorrentDownloadStation.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `65836801` calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:148`)
+    - `d8afe9f6` calls DownloadStationTaskProxyV1.RemoveTask 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:151`)
+      - `ac293d1f` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:71`)
+      - `cdb5f455` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:72`)
+      - `3dbdfc62` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:73`)
+      - `36bafd43` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV1.cs:75`)
+    - `bf3f7c3d` calls DownloadStationTaskProxyV2.RemoveTask 🟡 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:151`)
+      - `f4385a18` calls DiskStationProxyBase.BuildRequest — ends: hub, DiskStationProxyBase.BuildRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:112`)
+      - `8502541f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:113`)
+      - `807feebf` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:114`)
+      - `3a9c8efc` calls DiskStationProxyBase.ProcessRequest — ends: hub, DiskStationProxyBase.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/DownloadStation/Proxies/DownloadStationTaskProxyV2.cs:116`)
+    - `ec8a6f6e` calls TorrentDownloadStation.ParseDownloadId (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:151`)
+  - `73c7f033` calls UsenetDownloadStation.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `c7a0f2e8` calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:170`)
+    - `f22c1240` calls DownloadStationTaskProxyV1.RemoveTask 🟡 — as in step `d8afe9f6` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:173`)
+    - `82d943df` calls DownloadStationTaskProxyV2.RemoveTask 🟡 — as in step `bf3f7c3d` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:173`)
+    - `95b995e9` calls UsenetDownloadStation.ParseDownloadId (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:173`)
+  - `28ee7faf` calls Flood.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `5aea537a` calls FloodProxy.DeleteTorrent (`src/NzbDrone.Core/Download/Clients/Flood/Flood.cs:241`)
+      - `68501e98` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
+      - `77a06725` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
+      - `c0ad9d23` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
+      - `a4f7223c` calls FloodProxy.BuildRequest — as in step `c4b61c30` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:170`)
+      - `2b4dc650` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:177`)
+      - `69dcff15` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:177`)
+      - `9e34daef` calls FloodProxy.HandleRequest — as in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:179`)
+  - `4bceffdd` calls TorrentFreeboxDownload.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `ff971773` calls FreeboxDownloadProxy.DeleteTask (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:154`)
+      - `9e75cba1` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95`)
+      - `655460f6` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95`)
+      - `87bd5cbe` calls FreeboxDownloadProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95`)
+        - the steps under `87bd5cbe` are the same in other flows, written once in [`part-726285a3`](pieces/part-726285a3.md)
+      - `a0e5ea13` calls FreeboxDownloadProxy.ProcessRequest — as in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:99`)
+  - `ac5b740f` calls Hadouken.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `f8355522` calls HadoukenProxy.RemoveTorrentAndData, only if `deleteData` (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:110`)
+      - `fe539a14` calls HadoukenProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:67`)
+        - the steps under `fe539a14` are the same in other flows, written once in [`part-207cc6c3-11e52f`](pieces/part-207cc6c3-11e52f.md)
+    - `edf91974` calls HadoukenProxy.RemoveTorrent, only if `deleteData` is false (`src/NzbDrone.Core/Download/Clients/Hadouken/Hadouken.cs:114`)
+      - `3c1d7699` calls HadoukenProxy.ProcessRequest — as in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:62`)
+  - `d0a8d1b7` calls NzbVortex.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `72cbadc3` calls NzbVortexProxy.Remove, only if `int.TryParse(item.DownloadId, out var id)` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:120`)
+      - `a8888ee3` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:60`)
+      - `c38ec587` calls NzbVortexProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:60`)
+        - `82e53861` calls HttpRequestBuilder.BuildBaseUrl — ends: hub, HttpRequestBuilder.BuildBaseUrl: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:118`)
+        - `6c5105c0` calls HttpUri.CombinePath — as in step `09357197` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:119`)
+      - `0eb44d2e` calls NzbVortexProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:62`)
+        - `3ee2d8fd` calls NzbVortexProxy.AuthenticateClient, only if `requiresAuthentication` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:131`)
+          - `b9e43ed3` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:181`)
+          - `46fb6ca3` calls ICached.Remove, only if `sessionId == null || reauthenticate` — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:185`)
+          - `e7c609f1` calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
+          - `66dcdfb0` calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
+          - `33c22f39` calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` — as in step `c38ec587` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:187`)
+          - `1de6dcf8` calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+          - `d8952e3d` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:188`)
+          - `ccbc2d70` calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:190`)
+          - `43c0b4a5` calls StringExtensions.HexToByteArray, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
+          - `38a7f088` calls Hashing.SHA256Hash, only if `sessionId == null || reauthenticate` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:195`)
+            - `8842ca86` calls Hashing.GetHash (`src/NzbDrone.Core/Hashing.cs:14`)
+          - `dffcbe9d` calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+          - `59da67ab` calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+          - `a440bfc4` calls HttpRequestBuilder.AddQueryParam, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+          - `3ad5bf6b` calls HttpRequestBuilder.Build, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+          - `0dcacf1c` calls HttpRequestBuilder.Resource, only if `sessionId == null || reauthenticate` — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+          - `765407c3` calls NzbVortexProxy.BuildRequest, only if `sessionId == null || reauthenticate` — as in step `c38ec587` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:197`)
+          - `fb1342e0` calls IHttpClient.Execute, only if `sessionId == null || reauthenticate` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+          - `8fd52310` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `sessionId == null || reauthenticate` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:202`)
+          - `b0df39bd` calls Json.Deserialize, only if `sessionId == null || reauthenticate` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:203`)
+          - `84d93a89` calls ICached.Set, only if `authResult.LoginResult == NzbVortexLoginResultType.Failed` is false (an earlier guard) — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:212`)
+          - `0f27c843` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:215`)
+        - `52ed1bf4` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+        - `458e76b3` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+        - `c7a805cf` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:137`)
+        - `743641dd` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:139`)
+        - `0a244f2d` calls NzbVortexProxy.AuthenticateClient, only if `result.Result == NzbVortexResultType.NotLoggedIn` — as in step `3ee2d8fd` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:144`)
+        - `5bb00f39` calls HttpRequestBuilder.Build, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+        - `5edb440d` calls IHttpClient.Execute, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+        - `7a3bdc79` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:146`)
+        - `45a419c3` calls Json.Deserialize, only if `result.Result == NzbVortexResultType.NotLoggedIn` — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:148`)
+    - `ad7efbbf` calls NzbVortexProxy.GetQueue, only if `int.TryParse(item.DownloadId, out var id)` is false (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:124`)
+      - `575d0488` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:93`)
+      - `470fc7d9` calls NzbVortexProxy.BuildRequest — as in step `c38ec587` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:93`)
+      - `23e9d52d` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:95`)
+      - `548a45e0` calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:97`)
+      - `0f00c6e6` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:100`)
+      - `2f17e520` calls NzbVortexProxy.ProcessRequest — as in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:102`)
+    - `5135853e` calls NzbVortexProxy.Remove, only if `queueItem != null` — as in step `72cbadc3` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:129`)
+  - `986b5fd7` calls Nzbget.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `89a7e448` calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:206`)
+    - `2689ac84` calls NzbgetProxy.RemoveItem (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:209`)
+      - `4bf05eaa` calls NzbgetProxy.GetQueue (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:165`)
+        - `d2723876` calls NzbgetProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:141`)
+          - the steps under `d2723876` are the same in other flows, written once in [`part-eabe4762-ed5504`](pieces/part-eabe4762-ed5504.md)
+      - `6d4fe860` calls NzbgetProxy.GetHistory (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:166`)
+        - `2bea73f6` calls NzbgetProxy.ProcessRequest — as in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:146`)
+      - `8c283f15` calls NzbgetProxy.EditQueue, only if `queueItem != null` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:185`)
+        - `36788677` calls NzbgetProxy.ProcessRequest — as in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:223`)
+      - `a4955807` calls NzbgetProxy.EditQueue, only if `historyItem != null` — as in step `8c283f15` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:192`)
+  - `6e53c03c` calls Pneumatic.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+  - `e25b38e4` calls QBittorrent.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `6d04a0ce` calls QBittorrentProxyV1.RemoveTorrent 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:391`)
+      - `3e23605d` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
+      - `7a9dcccf` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
+      - `2f6c822a` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
+      - `95a36949` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196`)
+      - `cc86e256` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:200`)
+    - `26a948a2` calls QBittorrentProxyV2.RemoveTorrent 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:391`)
+      - `88e02cec` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
+      - `c91bb1af` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
+      - `fc51800c` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
+      - `65bb4dab` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:192`)
+      - `ad877ce6` calls HttpRequestBuilder.AddFormParameter, only if `removeData` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:198`)
+      - `dc55b135` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:201`)
+  - `9149c8d3` calls RQBit.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `ef264ea4` calls RQbitProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/RQBit/RQBit.cs:132`)
+      - `7a048846` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:150`)
+      - `adf9e495` calls RQbitProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:150`)
+      - `b7b44f6d` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
+      - `c861f0cf` calls IHttpClient.Post — ends: hub, IHttpClient.Post: shared code used by 10 places (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
+      - `9609355a` calls outside the app: outside HTTP POST through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP POST through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151`)
+  - `49db0b2a` calls RTorrent.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `b3644d02` calls DownloadClientBase.DeleteItemData, only if `deleteData` — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:221`)
+    - `279fe48d` calls RTorrentProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:224`)
+      - `3019fa7e` calls RTorrentProxy.ExecuteRequest — as in step `3373cd7c` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:136`)
+      - `35369003` calls XmlExtensions.GetIntResponse — as in step `1961e30e` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:138`)
+  - `57641fd5` calls Sabnzbd.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `c3ed875b` calls Sabnzbd.GetQueue (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:199`)
+      - `17c4c5d1` calls SabnzbdProxy.GetQueue (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:57`)
+        - `d8b7397b` calls SabnzbdProxy.BuildRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:118`)
+          - the steps under `d8b7397b` are the same in other flows, written once in [`part-817b70e4-d69731`](pieces/part-817b70e4-d69731.md)
+        - `94c4711a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119`)
+        - `9d07f7fa` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120`)
+        - `c47b74f6` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122`)
+        - `79575e74` calls HttpRequestBuilder.AddQueryParam, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:124`)
+        - `4ebfa9c1` calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:127`)
+          - the steps under `4ebfa9c1` are the same in other flows, written once in [`part-85e97f82`](pieces/part-85e97f82.md)
+      - `2c84b6c8` calls DownloadClientItemClientInfo.FromDownloadClient, only if `sabQueueItem.Status == SabnzbdDownloadStatus.Deleted` is false (an earlier guard) — ends: hub, DownloadClientItemClientInfo.FromDownloadClient: shared code used by 21 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:68`)
+    - `4cd2d830` calls DownloadClientBase.DeleteItemData, only if `deleteData && item.Status == DownloadItemStatus.Completed` — as in step `f27dd802` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:205`)
+    - `86102d16` calls SabnzbdProxy.RemoveFromHistory, only if `queueClientItem == null` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:208`)
+      - `c4723e77` calls SabnzbdProxy.BuildRequest — as in step `d8b7397b` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:76`)
+      - `8925d80e` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:77`)
+      - `65056683` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:78`)
+      - `6d907a4c` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:79`)
+      - `18663960` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:80`)
+      - `f13f9c2d` calls SabnzbdProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:82`)
+        - `96e0f6e0` calls SabnzbdProxy.ExecuteRequest — as in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:185`)
+        - `3596bdd1` calls SabnzbdProxy.CheckForError — as in step `96483744` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:187`)
+    - `b7440152` calls SabnzbdProxy.RemoveFromQueue, only if `queueClientItem == null` is false (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:212`)
+      - `c116f49e` calls SabnzbdProxy.BuildRequest — as in step `d8b7397b` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:66`)
+      - `57f01916` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:67`)
+      - `7b0ce74f` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:68`)
+      - `604c115d` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:69`)
+      - `65a6449c` calls SabnzbdProxy.ProcessRequest — as in step `f13f9c2d` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:71`)
+  - `1a737d83` calls TransmissionBase.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `ebf0e1e8` calls TransmissionProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionBase.cs:184`)
+      - `e7ee887b` calls TransmissionProxy.ProcessRequest — as in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:167`)
+  - `44548e9c` calls Vuze.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `b2d71492` calls TransmissionProxy.RemoveTorrent — as in step `ebf0e1e8` (`src/NzbDrone.Core/Download/Clients/Vuze/Vuze.cs:36`)
+  - `6162fa65` calls TriblerDownloadClient.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `4887e438` calls TriblerDownloadClientProxy.RemoveDownload (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:160`)
+      - `c5d4274b` calls TriblerDownloadClientProxy.GetRequestBuilder (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:99`)
+        - the steps under `c5d4274b` are the same in other flows, written once in [`part-79977069-a7b961`](pieces/part-79977069-a7b961.md)
+      - `8101ddbf` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:102`)
+      - `3a4cacd7` calls HttpRequest.SetContent — ends: hub, HttpRequest.SetContent: shared code used by 29 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:103`)
+      - `76060c90` calls Json.ToJson — ends: hub, Json.ToJson: shared code used by 68 places (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:103`)
+      - `ec0a9e77` calls TriblerDownloadClientProxy.ProcessRequest (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:105`)
+        - the steps under `ec0a9e77` are the same in other flows, written once in [`part-27998818`](pieces/part-27998818.md)
+  - `1a6aed48` calls UTorrent.RemoveItem 🟡 (`src/NzbDrone.Core/Download/DownloadEventHub.cs:92`)
+    - `d62fe35f` calls UTorrentProxy.RemoveTorrent (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrent.cs:219`)
+      - `16d6a65a` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:139`)
+      - `18f3e845` calls HttpRequestBuilder.AddQueryParam — ends: hub, HttpRequestBuilder.AddQueryParam: shared code used by 76 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:139`)
+      - `9b5638ae` calls UTorrentProxy.BuildRequest — ends: hub, UTorrentProxy.BuildRequest: shared code used by 12 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:139`)
+      - `f206d481` calls UTorrentProxy.ProcessRequest — ends: hub, UTorrentProxy.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/uTorrent/UTorrentProxy.cs:143`)
+  - `7a20f9bc` calls TrackedDownloadService.StopTracking (`src/NzbDrone.Core/Download/DownloadEventHub.cs:93`)
+    - `e1189a6c` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:78`)
+    - `42e413e6` calls ICached.Remove — ends: hub, ICached.Remove: shared code used by 23 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:80`)
+    - `b4bf8fa4` sends TrackedDownloadsRemovedEvent — ends: message, TrackedDownloadsRemovedEvent (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:81`)
+    - `606fc64b` calls IEventAggregator.PublishEvent — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Download/TrackedDownloads/TrackedDownloadService.cs:81`)
 
 ## Handled errors
 
-- throws NotSupportedException, in step 4 (`src/NzbDrone.Core/Download/DownloadClientBase.cs:196`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:112`
-- throws DownloadClientAuthenticationException, in step 31 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 31 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 31 (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 73 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:120`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:59`
-- throws DownloadClientException, in step 74 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:59`
-- throws DownloadClientException, in step 85 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:130`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:73`
-- throws NotSupportedException, in step 90 (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:40`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:112`
-- throws DownloadClientAuthenticationException, in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws TransmissionException, in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws TransmissionException, in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientUnavailableException, in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientUnavailableException, in step 94 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 100 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 100 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 100 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientAuthenticationException, in step 100 (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws ApplicationException, in step 107 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
-- throws DownloadClientException, in step 154 (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws NotSupportedException, in step 174 (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:118`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
-- throws NotSupportedException, in step 176 (`src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:88`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
-- throws DownloadClientUnavailableException, in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws FreeboxDownloadException, in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 221 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 241 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 241 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 241 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 241 (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 257 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 257 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 257 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 257 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 257 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws NzbVortexAuthenticationException, in step 258 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 302 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 302 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 302 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 302 (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws NotSupportedException, in step 316 (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
-- throws DownloadClientException, in step 340 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:140`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws an exception, in step 361 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 361 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 362 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 362 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 362 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 362 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientException, in step 366 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientAuthenticationException, in step 400 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
-- throws DownloadClientUnavailableException, in step 400 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NotSupportedException, in step `7ebb308a` (`src/NzbDrone.Core/Download/DownloadClientBase.cs:196`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:112`
+- throws DownloadClientAuthenticationException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:75`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:78`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `7b74e020` (`src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:82`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `903d0d6d` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:120`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:59`
+- throws DownloadClientException, in step `3373cd7c` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:212`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:59`
+- throws DownloadClientException, in step `81e4fa5b` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:130`), caught by `src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:73`
+- throws NotSupportedException, in step `fccbed25` (`src/NzbDrone.Core/Download/Clients/Transmission/Transmission.cs:40`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:112`
+- throws DownloadClientAuthenticationException, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:345`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws TransmissionException, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:352`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws TransmissionException, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:356`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:363`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientUnavailableException, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:369`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientUnavailableException, in step `48404a92` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:372`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:283`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:285`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:291`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientAuthenticationException, in step `10e7c72b` (`src/NzbDrone.Core/Download/Clients/Transmission/TransmissionProxy.cs:296`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws ApplicationException, in step `de7d99b5` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:116`
+- throws DownloadClientException, in step `ac8b3f94` (`src/NzbDrone.Core/Download/Clients/Aria2/Aria2Proxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NotSupportedException, in step `d1a15088` (`src/NzbDrone.Core/Download/Clients/Blackhole/TorrentBlackhole.cs:118`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
+- throws NotSupportedException, in step `db4be806` (`src/NzbDrone.Core/Download/Clients/Blackhole/UsenetBlackhole.cs:88`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:239`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:250`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws FreeboxDownloadException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:254`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:268`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `931630b8` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:273`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:89`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:95`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:98`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `fe539a14` (`src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:152`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:160`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:164`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:170`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `0eb44d2e` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:173`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NzbVortexAuthenticationException, in step `3ee2d8fd` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:207`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:245`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:248`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:252`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `d2723876` (`src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:259`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws NotSupportedException, in step `6e53c03c` (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:105`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:95`
+- throws DownloadClientException, in step `279fe48d` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:140`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws an exception, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:206`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `4ebfa9c1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:211`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:231`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:235`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:241`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `85e97f82` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:244`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientException, in step `96483744` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:272`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientAuthenticationException, in step `ec0a9e77` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:66`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
+- throws DownloadClientUnavailableException, in step `ec0a9e77` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:69`), caught by `src/NzbDrone.Core/Download/DownloadEventHub.cs:99`
 
 ## Scenarios
 
@@ -563,10 +539,6 @@
 - Stops here: shared code used by 68 places; Json.ToJson's own walk continues it (src/NzbDrone.Core/Download/Clients/Flood/FloodProxy.cs:177) → [`shared-json-tojson`](shared-json-tojson.md)
 - Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
 - Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:95) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:72) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:80) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
-- Stops here: shared code used by 47 places; IHttpClient.Execute's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:85) → [`shared-httpclient-execute`](shared-httpclient-execute.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Hadouken/HadoukenProxy.cs:101) → [`shared-json-deserialize`](shared-json-deserialize.md)
 - Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:60) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
 - Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:118) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
 - Stops here: shared code used by 34 places; ICached.Find's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:181) → [`shared-cached-find`](shared-cached-find.md)
@@ -594,10 +566,6 @@
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:95) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:97) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortexProxy.cs:100) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:43) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:234) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
-- Stops here: shared code used by 47 places; IHttpClient.Execute's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:239) → [`shared-httpclient-execute`](shared-httpclient-execute.md)
-- Stops here: shared code used by 64 places; Json.Deserialize's own walk continues it (src/NzbDrone.Core/Download/Clients/Nzbget/NzbgetProxy.cs:255) → [`shared-json-deserialize`](shared-json-deserialize.md)
 - Stops here: shared code used by 31 places; HttpRequestBuilder.AddFormParameter's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196) → [`shared-httprequestbuilder-addformparameter`](shared-httprequestbuilder-addformparameter.md)
 - Stops here: shared code used by 41 places; HttpRequestBuilder.Post's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196) → [`shared-httprequestbuilder-post`](shared-httprequestbuilder-post.md)
 - Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:196) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
@@ -612,10 +580,6 @@
 - Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:150) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
 - Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
 - Stops here: shared code used by 10 places; IHttpClient.Post's own walk continues it (src/NzbDrone.Core/Download/Clients/RQBit/RQbitProxy.cs:151) → [`shared-httpclient-post`](shared-httpclient-post.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:40) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 26 places; HttpRequestBuilder.Accept's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162) → [`shared-httprequestbuilder-accept`](shared-httprequestbuilder-accept.md)
-- Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:162) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:168) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:119) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:120) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
 - Stops here: shared code used by 281 places; StringExtensions.IsNotNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:122) → [`shared-stringextensions-isnotnullorwhitespace`](shared-stringextensions-isnotnullorwhitespace.md)
@@ -628,8 +592,6 @@
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:67) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:68) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
 - Stops here: shared code used by 76 places; HttpRequestBuilder.AddQueryParam's own walk continues it (src/NzbDrone.Core/Download/Clients/Sabnzbd/SabnzbdProxy.cs:69) → [`shared-httprequestbuilder-addqueryparam`](shared-httprequestbuilder-addqueryparam.md)
-- Stops here: shared code used by 11 places; HttpRequestBuilder.BuildBaseUrl's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:32) → [`shared-httprequestbuilder-buildbaseurl`](shared-httprequestbuilder-buildbaseurl.md)
-- Stops here: shared code used by 26 places; HttpRequestBuilder.Accept's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:35) → [`shared-httprequestbuilder-accept`](shared-httprequestbuilder-accept.md)
 - Stops here: shared code used by 115 places; HttpRequestBuilder.Build's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:102) → [`shared-httprequestbuilder-build`](shared-httprequestbuilder-build.md)
 - Stops here: shared code used by 29 places; HttpRequest.SetContent's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:103) → [`shared-httprequest-setcontent-2`](shared-httprequest-setcontent-2.md)
 - Stops here: shared code used by 68 places; Json.ToJson's own walk continues it (src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClientProxy.cs:103) → [`shared-json-tojson`](shared-json-tojson.md)

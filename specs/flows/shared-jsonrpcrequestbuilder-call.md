@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls JsonRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:42`)
-  - 2. calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
+- `a9da5bd4` calls JsonRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:42`)
+  - `a65e46b9` calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/JsonRpcRequestBuilder.cs:35`)
 
 ## Scenarios
 

@@ -6,14 +6,14 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:227`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 4–7 in [`part-06aa7e7f47b5`](pieces/part-06aa7e7f47b5.md); each part lists their guesses and links too
+- **Shared steps:** under `3713a4a9` in [`part-51f33e5b`](pieces/part-51f33e5b.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls HttpRequestBuilder.AddFormParameter, only if `ratioLimit != -2 || always` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:234`)
-- 2. calls HttpRequestBuilder.AddFormParameter, only if `seedingTimeLimit != -2 || always` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239`)
-- 3. calls QBittorrentProxyV2.GetSeedingTimeLimitParameterName, only if `seedingTimeLimit != -2 || always` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239`)
-  - steps 4–7: the same in other flows, written once in [`part-06aa7e7f47b5`](pieces/part-06aa7e7f47b5.md), where step 1 is step 4 here
+- `7a480d6e` calls HttpRequestBuilder.AddFormParameter, only if `ratioLimit != -2 || always` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:234`)
+- `1de6191b` calls HttpRequestBuilder.AddFormParameter, only if `seedingTimeLimit != -2 || always` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239`)
+- `3713a4a9` calls QBittorrentProxyV2.GetSeedingTimeLimitParameterName, only if `seedingTimeLimit != -2 || always` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239`)
+  - the steps under `3713a4a9` are the same in other flows, written once in [`part-51f33e5b`](pieces/part-51f33e5b.md)
 
 ## Scenarios
 

@@ -11,11 +11,11 @@
   "guesses": [
     {
       "ref": "497487c3c0f1",
-      "step": 1
+      "step": "a43ff02e"
     },
     {
       "ref": "12427434a6f4",
-      "step": 5
+      "step": "2bd5b896"
     }
   ],
   "handled": [],
@@ -26,31 +26,31 @@
   "links": [
     {
       "ref": "a83f9883272b",
-      "step": 2
+      "step": "da03f2de"
     },
     {
       "ref": "50cdb6177485",
-      "step": 3
+      "step": "45f94df9"
     },
     {
       "ref": "7e7ca81b4faf",
-      "step": 4
+      "step": "9c1f0d66"
     },
     {
       "ref": "36267277757b",
-      "step": 6
+      "step": "c941447e"
     },
     {
       "ref": "46507da462be",
-      "step": 7
+      "step": "dfc43007"
     },
     {
       "ref": "4f936bac9789",
-      "step": 8
+      "step": "af6bfbda"
     },
     {
       "ref": "50d5f250c026",
-      "step": 9
+      "step": "e2f7c63a"
     }
   ],
   "name": "QBittorrent.WaitForTorrent",
@@ -77,49 +77,49 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "a43ff02e",
       "ref": "655cf35df9de"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "a43ff02e",
+      "id": "da03f2de",
       "ref": "6402dd25f91e"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "a43ff02e",
+      "id": "45f94df9",
       "ref": "af4075a82535"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "a43ff02e",
+      "id": "9c1f0d66",
       "ref": "89e8a306a7b2"
     },
     {
-      "n": 5,
+      "id": "2bd5b896",
       "ref": "15336d2d9cfa"
     },
     {
-      "from": 5,
-      "n": 6,
+      "from": "2bd5b896",
+      "id": "c941447e",
       "ref": "06ce22a64cfe"
     },
     {
-      "from": 5,
-      "n": 7,
+      "from": "2bd5b896",
+      "id": "dfc43007",
       "ref": "9479c6c4056f"
     },
     {
-      "from": 5,
-      "n": 8,
+      "from": "2bd5b896",
+      "id": "af6bfbda",
       "ref": "c431f4f6795a"
     },
     {
-      "from": 5,
-      "n": 9,
+      "from": "2bd5b896",
+      "id": "e2f7c63a",
       "ref": "37273746a536"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

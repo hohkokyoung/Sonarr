@@ -10,13 +10,13 @@
 
 ## Steps
 
-- 1. calls CommandRepository.OrphanStarted (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:279`)
-  - 2. calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Messaging/Commands/CommandRepository.cs:42`)
-  - 3. calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Messaging/Commands/CommandRepository.cs:44`)
-- 4. calls CommandQueueManager.Requeue (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:280`)
-  - 5. calls CommandRepository.Queued (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:221`)
-    - 6. reads Commands — ends: database, Commands (`src/NzbDrone.Core/Messaging/Commands/CommandRepository.cs:50`)
-  - 7. calls CommandQueue.Add, only if `foreach (var command in _repo.Queued())` (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:223`)
+- `f70a40cd` calls CommandRepository.OrphanStarted (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:279`)
+  - `f0db45c1` calls IDatabase.OpenConnection — ends: hub, IDatabase.OpenConnection: shared code used by 58 places (`src/NzbDrone.Core/Messaging/Commands/CommandRepository.cs:42`)
+  - `fe2fe466` calls SqlMapper.Execute in the package Dapper — ends: unknown, a package's code (Dapper), not walked (`src/NzbDrone.Core/Messaging/Commands/CommandRepository.cs:44`)
+- `821b275b` calls CommandQueueManager.Requeue (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:280`)
+  - `2f84916d` calls CommandRepository.Queued (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:221`)
+    - `66eb2b94` reads Commands — ends: database, Commands (`src/NzbDrone.Core/Messaging/Commands/CommandRepository.cs:50`)
+  - `afd95c59` calls CommandQueue.Add, only if `foreach (var command in _repo.Queued())` (`src/NzbDrone.Core/Messaging/Commands/CommandQueueManager.cs:223`)
 
 ## Scenarios
 

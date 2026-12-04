@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked for the flows that run it on RootFolderController (D310), at `src/Sonarr.Http/REST/RestController.cs:168`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–80 in [`part-60b3aabf71a1`](pieces/part-60b3aabf71a1.md); each part lists their guesses and links too
+- **Shared steps:** under `bde2ced4` in [`part-970db3ca`](pieces/part-970db3ca.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -15,21 +15,21 @@
 
 ## Steps
 
-- 1. calls RootFolderController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
-  - 2. calls RequestExtensions.GetBooleanQueryParameter, only if `Request` is set (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:47`)
-    - 3. calls StringValues.ToString in the package Microsoft.Extensions.Primitives, only if `parameterValue.Any()` — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Http/Extensions/RequestExtensions.cs:57`)
-  - 4. calls RootFolderResourceMapper.ToResource (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:49`)
-    - 5. calls PathExtensions.GetCleanPath (`src/Sonarr.Api.V5/RootFolders/RootFolderResource.cs:25`)
-  - 6. calls RootFolderService.Get (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:49`)
-    - steps 7–80: the same in other flows, written once in [`part-60b3aabf71a1`](pieces/part-60b3aabf71a1.md), where step 1 is step 7 here
-- 81. calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
-- 82. calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `22be8710` calls RootFolderController.GetResourceById (`src/Sonarr.Http/REST/RestController.cs:170`)
+  - `c3f6f1a6` calls RequestExtensions.GetBooleanQueryParameter, only if `Request` is set (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:47`)
+    - `62eea26b` calls StringValues.ToString in the package Microsoft.Extensions.Primitives, only if `parameterValue.Any()` — ends: unknown, a package's code (Microsoft.Extensions.Primitives), not walked (`src/Sonarr.Http/Extensions/RequestExtensions.cs:57`)
+  - `26082c52` calls RootFolderResourceMapper.ToResource (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:49`)
+    - `471bac6a` calls PathExtensions.GetCleanPath (`src/Sonarr.Api.V5/RootFolders/RootFolderResource.cs:25`)
+  - `bde2ced4` calls RootFolderService.Get (`src/Sonarr.Api.V5/RootFolders/RootFolderController.cs:49`)
+    - the steps under `bde2ced4` are the same in other flows, written once in [`part-970db3ca`](pieces/part-970db3ca.md)
+- `9790eb13` calls TypedResults.Created in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
+- `2113e4a4` calls UrlHelperExtensions.Action in the package Microsoft.AspNetCore.Mvc.Core — ends: unknown, a package's code (Microsoft.AspNetCore.Mvc.Core), not walked (`src/Sonarr.Http/REST/RestController.cs:172`)
 
 ## Early exits
 
-- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step 42 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`)
-- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step 61 (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`)
-- throws ArgumentException, only if `string.IsNullOrEmpty(path)`, in step 70 (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:143`)
+- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step `00de88d5` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:54`)
+- throws DirectoryNotFoundException, only if `!FolderExists(root)`, in step `30bb75e3` (`src/NzbDrone.Windows/Disk/DiskProvider.cs:142`)
+- throws ArgumentException, only if `string.IsNullOrEmpty(path)`, in step `fbda42c1` (`src/NzbDrone.Core/RootFolders/RootFolderService.cs:143`)
 
 ## Scenarios
 

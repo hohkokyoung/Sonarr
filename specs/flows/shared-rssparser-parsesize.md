@@ -9,13 +9,13 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:370`)
-- 2. calls RssParser.ConvertToBytes, only if `unit` (`src/NzbDrone.Core/Indexers/RssParser.cs:391`)
-- 3. calls RssParser.ConvertToBytes, only if `unit` — as in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:393`)
-- 4. calls RssParser.ConvertToBytes, only if `unit` — as in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:395`)
-- 5. calls RssParser.ConvertToBytes, only if `unit` — as in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:397`)
-- 6. calls RssParser.ConvertToBytes, only if `unit` — as in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:399`)
-- 7. calls RssParser.ConvertToBytes, only if `unit` — as in step 2 (`src/NzbDrone.Core/Indexers/RssParser.cs:401`)
+- `d32caf73` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Indexers/RssParser.cs:370`)
+- `056f7407` calls RssParser.ConvertToBytes, only if `unit` (`src/NzbDrone.Core/Indexers/RssParser.cs:391`)
+- `bc97f33f` calls RssParser.ConvertToBytes, only if `unit` — as in step `056f7407` (`src/NzbDrone.Core/Indexers/RssParser.cs:393`)
+- `b1db22a3` calls RssParser.ConvertToBytes, only if `unit` — as in step `056f7407` (`src/NzbDrone.Core/Indexers/RssParser.cs:395`)
+- `28e15030` calls RssParser.ConvertToBytes, only if `unit` — as in step `056f7407` (`src/NzbDrone.Core/Indexers/RssParser.cs:397`)
+- `8bc38b0f` calls RssParser.ConvertToBytes, only if `unit` — as in step `056f7407` (`src/NzbDrone.Core/Indexers/RssParser.cs:399`)
+- `20bc11ee` calls RssParser.ConvertToBytes, only if `unit` — as in step `056f7407` (`src/NzbDrone.Core/Indexers/RssParser.cs:401`)
 
 ## Scenarios
 

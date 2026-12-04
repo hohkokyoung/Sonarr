@@ -6,18 +6,18 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:608`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–8 in [`part-3e7114434f64`](pieces/part-3e7114434f64.md); each part lists their guesses and links too
+- **Shared steps:** under `1d0dd765` in [`part-bf6dfc84`](pieces/part-bf6dfc84.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610`)
-- 2. calls FileNameBuilder.Truncate, only if `title.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610`)
-  - steps 3–8: the same in other flows, written once in [`part-3e7114434f64`](pieces/part-3e7114434f64.md), where step 1 is step 3 here
-- 9. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
-- 10. calls FileNameBuilder.CleanTitle, only if `title.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
-  - 11. calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
-    - 12. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
-- 13. calls FileNameBuilder.Truncate, only if `title.IsNullOrWhiteSpace()` is false — as in step 2 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
+- `a5ebee24` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610`)
+- `1d0dd765` calls FileNameBuilder.Truncate, only if `title.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610`)
+  - the steps under `1d0dd765` are the same in other flows, written once in [`part-bf6dfc84`](pieces/part-bf6dfc84.md)
+- `a8f2bc6c` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
+- `4b7799c1` calls FileNameBuilder.CleanTitle, only if `title.IsNullOrWhiteSpace()` is false (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
+  - `d8c11b6e` calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
+    - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+- `74b507e3` calls FileNameBuilder.Truncate, only if `title.IsNullOrWhiteSpace()` is false — as in step `1d0dd765` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
 
 ## Scenarios
 

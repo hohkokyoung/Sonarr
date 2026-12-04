@@ -9,7 +9,7 @@
 
 ## Steps
 
-- 1. calls ImportSpecDecision.Reject — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportSpecDecision.cs:21`)
+- `451ef40b` calls ImportSpecDecision.Reject — ends: hub, ImportSpecDecision.Reject: shared code used by 13 places (`src/NzbDrone.Core/MediaFiles/EpisodeImport/ImportSpecDecision.cs:21`)
 
 ## Scenarios
 

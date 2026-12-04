@@ -8,23 +8,23 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ProviderFieldFormGroup onChange (frontend/src/Settings/DownloadClients/DownloadClients/EditDownloadClientModalContent.tsx:157)
 - **Inputs:** ConnectionResource.IncludeHealthWarnings, ConnectionResource.Link, ConnectionResource.OnApplicationUpdate, ConnectionResource.OnDownload, ConnectionResource.OnEpisodeFileDelete, ConnectionResource.OnEpisodeFileDeleteForUpgrade, ConnectionResource.OnGrab, ConnectionResource.OnHealthIssue, ConnectionResource.OnHealthRestored, ConnectionResource.OnImportComplete, ConnectionResource.OnManualInteractionRequired, ConnectionResource.OnRename, ConnectionResource.OnSeriesAdd, ConnectionResource.OnSeriesDelete, ConnectionResource.OnUpgrade, ConnectionResource.SupportsOnApplicationUpdate, ConnectionResource.SupportsOnDownload, ConnectionResource.SupportsOnEpisodeFileDelete, ConnectionResource.SupportsOnEpisodeFileDeleteForUpgrade, ConnectionResource.SupportsOnGrab, ConnectionResource.SupportsOnHealthIssue, ConnectionResource.SupportsOnHealthRestored, ConnectionResource.SupportsOnImportComplete, ConnectionResource.SupportsOnManualInteractionRequired, ConnectionResource.SupportsOnRename, ConnectionResource.SupportsOnSeriesAdd, ConnectionResource.SupportsOnSeriesDelete, ConnectionResource.SupportsOnUpgrade, ConnectionResource.TestCommand, DownloadClientResource.Enable, DownloadClientResource.Priority, DownloadClientResource.Protocol, DownloadClientResource.RemoveCompletedDownloads, DownloadClientResource.RemoveFailedDownloads, ImportListResource.EnableAutomaticAdd, ImportListResource.Language, ImportListResource.ListOrder, ImportListResource.ListType, ImportListResource.MinRefreshInterval, ImportListResource.MonitorNewItems, ImportListResource.QualityProfileId, ImportListResource.RootFolderPath, ImportListResource.SearchForMissingEpisodes, ImportListResource.SeasonFolder, ImportListResource.SeriesType, ImportListResource.ShouldMonitor, ImportListResource.TagExisting, IndexerResource.DownloadClientId, IndexerResource.EnableAutomaticSearch, IndexerResource.EnableInteractiveSearch, IndexerResource.EnableRss, IndexerResource.Priority, IndexerResource.Protocol, IndexerResource.SeasonSearchMaximumSingleEpisodeAge, IndexerResource.SupportsRss, IndexerResource.SupportsSearch, MetadataResource.Enable
-- **Shared steps:** 11–19 in [`part-d259873cf932`](pieces/part-d259873cf932.md), 22–981 in [`part-bccb7c117815`](pieces/part-bccb7c117815.md), 986–994 in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md); each part lists their guesses and links too
+- **Shared steps:** under `32abed00` in [`part-baf3302b`](pieces/part-baf3302b.md), under `eb93e6b7` in [`part-2ff1ef1e`](pieces/part-2ff1ef1e.md), under `f744515d` in [`part-035d6989`](pieces/part-035d6989.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 3: runs usePendingFieldsStore's own work, through a library callback: usePendingFieldsStore.setPendingFields reaches no server work itself; what usePendingFieldsStore hands a library (a mutation's function) may run when it's called
-- 🟡 step 4: runs useManageProviderSettings's own work, through a library callback: useManageProviderSettings.updateFieldValue reaches no server work itself; what useManageProviderSettings hands a library (a mutation's function) may run when it's called
-- 🟡 step 21: calls POST {base}/api/v5/downloadclient/test: the URL is a parameter: one of 11 values its callers pass, this one given in useManageDownloadClient
+- 🟡 step `f14c50b3`: runs usePendingFieldsStore's own work, through a library callback: usePendingFieldsStore.setPendingFields reaches no server work itself; what usePendingFieldsStore hands a library (a mutation's function) may run when it's called
+- 🟡 step `292fbee5`: runs useManageProviderSettings's own work, through a library callback: useManageProviderSettings.updateFieldValue reaches no server work itself; what useManageProviderSettings hands a library (a mutation's function) may run when it's called
+- 🟡 step `eb93e6b7`: calls POST {base}/api/v5/downloadclient/test: the URL is a parameter: one of 11 values its callers pass, this one given in useManageDownloadClient
 
 ## Can't be followed
 
-- ❓ step 12: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
-- ❓ step 16: HTTP GET to a URL built at runtime (`frontend/src/Settings/useProviderSettings.ts:111`)
-- ❓ step 38: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
-- ❓ step 78: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
-- ❓ step 780: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27`)
-- ❓ step 798: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
-- ❓ step 932: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
+- ❓ step `50764729`: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
+- ❓ step `0e55122e`: HTTP GET to a URL built at runtime (`frontend/src/Settings/useProviderSettings.ts:111`)
+- ❓ step `b185a448`: reflection: Assembly.GetExportedTypes (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:72`)
+- ❓ step `a4f108dd`: reflection: Activator.CreateInstance (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:58`)
+- ❓ step `fd86f353`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserProxy.cs:27`)
+- ❓ step `82dee28c`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:36`)
+- ❓ step `497609ba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Notifications/Trakt/TraktProxy.cs:60`)
 
 ## Checks
 
@@ -385,45 +385,45 @@
 
 ## Steps
 
-- 1. calls useManageProviderSettings.updateFieldValue (`frontend/src/Settings/DownloadClients/DownloadClients/EditDownloadClientModalContent.tsx:85`)
-  - 2. calls usePendingFieldsStore.setPendingFields (`frontend/src/Settings/useProviderSettings.ts:371`)
-    - 3. runs usePendingFieldsStore's own work, through a library callback 🟡 (`frontend/src/Settings/useProviderSettings.ts:371`)
-  - 4. runs useManageProviderSettings's own work, through a library callback 🟡 (`frontend/src/Settings/DownloadClients/DownloadClients/EditDownloadClientModalContent.tsx:85`)
-    - 5. calls useProviderWithDefault (`frontend/src/Settings/useProviderSettings.ts:191`)
-      - 6. calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/useProviderSettings.ts:58`)
-    - 7. calls usePendingChangesStore (`frontend/src/Settings/useProviderSettings.ts:195`)
-      - 8. calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
-    - 9. calls usePendingFieldsStore — as in step 3 (`frontend/src/Settings/useProviderSettings.ts:198`)
-    - 10. calls useSaveProviderSettings (`frontend/src/Settings/useProviderSettings.ts:207`)
-      - steps 11–19: the same in other flows, written once in [`part-d259873cf932`](pieces/part-d259873cf932.md), where step 1 is step 11 here
-    - 20. calls useTestProvider (`frontend/src/Settings/useProviderSettings.ts:210`)
-      - 21. calls POST {base}/api/v5/downloadclient/test 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:159`)
-        - steps 22–981: the same in other flows, written once in [`part-bccb7c117815`](pieces/part-bccb7c117815.md), where step 1 is step 22 here
-      - 982. calls getQueryPath, only when the mutation is started (`mutate(…)` is called) — as in step 17 (`frontend/src/Settings/useProviderSettings.ts:160`)
-      - 983. calls getQueryString, only when the mutation is started (`mutate(…)` is called) — as in step 18 (`frontend/src/Settings/useProviderSettings.ts:160`)
-    - 984. calls isProviderWithFields (`frontend/src/Settings/useProviderSettings.ts:230`)
-    - 985. calls selectSettings (`frontend/src/Settings/useProviderSettings.ts:255`)
-      - steps 986–994: the same in other flows, written once in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md), where step 1 is step 986 here
+- `aeb2790f` calls useManageProviderSettings.updateFieldValue (`frontend/src/Settings/DownloadClients/DownloadClients/EditDownloadClientModalContent.tsx:85`)
+  - `4cba1232` calls usePendingFieldsStore.setPendingFields (`frontend/src/Settings/useProviderSettings.ts:371`)
+    - `f14c50b3` runs usePendingFieldsStore's own work, through a library callback 🟡 (`frontend/src/Settings/useProviderSettings.ts:371`)
+  - `292fbee5` runs useManageProviderSettings's own work, through a library callback 🟡 (`frontend/src/Settings/DownloadClients/DownloadClients/EditDownloadClientModalContent.tsx:85`)
+    - `5e58713c` calls useProviderWithDefault (`frontend/src/Settings/useProviderSettings.ts:191`)
+      - `185056c3` calls useProviderSettings — ends: hub, useProviderSettings: shared code used by 12 places (`frontend/src/Settings/useProviderSettings.ts:58`)
+    - `43720f7d` calls usePendingChangesStore (`frontend/src/Settings/useProviderSettings.ts:195`)
+      - `ef4676f3` calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
+    - `2f42d0b8` calls usePendingFieldsStore — as in step `f14c50b3` (`frontend/src/Settings/useProviderSettings.ts:198`)
+    - `32abed00` calls useSaveProviderSettings (`frontend/src/Settings/useProviderSettings.ts:207`)
+      - the steps under `32abed00` are the same in other flows, written once in [`part-baf3302b`](pieces/part-baf3302b.md)
+    - `e259ec0c` calls useTestProvider (`frontend/src/Settings/useProviderSettings.ts:210`)
+      - `eb93e6b7` calls POST {base}/api/v5/downloadclient/test 🟡, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Settings/useProviderSettings.ts:159`)
+        - the steps under `eb93e6b7` are the same in other flows, written once in [`part-2ff1ef1e`](pieces/part-2ff1ef1e.md)
+      - `e9d7f456` calls getQueryPath, only when the mutation is started (`mutate(…)` is called) — as in step `66d027c6` (`frontend/src/Settings/useProviderSettings.ts:160`)
+      - `40a39c8e` calls getQueryString, only when the mutation is started (`mutate(…)` is called) — as in step `c263dc03` (`frontend/src/Settings/useProviderSettings.ts:160`)
+    - `cdf8dc5d` calls isProviderWithFields (`frontend/src/Settings/useProviderSettings.ts:230`)
+    - `f744515d` calls selectSettings (`frontend/src/Settings/useProviderSettings.ts:255`)
+      - the steps under `f744515d` are the same in other flows, written once in [`part-035d6989`](pieces/part-035d6989.md)
 
 ## Early exits
 
-- throws Error, only if `!provider`, in step 5 (`frontend/src/Settings/useProviderSettings.ts:68`)
-- throws ApiError, only if ``, in step 11 (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
-- throws ApiError, only if `!response.ok`, in step 11 (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
-- throws BadRequestException, only if `resource == null`, in step 25 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 25 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 31 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 59 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
-- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step 237 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
-- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step 237 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
-- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.NotFound`, in step 775 (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:99`)
+- throws Error, only if `!provider`, in step `5e58713c` (`frontend/src/Settings/useProviderSettings.ts:68`)
+- throws ApiError, only if ``, in step `baf3302b` (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
+- throws ApiError, only if `!response.ok`, in step `baf3302b` (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws ValidationException, only if `skipValidation == SkipValidation.None && (!result.IsValid || result.HasWarnings)`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:312`)
+- throws ValidationException, only if `skipValidation == SkipValidation.Warnings && !result.IsValid`, in step `a88ff82d` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:317`)
+- throws an exception, only if `ex.Response.StatusCode == HttpStatusCode.NotFound`, in step `1785a5ba` (`src/NzbDrone.Core/Notifications/MediaBrowser/MediaBrowserService.cs:99`)
 
 ## Handled errors
 
-- throws DownloadClientAuthenticationException, in step 358 (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:45`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
-- throws an exception, in step 527 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:434`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
-- throws GotifyException, in step 789 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
-- throws GotifyException, in step 789 (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
+- throws DownloadClientAuthenticationException, in step `8fa43103` (`src/NzbDrone.Core/Download/Clients/FreeboxDownload/FreeboxDownloadProxy.cs:45`), caught by `src/NzbDrone.Core/Download/Clients/FreeboxDownload/TorrentFreeboxDownload.cs:179`
+- throws an exception, in step `fa23c3f1` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:434`), caught by `src/NzbDrone.Core/Download/DownloadClientBase.cs:161`, which returns new ValidationResult(…)
+- throws GotifyException, in step `e338919d` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:42`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
+- throws GotifyException, in step `e338919d` (`src/NzbDrone.Core/Notifications/Gotify/GotifyProxy.cs:45`), caught by `src/NzbDrone.Core/Notifications/Gotify/Gotify.cs:122`, which returns new ValidationResult(…)
 
 ## Scenarios
 

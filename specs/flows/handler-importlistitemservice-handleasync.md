@@ -10,9 +10,9 @@
 
 ## Steps
 
-- 1. calls ImportListItemRepository.GetAllForLists (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:76`)
-  - 2. reads ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemRepository.cs:22`)
-- 3. saves ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:77`)
+- `ddd76837` calls ImportListItemRepository.GetAllForLists (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:76`)
+  - `cf8a4e3a` reads ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemRepository.cs:22`)
+- `a793f97c` saves ImportListItems — ends: database, ImportListItems (`src/NzbDrone.Core/ImportLists/ImportListItems/ImportListItemService.cs:77`)
 
 ## Scenarios
 

@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/Sonarr.Api.V5/Series/SeriesController.cs:337`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–14 in [`part-356eb7e29bd3`](pieces/part-356eb7e29bd3.md); each part lists their guesses and links too
+- **Shared steps:** under `5c29dd0d` in [`part-11eaef03`](pieces/part-11eaef03.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,13 +14,13 @@
 
 ## Steps
 
-- 1. calls SeriesController.PopulateAlternateTitles, only if `foreach (var resource in resources)` (`src/Sonarr.Api.V5/Series/SeriesController.cs:341`)
-  - 2. calls SceneMappingService.FindByTvdbId (`src/Sonarr.Api.V5/Series/SeriesController.cs:347`)
-    - steps 3–14: the same in other flows, written once in [`part-356eb7e29bd3`](pieces/part-356eb7e29bd3.md), where step 1 is step 3 here
+- `a15733a9` calls SeriesController.PopulateAlternateTitles, only if `foreach (var resource in resources)` (`src/Sonarr.Api.V5/Series/SeriesController.cs:341`)
+  - `5c29dd0d` calls SceneMappingService.FindByTvdbId (`src/Sonarr.Api.V5/Series/SeriesController.cs:347`)
+    - the steps under `5c29dd0d` are the same in other flows, written once in [`part-11eaef03`](pieces/part-11eaef03.md)
 
 ## Early exits
 
-- throws InvalidOperationException, only if `_fetchFunc == null`, in step 12 (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
+- throws InvalidOperationException, only if `_fetchFunc == null`, in step `c9320846` (`src/NzbDrone.Common/Cache/CachedDictionary.cs:47`)
 
 ## Scenarios
 

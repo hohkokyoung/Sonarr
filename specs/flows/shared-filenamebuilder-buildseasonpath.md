@@ -6,28 +6,24 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Organizer/FileNameBuilder.cs:243`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–6 in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), 8–54 in [`part-a7a62f4be747`](pieces/part-a7a62f4be747.md), 64–68 in [`part-5f190e7967a4`](pieces/part-5f190e7967a4.md); each part lists their guesses and links too
+- **Shared steps:** under `9a6b494d` in [`part-89bec8f4`](pieces/part-89bec8f4.md), under `52f68624` in [`part-060ea782`](pieces/part-060ea782.md), under `fbc26ac9` in [`part-bb9ef981`](pieces/part-bb9ef981.md), under `42c08506` in [`part-65ed2a38-f398d7`](pieces/part-65ed2a38-f398d7.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls FileNameBuilder.GetSeasonFolder, only if `series.SeasonFolder` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:249`)
-  - 2. calls NamingConfigService.GetConfig, only if `namingConfig == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:289`)
-    - steps 3–6: the same in other flows, written once in [`part-70f9a2924e56`](pieces/part-70f9a2924e56.md), where step 1 is step 3 here
-  - 7. calls FileNameBuilder.AddSeriesTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:295`)
-    - steps 8–54: the same in other flows, written once in [`part-a7a62f4be747`](pieces/part-a7a62f4be747.md), where step 1 is step 8 here
-  - 55. calls FileNameBuilder.AddIdTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:296`)
-  - 56. calls FileNameBuilder.AddSeasonNumberToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:297`)
-  - 57. calls FileNameBuilder.AddSeasonTitleToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:298`)
-    - 58. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610`)
-    - 59. calls FileNameBuilder.Truncate, only if `title.IsNullOrWhiteSpace()` is false — as in step 8 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610`)
-    - 60. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
-    - 61. calls FileNameBuilder.CleanTitle, only if `title.IsNullOrWhiteSpace()` is false — as in step 15 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
-    - 62. calls FileNameBuilder.Truncate, only if `title.IsNullOrWhiteSpace()` is false — as in step 8 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611`)
-  - 63. calls FileNameBuilder.ReplaceTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:301`)
-    - steps 64–68: the same in other flows, written once in [`part-5f190e7967a4`](pieces/part-5f190e7967a4.md), where step 1 is step 64 here
-  - 69. calls FileNameBuilder.CleanFolderName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:303`)
-  - 70. calls FileNameBuilder.ReplaceReservedDeviceNames (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:304`)
-- 71. calls FileNameBuilder.CleanFileName, only if `series.SeasonFolder` — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:251`)
+- `9606698e` calls FileNameBuilder.GetSeasonFolder, only if `series.SeasonFolder` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:249`)
+  - `9a6b494d` calls NamingConfigService.GetConfig, only if `namingConfig == null` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:289`)
+    - the steps under `9a6b494d` are the same in other flows, written once in [`part-89bec8f4`](pieces/part-89bec8f4.md)
+  - `52f68624` calls FileNameBuilder.AddSeriesTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:295`)
+    - the steps under `52f68624` are the same in other flows, written once in [`part-060ea782`](pieces/part-060ea782.md)
+  - `06709d85` calls FileNameBuilder.AddIdTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:296`)
+  - `1b5b0648` calls FileNameBuilder.AddSeasonNumberToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:297`)
+  - `fbc26ac9` calls FileNameBuilder.AddSeasonTitleToken (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:298`)
+    - the steps under `fbc26ac9` are the same in other flows, written once in [`part-bb9ef981`](pieces/part-bb9ef981.md)
+  - `42c08506` calls FileNameBuilder.ReplaceTokens (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:301`)
+    - the steps under `42c08506` are the same in other flows, written once in [`part-65ed2a38-f398d7`](pieces/part-65ed2a38-f398d7.md)
+  - `504c813b` calls FileNameBuilder.CleanFolderName (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:303`)
+  - `8f36738e` calls FileNameBuilder.ReplaceReservedDeviceNames (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:304`)
+- `80a845b4` calls FileNameBuilder.CleanFileName, only if `series.SeasonFolder` — ends: hub, FileNameBuilder.CleanFileName: shared code used by 11 places (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:251`)
 
 ## Scenarios
 
@@ -35,6 +31,4 @@
 
 ## Links
 
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:610) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
-- Stops here: shared code used by 255 places; StringExtensions.IsNullOrWhiteSpace's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:611) → [`shared-stringextensions-isnullorwhitespace`](shared-stringextensions-isnullorwhitespace.md)
 - Stops here: shared code used by 11 places; FileNameBuilder.CleanFileName's own walk continues it (src/NzbDrone.Core/Organizer/FileNameBuilder.cs:251) → [`shared-filenamebuilder-cleanfilename`](shared-filenamebuilder-cleanfilename.md)

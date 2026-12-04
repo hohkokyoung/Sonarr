@@ -9,16 +9,16 @@
 
 ## Steps
 
-- 1. calls SymbolicLinkResolver.TryFollowFirstSymbolicLink, only if `for (var links = 0; links < 32; links++)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:34`)
-  - 2. calls SymbolicLinkResolver.GetPathComponents (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:86`)
-  - 3. calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `for (var i = 0; i < lastIndex; ++i)` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:97`)
-  - 4. calls SymbolicLinkResolver.TryFollowSymbolicLink, only if `for (var i = 0; i < lastIndex; ++i)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:106`)
-    - 5. calls UnixFileSystemInfo.TryGetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:127`)
-    - 6. calls UnixPath.TryReadLink in the package Openur.Mono.Unix, only if `!fsentry.IsSymbolicLink` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:139`)
-    - 7. calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `link == null` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:143`)
-    - 8. calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `link == null` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:154`)
-    - 9. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:160`)
-    - 10. calls UnixPath.GetCanonicalPath in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:161`)
+- `8e878f92` calls SymbolicLinkResolver.TryFollowFirstSymbolicLink, only if `for (var links = 0; links < 32; links++)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:34`)
+  - `639cc289` calls SymbolicLinkResolver.GetPathComponents (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:86`)
+  - `bebf14d3` calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `for (var i = 0; i < lastIndex; ++i)` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:97`)
+  - `8ac6d13e` calls SymbolicLinkResolver.TryFollowSymbolicLink, only if `for (var i = 0; i < lastIndex; ++i)` (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:106`)
+    - `8c3d335d` calls UnixFileSystemInfo.TryGetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:127`)
+    - `54b05e14` calls UnixPath.TryReadLink in the package Openur.Mono.Unix, only if `!fsentry.IsSymbolicLink` is false (an earlier guard) — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:139`)
+    - `ca79eb38` calls Stdlib.GetLastError in the package Openur.Mono.Unix, only if `link == null` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:143`)
+    - `aee3cd6a` calls UnixPath.IsPathRooted in the package Openur.Mono.Unix, only if `link == null` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:154`)
+    - `0c11dc56` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:160`)
+    - `e99e8b1b` calls UnixPath.GetCanonicalPath in the package Openur.Mono.Unix, only if `UnixPath.IsPathRooted(link)` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/SymbolicLinkResolver.cs:161`)
 
 ## Scenarios
 

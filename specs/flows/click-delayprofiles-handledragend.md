@@ -7,28 +7,28 @@
 - **Who:** unknown 🟡 (the flow calls no endpoint and its screen has no guard)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** DragDropProvider onDragEnd (frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:116)
-- **Shared steps:** 3–10 in [`part-ef51cfb7676b`](pieces/part-ef51cfb7676b.md); each part lists their guesses and links too
+- **Shared steps:** under `afc153cb` in [`part-420955ef`](pieces/part-420955ef.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 actor: unknown: the flow calls no endpoint and its screen has no guard
-- 🟡 step 2: runs useReorderDelayProfile's own work, through a library callback: useReorderDelayProfile.reorderDelayProfile reaches no server work itself; what useReorderDelayProfile hands a library (a mutation's function) may run when it's called
+- 🟡 step `afc153cb`: runs useReorderDelayProfile's own work, through a library callback: useReorderDelayProfile.reorderDelayProfile reaches no server work itself; what useReorderDelayProfile hands a library (a mutation's function) may run when it's called
 
 ## Can't be followed
 
-- ❓ step 4: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
-- ❓ step 8: HTTP PUT to a URL built at runtime (`frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:121`)
+- ❓ step `50764729`: HTTP GET to a URL built at runtime (`frontend/src/Utilities/Fetch/fetchJson.ts:56`)
+- ❓ step `5a0bddb7`: HTTP PUT to a URL built at runtime (`frontend/src/Settings/Profiles/Delay/useDelayProfiles.ts:121`)
 
 ## Steps
 
-- 1. calls useReorderDelayProfile.reorderDelayProfile, only if `id != null && index !== -1` (`frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:65`)
-  - 2. runs useReorderDelayProfile's own work, through a library callback 🟡 (`frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:65`)
-    - steps 3–10: the same in other flows, written once in [`part-ef51cfb7676b`](pieces/part-ef51cfb7676b.md), where step 1 is step 3 here
+- `e92b7222` calls useReorderDelayProfile.reorderDelayProfile, only if `id != null && index !== -1` (`frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:65`)
+  - `afc153cb` runs useReorderDelayProfile's own work, through a library callback 🟡 (`frontend/src/Settings/Profiles/Delay/DelayProfiles.tsx:65`)
+    - the steps under `afc153cb` are the same in other flows, written once in [`part-420955ef`](pieces/part-420955ef.md)
 
 ## Early exits
 
-- throws ApiError, only if ``, in step 3 (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
-- throws ApiError, only if `!response.ok`, in step 3 (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
+- throws ApiError, only if ``, in step `420955ef` (`frontend/src/Utilities/Fetch/fetchJson.ts:78`)
+- throws ApiError, only if `!response.ok`, in step `420955ef` (`frontend/src/Utilities/Fetch/fetchJson.ts:81`)
 
 ## Scenarios
 

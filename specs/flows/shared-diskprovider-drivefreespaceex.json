@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "85e57583f50e",
-      "step": 1
+      "step": "1b383e55"
     },
     {
       "ref": "02e75c9d65fc",
-      "step": 2
+      "step": "4e64ef99"
     }
   ],
   "name": "DiskProvider.DriveFreeSpaceEx",
@@ -48,18 +48,18 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1b383e55",
       "ref": "55189465e83f"
     },
     {
-      "n": 2,
+      "id": "4e64ef99",
       "ref": "3ad141dd8495"
     },
     {
-      "n": 3,
+      "id": "971f98ae",
       "ref": "6853b451c0e4"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

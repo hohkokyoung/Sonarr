@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
-- 2. calls SqlBuilder.Where — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
-- 3. calls BasicRepository.Builder, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
-- 4. calls SqlBuilder.Where, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
-- 5. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:67`)
+- `b6d7a0d8` calls BasicRepository.Builder — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
+- `900ed6cd` calls SqlBuilder.Where — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:60`)
+- `771cfa1c` calls BasicRepository.Builder, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, BasicRepository.Builder: shared code used by 15 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
+- `0372bbb3` calls SqlBuilder.Where, only if `_database.DatabaseType == DatabaseType.PostgreSQL` — ends: hub, SqlBuilder.Where: shared code used by 14 places (`src/NzbDrone.Core/Tv/SeriesRepository.cs:64`)
+- `83cab17a` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesRepository.cs:67`)
 
 ## Scenarios
 

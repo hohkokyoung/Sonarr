@@ -9,10 +9,10 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:60`)
-- 2. calls StringExtensions.ToUrlHost (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:65`)
-  - 3. calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
-  - 4. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+- `48eb648a` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:60`)
+- `90c0c90d` calls StringExtensions.ToUrlHost (`src/NzbDrone.Common/Http/HttpRequestBuilder.cs:65`)
+  - `16c8af46` calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+  - `3762cd17` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
 
 ## Scenarios
 

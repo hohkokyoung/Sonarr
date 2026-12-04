@@ -8,12 +8,12 @@
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ManageIndexersEditModal onSavePress (frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:281)
 - **Inputs:** DownloadClientBulkResource.Enable, DownloadClientBulkResource.Priority, DownloadClientBulkResource.RemoveCompletedDownloads, DownloadClientBulkResource.RemoveFailedDownloads, ImportListBulkResource.EnableAutomaticAdd, ImportListBulkResource.Language, ImportListBulkResource.QualityProfileId, ImportListBulkResource.RootFolderPath, ImportListBulkResource.TagExisting, IndexerBulkResource.EnableAutomaticSearch, IndexerBulkResource.EnableInteractiveSearch, IndexerBulkResource.EnableRss, IndexerBulkResource.Priority, IndexerBulkResource.SeasonSearchMaximumSingleEpisodeAge
-- **Shared steps:** 2–90 in [`part-0d187508131b`](pieces/part-0d187508131b.md); each part lists their guesses and links too
+- **Shared steps:** under `12021b6b` in [`part-b9cbf6e9`](pieces/part-b9cbf6e9.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useBulkEditIndexers: calls a value taken from useBulkEditIndexers's result; what it runs isn't known, so useBulkEditIndexers stands for it
-- 🟡 step 91: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
+- 🟡 step `12021b6b`: calls useBulkEditIndexers: calls a value taken from useBulkEditIndexers's result; what it runs isn't known, so useBulkEditIndexers stands for it
+- 🟡 step `7db49ac9`: calls useSelect: calls a value taken from useSelect's result; what it runs isn't known, so useSelect stands for it
 
 ## Checks
 
@@ -31,19 +31,19 @@
 
 ## Steps
 
-- 1. calls useBulkEditIndexers 🟡 (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:161`)
-  - steps 2–90: the same in other flows, written once in [`part-0d187508131b`](pieces/part-0d187508131b.md), where step 1 is step 2 here
-- 91. calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:162`)
+- `12021b6b` calls useBulkEditIndexers 🟡 (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:161`)
+  - the steps under `12021b6b` are the same in other flows, written once in [`part-b9cbf6e9`](pieces/part-b9cbf6e9.md)
+- `7db49ac9` calls useSelect 🟡 — ends: hub, useSelect: shared code used by 97 places (`frontend/src/Settings/Indexers/Indexers/Manage/ManageIndexersModalContent.tsx:162`)
 
 ## Early exits
 
-- throws BadRequestException, only if `!providerResource.Ids.Any()`, in step 3 (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:133`)
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ApplicationException, only if `result.Count != ids.Count()`, in step 16 (`src/NzbDrone.Core/Datastore/BasicRepository.cs:145`)
-- throws ArgumentException, only if `attribute == null && isRequired`, in step 43 (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
-- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step 57 (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
+- throws BadRequestException, only if `!providerResource.Ids.Any()`, in step `9689f37a` (`src/Sonarr.Api.V5/Provider/ProviderControllerBase.cs:133`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ApplicationException, only if `result.Count != ids.Count()`, in step `45b42ac7` (`src/NzbDrone.Core/Datastore/BasicRepository.cs:145`)
+- throws ArgumentException, only if `attribute == null && isRequired`, in step `a9423c96` (`src/NzbDrone.Common/Reflection/ReflectionExtensions.cs:58`)
+- throws NotSupportedException, only if `typeof(ISelectOptionsConverter).IsAssignableFrom(selectOptions)`, in step `82f431fc` (`src/Sonarr.Http/ClientSchema/SchemaBuilder.cs:262`)
 
 ## Scenarios
 

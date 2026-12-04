@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
-- 2. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+- `1dc1bed8` calls StringExtensions.IsBracketed (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
+- `8558a459` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Common/Extensions/StringExtensions.cs:257`)
 
 ## Scenarios
 

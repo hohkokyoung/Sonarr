@@ -19,31 +19,31 @@
   "links": [
     {
       "ref": "8510ae245390",
-      "step": 1
+      "step": "857fed98"
     },
     {
       "ref": "25a0654e5216",
-      "step": 4
+      "step": "5ec6ccdd"
     },
     {
       "ref": "ff7f7e029afe",
-      "step": 5
+      "step": "eee0f97d"
     },
     {
       "ref": "e924d9f7d5ff",
-      "step": 6
+      "step": "6f90a098"
     },
     {
       "ref": "834e8e06169d",
-      "step": 7
+      "step": "53117c8c"
     },
     {
       "ref": "933b6e0fee66",
-      "step": 8
+      "step": "f700266d"
     },
     {
       "ref": "45c268370948",
-      "step": 10
+      "step": "0007c307"
     }
   ],
   "name": "ImportListRootFolderCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderUpdatedEvent<TProvider>",
@@ -78,52 +78,52 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "857fed98",
       "ref": "7420ccfcdb1e"
     },
     {
-      "n": 2,
+      "id": "04f5bae6",
       "ref": "1616b4c3d06e"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "04f5bae6",
+      "id": "f57715e7",
       "ref": "251b8717f18a"
     },
     {
-      "n": 4,
+      "id": "5ec6ccdd",
       "ref": "b812e6d418fa"
     },
     {
-      "n": 5,
+      "id": "eee0f97d",
       "ref": "1785ce3b0f3b"
     },
     {
-      "n": 6,
+      "id": "6f90a098",
       "ref": "766e1a262037"
     },
     {
-      "n": 7,
+      "id": "53117c8c",
       "ref": "e6be201b6f8d"
     },
     {
-      "n": 8,
+      "id": "f700266d",
       "ref": "29549b713536"
     },
     {
-      "n": 9,
+      "id": "819fc1b7",
       "ref": "3c1069048a17"
     },
     {
-      "n": 10,
+      "id": "0007c307",
       "ref": "d0bddc260928"
     },
     {
-      "n": 11,
+      "id": "64dc76f7",
       "ref": "e84af0651ac6",
-      "sameAs": 9
+      "sameAs": "819fc1b7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

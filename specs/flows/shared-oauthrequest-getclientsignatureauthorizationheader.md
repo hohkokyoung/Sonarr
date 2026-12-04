@@ -6,37 +6,33 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Common/OAuth/OAuthRequest.cs:88`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 9–21 in [`part-b145603594dd`](pieces/part-b145603594dd.md); each part lists their guesses and links too
+- **Shared steps:** under `3b8ff359` in [`part-42c1e586`](pieces/part-42c1e586.md), under `22e3f159` in [`part-e5567cde`](pieces/part-e5567cde.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls OAuthRequest.GetNewSignatureXAuth (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:90`)
-  - 2. calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:223`)
-    - 3. calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthTools.cs:85`)
-      - 4. calls OAuthTools.ToUnixTime (`src/NzbDrone.Common/OAuth/OAuthTools.cs:96`)
-  - 5. calls OAuthTools.GetNonce (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:225`)
-  - 6. calls OAuthRequest.AddXAuthParameters (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:227`)
-    - 7. calls OAuthRequest.ToRequestValue (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:470`)
-  - 8. calls OAuthTools.ConcatenateRequestElements (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:229`)
-    - steps 9–21: the same in other flows, written once in [`part-b145603594dd`](pieces/part-b145603594dd.md), where step 1 is step 9 here
-  - 22. calls OAuthTools.GetSignature (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:231`)
-    - 23. calls OAuthTools.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthTools.cs:355`)
-    - 24. calls OAuthTools.UrlEncodeRelaxed — as in step 10 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:360`)
-    - 25. calls OAuthTools.UrlEncodeRelaxed — as in step 10 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:361`)
-    - 26. calls OAuthTools.HashWith, only if `signatureMethod` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:380`)
-    - 27. calls OAuthTools.UrlEncodeRelaxed, only if `signatureTreatment == OAuthSignatureTreatment.Escaped` — as in step 10 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:391`)
-- 28. calls WebParameterCollection.Add (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:92`)
-- 29. calls OAuthRequest.WriteAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:94`)
-  - 30. calls OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:101`)
-  - 31. calls OAuthTools.UrlEncodeRelaxed, only if `!IsNullOrBlank(Realm)` — as in step 10 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:103`)
-  - 32. calls WebParameterCollection.Sort — as in step 19 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:106`)
-  - 33. calls OAuthRequest.IsNullOrBlank — as in step 30 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:109`)
-  - 34. calls OAuthRequest.IsNullOrBlank — as in step 30 (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:110`)
+- `07a3e03a` calls OAuthRequest.GetNewSignatureXAuth (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:90`)
+  - `0958825c` calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:223`)
+    - `64187300` calls OAuthTools.GetTimestamp (`src/NzbDrone.Common/OAuth/OAuthTools.cs:85`)
+      - `51269b1f` calls OAuthTools.ToUnixTime (`src/NzbDrone.Common/OAuth/OAuthTools.cs:96`)
+  - `b44df80d` calls OAuthTools.GetNonce (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:225`)
+  - `6c5f576f` calls OAuthRequest.AddXAuthParameters (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:227`)
+    - `20bd8f1e` calls OAuthRequest.ToRequestValue (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:470`)
+  - `3b8ff359` calls OAuthTools.ConcatenateRequestElements (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:229`)
+    - the steps under `3b8ff359` are the same in other flows, written once in [`part-42c1e586`](pieces/part-42c1e586.md)
+  - `22e3f159` calls OAuthTools.GetSignature (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:231`)
+    - the steps under `22e3f159` are the same in other flows, written once in [`part-e5567cde`](pieces/part-e5567cde.md)
+- `eb73536a` calls WebParameterCollection.Add (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:92`)
+- `305ded20` calls OAuthRequest.WriteAuthorizationHeader (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:94`)
+  - `0a3e0f44` calls OAuthRequest.IsNullOrBlank (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:101`)
+  - `7b5978bf` calls OAuthTools.UrlEncodeRelaxed, only if `!IsNullOrBlank(Realm)` — as in step `6d1ddef6` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:103`)
+  - `32506382` calls WebParameterCollection.Sort — as in step `83ae5580` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:106`)
+  - `71478375` calls OAuthRequest.IsNullOrBlank — as in step `0a3e0f44` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:109`)
+  - `c20953d8` calls OAuthRequest.IsNullOrBlank — as in step `0a3e0f44` (`src/NzbDrone.Common/OAuth/OAuthRequest.cs:110`)
 
 ## Early exits
 
-- throws ArgumentNullException, only if `url == null`, in step 9 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:245`)
-- throws NotImplementedException, only if `signatureMethod`, in step 22 (`src/NzbDrone.Common/OAuth/OAuthTools.cs:387`)
+- throws ArgumentNullException, only if `url == null`, in step `42c1e586` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:245`)
+- throws NotImplementedException, only if `signatureMethod`, in step `22e3f159` (`src/NzbDrone.Common/OAuth/OAuthTools.cs:387`)
 
 ## Scenarios
 

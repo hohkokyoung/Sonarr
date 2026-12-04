@@ -7,7 +7,7 @@
 - **Who:** unknown 🟡 (the flow calls no endpoint and its screen has no guard)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** SpinnerErrorButton onPress (frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:128)
-- **Shared steps:** 8–16 in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md); each part lists their guesses and links too
+- **Shared steps:** under `5f02169a` in [`part-035d6989`](pieces/part-035d6989.md); each part lists their guesses and links too
 
 ## Guesses
 
@@ -15,18 +15,18 @@
 
 ## Can't be followed
 
-- ❓ step 6: HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
+- ❓ step `ea923874`: HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
 
 ## Steps
 
-- 1. calls useManageImportListExclusion.save (`frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:66`)
-  - 2. calls useApiMutation.mutate — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:110`)
-  - 3. calls usePendingChangesStore (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:72`)
-    - 4. calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
-  - 5. calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
-  - 6. can't be followed: HTTP POST to a URL built at runtime — ends: unknown, HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
-  - 7. calls selectSettings (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:89`)
-    - steps 8–16: the same in other flows, written once in [`part-84a4af51e9ab`](pieces/part-84a4af51e9ab.md), where step 1 is step 8 here
+- `82e5ce8b` calls useManageImportListExclusion.save (`frontend/src/Settings/ImportLists/ImportListExclusions/EditImportListExclusionModalContent.tsx:66`)
+  - `413ab864` calls useApiMutation.mutate — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:110`)
+  - `30f12962` calls usePendingChangesStore (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:72`)
+    - `ef4676f3` calls areValuesEqual, only if `!originalValues` is false (an earlier guard) (`frontend/src/Helpers/Hooks/usePendingChangesStore.ts:71`)
+  - `0a8eb130` calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
+  - `ea923874` can't be followed: HTTP POST to a URL built at runtime — ends: unknown, HTTP POST to a URL built at runtime (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:78`)
+  - `5f02169a` calls selectSettings (`frontend/src/Settings/ImportLists/ImportListExclusions/useImportListExclusions.ts:89`)
+    - the steps under `5f02169a` are the same in other flows, written once in [`part-035d6989`](pieces/part-035d6989.md)
 
 ## Scenarios
 

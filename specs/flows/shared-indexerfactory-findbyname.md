@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IndexerRepository.FindByName (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:102`)
-  - 2. reads Indexers — ends: database, Indexers (`src/NzbDrone.Core/Indexers/IndexerRepository.cs:22`)
+- `c6b888a4` calls IndexerRepository.FindByName (`src/NzbDrone.Core/Indexers/IndexerFactory.cs:102`)
+  - `9d76a09d` reads Indexers — ends: database, Indexers (`src/NzbDrone.Core/Indexers/IndexerRepository.cs:22`)
 
 ## Scenarios
 

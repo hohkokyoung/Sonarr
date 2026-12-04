@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:374`)
-- 2. calls IDiskProvider.DeleteFile, only if `overwrite` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:378`)
+- `d08abe2d` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:374`)
+- `79e3c0cb` calls IDiskProvider.DeleteFile, only if `overwrite` — ends: hub, IDiskProvider.DeleteFile: shared code used by 23 places (`src/NzbDrone.Common/Disk/DiskTransferService.cs:378`)
 
 ## Early exits
 

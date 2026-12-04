@@ -13,7 +13,7 @@
   "guesses": [
     {
       "ref": "4217ef25cbc0",
-      "step": 3
+      "step": "58b3385c"
     }
   ],
   "handled": [],
@@ -24,7 +24,7 @@
   "links": [
     {
       "ref": "4fa7d8dc37ba",
-      "step": 6
+      "step": "dff339ef"
     }
   ],
   "name": "QualityDefinitionService.Handle on NzbDrone.Core.Lifecycle.ApplicationStartedEvent",
@@ -53,35 +53,35 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0bb94e29",
       "ref": "c820c123efda"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "0bb94e29",
+      "id": "e9fb2f8a",
       "ref": "e4ceca5d89a4"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "0bb94e29",
+      "id": "58b3385c",
       "ref": "b14d383f9847"
     },
     {
-      "from": 1,
-      "n": 4,
+      "from": "0bb94e29",
+      "id": "62ee8a0a",
       "ref": "1290ae7df8cc"
     },
     {
-      "from": 1,
-      "n": 5,
+      "from": "0bb94e29",
+      "id": "b5d11332",
       "ref": "069eee111fd2"
     },
     {
-      "from": 1,
-      "n": 6,
+      "from": "0bb94e29",
+      "id": "dff339ef",
       "ref": "4b530a341f12"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

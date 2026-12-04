@@ -19,27 +19,27 @@
   "links": [
     {
       "ref": "6e3c2936d5ef",
-      "step": 2
+      "step": "b1dba5fe"
     },
     {
       "ref": "8c7c3d84e98a",
-      "step": 4
+      "step": "1eda9493"
     },
     {
       "ref": "18131038e9e4",
-      "step": 5
+      "step": "52a55794"
     },
     {
       "ref": "a4d2899d349f",
-      "step": 6
+      "step": "c6e6e8dc"
     },
     {
       "ref": "640dcf246d62",
-      "step": 8
+      "step": "da65452a"
     },
     {
       "ref": "b2fe1bdc932e",
-      "step": 9
+      "step": "e671d414"
     }
   ],
   "name": "IndexerRssCheck.Check on NzbDrone.Core.ThingiProvider.Events.ProviderAddedEvent<TProvider>",
@@ -71,46 +71,46 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "bb1cead0",
       "ref": "b7443a414298"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "bb1cead0",
+      "id": "b1dba5fe",
       "ref": "37fe28aa2707"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "bb1cead0",
+      "id": "dae745d0",
       "ref": "df1f1f9a3cbd"
     },
     {
-      "from": 3,
-      "n": 4,
+      "from": "dae745d0",
+      "id": "1eda9493",
       "ref": "dc5ec7be0be7"
     },
     {
-      "n": 5,
+      "id": "52a55794",
       "ref": "af619b8daa21"
     },
     {
-      "n": 6,
+      "id": "c6e6e8dc",
       "ref": "ed23babda4fe"
     },
     {
-      "n": 7,
+      "id": "8f96e593",
       "ref": "ce94e8d0c683",
-      "sameAs": 1
+      "sameAs": "bb1cead0"
     },
     {
-      "n": 8,
+      "id": "da65452a",
       "ref": "f1dad47d8eba"
     },
     {
-      "n": 9,
+      "id": "e671d414",
       "ref": "5915097eac97"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

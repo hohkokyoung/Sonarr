@@ -10,11 +10,11 @@
 
 ## Guesses
 
-- 🟡 step 1: saves History: a repository method read as a save or read by its name
+- 🟡 step `716d5c18`: saves History: a repository method read as a save or read by its name
 
 ## Steps
 
-- 1. saves History 🟡 — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:365`)
+- `716d5c18` saves History 🟡 — ends: database, History (`src/NzbDrone.Core/History/HistoryService.cs:365`)
 
 ## Scenarios
 

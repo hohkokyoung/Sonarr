@@ -11,15 +11,15 @@
   "guesses": [
     {
       "ref": "395c52e924c5",
-      "step": 1
+      "step": "c38d9b87"
     },
     {
       "ref": "228ca4eb7398",
-      "step": 2
+      "step": "863f60a8"
     },
     {
       "ref": "367be0c9e221",
-      "step": 3
+      "step": "083f834c"
     }
   ],
   "handled": [],
@@ -52,19 +52,19 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "c38d9b87",
       "ref": "8c2008e817e5"
     },
     {
-      "n": 2,
+      "id": "863f60a8",
       "ref": "7d06576e5854"
     },
     {
-      "n": 3,
+      "id": "083f834c",
       "ref": "faad51b29383"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

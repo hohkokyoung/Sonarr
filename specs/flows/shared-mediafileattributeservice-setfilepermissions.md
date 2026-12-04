@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:32`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 6–18 in [`part-eb089167ea66`](pieces/part-eb089167ea66.md); each part lists their guesses and links too
+- **Shared steps:** under `c83b4c32` in [`part-5733b101`](pieces/part-5733b101.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: DiskProvider.InheritFolderPermissions, DiskProvider.InheritFolderPermissions; which one runs depends on the IDiskProvider the call is made on at run time
-  - step 1: calls DiskProvider.InheritFolderPermissions
-  - step 2: calls DiskProvider.InheritFolderPermissions
+  - step `f20bb1ef`: calls DiskProvider.InheritFolderPermissions
+  - step `a02fb61e`: calls DiskProvider.InheritFolderPermissions
 
 ## Checks
 
@@ -23,19 +23,19 @@
 
 ## Steps
 
-- 1. calls DiskProvider.InheritFolderPermissions 🟡, only if `OsInfo.IsWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:39`)
-- 2. calls DiskProvider.InheritFolderPermissions 🟡, only if `OsInfo.IsWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:39`)
-  - 3. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:62`)
-  - 4. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:62`)
-- 5. calls MediaFileAttributeService.SetMonoPermissions, only if `OsInfo.IsWindows` is false (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:57`)
-  - steps 6–18: the same in other flows, written once in [`part-eb089167ea66`](pieces/part-eb089167ea66.md), where step 1 is step 6 here
+- `f20bb1ef` calls DiskProvider.InheritFolderPermissions 🟡, only if `OsInfo.IsWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:39`)
+- `a02fb61e` calls DiskProvider.InheritFolderPermissions 🟡, only if `OsInfo.IsWindows` (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:39`)
+  - `0ddf00f3` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:62`)
+  - `f5e00a80` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Windows/Disk/DiskProvider.cs:62`)
+- `c83b4c32` calls MediaFileAttributeService.SetMonoPermissions, only if `OsInfo.IsWindows` is false (`src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:57`)
+  - the steps under `c83b4c32` are the same in other flows, written once in [`part-5733b101`](pieces/part-5733b101.md)
 
 ## Handled errors
 
-- throws LinuxPermissionsException, in step 9 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 9 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 9 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
-- throws LinuxPermissionsException, in step 14 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:96`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:109`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `c45509d2` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:118`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
+- throws LinuxPermissionsException, in step `05ce53fe` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:496`), caught by `src/NzbDrone.Core/MediaFiles/MediaFileAttributeService.cs:89`
 
 ## Scenarios
 

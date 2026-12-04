@@ -7,18 +7,18 @@
 - **Who:** system (a system job (command): runs when queued or scheduled, `src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:17`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** command NzbDrone.Core.Messaging.Commands.IExecute`1 (src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:17)
-- **Shared steps:** 10–959 in [`part-49c763a63a4e`](pieces/part-49c763a63a4e.md); each part lists their guesses and links too
+- **Shared steps:** under `edcbeb0a` in [`part-d76bc0a1`](pieces/part-d76bc0a1.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 5: reads Episodes: a repository method read as a save or read by its name
+- 🟡 step `83f2dc00`: reads Episodes: a repository method read as a save or read by its name
 
 ## Can't be followed
 
-- ❓ step 232: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
-- ❓ step 716: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:54`)
-- ❓ step 733: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/TorrentClientBase.cs:151`)
-- ❓ step 848: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/UsenetClientBase.cs:54`)
+- ❓ step `ffd56cca`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:360`)
+- ❓ step `b7e8ecba`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:54`)
+- ❓ step `32e8b4fd`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/TorrentClientBase.cs:151`)
+- ❓ step `5bcad93a`: outside HTTP GET through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/UsenetClientBase.cs:54`)
 
 ## Checks
 
@@ -69,95 +69,95 @@
 
 ## Steps
 
-- 1. calls IEpisodeService.GetEpisodeBySeries, only if `message.SeriesId.HasValue` — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:128`)
-- 2. calls DateTimeExtensions.Before, only if `message.SeriesId.HasValue` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:132`)
-- 3. calls EpisodeService.EpisodesWithoutFiles, only if `message.SeriesId.HasValue` is false (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:169`)
-  - 4. calls EpisodeRepository.EpisodesWithoutFiles (`src/NzbDrone.Core/Tv/EpisodeService.cs:166`)
-    - 5. reads Episodes 🟡 — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:122`)
-    - 6. reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:123`)
-- 7. calls EpisodeSearchService.GetQueuedEpisodeIds (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:172`)
-  - 8. calls QueueService.GetQueue (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:229`)
-- 9. calls EpisodeSearchService.SearchForBulkEpisodes (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:175`)
-  - steps 10–959: the same in other flows, written once in [`part-49c763a63a4e`](pieces/part-49c763a63a4e.md), where step 1 is step 10 here
+- `98a97eed` calls IEpisodeService.GetEpisodeBySeries, only if `message.SeriesId.HasValue` — ends: hub, IEpisodeService.GetEpisodeBySeries: shared code used by 14 places (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:128`)
+- `67109840` calls DateTimeExtensions.Before, only if `message.SeriesId.HasValue` — ends: hub, DateTimeExtensions.Before: shared code used by 11 places (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:132`)
+- `949b8c9d` calls EpisodeService.EpisodesWithoutFiles, only if `message.SeriesId.HasValue` is false (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:169`)
+  - `9c873154` calls EpisodeRepository.EpisodesWithoutFiles (`src/NzbDrone.Core/Tv/EpisodeService.cs:166`)
+    - `83f2dc00` reads Episodes 🟡 — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:122`)
+    - `dca5bf91` reads Episodes — ends: database, Episodes (`src/NzbDrone.Core/Tv/EpisodeRepository.cs:123`)
+- `ec616bb9` calls EpisodeSearchService.GetQueuedEpisodeIds (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:172`)
+  - `2f5ef328` calls QueueService.GetQueue (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:229`)
+- `edcbeb0a` calls EpisodeSearchService.SearchForBulkEpisodes (`src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:175`)
+  - the steps under `edcbeb0a` are the same in other flows, written once in [`part-d76bc0a1`](pieces/part-d76bc0a1.md)
 
 ## Handled errors
 
-- throws InvalidSceneMappingException, in step 114 (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:164`
-- throws UnsupportedFeedException, in step 213 (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws an exception, in step 219 (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws WebException, in step 223 (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:224`, which returns CleanupReleases(…)
-- throws TooManyRequestsException, in step 223 (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:245`, which returns CleanupReleases(…)
-- throws HttpException, in step 223 (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:252`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws IndexerException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws IndexerException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws IndexerException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 233 (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 238 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 238 (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 248 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 248 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 248 (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws an exception, in step 259 (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws IndexerException, in step 260 (`src/NzbDrone.Core/Indexers/RssParser.cs:127`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 260 (`src/NzbDrone.Core/Indexers/RssParser.cs:133`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws IndexerException, in step 261 (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 270 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws ApiKeyException, in step 270 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
-- throws RequestLimitReachedException, in step 270 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
-- throws TorznabException, in step 270 (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws an exception, in step 273 (`src/NzbDrone.Core/Indexers/RssParser.cs:113`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
-- throws SearchFailedException, in step 659 (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:68`), caught by `src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:90`
-- throws DownloadClientUnavailableException, in step 675 (`src/NzbDrone.Core/Download/DownloadService.cs:77`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 675 (`src/NzbDrone.Core/Download/DownloadService.cs:110`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientUnavailableException, in step 675 (`src/NzbDrone.Core/Download/DownloadService.cs:118`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientUnavailableException, in step 678 (`src/NzbDrone.Core/Download/DownloadService.cs:130`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 678 (`src/NzbDrone.Core/Download/DownloadService.cs:160`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 678 (`src/NzbDrone.Core/Download/DownloadService.cs:165`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 678 (`src/NzbDrone.Core/Download/DownloadService.cs:170`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 678 (`src/NzbDrone.Core/Download/DownloadService.cs:183`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ArgumentException, in step 682 (`src/NzbDrone.Common/EnsureThat/EnsureCollectionExtensions.cs:62`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws NotSupportedException, in step 708 (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:45`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws HttpException, in step 710 (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientException, in step 717 (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:128`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 725 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:86`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 725 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:92`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseDownloadException, in step 725 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:107`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseDownloadException, in step 725 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:123`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws WebException, turned into ReleaseDownloadException at src/NzbDrone.Core/Download/TorrentClientBase.cs:200, in step 729 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:174`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseUnavailableException, in step 729 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:186`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:208`, which returns ProcessedDecisionResult.Rejected
-- throws ReleaseDownloadException, in step 729 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:198`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseDownloadException, in step 729 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:204`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ApplicationException, in step 734 (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseDownloadException, in step 736 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:237`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 757 (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:33`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseBlockedException, in step 760 (`src/NzbDrone.Core/Download/TorrentClientBase.cs:376`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientException, in step 772 (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:91`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientException, in step 780 (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:203`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientRejectedReleaseException, in step 799 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:171`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseDownloadException, in step 815 (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:114`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws NotSupportedException, in step 825 (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:237`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseUnavailableException, in step 843 (`src/NzbDrone.Core/Download/UsenetClientBase.cs:66`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:208`, which returns ProcessedDecisionResult.Rejected
-- throws ReleaseDownloadException, in step 843 (`src/NzbDrone.Core/Download/UsenetClientBase.cs:78`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws ReleaseDownloadException, in step 843 (`src/NzbDrone.Core/Download/UsenetClientBase.cs:84`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws InvalidNzbException, in step 849 (`src/NzbDrone.Core/Download/NzbValidationService.cs:31`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws InvalidNzbException, in step 849 (`src/NzbDrone.Core/Download/NzbValidationService.cs:39`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws InvalidNzbException, in step 849 (`src/NzbDrone.Core/Download/NzbValidationService.cs:44`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws InvalidNzbException, in step 849 (`src/NzbDrone.Core/Download/NzbValidationService.cs:53`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 849 (`src/NzbDrone.Core/Download/NzbValidationService.cs:60`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws InvalidNzbException, in step 849 (`src/NzbDrone.Core/Download/NzbValidationService.cs:64`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientException, in step 856 (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:195`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws an exception, in step 857 (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientException, in step 884 (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:43`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientRejectedReleaseException, in step 895 (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:48`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientRejectedReleaseException, in step 903 (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:49`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientUnavailableException, in step 923 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:198`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientUnavailableException, in step 923 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:211`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientUnavailableException, in step 923 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:216`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
-- throws DownloadClientUnavailableException, in step 923 (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:233`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws InvalidSceneMappingException, in step `5deb9490` (`src/NzbDrone.Core/DataAugmentation/Scene/SceneMappingService.cs:125`), caught by `src/NzbDrone.Core/DecisionEngine/DownloadDecisionMaker.cs:164`
+- throws UnsupportedFeedException, in step `8152478c` (`src/NzbDrone.Core/Indexers/TorrentRss/TorrentRssParserFactory.cs:59`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws an exception, in step `67f4bbc4` (`src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:345`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws WebException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:85`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:224`, which returns CleanupReleases(…)
+- throws TooManyRequestsException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:115`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:245`, which returns CleanupReleases(…)
+- throws HttpException, in step `3700dc0e` (`src/NzbDrone.Common/Http/HttpClient.cs:119`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:252`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:24`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:32`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:40`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:45`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:50`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `7314624f` (`src/NzbDrone.Core/Indexers/BroadcastheNet/BroadcastheNetParser.cs:57`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:23`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `c509375a` (`src/NzbDrone.Core/Indexers/FileList/FileListParser.cs:30`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:26`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:35`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `d8f51a1b` (`src/NzbDrone.Core/Indexers/HDBits/HDBitsParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws an exception, in step `0d6e50f6` (`src/NzbDrone.Core/Indexers/RssParser.cs:76`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws IndexerException, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:127`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `2c99f4bd` (`src/NzbDrone.Core/Indexers/RssParser.cs:133`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws IndexerException, in step `a02c3f1b` (`src/NzbDrone.Core/Indexers/EzrssTorrentRssParser.cs:28`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:294`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:43`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws ApiKeyException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:48`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:271`, which returns CleanupReleases(…)
+- throws RequestLimitReachedException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:53`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:264`, which returns CleanupReleases(…)
+- throws TorznabException, in step `2f27fe51` (`src/NzbDrone.Core/Indexers/Torznab/TorznabRssParser.cs:56`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws an exception, in step `31a6e608` (`src/NzbDrone.Core/Indexers/RssParser.cs:113`), caught by `src/NzbDrone.Core/Indexers/HttpIndexerBase.cs:299`, which returns CleanupReleases(…)
+- throws SearchFailedException, in step `eb09e0d1` (`src/NzbDrone.Core/IndexerSearch/ReleaseSearchService.cs:68`), caught by `src/NzbDrone.Core/IndexerSearch/EpisodeSearchService.cs:90`
+- throws DownloadClientUnavailableException, in step `17bfae1a` (`src/NzbDrone.Core/Download/DownloadService.cs:77`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `17bfae1a` (`src/NzbDrone.Core/Download/DownloadService.cs:110`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientUnavailableException, in step `17bfae1a` (`src/NzbDrone.Core/Download/DownloadService.cs:118`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientUnavailableException, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:130`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:160`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:165`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:170`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `29037871` (`src/NzbDrone.Core/Download/DownloadService.cs:183`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ArgumentException, in step `56deaf4b` (`src/NzbDrone.Common/EnsureThat/EnsureCollectionExtensions.cs:62`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws NotSupportedException, in step `a2642adc` (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:45`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws HttpException, in step `51521864` (`src/NzbDrone.Common/Http/HttpClient.cs:290`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientException, in step `b26eb18d` (`src/NzbDrone.Core/Download/Clients/Pneumatic/Pneumatic.cs:128`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:86`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:92`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseDownloadException, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:107`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseDownloadException, in step `7d4510ee` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:123`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws WebException, turned into ReleaseDownloadException at src/NzbDrone.Core/Download/TorrentClientBase.cs:200, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:174`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseUnavailableException, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:186`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:208`, which returns ProcessedDecisionResult.Rejected
+- throws ReleaseDownloadException, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:198`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseDownloadException, in step `716e00f0` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:204`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ApplicationException, in step `9ba41171` (`src/NzbDrone.Common/Http/HttpHeader.cs:59`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseDownloadException, in step `ea0adee3` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:237`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `2e009a3e` (`src/NzbDrone.Core/MediaFiles/TorrentInfo/TorrentFileInfoReader.cs:33`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseBlockedException, in step `026b315c` (`src/NzbDrone.Core/Download/TorrentClientBase.cs:376`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientException, in step `e94dcf95` (`src/NzbDrone.Core/Download/Clients/Deluge/Deluge.cs:91`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientException, in step `fb669590` (`src/NzbDrone.Core/Download/Clients/DownloadStation/TorrentDownloadStation.cs:203`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientRejectedReleaseException, in step `e2e2bad1` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:171`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseDownloadException, in step `df31a05e` (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrent.cs:114`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws NotSupportedException, in step `c0d4bf19` (`src/NzbDrone.Core/Download/Clients/Tribler/TriblerDownloadClient.cs:237`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseUnavailableException, in step `01d21eb8` (`src/NzbDrone.Core/Download/UsenetClientBase.cs:66`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:208`, which returns ProcessedDecisionResult.Rejected
+- throws ReleaseDownloadException, in step `01d21eb8` (`src/NzbDrone.Core/Download/UsenetClientBase.cs:78`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws ReleaseDownloadException, in step `01d21eb8` (`src/NzbDrone.Core/Download/UsenetClientBase.cs:84`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws InvalidNzbException, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:31`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws InvalidNzbException, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:39`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws InvalidNzbException, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:44`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws InvalidNzbException, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:53`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:60`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws InvalidNzbException, in step `b8b21c2c` (`src/NzbDrone.Core/Download/NzbValidationService.cs:64`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientException, in step `353e797d` (`src/NzbDrone.Core/Download/Clients/DownloadStation/UsenetDownloadStation.cs:195`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws an exception, in step `290ba2c9` (`src/NzbDrone.Core/Download/Clients/DownloadStation/SerialNumberProvider.cs:40`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientException, in step `c9f3b798` (`src/NzbDrone.Core/Download/Clients/NzbVortex/NzbVortex.cs:43`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientRejectedReleaseException, in step `8af32202` (`src/NzbDrone.Core/Download/Clients/Nzbget/Nzbget.cs:48`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientRejectedReleaseException, in step `e22e6364` (`src/NzbDrone.Core/Download/Clients/Sabnzbd/Sabnzbd.cs:49`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientUnavailableException, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:198`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientUnavailableException, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:211`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientUnavailableException, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:216`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
+- throws DownloadClientUnavailableException, in step `2ea95399` (`src/NzbDrone.Core/Download/DownloadClientProvider.cs:233`), caught by `src/NzbDrone.Core/Download/ProcessDownloadDecisions.cs:213`
 
 ## Scenarios
 

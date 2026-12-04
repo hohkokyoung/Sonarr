@@ -723,5 +723,5 @@
       "why": "outside HTTP GET through IHttpClient: URL built at runtime"
     }
   },
-  "version": 8
+  "version": 9
 }

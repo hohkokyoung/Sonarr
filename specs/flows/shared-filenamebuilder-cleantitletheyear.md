@@ -9,14 +9,14 @@
 
 ## Steps
 
-- 1. calls FileNameBuilder.CleanTitleThe, only if `year == 0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:357`)
-  - 2. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
-    - 3. calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
-      - 4. calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
-  - 5. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step 2 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
-  - 6. calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` is false (an earlier guard) — as in step 2 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:332`)
-- 7. calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:365`)
-- 8. calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` is false (an earlier guard) — as in step 1 (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:368`)
+- `e5066107` calls FileNameBuilder.CleanTitleThe, only if `year == 0` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:357`)
+  - `c0b8dcdf` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
+    - `d8c11b6e` calls StringExtensions.RemoveDiacritics (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:316`)
+      - `a7dcd766` calls StringExtensions.RemoveDiacritics in the package Diacritical — ends: unknown, a package's code (Diacritical), not walked (`src/NzbDrone.Common/Extensions/StringExtensions.cs:74`)
+  - `7ed07dcd` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` — as in step `c0b8dcdf` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:329`)
+  - `6614726f` calls FileNameBuilder.CleanTitle, only if `TitlePrefixRegex.IsMatch(title)` is false (an earlier guard) — as in step `c0b8dcdf` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:332`)
+- `cb1a92a8` calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` — as in step `e5066107` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:365`)
+- `b83afb87` calls FileNameBuilder.CleanTitleThe, only if `YearRegex.IsMatch(title)` is false (an earlier guard) — as in step `e5066107` (`src/NzbDrone.Core/Organizer/FileNameBuilder.cs:368`)
 
 ## Scenarios
 

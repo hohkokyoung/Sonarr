@@ -11,15 +11,15 @@
   "guesses": [
     {
       "ref": "fbc9979284ce",
-      "step": 1
+      "step": "46c78e84"
     },
     {
       "ref": "fa4d24cd4979",
-      "step": 2
+      "step": "06986a6d"
     },
     {
       "ref": "c3aead45b105",
-      "step": 4
+      "step": "0e42a561"
     }
   ],
   "handled": [],
@@ -30,11 +30,11 @@
   "links": [
     {
       "ref": "d02ca7faf23e",
-      "step": 3
+      "step": "4afbd861"
     },
     {
       "ref": "4f3cca83986e",
-      "step": 5
+      "step": "d9352e7b"
     }
   ],
   "name": "IDatabase.OpenConnection",
@@ -61,28 +61,28 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "46c78e84",
       "ref": "e199ccbea117"
     },
     {
-      "n": 2,
+      "id": "06986a6d",
       "ref": "95b33dc0e66c"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "06986a6d",
+      "id": "4afbd861",
       "ref": "ab63292ed567"
     },
     {
-      "n": 4,
+      "id": "0e42a561",
       "ref": "425693620695"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "0e42a561",
+      "id": "d9352e7b",
       "ref": "25c4e3b2f40f"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,19 +17,19 @@
   "links": [
     {
       "ref": "99fa55a0919d",
-      "step": 1
+      "step": "c37bad0f"
     },
     {
       "ref": "99fa55a0919d",
-      "step": 2
+      "step": "dd50cd96"
     },
     {
       "ref": "deda2bb9f8cc",
-      "step": 3
+      "step": "6c9a2156"
     },
     {
       "ref": "085bb2a86eb4",
-      "step": 4
+      "step": "db494cfe"
     }
   ],
   "name": "UTorrentProxy.SetState",
@@ -56,22 +56,22 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "c37bad0f",
       "ref": "c0e0580c7ca0"
     },
     {
-      "n": 2,
+      "id": "dd50cd96",
       "ref": "c0e0580c7ca0"
     },
     {
-      "n": 3,
+      "id": "6c9a2156",
       "ref": "1417cecffc1f"
     },
     {
-      "n": 4,
+      "id": "db494cfe",
       "ref": "2e80738eb3be"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

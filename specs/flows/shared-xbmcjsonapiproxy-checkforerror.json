@@ -31,7 +31,7 @@
   "links": [
     {
       "ref": "32987d6f7276",
-      "step": 1
+      "step": "e4e770f2"
     }
   ],
   "name": "XbmcJsonApiProxy.CheckForError",
@@ -93,10 +93,10 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "e4e770f2",
       "ref": "6cb6b4a7e2bf"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

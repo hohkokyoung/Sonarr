@@ -6,13 +6,13 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:26`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 3–45 in [`part-54fe3944ba1c`](pieces/part-54fe3944ba1c.md); each part lists their guesses and links too
+- **Shared steps:** under `94fd2c4b` in [`part-4f365c77`](pieces/part-4f365c77.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
-- 2. calls TraktRequestGeneratorBase.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
-  - steps 3–45: the same in other flows, written once in [`part-54fe3944ba1c`](pieces/part-54fe3944ba1c.md), where step 1 is step 3 here
+- `d560f3a1` calls ImportListPageableRequestChain.Add — ends: hub, ImportListPageableRequestChain.Add: shared code used by 11 places (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
+- `94fd2c4b` calls TraktRequestGeneratorBase.GetSeriesRequest (`src/NzbDrone.Core/ImportLists/Trakt/TraktRequestGeneratorBase.cs:30`)
+  - the steps under `94fd2c4b` are the same in other flows, written once in [`part-4f365c77`](pieces/part-4f365c77.md)
 
 ## Scenarios
 

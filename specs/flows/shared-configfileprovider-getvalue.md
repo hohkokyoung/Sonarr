@@ -15,27 +15,27 @@
 
 ## Steps
 
-- 1. calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:364`)
-- 2. calls ConfigFileProvider.LoadConfigFile, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:366`)
-  - 3. calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473`)
-  - 4. calls IDiskProvider.ReadAllText, only if `_diskProvider.FileExists(_configFile)` — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:475`)
-  - 5. calls StringExtensions.IsNullOrWhiteSpace, only if `_diskProvider.FileExists(_configFile)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477`)
-  - 6. calls IDiskProvider.ReadAllText, only if `contents.All(char.IsControl)` is false (an earlier guard) — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:487`)
-- 7. calls ConfigFileProvider.SetValue, only if `persist` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:381`)
-  - 8. calls ConfigFileProvider.LoadConfigFile — as in step 2 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:392`)
-  - 9. calls ICached.Set — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:408`)
-  - 10. calls ConfigFileProvider.SaveConfigFile (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:410`)
-    - 11. calls DiskProviderBase.WriteAllText (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:514`)
-      - 12. calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-      - 13. calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
-      - 14. calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
+- `f786498d` calls ICached.Get — ends: hub, ICached.Get: shared code used by 44 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:364`)
+- `88bbde91` calls ConfigFileProvider.LoadConfigFile, only if `_cache.Get` finds nothing stored for the key (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:366`)
+  - `2b3da4b5` calls IDiskProvider.FileExists — ends: hub, IDiskProvider.FileExists: shared code used by 50 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:473`)
+  - `7c7f1c33` calls IDiskProvider.ReadAllText, only if `_diskProvider.FileExists(_configFile)` — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:475`)
+  - `bb46259a` calls StringExtensions.IsNullOrWhiteSpace, only if `_diskProvider.FileExists(_configFile)` — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:477`)
+  - `7bd3e0f2` calls IDiskProvider.ReadAllText, only if `contents.All(char.IsControl)` is false (an earlier guard) — ends: hub, IDiskProvider.ReadAllText: shared code used by 10 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:487`)
+- `4f9ee4f1` calls ConfigFileProvider.SetValue, only if `persist` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:381`)
+  - `c624c578` calls ConfigFileProvider.LoadConfigFile — as in step `88bbde91` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:392`)
+  - `a18446bf` calls ICached.Set — ends: hub, ICached.Set: shared code used by 26 places (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:408`)
+  - `9639fa95` calls ConfigFileProvider.SaveConfigFile (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:410`)
+    - `30fbba79` calls DiskProviderBase.WriteAllText (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:514`)
+      - `dcae9ec0` calls Ensure.That — ends: hub, Ensure.That: shared code used by 62 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
+      - `163416e6` calls EnsureStringExtensions.IsValidPath — ends: hub, EnsureStringExtensions.IsValidPath: shared code used by 40 places (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:345`)
+      - `eb4b4e75` calls DiskProviderBase.RemoveReadOnly (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:346`)
 
 ## Early exits
 
-- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step 2 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
-- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step 2 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
-- throws InvalidConfigFileException, only if `config.Count != 1`, in step 2 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
-- throws InvalidConfigFileException, only if `(XmlException ex)`, in step 2 (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
+- throws InvalidConfigFileException, only if `contents.IsNullOrWhiteSpace()`, in step `88bbde91` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:479`)
+- throws InvalidConfigFileException, only if `contents.All(char.IsControl)`, in step `88bbde91` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:484`)
+- throws InvalidConfigFileException, only if `config.Count != 1`, in step `88bbde91` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:492`)
+- throws InvalidConfigFileException, only if `(XmlException ex)`, in step `88bbde91` (`src/NzbDrone.Core/Configuration/ConfigFileProvider.cs:506`)
 
 ## Scenarios
 

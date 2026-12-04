@@ -13,15 +13,15 @@
   "guesses": [
     {
       "ref": "ac64139224e1",
-      "step": 2
+      "step": "0c29c5c2"
     },
     {
       "ref": "2797386ea2ab",
-      "step": 2
+      "step": "0c29c5c2"
     },
     {
       "ref": "8400cbc0f11e",
-      "step": 2
+      "step": "0c29c5c2"
     }
   ],
   "handled": [],
@@ -32,19 +32,19 @@
   "links": [
     {
       "ref": "cd7d1969556c",
-      "step": 1
+      "step": "5c370f85"
     },
     {
       "ref": "302e1b40db8e",
-      "step": 2
+      "step": "0c29c5c2"
     },
     {
       "ref": "817c6270987e",
-      "step": 2
+      "step": "0c29c5c2"
     },
     {
       "ref": "ee099be15e88",
-      "step": 2
+      "step": "0c29c5c2"
     }
   ],
   "name": "ObsoleteQueueService.Handle on NzbDrone.Core.Download.TrackedDownloads.TrackedDownloadRefreshedEvent",
@@ -73,14 +73,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "5c370f85",
       "ref": "cd91ce27846e"
     },
     {
-      "n": 2,
+      "id": "0c29c5c2",
       "ref": "e4a5ac2cf605"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

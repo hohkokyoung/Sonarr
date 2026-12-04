@@ -6,27 +6,27 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:194`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 7–9 in [`part-839e56f134d9`](pieces/part-839e56f134d9.md), 19–23 in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md); each part lists their guesses and links too
+- **Shared steps:** under `9ca43019` in [`part-dd03bc91`](pieces/part-dd03bc91.md), under `e7bb6750` in [`part-a4e02991`](pieces/part-a4e02991.md); each part lists their guesses and links too
 
 ## Steps
 
-- 1. calls TaskManager.GetNextExecution (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:197`)
-  - 2. calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:61`)
-- 3. calls EnumerableExtensions.Empty, only if `foreach (var pendingRelease in pendingReleases)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:202`)
-- 4. calls PendingReleaseService.GetQueueItem, only if `pendingRelease.RemoteEpisode.Episodes.Empty()` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:204`)
-  - 5. calls PendingReleaseService.GetDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:418`)
-    - 6. calls DelayProfileService.AllForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:551`)
-      - steps 7–9: the same in other flows, written once in [`part-839e56f134d9`](pieces/part-839e56f134d9.md), where step 1 is step 7 here
-    - 10. calls DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:552`)
-  - 11. calls IProviderFactory.Find — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:437`)
-  - 12. calls IProviderFactory.Find, only if `indexer is { DownloadClientId: > 0 }` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:441`)
-  - 13. calls PendingReleaseService.GetQueueId (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:448`)
-    - 14. calls HashConverter.GetHashInt31 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:619`)
-      - 15. calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
-- 16. calls PendingReleaseService.GetQueueItem, only if `pendingRelease.RemoteEpisode.Episodes.Empty()` is false (an earlier guard) — as in step 4 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:213`)
-- 17. calls PendingReleaseService.PrioritizeDownloadProtocol (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:222`)
-  - 18. calls DelayProfileService.BestForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:629`)
-    - steps 19–23: the same in other flows, written once in [`part-8b75ae571af3`](pieces/part-8b75ae571af3.md), where step 1 is step 19 here
+- `892a4061` calls TaskManager.GetNextExecution (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:197`)
+  - `02cb90ee` calls ICached.Find — ends: hub, ICached.Find: shared code used by 34 places (`src/NzbDrone.Core/Jobs/TaskManager.cs:61`)
+- `c88e8eab` calls EnumerableExtensions.Empty, only if `foreach (var pendingRelease in pendingReleases)` — ends: hub, EnumerableExtensions.Empty: shared code used by 115 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:202`)
+- `e45ce1a2` calls PendingReleaseService.GetQueueItem, only if `pendingRelease.RemoteEpisode.Episodes.Empty()` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:204`)
+  - `cdc1362c` calls PendingReleaseService.GetDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:418`)
+    - `9ca43019` calls DelayProfileService.AllForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:551`)
+      - the steps under `9ca43019` are the same in other flows, written once in [`part-dd03bc91`](pieces/part-dd03bc91.md)
+    - `3b4c9728` calls DelayProfile.GetProtocolDelay (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:552`)
+  - `b358d1a4` calls IProviderFactory.Find — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:437`)
+  - `779a7479` calls IProviderFactory.Find, only if `indexer is { DownloadClientId: > 0 }` — ends: hub, IProviderFactory.Find: shared code used by 11 places (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:441`)
+  - `0d5a561e` calls PendingReleaseService.GetQueueId (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:448`)
+    - `3a946484` calls HashConverter.GetHashInt31 (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:619`)
+      - `fc55c591` calls HashConverter.GetHash (`src/NzbDrone.Common/Crypto/HashConverter.cs:13`)
+- `68e6bd9f` calls PendingReleaseService.GetQueueItem, only if `pendingRelease.RemoteEpisode.Episodes.Empty()` is false (an earlier guard) — as in step `e45ce1a2` (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:213`)
+- `9f8d4a3d` calls PendingReleaseService.PrioritizeDownloadProtocol (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:222`)
+  - `e7bb6750` calls DelayProfileService.BestForTags (`src/NzbDrone.Core/Download/Pending/PendingReleaseService.cs:629`)
+    - the steps under `e7bb6750` are the same in other flows, written once in [`part-a4e02991`](pieces/part-a4e02991.md)
 
 ## Scenarios
 

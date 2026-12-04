@@ -6,31 +6,31 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:76`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 30–41 in [`part-bbeb0ebad409`](pieces/part-bbeb0ebad409.md), 50–52 in [`part-dc21220bbf08`](pieces/part-dc21220bbf08.md), 54–57 in [`part-65f80cb38e27`](pieces/part-65f80cb38e27.md); each part lists their guesses and links too
+- **Shared steps:** under `77b4ebeb` in [`part-e9bcb66f`](pieces/part-e9bcb66f.md), under `39c7587a` in [`part-b9eb4899`](pieces/part-b9eb4899.md), under `cc1c23f0` in [`part-da03f2de`](pieces/part-da03f2de.md), under `90cb55c7` in [`part-c941447e`](pieces/part-c941447e.md); each part lists their guesses and links too
 
 ## Guesses
 
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.GetConfig, QBittorrentProxyV2.GetConfig; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 1: calls QBittorrentProxyV1.GetConfig
-  - step 7: calls QBittorrentProxyV2.GetConfig
+  - step `66057e76`: calls QBittorrentProxyV1.GetConfig
+  - step `aed3e053`: calls QBittorrentProxyV2.GetConfig
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.AddTorrentFromUrl, QBittorrentProxyV2.AddTorrentFromUrl; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 14: calls QBittorrentProxyV1.AddTorrentFromUrl
-  - step 24: calls QBittorrentProxyV2.AddTorrentFromUrl
+  - step `9e2768d8`: calls QBittorrentProxyV1.AddTorrentFromUrl
+  - step `d9847dd6`: calls QBittorrentProxyV2.AddTorrentFromUrl
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.IsTorrentLoaded, QBittorrentProxyV2.IsTorrentLoaded; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 49: calls QBittorrentProxyV1.IsTorrentLoaded
-  - step 53: calls QBittorrentProxyV2.IsTorrentLoaded
+  - step `cc1c23f0`: calls QBittorrentProxyV1.IsTorrentLoaded
+  - step `90cb55c7`: calls QBittorrentProxyV2.IsTorrentLoaded
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.SetTorrentSeedingConfiguration, QBittorrentProxyV2.SetTorrentSeedingConfiguration; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 58: calls QBittorrentProxyV1.SetTorrentSeedingConfiguration
-  - step 59: calls QBittorrentProxyV2.SetTorrentSeedingConfiguration
+  - step `7cf5f1a4`: calls QBittorrentProxyV1.SetTorrentSeedingConfiguration
+  - step `9c57557c`: calls QBittorrentProxyV2.SetTorrentSeedingConfiguration
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.MoveTorrentToTopInQueue, QBittorrentProxyV2.MoveTorrentToTopInQueue; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 66: calls QBittorrentProxyV1.MoveTorrentToTopInQueue
-  - step 72: calls QBittorrentProxyV2.MoveTorrentToTopInQueue
+  - step `0b9be790`: calls QBittorrentProxyV1.MoveTorrentToTopInQueue
+  - step `9b52e319`: calls QBittorrentProxyV2.MoveTorrentToTopInQueue
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.SetForceStart, QBittorrentProxyV2.SetForceStart; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 78: calls QBittorrentProxyV1.SetForceStart
-  - step 85: calls QBittorrentProxyV2.SetForceStart
+  - step `31334369`: calls QBittorrentProxyV1.SetForceStart
+  - step `8ee7d84a`: calls QBittorrentProxyV2.SetForceStart
 - 🟡 2 guesses, each because: one of 2: QBittorrentProxyV1.AddTags, QBittorrentProxyV2.AddTags; which one runs depends on the IQBittorrentProxy the call is made on at run time
-  - step 92: calls QBittorrentProxyV1.AddTags
-  - step 93: calls QBittorrentProxyV2.AddTags
+  - step `2959f631`: calls QBittorrentProxyV1.AddTags
+  - step `de492b5f`: calls QBittorrentProxyV2.AddTags
 
 ## Checks
 
@@ -40,104 +40,101 @@
 
 ## Steps
 
-- 1. calls QBittorrentProxyV1.GetConfig 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:78`)
-  - 2. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:81`)
-  - 3. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:81`)
-  - 4. calls QBittorrentProxyV1.ProcessRequest (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:82`)
-    - 5. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:294`)
-    - 6. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:296`)
-- 7. calls QBittorrentProxyV2.GetConfig 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:78`)
-  - 8. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:91`)
-  - 9. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:91`)
-  - 10. calls QBittorrentProxyV2.ProcessRequest (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:92`)
-    - 11. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:391`)
-    - 12. calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:393`)
-- 13. calls RemoteEpisode.IsRecentEpisode, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` is false (an earlier guard) — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:85`)
-- 14. calls QBittorrentProxyV1.AddTorrentFromUrl 🟡, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:91`)
-  - 15. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
-  - 16. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
-  - 17. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
-  - 18. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
-  - 19. calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:140`)
-  - 20. calls HttpRequestBuilder.AddFormParameter, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:142`)
-  - 21. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Start` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:148`)
-  - 22. calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Stop` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:152`)
-  - 23. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:155`)
-- 24. calls QBittorrentProxyV2.AddTorrentFromUrl 🟡, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:91`)
-  - 25. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
-  - 26. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
-  - 27. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
-  - 28. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
-  - 29. calls QBittorrentProxyV2.AddTorrentDownloadFormParameters (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:152`)
-    - steps 30–41: the same in other flows, written once in [`part-bbeb0ebad409`](pieces/part-bbeb0ebad409.md), where step 1 is step 30 here
-  - 42. calls QBittorrentProxyV2.AddTorrentSeedingFormParameters, only if `seedConfiguration != null` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:156`)
-    - 43. calls HttpRequestBuilder.AddFormParameter, only if `ratioLimit != -2 || always` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:234`)
-    - 44. calls HttpRequestBuilder.AddFormParameter, only if `seedingTimeLimit != -2 || always` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239`)
-    - 45. calls QBittorrentProxyV2.GetSeedingTimeLimitParameterName, only if `seedingTimeLimit != -2 || always` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239`)
-      - 46. calls QBittorrentProxyV2.GetApiVersion, only if `(QBittorrentSeedTimeType)settings.SeedTimeType == QBittorrentSeedTimeType.Total` is false (an earlier guard) — as in step 32 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:251`)
-  - 47. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:159`)
-- 48. calls QBittorrent.WaitForTorrent, only if `(!addHasSetShareLimits && setShareLimits) || moveToTop || forceStart || (Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:100`)
-  - 49. calls QBittorrentProxyV1.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
-    - steps 50–52: the same in other flows, written once in [`part-dc21220bbf08`](pieces/part-dc21220bbf08.md), where step 1 is step 50 here
-  - 53. calls QBittorrentProxyV2.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
-    - steps 54–57: the same in other flows, written once in [`part-65f80cb38e27`](pieces/part-65f80cb38e27.md), where step 1 is step 54 here
-- 58. calls QBittorrentProxyV1.SetTorrentSeedingConfiguration 🟡, only if `!addHasSetShareLimits && setShareLimits` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:109`)
-- 59. calls QBittorrentProxyV2.SetTorrentSeedingConfiguration 🟡, only if `!addHasSetShareLimits && setShareLimits` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:109`)
-  - 60. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
-  - 61. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
-  - 62. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
-  - 63. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
-  - 64. calls QBittorrentProxyV2.AddTorrentSeedingFormParameters — as in step 42 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:310`)
-  - 65. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:314`)
-- 66. calls QBittorrentProxyV1.MoveTorrentToTopInQueue 🟡, only if `moveToTop` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:121`)
-  - 67. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
-  - 68. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
-  - 69. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
-  - 70. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
-  - 71. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:253`)
-- 72. calls QBittorrentProxyV2.MoveTorrentToTopInQueue 🟡, only if `moveToTop` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:121`)
-  - 73. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
-  - 74. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
-  - 75. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
-  - 76. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
-  - 77. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:336`)
-- 78. calls QBittorrentProxyV1.SetForceStart 🟡, only if `forceStart` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:133`)
-  - 79. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
-  - 80. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
-  - 81. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
-  - 82. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
-  - 83. calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
-  - 84. calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:273`)
-- 85. calls QBittorrentProxyV2.SetForceStart 🟡, only if `forceStart` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:133`)
-  - 86. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
-  - 87. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
-  - 88. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
-  - 89. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
-  - 90. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
-  - 91. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:356`)
-- 92. calls QBittorrentProxyV1.AddTags 🟡, only if `Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:145`)
-- 93. calls QBittorrentProxyV2.AddTags 🟡, only if `Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:145`)
-  - 94. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
-  - 95. calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
-  - 96. calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
-  - 97. calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
-  - 98. calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
-  - 99. calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:365`)
-- 100. calls TagRepository.GetTags, only if `Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:145`)
-  - 101. reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:42`)
+- `66057e76` calls QBittorrentProxyV1.GetConfig 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:78`)
+  - `1b6ee539` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:81`)
+  - `ed212676` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:81`)
+  - `aba541a0` calls QBittorrentProxyV1.ProcessRequest (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:82`)
+    - `b41d3386` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:294`)
+    - `8f44f416` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:296`)
+- `aed3e053` calls QBittorrentProxyV2.GetConfig 🟡 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:78`)
+  - `61ca24d8` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:91`)
+  - `bde10cde` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:91`)
+  - `428add8f` calls QBittorrentProxyV2.ProcessRequest (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:92`)
+    - `bc3ab911` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:391`)
+    - `d193a01f` calls Json.Deserialize — ends: hub, Json.Deserialize: shared code used by 64 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:393`)
+- `b4fb0063` calls RemoteEpisode.IsRecentEpisode, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` is false (an earlier guard) — ends: hub, RemoteEpisode.IsRecentEpisode: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:85`)
+- `9e2768d8` calls QBittorrentProxyV1.AddTorrentFromUrl 🟡, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:91`)
+  - `e5b7ca23` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
+  - `0ff6ecd7` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
+  - `811e0316` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
+  - `f2257356` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:136`)
+  - `06621cd4` calls StringExtensions.IsNotNullOrWhiteSpace — ends: hub, StringExtensions.IsNotNullOrWhiteSpace: shared code used by 281 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:140`)
+  - `6d41788e` calls HttpRequestBuilder.AddFormParameter, only if `settings.TvCategory.IsNotNullOrWhiteSpace()` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:142`)
+  - `0f7bcf84` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Start` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:148`)
+  - `4c06b5f3` calls HttpRequestBuilder.AddFormParameter, only if `(QBittorrentState)settings.InitialState == QBittorrentState.Stop` — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:152`)
+  - `3faefc7b` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:155`)
+- `d9847dd6` calls QBittorrentProxyV2.AddTorrentFromUrl 🟡, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` is false (an earlier guard) (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:91`)
+  - `0ee9583e` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
+  - `b7b98c0e` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
+  - `a670c266` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
+  - `2ee52190` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148`)
+  - `77b4ebeb` calls QBittorrentProxyV2.AddTorrentDownloadFormParameters (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:152`)
+    - the steps under `77b4ebeb` are the same in other flows, written once in [`part-e9bcb66f`](pieces/part-e9bcb66f.md)
+  - `39c7587a` calls QBittorrentProxyV2.AddTorrentSeedingFormParameters, only if `seedConfiguration != null` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:156`)
+    - the steps under `39c7587a` are the same in other flows, written once in [`part-b9eb4899`](pieces/part-b9eb4899.md)
+  - `96d5cca2` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:159`)
+- `94869b57` calls QBittorrent.WaitForTorrent, only if `(!addHasSetShareLimits && setShareLimits) || moveToTop || forceStart || (Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:100`)
+  - `cc1c23f0` calls QBittorrentProxyV1.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
+    - the steps under `cc1c23f0` are the same in other flows, written once in [`part-da03f2de`](pieces/part-da03f2de.md)
+  - `90cb55c7` calls QBittorrentProxyV2.IsTorrentLoaded 🟡, only if `while (count != 0)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:241`)
+    - the steps under `90cb55c7` are the same in other flows, written once in [`part-c941447e`](pieces/part-c941447e.md)
+- `7cf5f1a4` calls QBittorrentProxyV1.SetTorrentSeedingConfiguration 🟡, only if `!addHasSetShareLimits && setShareLimits` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:109`)
+- `9c57557c` calls QBittorrentProxyV2.SetTorrentSeedingConfiguration 🟡, only if `!addHasSetShareLimits && setShareLimits` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:109`)
+  - `f1a4fc52` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
+  - `1e27a5a0` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
+  - `ee055e2a` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
+  - `6c660358` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306`)
+  - `8ed5987c` calls QBittorrentProxyV2.AddTorrentSeedingFormParameters — as in step `39c7587a` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:310`)
+  - `7eff1619` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:314`)
+- `0b9be790` calls QBittorrentProxyV1.MoveTorrentToTopInQueue 🟡, only if `moveToTop` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:121`)
+  - `dda5d268` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
+  - `4fab5bc5` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
+  - `e5569d0a` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
+  - `8d90a570` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:248`)
+  - `5358d777` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:253`)
+- `9b52e319` calls QBittorrentProxyV2.MoveTorrentToTopInQueue 🟡, only if `moveToTop` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:121`)
+  - `923c2757` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
+  - `b928eb30` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
+  - `63ba872b` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
+  - `bde1247c` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:330`)
+  - `6b11e0ab` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:336`)
+- `31334369` calls QBittorrentProxyV1.SetForceStart 🟡, only if `forceStart` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:133`)
+  - `08b19e4a` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
+  - `d7940f4f` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
+  - `ca8fd8e7` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
+  - `bbfb5227` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
+  - `f026a5b8` calls QBittorrentProxyV1.BuildRequest — ends: hub, QBittorrentProxyV1.BuildRequest: shared code used by 16 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:269`)
+  - `1dcab388` calls QBittorrentProxyV1.ProcessRequest — ends: hub, QBittorrentProxyV1.ProcessRequest: shared code used by 11 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:273`)
+- `8ee7d84a` calls QBittorrentProxyV2.SetForceStart 🟡, only if `forceStart` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:133`)
+  - `30238480` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
+  - `ca569f30` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
+  - `b222106b` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
+  - `de68e8ee` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
+  - `7d2694b5` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:352`)
+  - `2b0fc8c2` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:356`)
+- `2959f631` calls QBittorrentProxyV1.AddTags 🟡, only if `Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:145`)
+- `de492b5f` calls QBittorrentProxyV2.AddTags 🟡, only if `Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:145`)
+  - `704dcde8` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
+  - `50797107` calls HttpRequestBuilder.AddFormParameter — ends: hub, HttpRequestBuilder.AddFormParameter: shared code used by 31 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
+  - `f56b63f5` calls HttpRequestBuilder.Post — ends: hub, HttpRequestBuilder.Post: shared code used by 41 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
+  - `6a196c1b` calls HttpRequestBuilder.Resource — ends: hub, HttpRequestBuilder.Resource: shared code used by 106 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
+  - `d67bea17` calls QBittorrentProxyV2.BuildRequest — ends: hub, QBittorrentProxyV2.BuildRequest: shared code used by 19 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:361`)
+  - `175e1f5c` calls QBittorrentProxyV2.ProcessRequest — ends: hub, QBittorrentProxyV2.ProcessRequest: shared code used by 14 places (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:365`)
+- `7b4f6703` calls TagRepository.GetTags, only if `Settings.AddSeriesTags && remoteEpisode.Series.Tags.Count > 0` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:145`)
+  - `b73a9885` reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagRepository.cs:42`)
 
 ## Early exits
 
 - throws NotSupportedException, only if `!Proxy.GetConfig(Settings).DhtEnabled && !magnetLink.Contains("&tr=")` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:80`)
 - throws DownloadClientRejectedReleaseException, only if `(DownloadClientException ex) when (ex.InnerException is HttpException httpException && httpException.Response.StatusCode is HttpStatusCode.Conflict)` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:95`)
-- throws DownloadClientException, only if `result == "Fails."`, in step 14 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:160`)
-- throws DownloadClientException, only if `result == "Fails."`, in step 24 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:164`)
+- throws DownloadClientException, only if `result == "Fails."`, in step `9e2768d8` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:160`)
+- throws DownloadClientException, only if `result == "Fails."`, in step `d9847dd6` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:164`)
 
 ## Handled errors
 
-- throws an exception, in step 59 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:324`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:111`
-- throws an exception, in step 66 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:263`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
-- throws an exception, in step 72 (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:346`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
+- throws an exception, in step `9c57557c` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:324`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:111`
+- throws an exception, in step `0b9be790` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV1.cs:263`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
+- throws an exception, in step `9b52e319` (`src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:346`), caught by `src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrent.cs:123`
 
 ## Scenarios
 
@@ -171,8 +168,6 @@
 - Stops here: shared code used by 41 places; HttpRequestBuilder.Post's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148) → [`shared-httprequestbuilder-post`](shared-httprequestbuilder-post.md)
 - Stops here: shared code used by 106 places; HttpRequestBuilder.Resource's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148) → [`shared-httprequestbuilder-resource`](shared-httprequestbuilder-resource.md)
 - Stops here: shared code used by 19 places; QBittorrentProxyV2.BuildRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:148) → [`shared-qbittorrentproxyv2-buildrequest`](shared-qbittorrentproxyv2-buildrequest.md)
-- Stops here: shared code used by 31 places; HttpRequestBuilder.AddFormParameter's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:234) → [`shared-httprequestbuilder-addformparameter`](shared-httprequestbuilder-addformparameter.md)
-- Stops here: shared code used by 31 places; HttpRequestBuilder.AddFormParameter's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:239) → [`shared-httprequestbuilder-addformparameter`](shared-httprequestbuilder-addformparameter.md)
 - Stops here: shared code used by 14 places; QBittorrentProxyV2.ProcessRequest's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:159) → [`shared-qbittorrentproxyv2-processrequest`](shared-qbittorrentproxyv2-processrequest.md)
 - Stops here: shared code used by 31 places; HttpRequestBuilder.AddFormParameter's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306) → [`shared-httprequestbuilder-addformparameter`](shared-httprequestbuilder-addformparameter.md)
 - Stops here: shared code used by 41 places; HttpRequestBuilder.Post's own walk continues it (src/NzbDrone.Core/Download/Clients/QBittorrent/QBittorrentProxyV2.cs:306) → [`shared-httprequestbuilder-post`](shared-httprequestbuilder-post.md)

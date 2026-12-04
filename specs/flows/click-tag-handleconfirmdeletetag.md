@@ -7,14 +7,14 @@
 - **Who:** signed-in user (no access rule on the action; the app's fallback policy requires a signed-in user, `src/NzbDrone.Host/Startup.cs:236`)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
 - **Run by:** ConfirmModal onConfirm (frontend/src/Settings/Tags/Tag.tsx:147)
-- **Shared steps:** 5–14 in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md); each part lists their guesses and links too
+- **Shared steps:** under `49a9e9bb` in [`part-a13d6456`](pieces/part-a13d6456.md); each part lists their guesses and links too
 
 ## Guesses
 
-- 🟡 step 1: calls useDeleteTag: calls a value taken from useDeleteTag's result; what it runs isn't known, so useDeleteTag stands for it
+- 🟡 step `7da3b0ed`: calls useDeleteTag: calls a value taken from useDeleteTag's result; what it runs isn't known, so useDeleteTag stands for it
 - 🟡 2 guesses, each because: handlers found by the event's type
-  - step 40: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:194)
-  - step 40: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:194)
+  - step `238f2f7a`: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:194)
+  - step `238f2f7a`: Sends TagsUpdatedEvent, handled by TagController.Handle (src/NzbDrone.Core/Tags/TagService.cs:194)
 
 ## Checks
 
@@ -26,45 +26,45 @@
 
 ## Steps
 
-- 1. calls useDeleteTag 🟡 (`frontend/src/Settings/Tags/Tag.tsx:63`)
-  - 2. calls DELETE {base}/api/v5/tag/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Tags/useTags.ts:84`)
-    - 3. runs TagController.DeleteTag (`src/Sonarr.Api.V5/Tags/TagController.cs:64`)
-      - 4. runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
-        - steps 5–14: the same in other flows, written once in [`part-70d5a3c43edb`](pieces/part-70d5a3c43edb.md), where step 1 is step 5 here
-      - 15. calls TagService.Delete (`src/Sonarr.Api.V5/Tags/TagController.cs:66`)
-        - 16. calls TagService.Details (`src/NzbDrone.Core/Tags/TagService.cs:187`)
-          - 17. calls TagService.GetTag (`src/NzbDrone.Core/Tags/TagService.cs:90`)
-            - 18. reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:68`)
-          - 19. calls DelayProfileService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:91`)
-            - 20. calls DelayProfileService.All (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:82`)
-              - 21. reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:72`)
-          - 22. calls ProviderFactory.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:92`)
-            - 23. calls ProviderFactory.All — ends: hub, ProviderFactory.All: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:212`)
-          - 24. calls ProviderFactory.AllForTag — as in step 22 (`src/NzbDrone.Core/Tags/TagService.cs:93`)
-          - 25. calls ReleaseProfileService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:94`)
-            - 26. reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:43`)
-          - 27. calls ReleaseProfileService.AllExcludedForTag (`src/NzbDrone.Core/Tags/TagService.cs:95`)
-            - 28. reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:38`)
-          - 29. calls SeriesService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:96`)
-            - 30. calls SeriesService.GetAllSeries (`src/NzbDrone.Core/Tv/SeriesService.cs:227`)
-              - 31. reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
-          - 32. calls ProviderFactory.AllForTag — as in step 22 (`src/NzbDrone.Core/Tags/TagService.cs:97`)
-          - 33. calls AutoTaggingService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:98`)
-            - 34. calls AutoTaggingService.All (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:84`)
-              - 35. calls AutoTaggingService.AllDictionary (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:48`)
-                - 36. reads AutoTagging, only if `_cache.Get` finds nothing stored for the key — ends: database, AutoTagging (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:43`)
-          - 37. calls ProviderFactory.AllForTag — as in step 22 (`src/NzbDrone.Core/Tags/TagService.cs:99`)
-        - 38. saves Tags, only if `details.InUse` is false (an earlier guard) — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:193`)
-        - 39. calls IEventAggregator.PublishEvent, only if `details.InUse` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tags/TagService.cs:194`)
-        - 40. sends TagsUpdatedEvent, only if `details.InUse` is false (an earlier guard) — ends: message, TagsUpdatedEvent (`src/NzbDrone.Core/Tags/TagService.cs:194`)
-      - 41. calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Tags/TagController.cs:68`)
+- `7da3b0ed` calls useDeleteTag 🟡 (`frontend/src/Settings/Tags/Tag.tsx:63`)
+  - `4648b927` calls DELETE {base}/api/v5/tag/{*}, only when the mutation is started (`mutate(…)` is called) (`frontend/src/Tags/useTags.ts:84`)
+    - `1acbe0f6` runs TagController.DeleteTag (`src/Sonarr.Api.V5/Tags/TagController.cs:64`)
+      - `49a9e9bb` runs first: RestController.OnActionExecuting (`src/Sonarr.Http/REST/RestController.cs:74`)
+        - the steps under `49a9e9bb` are the same in other flows, written once in [`part-a13d6456`](pieces/part-a13d6456.md)
+      - `b4a18b75` calls TagService.Delete (`src/Sonarr.Api.V5/Tags/TagController.cs:66`)
+        - `9e0aa27c` calls TagService.Details (`src/NzbDrone.Core/Tags/TagService.cs:187`)
+          - `45fd8122` calls TagService.GetTag (`src/NzbDrone.Core/Tags/TagService.cs:90`)
+            - `6d60cd48` reads Tags — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:68`)
+          - `cb3b33e1` calls DelayProfileService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:91`)
+            - `e5473f9a` calls DelayProfileService.All (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:82`)
+              - `eda7b41d` reads DelayProfiles — ends: database, DelayProfiles (`src/NzbDrone.Core/Profiles/Delay/DelayProfileService.cs:72`)
+          - `a7308b56` calls ProviderFactory.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:92`)
+            - `8698e145` calls ProviderFactory.All — ends: hub, ProviderFactory.All: shared code used by 19 places (`src/NzbDrone.Core/ThingiProvider/ProviderFactory.cs:212`)
+          - `5af7eb0f` calls ProviderFactory.AllForTag — as in step `a7308b56` (`src/NzbDrone.Core/Tags/TagService.cs:93`)
+          - `d6308597` calls ReleaseProfileService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:94`)
+            - `31f74f7d` reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:43`)
+          - `5ccdc526` calls ReleaseProfileService.AllExcludedForTag (`src/NzbDrone.Core/Tags/TagService.cs:95`)
+            - `ab3fdd10` reads ReleaseProfiles — ends: database, ReleaseProfiles (`src/NzbDrone.Core/Profiles/Releases/ReleaseProfileService.cs:38`)
+          - `fd0e9623` calls SeriesService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:96`)
+            - `a5e40c19` calls SeriesService.GetAllSeries (`src/NzbDrone.Core/Tv/SeriesService.cs:227`)
+              - `32d52e7f` reads Series — ends: database, Series (`src/NzbDrone.Core/Tv/SeriesService.cs:197`)
+          - `308616b8` calls ProviderFactory.AllForTag — as in step `a7308b56` (`src/NzbDrone.Core/Tags/TagService.cs:97`)
+          - `85ceefcf` calls AutoTaggingService.AllForTag (`src/NzbDrone.Core/Tags/TagService.cs:98`)
+            - `cc2be001` calls AutoTaggingService.All (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:84`)
+              - `738f9c5c` calls AutoTaggingService.AllDictionary (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:48`)
+                - `d4b64bc9` reads AutoTagging, only if `_cache.Get` finds nothing stored for the key — ends: database, AutoTagging (`src/NzbDrone.Core/AutoTagging/AutoTaggingService.cs:43`)
+          - `0c9070f1` calls ProviderFactory.AllForTag — as in step `a7308b56` (`src/NzbDrone.Core/Tags/TagService.cs:99`)
+        - `39b32fea` saves Tags, only if `details.InUse` is false (an earlier guard) — ends: database, Tags (`src/NzbDrone.Core/Tags/TagService.cs:193`)
+        - `50766a61` calls IEventAggregator.PublishEvent, only if `details.InUse` is false (an earlier guard) — ends: hub, IEventAggregator.PublishEvent: shared code used by 79 places (`src/NzbDrone.Core/Tags/TagService.cs:194`)
+        - `238f2f7a` sends TagsUpdatedEvent, only if `details.InUse` is false (an earlier guard) — ends: message, TagsUpdatedEvent (`src/NzbDrone.Core/Tags/TagService.cs:194`)
+      - `fbe82bed` calls TypedResults.NoContent in the package Microsoft.AspNetCore.Http.Results — ends: unknown, a package's code (Microsoft.AspNetCore.Http.Results), not walked (`src/Sonarr.Api.V5/Tags/TagController.cs:68`)
 
 ## Early exits
 
-- throws BadRequestException, only if `resource == null`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:131`)
-- throws ValidationException, only if `errors.Any()`, in step 6 (`src/Sonarr.Http/REST/RestController.cs:157`)
-- throws BadRequestException, only if `id <= 0`, in step 12 (`src/Sonarr.Http/REST/RestController.cs:37`)
-- throws ModelConflictException, only if `details.InUse`, in step 15 (`src/NzbDrone.Core/Tags/TagService.cs:190`)
+- throws BadRequestException, only if `resource == null`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:131`)
+- throws ValidationException, only if `errors.Any()`, in step `a09da240` (`src/Sonarr.Http/REST/RestController.cs:157`)
+- throws BadRequestException, only if `id <= 0`, in step `71728d31` (`src/Sonarr.Http/REST/RestController.cs:37`)
+- throws ModelConflictException, only if `details.InUse`, in step `b4a18b75` (`src/NzbDrone.Core/Tags/TagService.cs:190`)
 
 ## Scenarios
 

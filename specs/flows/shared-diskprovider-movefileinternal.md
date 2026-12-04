@@ -6,7 +6,7 @@
 - **Starts:** shared code, walked once for the flows that continue into it, at `src/NzbDrone.Mono/Disk/DiskProvider.cs:279`
 - **Who:** the flow that continues here (shared code: it runs as part of each flow that links to it)
 - **Built from:** the commit `specs/flows/index.json` names, hubs at 10 callers, 8 calls deep
-- **Shared steps:** 11–18 in [`part-54c8a91334e7`](pieces/part-54c8a91334e7.md); each part lists their guesses and links too
+- **Shared steps:** under `c92cdd96` in [`part-87b0600f-e88d1e`](pieces/part-87b0600f-e88d1e.md); each part lists their guesses and links too
 
 ## Checks
 
@@ -14,24 +14,24 @@
 
 ## Steps
 
-- 1. calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:281`)
-- 2. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
-- 3. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
-- 4. calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:294`)
-- 5. calls UnixPath.Combine in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
-- 6. calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
-- 7. calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:299`)
-- 8. calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:305`)
-- 9. calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:310`)
-- 10. calls DiskProvider.TransferFilePatched, only if `sourceInfo.IsSymbolicLink` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:316`)
-  - steps 11–18: the same in other flows, written once in [`part-54c8a91334e7`](pieces/part-54c8a91334e7.md), where step 1 is step 11 here
+- `848be2d9` calls UnixFileSystemInfo.GetFileSystemEntry in the package Openur.Mono.Unix — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:281`)
+- `f2d4b93a` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
+- `cc2d8b4e` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:285`)
+- `ba8de945` calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:294`)
+- `9ca84ff7` calls UnixPath.Combine in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
+- `7dd969b1` calls UnixPath.GetDirectoryName in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:298`)
+- `7792f90a` calls UnixSymbolicLinkInfo.CreateSymbolicLinkTo in the package Openur.Mono.Unix, only if `isSameDir` is false — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:299`)
+- `a0098be1` calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `sourceInfo.IsSymbolicLink` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:305`)
+- `0821a29d` calls UnixSymbolicLinkInfo.Delete in the package Openur.Mono.Unix, only if `` — ends: unknown, a package's code (Openur.Mono.Unix), not walked (`src/NzbDrone.Mono/Disk/DiskProvider.cs:310`)
+- `c92cdd96` calls DiskProvider.TransferFilePatched, only if `sourceInfo.IsSymbolicLink` is false (`src/NzbDrone.Mono/Disk/DiskProvider.cs:316`)
+  - the steps under `c92cdd96` are the same in other flows, written once in [`part-87b0600f-e88d1e`](pieces/part-87b0600f-e88d1e.md)
 
 ## Early exits
 
 - throws an exception, only if `` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:311`)
-- throws an exception, only if `srcData[i] != dstData[i]`, in step 10 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
-- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step 10 (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
-- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step 14 (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
+- throws an exception, only if `srcData[i] != dstData[i]`, in step `c92cdd96` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:386`)
+- throws an exception, only if `exists && dstInfo.Length == srcInfo.Length`, in step `c92cdd96` (`src/NzbDrone.Mono/Disk/DiskProvider.cs:396`)
+- throws FileAlreadyExistsException, only if `File.Exists(destination)`, in step `3174e6a8` (`src/NzbDrone.Common/Disk/DiskProviderBase.cs:295`)
 
 ## Scenarios
 

@@ -17,11 +17,11 @@
   "links": [
     {
       "ref": "9753219de695",
-      "step": 1
+      "step": "87b67a7a"
     },
     {
       "ref": "427c41284157",
-      "step": 4
+      "step": "334b4fcc"
     }
   ],
   "name": "StringExtensions.IsLocalhostAddress",
@@ -48,24 +48,24 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "87b67a7a",
       "ref": "d0ba71dd1a0e"
     },
     {
-      "n": 2,
+      "id": "fe9281ca",
       "ref": "d2867f9a50ee"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "fe9281ca",
+      "id": "75d64b90",
       "ref": "28198b26e169"
     },
     {
-      "from": 2,
-      "n": 4,
+      "from": "fe9281ca",
+      "id": "334b4fcc",
       "ref": "eb2f63fe488c"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -9,7 +9,7 @@
 
 ## Can't be followed
 
-- ❓ step 7: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- ❓ step `3145af7b`: outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
 
 ## Checks
 
@@ -17,13 +17,13 @@
 
 ## Steps
 
-- 1. calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:195`)
-- 2. calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:200`)
-- 3. calls XmlRpcRequestBuilder.Call (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:200`)
-  - 4. calls XmlRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:41`)
-    - 5. calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
-- 6. calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
-- 7. calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- `83bb99fd` calls StringExtensions.IsNullOrWhiteSpace — ends: hub, StringExtensions.IsNullOrWhiteSpace: shared code used by 255 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:195`)
+- `ed1d478a` calls HttpRequestBuilder.Build — ends: hub, HttpRequestBuilder.Build: shared code used by 115 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:200`)
+- `2b25052f` calls XmlRpcRequestBuilder.Call (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:200`)
+  - `133cbf56` calls XmlRpcRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:41`)
+    - `22b636b2` calls HttpRequestBuilder.Clone (`src/NzbDrone.Common/Http/XmlRpcRequestBuilder.cs:34`)
+- `228c463f` calls IHttpClient.Execute — ends: hub, IHttpClient.Execute: shared code used by 47 places (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
+- `3145af7b` calls outside the app: outside HTTP ANY through IHttpClient: URL built at runtime — ends: outside-call, outside HTTP ANY through IHttpClient: URL built at runtime (`src/NzbDrone.Core/Download/Clients/rTorrent/RTorrentProxy.cs:202`)
 
 ## Early exits
 

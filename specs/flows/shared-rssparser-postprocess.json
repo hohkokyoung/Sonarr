@@ -11,15 +11,15 @@
   "guesses": [
     {
       "ref": "7420ec16df5a",
-      "step": 1
+      "step": "991df131"
     },
     {
       "ref": "09308fc49206",
-      "step": 2
+      "step": "2d686b2d"
     },
     {
       "ref": "031975cfcd83",
-      "step": 4
+      "step": "d6b45e87"
     }
   ],
   "handled": [],
@@ -30,11 +30,11 @@
   "links": [
     {
       "ref": "77dcab0eb856",
-      "step": 3
+      "step": "ad38aedd"
     },
     {
       "ref": "593f3cf1769d",
-      "step": 5
+      "step": "c0bd1db6"
     }
   ],
   "name": "RssParser.PostProcess",
@@ -61,29 +61,29 @@
   },
   "steps": [
     {
-      "backTo": 0,
-      "n": 1,
+      "backTo": "start",
+      "id": "991df131",
       "ref": "e0af99b3bc50"
     },
     {
-      "n": 2,
+      "id": "2d686b2d",
       "ref": "056bd6ff8ff2"
     },
     {
-      "from": 2,
-      "n": 3,
+      "from": "2d686b2d",
+      "id": "ad38aedd",
       "ref": "71ce832212d6"
     },
     {
-      "n": 4,
+      "id": "d6b45e87",
       "ref": "7b7b58f23db4"
     },
     {
-      "from": 4,
-      "n": 5,
+      "from": "d6b45e87",
+      "id": "c0bd1db6",
       "ref": "daebd1ba08a7"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

@@ -17,7 +17,7 @@
   "links": [
     {
       "ref": "90eefb9849a2",
-      "step": 1
+      "step": "1fd3a073"
     }
   ],
   "name": "RssImportRequestGenerator.GetListItems",
@@ -44,14 +44,14 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "1fd3a073",
       "ref": "e121b01db460"
     },
     {
-      "n": 2,
+      "id": "f9e1cdb3",
       "ref": "c63be863722d"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

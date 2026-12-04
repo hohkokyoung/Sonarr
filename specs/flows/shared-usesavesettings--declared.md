@@ -9,8 +9,8 @@
 
 ## Steps
 
-- 1. calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/useSettings.ts:29`)
-- 2. declares PUT (URL built at runtime), sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by a mutation hook, sent when `mutate(…)` is called (`frontend/src/Settings/useSettings.ts:29`)
+- `f27c93af` calls useApiMutation — ends: hub, useApiMutation: shared code used by 59 places (`frontend/src/Settings/useSettings.ts:29`)
+- `337bc79c` declares PUT (URL built at runtime), sent only when a click (or other code) calls `mutate(…)`, so not followed here — ends: waits, declared by a mutation hook, sent when `mutate(…)` is called (`frontend/src/Settings/useSettings.ts:29`)
 
 ## Scenarios
 

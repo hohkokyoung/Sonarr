@@ -13,19 +13,19 @@
   "guesses": [
     {
       "ref": "1d4753d6cb47",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "e1ee9c635bbe",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "f5a41bc07ba2",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "e06363476224",
-      "step": 2
+      "step": "bc401ee6"
     }
   ],
   "handled": [],
@@ -36,23 +36,23 @@
   "links": [
     {
       "ref": "09549b1ac528",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "10ea9cc65957",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "ccce10f88088",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "4ef5c0165840",
-      "step": 2
+      "step": "bc401ee6"
     },
     {
       "ref": "dd68c02778e4",
-      "step": 3
+      "step": "16bfd41e"
     }
   ],
   "name": "NzbDrone.Core.Lifecycle.Commands.ShutdownCommand",
@@ -81,20 +81,20 @@
   },
   "steps": [
     {
-      "n": 1,
+      "id": "0ffa3f04",
       "ref": "b7c32c7d5f18"
     },
     {
-      "from": 1,
-      "n": 2,
+      "from": "0ffa3f04",
+      "id": "bc401ee6",
       "ref": "d3507003e9b0"
     },
     {
-      "from": 1,
-      "n": 3,
+      "from": "0ffa3f04",
+      "id": "16bfd41e",
       "ref": "bde793093316"
     }
   ],
   "unknowns": [],
-  "version": 8
+  "version": 9
 }

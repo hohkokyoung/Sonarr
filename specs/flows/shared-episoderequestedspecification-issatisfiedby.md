@@ -9,11 +9,11 @@
 
 ## Steps
 
-- 1. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:23`)
-- 2. calls DownloadSpecDecision.Reject, only if `episodes.Count > 1` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:39`)
-- 3. calls DownloadSpecDecision.Reject, only if `episodes.Count > 1` is false — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:43`)
-- 4. calls DownloadSpecDecision.Reject, only if `remoteEpisodes.Any()` is false — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:48`)
-- 5. calls DownloadSpecDecision.Accept, only if `information.SearchCriteria == null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:52`)
+- `a10333c9` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria == null` — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:23`)
+- `3a395fa2` calls DownloadSpecDecision.Reject, only if `episodes.Count > 1` — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:39`)
+- `6b7a86aa` calls DownloadSpecDecision.Reject, only if `episodes.Count > 1` is false — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:43`)
+- `fcd7531a` calls DownloadSpecDecision.Reject, only if `remoteEpisodes.Any()` is false — ends: hub, DownloadSpecDecision.Reject: shared code used by 33 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:48`)
+- `17ef34c0` calls DownloadSpecDecision.Accept, only if `information.SearchCriteria == null` is false (an earlier guard) — ends: hub, DownloadSpecDecision.Accept: shared code used by 40 places (`src/NzbDrone.Core/DecisionEngine/Specifications/Search/EpisodeRequestedSpecification.cs:52`)
 
 ## Scenarios
 
