@@ -22,7 +22,7 @@ namespace NzbDrone.Core.DecisionEngine.Specifications
         {
             if (subject.Release.DownloadProtocol != Indexers.DownloadProtocol.Usenet)
             {
-                _logger.Debug("Not checking retention requirement for non-usenet report");
+                _logger.Debug("Not checking the retention requirement for a non-usenet report");
                 return DownloadSpecDecision.Accept();
             }
 
