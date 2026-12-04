@@ -1,4 +1,4 @@
-# Stangent's Phase 7 trial on this fork (bar 2: free, AI cap none). Sonarr's own workflows are removed in this fork.
+# Stangent's Phase 7 trial on this fork (bar 2: free: no Claude login, so the free review). Sonarr's own workflows are removed in this fork.
 name: stangent
 on:
   pull_request:
@@ -7,10 +7,9 @@ on:
 jobs:
   pr:
     if: github.event_name == 'pull_request'
-    uses: hohkokyoung/stangent/.github/workflows/pr.yml@v0.1.1
+    uses: hohkokyoung/stangent/.github/workflows/pr.yml@v0.1.2
     permissions: { contents: read, pull-requests: write }
-    with: { max-cost: none }
   main:
     if: github.event_name == 'push'
-    uses: hohkokyoung/stangent/.github/workflows/main.yml@v0.1.1
+    uses: hohkokyoung/stangent/.github/workflows/main.yml@v0.1.2
     permissions: { contents: write, pull-requests: write }
