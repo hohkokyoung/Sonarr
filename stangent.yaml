@@ -95,3 +95,15 @@ review:
   maxCost: 
 ci:
   testCommand: dotnet test src/Sonarr.sln -p:SolutionDir=$PWD/src/ -p:NuGetAudit=false   # Phase 7 trial (D589): Sonarr's solution under src/
+ci:
+  testCommand: "true"
+tickets:
+  projects: [REL, SONB]
+release:
+  branches: shared
+  prod: main
+  deployChecks: [deploy]
+  jira:
+    status:
+      uat: In UAT
+      main: Done

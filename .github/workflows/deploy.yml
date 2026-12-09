@@ -1,0 +1,11 @@
+# Phase 7b bar 3: a stand-in deploy. It runs after a push to uat or main, and fails when bar3/deploy-fail is in the tree.
+name: deploy
+on:
+  push:
+    branches: [uat, main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: if [ -f bar3/deploy-fail ]; then echo "stand-in deploy failed on purpose"; exit 1; fi; echo "stand-in deploy passed"
