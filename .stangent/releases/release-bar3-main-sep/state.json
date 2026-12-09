@@ -1,0 +1,58 @@
+{
+  "base": "99e226f0c261643a70cd520713e766ba1d154aad",
+  "baseRef": "main",
+  "branch": "release/bar3-main-sep",
+  "conflicts": [],
+  "date": "2026-12-09",
+  "decisions": [],
+  "head": "3c593d5db1be5ff1979b2d48b1c0268dbfe1a685",
+  "kind": "promotion",
+  "mode": "separate",
+  "mrs": {
+    "main": 15
+  },
+  "picks": [
+    {
+      "commit": "3c593d5db1be5ff1979b2d48b1c0268dbfe1a685",
+      "conflict": null,
+      "from": "192fd167b53231f0460dded29d56121380f995d2",
+      "status": "applied",
+      "subject": "REL-4: bar 3 feature four (separate branches)",
+      "tickets": [
+        "REL-4"
+      ],
+      "x": true
+    }
+  ],
+  "plan": null,
+  "prefix": "",
+  "promotes": {
+    "base": "e9a50ae60e0f3aa94ac8a03789c6f675c1cd5cf3",
+    "branch": "release/bar3-uat-sep",
+    "migrations": [],
+    "record": "specs/releases/uat/2026-12-09-14.json"
+  },
+  "pushed": "3c593d5db1be5ff1979b2d48b1c0268dbfe1a685",
+  "record": "specs/releases/main/2026-12-09-15.json",
+  "schemaVersion": 1,
+  "slug": "release-bar3-main-sep",
+  "source": {
+    "commit": "192fd167b53231f0460dded29d56121380f995d2",
+    "ref": "release/bar3-uat-sep"
+  },
+  "state": "built",
+  "stopped": null,
+  "target": {
+    "commit": "99e226f0c261643a70cd520713e766ba1d154aad",
+    "ref": "main"
+  },
+  "tickets": [
+    {
+      "in": true,
+      "key": "REL-4",
+      "title": null,
+      "why": null
+    }
+  ],
+  "worktree": ".stangent/releases/release-bar3-main-sep/worktree"
+}
