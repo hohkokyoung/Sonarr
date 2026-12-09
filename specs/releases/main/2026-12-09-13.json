@@ -1,0 +1,103 @@
+{
+  "branch": {
+    "base": "e9a50ae60e0f3aa94ac8a03789c6f675c1cd5cf3",
+    "head": "40bea858d428cf694c3ff48fadc5ff7f08b6e97d",
+    "name": "release/bar3-uat-1"
+  },
+  "commits": [
+    {
+      "commit": "cefa5869e355c22f775fb444841a5290bde1401f",
+      "conflict": null,
+      "from": "745a1ebcf632eb75b4473aa98b931e9bfeb468f6",
+      "short": "cefa5869e3",
+      "subject": "REL-1: bar 3 feature one",
+      "tickets": [
+        "REL-1"
+      ]
+    },
+    {
+      "commit": "40bea858d428cf694c3ff48fadc5ff7f08b6e97d",
+      "conflict": null,
+      "from": "25a10a70c3e28d0dba4ff26179e484560b8da5c0",
+      "short": "40bea858d4",
+      "subject": "REL-2: bar 3 feature two",
+      "tickets": [
+        "REL-2"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "dates": {
+    "built": "2026-12-09T02:24:01Z",
+    "merged": null,
+    "mrOpened": "2026-12-09T02:36:30Z"
+  },
+  "decisions": [],
+  "deploy": {
+    "at": null,
+    "result": "unknown",
+    "url": null
+  },
+  "kind": "promotion",
+  "mergedBy": null,
+  "migrations": [],
+  "mr": {
+    "description": "# Release `release/bar3-uat-1` into `main`\n\n## Against what was tested\n\nSame branch as tested on `uat`: `release/bar3-uat-1` at `40bea858d4`, the head its record tested (`specs/releases/uat/2026-12-09-11.json`, MR !11). The release check below is the one made against `uat`.\n\n✅ **Tests:** Tests on `40bea858d4`: the full suite, passed in 0s.\n\nCut from `main` at `e9a50ae60e`; 2 commit(s) cherry-picked from `dev` with `-x` (D616). Built and tested locally by Stangent; nothing merged.\n\n## Tickets\n\n- ✅ **REL-1**: 1 commit(s)\n- ✅ **REL-2**: 1 commit(s)\n\n## Dependencies between tickets\n\nNo released ticket uses code a left-out one wrote.\n\n## Config and access\n\nNo config file changes, and no changed line looks like an access rule.\n\n## Services\n\n- \uD83D\uDFE1 **(the repo's root)** (``)\n\n## What the checks can't see\n\n- Code reached by reflection or by a name in a string\n- Configuration values and feature flags\n- Data in the database (rows a left-out ticket's code or migration writes)\n- Calls between services\n\nNo AI ran: the release's cost cap comes with the AI steps (layer 5).\n\n## Stangent review\n\n**Nothing found worth checking (the change wasn't read by AI).**\n\n### What changed\n\nNot explained: the free review: no AI step (CI with no Claude login, `--free`, or a re-review after a merge).\n\n### What could break\n\nNo risk named: the change wasn't read by AI.\n\n### Tests\n\nAdded: none.\n\n<details><summary>How this review was made</summary>\n\n- ⚠ Unsure: no test coverage recorded (.stangent/coverage.json; `stangent tests coverage` on the base makes it): which tests run the changed code is a guess from the code map\n- No truth map: the repo has no PM rulings to compare against.\n- Other open PRs not checked: only when posting to a PR (--pr N --post).\n- Code map: nothing outside this change calls the changed code directly.\n- Tests to run: not known. No test coverage is recorded and the code map links no test class to the changed code.\n- Not ranked: no critical behaviours known (the PM ranks areas and flows with `stangent tests answer`).\n- rules not checked by AI: the free review: no AI step (CI with no Claude login, `--free`, or a re-review after a merge).\n- Reviewed against `uat` at e9a50ae60e.\n\n</details>\n\n---\n\n_Stangent points at risk; it never says whether the code is right and never blocks._\n",
+    "number": 13,
+    "state": "open",
+    "title": "Release release/bar3-uat-1 into main",
+    "url": "https://github.com/hohkokyoung/Sonarr/pull/13"
+  },
+  "promotes": {
+    "branch": "release/bar3-uat-1",
+    "differences": [],
+    "record": "specs/releases/uat/2026-12-09-11.json",
+    "sameAsTested": true
+  },
+  "schemaVersion": 1,
+  "services": [
+    {
+      "folders": [
+        ""
+      ],
+      "guessed": true,
+      "name": "(the repo's root)"
+    }
+  ],
+  "source": {
+    "commit": "40bea858d428cf694c3ff48fadc5ff7f08b6e97d",
+    "ref": "release/bar3-uat-1"
+  },
+  "target": {
+    "commit": "99e226f0c261643a70cd520713e766ba1d154aad",
+    "ref": "main"
+  },
+  "tests": {
+    "command": "true",
+    "counts": null,
+    "failed": [],
+    "ms": 25,
+    "passed": true,
+    "summary": "Tests on `40bea858d4`: the full suite, passed in 0s."
+  },
+  "tickets": [
+    {
+      "commits": [
+        "cefa5869e355c22f775fb444841a5290bde1401f"
+      ],
+      "in": true,
+      "key": "REL-1",
+      "title": null,
+      "why": null
+    },
+    {
+      "commits": [
+        "40bea858d428cf694c3ff48fadc5ff7f08b6e97d"
+      ],
+      "in": true,
+      "key": "REL-2",
+      "title": null,
+      "why": null
+    }
+  ]
+}
