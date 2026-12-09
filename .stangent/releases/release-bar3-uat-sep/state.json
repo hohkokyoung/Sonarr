@@ -1,0 +1,163 @@
+{
+  "base": "e9a50ae60e0f3aa94ac8a03789c6f675c1cd5cf3",
+  "baseRef": "uat",
+  "branch": "release/bar3-uat-sep",
+  "conflicts": [],
+  "date": "2026-12-09",
+  "decisions": [],
+  "head": "192fd167b53231f0460dded29d56121380f995d2",
+  "kind": "release",
+  "mode": "separate",
+  "mrs": {
+    "uat": 14
+  },
+  "picks": [
+    {
+      "commit": "192fd167b53231f0460dded29d56121380f995d2",
+      "conflict": null,
+      "from": "8285ca2b2b31cd6b26d8fb9462f141dfde2802d3",
+      "status": "applied",
+      "subject": "REL-4: bar 3 feature four (separate branches)",
+      "tickets": [
+        "REL-4"
+      ],
+      "x": true
+    }
+  ],
+  "plan": {
+    "dependencies": {
+      "added": 0,
+      "blindSpots": [
+        "code reached by reflection or by a name in a string",
+        "configuration values and feature flags",
+        "data in the database (rows a left-out ticket's code or migration writes)",
+        "calls between services"
+      ],
+      "changed": 0,
+      "findings": [],
+      "map": {
+        "commit": "8285ca2b2b31cd6b26d8fb9462f141dfde2802d3",
+        "note": null,
+        "ofSource": true
+      },
+      "notMapped": []
+    },
+    "keys": [
+      "REL-4"
+    ],
+    "leftOut": [
+      {
+        "commits": [
+          {
+            "commit": "745a1ebcf632eb75b4473aa98b931e9bfeb468f6",
+            "short": "745a1ebcf6",
+            "subject": "REL-1: bar 3 feature one"
+          }
+        ],
+        "key": "REL-1"
+      },
+      {
+        "commits": [
+          {
+            "commit": "25a10a70c3e28d0dba4ff26179e484560b8da5c0",
+            "short": "25a10a70c3",
+            "subject": "REL-2: bar 3 feature two"
+          }
+        ],
+        "key": "REL-2"
+      },
+      {
+        "commits": [
+          {
+            "commit": "950a5a06d9aea48735d1632d5dd34421ada88b9b",
+            "short": "950a5a06d9",
+            "subject": "REL-3: bar 3 feature three (its deploy fails on purpose)"
+          }
+        ],
+        "key": "REL-3"
+      }
+    ],
+    "mergeRequests": "0 read",
+    "migrations": {
+      "missing": [],
+      "outOfOrder": []
+    },
+    "picked": [
+      {
+        "commit": "8285ca2b2b31cd6b26d8fb9462f141dfde2802d3",
+        "short": "8285ca2b2b",
+        "subject": "REL-4: bar 3 feature four (separate branches)",
+        "tickets": [
+          "REL-4"
+        ]
+      }
+    ],
+    "schemaVersion": 1,
+    "shared": [],
+    "skipped": [],
+    "source": {
+      "commit": "8285ca2b2b31cd6b26d8fb9462f141dfde2802d3",
+      "ref": "dev"
+    },
+    "summary": "1 ticket(s), 1 commit(s) to pick, 0 already on the target; 0 dependency finding(s) (0 added, 0 changed); 0 migration(s) out of order; 0 change(s) on the target the source lacks; 0 doubtful, 0 commit(s) naming no ticket.",
+    "target": {
+      "commit": "e9a50ae60e0f3aa94ac8a03789c6f675c1cd5cf3",
+      "ref": "uat"
+    },
+    "targetOnly": [],
+    "tickets": [
+      {
+        "alreadyOnTarget": [],
+        "commits": [
+          {
+            "commit": "8285ca2b2b31cd6b26d8fb9462f141dfde2802d3",
+            "foundBy": [
+              {
+                "key": "REL-4",
+                "via": "message"
+              }
+            ],
+            "short": "8285ca2b2b",
+            "subject": "REL-4: bar 3 feature four (separate branches)"
+          }
+        ],
+        "key": "REL-4",
+        "status": "ready",
+        "title": null,
+        "titleNote": "not read: Jira isn't set up (tickets.site in stangent.yaml)"
+      }
+    ],
+    "unplaced": {
+      "keysNotFound": [],
+      "mergesWithOwnChanges": [],
+      "noTicket": [],
+      "otherTickets": [],
+      "partShipped": []
+    }
+  },
+  "prefix": "",
+  "promotes": null,
+  "pushed": "192fd167b53231f0460dded29d56121380f995d2",
+  "record": "specs/releases/uat/2026-12-09-14.json",
+  "schemaVersion": 1,
+  "slug": "release-bar3-uat-sep",
+  "source": {
+    "commit": "8285ca2b2b31cd6b26d8fb9462f141dfde2802d3",
+    "ref": "dev"
+  },
+  "state": "built",
+  "stopped": null,
+  "target": {
+    "commit": "e9a50ae60e0f3aa94ac8a03789c6f675c1cd5cf3",
+    "ref": "uat"
+  },
+  "tickets": [
+    {
+      "in": true,
+      "key": "REL-4",
+      "title": null,
+      "why": null
+    }
+  ],
+  "worktree": ".stangent/releases/release-bar3-uat-sep/worktree"
+}

@@ -1,2 +1,6 @@
 {"at":"2026-12-09T02:23:41.238Z","from":null,"id":"release-bar3-uat-1","kind":"release-build","reason":"release/bar3-uat-1 from e9a50ae60e","to":"building","who":{"kind":"code","name":"release build"}}
 {"at":"2026-12-09T02:24:02.504Z","from":"building","id":"release-bar3-uat-1","kind":"release-build","reason":"release/bar3-uat-1 at 40bea858d4; tests passed","to":"built","who":{"kind":"code","name":"release build"}}
+{"at":"2026-12-09T02:37:20.537Z","from":null,"id":"release-bar3-uat-sep","kind":"release-build","reason":"release/bar3-uat-sep from e9a50ae60e","to":"building","who":{"kind":"code","name":"release build"}}
+{"at":"2026-12-09T02:37:42.546Z","from":"building","id":"release-bar3-uat-sep","kind":"release-build","reason":"release/bar3-uat-sep at 192fd167b5; tests passed","to":"built","who":{"kind":"code","name":"release build"}}
+{"at":"2026-12-09T02:38:01.795Z","from":null,"id":"release-bar3-main-sep","kind":"release-build","reason":"release/bar3-main-sep from 99e226f0c2","to":"building","who":{"kind":"code","name":"release build"}}
+{"at":"2026-12-09T02:38:25.850Z","from":"building","id":"release-bar3-main-sep","kind":"release-build","reason":"release/bar3-main-sep at 3c593d5db1; tests passed","to":"built","who":{"kind":"code","name":"release build"}}
