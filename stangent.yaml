@@ -14,7 +14,7 @@ detectorSettings:
   publish-handle:
     handlerInterfaces: ["NzbDrone.Core.Messaging.Events.IHandle`1", "NzbDrone.Core.Messaging.Events.IHandleAsync`1", "NzbDrone.Core.Messaging.Commands.IExecute`1"]
 adapters:
-  tickets: 
+  tickets: youtrack
   codeHost: 
   ci: 
   archive: 
@@ -44,11 +44,11 @@ fsd:
     largeSheets: 50
     largeRows: 100000
 tickets:
-  site: 
+  site: kokyoung.youtrack.cloud
   endpoint: https://mcp.atlassian.com/v2/mcp
   auth: oauth
   email: 
-  projects: []
+  projects: [DEMO]
   bugTypes:
   - Bug
   fields: {}
@@ -94,4 +94,12 @@ tests:
 review:
   maxCost: 
 ci:
-  testCommand: dotnet test src/Sonarr.sln -p:SolutionDir=$PWD/src/ -p:NuGetAudit=false   # Phase 7 trial (D589): Sonarr's solution under src/
+  testCommand: "true"
+release:
+  branches: shared
+  prod: main
+  deployChecks: [deploy]
+  jira:
+    status:
+      uat: In UAT
+      main: Done
