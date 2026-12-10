@@ -1,0 +1,104 @@
+{
+  "ai": {
+    "cap": null,
+    "rewritten": [],
+    "spentUsd": 0,
+    "words": []
+  },
+  "branch": {
+    "base": "42ba1053b9633ef4d3df85c15ffb44162d3fb162",
+    "head": "b48140e2b279fa7676ff9ed4eb3bbd3395ec47c1",
+    "name": "release/yt-uat-pass"
+  },
+  "commits": [
+    {
+      "commit": "4ff09ce97c0c094392e77f2f7a114084b45ae217",
+      "conflict": null,
+      "from": "de21ecb9ef65567e672129d25b6901cd3d909196",
+      "short": "4ff09ce97c",
+      "subject": "DEMO-21: tracker test feature one",
+      "tickets": [
+        "DEMO-21"
+      ]
+    },
+    {
+      "commit": "b48140e2b279fa7676ff9ed4eb3bbd3395ec47c1",
+      "conflict": null,
+      "from": "32811a8ef0e102d996d6053acd9fe6b74050ba58",
+      "short": "b48140e2b2",
+      "subject": "DEMO-22: tracker test feature two",
+      "tickets": [
+        "DEMO-22"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "dates": {
+    "built": "2026-12-10T05:30:01Z",
+    "merged": null,
+    "mrOpened": "2026-12-10T05:30:16Z"
+  },
+  "decisions": [],
+  "deploy": {
+    "at": null,
+    "result": "unknown",
+    "url": null
+  },
+  "kind": "release",
+  "mergedBy": null,
+  "migrations": [],
+  "mr": {
+    "description": "# Release `release/yt-uat-pass` into `uat`: DEMO-21, DEMO-22\n\n✅ **Tests:** Tests on `b48140e2b2`: the full suite, passed in 0s.\n\n## Summary\n\n- **Going out:** DEMO-21 Stangent release test 1 (1 commit), DEMO-22 Stangent release test 2 (1 commit)\n\n## What to do next\n\n1. **Read and merge this MR into `uat`.** It carries DEMO-21, DEMO-22 only. Your pipeline deploys `uat` after the merge.\n2. **After the deploy,** `stangent release status` reads its result. If it passed, `stangent release jira --branch release/yt-uat-pass` shows the ticket updates and posts them on your yes.\n\n<!-- stangent: the release check's details -->\n\n## Details\n\n<details><summary>Stangent review: nothing found worth checking (the change wasn't read by AI)</summary>\n\n## Stangent review\n\n**Nothing found worth checking (the change wasn't read by AI).**\n\n### What changed\n\nNot explained: the free review: no AI step (CI with no Claude login, `--free`, or a re-review after a merge).\n\n### What could break\n\nNo risk named: the change wasn't read by AI.\n\n### Tests\n\nAdded: none.\n\n<details><summary>How this review was made</summary>\n\n- ⚠ Unsure: no test coverage recorded (.stangent/coverage.json; `stangent tests coverage` on the base makes it): which tests run the changed code is a guess from the code map\n- No truth map: the repo has no PM rulings to compare against.\n- Other open PRs not checked: only when posting to a PR (--pr N --post).\n- Code map: nothing outside this change calls the changed code directly.\n- Tests to run: not known. No test coverage is recorded and the code map links no test class to the changed code.\n- Not ranked: no critical behaviours known (the PM ranks areas and flows with `stangent tests answer`).\n- rules not checked by AI: the free review: no AI step (CI with no Claude login, `--free`, or a re-review after a merge).\n- Reviewed against `uat` at 42ba1053b9.\n\n</details>\n\n---\n\n_Stangent points at risk; it never says whether the code is right and never blocks._\n\n</details>\n\n<details><summary>Checked, nothing found</summary>\n\n- No config file changes, and no changed line looks like an access rule.\n- No released ticket uses code a left-out one wrote.\n\n</details>\n\n<details><summary>What Stangent can't see (check these yourself if the change could touch them)</summary>\n\n- Code reached by reflection or by a name in a string\n- Configuration values and feature flags\n- Data in the database (rows a left-out ticket's code or migration writes)\n- Calls between services\n\n</details>\n\n<details><summary>How this release was built</summary>\n\n- Cut from `main` at `42ba1053b9`; 2 commit(s) cherry-picked from `dev`, each naming the commit it came from (`git cherry-pick -x`).\n- Services: \uD83D\uDFE1 **(the repo's root)**\n- No AI ran: no cost limit set (`--max-cost`, or `release.maxCost` in stangent.yaml).\n\n</details>\n\n",
+    "number": 19,
+    "state": "open",
+    "title": "Release release/yt-uat-pass into uat",
+    "url": "https://github.com/hohkokyoung/Sonarr/pull/19"
+  },
+  "promotes": null,
+  "schemaVersion": 1,
+  "services": [
+    {
+      "folders": [
+        ""
+      ],
+      "guessed": true,
+      "name": "(the repo's root)"
+    }
+  ],
+  "source": {
+    "commit": "e9b1810d2cbf449104d040886b024b1c96205444",
+    "ref": "dev"
+  },
+  "target": {
+    "commit": "42ba1053b9633ef4d3df85c15ffb44162d3fb162",
+    "ref": "uat"
+  },
+  "tests": {
+    "command": "true",
+    "counts": null,
+    "failed": [],
+    "ms": 26,
+    "passed": true,
+    "summary": "Tests on `b48140e2b2`: the full suite, passed in 0s."
+  },
+  "tickets": [
+    {
+      "commits": [
+        "4ff09ce97c0c094392e77f2f7a114084b45ae217"
+      ],
+      "in": true,
+      "key": "DEMO-21",
+      "title": "Stangent release test 1",
+      "why": null
+    },
+    {
+      "commits": [
+        "b48140e2b279fa7676ff9ed4eb3bbd3395ec47c1"
+      ],
+      "in": true,
+      "key": "DEMO-22",
+      "title": "Stangent release test 2",
+      "why": null
+    }
+  ]
+}
