@@ -51,6 +51,29 @@
     "result": "passed",
     "url": "https://github.com/hohkokyoung/Sonarr/actions/runs/48481240918/job/148929106297"
   },
+  "jira": {
+    "at": "2026-12-10T05:40:55Z",
+    "by": "Hoh Kok Young",
+    "failed": [],
+    "posted": [
+      {
+        "commentId": "7-5",
+        "key": "DEMO-21",
+        "moved": {
+          "from": "To do",
+          "to": "Done"
+        }
+      },
+      {
+        "commentId": "7-6",
+        "key": "DEMO-22",
+        "moved": {
+          "from": "To do",
+          "to": "Done"
+        }
+      }
+    ]
+  },
   "kind": "promotion",
   "mergedBy": "hohkokyoung",
   "migrations": [],
